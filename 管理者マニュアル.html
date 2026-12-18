@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1） — 管理者マニュアル（保護版.exeビルド＆ライセンス運用ガイド）</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --primary: #1e3a5f;
+      --primary-deep: #0f2544;
+      --primary-soft: #eef4fb;
+      --indigo: #1d4ed8;
+      --indigo-soft: #eff6ff;
+      --crimson: #b91c1c;
+      --crimson-soft: #fef2f2;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "BIZ UDPGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 55%, #0f4c5c 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.16);
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      background: rgba(255, 255, 255, 0.16);
+      color: #dbeafe;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.35;
+    }
+    .hero p {
+      margin: 0;
+      color: #dbeafe;
+      font-size: 14px;
+    }
+    .warn-banner {
+      background: var(--crimson-soft);
+      border: 2px solid #fca5a5;
+      color: var(--crimson);
+      border-radius: 14px;
+      padding: 15px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .toc a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 6px 13px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+    .toc a:hover { background: #dbeafe; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 19.5px;
+      font-weight: 900;
+      color: var(--ink);
+      border-bottom: 2px solid var(--primary-soft);
+      padding-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--primary-deep);
+    }
+    p, li {
+      font-size: 14px;
+      color: var(--ink);
+    }
+    ul, ol {
+      padding-left: 22px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 5px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 12.8px;
+      color: #0f172a;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 14px 16px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 12.8px;
+      line-height: 1.6;
+      margin: 10px 0 14px;
+    }
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .step-card {
+      border-left: 4px solid var(--primary);
+      background: var(--primary-soft);
+      padding: 14px 18px;
+      border-radius: 0 12px 12px 0;
+      margin: 12px 0;
+    }
+    .step-card .step-title {
+      font-weight: 900;
+      color: var(--primary-deep);
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .tip-box {
+      border-left: 4px solid var(--indigo);
+      background: var(--indigo-soft);
+      padding: 13px 16px;
+      border-radius: 0 12px 12px 0;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    .caution-box {
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      padding: 13px 16px;
+      border-radius: 0 12px 12px 0;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    .danger-box {
+      border-left: 4px solid var(--crimson);
+      background: var(--crimson-soft);
+      padding: 13px 16px;
+      border-radius: 0 12px 12px 0;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin: 12px 0;
+    }
+    .mini-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      background: #f8fafc;
+    }
+    .mini-card h4 {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--primary-deep);
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      vertical-align: middle;
+    }
+    .badge-blue { background: var(--indigo-soft); color: var(--indigo); }
+    .badge-red { background: var(--crimson-soft); color: var(--crimson); }
+    .badge-teal { background: var(--primary-soft); color: var(--primary); }
+    .print-bar {
+      text-align: right;
+      margin-bottom: 10px;
+    }
+    .btn-print {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .btn-print:hover { background: var(--primary-soft); }
+    .footer-note {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    @media print {
+      body { background: #ffffff; font-size: 11pt; }
+      .wrap { max-width: 100%; padding: 0; }
+      .toc, .print-bar { display: none !important; }
+      .hero {
+        background: #1e3a5f !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      section {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .step-card, .tip-box, .caution-box, .danger-box, .warn-banner, tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="print-bar">
+      <button type="button" class="btn-print" onclick="window.print()">🖨️ このマニュアルを印刷 / PDF保存</button>
+    </div>
+
+    <header class="hero">
+      <div class="hero-eyebrow">ADMINISTRATION &amp; DISTRIBUTION MANUAL — CEFR B2–C1</div>
+      <h1>📘 大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1）管理者マニュアル</h1>
+      <p>English B2-C1 Mock Studio — 全体構成（30回・31R/2W/29L・90分+29分・2250点満点）・多層コピー防止・単体 <code>.exe</code> ビルド・<code>EB21</code> ライセンス発行＆運用ガイド</p>
+    </header>
+
+    <div class="warn-banner">
+      ⚠️ 厳重管理：このマニュアル（<code>管理者マニュアル.html</code>）、<code>admin_tools/</code> フォルダ、および秘密鍵を含む <code>security/build_config.py</code> は管理者（先生・配布責任者）専用です。<br>
+      生徒・受講者・他校へ配布する際は、必ずビルド後に生成される <code>dist_release/</code> フォルダの中身だけを配布してください！
+    </div>
+
+    <nav class="toc" aria-label="目次">
+      <a href="#sec-overview">全体構成とセキュリティ</a>
+      <a href="#sec-exam-spec">試験構成（CEFR B2–C1）</a>
+      <a href="#sec-step1">Step 1: 秘密鍵の新規発行</a>
+      <a href="#sec-step2">Step 2: ビルド前テスト</a>
+      <a href="#sec-step3">Step 3: 単体 .exe ビルド</a>
+      <a href="#sec-step4">Step 4: ライセンスキー発行</a>
+      <a href="#sec-files">配布禁止ファイル一覧</a>
+      <a href="#sec-trouble">トラブルシューティング</a>
+    </nav>
+
+    <!-- 1. 全体構成とセキュリティの仕組み -->
+    <section id="sec-overview">
+      <h2>🛡️ 全体構成と多層セキュリティの仕組み</h2>
+      <p>
+        <strong>大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1 / English B2-C1 Mock Studio）</strong> は、
+        管理者ご自身の手元では Python 標準環境（<code>start_windows.bat</code> / <code>start_mac.command</code>・既定ポート <code>8795</code>）でフル機能（全30回オリジナル模擬試験・A3二段2ページWord出力・ライセンス発行）を自由に利用しつつ、
+        外部へ配布する際は <strong>単体保護版 <code>EnglishB2C1MockStudio.exe</code></strong> に変換して無断コピー・再配布・期限超過利用を確実に抑止できる設計です。
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width:28%;">保護レイヤー</th>
+            <th>仕組みと効果</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. <code>EB21.</code> HMAC-SHA256 署名キー</strong></td>
+            <td>ペイロードを Base64URL 化し、管理者専用の <code>MASTER_SECRET</code> で HMAC-SHA256 署名したオフライン認証キー（<code>EB21.&lt;payload&gt;.&lt;sig&gt;</code>）。1文字でも改ざんすると定数時間比較で即座に拒否します。</td>
+          </tr>
+          <tr>
+            <td><strong>2. PC固有ハードウェアIDロック</strong></td>
+            <td>Windows <code>MachineGuid</code>・マザーボード UUID・MACアドレス等から算出した端末固有ID（<code>PC-XXXX-XXXX-XXXX</code>）で暗号化バインドします。USBメモリ等で別PCへコピーしても復号できず自動ロックされます。</td>
+          </tr>
+          <tr>
+            <td><strong>3. 二重アンカー時計巻き戻し検知</strong></td>
+            <td>アプリ側の <code>user_data/.eb2_license.dat</code> と、OSユーザー領域（Windows: <code>%LOCALAPPDATA%\EMS_B2C1_Mock_Guard\</code> / macOS・Linux: <code>~/.config/ems_b2c1_mock_guard/</code>）の隠しアンカーの<strong>二重暗号記録</strong>で最終利用時刻・初回起動時刻・起動回数を保護します。時計を過去へ戻す（10分以上の巻き戻し）や <code>user_data</code> 削除によるリセットを検知してロックします。</td>
+          </tr>
+          <tr>
+            <td><strong>4. ビルド全体有効期限 (<code>BUILD_EXPIRES_AT</code>)</strong></td>
+            <td>個別のライセンスキー期限とは別に、<code>.exe</code> 自体へ「このファイル全体がいつまで使えるか（<code>YYYY-MM-DD</code>）」を焼き込めます。アンカーの最終利用時刻とも照合するため、時計巻き戻しによる延命も無効化します。</td>
+          </tr>
+          <tr>
+            <td><strong>5. 暗号化アセットパック (<code>assets.eb2</code>)</strong></td>
+            <td><code>.exe</code> ビルド時に <code>web/</code> と <code>data/</code>（全30回模擬試験・傾向分析データ）を PBKDF2-HMAC-SHA256 ＋ SHA-256 CTR ＋ HMAC-SHA256 で暗号化して <code>assets.eb2</code> に封入します。実行時はディスクに一切展開せず <strong>RAM 上だけで復号・配信</strong>するため、問題データの生ファイルが露出しません。</td>
+          </tr>
+          <tr>
+            <td><strong>6. 画面透かし＆コピー・保存・印刷・再配布封印</strong></td>
+            <td>保護版では画面全面に薄い斜め透かし（<code>登録者名 | ライセンスID | 端末ID | 期限</code>）を表示。右クリック・<code>Ctrl+S/U/P/C</code>・テキスト選択（英作文入力欄を除く）・ブラウザ印刷を抑止し、<strong>Word (.docx) 出力・一括ZIP出力・リスニング全編MP3保存・キー発行機能</strong>を画面とサーバーAPI（HTTP 403）の両方で完全封印します。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 1.5 試験構成 -->
+    <section id="sec-exam-spec">
+      <h2>📊 収録試験構成（CEFR B2–C1・全30回）</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:22%;">技能 / 項目</th>
+            <th style="width:30%;">設問構成・制限時間目安</th>
+            <th>詳細仕様・採点基準</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>リーディング</strong></td>
+            <td>全31問（筆記90分内）</td>
+            <td>大問1：短文空所18問（動詞5・名詞5・形/副5・熟語3）／ 大問2：長文空所6問（2A・2B各3問）／ 大問3：記事内容一致7問（3A 3問・3B 4問）</td>
+          </tr>
+          <tr>
+            <td><strong>ライティング</strong></td>
+            <td>全2題・各16点（計32点）</td>
+            <td>大問4：英文要約（<strong>60〜70語</strong>・5語連続丸写し検知・3段落要点網羅）／ 大問5：意見論述エッセイ（<strong>120〜150語</strong>・4つの<strong>POINTS</strong>から2点選定・4段落構成）</td>
+          </tr>
+          <tr>
+            <td><strong>リスニング</strong></td>
+            <td>全29問（約29分・1回放送）</td>
+            <td>第1部：対話12問（No.1–12）／ 第2部：6パッセージ（A〜F）×各2問＝12問（No.13–24）／ 第3部：<strong>Real-Life形式</strong>5問（No.25–29・10秒先読みSituation＆Question＋放送音声）</td>
+          </tr>
+          <tr>
+            <td><strong>3技能換算スコア</strong></td>
+            <td>満点 <strong>2250</strong>（各技能 750）</td>
+            <td>合格目安：<strong>1792 / 2250</strong>（各技能約7割前後の正答率で合格圏到達）。既定ローカルポート：<code>8795</code>／アプリID：<code>english_b2c1_mock_studio</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 2. Step 1: 専用秘密鍵の新規発行 -->
+    <section id="sec-step1">
+      <h2>🔑 Step 1：専用秘密鍵（<code>MASTER_SECRET</code>）の新規発行と厳重管理</h2>
+      <p>
+        初期状態の <code>security/build_config.py</code> には仮の <code>MASTER_SECRET</code> が入っています。
+        他者へ配布する <code>.exe</code> を作成する<strong>前に必ず1回だけ</strong>、あなた専用のランダム秘密鍵を生成してください。
+      </p>
+
+      <div class="step-card">
+        <div class="step-title">手順（Windows / macOS 共通）</div>
+        <ol>
+          <li>Windows では <code>3_license_manager.bat</code> をダブルクリックします（macOS は <code>admin_tools/license_manager_mac.command</code>）。</li>
+          <li>メニューで <strong><code>4</code>（秘密鍵 <code>MASTER_SECRET</code> を新規ランダム生成する）</strong> を選択し、確認で <code>y</code> を入力します。</li>
+          <li><code>security/build_config.py</code> に新しい <code>EB21-SEC-...</code> 形式の秘密鍵が自動保存されます。</li>
+        </ol>
+        <p style="margin:6px 0 0; font-size:13px;">※ コマンドライン実行：<code>python admin_tools/license_manager.py rotate-secret</code>（または通常起動アプリ右上 <code>🔐 ライセンス</code> 画面からも変更可能）</p>
+      </div>
+
+      <div class="caution-box">
+        <strong>📌 秘密鍵の重要なルール</strong>
+        <ul style="margin-bottom:0;">
+          <li>秘密鍵を変更（ローテーション）すると、<strong>それ以前に旧秘密鍵でビルドした <code>.exe</code> や発行したキーとは互換性がなくなります</strong>。</li>
+          <li>本番配布を開始した後は、この管理者フォルダ（特に <code>security/build_config.py</code> と <code>admin_tools/issued_licenses_log.jsonl</code>）を安全なクラウドや外付けドライブへバックアップ保管してください。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Step 2: ビルド前テスト -->
+    <section id="sec-step2">
+      <h2>🧪 Step 2：ビルド前テスト（保護モードの動作確認）</h2>
+      <p>
+        <code>.exe</code> をビルドする前に、お手元のPCで配布保護版とまったく同じロック画面・透かし・コピー抑止・出力封印の挙動をテストできます。
+      </p>
+
+      <div class="step-card">
+        <div class="step-title">保護モードテストの起動方法</div>
+        <ul>
+          <li><strong>Windows</strong>：フォルダ直下の <code>2_test_protected_mode.bat</code> をダブルクリック</li>
+          <li><strong>コマンドライン（Win / Mac / Linux）</strong>：<code>python app.py --protected</code>（ポート <code>8795</code>）</li>
+        </ul>
+      </div>
+
+      <h3>確認チェックリスト</h3>
+      <ol>
+        <li>初回アクセス時に全画面の <strong>ライセンス認証画面</strong> が表示され、端末ID（<code>PC-XXXX-XXXX-XXXX</code>）とコピーボタンが表示されること。</li>
+        <li>Step 4 で発行したテスト用 <code>EB21.〜</code> キーを入力して <strong>認証＆全30回模擬試験の起動</strong> が通ること。</li>
+        <li>画面に斜めの <strong>透かし（ウォーターマーク）</strong> が薄く表示され、Word出力・一括ZIP出力・音声一括保存ボタンが非表示になっていること。</li>
+        <li>大問4（英文要約 60–70語）と大問5（意見論述エッセイ 120–150語）の入力欄では通常どおり文字入力・編集ができ、本文エリアの右クリックや選択コピーが抑止されること。</li>
+      </ol>
+      <div class="tip-box">
+        <strong>💡 テスト終了後の解除方法：</strong>保護モード画面右上の <code>🔐 認証済</code> ボタン →「別のキーへ切り替える（登録解除）」を押すか、通常どおり <code>start_windows.bat</code> で起動すれば開発・管理者モードへ戻ります。
+      </div>
+    </section>
+
+    <!-- 4. Step 3: 単体 .exe ビルド -->
+    <section id="sec-step3">
+      <h2>📦 Step 3：単体 <code>.exe</code> ビルドとビルド全体使用期限の設定</h2>
+      <p>
+        Windows PC で <code>4_build_exe_windows.bat</code> を実行するだけで、Python 本体・暗号化教材 <code>assets.eb2</code>・カスタムアイコンを 1 本にまとめた単体実行ファイル <code>EnglishB2C1MockStudio.exe</code> が自動生成されます（配布先PCに Python は不要です）。
+      </p>
+
+      <div class="step-card">
+        <div class="step-title">ワンクリック・ビルド手順</div>
+        <ol>
+          <li>フォルダ直下の <code>4_build_exe_windows.bat</code> をダブルクリックします。</li>
+          <li>初回のみ PyInstaller が自動インストールされます（インターネット接続が必要）。</li>
+          <li><strong>ビルド全体使用期限（<code>BUILD_EXPIRES_AT</code>）の入力プロンプト</strong>が表示されます：
+            <ul>
+              <li>年度末などで配布 <code>.exe</code> 全体を一斉終了させたい場合：<code>2027-03-31</code> のように <code>YYYY-MM-DD</code> で入力して Enter。</li>
+              <li>個別ライセンスキーの期限だけで管理したい場合：<strong>空欄のまま Enter</strong>。</li>
+            </ul>
+          </li>
+          <li>ビルドが完了すると自動的に <code>dist_release/</code> フォルダがエクスプローラーで開きます。</li>
+          <li><code>dist_release/</code> の中身（<code>EnglishB2C1MockStudio.exe</code> と <code>起動とライセンス認証ガイド.txt</code>）だけを ZIP 圧縮等して配布してください。</li>
+        </ol>
+      </div>
+
+      <h3>コマンドラインから細かなオプションを指定してビルドする場合</h3>
+      <pre><code># ビルド全体期限 2027-03-31 を焼き込んでビルド
+python admin_tools/build_protected_exe.py --build-expires 2027-03-31
+
+# 出力ファイル名を変更する場合
+python admin_tools/build_protected_exe.py --name EnglishB2C1Mock2026 --build-expires 2027-03-31
+
+# デバッグ用にコンソール窓を残す場合（トラブル調査用）
+python admin_tools/build_protected_exe.py --console</code></pre>
+    </section>
+
+    <!-- 5. Step 4: ライセンスキー発行 -->
+    <section id="sec-step4">
+      <h2>🎫 Step 4：ライセンスキー発行（2つの方法と制限オプションの使い分け）</h2>
+      <p>
+        ライセンスキー（<code>EB21.〜</code>）は、以下の <strong>2つの方法のどちらでも</strong> 発行できます。どちらで発行しても <code>admin_tools/issued_licenses_log.jsonl</code> に自動記録されます。
+      </p>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>方法 A：アプリ画面 UI から発行（おすすめ）</h4>
+          <ol style="font-size:13px; margin:6px 0 0;">
+            <li><code>start_windows.bat</code>（通常の開発・管理者モード・ポート <code>8795</code>）でアプリを起動します。</li>
+            <li>画面右上の <strong><code>🔐 ライセンス</code></strong> ボタンをクリックします。</li>
+            <li><strong>「キー発行」</strong> タブで、利用者名・プラン・有効期限・回数上限・PCロック方式・透かし設定を入力し、<strong>「🔐 EB21 ライセンスキーを発行」</strong> を押します。</li>
+            <li>表示されたキーをコピーして利用者へ送付します。同モーダルの「キー検証」「発行履歴」タブで過去キーの再確認も可能です。</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h4>方法 B：CLI / バッチツールから発行</h4>
+          <ol style="font-size:13px; margin:6px 0 0;">
+            <li><code>3_license_manager.bat</code>（Macは <code>admin_tools/license_manager_mac.command</code>）を起動します。</li>
+            <li>対話メニュー <strong><code>1</code></strong> に従って入力するか、コマンドラインで直接発行します（大量発行に便利）。</li>
+          </ol>
+          <pre style="margin-top:8px; font-size:11.8px;"><code>python admin_tools/license_manager.py issue ^
+  --name "〇〇大学 英語特講クラス" ^
+  --plan school ^
+  --expires 2027-03-31 ^
+  --bind-first-pc</code></pre>
+        </div>
+      </div>
+
+      <h3>制限オプションの使い分けガイド</h3>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:24%;">利用シーン</th>
+            <th style="width:40%;">おすすめ設定</th>
+            <th>動作・セキュリティ効果</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>個人受講者・年間契約</strong><br><span class="badge badge-blue">最も標準</span></td>
+            <td>プラン: <code>student</code> ／ 固定期限: <code>2027-03-31</code><br>PCロック: <strong>初回認証PCへ自動ロック</strong><br>透かし: <strong>ON</strong></td>
+            <td>受講者が最初にキーを入力したPCに自動バインド。別PCへコピーしても起動不可。期限終了日に自動停止。</td>
+          </tr>
+          <tr>
+            <td><strong>特定1台専用（最強ロック）</strong><br><span class="badge badge-red">厳格管理</span></td>
+            <td>プラン: <code>school</code> または <code>student</code><br>PCロック: <strong>特定PCの端末IDを指定</strong>（相手から <code>PC-XXXX-XXXX-XXXX</code> を聴取）</td>
+            <td>指定した端末ID以外のPCでは初回認証すら拒否。キー文字列が万一SNS等で流出しても他人のPCでは一切使えません。</td>
+          </tr>
+          <tr>
+            <td><strong>無料体験版・サンプル配布</strong><br><span class="badge badge-teal">体験配布</span></td>
+            <td>プラン: <code>trial</code> ／ 初回起動からの有効日数: <code>14</code>日<br>起動回数上限: <code>15</code>回 ／ 初回PC自動ロック: <strong>ON</strong></td>
+            <td>最初に開いた日から14日間・最大15回まで利用可能。<code>user_data</code> を削除してもOS側アンカーが記憶しているためリセット不可。</td>
+          </tr>
+          <tr>
+            <td><strong>PC教室・共有端末向け</strong></td>
+            <td>プラン: <code>school</code> ／ 固定期限: <code>2027-03-31</code><br>PCロック: <strong>ロックなし（<code>--no-pc-lock</code>）</strong></td>
+            <td>複数PCへ同一キーで認証可能。校内共有利用向け（※無断持ち出しを抑止するため固定期限＋透かしON＋ビルド全体期限の併用を推奨）。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 6. 配布禁止ファイル一覧 -->
+    <section id="sec-files">
+      <h2>🚫 絶対に配布してはいけないファイル一覧</h2>
+      <div class="danger-box">
+        <strong>配布してよいのは <code>dist_release/</code> フォルダの中身（<code>EnglishB2C1MockStudio.exe</code> と <code>起動とライセンス認証ガイド.txt</code>）だけです！</strong>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:36%;">ファイル / フォルダ</th>
+            <th style="width:16%;">配布可否</th>
+            <th>理由</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>dist_release/EnglishB2C1MockStudio.exe</code><br><code>dist_release/起動とライセンス認証ガイド.txt</code></td>
+            <td><span class="badge badge-teal">配布OK</span></td>
+            <td>教材暗号化済み（<code>assets.eb2</code>）・保護モード固定・管理者ツール除外済みの安全な配布パッケージ。</td>
+          </tr>
+          <tr>
+            <td><code>admin_tools/</code> 一式<br>（<code>license_manager.py</code>, <code>build_protected_exe.py</code>, <code>issued_licenses_log.jsonl</code>）</td>
+            <td><span class="badge badge-red">絶対NG</span></td>
+            <td>ライセンスキー発行プログラムと全顧客の発行履歴台帳が含まれます。</td>
+          </tr>
+          <tr>
+            <td><code>security/build_config.py</code></td>
+            <td><span class="badge badge-red">絶対NG</span></td>
+            <td>暗号署名・暗号化パックの根幹である <code>MASTER_SECRET</code> が平文で記載されています。</td>
+          </tr>
+          <tr>
+            <td><code>app.py</code> / <code>web/</code> / <code>data/</code> / <code>mock_engine/</code> 一式</td>
+            <td><span class="badge badge-red">配布NG</span></td>
+            <td>未暗号化のソースコードおよび全30回模擬試験の生JSONデータが含まれます。</td>
+          </tr>
+          <tr>
+            <td><code>user_data/</code></td>
+            <td><span class="badge badge-red">配布NG</span></td>
+            <td>管理者自身の学習履歴・設定・テスト用ライセンスファイルが含まれます。</td>
+          </tr>
+          <tr>
+            <td><code>管理者マニュアル.html</code> / <code>2_test_protected_mode.bat</code> / <code>3_license_manager.bat</code> / <code>4_build_exe_windows.bat</code></td>
+            <td><span class="badge badge-red">配布NG</span></td>
+            <td>管理者専用の運用マニュアルおよびビルド・発行用スクリプトです。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 7. トラブルシューティング -->
+    <section id="sec-trouble">
+      <h2>🛠️ トラブルシューティング＆運用FAQ</h2>
+
+      <h3>1. 「PCのシステム時計が過去へ巻き戻されたことを検知しました（<code>CLOCK_ROLLBACK</code>）」が出た</h3>
+      <ul>
+        <li>利用者のPC時計が過去の時刻へ変更されているか、CMOS電池切れ・タイムゾーン誤設定などで時刻がずれています。</li>
+        <li>Windows の「設定」→「時刻と言語」→「時刻を自動的に設定する」を ON にして「今すぐ同期」を実行したあと、アプリを再起動してもらってください。正規の時刻に戻れば自動的にロックが解除されます。</li>
+      </ul>
+
+      <h3>2. 利用者がPCを買い替えた・OSを再インストールした（<code>MACHINE_MISMATCH</code> / <code>COPIED_OR_TAMPERED</code>）</h3>
+      <ul>
+        <li>ハードウェアIDが変わるため、旧PCの <code>user_data/.eb2_license.dat</code> をそのままコピーしても起動できません。</li>
+        <li>新しいPCで <code>EnglishB2C1MockStudio.exe</code> を起動して表示される <strong>新しい端末ID（<code>PC-XXXX-XXXX-XXXX</code>）</strong> を確認し、管理者側で新しい <code>EB21</code> キーを再発行してください（必要に応じ旧ライセンスIDを失効リストへ追加します）。</li>
+      </ul>
+
+      <h3>3. 流出・不正利用されたライセンスキーを無効化（失効）したい</h3>
+      <ol>
+        <li><code>admin_tools/issued_licenses_log.jsonl</code>（またはアプリ内の「発行履歴」タブ）で該当キーの <code>license_id</code>（例：<code>LIC-202612-A1B2C3</code>）を特定します。</li>
+        <li><code>security/build_config.py</code> の <code>REVOKED_LICENSE_IDS = ['LIC-202612-A1B2C3']</code> に追記し、次回 <code>.exe</code> を再ビルドすると該当キーは <code>REVOKED</code> として拒否されます。</li>
+        <li>オンライン失効運用を使う場合は、失効ID配列を返す HTTPS JSON URL を <code>ONLINE_REVOCATION_URL</code> に設定しておくと、ネット接続時に自動で失効リストを反映できます（オフライン時はローカル内蔵リストで動作）。</li>
+      </ol>
+
+      <h3>4. 「この配布版アプリの全体利用期限を過ぎています（<code>BUILD_EXPIRED</code>）」が出た</h3>
+      <ul>
+        <li>ビルド時に設定した <code>BUILD_EXPIRES_AT</code> を過ぎています。新しい有効期限（または期限なし）で <code>4_build_exe_windows.bat</code> を再実行し、新しい <code>EnglishB2C1MockStudio.exe</code> を配布してください。</li>
+      </ul>
+
+      <h3>5. Windows で起動時に「Windows によってPCが保護されました（SmartScreen）」と表示される</h3>
+      <ul>
+        <li>コード署名証明書なしの個人ビルド <code>.exe</code> で表示される標準の警告画面です。利用者へ「<strong>詳細情報</strong>」→「<strong>実行</strong>」をクリックして起動するよう案内してください（<code>起動とライセンス認証ガイド.txt</code> にも明記されています）。</li>
+      </ul>
+    </section>
+
+    <p class="footer-note">
+      ※本教材は大学中級レベル（CEFR B2–C1相当）の英語一次試験対策を目的として独自に作成された完全オリジナル模擬問題集であり、特定の検定実施団体の公認・提携教材ではありません。
+    </p>
+  </div>
+</body>
+</html>

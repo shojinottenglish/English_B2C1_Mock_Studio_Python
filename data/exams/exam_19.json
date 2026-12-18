@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_19",
+  "exam_number": 19,
+  "title": "第19回 大学中級レベル英語 模擬試験",
+  "theme_tag": "バイオプラスチックの限界と展望・メディアリテラシーと報道倫理・古代インカの道路網・宇宙農業と閉鎖生態系",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "The newsroom dismissed the freelance correspondent after fact-checkers proved he had used generative software to (   ) eyewitness quotations from a flood zone he never visited.",
+        "choices": [
+          "fabricate",
+          "corroborate",
+          "preserve",
+          "reconcile"
+        ],
+        "answer": 1,
+        "translation": "事実確認担当者が、フリーランス特派員は一度も訪れていない洪水地域の目撃者コメントを生成ソフトを使って捏造していたと証明した後、報道局は彼を解雇した。",
+        "explanation": "fabricate は「（証拠・発言・物語などを）捏造する、でっち上げる」。訪れてもいない現場の目撃者談をAIで作り上げた文脈に最適。corroborate（裏付ける）、preserve（保存する）、reconcile（和解させる）は不適。",
+        "key_vocab": [
+          {
+            "en": "fabricate",
+            "ja": "捏造する、でっち上げる",
+            "pos": "動詞"
+          },
+          {
+            "en": "correspondent",
+            "ja": "特派員、通信員",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Because orbital cargo launches cost thousands of dollars per kilogram, mission planners must carefully (   ) limited electrical power between life-support scrubbers and hydroponic grow lamps.",
+        "choices": [
+          "confiscate",
+          "squander",
+          "allocate",
+          "relinquish"
+        ],
+        "answer": 3,
+        "translation": "軌道上への貨物打ち上げには1キログラムあたり数千ドルかかるため、ミッション計画担当者は限られた電力を生命維持浄化装置と水耕栽培ランプの間で慎重に配分しなければならない。",
+        "explanation": "allocate は「（資源・予算・電力・時間などを）配分する、割り当てる」。allocate A between B and C の構文にぴったり。confiscate（没収する）、squander（浪費する）、relinquish（手放す）は不適。",
+        "key_vocab": [
+          {
+            "en": "allocate",
+            "ja": "配分する、割り当てる",
+            "pos": "動詞"
+          },
+          {
+            "en": "hydroponic",
+            "ja": "水耕栽培の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Environmental watchdogs challenged the beverage company to (   ) its claim that its plant-based bottles decompose completely inside ordinary backyard compost bins.",
+        "choices": [
+          "refute",
+          "obscure",
+          "circumvent",
+          "substantiate"
+        ],
+        "answer": 4,
+        "translation": "環境監視団体はその飲料会社に対し、植物由来ボトルが一般家庭の庭の堆肥箱で完全に分解されるという主張を実証するよう迫った。",
+        "explanation": "substantiate は「（主張・申し立て・仮説などを証拠で）実証する、裏付ける」。企業の環境主張に根拠提示を求める文脈に最適。refute（反駁する）、obscure（曖昧にする）、circumvent（回避する）は不適。",
+        "key_vocab": [
+          {
+            "en": "substantiate",
+            "ja": "（証拠で）実証する、裏付ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "watchdog",
+            "ja": "監視団体、見張り役",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Agronomists warned that diverting vast tracts of irrigated cornfields toward industrial bioplastic feedstock could rapidly (   ) regional groundwater reserves.",
+        "choices": [
+          "replenish",
+          "fortify",
+          "deplete",
+          "cultivate"
+        ],
+        "answer": 3,
+        "translation": "農学者たちは、広大な灌漑トウモロコシ畑を工業用バイオプラスチック原料へ転用すれば、地域の地下水資源が急速に枯渇しかねないと警告した。",
+        "explanation": "deplete は「（資源・貯蓄・在庫などを）激減させる、枯渇させる」。地下水資源を減らす文脈に完璧に適合。replenish（補充する）は反意語、fortify（強化する）、cultivate（耕作する）は不適。",
+        "key_vocab": [
+          {
+            "en": "deplete",
+            "ja": "枯渇させる、激減させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "feedstock",
+            "ja": "（工業・化学用の）原料",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Microgravity experiments aboard the space station revealed that pooled water around plant roots can (   ) oxygen uptake unless nutrient mists are circulated continuously.",
+        "choices": [
+          "expedite",
+          "enhance",
+          "impede",
+          "stimulate"
+        ],
+        "answer": 3,
+        "translation": "宇宙ステーションでの微小重力実験により、養液ミストを絶えず循環させない限り、植物の根の周囲に溜まった水が酸素吸収を妨げることが明らかになった。",
+        "explanation": "impede は「（進行・流れ・吸収などを）妨げる、阻害する」。根の周囲に水が溜まって酸素の取り込みを阻害する文脈に最適。expedite（促進する）、enhance（高める）、stimulate（刺激する）は逆意。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、阻害する",
+            "pos": "動詞"
+          },
+          {
+            "en": "uptake",
+            "ja": "吸収、取り込み",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "To safeguard editorial (   ) in an era of viral misinformation, the newspaper adopted a public verification ledger documenting how every investigative photograph is authenticated.",
+        "choices": [
+          "complacency",
+          "integrity",
+          "ambiguity",
+          "fragility"
+        ],
+        "answer": 2,
+        "translation": "誤情報が急速に拡散する時代に編集上の誠実さ（高潔性）を守るため、その新聞社はすべての調査報道写真がどのように真偽確認されたかを記録する公開検証台帳を導入した。",
+        "explanation": "integrity は「誠実さ、高潔性、信頼性・完全性」。editorial integrity（編集上の誠実さ・報道倫理の健全性）はメディア論の定番語。complacency（油断）、ambiguity（曖昧さ）、fragility（脆さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "integrity",
+            "ja": "誠実さ、高潔性、完全性",
+            "pos": "名詞"
+          },
+          {
+            "en": "authenticate",
+            "ja": "本物であることを証明する、真偽確認する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Under the new municipal waste (   ), festival organizers hosting over five thousand attendees must use certified compostable tableware and provide staffed sorting stations.",
+        "choices": [
+          "anecdote",
+          "remnant",
+          "symptom",
+          "mandate"
+        ],
+        "answer": 4,
+        "translation": "新しい自治体の廃棄物義務規定のもとで、5000人以上の来場者を迎えるイベント主催者は認証済み堆肥化可能食器を使用し、スタッフ常駐の分別ステーションを設置しなければならない。",
+        "explanation": "mandate は「（政府・自治体などの）公的命令、義務規定、権限」。法的義務を伴う政策を指す頻出語。anecdote（逸話）、remnant（残り物）、symptom（症状）は不適。",
+        "key_vocab": [
+          {
+            "en": "mandate",
+            "ja": "公的義務規定、命令、権限",
+            "pos": "名詞"
+          },
+          {
+            "en": "compostable",
+            "ja": "堆肥化可能な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Along the Inca imperial highway, terraced stone storehouses preserved grain and freeze-dried potato (   ) so provincial governors could feed communities during severe Andean droughts.",
+        "choices": [
+          "surpluses",
+          "deficits",
+          "penalties",
+          "shortfalls"
+        ],
+        "answer": 1,
+        "translation": "インカ帝国街道沿いでは、段丘上の石造倉庫が穀物や凍結乾燥ジャガイモの余剰備蓄を保存しており、アンデスの深刻な干ばつの際に地方長官が地域住民へ食糧を配給できるようにしていた。",
+        "explanation": "surplus は「余剰、余剰備蓄」。豊作時の余剰食糧を倉庫に備蓄して干ばつ時に配給する文脈にぴったり。deficit（赤字・不足）、penalty（罰則）、shortfall（不足分）は逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "surplus",
+            "ja": "余剰、黒字、備蓄余り",
+            "pos": "名詞"
+          },
+          {
+            "en": "provincial",
+            "ja": "地方の、州の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Transitioning from one-way cargo resupply rockets to self-renewing orbital greenhouses represents a fundamental shift in the engineering (   ) of long-duration spaceflight.",
+        "choices": [
+          "grievance",
+          "inventory",
+          "paradigm",
+          "discrepancy"
+        ],
+        "answer": 3,
+        "translation": "片道の貨物補給ロケットから自己再生型の軌道温室への移行は、長期宇宙飛行における工学パラダイム（基本枠組み）の根本的な転換を意味している。",
+        "explanation": "paradigm は「パラダイム、規範的枠組み、基本モデル」。a shift in the paradigm（パラダイム転換）は学術英語の超頻出表現。grievance（苦情）、inventory（在庫）、discrepancy（食い違い）は不適。",
+        "key_vocab": [
+          {
+            "en": "paradigm",
+            "ja": "パラダイム、規範的枠組み",
+            "pos": "名詞"
+          },
+          {
+            "en": "resupply",
+            "ja": "再補給",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "A: Do historians know for certain whether knotted Inca quipu cords recorded literary narratives as well as tax accounts?\nB: That idea remains intriguing (   ) until bilingual colonial transcripts confirm it.",
+        "choices": [
+          "conjecture",
+          "verification",
+          "precedent",
+          "compliance"
+        ],
+        "answer": 1,
+        "translation": "A: 歴史家たちは、結び目のあるインカのキープ（結縄）が税務帳簿だけでなく文学的物語も記録していたと確実に知っているのですか。\nB: 植民地時代の二言語対訳記録がそれを裏付けるまでは、その考えは依然として興味深い推測の域を出ません。",
+        "explanation": "conjecture は「推測、憶測（十分な証拠がない段階の仮説）」。確実な裏付け（confirm）が得られるまでは推測にとどまる文脈に最適。verification（検証）、precedent（先例）、compliance（順守）は不適。",
+        "key_vocab": [
+          {
+            "en": "conjecture",
+            "ja": "推測、憶測",
+            "pos": "名詞"
+          },
+          {
+            "en": "intriguing",
+            "ja": "興味をそそる、魅力的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Constructing stone drainage channels beneath high-altitude Inca stairways required (   ) masonry so torrential mountain rains would not wash away the roadbed.",
+        "choices": [
+          "haphazard",
+          "negligent",
+          "superficial",
+          "meticulous"
+        ],
+        "answer": 4,
+        "translation": "高地のインカ石段の下に石造排水路を築くには、激しい山の豪雨で路盤が洗い流されないよう細心の注意を払った精密な石積み技術が必要であった。",
+        "explanation": "meticulous は「細心の注意を払った、極めて精密な」。豪雨に耐える緻密な石造建築を形容する定番語。haphazard（無計画な）、negligent（怠慢な）、superficial（表面的な）は反意語。",
+        "key_vocab": [
+          {
+            "en": "meticulous",
+            "ja": "細心の注意を払った、緻密な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "masonry",
+            "ja": "石積み細工、石造建築術",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Because global sugar and corn prices are highly (   ), packaging manufacturers relying on crop-based resins struggle to lock in stable multi-year supply contracts.",
+        "choices": [
+          "stagnant",
+          "uniform",
+          "volatile",
+          "benign"
+        ],
+        "answer": 3,
+        "translation": "国際的な砂糖やトウモロコシの価格は極めて変動が激しいため、農作物由来樹脂に依存する包装メーカーは安定した複数年供給契約を結ぶのに苦労している。",
+        "explanation": "volatile は「（価格・市場・情勢などが）変動しやすい、不安定な」。価格変動が激しく長期固定契約が難しい文脈にぴったり。stagnant（停滞した）、uniform（画一的な）、benign（穏やかな）は不適。",
+        "key_vocab": [
+          {
+            "en": "volatile",
+            "ja": "変動しやすい、不安定な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "resin",
+            "ja": "樹脂",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Media scholars stress that engagement-driven recommendation feeds are (   ) biased toward emotionally charged headlines, regardless of whether an article is factually accurate.",
+        "choices": [
+          "inherently",
+          "scarcely",
+          "reluctantly",
+          "sporadically"
+        ],
+        "answer": 1,
+        "translation": "メディア学者たちは、エンゲージメント重視の推薦フィードは記事が事実上正確かどうかにかかわらず、本質的に感情を煽る見出しへ偏る性質を持っていると強調する。",
+        "explanation": "inherently は「本質的に、本来備わった性質として」。アルゴリズムの設計構造上どうしても感情的見出しへ傾く文脈に最適。scarcely（ほとんど〜ない）、reluctantly（しぶしぶ）、sporadically（散発的に）は不適。",
+        "key_vocab": [
+          {
+            "en": "inherently",
+            "ja": "本質的に、生来的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "emotionally charged",
+            "ja": "感情を強く刺激する",
+            "pos": "形容詞句"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Although researchers have not yet harvested full wheat crops on lunar soil, greenhouse trials using volcanic ash simulants suggest that supplementing regolith with nitrogen-fixing bacteria is a (   ) strategy.",
+        "choices": [
+          "frivolous",
+          "redundant",
+          "plausible",
+          "obsolete"
+        ],
+        "answer": 3,
+        "translation": "研究者たちはまだ月の土壌で小麦を本格収穫してはいないが、火山灰模擬土を用いた温室試験は、レゴリスに窒素固定細菌を補うことがもっともらしい（実現見込みのある）戦略であることを示唆している。",
+        "explanation": "plausible は「もっともらしい、妥当な、実現見込みのある」。模擬土での試験結果から有望とみられる戦略を述べる学術文脈に適合。frivolous（軽薄な）、redundant（余分な）、obsolete（時代遅れの）は不適。",
+        "key_vocab": [
+          {
+            "en": "plausible",
+            "ja": "もっともらしい、妥当な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "simulant",
+            "ja": "模擬物質、シミュラント",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Marine-biodegradable PHA polymers break down cleanly even in cold ocean water, yet their current production cost remains (   ) for everyday grocery bags and disposable cups.",
+        "choices": [
+          "nominal",
+          "pragmatic",
+          "lucrative",
+          "prohibitive"
+        ],
+        "answer": 4,
+        "translation": "海洋生分解性のPHAポリマーは冷たい海水中でもきれいに分解されるが、現在の製造コストは日常の買い物袋や使い捨てカップに使うには法外に高い（導入を阻むほど高い）ままである。",
+        "explanation": "prohibitive は「（価格・コストが）法外な、手が出ないほど高い」。cost remains prohibitive（コストが普及を阻むほど高い）は頻出表現。nominal（名目上の・わずかな）、pragmatic（現実的な）、lucrative（儲かる）は不適。",
+        "key_vocab": [
+          {
+            "en": "prohibitive",
+            "ja": "（価格などが）法外な、手が出ないほど高い",
+            "pos": "形容詞"
+          },
+          {
+            "en": "biodegradable",
+            "ja": "生分解性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "After examining digital metadata and shadow angles across six eyewitness videos, the verification desk could safely (   ) the rumor that the footage was recorded during a previous storm.",
+        "choices": [
+          "look up to",
+          "fall back on",
+          "rule out",
+          "put up with"
+        ],
+        "answer": 3,
+        "translation": "6本の目撃動画のデジタルメタデータと影の角度を検証した結果、事実確認デスクはその映像が過去の嵐の際に撮影されたという噂を確実に排除（否定）できた。",
+        "explanation": "rule out ... は「（可能性・仮説・噂など）を除外する、排除する」。証拠検証によって誤った噂を否定する文脈にぴったり。look up to（尊敬する）、fall back on（頼みの綱にする）、put up with（我慢する）は不適。",
+        "key_vocab": [
+          {
+            "en": "rule out",
+            "ja": "〜を排除する、除外する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "metadata",
+            "ja": "メタデータ（付随情報）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Agronomists believe that breakthroughs in ultra-efficient LED lighting for orbital plant chambers could also (   ) major energy reductions in terrestrial indoor vertical farms.",
+        "choices": [
+          "do away with",
+          "break down into",
+          "hold out for",
+          "bring about"
+        ],
+        "answer": 4,
+        "translation": "農学者たちは、軌道上の植物栽培室向け超高効率LED照明の画期的進歩は、地上の屋内垂直農場においても大幅な省エネルギーをもたらし得ると考えている。",
+        "explanation": "bring about ... は「（変化・結果・改善など）をもたらす、引き起こす」。宇宙技術の進歩が地上の省エネ効果を生む文脈に最適。do away with（廃止する）、break down into（〜に分解される）、hold out for（より良い条件を粘り強く待つ）は不適。",
+        "key_vocab": [
+          {
+            "en": "bring about",
+            "ja": "〜をもたらす、引き起こす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "terrestrial",
+            "ja": "地球上の、陸上の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "A: Did the city's experiment with labeling compostable takeout cups green and petroleum plastics blue reduce recycling contamination?\nB: Unfortunately, it didn't (   ) as smoothly as hoped—most diners still tossed both into whichever bin was closest.",
+        "choices": [
+          "pan out",
+          "stem from",
+          "wear off",
+          "cave in"
+        ],
+        "answer": 1,
+        "translation": "A: 堆肥化可能なテイクアウトカップを緑、石油系プラスチックを青に色分けする市の実証実験は、リサイクル異物混入を減らせましたか。\nB: 残念ながら期待したほど順調には運びませんでした。ほとんどの客が依然として一番近いゴミ箱に両方放り込んでしまったのです。",
+        "explanation": "pan out は「（計画・実験などが）うまく運ぶ、期待通りの結果になる」。didn't pan out as hoped（期待通りに運ばなかった）は自然な口語・実務表現。stem from（〜に由来する）、wear off（薄れる）、cave in（陥没する・屈服する）は不適。",
+        "key_vocab": [
+          {
+            "en": "pan out",
+            "ja": "うまく運ぶ、結果が出る",
+            "pos": "句動詞"
+          },
+          {
+            "en": "contamination",
+            "ja": "異物混入、汚染",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Journalism Ethics in the Age of Algorithmic News",
+        "paragraphs": [
+          "For generations, newspaper editors and broadcast producers served as the primary gatekeepers deciding which civic events reached public attention each morning. Today, however, a majority of younger readers encounter breaking news through social-media feeds curated by opaque recommendation algorithms. Designed chiefly to maximize screen time and advertising clicks, these automated feeds systematically amplify outrage, partisan conflict, and sensational speculation over patient investigative reporting. As advertising revenue migrates from local newsrooms to global technology platforms, strained editorial teams face relentless pressure to publish first—a dynamic that can ( 19 ).",
+          "In response to eroding public confidence, responsible news organizations and journalism schools are strengthening both newsroom ethics and audience media literacy. Several leading publications now attach \"transparency boxes\" beneath major investigative stories, explaining how anonymous sources were vetted, which public databases were cross-checked, and why specific corrections were issued. Simultaneously, secondary schools and public libraries have launched hands-on verification workshops teaching citizens \"lateral reading\"—the habit of opening fresh browser tabs to inspect who funds an unfamiliar outlet rather than trusting polished website design alone. Research shows that even brief training in lateral reading helps students ( 20 ).",
+          "Yet media ethicists acknowledge that teaching individual readers to fact-check viral clips cannot single-handedly heal a fractured information ecosystem. As synthetic voice clones and realistic deepfake videos become effortless to generate, distinguishing authentic eyewitness journalism from coordinated disinformation grows daunting even for veteran reporters. Restoring democratic trust will therefore require pairing everyday civic media literacy with durable funding models for independent local journalism and clear platform accountability, so that ( 21 )."
+        ],
+        "paragraph_translations": [
+          "何世代もの間、新聞編集者や放送プロデューサーは毎朝どの社会的事象を市民の注目に届けるかを決める主要な門番として機能してきた。しかし今日、若い読者の過半数は不透明な推薦アルゴリズムによって選別されたSNSフィードを通じて速報ニュースに接している。主に滞在時間と広告クリックを最大化するよう設計されたこれらの自動フィードは、粘り強い調査報道よりも怒り、党派的対立、扇情的な憶測を体系的に増幅する。広告収入が地方報道局から世界的なITプラットフォームへ流出するなか、人手不足の編集チームは誰よりも早く公開せよという容赦ない圧力にさらされており、この力学は（ 19 ）。",
+          "揺らぐ市民の信頼に応え、責任ある報道機関とジャーナリズム学部は報道現場の倫理と読者のメディアリテラシーの双方を強化している。複数の主要媒体は現在、重要な調査報道記事の下に「透明性ボックス」を添え、匿名情報源をどう審査したか、どの公的データベースを照合したか、なぜ特定の訂正を出したかを説明している。同時に中等学校や公共図書館では、洗練されたサイトデザインだけを信じるのではなく新しいブラウザタブを開いて見慣れない媒体の資金源を調べる「水平読み（ラテラル・リーディング）」を市民に教える実践型検証ワークショップを開始した。研究によれば、水平読みの短時間訓練であっても生徒が（ 20 ）のに役立つという。",
+          "しかしメディア倫理学者たちは、個々の読者に拡散動画の事実確認を教えるだけでは分断された情報生態系を単独で修復できないと認めている。合成音声クローンや精巧なディープフェイク動画が手軽に生成できるようになるにつれ、本物の目撃者報道と組織的な偽情報を見分けることは熟練記者にとってさえ至難の業になりつつある。したがって民主的信頼を回復するには、日常的な市民メディアリテラシーを、独立した地域報道の持続可能な資金モデルや明確なプラットフォームの説明責任と組み合わせる必要があり、それによって（ 21 ）。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "tempt reporters to shortcut verification before stories go live",
+              "eliminate all partisan commentary from social media feeds",
+              "double subscription budgets at small regional newspapers",
+              "prevent breaking news from appearing on mobile screens"
+            ],
+            "choices_ja": [
+              "記事公開前の事実確認を記者に省略させかねない",
+              "SNSフィードからすべての党派的論評を排除する",
+              "小規模地域紙の購読予算を倍増させる",
+              "モバイル画面に速報ニュースが表示されるのを防ぐ"
+            ],
+            "answer": 1,
+            "explanation": "人手不足の中で「誰よりも早く公開せよ（publish first）」という圧力にさらされる力学の悪影響。記事公開前の事実確認を省略させる誘惑を生むとする選択肢1が論理的に完璧。",
+            "key_vocab": [
+              {
+                "en": "opaque",
+                "ja": "不透明な、わかりにくい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "sensational",
+                "ja": "扇情的な、世間を騒がせる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "memorize printing-press history from nineteenth-century textbooks",
+              "spot disguised corporate sponsorship and unverified rumors far more reliably",
+              "design automated algorithms that boost advertising click rates",
+              "avoid reading any online journalism during election cycles"
+            ],
+            "choices_ja": [
+              "19世紀の教科書から印刷機の歴史を暗記できる",
+              "偽装された企業スポンサーや未検証の噂をはるかに確実に発見できる",
+              "広告クリック率を高める自動アルゴリズムを設計できる",
+              "選挙期間中にオンライン報道を一切読まないようにできる"
+            ],
+            "answer": 2,
+            "explanation": "新しいタブを開いて媒体の資金源などを外部確認する「水平読み（lateral reading）」の効果として、「偽装スポンサーや未検証の噂をより確実に見抜ける」とする選択肢2が的確。",
+            "key_vocab": [
+              {
+                "en": "lateral reading",
+                "ja": "水平読み（別タブで情報源の信頼性を横断検証する手法）",
+                "pos": "名詞句"
+              },
+              {
+                "en": "cross-check",
+                "ja": "照合確認する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "accurate public-interest reporting can survive alongside rapid digital sharing",
+              "anonymous news sources are outlawed across all democratic countries",
+              "readers no longer need to question dramatic eyewitness videos",
+              "social platforms replace human editors with synthetic voice anchors"
+            ],
+            "choices_ja": [
+              "迅速なデジタル共有と共存しながら正確な公益報道が存続できる",
+              "すべての民主主義国で匿名情報源が違法化される",
+              "読者が劇的な目撃動画を疑う必要が一切なくなる",
+              "SNSプラットフォームが人間の編集者を合成音声キャスターに置き換える"
+            ],
+            "answer": 1,
+            "explanation": "市民のメディアリテラシー＋独立地域報道の資金モデル＋プラットフォームの説明責任を組み合わせる目的として、「迅速なデジタル共有と共存しながら正確な公益報道が存続できる」とする選択肢1が最も自然。",
+            "key_vocab": [
+              {
+                "en": "fractured",
+                "ja": "分断された、亀裂が入った",
+                "pos": "形容詞"
+              },
+              {
+                "en": "accountability",
+                "ja": "説明責任",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Bioplastics: Genuine Promise and Practical Limits",
+        "paragraphs": [
+          "Confronted with overflowing landfills and persistent marine plastic litter, packaging companies have heavily promoted \"bioplastics\" made from cornstarch, sugarcane, or cassava as a guilt-free alternative to petroleum polymers. Yet materials scientists point out that the label \"bioplastic\" routinely confuses consumers because it merges two completely separate traits: how a material is made and how it breaks down. Some plant-derived plastics, such as bio-based polyethylene, are chemically identical to conventional oil-derived plastic and remain non-biodegradable for centuries. Conversely, polylactic acid (PLA)—widely used in clear cold-drink cups—is technically compostable, yet it ( 22 ).",
+          "This gap between laboratory compostability and real-world municipal infrastructure creates unexpected headaches for recycling plants. When well-meaning consumers toss PLA salad containers into regular blue recycling bins alongside standard PET bottles, the two resins melt at different temperatures and ruin entire batches of recycled feedstock. Meanwhile, if those same bioplastic cups end up in standard oxygen-poor landfills rather than specialized industrial composting centers, they degrade exceedingly slowly and can even emit methane. Consequently, environmental engineers argue that replacing petroleum packaging with crop-based plastics brings clear ecological benefits only when ( 23 ).",
+          "To overcome these early drawbacks, chemical researchers are now shifting toward next-generation polymers—such as polyhydroxyalkanoates (PHAs)—produced by bacteria fed agricultural waste, cooking oil residues, or captured methane rather than edible food crops. Unlike PLA, PHAs break down reliably in home compost piles, garden soil, and cool seawater without requiring high-heat industrial kilns. Although steep manufacturing costs currently limit PHAs to niche applications like agricultural mulch films and medical sutures, scaling microbial fermentation could eventually deliver packaging that aligns with real waste streams—provided policymakers remember that ( 24 )."
+        ],
+        "paragraph_translations": [
+          "溢れ返る埋立地と残留し続ける海洋プラスチックごみに直面し、包装企業はトウモロコシデンプン、サトウキビ、キャッサバから作られる「バイオプラスチック」を石油系ポリマーに代わる罪悪感のない代替品として大々的に宣伝してきた。しかし材料科学者たちは、「バイオプラスチック」という表示が2つのまったく別個の特性――素材が何から作られているかと、どう分解されるか――を混同させているため消費者を日常的に混乱させていると指摘する。バイオ由来ポリエチレンなどの一部の植物由来プラスチックは化学的に従来の石油由来プラスチックと同一であり、何世紀も生分解されないままである。反対に、透明な冷たい飲料カップに広く使われるポリ乳酸（PLA）は技術的には堆肥化可能であるものの、（ 22 ）。",
+          "実験室レベルの堆肥化可能性と現実の自治体インフラとのこの隔たりは、リサイクル工場に思いがけない悩みの種をもたらしている。善意の消費者がPLA製サラダ容器を通常のPETボトルと一緒に一般の青いリサイクル回収箱へ投入すると、2種類の樹脂は融点が異なるため再生原料のバッチ全体が台無しになってしまう。一方、同じバイオプラスチックカップが専門の工業用堆肥化施設ではなく通常の低酸素埋立地に運ばれると、極めて緩やかにしか分解されずメタンを排出することさえある。そのため環境工学者は、石油系包装を農作物由来プラスチックへ置き換えることが明確な生態学的利益をもたらすのは、（ 23 ）場合に限られると論じている。",
+          "こうした初期の欠点を克服するため、化学研究者たちは現在、食用作物ではなく農業廃棄物、廃食油残渣、回収メタンを餌とする細菌によって生産されるポリヒドロキシアルカン酸（PHA）などの次世代ポリマーへ軸足を移している。PLAと異なり、PHAは高温の工業炉を必要とせず家庭のコンポスト、庭の土、冷たい海水中でも確実に分解される。高額な製造コストのため現時点ではPHAは農業用マルチフィルムや医療用縫合糸といったニッチ用途に限られているが、微生物発酵の規模拡大により現実の廃棄物処理網に適合した包装が将来実現し得る――ただし政策立案者が（ 24 ）ことを忘れない限りにおいてである。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "requires high-temperature industrial composting facilities to break down rapidly",
+              "dissolves instantaneously upon touching cold iced beverages",
+              "contains more crude petroleum than conventional shopping bags",
+              "turns into edible cornstarch after three days in ocean water"
+            ],
+            "choices_ja": [
+              "迅速に分解するには高温の工業用堆肥化施設を必要とする",
+              "冷たいアイス飲料に触れると瞬時に溶けてしまう",
+              "従来のレジ袋よりも多くの原油を含んでいる",
+              "海水中で3日経つと食用のトウモロコシデンプンに変わる"
+            ],
+            "answer": 1,
+            "explanation": "PLAは技術的には堆肥化可能だが、第2・第3段落の記述（specialized industrial composting centers / high-heat industrial kilns）とつながる制約として「迅速に分解するには高温の工業用堆肥化施設を必要とする」の選択肢1が完全に一致する。",
+            "key_vocab": [
+              {
+                "en": "polymer",
+                "ja": "ポリマー、重合体",
+                "pos": "名詞"
+              },
+              {
+                "en": "kiln",
+                "ja": "窯、高温処理炉",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "consumers mix bioplastic cups directly into PET bottle bins",
+              "dedicated collection and industrial composting systems exist locally",
+              "farmers clear tropical forests to expand cornstarch plantations",
+              "cities ban all reusable glass and stainless-steel containers"
+            ],
+            "choices_ja": [
+              "消費者がバイオプラスチックカップをPETボトル回収箱に直接混ぜる",
+              "専用の分別回収と工業用堆肥化システムが地域に整っている",
+              "農家がトウモロコシデンプン農園拡大のため熱帯林を伐採する",
+              "自治体が再利用可能なガラスやステンレス容器を全面禁止する"
+            ],
+            "answer": 2,
+            "explanation": "第2段落の「通常の分別箱や埋立地に行くと逆効果」という課題を受け、生態学的利益が生じる条件として「専用の分別回収と工業用堆肥化システムが地域に整っている」とする選択肢2が論理的に適合する。",
+            "key_vocab": [
+              {
+                "en": "well-meaning",
+                "ja": "善意の、良かれと思ってする",
+                "pos": "形容詞"
+              },
+              {
+                "en": "niche",
+                "ja": "ニッチの、特定専門分野の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "single-use cups should replace durable packaging in every sector",
+              "microbial fermentation makes marine litter completely harmless today",
+              "material substitution must complement—not replace—cutting disposable waste overall",
+              "edible sugarcane remains the cheapest feedstock for ocean plastics"
+            ],
+            "choices_ja": [
+              "あらゆる分野で使い捨てカップが耐久包装に取って代わるべきである",
+              "微生物発酵によって今日すでに海洋ごみは完全に無害化されている",
+              "素材の代替は使い捨て廃棄物全体の削減を代替するものではなく補完するものである",
+              "食用サトウキビが海洋プラスチックにとって最も安価な原料であり続ける"
+            ],
+            "answer": 3,
+            "explanation": "次世代PHAの展望を述べつつも政策立案者への留保条件（provided policymakers remember that ...）として、「素材代替は使い捨てごみ全体の削減に取って代わるものではなく補完するものである」と結ぶ選択肢3が最も妥当。",
+            "key_vocab": [
+              {
+                "en": "mulch film",
+                "ja": "（農業用）マルチフィルム",
+                "pos": "名詞句"
+              },
+              {
+                "en": "suture",
+                "ja": "（外科用）縫合糸",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "The Qhapaq Ñan: Engineering the Inca Imperial Highway",
+        "paragraphs": [
+          "At its height around 1500 CE, the Inca Empire—known in Quechua as Tawantinsuyu—stretched more than four thousand kilometers down the spine of the Andes, uniting coastal deserts, steamy Amazonian foothills, and jagged snowbound passes exceeding five thousand meters in altitude. Remarkably, the Inca administered this vast, topographically hostile realm without wheeled carts, draft horses, or iron tools. Their logistical triumph rested on the Qhapaq Ñan, a meticulously engineered road network exceeding thirty thousand kilometers whose primary branches linked royal capitals, agricultural valleys, and remote mountain fortresses into a single administrative artery.",
+          "Because Andean terrain varies dramatically within short distances, Inca engineers never applied a single rigid road template. Across arid coastal dunes, builders lined broad sandy tracks with low adobe walls to block drifting sand and shield travelers from relentless winds. In steep mountain gorges, crews carved stairways directly into living bedrock, supported by interlocking stone retaining walls and concealed subterranean drainage culverts that prevented seasonal snowmelt from eroding the path. Where deep canyons severed the highlands, artisans wove colossal suspension bridges from braided ichu mountain grass—structures strong enough to carry llama caravans and renewed communally every year by neighboring villages as a form of civic labor tax.",
+          "Equally crucial to the highway's effectiveness was its integrated communication and supply infrastructure. Spaced at regular intervals along the main corridors stood tampu—walled waystations stocked with sandals, dried maize, wool blankets, and fresh water for traveling officials and soldiers. Between these depots operated the chasqui, elite relay runners stationed in small stone huts roughly two kilometers apart. Running at full sprint over punishing altitudes, each messenger handed off oral dispatches and knotted quipu accounting cords to the next runner in line, allowing urgent imperial news to travel over two hundred kilometers per day—faster than mounted European post riders of the same era.",
+          "Rather than merely moving armies, the Qhapaq Ñan functioned as an ecological bridge connecting complementary elevation zones, enabling coastal dried fish, lowland cotton, and highland potatoes to circulate across the empire. Even today, centuries after Spanish conquest and modern asphalt highways, thousands of kilometers of Inca stone stairways remain intact and are still walked daily by Andean farming communities—testifying to engineering grounded in deep respect for mountain hydrology and collective maintenance."
+        ],
+        "paragraph_translations": [
+          "西暦1500年頃の最盛期、ケチュア語でタワンティンスユと呼ばれたインカ帝国はアンデス山脈の背骨に沿って4000キロ以上にも広がり、沿岸砂漠、蒸し暑いアマゾン山麓、標高5000メートルを超える険しい雪山の峠を統合していた。驚くべきことに、インカはこの広大で地形的に過酷な領土を、車輪付き荷車も牽引馬も鉄器もなしに統治した。その物流上の偉業を支えたのが、総延長3万キロを超える緻密に設計された道路網「カパック・ニャン」であり、その主要幹線は王都、農業渓谷、遠隔の山岳要塞を一本の行政動脈へと結びつけていた。",
+          "アンデスの地形は短距離のうちに劇的に変化するため、インカの技術者たちは単一の画一的な道路規格を適用することは決してなかった。乾燥した沿岸砂丘では、建設者たちは広い砂道沿いに低い日干しレンガの壁を築いて飛砂を遮り、容赦ない風から旅人を守った。険しい山岳渓谷では、作業隊が岩盤に直接石段を刻み、かみ合う石造擁壁と地下の隠れた排水暗渠で支えることで、季節的な雪解け水による路盤の浸食を防いだ。深い峡谷が高地を分断する場所では、職人たちが編み込んだ高地イチュ草から巨大な吊り橋を織り上げた――リャマの隊商を支えるほど頑丈で、近隣の村々が市民労役税の一形態として毎年共同で架け替えた構造物である。",
+          "街道の有効性にとって同様に不可欠だったのが、統合された通信・補給インフラであった。主要回廊沿いに一定間隔で「タンプ」と呼ばれる囲いのある宿駅が配置され、移動する官吏や兵士のために草履、乾燥トウモロコシ、羊毛毛布、飲料水が備蓄されていた。これらの補給拠点の間で活躍したのが、約2キロ間隔の小さな石小屋に待機する精鋭リレー走者「チャスキ」である。過酷な高地を全力疾走し、各伝令は口頭伝令と結び目のある会計記録紐「キープ」を次の走者へ引き継ぎ、緊急の帝国通達が1日200キロ以上を移動することを可能にした――これは同時代のヨーロッパの騎馬郵便配達人よりも速い速度であった。",
+          "単に軍隊を移動させるだけでなく、カパック・ニャンは互いに補完し合う標高帯を結びつける生態学的架け橋として機能し、沿岸の干魚、低地の綿花、高地のジャガイモが帝国内を循環できるようにした。スペインによる征服と現代のアスファルト高速道路から何世紀も経た今日でさえ、何千キロものインカの石段が損なわれずに残り、アンデスの農村共同体によって今も毎日歩かれており、山岳水文学への深い敬意と共同維持に根ざした工学の証となっている。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What does the second paragraph emphasize about how Inca engineers built the Qhapaq Ñan?",
+            "question_ja": "第2段落では、インカの技術者がカパック・ニャンをどのように建設したことが強調されていますか。",
+            "choices": [
+              "They applied a uniform paved design across both coastal deserts and mountain gorges.",
+              "They adapted construction methods and materials closely to each local terrain.",
+              "They imported iron chisels from neighboring Amazonian kingdoms to cut bedrock.",
+              "They avoided crossing deep canyons by routing all highways along the coast."
+            ],
+            "choices_ja": [
+              "沿岸砂漠と山岳渓谷の双方に画一的な舗装規格を適用した。",
+              "各地の地形に合わせて建設工法と資材を綿密に適応させた。",
+              "岩盤を削るため近隣のアマゾン王国から鉄製ノミを輸入した。",
+              "すべての街道を沿岸沿いに敷くことで深い峡谷の横断を避けた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Inca engineers never applied a single rigid road template. Across arid coastal dunes ... In steep mountain gorges ... Where deep canyons severed the highlands'",
+            "explanation": "第2段落では、砂丘には日干しレンガ壁、山岳渓谷には岩盤石段と地下排水暗渠、大峡谷には草の吊り橋というように、画一規格を使わず各地の地形に合わせて工法・資材を適応させた点が強調されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "culvert",
+                "ja": "暗渠（あんきょ）、地下排水路",
+                "pos": "名詞"
+              },
+              {
+                "en": "retaining wall",
+                "ja": "擁壁（土砂崩れを防ぐ壁）",
+                "pos": "名詞句"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "How did Inca relay runners achieve faster daily message speeds than mounted riders in Europe?",
+            "question_ja": "インカのリレー走者はなぜ同時代のヨーロッパの騎馬配達人より1日あたりの伝達速度が速かったのですか。",
+            "choices": [
+              "They rode specially bred mountain horses along broad desert tracks.",
+              "They sprinted short two-kilometer intervals and handed messages to fresh runners.",
+              "They signaled across canyons using mirrors and smoke from stone waystations.",
+              "They carried only lightweight written parchment scrolls rather than heavy cords."
+            ],
+            "choices_ja": [
+              "広い砂漠道に沿って特別に育てられた山岳馬に乗ったから。",
+              "約2キロの短い区間を全力疾走し元気な次の走者へ伝令を引き継いだから。",
+              "石造宿駅から鏡と煙を使って峡谷越しに合図を送ったから。",
+              "重い紐ではなく軽量の羊皮紙巻物だけを運んだから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'elite relay runners stationed in small stone huts roughly two kilometers apart. Running at full sprint ... handed off oral dispatches and knotted quipu accounting cords to the next runner in line'",
+            "explanation": "第3段落より、約2キロ間隔に配置された精鋭走者（チャスキ）が短区間を全力疾走して次の走者へリレー形式で引き継ぐことで、1日200キロ超という騎馬より速い伝達速度を実現した。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "dispatch",
+                "ja": "急報、公文書伝令",
+                "pos": "名詞"
+              },
+              {
+                "en": "waystation",
+                "ja": "宿駅、中継拠点",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to the final paragraph, what non-military role did the Qhapaq Ñan play in the empire?",
+            "question_ja": "最終段落によると、カパック・ニャンは帝国内でどのような非軍事的役割を果たしましたか。",
+            "choices": [
+              "It enabled trade of diverse food and fiber goods among different altitude zones.",
+              "It served primarily as an asphalt trade route constructed after Spanish conquest.",
+              "It prevented coastal villagers from migrating into highland valleys.",
+              "It redirected snowmelt water from Andean peaks into lowland cotton farms."
+            ],
+            "choices_ja": [
+              "異なる標高帯の間で多様な食料や繊維製品の流通を可能にした。",
+              "主にスペイン征服後に建設されたアスファルト交易路として機能した。",
+              "沿岸の村人が高地の渓谷へ移住するのを防いだ。",
+              "アンデス山頂からの雪解け水を低地の綿花農場へ導水した。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'functioned as an ecological bridge connecting complementary elevation zones, enabling coastal dried fish, lowland cotton, and highland potatoes to circulate across the empire.'",
+            "explanation": "最終段落で、沿岸の干魚・低地の綿花・高地のジャガイモといった互いに補完し合う標高帯の産物を帝国内で循環させる「生態学的架け橋」として機能したと述べられている。選択肢1が的確。",
+            "key_vocab": [
+              {
+                "en": "hydrology",
+                "ja": "水文学",
+                "pos": "名詞"
+              },
+              {
+                "en": "intact",
+                "ja": "損なわれずに、無傷のまま",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Closed-Loop Space Agriculture for Deep-Space Exploration",
+        "paragraphs": [
+          "For more than two decades, astronauts aboard low-Earth-orbit stations have survived almost entirely on freeze-dried, thermostabilized meals launched every few months from Earth. While periodic cargo resupply is workable four hundred kilometers above our planet, it becomes physically and financially unworkable for multi-year lunar bases or crewed expeditions to Mars. Pre-packaged rations not only add massive rocket launch weight, but key micronutrients—especially vitamins C and B1—degrade steadily during years of storage and cosmic radiation exposure. To sustain human explorers far from home, aerospace biologists are engineering closed-loop bioregenerative life-support systems in which cultivated crops supply fresh food, purify cabin air, and recycle wastewater simultaneously.",
+          "Growing plants in space, however, overturns nearly every assumption of terrestrial farming. Without Earth's gravity to pull water downward through soil pores, liquid clings tightly to plant roots in floating spherical films, risking suffocation unless moisture is metered through porous ceramic tubes or fine aeroponic mist nozzles. Air behaves just as strangely: because warm exhaled carbon dioxide does not rise naturally by buoyancy in microgravity, fans must gently sweep air across leaves so plants do not choke in stagnant pockets of oxygen they themselves have produced. Moreover, spacecraft greenhouses cannot afford heavy, power-hungry broad-spectrum lamps; instead, engineers use tunable red and blue LED arrays calibrated specifically to wavelengths that drive photosynthesis most efficiently.",
+          "Even more challenging than keeping individual lettuce heads alive is closing the ecological loop so almost nothing goes to waste. In an ideal bioregenerative habitat, astronauts' exhaled carbon dioxide feeds crops, crops release breathable oxygen and transpire pure vapor captured as drinking water, and inedible plant stalks plus processed crew waste are broken down by specialized microbial bioreactors into mineral nutrients for the next planting cycle. Ground-based sealed-habitat simulations—where crews lived inside airtight domes for six months to a year—have demonstrated that up to ninety percent of water and oxygen can be recycled reliably, though closing the solid nutrient loop without triggering toxic microbial blooms remains an intricate balancing act.",
+          "Beyond caloric math, spaceflight psychologists have uncovered a surprisingly vital emotional benefit of orbital gardening. During isolated long-duration missions aboard the International Space Station, crew members consistently reported that tending vibrant green lettuce, radishes, and zinnia blossoms markedly reduced monotony and boosted team morale. Caring for living organisms provides sensory variety—fresh scent, crisp texture, and visible daily growth—that sterile metal walls and powdered food pouches simply cannot replicate.",
+          "Critics occasionally question why governments pour research funding into high-tech orbital farming while terrestrial regions still battle drought and food insecurity. Yet space biologists point out that extreme resource constraints make orbital chambers unmatched laboratories for sustainable agriculture on Earth. Ultra-efficient LED spectra, zero-runoff aeroponic irrigation, and compact microbial waste recyclers pioneered for lunar habitats are already finding commercial uses in arid-region vertical farms and disaster-relief food modules—illustrating how preparing to farm beyond Earth may help safeguard food resilience at home."
+        ],
+        "paragraph_translations": [
+          "20年以上にわたり、地球低軌道ステーションの宇宙飛行士たちは数か月ごとに地球から打ち上げられるフリーズドライや加熱殺菌済みの食事にほぼ完全に依存して生きてきた。定期的な貨物補給は地上400キロメートルでは成り立つものの、数年規模の月面基地や有人火星探査では物理的にも財政的にも成り立たなくなる。事前包装された携行食はロケットの打ち上げ重量を膨大に増やすだけでなく、重要な微量栄養素――特にビタミンCやB1――が数年間の保管と宇宙放射線被曝のあいだに着実に劣化してしまう。地球から遠く離れた探検家を支えるため、航空宇宙生物学者たちは栽培作物が新鮮な食料を供給しつつ船内空気を浄化し排水も同時循環させる、閉鎖型の生物再生型生命維持システムを設計している。",
+          "しかし宇宙で植物を育てることは、地上農業のほぼすべての前提を覆す。土壌孔隙を通して水を下へ引く地球の重力がないため、液体は浮遊する球状の膜となって植物の根に強く張り付き、多孔質セラミック管や微細な噴霧（エアロポニックス）ノズルで水分を精密制御しない限り根腐れ・窒息の危険がある。空気も同様に奇妙に振る舞う。微小重力下では暖かい呼気の二酸化炭素が浮力で自然に上昇しないため、植物が自ら放出した酸素の停滞ポケットの中で息詰まらないよう、ファンで葉の表面に穏やかに風を送り続ける必要がある。さらに宇宙船の温室では重く電力消費の大きい広帯域ランプは使えず、代わりに光合成を最も効率よく駆動する波長に特化して調整可能な赤・青LEDアレイが用いられる。",
+          "個々のレタスを生かし続けること以上に難しいのが、ほぼ何も無駄にしない生態系ループを閉じることである。理想的な生物再生型居住区では、宇宙飛行士の呼気CO2が作物を育て、作物は呼吸可能な酸素を放出し飲料水として回収される純水蒸気を蒸散し、さらに食べられない植物の茎や処理済み乗員廃棄物は特殊な微生物バイオリアクターで分解され次の作付けサイクルの鉱物養分となる。乗員が気密ドーム内で半年から1年間暮らす地上での閉鎖居住区シミュレーションでは、水と酸素の最大90％を確実に循環できることが実証されたが、有害な微生物異常増殖を引き起こさずに固形養分ループを完全に閉じることは依然として繊細な綱渡りである。",
+          "カロリー計算を超えて、宇宙飛行心理学者たちは軌道上園芸がもたらす驚くほど重要な感情的利点を見出している。国際宇宙ステーションでの孤立した長期滞在ミッションにおいて、乗員たちは鮮やかな緑のレタスやラディッシュ、百日草の花の世話をすることが単調さを著しく和らげチームの士気を高めたと一貫して報告している。生き物を育てることは、無菌的な金属壁や粉末食パウチでは決して再現できない新鮮な香り、シャキッとした食感、日々の目に見える成長という感覚的多様性をもたらすのである。",
+          "批判派は時として、地上の各地がいまだ干ばつや食料不安と闘っているのに、なぜ政府がハイテク軌道農業に研究資金を注ぎ込むのかと疑問を呈する。しかし宇宙生物学者たちは、極限の資源制約こそが軌道栽培室を地球上の持続可能な農業のための比類ない実験室にしていると指摘する。月面居住区向けに開拓された超高効率LEDスペクトル、流出ゼロの噴霧灌漑、小型微生物廃棄物再生装置は、すでに乾燥地域の垂直農場や災害救援用食料モジュールで商業利用され始めており、地球外で耕作する準備がいかに地球上の食料強靭性の保護にも貢献し得るかを示している。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the first paragraph, why are pre-packaged rations insufficient for multi-year Mars missions?",
+            "question_ja": "第1段落によると、数年規模の火星ミッションに対して事前包装された携行食が不十分なのはなぜですか。",
+            "choices": [
+              "Astronauts refuse to eat freeze-dried food aboard low-Earth-orbit stations.",
+              "They add heavy launch mass, and essential vitamins break down during long storage.",
+              "Cosmic radiation makes plastic food pouches burst inside spacecraft cabins.",
+              "Rockets cannot deliver cargo farther than four hundred kilometers from Earth."
+            ],
+            "choices_ja": [
+              "地球低軌道ステーションの宇宙飛行士がフリーズドライ食を食べるのを拒むから。",
+              "打ち上げ重量が膨大になり、長期保管中に必須ビタミンが劣化するから。",
+              "宇宙放射線が船内でプラスチック製食品パウチを破裂させるから。",
+              "ロケットが地上400キロメートルより遠くへ貨物を運べないから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'Pre-packaged rations not only add massive rocket launch weight, but key micronutrients—especially vitamins C and B1—degrade steadily during years of storage and cosmic radiation exposure.'",
+            "explanation": "第1段落で、携行食は打ち上げ重量が膨大になる点に加え、長期保管と宇宙放射線被曝でビタミンCやB1などの必須微量栄養素が劣化してしまう点が理由として挙げられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "micronutrient",
+                "ja": "微量栄養素",
+                "pos": "名詞"
+              },
+              {
+                "en": "bioregenerative",
+                "ja": "生物再生型の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why must fans constantly circulate air across plant leaves inside microgravity greenhouses?",
+            "question_ja": "微小重力下の温室で、なぜファンによって植物の葉の表面に絶えず空気を循環させなければならないのですか。",
+            "choices": [
+              "To cool down hot broad-spectrum lamps suspended above the trays",
+              "Because natural convection does not occur, leaving stagnant oxygen pockets around leaves",
+              "To push floating droplets of ceramic mist away from cabin electronics",
+              "To simulate terrestrial wind so radish stems grow thicker"
+            ],
+            "choices_ja": [
+              "トレイの上に吊るされた高温の広帯域ランプを冷却するため",
+              "自然対流が起きず、葉の周囲に酸素の停滞ポケットが残ってしまうから",
+              "浮遊するセラミックミストの水滴を船内電子機器から遠ざけるため",
+              "ラディッシュの茎が太く育つよう地上の風を再現するため"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'because warm exhaled carbon dioxide does not rise naturally by buoyancy in microgravity, fans must gently sweep air across leaves so plants do not choke in stagnant pockets of oxygen'",
+            "explanation": "第2段落で、微小重力下では浮力による自然対流が起きず、植物が自ら出した酸素の停滞ポケットの中で窒息しないようにファンで葉の表面に送風する必要があると説明されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "aeroponic",
+                "ja": "噴霧栽培の、エアロポニックスの",
+                "pos": "形容詞"
+              },
+              {
+                "en": "stagnant",
+                "ja": "停滞した、よどんだ",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What remains the most difficult part of closing the ecological loop in sealed-habitat trials?",
+            "question_ja": "閉鎖居住区シミュレーションにおいて、生態系ループを閉じるうえで最も難しい課題は何のままですか。",
+            "choices": [
+              "Capturing plant water vapor for astronauts to drink safely",
+              "Recycling solid plant and crew waste into nutrients without harmful microbial blooms",
+              "Keeping red and blue LED lights running for six consecutive months",
+              "Persuading crew members to eat fresh radishes and lettuce"
+            ],
+            "choices_ja": [
+              "宇宙飛行士が安全に飲めるよう植物の蒸散水蒸気を回収すること",
+              "有害な微生物異常増殖を起こさずに固形の植物・乗員廃棄物を養分へ循環させること",
+              "赤・青LEDライトを6か月連続で点灯させ続けること",
+              "乗員に新鮮なラディッシュやレタスを食べるよう説得すること"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'up to ninety percent of water and oxygen can be recycled reliably, though closing the solid nutrient loop without triggering toxic microbial blooms remains an intricate balancing act.'",
+            "explanation": "第3段落より、水と酸素は最大90％まで確実に循環できている一方、「有害な微生物異常増殖を起こさずに固形養分ループを閉じること」が依然として繊細な難題である。選択肢2が正確。",
+            "key_vocab": [
+              {
+                "en": "transpire",
+                "ja": "（植物が水分を）蒸散する",
+                "pos": "動詞"
+              },
+              {
+                "en": "bioreactor",
+                "ja": "バイオリアクター（生物反応槽）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "How do space biologists respond to critics who question public spending on orbital farming?",
+            "question_ja": "軌道農業への公的支出に疑問を呈する批判派に対し、宇宙生物学者たちはどう応えていますか。",
+            "choices": [
+              "They argue that lunar habitats will soon export surplus vegetables back to Earth.",
+              "They maintain that strict space constraints drive agricultural innovations already useful on Earth.",
+              "They contend that psychological research is more valuable than solving terrestrial droughts.",
+              "They suggest private vertical farms should fully replace government space agencies."
+            ],
+            "choices_ja": [
+              "月面居住区がいずれ余剰野菜を地球へ輸出するようになると主張している。",
+              "宇宙の厳しい資源制約がすでに地球上で役立つ農業革新を生み出していると論じている。",
+              "心理研究のほうが地上の干ばつ解決より価値が高いと主張している。",
+              "民間の垂直農場が政府宇宙機関に完全に取って代わるべきだと提案している。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 5: 'extreme resource constraints make orbital chambers unmatched laboratories for sustainable agriculture on Earth. Ultra-efficient LED spectra, zero-runoff aeroponic irrigation ... are already finding commercial uses in arid-region vertical farms'",
+            "explanation": "最終段落で、宇宙の極限的な資源制約のもとで開発された超高効率LED、流出ゼロの噴霧灌漑、小型微生物廃棄物再生装置がすでに地上の乾燥地垂直農場や災害救援食料モジュールで活用されていると反論している。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "monotony",
+                "ja": "単調さ、退屈",
+                "pos": "名詞"
+              },
+              {
+                "en": "arid",
+                "ja": "乾燥した、不毛の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "To cut petroleum consumption, curb carbon emissions, and ease growing public anxiety over plastic waste, food retailers, stadiums, and beverage chains have rapidly adopted plant-based bioplastic packaging made from corn, sugarcane, and other agricultural crops. Many brands market these clear containers as eco-friendly substitutes that naturally return to the soil after disposal.",
+        "Advocates point out meaningful environmental advantages when bioplastics are produced responsibly and managed within proper waste systems. Because renewable crops absorb atmospheric carbon dioxide during growth, manufacturing bio-based resins generally generates lower lifecycle greenhouse gas emissions than refining crude oil. Additionally, certified compostable food containers allow cafeterias, airports, and stadiums to process leftover food scraps and soiled packaging together inside industrial composting plants, diverting heavy organic waste away from municipal incinerators.",
+        "Critics, however, emphasize serious real-world limitations that frequently undercut these optimistic environmental promises. Most common bioplastics break down quickly only under high temperatures and controlled humidity inside specialized industrial facilities, which many towns still lack, causing discarded cups to persist in landfills or contaminate regular plastic recycling streams. Moreover, scaling up crop-based packaging risks competing directly with food agriculture for fertile farmland, freshwater irrigation, and chemical fertilizers."
+      ],
+      "source_translations": [
+        "石油消費を削減し炭素排出を抑え、プラスチック廃棄物への高まる市民の不安を和らげるため、食品小売業者、スタジアム、飲料チェーンはトウモロコシやサトウキビなどの農作物から作られる植物由来バイオプラスチック包装を急速に導入している。多くのブランドが、これらの透明容器を廃棄後に自然に土へ還る環境に優しい代替品として宣伝している。",
+        "推進派は、バイオプラスチックが責任をもって生産され適切な廃棄物処理体制内で管理されれば有意義な環境上の利点があると指摘する。再生可能な作物は生育中に大気中の二酸化炭素を吸収するため、バイオ由来樹脂の製造は一般に原油の精製よりライフサイクル全体の温室効果ガス排出量が少ない。加えて、認証済みの堆肥化可能食品容器を使えば、カフェテリアや空港、スタジアムは食べ残しと汚れた包装を工業用堆肥化施設で一緒に処理でき、重い有機廃棄物を自治体の焼却炉からそらすことができる。",
+        "しかし批判派は、こうした楽観的な環境上の約束をしばしば損なう深刻な現実的限界を強調している。最も一般的なバイオプラスチックは多くの町にいまだ存在しない専門の工業施設の高温・湿度管理下でのみ速やかに分解されるため、捨てられたカップが埋立地に残留したり通常のプラスチックリサイクル工程を汚染したりする原因となる。さらに、農作物由来の包装を大規模化すれば、肥沃な農地、淡水灌漑、化学肥料をめぐって食用農業と直接競合する恐れがある。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：石油使用量やプラごみへの懸念を減らすため、食品・飲料業界で農作物由来のバイオプラスチック包装の導入が急速に進んでいる。",
+          "keywords": [
+            "bioplastics",
+            "crops",
+            "packaging",
+            "petroleum"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、作物のCO2吸収により石油系より温室効果ガス排出を抑えられ、食品残渣と容器を工業施設で一緒に堆肥化できる。",
+          "keywords": [
+            "lower emissions",
+            "composting",
+            "food scraps",
+            "incinerators"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、高温工業施設の不足により埋立残留や通常リサイクルの汚染を招きやすく、農地や水をめぐり食料生産と競合する恐れがある。",
+          "keywords": [
+            "industrial facilities",
+            "contaminate",
+            "recycling",
+            "farmland"
+          ]
+        }
+      ],
+      "model_answer": "Food and drink chains are increasingly replacing oil-based containers with crop-derived bioplastics to curb plastic pollution. Supporters note that plant resins emit fewer greenhouse gases over their lifecycle and let venues compost food leftovers alongside used packaging. However, critics warn that scarce high-heat composting facilities cause bioplastics to linger in landfills or disrupt standard recycling, while expanding crop feedstocks competes with food farming for land and water.",
+      "model_answer_ja": "食品・飲料チェーンはプラスチック汚染を抑えるため、石油系容器を農作物由来バイオプラスチックへ置き換える動きを強めている。支持派は、植物樹脂はライフサイクル全体で温室効果ガス排出が少なく、施設が残飯と使用済み包装を一緒に堆肥化できると指摘する。しかし批判派は、高温堆肥化施設の不足により埋立地に残留したり通常リサイクルを乱したりする一方、作物原料の拡大が土地と水をめぐり食料農業と競合すると警告している。",
+      "explanation": "【要約のポイント（67語）】①第1段落：food retailers and beverage chains → Food and drink chains、petroleum consumption and plastic waste → oil-based containers / plastic pollution と簡潔に言い換え。②第2段落：Supporters note that ... で「ライフサイクル温室効果ガス削減」と「残飯と容器の同時堆肥化」の2利点を整理。③第3段落：However, critics warn that ... で「高温施設不足による埋立残留・通常リサイクル妨害」と「食料農業との土地・水競合」を対比。本文からの5語以上の連続コピーはゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "... are increasingly replacing ... with ... to curb ...",
+          "ja": "〜を抑えるため…を〜に置き換える動きが強まっている"
+        },
+        {
+          "en": "Supporters note that ... emit fewer greenhouse gases over their lifecycle.",
+          "ja": "支持派は〜がライフサイクル全体で温室効果ガス排出が少ないと指摘する"
+        },
+        {
+          "en": "However, critics warn that scarce facilities cause ... to disrupt ...",
+          "ja": "しかし批判派は施設不足により〜が…を妨げると警告する"
+        },
+        {
+          "en": "competes with food farming for land and water",
+          "ja": "土地と水をめぐって食料農業と競合する"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Public funding for space-agriculture research is justified even while terrestrial food insecurity persists.",
+      "topic_ja": "賛成か反対か：地球上の食料不安が続いているなかでも、宇宙農業研究への公的資金投入は正当化される。",
+      "points": [
+        "Scientific spin-offs",
+        "Urgent social needs",
+        "International prestige",
+        "Resource sustainability"
+      ],
+      "model_answer_agree": "I agree that public funding for space-agriculture research is justified even though food insecurity persists on Earth. Rather than competing with earthly priorities, orbital farming science generates practical solutions for humanity.\n\nFirst, space research yields valuable scientific spin-offs. Designing greenhouses for microgravity demands breakthroughs in low-energy LED lighting, compact disease sensors, and soil-free irrigation. These innovations are already being adapted into urban vertical farms and disaster-relief food units across drought-stricken regions.\n\nSecond, closed-loop space habitats advance resource sustainability. Because orbital crews must recycle nearly every drop of water and gram of organic nutrient, aerospace biologists pioneer zero-waste cultivation techniques that directly help terrestrial farmers cut fertilizer runoff and conserve scarce freshwater.\n\nTherefore, investing publicly in space agriculture strengthens both future exploration and sustainable food security right here on Earth.",
+      "model_answer_agree_ja": "私は、地球上に食料不安が存在し続けていても、宇宙農業研究への公的資金投入は正当化されるという意見に賛成です。地上の優先課題と競合するどころか、軌道農業の科学は人類のための実用的な解決策を生み出します。\n\n第一に、宇宙研究は貴重な科学的スピンオフ（波及技術）をもたらします。微小重力向けの温室設計には低消費電力LED照明、小型病害センサー、無土壌灌漑の革新が不可欠です。これらの技術はすでに干ばつ被災地域の都市型垂直農場や災害救援食料ユニットへ応用されています。\n\n第二に、閉鎖型の宇宙居住区は資源の持続可能性を進展させます。軌道乗員は水の一滴や有機養分の1グラムまでほぼ完全に循環させねばならないため、航空宇宙生物学者は地上の農家が肥料流出を減らし希少な淡水を節約するのを直接助ける廃棄物ゼロ栽培技術を開拓しています。\n\nしたがって、宇宙農業への公的投資は将来の探査と地球上の持続可能な食料安全保障の双方を強化します。",
+      "model_answer_disagree": "I disagree that governments should spend substantial public funds on space-agriculture research while millions still suffer from terrestrial food insecurity. Public budgets are finite and must reflect immediate human priorities.\n\nFirst, urgent social needs on Earth demand far higher priority. Today, prolonged droughts, regional conflicts, and inadequate rural cold storage leave vast populations malnourished. Redirecting aerospace greenhouse grants toward drought-tolerant local seeds, rural irrigation canals, and school meal programs would save lives immediately rather than decades from now.\n\nSecond, chasing international prestige often distorts scientific spending. High-profile lunar farming projects attract media attention and national pride, yet high-tech hydroponic chambers are far too costly to benefit impoverished smallholder farmers who lack basic electricity.\n\nIn conclusion, until fundamental global hunger is effectively addressed, taxpayers' money should prioritize direct terrestrial agricultural aid over orbital farming experiments.",
+      "model_answer_disagree_ja": "私は、何百万人もの人々が地上の食料不安に苦しんでいるなかで、政府が宇宙農業研究に多額の公的資金を投じるべきだという意見には反対です。公的予算は有限であり、差し迫った人間の優先課題を反映すべきです。\n\n第一に、地球上の緊急の社会的ニーズがはるかに高い優先度を必要としています。今日、長期干ばつや地域紛争、農村の冷蔵保管設備不足により膨大な人々が栄養不足に置かれています。宇宙温室助成金を耐干ばつ性の地元種子、農村灌漑用水路、学校給食事業へ振り向ければ、数十年後ではなく今すぐ人命を救えます。\n\n第二に、国際的威信の追求はしばしば科学予算配分を歪めます。注目を集める月面農業計画はメディアの関心や国家の誇りを惹きますが、ハイテク水耕栽培装置は基礎的な電力さえ欠く貧困な小規模農家に恩恵をもたらすには高価すぎます。\n\n結論として、根本的な世界の飢餓に実効的に対処できるまでは、納税者の資金は軌道農業実験よりも直接的な地上農業支援を優先すべきです。",
+      "explanation": "【構成のポイント】賛成モデル（129語）は POINTS から「Scientific spin-offs（省エネLED・無土壌灌漑の乾燥地垂直農場への応用）」と「Resource sustainability（水・養分の閉鎖循環技術による肥料流出削減と淡水保全）」を選択。反対モデル（134語）は「Urgent social needs（耐干ばつ種子・灌漑・給食による即時の人命救助）」と「International prestige（国家威信優先による予算歪曲と小規模農家への不適合）」を展開。どちらも4段落・120〜150語の基準を満たしている。",
+      "useful_expressions": [
+        {
+          "en": "Rather than competing with earthly priorities, ... generates ...",
+          "ja": "地上の優先課題と競合するどころか、〜は…を生み出す"
+        },
+        {
+          "en": "Space research yields valuable scientific spin-offs.",
+          "ja": "宇宙研究は貴重な科学的波及技術（スピンオフ）をもたらす"
+        },
+        {
+          "en": "Public budgets are finite and must reflect immediate human priorities.",
+          "ja": "公的予算は有限であり差し迫った人間の優先課題を反映すべきである"
+        },
+        {
+          "en": "Chasing international prestige often distorts scientific spending.",
+          "ja": "国際的威信の追求はしばしば科学予算配分を歪める"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Daniel, did the editorial board decide whether to publish that leaked video from the harbor protest?",
+            "ja": "ダニエル、編集委員会は港の抗議デモの流出動画を公開するかどうか決めたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We decided to hold it for now. Our digital forensics team spotted a discrepancy between the timestamps in the file header and the weather visible in the background.",
+            "ja": "今のところ公開を見送ることにしたよ。デジタル鑑識チームがファイルヘッダーの時刻と背景に映る天気との間に食い違いを見つけたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So it might be footage from last year's strike?",
+            "ja": "じゃあ昨年のストライキの映像かもしれないってこと？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Possibly—or it could just be an improperly set camera clock. Until we locate the original eyewitness and verify the street banners, we're not putting it on the front page.",
+            "ja": "その可能性もあるし、単にカメラの時計設定ミスかもしれない。元の撮影目撃者を見つけて通りの横断幕を確認するまでは一面には載せないよ。"
+          }
+        ],
+        "question": "Why did the newsroom decide to hold the leaked video?",
+        "question_ja": "報道局が流出動画の公開を見送った理由はなぜですか。",
+        "choices": [
+          "The original eyewitness withdrew permission to broadcast it.",
+          "The harbor authorities legally barred reporters from covering the protest.",
+          "A rival newspaper had already published the same video online.",
+          "The file timestamp did not match the weather shown in the footage."
+        ],
+        "choices_ja": [
+          "元の撮影目撃者が放送許可を取り消したから。",
+          "港湾当局が記者のデモ取材を法的に禁じたから。",
+          "競合紙がすでに同じ動画をオンライン公開していたから。",
+          "ファイルの時刻記録と映像内の天候が一致しなかったから。"
+        ],
+        "answer": 4,
+        "explanation": "デジタル鑑識チームがファイルヘッダーの時刻と背景の天気の食い違い（a discrepancy between the timestamps ... and the weather）を発見したため、目撃者確認が取れるまで公開を見送った。",
+        "key_vocab": [
+          {
+            "en": "forensics",
+            "ja": "鑑識、科学捜査",
+            "pos": "名詞"
+          },
+          {
+            "en": "hold",
+            "ja": "（記事・公開を）保留する、見送る",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Our university cafeteria switched to compostable PLA cold cups last month, right? Why are staff still pulling them out of the composting bins?",
+            "ja": "大学のカフェテリアは先月、堆肥化可能なPLA冷飲料カップに切り替えたよね？なぜスタッフがまだコンポスト箱からそれを取り出しているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It turns out the municipal compost contractor only accepts food scraps and uncoated paper napkins—their facility doesn't run hot enough to break down PLA resin within their thirty-day cycle.",
+            "ja": "自治体の堆肥化委託業者が生ごみと無加工の紙ナプキンしか受け入れていないことがわかったの。向こうの施設は30日サイクルでPLA樹脂を分解するほどの高温運転をしていないんですって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—so all those green cups have been going to the incinerator anyway?",
+            "ja": "待って、じゃああの緑のカップは結局全部焼却炉行きになっていたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Afraid so. The sustainability office is switching to a washable deposit-cup system next semester instead.",
+            "ja": "残念ながらそうみたい。持続可能性推進室は来学期から代わりに洗浄式のデポジットカップ制度へ切り替えるそうよ。"
+          }
+        ],
+        "question": "Why could the cafeteria not compost its PLA cold cups locally?",
+        "question_ja": "カフェテリアがPLA冷飲料カップを地元で堆肥化できなかったのはなぜですか。",
+        "choices": [
+          "Students kept mixing aluminum cans into the compost bins.",
+          "The municipal composting plant did not reach high enough heat for PLA.",
+          "The supplier mistakenly delivered regular petroleum-based plastic cups.",
+          "Health inspectors prohibited composting plastic containers on campus."
+        ],
+        "choices_ja": [
+          "学生がコンポスト箱にアルミ缶を混ぜ続けたから。",
+          "自治体の堆肥化施設がPLAを分解する十分な高温に達していなかったから。",
+          "納入業者が誤って通常の石油系プラスチックカップを納品したから。",
+          "保健検査官が学内でのプラスチック容器の堆肥化を禁じたから。"
+        ],
+        "answer": 2,
+        "explanation": "自治体の堆肥化委託業者の施設が「30日サイクルでPLA樹脂を分解できるほどの高温運転をしていない（doesn't run hot enough to break down PLA resin）」ため受け入れられなかった。",
+        "key_vocab": [
+          {
+            "en": "deposit-cup system",
+            "ja": "預り金（デポジット）式リユースカップ制度",
+            "pos": "名詞句"
+          },
+          {
+            "en": "incinerator",
+            "ja": "焼却炉",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Lin, our closed-chamber lettuce seedlings are growing noticeably taller under the new red-heavy LED spectrum, though their leaves look a bit pale.",
+            "ja": "リン教授、新しい赤色重視のLEDスペクトルのもとで閉鎖チャンバーのレタス苗が目に見えて背が高くなっていますが、葉が少し薄色に見えます。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a classic shade-avoidance response, Priya. Without enough blue wavelengths, plants stretch their stems upward at the expense of leaf thickness and vitamin content.",
+            "ja": "それは典型的な避陰反応だよ、プリヤ。青色波長が十分でないと、植物は葉の厚みやビタミン含有量を犠牲にして茎を上へ伸ばしてしまうんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Should I raise the overall lamp intensity to compensate?",
+            "ja": "補うためにランプ全体の光量を上げるべきでしょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Keep total wattage identical so we don't blow our power budget—just dial the blue channel up from ten percent to twenty percent and log leaf color over the next four days.",
+            "ja": "電力予算を超過しないよう総ワット数は同じに保ちなさい。青色チャンネルを10％から20％へ上げて、今後4日間の葉の色を記録しよう。"
+          }
+        ],
+        "question": "What does Professor Lin instruct Priya to adjust?",
+        "question_ja": "リン教授はプリヤに何を調整するよう指示していますか。",
+        "choices": [
+          "Raise the proportion of blue light while keeping total power unchanged",
+          "Increase the total electrical wattage of the grow lamps",
+          "Lower the nutrient mist temperature inside the closed chamber",
+          "Harvest the tall lettuce seedlings early before they lose vitamins"
+        ],
+        "choices_ja": [
+          "総電力を変えずに青色光の割合を引き上げる",
+          "栽培ランプの総消費電力を引き上げる",
+          "閉鎖チャンバー内の養液ミスト温度を下げる",
+          "ビタミンが失われる前に背の高いレタス苗を早期収穫する"
+        ],
+        "answer": 1,
+        "explanation": "教授は「総ワット数は同じに保ち、青色チャンネルを10％から20％へ上げる（Keep total wattage identical ... dial the blue channel up from ten percent to twenty percent）」よう指示している。",
+        "key_vocab": [
+          {
+            "en": "at the expense of",
+            "ja": "〜を犠牲にして",
+            "pos": "前置詞句"
+          },
+          {
+            "en": "wattage",
+            "ja": "ワット数、消費電力",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you still planning to hike the historic Inca stone trail outside Cusco during spring break, Sarah?",
+            "ja": "サラ、春休みにクスコ郊外の歴史的なインカ石畳トレイルをハイキングする予定はまだそのまま？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I am, though I almost missed out—the official four-day classic route sold out six months in advance because of daily conservation permits.",
+            "ja": "そのつもりよ、でも危うく逃すところだったの。公式の4日間クラシックルートは1日の保全許可数制限のせいで半年前に売り切れていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh no! Did you end up canceling your flight to Peru?",
+            "ja": "うわあ、じゃあペルー行きの航空券はキャンセルしたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all. A local trekking cooperative guided me to a lesser-known branch of the Qhapaq Ñan that passes ancient hillside storehouses and suspension bridges, with barely a tenth of the crowds.",
+            "ja": "全然よ。地元のトレッキング協同組合が、古代の山腹倉庫や吊り橋を通る知名度の低いカパック・ニャンの支線ルートを紹介してくれて、混雑も10分の1以下なんだって。"
+          }
+        ],
+        "question": "How did Sarah solve her problem with the sold-out classic trail?",
+        "question_ja": "サラはクラシックルートが売り切れていた問題をどう解決しましたか。",
+        "choices": [
+          "She joined a waitlist for canceled conservation permits.",
+          "She postponed her flight to Peru until next autumn.",
+          "She booked a quieter branch of the Inca road network through a local cooperative.",
+          "She decided to visit only museums inside downtown Cusco."
+        ],
+        "choices_ja": [
+          "保全許可証のキャンセル待ちリストに登録した。",
+          "ペルー行きの航空券を来秋まで延期した。",
+          "地元の協同組合を通じてインカ街道網のより静かな支線ルートを予約した。",
+          "クスコ中心部の博物館だけを訪れることにした。"
+        ],
+        "answer": 3,
+        "explanation": "地元のトレッキング協同組合を通じて、混雑が10分の1以下で古代倉庫や吊り橋を通るカパック・ニャンの支線ルート（a lesser-known branch）を予約した。",
+        "key_vocab": [
+          {
+            "en": "miss out",
+            "ja": "機会を逃す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "branch",
+            "ja": "支線、枝道",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I signed up for the public library's lateral-reading media workshop this Saturday, but my confirmation email lists the Main Branch instead of the Westside Library.",
+            "ja": "すみません、今週土曜日の公共図書館の水平読みメディアワークショップに申し込んだのですが、確認メールにウエストサイド図書館ではなく本館と記載されているんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me look into that—yes, we moved the Saturday workshop to the Main Branch computer lab yesterday afternoon.",
+            "ja": "確認いたしますね――はい、昨日の午後に土曜のワークショップを本館のコンピュータ実習室へ移動いたしました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, is Westside undergoing renovations?",
+            "ja": "あら、ウエストサイドは改装中なのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No, enrollment jumped to forty-five people after a local radio interview, and Westside only has twenty desktop terminals. If the Main Branch is too far for you, we're also livestreaming the exact same session online.",
+            "ja": "いいえ、地元ラジオの取材後に申込者が45名に急増し、ウエストサイドにはデスクトップ端末が20台しかないのです。本館が遠すぎるようでしたら、まったく同じセッションをオンラインでも生配信いたしますよ。"
+          }
+        ],
+        "question": "Why was the media literacy workshop relocated to the Main Branch?",
+        "question_ja": "メディアリテラシーワークショップが本館へ移されたのはなぜですか。",
+        "choices": [
+          "The Westside Library is closed for interior renovations.",
+          "Sign-ups exceeded the number of computer terminals available at Westside.",
+          "The guest speaker needed studio equipment for a local radio interview.",
+          "The internet connection at Westside failed to support livestreaming."
+        ],
+        "choices_ja": [
+          "ウエストサイド図書館が内装改装のため休館しているから。",
+          "申込者数がウエストサイドにあるコンピュータ端末数を上回ったから。",
+          "ゲスト講師が地元ラジオ取材用のスタジオ機材を必要としたから。",
+          "ウエストサイドのネット回線がライブ配信に対応できなかったから。"
+        ],
+        "answer": 2,
+        "explanation": "申込者が45名に急増したのにウエストサイド館には20台しか端末がない（Westside only has twenty desktop terminals）ため、本館のコンピュータ実習室へ移動された。",
+        "key_vocab": [
+          {
+            "en": "enrollment",
+            "ja": "申込者数、登録数",
+            "pos": "名詞"
+          },
+          {
+            "en": "terminal",
+            "ja": "（コンピュータ）端末",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you looked at the quotes from the two bioplastic film suppliers for our organic strawberry trays?",
+            "ja": "エレナ、うちの有機イチゴ用トレイのバイオプラスチックフィルム業者2社の見積もりは見た？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I did. GreenPolymer's marine-degradable PHA wrap looks impressive on paper, yet it costs nearly triple what our current cellulose wrap costs.",
+            "ja": "見たわ。グリーンポリマー社の海洋生分解性PHAラップは仕様書上は素晴らしいけど、今のセルロースラップの約3倍のコストがかかるの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Triple is steep—our supermarket buyers won't accept a big retail price hike right now.",
+            "ja": "3倍は厳しいね、スーパーのバイヤーは今大幅な小売値上げは受け入れてくれないよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Agreed. Let's keep the cellulose wrap for standard domestic boxes and run a small PHA pilot only on our premium gift berries so we can test shelf humidity and gather customer feedback first.",
+            "ja": "同感よ。通常の国内出荷箱はセルロースラップを維持して、まずは贈答用プレミアムイチゴだけで小規模なPHA試験を行い、店頭での湿度耐性や顧客の反応を確かめましょう。"
+          }
+        ],
+        "question": "What do the speakers decide to do regarding the PHA packaging?",
+        "question_ja": "話し手たちはPHA包装に関して何を行うことに決めましたか。",
+        "choices": [
+          "Switch all domestic strawberry boxes to PHA wrap immediately",
+          "Reject both bioplastic quotes and return to petroleum plastic",
+          "Raise supermarket retail prices to cover triple packaging expenses",
+          "Test PHA wrap on a limited premium gift line before expanding"
+        ],
+        "choices_ja": [
+          "国内出荷用イチゴ箱すべてを直ちにPHAラップへ切り替える",
+          "2社のバイオプラスチック見積もりを却下し石油系プラスチックへ戻す",
+          "3倍の包装費を賄うためスーパーの小売価格を引き上げる",
+          "拡大前に贈答用プレミアム商品限定でPHAラップを試験導入する"
+        ],
+        "answer": 4,
+        "explanation": "コストが約3倍と高いため通常箱は現行セルロースを維持し、「贈答用プレミアムイチゴだけで小規模PHA試験を行う（run a small PHA pilot only on our premium gift berries）」ことで合意している。",
+        "key_vocab": [
+          {
+            "en": "quote",
+            "ja": "見積もり（価格）",
+            "pos": "名詞"
+          },
+          {
+            "en": "steep",
+            "ja": "（価格などが）法外な、高すぎる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Mark, how was your six-week internship at the closed-habitat Mars simulation dome in Hawaii?",
+            "ja": "マーク、ハワイの火星閉鎖居住区シミュレーションドームでの6週間インターンはどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exhausting at first, especially repairing the gray-water mineral filter twice in one week, but genuinely unforgettable.",
+            "ja": "最初は疲れ果てたよ、特に1週間で中水ミネラルフィルターを2回も修理したときはね。でも本当に忘れられない経験だった。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What surprised you most about living inside a sealed ecosystem?",
+            "ja": "密閉生態系の中で暮らして一番驚いたことは何？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Honestly, how much everyone looked forward to harvesting a handful of fresh basil and cherry tomatoes on Friday nights. After weeks of rehydrated stew, even two fresh leaves completely transformed dinner morale.",
+            "ja": "正直、金曜の夜にひと握りの新鮮なバジルとミニトマトを収穫するのを全員がどれほど楽しみにしていたかだね。何週間も乾燥戻しのシチューを食べた後では、新鮮な葉っぱ2枚だけでも夕食の士気がまったく変わったよ。"
+          }
+        ],
+        "question": "What surprised Mark most during his stay in the simulation dome?",
+        "question_ja": "シミュレーションドーム滞在中、マークが最も驚いたことは何ですか。",
+        "choices": [
+          "How frequently the red LED lighting panels needed replacing",
+          "How easily gray-water filters operated without human maintenance",
+          "How strongly small harvests of fresh produce boosted crew morale",
+          "How quickly astronauts grew tired of tasting fresh cherry tomatoes"
+        ],
+        "choices_ja": [
+          "赤色LED照明パネルの交換頻度がどれほど高かったか",
+          "中水フィルターが人の保守なしにいかに簡単に動いたか",
+          "少量の新鮮な収穫物がどれほど強く乗員の士気を高めたか",
+          "宇宙飛行士がいかに早く新鮮なミニトマトの味に飽きたか"
+        ],
+        "answer": 3,
+        "explanation": "乾燥戻しの食事が続く中、「金曜夜のひと握りの新鮮なバジルやミニトマトの収穫を全員が心待ちにし、わずか2枚の葉でも夕食の士気が一変した（completely transformed dinner morale）」ことに最も驚いたと述べている。",
+        "key_vocab": [
+          {
+            "en": "gray-water",
+            "ja": "中水（生活雑排水）",
+            "pos": "名詞"
+          },
+          {
+            "en": "rehydrated",
+            "ja": "（乾燥食品を）水で戻した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you hear that the regional journalism alliance is launching a shared fact-checking desk for twelve small town papers?",
+            "ja": "地域ジャーナリズム連盟が12の地方小新聞社向けの共同ファクトチェックデスクを立ち上げるって聞いた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes—that's huge! Small weeklies could never afford full-time data journalists or deepfake detection software on their own.",
+            "ja": "ええ、画期的よね！小規模な週刊紙では独自に専任データ記者やディープフェイク検出ソフトを賄うなんて到底できなかったから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Do the papers still keep independent control over their local editorials?",
+            "ja": "各新聞社は地元の社説に対する独立した編集権は引き続き保てるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Completely. The shared desk only verifies viral images, public budget spreadsheets, and official statements on request; editorial opinions remain strictly up to each hometown editor.",
+            "ja": "完全に保てるわ。共同デスクは依頼に応じて拡散画像や公的予算表、公式声明の事実検証を行うだけで、社説の見解は厳格に各地元編集長に委ねられているの。"
+          }
+        ],
+        "question": "What is the role of the new shared fact-checking desk?",
+        "question_ja": "新しい共同ファクトチェックデスクの役割は何ですか。",
+        "choices": [
+          "To verify viral media, public data, and official claims for member papers",
+          "To write unified editorial columns for all twelve town newspapers",
+          "To merge the twelve regional weeklies into a single national website",
+          "To replace local town editors with automated detection software"
+        ],
+        "choices_ja": [
+          "加盟紙の依頼で拡散映像・公的データ・公式声明の事実検証を行うこと",
+          "12の地方紙すべてに共通の社説コラムを執筆すること",
+          "12の地域週刊紙を単一の全国ウェブサイトへ統合すること",
+          "地元の編集長を自動検出ソフトウェアに置き換えること"
+        ],
+        "answer": 1,
+        "explanation": "社説は各紙独立のままで、共同デスクは「依頼に応じて拡散画像、公的予算表、公式声明を検証する（only verifies viral images, public budget spreadsheets, and official statements on request）」役割を担う。",
+        "key_vocab": [
+          {
+            "en": "editorial",
+            "ja": "社説、論説",
+            "pos": "名詞"
+          },
+          {
+            "en": "on request",
+            "ja": "依頼に応じて",
+            "pos": "前置詞句"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I'm trying to return these biodegradable mulch rolls I ordered for our community garden, because two boxes arrived torn open.",
+            "ja": "すみません、市民農園用に注文した生分解性マルチシートのロールを返品したいのですが、2箱が破れて開いた状態で届いてしまって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm very sorry about the shipping damage. Let me check—did any moisture get inside the torn cartons?",
+            "ja": "配送中の破損について大変申し訳ございません。確認させてください、破れた段ボールの中に湿気は入っていましたか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "One roll feels slightly damp on the outer layer because it sat on our porch during yesterday's drizzle.",
+            "ja": "昨日の霧雨の間ずっと玄関ポーチに置かれていたので、1本は外側の層が少し湿った感じがします。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Since bio-mulch begins softening quickly once exposed to moisture, we'll dispatch two sealed replacement rolls by courier tomorrow at no charge—you don't even need to ship the damaged ones back.",
+            "ja": "バイオマルチは湿気に触れると急速に軟化が始まりますので、明日無料で宅配便にて密封された新品2本を再送いたします。破損品をご返送いただく必要すらございません。"
+          }
+        ],
+        "question": "What does the supplier representative arrange for the woman?",
+        "question_ja": "納入業者の担当者は女性のために何を手配しますか。",
+        "choices": [
+          "Free delivery of two sealed replacement rolls without requiring a return",
+          "A partial refund after she mails the two damaged boxes back",
+          "A discount coupon toward petroleum-based garden plastic sheets",
+          "A technician visit to dry out the damp mulch roll at the community garden"
+        ],
+        "choices_ja": [
+          "返品不要での密封交換ロール2本の無料配送",
+          "破損した2箱を返送した後の部分返金",
+          "石油由来園芸プラスチックシート用の割引クーポン",
+          "市民農園で湿ったマルチロールを乾かす技術者の派遣"
+        ],
+        "answer": 1,
+        "explanation": "担当者は「破損品の返送は不要で、明日無料で密封された交換用ロール2本を宅配便で送る（dispatch two sealed replacement rolls ... at no charge—you don't even need to ship the damaged ones back）」と手配している。",
+        "key_vocab": [
+          {
+            "en": "drizzle",
+            "ja": "霧雨、小雨",
+            "pos": "名詞"
+          },
+          {
+            "en": "dispatch",
+            "ja": "発送する、急送する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Alvarez, I read your paper on Andean stone bridges. Are you traveling back to Peru for the annual grass-bridge renewal ceremony this June?",
+            "ja": "アルバレス博士、アンデスの橋に関する論文を拝読しました。今年6月の年次草橋架け替え儀式のためペルーへ戻られるのですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Normally I wouldn't miss it, Ken, since four villages gather for three days to braid new cables by hand. This June, however, I'm staying on campus to lead our digital archiving workshop.",
+            "ja": "普段なら絶対に見逃さないわ、ケン。4つの村が3日間集まって手で新しい綱を編み上げるのだから。でも今年6月はデジタルアーカイブ・ワークショップを主導するため大学に残るの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Will anyone from your anthropology team document this year's reconstruction?",
+            "ja": "博士の人類学チームから誰か今年の架け替えを記録しに行くのですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Better yet—two community historians from the Andean villages themselves are filming the entire festival using high-definition cameras our grant provided, and they'll co-author the archive notes with us.",
+            "ja": "もっと素晴らしいのよ。アンデスの村出身の地域歴史家2人が私たちの助成金で提供した高精細カメラで祭り全体を撮影して、私たちと共同でアーカイブ解説を執筆してくれるの。"
+          }
+        ],
+        "question": "How will this year's grass-bridge renewal ceremony be documented?",
+        "question_ja": "今年の草橋架け替え儀式はどのように記録されますか。",
+        "choices": [
+          "Dr. Alvarez will fly to Peru for three days after her workshop ends.",
+          "Graduate students from the anthropology department will sketch the bridges.",
+          "Two local village historians will film it using grant-funded cameras.",
+          "The ceremony has been canceled until digital archiving is completed."
+        ],
+        "choices_ja": [
+          "ワークショップ終了後にアルバレス博士が3日間ペルーへ飛ぶ。",
+          "人類学科の大学院生が橋をスケッチする。",
+          "助成金で提供されたカメラを使い地元の村の歴史家2人が撮影する。",
+          "デジタルアーカイブ完了まで儀式が中止された。"
+        ],
+        "answer": 3,
+        "explanation": "博士は大学に残るが、「アンデスの村出身の地域歴史家2人が助成金提供の高精細カメラで祭り全体を撮影する（two community historians from the Andean villages themselves are filming ... using high-definition cameras our grant provided）」と説明している。",
+        "key_vocab": [
+          {
+            "en": "braid",
+            "ja": "編み込む、三つ編みにする",
+            "pos": "動詞"
+          },
+          {
+            "en": "co-author",
+            "ja": "共著する、共同執筆する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did our city's pilot program for backyard composting workshops attract many residents this spring?",
+            "ja": "今年の春、市の家庭用庭コンポスト・ワークショップの実証事業にはたくさん住民が集まった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Every single Saturday class filled up within forty-eight hours, mostly with families living in detached houses.",
+            "ja": "土曜の講座はすべて48時間以内に満席になったよ、主に一戸建てに住む家族連れでね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What about apartment tenants who don't have yards?",
+            "ja": "庭のないアパート居住者はどうなの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's the big gap we noticed in the survey. Starting next month, we're installing locked neighborhood compost drop-off bins at five commuter train stations so apartment residents can participate too.",
+            "ja": "調査で気づいた最大の空白がそこなんだ。来月から5つの通勤駅に施錠式の地域コンポスト回収箱を設置して、アパート住民も参加できるようにするよ。"
+          }
+        ],
+        "question": "What new step is the city taking next month for apartment residents?",
+        "question_ja": "市は来月、アパート居住者のためにどのような新しい措置を講じますか。",
+        "choices": [
+          "Distributing free electric kitchen dehydrators to every apartment building",
+          "Expanding backyard garden grants for detached suburban houses",
+          "Restricting Saturday workshops exclusively to apartment tenants",
+          "Placing locked community compost drop-off bins at five commuter stations"
+        ],
+        "choices_ja": [
+          "すべての集合住宅に無料の電気式生ごみ乾燥機を配布する",
+          "郊外一戸建て向けの庭づくり助成金を拡大する",
+          "土曜のワークショップをアパート居住者専用に限定する",
+          "5つの通勤駅に施錠式の地域コンポスト回収箱を設置する"
+        ],
+        "answer": 4,
+        "explanation": "庭のないアパート住民も参加できるよう、「来月から5つの通勤駅に施錠式の地域コンポスト回収箱を設置する（installing locked neighborhood compost drop-off bins at five commuter train stations）」と述べている。",
+        "key_vocab": [
+          {
+            "en": "detached house",
+            "ja": "一戸建て住宅",
+            "pos": "名詞句"
+          },
+          {
+            "en": "drop-off bin",
+            "ja": "持ち込み回収箱",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, are we submitting the lunar-soil microbiology paper to the international astrobiology journal before Monday?",
+            "ja": "クレア、月面土壌微生物学の論文は月曜前に国際宇宙生物学誌へ投稿する予定？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "All the charts and statistical tables are formatted, though Dr. Watanabe noticed one issue in our methods section this morning.",
+            "ja": "グラフも統計表も全部体裁は整ったんだけど、今朝渡辺博士が研究手法の節で1つ問題点を見つけたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Uh-oh—is there a problem with our nitrogen-fixing bacteria counts?",
+            "ja": "うわあ、窒素固定細菌の計測数に問題があったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The counts are completely solid, thankfully. We just forgot to list the exact mineral composition of the volcanic ash simulant we purchased, so I'm waiting on the supplier's lab sheet before uploading.",
+            "ja": "幸い計測数は完全に盤石よ。購入した火山灰模擬土の正確な鉱物組成を記載し忘れていただけだから、アップロードする前に供給元の分析シートを待っているところなの。"
+          }
+        ],
+        "question": "Why is Claire delaying the journal submission?",
+        "question_ja": "クレアが論文投稿を少し遅らせている理由は何ですか。",
+        "choices": [
+          "She needs to recount the nitrogen-fixing bacteria from scratch.",
+          "She is waiting for a mineral analysis sheet for the soil simulant.",
+          "Dr. Watanabe asked her to reformat all statistical tables.",
+          "The astrobiology journal extended its deadline past Monday."
+        ],
+        "choices_ja": [
+          "窒素固定細菌を最初から数え直す必要があるから。",
+          "模擬土壌の鉱物分析シートの到着を待っているから。",
+          "渡辺博士がすべての統計表の書式変更を求めたから。",
+          "宇宙生物学誌が締め切りを月曜以降へ延長したから。"
+        ],
+        "answer": 2,
+        "explanation": "細菌計測数は盤石だが、手法の節に購入した火山灰模擬土の正確な鉱物組成を記載し忘れたため「供給元の分析シートを待っている（waiting on the supplier's lab sheet）」状態。",
+        "key_vocab": [
+          {
+            "en": "solid",
+            "ja": "確かな、信頼できる、盤石な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "composition",
+            "ja": "組成、成分構成",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Rebuilding the Last Inca Grass Suspension Bridge",
+        "speaker_gender": "female",
+        "passage": "Suspended thirty meters above a rushing gorge of the Apurímac River in southern Peru hangs Q'eswachaka, the last surviving handwoven Inca grass suspension bridge. Nearly every June for more than five centuries, roughly a thousand residents from four neighboring Quechua communities gather for an extraordinary three-day renewal ritual. Because natural mountain grass weakens under harsh Andean sun and winter frost, the entire twenty-eight-meter span is cut down and rebuilt completely from scratch every single year. Weeks beforehand, women and children harvest tough ichu grass and twist it by hand into thousands of meters of thin twine. At the gorge, men braid those cords into six colossal cables as thick as a human thigh, anchor them to ancient stone abutments, and lash wooden stepping slats across the floor—preserving not merely a bridge, but an unbroken social pact of collective engineering.",
+        "passage_ja": "ペルー南部アプリマック川の急流峡谷の30メートル上空に架かるケスワチャカは、現存最後の手編みインカ草吊り橋である。5世紀以上にわたりほぼ毎年6月、近隣4つのケチュア人共同体から約1000人の住民が集まり、3日間の壮大な架け替え儀式を行う。天然の山草は過酷なアンデスの日差しと冬の霜で弱るため、全長28メートルの橋全体が毎年切り落とされ、一から完全に作り直される。数週間前から女性と子どもが丈夫なイチュ草を刈り取り、手作業で何千メートルもの細い紐へと縒り上げる。峡谷では男性たちがその紐を人の太ももほどの太さがある6本の巨大な綱へと編み上げ、古代の石橋台に固定し、床面に木製踏み板を縛り付ける――単なる橋だけでなく、共同工学という途切れない社会契約を受け継いでいるのである。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why do the four Quechua communities rebuild Q'eswachaka completely every year?",
+            "question_ja": "4つのケチュア人共同体が毎年ケスワチャカを完全に作り直すのはなぜですか。",
+            "choices": [
+              "Harsh sunlight and frost gradually weaken the natural mountain grass fibers.",
+              "Rushing river floods wash away the stone abutments each winter.",
+              "Tourists are only allowed to cross the bridge on newly woven steel cables.",
+              "Local officials prohibit using ichu grass for longer than six months."
+            ],
+            "choices_ja": [
+              "厳しい日差しと霜が天然の山草繊維を徐々に劣化させるから。",
+              "急流の洪水が毎冬石橋台を押し流してしまうから。",
+              "観光客が新しく編まれた鋼鉄ケーブルの上しか渡れないから。",
+              "地元当局がイチュ草を6か月以上使用することを禁じているから。"
+            ],
+            "answer": 1,
+            "explanation": "「天然の山草は過酷なアンデスの日差しと冬の霜で弱るため（Because natural mountain grass weakens under harsh Andean sun and winter frost）」毎年一から作り直される。",
+            "key_vocab": [
+              {
+                "en": "abutment",
+                "ja": "橋台（橋の両端を支える土台）",
+                "pos": "名詞"
+              },
+              {
+                "en": "pact",
+                "ja": "協定、社会契約",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How is the labor divided during the bridge renewal process?",
+            "question_ja": "橋の架け替え工程では作業がどのように分担されていますか。",
+            "choices": [
+              "Outside engineers weave the thick cables while villagers gather wooden slats.",
+              "Each of the four communities takes turns rebuilding the bridge once every four years.",
+              "Women and children harvest and twist grass into twine, while men braid and anchor the giant cables.",
+              "Elders cut down the old span while young runners carry ropes from Cusco."
+            ],
+            "choices_ja": [
+              "外部の技術者が太い綱を編み、村人が木製踏み板を集める。",
+              "4つの共同体が4年に一度ずつ交代で橋を再建する。",
+              "女性と子どもが草を刈り紐を縒り、男性が巨大な綱を編んで橋台に固定する。",
+              "長老が古い橋を切り落とし、若い走者がクスコからロープを運ぶ。"
+            ],
+            "answer": 3,
+            "explanation": "数週間前に女性と子どもがイチュ草を刈って細い紐に縒り、峡谷で男性が6本の太い綱へ編み上げて石橋台に固定し踏み板を縛り付ける役割分担が述べられている。",
+            "key_vocab": [
+              {
+                "en": "twine",
+                "ja": "より糸、細紐",
+                "pos": "名詞"
+              },
+              {
+                "en": "lash",
+                "ja": "（縄などで）しっかり縛り付ける",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Deepfake Verification Desks in Modern Newsrooms",
+        "speaker_gender": "male",
+        "passage": "Until recently, a shaky smartphone video recorded during a breaking disaster served as near-irrefutable journalistic proof. Today, inexpensive generative video and voice-cloning tools allow anyone to fabricate convincing eyewitness clips in minutes, forcing major newsrooms to create dedicated forensic verification desks. Rather than judging authenticity by visual polish alone, verification specialists treat every viral clip like a physical crime scene. They cross-check background store signs against satellite street maps, verify whether shadow lengths match the sun's exact angle for the claimed hour and latitude, and consult historical weather archives to confirm cloud cover or wind direction. Increasingly, broadcasters are also adopting cryptographic \"content credentials\"—invisible digital signatures embedded directly inside newsroom cameras at the moment a shutter clicks—creating an auditable chain of custody from lens to living room.",
+        "passage_ja": "最近まで、突発災害時に撮影された手ブレのあるスマートフォン動画はほぼ反論の余地のない報道証拠として機能していた。今日では安価な生成動画・音声クローンツールにより誰でも数分で説得力のある目撃映像を捏造できるようになり、主要報道機関は専任の鑑識検証デスクの創設を迫られている。視覚的な自然さだけで真偽を判断するのではなく、検証専門家はすべての拡散動画を物理的な犯罪現場のように扱う。背景の店舗看板を衛星地図と照合し、影の長さが主張される時刻と緯度における太陽の正確な角度と一致するか確認し、過去の気象アーカイブを参照して雲量や風向を裏付ける。さらに放送局は、シャッターを切った瞬間に報道用カメラ内部で直接埋め込まれる暗号学的な「コンテンツ来歴証明」――レンズから茶の間まで監査可能な管理連鎖を作る不可視デジタル署名――の導入も進めている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Which method do newsroom forensic specialists use to verify a viral disaster video?",
+            "question_ja": "報道局の鑑識検証専門家は、拡散した災害動画を検証するためにどの手法を用いますか。",
+            "choices": [
+              "Checking whether the camera footage has natural hand shake",
+              "Comparing shadows, street signs, and weather records against the claimed time and place",
+              "Asking social-media users to vote on whether the clip looks authentic",
+              "Rejecting all smartphone videos submitted by unpaid eyewitnesses"
+            ],
+            "choices_ja": [
+              "カメラ映像に自然な手ブレがあるか確認すること",
+              "影・街の看板・気象記録を主張される時刻・場所と照合すること",
+              "映像が本物に見えるかSNS利用者に投票してもらうこと",
+              "無償の目撃者から提供されたスマホ動画をすべて却下すること"
+            ],
+            "answer": 2,
+            "explanation": "背景の看板と衛星地図、影の長さと太陽角度、気象アーカイブと雲量・風向を照合して検証すると説明されている。",
+            "key_vocab": [
+              {
+                "en": "irrefutable",
+                "ja": "反論の余地がない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "chain of custody",
+                "ja": "（証拠・データの）保管・来歴の連続証明",
+                "pos": "名詞句"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "How do cryptographic 'content credentials' help establish trust in news photography?",
+            "question_ja": "暗号学的な「コンテンツ来歴証明」は報道写真の信頼性確立にどう役立ちますか。",
+            "choices": [
+              "They automatically blur eyewitness faces to protect privacy.",
+              "They replace satellite street maps during live television broadcasts.",
+              "They block smartphones from uploading clips to social-media feeds.",
+              "They embed a verifiable digital signature inside the camera the instant an image is captured."
+            ],
+            "choices_ja": [
+              "プライバシー保護のため目撃者の顔を自動的にぼかす。",
+              "生放送テレビ番組で衛星地図の代わりになる。",
+              "スマートフォンからSNSフィードへの動画投稿を遮断する。",
+              "撮影された瞬間にカメラ内で検証可能なデジタル署名を埋め込む。"
+            ],
+            "answer": 4,
+            "explanation": "シャッターを切った瞬間に報道カメラ内部で不可視デジタル署名を直接埋め込み（embedded directly inside newsroom cameras at the moment a shutter clicks）、レンズから視聴者まで監査可能な来歴連鎖を作る。",
+            "key_vocab": [
+              {
+                "en": "cryptographic",
+                "ja": "暗号学的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "auditable",
+                "ja": "監査可能な、検証可能な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Marine-Degradable Plastics Made by Microbes",
+        "speaker_gender": "female",
+        "passage": "While conventional plant-based bioplastics often linger untouched in ocean waters, a distinct class of natural polymers called PHAs is drawing keen attention from marine scientists. Remarkably, PHAs are not manufactured inside petrochemical refineries at all; they are synthesized internally by common soil and marine bacteria as microscopic energy-storage granules—much the way animals store body fat during times of plenty. When bioengineers feed these microbes low-cost waste streams such as used vegetable oil or food-processing whey, the bacteria accumulate PHA polymers up to eighty percent of their own dry weight. Because countless wild ocean microbes already recognize PHA as a familiar natural food source, thin PHA packaging films lost at sea are steadily consumed by marine bacteria within months rather than centuries, leaving behind only water, carbon dioxide, and harmless biomass.",
+        "passage_ja": "従来の植物由来バイオプラスチックが海中で手つかずのまま残り続けることが多いのに対し、PHAと呼ばれる別種の天然ポリマーが海洋科学者の強い関心を集めている。注目すべきことに、PHAは石油化学精製所では一切製造されず、動物が豊かな時期に体脂肪を蓄えるのとちょうど同じように、ありふれた土壌細菌や海洋細菌が微細なエネルギー貯蔵顆粒として細胞内部で合成する。生物工学者が廃食用油や食品加工のホエイ（乳清）といった低コスト廃棄流をこれらの微生物に与えると、細菌は自身の乾燥重量の最大80％までPHAポリマーを蓄積する。無数の野生海洋微生物がPHAを馴染み深い天然の栄養源としてすでに認識しているため、海に流出した薄いPHA包装フィルムは何世紀も残るのではなく数か月以内に海洋細菌によって着実に消費され、水・二酸化炭素・無害なバイオマスだけを残す。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How do bacteria naturally produce PHA polymers inside their cells?",
+            "question_ja": "細菌は細胞内でどのようにして自然にPHAポリマーを作り出しますか。",
+            "choices": [
+              "By absorbing red LED light inside high-temperature industrial kilns",
+              "By breaking down synthetic petroleum bags floating on the ocean surface",
+              "As tiny energy reserves, similar to how animals store body fat",
+              "As defensive toxins to keep competing marine microbes away"
+            ],
+            "choices_ja": [
+              "高温工業炉の中で赤色LED光を吸収することによって",
+              "海面に浮かぶ合成石油系プラスチック袋を分解することによって",
+              "動物が体脂肪を蓄えるのと同様に微小なエネルギー備蓄として",
+              "競合する海洋微生物を遠ざける防御毒素として"
+            ],
+            "answer": 3,
+            "explanation": "「動物が豊かな時期に体脂肪を蓄えるのと同様に、微細なエネルギー貯蔵顆粒として内部で合成する（synthesized internally ... as microscopic energy-storage granules—much the way animals store body fat）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "granule",
+                "ja": "顆粒、微粒子",
+                "pos": "名詞"
+              },
+              {
+                "en": "whey",
+                "ja": "乳清、ホエイ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "Why do PHA films break down much faster in seawater than ordinary bioplastics?",
+            "question_ja": "PHAフィルムが通常のバイオプラスチックより海水中でずっと速く分解されるのはなぜですか。",
+            "choices": [
+              "Wild marine microbes already recognize PHA as a natural food source.",
+              "Saltwater instantly melts PHA even without biological activity.",
+              "PHA films float directly into warm tropical currents near the equator.",
+              "Food-processing whey attracts large fish that swallow the packaging."
+            ],
+            "choices_ja": [
+              "野生の海洋微生物がPHAを天然の栄養源としてすでに認識しているから。",
+              "生物の働きがなくても塩水が瞬時にPHAを溶かすから。",
+              "PHAフィルムが赤道付近の暖かい熱帯海流へ直接流れ着くから。",
+              "食品加工ホエイが包装を飲み込む大型魚を引き寄せるから。"
+            ],
+            "answer": 1,
+            "explanation": "無数の野生海洋微生物がPHAを馴染み深い天然の餌として認識し消費するため（recognize PHA as a familiar natural food source）、数か月以内に分解される。",
+            "key_vocab": [
+              {
+                "en": "linger",
+                "ja": "長く残留する、ぐずぐず残る",
+                "pos": "動詞"
+              },
+              {
+                "en": "biomass",
+                "ja": "バイオマス、生物資源量",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "How Plants Orient Themselves Without Gravity",
+        "speaker_gender": "male",
+        "passage": "On Earth, a germinating seed never gets confused about which way is up: microscopic starch grains inside root tips settle downward under gravity, signaling roots to grow into dark soil while shoots push skyward toward sunlight. When astronauts first sprouted seedlings aboard orbiting spacecraft, botanists wondered whether roots would tangle hopelessly in random directions without gravitational cues. Surprisingly, space-station experiments revealed that plants possess a built-in backup compass: light sensitivity. Even in near-zero gravity, roots actively grow away from overhead blue LED light while leaves orient squarely toward red and blue rays. Moreover, researchers discovered that roots still follow moisture gradients and gently wave in corkscrew motions—a behavior known as circumnutation—helping seedlings locate water films even when Earth's familiar downward pull disappears entirely.",
+        "passage_ja": "地球上では、発芽した種子がどちらが上か迷うことは決してない。根端内部の微細なデンプン粒が重力で下方へ沈み、根には暗い土中へ向かうよう、芽には日光へ向かって空へ伸びるよう信号を送るのである。宇宙飛行士が初めて軌道上の宇宙船で苗を発芽させたとき、植物学者たちは重力の手がかりがなければ根がランダムな方向へどうしようもなく絡まるのではないかと懸念した。驚くべきことに、宇宙ステーションでの実験により植物には光感受性という組み込みの予備コンパスがあることが明らかになった。ほぼ無重力下でも、根は頭上の青色LED光から積極的に遠ざかる方向へ伸び、葉は赤・青の光線へ正面から向きを合わせる。さらに研究者たちは、根が依然として水分勾配をたどり螺旋運動（回旋転頭運動）で緩やかに揺れ動き、地球の馴染み深い下向きの引力が完全に消えても水膜を探し出せることを発見した。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "On Earth, how does a sprouting plant know which direction its roots should grow?",
+            "question_ja": "地球上で、発芽した植物は根がどちらの方向へ伸びるべきかをどのように判断していますか。",
+            "choices": [
+              "Leaves send electrical pulses downward after opening above soil.",
+              "Underground bacteria push root tips away from surface sunlight.",
+              "Soil temperature is always cooler near the top of the ground.",
+              "Tiny starch grains inside the root tips sink downward due to gravity."
+            ],
+            "choices_ja": [
+              "土の上で葉が開いた後、葉が下方へ電気パルスを送る。",
+              "地下の細菌が根端を地表の日光から遠ざける方向へ押す。",
+              "土壌温度は常に地表付近のほうが低い。",
+              "根端内部の微細なデンプン粒が重力によって下方へ沈む。"
+            ],
+            "answer": 4,
+            "explanation": "「根端内部の微細なデンプン粒が重力のもとで下方へ沈み、根に土中へ伸びるよう信号を送る（microscopic starch grains inside root tips settle downward under gravity）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "germinate",
+                "ja": "発芽する",
+                "pos": "動詞"
+              },
+              {
+                "en": "starch",
+                "ja": "デンプン",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How do roots navigate successfully inside a microgravity greenhouse?",
+            "question_ja": "微小重力下の温室で、根はどのようにしてうまく方向を見出していますか。",
+            "choices": [
+              "They rely on artificial spinning magnets built into planting trays.",
+              "They grow away from blue light and follow moisture gradients using waving motions.",
+              "They grow directly toward overhead red and blue LED lamps.",
+              "They stop elongating until astronauts guide them into ceramic tubes."
+            ],
+            "choices_ja": [
+              "栽培トレイに組み込まれた人工回転磁石に依存する。",
+              "青色光から遠ざかる方向へ伸び、揺れ動きながら水分勾配をたどる。",
+              "頭上の赤・青LEDランプへ向かって直接伸びる。",
+              "宇宙飛行士がセラミック管へ導くまで伸長を止める。"
+            ],
+            "answer": 2,
+            "explanation": "無重力下では、根は頭上の青色LED光から遠ざかる方向へ伸び（grow away from overhead blue LED light）、螺旋状の揺れ動きで水分勾配をたどって水膜を探し出す。",
+            "key_vocab": [
+              {
+                "en": "gradient",
+                "ja": "勾配、傾斜分布",
+                "pos": "名詞"
+              },
+              {
+                "en": "corkscrew",
+                "ja": "コルク抜き状の、螺旋状の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "The Rise of Solutions Journalism",
+        "speaker_gender": "female",
+        "passage": "For decades, investigative journalism excelled at exposing civic failures—corrupt contracts, polluted rivers, and underfunded schools—yet audience surveys have revealed an unintended side effect: chronic \"news avoidance.\" Feeling overwhelmed by relentless crises with no visible way forward, growing numbers of citizens simply tune out public affairs altogether. In response, hundreds of newsrooms worldwide have embraced \"solutions journalism\"—rigorous reporting that investigates how communities are actually responding to social problems. Crucially, practitioners stress that solutions journalism is not cheerful public-relations fluff. Credible stories must present verifiable data on what worked, candidly examine limitations and failed attempts, and avoid celebrating unproven pilot projects. Studies indicate that readers exposed to rigorous solutions reporting spend more time on articles and feel greater civic efficacy without losing healthy skepticism toward public officials.",
+        "passage_ja": "何十年もの間、調査報道は不正契約、河川汚染、資金不足の学校といった社会的不備を暴くことに長けてきたが、読者調査は意図せぬ副作用――慢性的な「ニュース回避」――を明らかにした。出口の見えない絶え間ない危機報道に圧倒され、公的問題そのものから目を背ける市民が増えているのである。これに対応し、世界中の何百もの報道機関が、地域社会が社会問題へ実際にどう対処しているかを掘り下げる厳格な報道「ソリューション・ジャーナリズム」を取り入れている。決定的に重要な点として、実践者はこれが単なる明るい広報的な美談ではないと強調する。信頼ある記事は、何が機能したかの検証可能データを提示し、限界や失敗事例も率直に検証し、未実証の試験計画を礼賛することを避けねばならない。研究によれば、厳格な解決策報道に接した読者は記事の閲読時間が延び、公的当局に対する健全な懐疑心を失うことなく市民的効力感を高めることが示されている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What problem prompted many newsrooms to adopt solutions journalism?",
+            "question_ja": "多くの報道機関がソリューション・ジャーナリズムを導入するきっかけとなった問題は何ですか。",
+            "choices": [
+              "Public-relations agencies stopped sending press releases to regional reporters.",
+              "Local governments banned newspapers from investigating corrupt contracts.",
+              "Readers were increasingly avoiding news because constant crisis coverage left them hopeless.",
+              "Citizens showed excessive trust in official government pilot programs."
+            ],
+            "choices_ja": [
+              "広報代理店が地域記者へのプレスリリース送付をやめたこと。",
+              "地方政府が新聞社による不正契約の調査報道を禁じたこと。",
+              "絶え間ない危機報道に絶望しニュースを回避する読者が増えていたこと。",
+              "市民が政府の試験事業を過度に信頼していたこと。"
+            ],
+            "answer": 3,
+            "explanation": "出口の見えない危機報道に圧倒されて公的問題から目を背ける「慢性的なニュース回避（chronic news avoidance）」がきっかけとなった。",
+            "key_vocab": [
+              {
+                "en": "tune out",
+                "ja": "関心を向けるのをやめる、無視する",
+                "pos": "句動詞"
+              },
+              {
+                "en": "efficacy",
+                "ja": "効力感、有効性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What distinguishes credible solutions journalism from ordinary public-relations stories?",
+            "question_ja": "信頼できるソリューション・ジャーナリズムを通常の広報記事と区別する点は何ですか。",
+            "choices": [
+              "It reports only on projects that achieved one hundred percent success.",
+              "It publishes shorter summaries designed specifically for social-media feeds.",
+              "It avoids interviewing public officials or community critics altogether.",
+              "It relies on verifiable evidence and candidly examines limitations and failures too."
+            ],
+            "choices_ja": [
+              "100％成功したプロジェクトだけを報道する点。",
+              "SNSフィード専用に設計された短い要約を公開する点。",
+              "公的当局者や地域の批判者へのインタビューを一切避ける点。",
+              "検証可能な証拠に基づき、限界や失敗事例も率直に検証する点。"
+            ],
+            "answer": 4,
+            "explanation": "単なる明るい広報ではなく「検証可能データを提示し、限界や失敗事例も率直に検証する（present verifiable data ... candidly examine limitations and failed attempts）」点が本質的な違いである。",
+            "key_vocab": [
+              {
+                "en": "fluff",
+                "ja": "内容の薄い軽い話題・お世辞記事",
+                "pos": "名詞"
+              },
+              {
+                "en": "skepticism",
+                "ja": "懐疑心、批判的視点",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Chuño: Ancient Freeze-Drying in the High Andes",
+        "speaker_gender": "male",
+        "passage": "Long before modern space agencies invented industrial freeze-drying machines for astronaut rations, Andean farmers perfected natural freeze-drying at four thousand meters above sea level to create chuño—dehydrated potatoes capable of lasting a decade without refrigeration. Each June, during the dry southern-hemisphere winter when highland temperatures swing sharply from below freezing at night to intense sunlit warmth at midday, villagers spread bitter, frost-hardy potato varieties across flat stone fields. Over several consecutive nights, subzero air freezes the water inside each tuber; at dawn, families stomp barefoot across the thawing potatoes to squeeze out bitter liquid and loosen skins, then leave them under fierce high-altitude sunshine to evaporate remaining moisture. Lightweight, nutrient-dense, and immune to rot, chuño formed the strategic backbone of Inca highway storehouses—allowing an entire mountain empire to endure multi-year droughts.",
+        "passage_ja": "現代の宇宙機関が宇宙飛行士用携行食のために工業用フリーズドライ機を発明するはるか以前、アンデスの農民たちは標高4000メートルの高地で天然の凍結乾燥技術を完成させ、冷蔵なしで10年間保存できる乾燥ジャガイモ「チューニョ」を生み出していた。南半球の乾季の冬にあたる毎年6月、高地の気温が夜間の氷点下から正午の強烈な日差しへと大きく振れる時期に、村人たちは耐霜性のある苦味種のジャガイモを平らな石敷きの畑に広げる。数晩連続で氷点下の空気が芋内部の水分を凍らせ、夜明けになると家族総出で解けかけた芋を裸足で踏みしめて苦い汁を絞り出し皮を剥がし、その後強烈な高地の太陽光の下で残りの水分を蒸発させる。軽量で栄養価が高く腐敗しないチューニョはインカ街道の倉庫群の戦略的屋台骨を成し、山岳帝国全体が複数年の干ばつを耐え抜くことを可能にしたのである。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What climatic feature of June in the high Andes makes natural chuño production possible?",
+            "question_ja": "6月のアンデス高地のどのような気候特性が天然のチューニョ製造を可能にしていますか。",
+            "choices": [
+              "Heavy winter rains that rinse bitter sap out of freshly dug potatoes",
+              "Sharp daily swings between freezing nights and intense sunny days",
+              "Constant humid winds blowing upward from the Amazon rainforest",
+              "Year-round snow cover that preserves tubers underground like a freezer"
+            ],
+            "choices_ja": [
+              "掘りたてのジャガイモから苦い汁を洗い流す激しい冬雨",
+              "氷点下の夜と強烈な日差しの日中との激しい寒暖差",
+              "アマゾン熱帯雨林から吹き上がる絶え間ない湿潤な風",
+              "冷凍庫のように地下で塊茎を保存する通年の積雪"
+            ],
+            "answer": 2,
+            "explanation": "6月の乾季の冬に「夜間の氷点下から正午の強烈な日差しへと気温が大きく振れる（swing sharply from below freezing at night to intense sunlit warmth at midday）」寒暖差を利用して凍結と蒸発を繰り返す。",
+            "key_vocab": [
+              {
+                "en": "tuber",
+                "ja": "塊茎（ジャガイモなどの地下茎）",
+                "pos": "名詞"
+              },
+              {
+                "en": "thaw",
+                "ja": "解凍する、雪解けする",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "Why was chuño strategically vital for the Inca Empire?",
+            "question_ja": "チューニョがインカ帝国にとって戦略的に極めて重要だったのはなぜですか。",
+            "choices": [
+              "It was light, non-perishable for years, and sustained communities through long droughts.",
+              "It grew faster than coastal maize along arid desert dunes.",
+              "It could be brewed into a natural dye for Inca suspension bridges.",
+              "It required zero manual labor once spread onto stone fields."
+            ],
+            "choices_ja": [
+              "軽量で何年も腐敗せず、長期干ばつを乗り切るための備蓄食として機能したから。",
+              "乾燥した砂丘沿いで沿岸トウモロコシより速く育ったから。",
+              "インカの吊り橋用の天然染料に加工できたから。",
+              "石敷きの畑に広げれば一切の手作業を必要としなかったから。"
+            ],
+            "answer": 1,
+            "explanation": "軽量・高栄養・非腐敗性で冷蔵なしに10年保存でき、インカ街道の倉庫の戦略的屋台骨として「複数年の干ばつを耐え抜くことを可能にした（allowing an entire mountain empire to endure multi-year droughts）」。",
+            "key_vocab": [
+              {
+                "en": "non-perishable",
+                "ja": "腐敗しにくい、長期保存可能な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "backbone",
+                "ja": "屋台骨、中核的支柱",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are an independent journalist attending a one-day Media Verification Summit tomorrow. You want to join the hands-on Deepfake Audio Analysis lab, and you plan to bring your own tablet instead of a laptop.",
+        "situation_ja": "あなたは独立系ジャーナリストで、明日開催される1日限りのメディア検証サミットに参加します。実践型の「ディープフェイク音声分析ラボ」に参加したいと考えており、ノートパソコンではなく自分のタブレットを持参する予定です。",
+        "question": "What should you prepare before arriving at the summit tomorrow?",
+        "question_ja": "明日サミットへ到着する前に何を準備すべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is a pre-event reminder for attendees registered for tomorrow's Media Verification Summit. Morning panel discussions in the Grand Hall require no personal devices. However, participants enrolled in the afternoon Deepfake Audio Analysis Lab must run specialized waveform inspection software that currently supports Windows and macOS laptops only—mobile tablets and smartphones cannot install the analysis plugins. Attendees without a compatible laptop may borrow a pre-loaded loaner computer free of charge, provided they reserve one via our participant portal before eight p.m. tonight and bring a valid press card or photo ID to Room 210 at one p.m. tomorrow.",
+        "announcement_ja": "こんにちは、明日のメディア検証サミット登録者の皆様への事前リマインドです。グランドホールでの午前パネル討論では個人端末は不要です。ただし午後の「ディープフェイク音声分析ラボ」登録者は、現在WindowsおよびmacOSノートパソコンのみに対応している専用波形検査ソフトを実行する必要があり、モバイルタブレットやスマートフォンには分析プラグインをインストールできません。対応ノートパソコンをお持ちでない方は、今夜午後8時までに参加者ポータルから事前予約し、明日午後1時に有効な記者証または顔写真付き身分証を210号室へ持参していただければ、ソフト導入済みの貸出用パソコンを無料でご利用いただけます。",
+        "choices": [
+          "Install the waveform analysis plugin on your personal tablet tonight.",
+          "Reserve a free loaner laptop online before 8 p.m. tonight and bring a photo ID.",
+          "Ask the technician in Room 210 tomorrow to lend you an extra laptop on the spot.",
+          "Skip the afternoon lab and watch the waveform demonstration in the Grand Hall."
+        ],
+        "choices_ja": [
+          "今夜自分のタブレットに波形分析プラグインをインストールする。",
+          "今夜午後8時前にオンラインで無料貸出ノートパソコンを予約し顔写真付き身分証を持参する。",
+          "明日210号室で技術者にその場で予備ノートパソコンの貸出を頼む。",
+          "午後のラボを見送りグランドホールで波形実演を視聴する。"
+        ],
+        "answer": 2,
+        "explanation": "タブレットには専用プラグインが入らないため、今夜午後8時までにポータルで無料の貸出用ノートパソコンを予約し、明日午後1時に210号室へ有効な記者証または顔写真付き身分証を持参する必要がある。",
+        "key_vocab": [
+          {
+            "en": "loaner",
+            "ja": "貸出用の機器",
+            "pos": "名詞"
+          },
+          {
+            "en": "compatible",
+            "ja": "互換性のある、対応した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You manage a small café that recently switched to certified compostable PLA takeout cups and wooden stirrers. You want to subscribe to your city's Commercial Organics Pickup service starting next month.",
+        "situation_ja": "あなたは最近、認証済み堆肥化可能PLAテイクアウトカップと木製マドラーに切り替えた小さなカフェを経営しています。来月から市の商業用有機廃棄物回収サービスを契約したいと考えています。",
+        "question": "What must you understand before signing up for the city service?",
+        "question_ja": "市のサービスを契約する前に何を理解しておく必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling the City Commercial Organics Collection Desk. Our twice-weekly curbside compost pickup helps local restaurants and cafés divert kitchen scraps, coffee grounds, and uncoated wooden stirrers from municipal incinerators. Please note, however, that our current regional processing plant operates as a low-temperature windrow facility and therefore does NOT accept bioplastic cups, PLA lids, or compostable plastic bags—even those carrying certified green logos. Mixing PLA containers into green commercial carts results in a fifty-dollar contamination fine per pickup. Cafés wishing to compost PLA packaging must instead contract separately with an approved high-heat private hauler listed on our Business Sustainability webpage.",
+        "announcement_ja": "市・商業用有機物回収窓口へのお電話ありがとうございます。週2回の店頭コンポスト回収は、地元飲食店やカフェが調理くず、コーヒーかす、無加工の木製マドラーを自治体焼却炉から分別するのを支援します。ただし、現在の地域処理場は低温堆積式施設として稼働しているため、認証済みグリーンロゴが付いていてもバイオプラスチックカップ、PLA蓋、堆肥化可能プラ袋は一切受け入れておりませんのでご注意ください。緑の業務用カートにPLA容器を混ぜると回収1回につき50ドルの混入罰金が科されます。PLA包装を堆肥化したいカフェは、代わりに市のビジネス持続可能性ウェブページに掲載された認定高温処理民間回収業者と別途契約する必要があります。",
+        "choices": [
+          "You may place certified green-logo PLA cups in the city cart alongside coffee grounds.",
+          "You will need to pay a fifty-dollar monthly surcharge for wooden stirrers.",
+          "You must keep PLA cups out of the city cart and hire an approved private hauler for them.",
+          "You should wait until next month when the city plant upgrades to high-heat processing."
+        ],
+        "choices_ja": [
+          "認証グリーンロゴ付きのPLAカップならコーヒーかすと一緒に市カートへ入れてよい。",
+          "木製マドラーのために月額50ドルの追加料金を支払う必要がある。",
+          "PLAカップは市カートに入れず、PLA用に認定民間回収業者と別途契約する必要がある。",
+          "市の施設が高温処理へ改修される来月まで待つべきである。"
+        ],
+        "answer": 3,
+        "explanation": "市の処理場は低温式のため認証ロゴ付きでもPLAカップは不可（混入すると50ドルの罰金）。PLAを堆肥化するには認定された高温処理の民間回収業者と別途契約する必要がある。",
+        "key_vocab": [
+          {
+            "en": "coffee grounds",
+            "ja": "コーヒーの出し殻・かす",
+            "pos": "名詞句"
+          },
+          {
+            "en": "hauler",
+            "ja": "廃棄物回収業者、運送業者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a university student planning a guided hike along a preserved Inca mountain trail in Peru next May. You have mild asthma and want to arrange a porter to carry your heavy sleeping gear.",
+        "situation_ja": "あなたは大学生で、来年5月にペルーの保存されたインカ山岳トレイルのガイド付きハイキングを計画しています。軽い喘息があり、重い寝具類を運んでくれるポーターを手配したいと考えています。",
+        "question": "What must you complete at least thirty days before your departure date?",
+        "question_ja": "出発日の少なくとも30日前までに何を完了しなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for booking with Andes Heritage Treks. Because our high-altitude route crosses passes above four thousand two hundred meters, national park regulations require every trekker's passport details to be locked in at booking; name changes are never permitted afterward. Optional personal porters—who carry up to seven kilograms of your sleeping bag and spare clothing—are strictly limited under regional labor-protection rules and cannot be added at the Cusco briefing desk. To reserve a personal porter, you must submit the Extra Porter Form at least thirty days before departure. In addition, travelers with asthma or cardiovascular conditions must upload a signed physician's high-altitude clearance note by that same thirty-day deadline.",
+        "announcement_ja": "アンデス・ヘリテージ・トレックスへのご予約ありがとうございます。当高地ルートは標高4200メートルを超える峠を越えるため、国立公園規則により全参加者のパスポート情報を予約時に確定する必要があり、その後の名義変更は一切認められません。寝袋や着替え最大7キロを運ぶ任意の個人ポーターは、地域の労働保護規則により人数が厳しく制限されており、クスコの事前説明デスクでは追加できません。個人ポーターを予約するには出発の少なくとも30日前までに追加ポーター申請書を提出する必要があります。さらに、喘息や心血管疾患のある旅行者は、同じ30日前の締め切りまでに医師署名入りの高地登山許可診断書をアップロードしなければなりません。",
+        "choices": [
+          "Submit both the Extra Porter Form and a physician's high-altitude clearance note.",
+          "Request a personal porter in person at the Cusco briefing desk.",
+          "Re-verify your passport details thirty days before departure to allow name edits.",
+          "Pack no more than seven kilograms total for your entire four-day trek."
+        ],
+        "choices_ja": [
+          "追加ポーター申請書と医師の高地登山許可診断書の両方を提出する。",
+          "クスコの事前説明デスクで直接個人ポーターを申し込む。",
+          "名義変更を可能にするため出発30日前にパスポート情報を再確認する。",
+          "4日間のトレッキング全体の荷物を合計7キロ以内に収める。"
+        ],
+        "answer": 1,
+        "explanation": "個人ポーター希望かつ軽い喘息があるため、出発30日前までに「追加ポーター申請書」と「医師署名入りの高地登山許可診断書」の両方を提出する必要がある。",
+        "key_vocab": [
+          {
+            "en": "porter",
+            "ja": "荷物運び人、ポーター",
+            "pos": "名詞"
+          },
+          {
+            "en": "clearance note",
+            "ja": "（医師などの）許可診断書",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a high school science teacher hoping to take twenty-five biology students to tour the Space Agriculture Research Center's sealed greenhouse facility next Thursday morning.",
+        "situation_ja": "あなたは高校の理科教師で、来週木曜日の午前に生物学専攻の生徒25名を宇宙農業研究センターの密閉温室施設見学に連れて行きたいと考えています。",
+        "question": "What should you do to arrange a visit for your class?",
+        "question_ja": "クラスの見学を手配するために何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Space Agriculture Research Center Visitor Line. Our public exhibition gallery—featuring hydroponic scale models and astronaut food displays—welcomes school groups of up to forty students Tuesday through Friday with one week's notice. However, guided tours inside the actual Sealed Bioregenerative Greenhouse are restricted to groups of no more than fifteen visitors at a time to prevent cabin air and humidity spikes. Larger school classes wishing to inspect the active greenhouse must split into two consecutive forty-five-minute subgroups, with one teacher accompanying each group. Because Thursday mornings are reserved exclusively for orbital lighting experiments, please email our Education Office to request a Tuesday or Friday afternoon split-tour slot.",
+        "announcement_ja": "宇宙農業研究センター見学案内へようこそ。水耕栽培の縮尺模型や宇宙食展示のある一般展示ギャラリーは、1週間前の連絡で火曜から金曜まで最大40名の学校団体を受け入れています。ただし、実際の密閉生物再生温室内部のガイドツアーは、室内の空気や湿度の急変を防ぐため1回あたり15名以下に制限されています。稼働中の温室見学を希望する大人数の学校クラスは、各グループに教員1名が引率する形で45分ずつの連続2班に分かれる必要があります。なお木曜午前は軌道照明実験の専用時間帯となっておりますので、火曜または金曜午後の分割ツアー枠を希望する旨、教育広報室へメールでご連絡ください。",
+        "choices": [
+          "Book all twenty-five students together for next Thursday morning.",
+          "Visit only the public exhibition gallery without giving advance notice.",
+          "Reduce your class size to fifteen students so you can enter on Thursday morning.",
+          "Email the Education Office for a Tuesday or Friday afternoon split tour with two teachers."
+        ],
+        "choices_ja": [
+          "生徒25名全員をまとめて来週木曜午前に予約する。",
+          "事前連絡なしで一般展示ギャラリーだけを見学する。",
+          "木曜午前に入れるようクラス人数を15名に減らす。",
+          "教員2名体制で火曜または金曜午後の分割ツアー枠を教育広報室へメール申請する。"
+        ],
+        "answer": 4,
+        "explanation": "木曜午前は実験専用で見学不可、かつ稼働温室は1回15名上限のため、25名のクラスは各班に教員1名がつく2班分割で「火曜または金曜午後の分割ツアー枠」を教育広報室へメール申請する必要がある。",
+        "key_vocab": [
+          {
+            "en": "consecutive",
+            "ja": "連続した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "spike",
+            "ja": "急上昇、急変",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a college student submitting a short investigative video essay to a national Solutions Journalism Student Contest. You filmed interviews with local farmers using your smartphone and added background music downloaded from a free website.",
+        "situation_ja": "あなたは大学生で、全国の学生ソリューション・ジャーナリズムコンテストに短い調査動画エッセイを応募しようとしています。スマートフォンで地元農家へのインタビューを撮影し、無料サイトからダウンロードしたBGMを追加しました。",
+        "question": "What must you check or include before uploading your entry by Sunday?",
+        "question_ja": "日曜日までに応募作品をアップロードする前に、何を確認または添付しなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for entering the National Student Solutions Journalism Contest. Video entries under five minutes may be filmed on smartphones or professional cameras and must be uploaded by eleven fifty-nine p.m. this Sunday. Before submitting, please review two mandatory compliance requirements that caused several disqualifications last year. First, every interviewee appearing on camera must sign our standard Media Release Form, scanned into a single PDF attachment. Second, while royalty-free background music is allowed, entrants must list the track title, composer, and exact Creative Commons license link inside the submission notes—entries using uncredited tracks from free download sites will be disqualified automatically without judging.",
+        "announcement_ja": "全国学生ソリューション・ジャーナリズムコンテストへのご応募ありがとうございます。5分未満の動画作品はスマートフォンでも業務用カメラでも撮影可能で、今週日曜日の午後11時59分までにアップロードしてください。提出前に、昨年複数の失格原因となった2つの必須順守要件をご確認ください。第一に、映像に登場するすべての取材対象者から当コンテスト標準のメディア使用許諾書に署名をもらい、1つのPDF添付ファイルにスキャンしてください。第二に、ロイヤリティフリーBGMの使用は認められますが、応募メモ欄に曲名・作曲者名・正確なクリエイティブ・コモンズライセンスのリンクを明記する必要があります。無料ダウンロードサイトのクレジット未記載楽曲を使った作品は審査なしで自動失格となります。",
+        "choices": [
+          "Re-film your farmer interviews using a professional broadcast camera.",
+          "Attach signed Media Release Forms as one PDF and credit the music license details.",
+          "Remove all background music because royalty-free tracks are prohibited.",
+          "Mail physical copies of the release forms after uploading the video on Sunday."
+        ],
+        "choices_ja": [
+          "農家インタビューを業務用放送カメラで撮り直す。",
+          "署名済みメディア使用許諾書を1つのPDFで添付し音楽のライセンス詳細を明記する。",
+          "ロイヤリティフリー楽曲は禁止なのでBGMをすべて削除する。",
+          "日曜に動画をアップロードした後で許諾書の原本を郵送する。"
+        ],
+        "answer": 2,
+        "explanation": "①全取材対象者の署名済みメディア使用許諾書を1つのPDFで添付すること、②無料サイト音楽の曲名・作曲者・正確なCreative CommonsライセンスURLを応募メモに明記すること、の2点が必須。",
+        "key_vocab": [
+          {
+            "en": "disqualification",
+            "ja": "失格",
+            "pos": "名詞"
+          },
+          {
+            "en": "uncredited",
+            "ja": "クレジット（出典）未記載の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ]
+  }
+}

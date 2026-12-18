@@ -1,0 +1,2345 @@
+{
+  "exam_id": "exam_05",
+  "exam_number": 5,
+  "title": "第5回 大学中級レベル英語 模擬試験",
+  "theme_tag": "マイクロプラスチックと食物連鎖・ワークライフバランスと週4日勤務・古代シルクロード交易・微生物と腸内環境",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Recent soil assays indicate that microscopic synthetic fibers from agricultural mulch films can (   ) deep groundwater aquifers after heavy rains.",
+        "choices": [
+          "abbreviate",
+          "abdicate",
+          "reprimand",
+          "permeate"
+        ],
+        "answer": 4,
+        "translation": "最近の土壌分析は、農業用マルチフィルム由来の微小な合成繊維が大雨の後に深層の地下水帯水層にまで浸透し得ることを示している。",
+        "explanation": "permeate は「（液体・粒子・影響などが）〜に浸透する、行き渡る」。微細繊維が地下水層へ染み込む環境科学文脈に最適。abdicate（退位する・放棄する）、reprimand（叱責する）、abbreviate（省略する）は不適。",
+        "key_vocab": [
+          {
+            "en": "permeate",
+            "ja": "浸透する、行き渡る",
+            "pos": "動詞"
+          },
+          {
+            "en": "aquifer",
+            "ja": "帯水層",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Labor economists increasingly (   ) measuring office workers by completed deliverables rather than by the total number of hours spent seated at a desk.",
+        "choices": [
+          "confiscate",
+          "evade",
+          "stagnate",
+          "advocate"
+        ],
+        "answer": 4,
+        "translation": "労働経済学者たちは、オフィス労働者を机に向かっていた総時間数ではなく完成させた成果物で評価することをますます提唱している。",
+        "explanation": "advocate は「〜を提唱する、支持する」（advocate + -ing の形をとる）。成果主義への移行を提唱する文脈に最適。confiscate（没収する）、stagnate（停滞する）、evade（回避する）は不適。",
+        "key_vocab": [
+          {
+            "en": "advocate",
+            "ja": "提唱する、支持する",
+            "pos": "動詞"
+          },
+          {
+            "en": "deliverable",
+            "ja": "成果物、納品物",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Traveling scholars and translators along the Silk Road helped (   ) papermaking methods, astronomical tables, and herbal medicine across Eurasia.",
+        "choices": [
+          "confine",
+          "forfeit",
+          "disseminate",
+          "curb"
+        ],
+        "answer": 3,
+        "translation": "シルクロード沿いを旅する学者や翻訳家たちは、製紙法、天文表、薬草医学をユーラシア全域に広める（普及させる）助けとなった。",
+        "explanation": "disseminate は「（知識・技術・情報などを）広める、普及させる」。シルクロードを通じた文化・技術伝播の文脈にぴったり。confine（閉じ込める・限定する）、forfeit（喪失する）、curb（抑制する）は不適。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "広める、普及させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "astronomical",
+            "ja": "天文学の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Five years of cross-national workplace trials will (   ) in an international policy report evaluating shorter workweeks across thirty industries.",
+        "choices": [
+          "fluctuate",
+          "intervene",
+          "deter",
+          "culminate"
+        ],
+        "answer": 4,
+        "translation": "5年間にわたる国際的な職場実証実験は、30業種での労働時間短縮を評価する国際政策報告書の発表をもって集大成（頂点）を迎える予定だ。",
+        "explanation": "culminate in ... は「〜で頂点に達する、〜をもって結実する」。長期プロジェクトが最終報告書で結実する定番表現。fluctuate（変動する）、intervene（介入する）、deter（抑止する）は不適。",
+        "key_vocab": [
+          {
+            "en": "culminate in",
+            "ja": "〜で最高潮に達する、〜に結実する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "cross-national",
+            "ja": "多国間の、国境をまたぐ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Clinical nutritionists found that increasing daily intake of fermented foods and soluble plant fibers can (   ) chronic intestinal inflammation.",
+        "choices": [
+          "fabricate",
+          "aggravate",
+          "prosecute",
+          "ameliorate"
+        ],
+        "answer": 4,
+        "translation": "臨床栄養学者たちは、発酵食品と水溶性植物繊維の日々の摂取を増やすことで慢性的な腸内炎症を改善できることを発見した。",
+        "explanation": "ameliorate は「（悪い状態・症状などを）改善する、和らげる」。慢性炎症を和らげる医学・栄養学文脈に最適。aggravate（悪化させる）は逆、prosecute（起訴する）、fabricate（でっち上げる）は不適。",
+        "key_vocab": [
+          {
+            "en": "ameliorate",
+            "ja": "改善する、和らげる",
+            "pos": "動詞"
+          },
+          {
+            "en": "inflammation",
+            "ja": "炎症",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Ecologists warn that allowing microscopic tire particles to wash untreated into coastal estuaries may carry serious long-term (   ) for shellfish fisheries.",
+        "choices": [
+          "hospitality",
+          "repercussions",
+          "eloquence",
+          "proximity"
+        ],
+        "answer": 2,
+        "translation": "生態学者たちは、微細なタイヤ摩耗粒子が未処理のまま沿岸の河口域へ流れ込むのを放置すれば、貝類漁業に深刻な長期的悪影響（波紋）をもたらしかねないと警告している。",
+        "explanation": "repercussion（通常複数形 repercussions）は「（出来事・行動が引き起こす）予期せぬ影響、悪影響、波紋」。carry serious repercussions for ... は頻出表現。hospitality（もてなし）、eloquence（雄弁）、proximity（近接）は不適。",
+        "key_vocab": [
+          {
+            "en": "repercussion",
+            "ja": "（主に悪）影響、波紋",
+            "pos": "名詞"
+          },
+          {
+            "en": "estuary",
+            "ja": "河口、入江",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Overusing broad-spectrum antibiotics can upset the delicate microbial (   ) inside the digestive tract, allowing opportunistic pathogens to multiply.",
+        "choices": [
+          "verdict",
+          "nostalgia",
+          "equilibrium",
+          "monopoly"
+        ],
+        "answer": 3,
+        "translation": "広域スペクトル抗生物質を過剰に使用すると、消化管内の繊細な微生物バランス（均衡）が崩れ、日和見病原体が増殖してしまうことがある。",
+        "explanation": "equilibrium は「均衡、バランス、平衡状態」。upset the delicate equilibrium（繊細な均衡を崩す）は生物学・経済学の定番表現。verdict（評決）、nostalgia（郷愁）、monopoly（独占）は不適。",
+        "key_vocab": [
+          {
+            "en": "equilibrium",
+            "ja": "均衡、平衡",
+            "pos": "名詞"
+          },
+          {
+            "en": "pathogen",
+            "ja": "病原体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Firms that adopted a permanent four-day workweek with unchanged salaries reported a sharp drop in employee (   ), saving millions in recruitment costs.",
+        "choices": [
+          "gratitude",
+          "solidarity",
+          "warranty",
+          "attrition"
+        ],
+        "answer": 4,
+        "translation": "給与据え置きで恒久的な週4日勤務を導入した企業は、従業員の離職（自然減）が急減し、採用コストを数百万ドル節約できたと報告した。",
+        "explanation": "attrition は「（人員の）自然減、離職、消耗」。employee attrition（従業員の離職）が急減して採用費が減った文脈に完璧に合う。gratitude（感謝）、solidarity（連帯）、warranty（保証）は不適。",
+        "key_vocab": [
+          {
+            "en": "attrition",
+            "ja": "（人員の）離職、自然減",
+            "pos": "名詞"
+          },
+          {
+            "en": "recruitment",
+            "ja": "採用、人材確保",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Recent Arctic snow samples startled climate scientists by revealing the unexpectedly high (   ) of airborne polymer fibers thousands of miles from major cities.",
+        "choices": [
+          "prevalence",
+          "courtesy",
+          "brevity",
+          "serenity"
+        ],
+        "answer": 1,
+        "translation": "最近の北極の雪の標本は、大都市から何千マイルも離れた場所での大気由来ポリマー繊維の予想外に高い普及率（存在頻度）を明らかにし、気候科学者を驚かせた。",
+        "explanation": "prevalence は「広く行き渡っていること、存在頻度、蔓延度」。北極にまでマイクロプラスチックが広く存在する事実を表す学術名詞。courtesy（礼儀）、brevity（簡潔さ）、serenity（静穏）は不適。",
+        "key_vocab": [
+          {
+            "en": "prevalence",
+            "ja": "普及度、存在頻度、蔓延",
+            "pos": "名詞"
+          },
+          {
+            "en": "airborne",
+            "ja": "空気中を運ばれる、大気由来の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Historians trace the geopolitical (   ) of overland caravan route disruptions after maritime spice paths around southern Africa opened in the late fifteenth century.",
+        "choices": [
+          "souvenirs",
+          "ramifications",
+          "appetites",
+          "glaciers"
+        ],
+        "answer": 2,
+        "translation": "歴史家たちは、15世紀後半にアフリカ南部回りの海上香辛料航路が開かれた後に起きた陸上キャラバン路の衰退がもたらした地政学的な波及効果（帰結）を追跡している。",
+        "explanation": "ramification（多く複数形）は「（出来事・決定の複雑な）波及効果、結果、派生問題」。歴史的転換点の複雑な影響を表すC1レベルの重要名詞。souvenirs（土産）、appetites（食欲）、glaciers（氷河）は不適。",
+        "key_vocab": [
+          {
+            "en": "ramification",
+            "ja": "波及効果、複雑な結果",
+            "pos": "名詞"
+          },
+          {
+            "en": "overland",
+            "ja": "陸路の、陸上の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Laboratory feeding studies confirm that ingesting high concentrations of microplastic beads has a (   ) effect on the reproductive rates of marine zooplankton.",
+        "choices": [
+          "courteous",
+          "lucrative",
+          "detrimental",
+          "whimsical"
+        ],
+        "answer": 3,
+        "translation": "実験室での給餌研究は、高濃度のマイクロプラスチック粒子を摂取することが海洋動物プランクトンの繁殖率に有害な影響を与えることを裏づけている。",
+        "explanation": "detrimental は「有害な、悪影響を及ぼす」（have a detrimental effect on ... は定番表現）。courteous（礼儀正しい）、lucrative（儲かる）、whimsical（気まぐれな）は不適。",
+        "key_vocab": [
+          {
+            "en": "detrimental",
+            "ja": "有害な、不利益な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "ingest",
+            "ja": "摂取する、飲み込む",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Nutritionists explain that diverse diets rich in legumes, whole grains, and leafy greens create an intestinal environment (   ) to beneficial bacterial growth.",
+        "choices": [
+          "hostile",
+          "oblivious",
+          "redundant",
+          "conducive"
+        ],
+        "answer": 4,
+        "translation": "栄養学者たちは、豆類・全粒穀物・葉物野菜が豊富な多様な食事が、有益な細菌の増殖に適した（役立つ）腸内環境を作り出すと説明している。",
+        "explanation": "conducive to ... は「〜に役立つ、〜を促す、〜に適した」。善玉菌の増殖を促す環境を表すフォーマルな形容詞。hostile（敵対的な）、oblivious（気づかない）、redundant（余分な）は不適。",
+        "key_vocab": [
+          {
+            "en": "conducive to",
+            "ja": "〜に役立つ、〜に適した",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "legume",
+            "ja": "豆類",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Fortified roadside inns known as caravanserais were (   ) to Silk Road commerce, providing fresh water, armed protection, and translation brokers for weary merchants.",
+        "choices": [
+          "indispensable",
+          "trivial",
+          "fictitious",
+          "cynical"
+        ],
+        "answer": 1,
+        "translation": "キャラバンサライとして知られる要塞化された街道宿は、疲れた商人に真水・武装警護・通訳仲介者を提供し、シルクロード交易に不可欠な存在であった。",
+        "explanation": "indispensable to ... は「〜にとって不可欠な、なくてはならない」。交易網を支えた重要インフラを表すのに最適。trivial（些細な）、fictitious（架空の）、cynical（冷笑的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "indispensable",
+            "ja": "不可欠な、なくてはならない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "fortified",
+            "ja": "要塞化された、防備を固めた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Because synthetic polymers now appear (   ) across bottled water, table salt, and agricultural soil, toxicologists are racing to measure human exposure thresholds.",
+        "choices": [
+          "reluctantly",
+          "pervasively",
+          "fondly",
+          "leniently"
+        ],
+        "answer": 2,
+        "translation": "合成ポリマーが現在、ボトル入り飲料水、食塩、農地土壌の至る所に広く浸透して検出されるため、毒性学者たちは人間の曝露許容量の測定を急いでいる。",
+        "explanation": "pervasively は「広く行き渡って、隅々まで浸透して」。水・塩・土壌のあらゆるところに存在する文脈に一致する。reluctantly（しぶしぶ）、fondly（愛情を込めて）、leniently（寛大に）は不適。",
+        "key_vocab": [
+          {
+            "en": "pervasively",
+            "ja": "広く行き渡って、隅々まで",
+            "pos": "副詞"
+          },
+          {
+            "en": "toxicologist",
+            "ja": "毒性学者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Software consultancies transitioned smoothly to four-day schedules by trimming meetings; (   ), 24-hour hospitals struggled to shorten shifts without hiring additional nurses.",
+        "choices": [
+          "allegedly",
+          "tentatively",
+          "conversely",
+          "casually"
+        ],
+        "answer": 3,
+        "translation": "ソフトウェア系コンサルティング会社は会議を削ることで週4日勤務へ円滑に移行した。それとは対照的に、24時間稼働の病院は看護師を増員せずにシフトを短縮するのに苦戦した。",
+        "explanation": "conversely は「反対に、対照的に」。円滑に移行できたIT企業と、増員なしでは難しい病院という明確な対比をつなぐ接続副詞。allegedly（伝えられるところでは）、tentatively（暫定的に）、casually（気軽に）は不適。",
+        "key_vocab": [
+          {
+            "en": "conversely",
+            "ja": "反対に、対照的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "consultancy",
+            "ja": "コンサルティング会社",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Researchers observed that afternoon productivity begins to (   ) noticeably after workers cross thirty-five focused hours in a single week.",
+        "choices": [
+          "capitalize on",
+          "preside over",
+          "comply with",
+          "taper off"
+        ],
+        "answer": 4,
+        "translation": "研究者たちは、労働者が1週間で35時間の集中労働を超えると、午後の生産性が目立って次第に低下し始めることを観察した。",
+        "explanation": "taper off は「次第に減少する、先細りになる」。労働時間が長くなると生産性が徐々に落ちていく文脈に最適。capitalize on（〜を活用する）、preside over（主宰する）、comply with（遵守する）は不適。",
+        "key_vocab": [
+          {
+            "en": "taper off",
+            "ja": "次第に減少する、先細りになる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "productivity",
+            "ja": "生産性",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Despite rising labor costs, the textile cooperative refused to (   ) pressure from overseas retailers demanding cheaper synthetic blends instead of organic wool.",
+        "choices": [
+          "yield to",
+          "look up to",
+          "fill in for",
+          "brush up on"
+        ],
+        "answer": 1,
+        "translation": "人件費の上昇にもかかわらず、その織物協同組合は、有機羊毛の代わりに安価な合成混紡を使うよう求める海外小売業者からの圧力に屈することを拒んだ。",
+        "explanation": "yield to ... は「（圧力・要求・誘惑など）に屈する、譲歩する」。refused to yield to pressure は報道・ビジネス英語の定番表現。look up to（尊敬する）、fill in for（代理を務める）、brush up on（磨き直す）は不適。",
+        "key_vocab": [
+          {
+            "en": "yield to",
+            "ja": "〜に屈する、〜に譲歩する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "blend",
+            "ja": "混紡、混合物",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Clinicians emphasize that even two weeks of adding diverse plant fibers to daily meals can (   ) measurable positive shifts in gut microbial composition.",
+        "choices": [
+          "fall short of",
+          "bring about",
+          "turn a blind eye to",
+          "run counter to"
+        ],
+        "answer": 2,
+        "translation": "臨床医たちは、日々の食事に多様な植物繊維をわずか2週間加えるだけでも、腸内微生物構成に測定可能な好ましい変化をもたらし得ると強調している。",
+        "explanation": "bring about ... は「（変化・結果など）を引き起こす、もたらす」。bring about measurable shifts（測定可能な変化をもたらす）が自然なコロケーション。fall short of（〜に達しない）、turn a blind eye to（見て見ぬふりをする）、run counter to（〜に反する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bring about",
+            "ja": "〜をもたらす、引き起こす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "composition",
+            "ja": "構成、組成",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Microplastics Ascending the Global Food Web",
+        "paragraphs": [
+          "When environmental researchers first documented plastic fragments smaller than five millimeters floating in coastal waters, many observers assumed the debris came predominantly from discarded soda bottles and fishing nets breaking apart at sea. Subsequent chemical fingerprinting, however, revealed far less obvious everyday culprits. Every time a household washes a load of fleece jackets or polyester sportswear, hundreds of thousands of microscopic textile fibers detach into drain water, while highway traffic steadily grinds automobile tires into billions of rubber-polymer specks washed into storm sewers by rain. Because conventional municipal wastewater plants were never engineered to trap micrometer-scale particles, vast quantities slip straight into rivers and estuaries, where they quickly enter ( 19 ).",
+          "Once suspended in coastal waters, microplastics frequently become coated with slippery biofilms of marine algae, emitting chemical scents that trick filter-feeding mussels, oysters, and tiny zooplankton into mistaking plastic shards for nutritious food. As small forage fish consume contaminated plankton—and larger predatory tuna, seabirds, and marine mammals eat those smaller fish—plastic particles and the industrial chemical additives bound to them climb progressively up the ecological pyramid. Marine biologists note that even when plastics pass physically through an animal's gut without blocking it, they can create a false sensation of fullness that reduces real nutrient intake and ( 20 ).",
+          "Recent sampling confirms that microplastic pathways are by no means restricted to oceans. Sewage sludge spread as agricultural fertilizer deposits synthetic fibers onto farmland, where earthworms pull them deeper into soil layers and certain root crops absorb nano-scale particles through water uptake. While toxicologists are still working to determine the exact long-term human health thresholds of chronic low-dose exposure, environmental engineers argue that society need not wait for final clinical certainty to act. Simple upstream interventions—such as built-in washing-machine microfiber filters, stormwater rain gardens along busy highways, and durable natural-fiber fabrics—can sharply curb emissions before microscopic plastics ( 21 )."
+        ],
+        "paragraph_translations": [
+          "環境研究者が沿岸水域を漂う5ミリ未満のプラスチック片を初めて記録したとき、多くの観察者はその破片が主に海に捨てられた飲料ボトルや漁網が砕けたものだと思い込んでいた。しかしその後の化学的指紋分析により、はるかに目立ちにくい日常の発生源が明らかになった。家庭でフリースジャケットやポリエステル製スポーツウェアを1回洗濯するたびに何十万本もの微細な織物繊維が排水へ剥がれ落ち、さらに幹線道路の交通が自動車タイヤを絶えず摩耗させて何十億ものゴム系ポリマー粒子を生み、雨が雨水下水道へ流し込む。従来の自治体下水処理場はマイクロメートル単位の粒子を捕集するよう設計されていないため、膨大な量がそのまま河川や河口へ流出し、直ちに海洋食物網の底辺へと入り込む。",
+          "沿岸水域に漂ったマイクロプラスチックはしばしば海藻のぬるぬるしたバイオフィルムで覆われ、濾過摂食性のイガイ・カキ・微小な動物プランクトンにプラスチック片を栄養豊富な餌と誤認させる化学物質の匂いを放つ。小魚が汚染されたプランクトンを食べ、さらに大型の捕食魚マグロや海鳥、海棲哺乳類がその小魚を食べるにつれ、プラスチック粒子とそれに結合した工業化学添加剤は生態学的ピラミッドを段階的に上っていく。海洋生物学者たちは、プラスチックが消化管を詰まらせずに物理的に通過した場合でさえ、偽の満腹感を生み出して本来の栄養摂取を減らし、成長や繁殖の成功率を低下させ得ると指摘している。",
+          "近年のサンプリングにより、マイクロプラスチックの経路は決して海だけに限られないことが確認された。農業用肥料として散布される下水汚泥が合成繊維を農地へもたらし、ミミズがそれを土壌深層へ引き込み、特定の根菜類は吸水の過程でナノサイズの粒子を取り込む。毒性学者たちは慢性的な低用量曝露が人体に及ぼす正確な長期健康基準値をまだ解明中だが、環境技術者たちは行動を起こすために最終的な臨床的確定を待つ必要はないと主張する。洗濯機内蔵のマイクロファイバーフィルター、交通量の多い道路沿いの雨水浸透ガーデン、丈夫な天然繊維衣料といった簡潔な上流対策により、微細プラスチックが生態系へ取り返しのつかないほど蓄積する前に排出を大幅に抑えられるのである。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "the base of the coastal and marine food web",
+              "high-altitude commercial airline passenger cabins",
+              "municipal recycling centers built for glass bottles",
+              "deep underground oil wells drilled beneath deserts"
+            ],
+            "choices_ja": [
+              "沿岸および海洋食物網の底辺",
+              "高高度を飛ぶ民間旅客機の客室",
+              "ガラス瓶向けに建設された自治体リサイクルセンター",
+              "砂漠の地下深くに掘削された油井"
+            ],
+            "answer": 1,
+            "explanation": "第1段落末尾で河川・河口へ流れ出た粒子がどこへ入るかを述べ、続く第2段落でムール貝・カキ・動物プランクトンが餌と誤認して摂取し食物連鎖を上る展開になる。よって「沿岸および海洋食物網の底辺」（1）が完璧につながる。",
+            "key_vocab": [
+              {
+                "en": "culprit",
+                "ja": "原因、元凶",
+                "pos": "名詞"
+              },
+              {
+                "en": "forage fish",
+                "ja": "餌となる小魚（イワシなど）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "accelerates coral reef growth around urban harbors",
+              "weakens growth rates and reproductive success in wildlife",
+              "converts synthetic rubber into harmless natural seaweed",
+              "improves migratory navigation among predatory seabirds"
+            ],
+            "choices_ja": [
+              "都市港湾周囲のサンゴ礁成長を加速させる",
+              "野生生物の成長率と繁殖成功率を低下させる",
+              "合成ゴムを無害な天然海藻へ変換する",
+              "捕食性海鳥の渡り航行能力を向上させる"
+            ],
+            "answer": 2,
+            "explanation": "偽の満腹感（false sensation of fullness）により本来の栄養摂取が減る結果として起こるのは、野生生物の成長率や繁殖成功率の低下（2）である。",
+            "key_vocab": [
+              {
+                "en": "additive",
+                "ja": "添加剤",
+                "pos": "名詞"
+              },
+              {
+                "en": "sensation",
+                "ja": "感覚",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "completely replace conventional municipal drinking water pipes",
+              "lower manufacturing expenses for synthetic fleece apparel",
+              "accumulate irreversibly throughout living ecological systems",
+              "force marine biologists to cancel coastal sampling expeditions"
+            ],
+            "choices_ja": [
+              "従来の自治体飲料水管を完全に置き換える",
+              "合成フリース衣料の製造コストを下げる",
+              "生きた生態系全体へ不可逆的に蓄積してしまう",
+              "海洋生物学者に沿岸サンプリング調査の中止を強いる"
+            ],
+            "answer": 3,
+            "explanation": "最終文は臨床的確定を待たずに上流対策（フィルター・雨水ガーデン・天然繊維）で排出を大幅に抑える目的を述べており、「生きた生態系全体へ取り返しのつかないほど蓄積する前に」（3）が最も自然。",
+            "key_vocab": [
+              {
+                "en": "sewage sludge",
+                "ja": "下水汚泥",
+                "pos": "名詞"
+              },
+              {
+                "en": "uptake",
+                "ja": "吸収、取り込み",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Testing the Four-Day Workweek Without Cutting Pay",
+        "paragraphs": [
+          "The standard forty-hour, five-day workweek is often treated as an eternal law of modern business, yet it was itself a bold twentieth-century labor reform that replaced punishing six-day factory shifts. Over the past five years, a fresh wave of coordinated six-month trials across the United Kingdom, Portugal, Iceland, and Japan has tested whether knowledge-economy organizations can move one step further to a '100-80-100' model: one hundred percent of pay for eighty percent of working hours, in exchange for a commitment to maintain ( 22 ).",
+          "Contrary to skeptics who predicted immediate revenue slumps, results from the landmark 2022–2023 British pilot involving sixty-one diverse organizations—from software startups and architecture studios to local fish-and-chip shops—were strikingly positive. More than ninety percent of participating employers chose to keep the four-day schedule after the trial ended. Managers reported that revenue held steady or edged slightly upward, sick leave declined sharply, and staff burnout scores plunged. Crucially, teams did not achieve these gains simply by cramming forty hours of frantic labor into four exhausting ten-hour days; instead, they systematically redesigned workflows by slashing recurring status meetings, batching email checks, and ( 23 ).",
+          "Still, labor economists warn against assuming that a four-day week transfers effortlessly to every corner of the economy. While design agencies and marketing teams hold ample room to prune unproductive meetings, sectors providing continuous physical presence—such as emergency hospital wards, elder-care homes, public elementary schools, and passenger railways—cannot simply compress five days of coverage into four without recruiting additional staff. In those essential industries, moving to shorter weeks requires staggered shift rosters and increased public budgets. Thus, the ongoing debate over shorter workweeks is forcing societies to examine not merely scheduling calendars, but how fairly productivity gains from modern automation are ( 24 )."
+        ],
+        "paragraph_translations": [
+          "標準的な週40時間・5日勤務は現代ビジネスの永遠の法則のように扱われがちだが、それ自体が過酷な週6日工場勤務に取って代わった20世紀の大胆な労働改革であった。過去5年間で、イギリス、ポルトガル、アイスランド、日本における一連の6か月間共同実証試験が、知識経済の組織がさらに一歩進んで「100-80-100」モデル――100％の業務成果・生産性を維持するという約束と引き換えに、80％の労働時間で100％の給与を支払う仕組み――へ移行できるかを検証してきた。",
+          "即座の売上急落を予測した懐疑派の予想に反し、ソフトウェアスタートアップや建築事務所から地元のフィッシュ・アンド・チップス店まで多様な61組織が参加した2022〜2023年の画期的なイギリス実証試験の結果は驚くほど良好だった。参加企業の9割以上が試験終了後も週4日勤務の継続を選んだのである。経営陣は売上が横ばいないし微増を維持し、病欠が急減し、社員の燃え尽き指数が急落したと報告した。決定的に重要なのは、チームが単に40時間分の慌ただしい労働を疲れ果てる10時間×4日に詰め込んで成果を出したのではなく、定例進捗会議を削減し、メール確認をまとめ処理し、集中的な単独作業のための「静寂時間帯」を設けることで業務手順を体系的に再設計した点にある。",
+          "もっとも労働経済学者たちは、週4日勤務が経済のあらゆる分野へ難なく当てはまると早合点すべきではないと警告している。デザイン会社やマーケティングチームには非生産的な会議を削る余地が十分にある一方、継続的な物理的常駐を要する分野――救急病棟、高齢者介護施設、公立小学校、旅客鉄道など――は追加人員を採用せずに5日分の稼働を4日に圧縮することはできない。こうした不可欠な産業で週労働時間を短縮するには、時差シフト編成と公的予算の拡充が必要になる。したがって週4日勤務をめぐる議論は、単なる勤務表の問題にとどまらず、現代の自動化が生み出す生産性向上の果実が社会全体でいかに公平に分配されるかを問い直させている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "one hundred percent of expected productivity and output",
+              "twice as many weekly in-person administrative meetings",
+              "mandatory overtime shifts during national holiday weeks",
+              "six-day factory schedules across manufacturing sectors"
+            ],
+            "choices_ja": [
+              "期待される生産性と成果の100％",
+              "2倍の回数の毎週の対面事務会議",
+              "国民の祝日週における義務的な残業シフト",
+              "製造業全体における週6日工場勤務表"
+            ],
+            "answer": 1,
+            "explanation": "「100-80-100」モデルとは「100％の給与・80％の労働時間・100％の生産性/成果」を指す。直前に one hundred percent of pay for eighty percent of working hours とあるので、3つ目の100に対応する（1）が正解。",
+            "key_vocab": [
+              {
+                "en": "punishing",
+                "ja": "過酷な、厳しい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "deliverable / output",
+                "ja": "成果、産出量",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "requiring employees to answer client calls on weekends",
+              "protecting uninterrupted daily blocks for focused deep work",
+              "eliminating paid sick leave for all full-time staff",
+              "cutting annual software budgets by twenty percent"
+            ],
+            "choices_ja": [
+              "従業員に週末の顧客電話対応を義務づけること",
+              "深い集中作業のための邪魔されない毎日の時間枠を守ること",
+              "すべての正社員の有給病欠を廃止すること",
+              "年間のソフトウェア予算を20％削減すること"
+            ],
+            "answer": 2,
+            "explanation": "10時間×4日に詰め込むのではなく、定例会議削減・メールまとめ処理と並ぶスマートな業務再設計として「集中作業用の邪魔されない時間枠の確保」（2）が最も論理的。",
+            "key_vocab": [
+              {
+                "en": "cram",
+                "ja": "詰め込む",
+                "pos": "動詞"
+              },
+              {
+                "en": "batch",
+                "ja": "まとめて一括処理する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "restricted exclusively to senior corporate executives",
+              "eliminated from public elementary schools and railways",
+              "measured solely by how many hours desks are occupied",
+              "shared equitably across both office and frontline workers"
+            ],
+            "choices_ja": [
+              "企業のシニア幹部のみに限定されるか",
+              "公立小学校や鉄道から排除されるか",
+              "机に座っている時間数だけで測定されるか",
+              "オフィス労働者と現場労働者の双方に公平に分配されるか"
+            ],
+            "answer": 4,
+            "explanation": "第3段落ではオフィス系業種（デザイン・マーケティング）と現場常駐系業種（病院・介護・学校・鉄道）の格差を論じているため、生産性向上の恩恵が双方に公平に分け合われるか（4）で結ぶのが最適。",
+            "key_vocab": [
+              {
+                "en": "staggered",
+                "ja": "時差をつけた、ずらした",
+                "pos": "形容詞"
+              },
+              {
+                "en": "roster",
+                "ja": "勤務表、シフト表",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Beyond Silk: The Oasis Networks of the Ancient Silk Road",
+        "paragraphs": [
+          "The romantic phrase 'Silk Road'—coined only in 1877 by the German geographer Ferdinand von Richthofen—often conjures an image of a single dusty highway along which camel caravans trekked unbroken from Xi'an to Rome carrying bolts of Chinese silk. Modern archaeological and textual scholarship paints a far richer and more decentralized picture. Rather than one continuous road, ancient Eurasian overland trade operated as an intricate web of mountain passes, desert oases, and steppe trails where almost no single merchant traveled the entire seven-thousand-kilometer expanse. Instead, goods changed hands through a relay of regional intermediaries linking Chang'an, Dunhuang, Samarkand, Merv, and Antioch.",
+          "Among the most pivotal yet historically overlooked brokers of this transcontinental relay were the Sogdians—an Iranian-speaking people whose homeland centered on the fertile oasis cities of Samarkand and Bukhara in modern Uzbekistan. Between the fourth and eighth centuries CE, Sogdian merchant families established permanent trading colonies stretching all the way into northern China, serving simultaneously as caravan organizers, moneylenders, translators, and diplomatic envoys. Excavated personal letters preserved in the dry sands near Dunhuang reveal a remarkably sophisticated commercial world complete with credit contracts, market price bulletins, and strict guild accountability.",
+          "Equally transformative was what traveled alongside luxury silk, Baltic amber, glassware, and Central Asian horses: ideas, crops, and technologies that quietly remade everyday life across three continents. Chinese papermaking techniques spread westward through Samarkand into the Abbasid Caliphate by the eighth century, lowering book-production costs and fueling golden eras of scholarship across Baghdad, Cairo, and Córdoba. Meanwhile, alfalfa, pomegranates, walnuts, and sesame moved eastward into Tang China, while Buddhist monasteries carved into oasis cliffs became multilingual translation hubs where Sanskrit, Sogdian, Tibetan, and Chinese scripts coexisted on the same parchment scrolls.",
+          "Yet overland connectivity carried vulnerabilities as well. Whenever nomadic confederations fractured, imperial borders closed, or droughts shrank oasis springs, caravan routes shifted rapidly toward safer maritime lanes across the Indian Ocean. Even more tragically, the same interconnected trade corridors that sped papermaking and astronomy across Eurasia also carried devastating epidemic diseases such as the fourteenth-century Black Death. Viewed in full perspective, the ancient Silk Road stands as humanity's earliest experiment in deep globalization—demonstrating both the creative vitality and the shared fragility of an interconnected world."
+        ],
+        "paragraph_translations": [
+          "「シルクロード」というロマンチックな言葉――1877年にドイツの地理学者フェルディナント・フォン・リヒトホーフェンによって初めて造られた――は、中国産絹の反物を積んだラクダの隊商が長安からローマまで一直線に旅した一本の埃っぽい街道を連想させがちである。しかし現代の考古学および文献研究は、はるかに豊かで分散的な姿を描き出している。古代ユーラシアの陸上交易は一本の連続道路ではなく、山岳峠・砂漠のオアシス・草原路が織りなす複雑な網の目として機能し、7,000キロの全行程を単一の商人が旅することはほとんどなかった。代わりに品物は長安、敦煌、サマルカンド、メルヴ、アンティオキアを結ぶ地域仲介者のリレーによって次々と手渡されたのである。",
+          "この大陸横断リレーにおいて最も重要な役割を果たしながら歴史的に見過ごされがちだった仲介者がソグド人――現在のウズベキスタンにある肥沃なオアシス都市サマルカンドとブハラを本拠地としたイラン系民族――である。西暦4世紀から8世紀にかけて、ソグド商人の一族は中国北部にまで及ぶ恒久的な商業居留地を築き、隊商の組織者、金融業者、翻訳者、外交使節の役割を同時に担った。敦煌付近の乾燥した砂の中から発掘された私信は、信用契約や市場価格情報、厳格な組合責任を備えた驚くほど高度な商業世界を明らかにしている。",
+          "高級な絹やバルト海産琥珀、ガラス器、中央アジアの駿馬とともに運ばれたものも同等に革新的だった。3大陸の日常を静かに作り替えた思想・作物・技術である。中国の製紙技術は8世紀までにサマルカンドを経てアッバース朝へ西方伝播し、書籍制作費を下げてバグダード、カイロ、コルドバにおける学問の黄金期を後押しした。一方、アルファルファ、ザクロ、クルミ、ゴマは東の唐代中国へもたらされ、オアシスの崖に掘られた仏教石窟寺院はサンスクリット語・ソグド語・チベット語・漢文が同じ巻物に共存する多言語翻訳拠点となった。",
+          "しかし陸上の連結性には脆弱性も伴った。遊牧民連合が分裂したり、帝国国境が閉鎖されたり、干ばつでオアシスの泉が枯れたりすると、隊商路は急速により安全なインド洋の海上航路へと移った。さらに痛ましいことに、製紙や天文学をユーラシア全域に速やかに伝えたのと同じ交易回廊が、14世紀の黒死病（ペスト）のような壊滅的な疫病をも運んだ。全体像で見れば、古代シルクロードは人類最古の深いグローバル化実験であり、相互接続された世界の創造的活力と共通の脆弱性の双方を示している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What common misconception about the Silk Road does the first paragraph correct?",
+            "question_ja": "第1段落はシルクロードに関するどのような一般的な誤解を正していますか。",
+            "choices": [
+              "That Ferdinand von Richthofen personally traveled from Xi'an to Rome",
+              "That individual merchants typically carried goods nonstop along a single highway",
+              "That Chinese silk was never traded as far west as Mediterranean cities",
+              "That oasis towns refused to let foreign caravans cross mountain passes"
+            ],
+            "choices_ja": [
+              "リヒトホーフェン自身が長安からローマまで旅したという誤解",
+              "単一の商人が一本の街道をノンストップで品物を運んだという誤解",
+              "中国の絹が地中海都市まで西へ運ばれることはなかったという誤解",
+              "オアシス都市が外国の隊商の山岳峠通過を拒んでいたという誤解"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'Rather than one continuous road, ancient Eurasian overland trade operated as an intricate web... where almost no single merchant traveled the entire seven-thousand-kilometer expanse. Instead, goods changed hands through a relay of regional intermediaries'",
+            "explanation": "第1段落より、一本の街道を単一の商人が全行程運んだわけではなく、複雑な網の目を地域仲介者のリレーで運ばれた（2）ことが誤解の訂正点である。",
+            "key_vocab": [
+              {
+                "en": "decentralized",
+                "ja": "分散型の、非中央集権的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "relay",
+                "ja": "リレー、中継体制",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the passage, what role did the Sogdians play between the fourth and eighth centuries CE?",
+            "question_ja": "本文によると、西暦4〜8世紀にかけてソグド人はどのような役割を果たしましたか。",
+            "choices": [
+              "They built maritime ports along the southern Indian Ocean coast.",
+              "They invented silk weaving inside monasteries near Dunhuang.",
+              "They operated trading colonies across Eurasia as key commercial and diplomatic brokers.",
+              "They closed imperial borders to protect oasis springs from droughts."
+            ],
+            "choices_ja": [
+              "インド洋南岸沿いに海上港湾を建設した。",
+              "敦煌付近の僧院内で絹織物を発明した。",
+              "ユーラシア各地に商業居留地を築き、商業・外交の主要仲介者として活躍した。",
+              "干ばつからオアシスの泉を守るため帝国国境を閉鎖した。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'Sogdian merchant families established permanent trading colonies stretching all the way into northern China, serving simultaneously as caravan organizers, moneylenders, translators, and diplomatic envoys.'",
+            "explanation": "第2段落より、ソグド人は中国北部まで恒久的な商業居留地を築き、隊商組織・金融・翻訳・外交使節を兼ねる主要仲介者として機能した（3）。",
+            "key_vocab": [
+              {
+                "en": "pivotal",
+                "ja": "中枢的な、極めて重要な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "envoy",
+                "ja": "使節、特使",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "How did the westward spread of Chinese papermaking affect cities such as Baghdad and Córdoba?",
+            "question_ja": "中国の製紙技術の西方伝播は、バグダードやコルドバといった都市にどのような影響を与えましたか。",
+            "choices": [
+              "It reduced the cost of producing books and spurred thriving scholarly eras.",
+              "It replaced all Sanskrit and Tibetan manuscripts with Chinese calligraphy.",
+              "It forced merchants to abandon oasis routes for maritime spice ships.",
+              "It led to a shortage of agricultural crops like sesame and walnuts."
+            ],
+            "choices_ja": [
+              "書籍制作費を下げ、学問の黄金期を後押しした。",
+              "サンスクリット語やチベット語の写本をすべて漢字書道に置き換えた。",
+              "商人にオアシス路を捨てて海上香辛料船へ移るよう強いた。",
+              "ゴマやクルミなどの農作物の不足を引き起こした。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'Chinese papermaking techniques spread westward through Samarkand into the Abbasid Caliphate by the eighth century, lowering book-production costs and fueling golden eras of scholarship across Baghdad, Cairo, and Córdoba.'",
+            "explanation": "第3段落より、製紙技術がサマルカンドを経て西へ伝わり、書籍制作費を下げてバグダード・カイロ・コルドバの学問黄金期を後押しした（1）。",
+            "key_vocab": [
+              {
+                "en": "fuel",
+                "ja": "（発展・活動などを）後押しする、勢いづける",
+                "pos": "動詞"
+              },
+              {
+                "en": "fragility",
+                "ja": "脆弱性、もろさ",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "The Inner Ecosystem: How the Gut Microbiome Shapes Human Health",
+        "paragraphs": [
+          "For much of modern medical history, bacteria inside the human body were viewed primarily as hostile invaders to be eliminated with disinfectants and antibiotics. Over the past twenty years, however, rapid advances in genomic sequencing have revolutionized biology by revealing that the human digestive tract hosts roughly thirty-eight trillion microorganisms—including thousands of species of bacteria, fungi, and viruses—collectively known as the gut microbiome. Rather than passive passengers, these microbial residents function almost like a newly discovered metabolic organ, outnumbering our own human cells in genetic diversity by more than a hundred to one.",
+          "One of the microbiome's most vital contributions lies in unlocking nutrients human enzymes cannot process alone. Our small intestine readily absorbs simple sugars and proteins, yet complex plant fibers found in oats, beans, onions, and leafy greens pass largely undigested into the colon. There, specialized anaerobic bacteria ferment those fibers into short-chain fatty acids such as butyrate. Butyrate serves as the primary energy source for cells lining the intestinal wall, reinforcing the mucus barrier that keeps harmful toxins out of the bloodstream while gently calming excessive systemic inflammation throughout the body.",
+          "Equally remarkable is the microbiome's continuous dialogue with the immune system and the central nervous system. Roughly seventy percent of the body's immune cells reside directly along the gut lining, where early-life exposure to diverse harmless microbes trains immune defenses to distinguish genuine threats from benign food proteins or pollen. Even more surprisingly, researchers studying the 'gut-brain axis' have mapped bidirectional chemical signaling along the vagus nerve—a major neural highway linking the abdomen to the brainstem. Gut bacteria synthesize or stimulate the production of key neurotransmitter precursors, including a vast share of the body's serotonin, prompting ongoing clinical trials into how targeted dietary shifts might complement conventional treatments for anxiety and mood disorders.",
+          "Yet this intricate inner ecosystem is surprisingly vulnerable to modern urbanized lifestyles. Comparative studies contrasting urban industrial populations with traditional agrarian communities show that residents consuming heavily ultra-processed diets—low in dietary fiber and rich in refined sugars and emulsifiers—often harbor thirty to forty percent fewer microbial species. Repeated courses of broad-spectrum antibiotics, chronic psychological stress, and poor sleep can further thin out beneficial strains, opening ecological niches linked to metabolic syndrome, allergies, and inflammatory bowel conditions.",
+          "As microbiome science captures public imagination, supermarket shelves have flooded with expensive probiotic capsules promising instant digestive balance. Gastroenterologists, however, advise healthy caution: most commercial probiotic pills contain only a handful of lab-grown strains that pass transiently through the gut without permanently colonizing it, and individual responses vary widely depending on a person's existing microbial baseline. By contrast, the most consistently proven strategy across clinical studies remains remarkably accessible—eating a wide variety of fiber-rich whole plants, legumes, and traditional fermented foods such as yogurt, kimchi, or miso, which steadily nourish the diverse beneficial communities already living inside us."
+        ],
+        "paragraph_translations": [
+          "現代医学史の大半において、人体内の細菌は主に消毒薬や抗生物質で排除すべき敵対的な侵入者と見なされてきた。しかし過去20年間で、ゲノム解読の急速な進歩により、人間の消化管には数千種の細菌・真菌・ウイルスを含む約38兆個の微生物が棲み、総称して「腸内マイクロバイオーム（腸内細菌叢）」と呼ばれることが明らかになり、生物学に革命をもたらした。これら微生物の住人は受動的な同乗者ではなく、遺伝的多様性で人間自身の細胞を100対1以上で上回る、新たに発見された代謝臓器のように機能している。",
+          "マイクロバイオームの最も重要な貢献の一つは、人間の消化酵素だけでは分解できない栄養素を引き出す点にある。小腸は単純な糖質やタンパク質を容易に吸収するが、オーツ麦・豆類・タマネギ・葉物野菜に含まれる複雑な植物繊維はほとんど未消化のまま大腸へ達する。そこで特殊な嫌気性細菌がそれらの繊維を発酵させ、酪酸などの短鎖脂肪酸を生成する。酪酸は腸壁を覆う細胞の主要エネルギー源となり、有害な毒素が血流に入るのを防ぐ粘液バリアを強化しつつ、全身の過剰な慢性炎症を穏やかに鎮める。",
+          "同等に注目すべきは、マイクロバイオームが免疫系および中枢神経系と絶えず行っている対話である。体内の免疫細胞のおよそ70％は腸壁に沿って直接存在し、幼少期に多様な無害微生物にさらされることで、免疫防御は本物の脅威と無害な食物タンパク質や花粉を見分ける訓練を受ける。さらに驚くべきことに、「脳腸相関（ガット・ブレイン軸）」を研究する科学者たちは、腹部と脳幹を結ぶ主要な神経幹線である迷走神経に沿った双方向の化学信号伝達を解明した。腸内細菌は体内のセロトニンの大半を含む主要な神経伝達物質前駆体の合成や生成促進に関わっており、的を絞った食事改善が不安障害や気分障害の従来治療をどう補完できるかを探る臨床試験が進行中である。",
+          "しかしこの精巧な体内生態系は、現代の都市化された生活様式に対して驚くほど脆弱である。都市の工業化社会の人々と伝統的な農耕社会の人々を比較した研究は、食物繊維が少なく精製糖や乳化剤を多く含む超加工食品中心の食事を摂る住民では、微生物の種数が30〜40％少ないことが多いと示している。広域スペクトル抗生物質の反復使用、慢性的心理ストレス、睡眠不足は善玉菌株をさらに減らし、メタボリックシンドロームやアレルギー、炎症性腸疾患に関連する生態的隙間を生じさせ得る。",
+          "マイクロバイオーム科学が世間の関心を集めるにつれ、スーパーの棚には即座の腸内バランス改善を謳う高価なプロバイオティクス・カプセルが溢れている。しかし消化器専門医は冷静な注意を呼びかける。市販のプロバイオティクス錠剤の大半はごく少数の実験室培養株しか含まず、腸内に永続定着せずに一時的に通過するだけであり、個人の反応も既存の腸内細菌基盤によって大きく異なるのだ。対照的に、臨床研究を通じて最も一貫して実証されている戦略は驚くほど身近なものである――多様な食物繊維豊富な丸ごとの植物・豆類、そしてヨーグルト・キムチ・味噌といった伝統的発酵食品を幅広く食べることで、すでに体内に棲む多様な有益菌群を着実に養うことである。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "How do intestinal bacteria convert complex plant fibers into benefits for the human body?",
+            "question_ja": "腸内細菌は複雑な植物繊維をどのように人体にとっての利益へと変換しますか。",
+            "choices": [
+              "By breaking them down inside the small intestine into simple refined sugars",
+              "By fermenting them in the colon into short-chain fatty acids like butyrate",
+              "By transforming dietary fibers directly into broad-spectrum antibiotics",
+              "By carrying undigested leaves straight into the bloodstream for energy"
+            ],
+            "choices_ja": [
+              "小腸内で単純な精製糖へと分解することで",
+              "大腸で発酵させ酪酸などの短鎖脂肪酸を生み出すことで",
+              "食物繊維を直接広域スペクトル抗生物質へ変換することで",
+              "未消化の葉を直接血流へ運んでエネルギーにすることで"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'specialized anaerobic bacteria ferment those fibers into short-chain fatty acids such as butyrate. Butyrate serves as the primary energy source for cells lining the intestinal wall'",
+            "explanation": "第2段落より、大腸の特殊な嫌気性細菌が複雑な植物繊維を発酵させて酪酸などの短鎖脂肪酸を作り出し、腸壁の栄養と粘液バリア強化・炎症鎮静に役立てる（2）。",
+            "key_vocab": [
+              {
+                "en": "anaerobic",
+                "ja": "嫌気性の（酸素を必要としない）",
+                "pos": "形容詞"
+              },
+              {
+                "en": "mucus barrier",
+                "ja": "粘液バリア",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What does the passage reveal about the 'gut-brain axis'?",
+            "question_ja": "本文は「脳腸相関（ガット・ブレイン軸）」について何を明らかにしていますか。",
+            "choices": [
+              "Dietary changes have already replaced all conventional treatments for mood disorders.",
+              "The vagus nerve carries bidirectional chemical signals connecting gut microbes and the brain.",
+              "Serotonin is produced exclusively inside the brainstem without microbial involvement.",
+              "Only seventy percent of adults possess a vagus nerve linking the abdomen to the brain."
+            ],
+            "choices_ja": [
+              "食事改善がすでに気分障害のあらゆる従来治療に取って代わったこと。",
+              "迷走神経が腸内微生物と脳を結ぶ双方向の化学信号を伝えていること。",
+              "セロトニンは微生物の関与なしに脳幹内だけで生成されること。",
+              "腹部と脳を結ぶ迷走神経を持つのは成人の70％だけであること。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'researchers studying the \"gut-brain axis\" have mapped bidirectional chemical signaling along the vagus nerve—a major neural highway linking the abdomen to the brainstem.'",
+            "explanation": "第3段落より、迷走神経（vagus nerve）に沿って腹部と脳幹を結ぶ双方向の化学信号伝達が起きており、腸内細菌がセロトニンなどの生成にも関わる（2）。",
+            "key_vocab": [
+              {
+                "en": "bidirectional",
+                "ja": "双方向の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "neurotransmitter",
+                "ja": "神経伝達物質",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "According to paragraph 4, what difference was observed between urban industrial groups and traditional agrarian communities?",
+            "question_ja": "第4段落によると、都市の工業化社会の人々と伝統的農耕社会の人々の間にはどのような違いが観察されましたか。",
+            "choices": [
+              "Urban residents eating ultra-processed diets often had significantly lower microbial diversity.",
+              "Traditional agrarian communities relied heavily on emulsifiers and refined sugars.",
+              "Urban populations carried twice as many beneficial gut bacteria due to cleaner water.",
+              "Agrarian diets caused higher rates of inflammatory bowel conditions and allergies."
+            ],
+            "choices_ja": [
+              "超加工食品を摂る都市住民は微生物の多様性が大幅に低いことが多かった。",
+              "伝統的農耕社会は乳化剤や精製糖に大きく依存していた。",
+              "都市住民は水が清潔なため有益な腸内細菌を2倍多く持っていた。",
+              "農耕社会の食事は炎症性腸疾患やアレルギーの発生率を高めた。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'residents consuming heavily ultra-processed diets—low in dietary fiber and rich in refined sugars and emulsifiers—often harbor thirty to forty percent fewer microbial species.'",
+            "explanation": "第4段落より、食物繊維が少なく超加工食品中心の都市住民は、微生物の種数が30〜40％少ないことが多い（1）。",
+            "key_vocab": [
+              {
+                "en": "agrarian",
+                "ja": "農耕の、農業の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "emulsifier",
+                "ja": "乳化剤",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why are gastroenterologists cautious about expensive commercial probiotic capsules?",
+            "question_ja": "消化器専門医が高価な市販のプロバイオティクス・カプセルに慎重な姿勢をとるのはなぜですか。",
+            "choices": [
+              "Commercial capsules contain harmful pathogens that attack the mucus barrier.",
+              "Fermented foods such as yogurt and miso cancel out probiotic effects.",
+              "Probiotic pills permanently alter human genetic diversity within two days.",
+              "They usually contain only a few temporary strains and cannot beat a diverse fiber-rich diet."
+            ],
+            "choices_ja": [
+              "市販カプセルには粘液バリアを攻撃する有害な病原体が含まれているから。",
+              "ヨーグルトや味噌などの発酵食品がプロバイオティクスの効果を打ち消すから。",
+              "プロバイオティクス錠剤は2日以内に人間の遺伝的多様性を永久に変えてしまうから。",
+              "通常ごく少数の通過株しか含まず、多様で繊維豊富な食事に及ばないから。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'most commercial probiotic pills contain only a handful of lab-grown strains that pass transiently through the gut without permanently colonizing it... the most consistently proven strategy... remains... eating a wide variety of fiber-rich whole plants, legumes, and traditional fermented foods'",
+            "explanation": "最終段落より、市販カプセルは少数の培養株が通過するだけで永続定着せず個人差も大きいため、多様な植物繊維や伝統発酵食品を摂るほうがはるかに確かな戦略である（4）。",
+            "key_vocab": [
+              {
+                "en": "transiently",
+                "ja": "一時的に、通過する形で",
+                "pos": "副詞"
+              },
+              {
+                "en": "colonize",
+                "ja": "定着する、コロニーを形成する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Over the past few years, an increasing number of companies in Europe, Asia, and North America have begun piloting a four-day workweek while keeping full-time employee pay unchanged. Once viewed as an unrealistic luxury limited to tiny creative startups, reduced workweeks are now being evaluated seriously by mid-sized manufacturers, financial consultancies, and regional municipal agencies.",
+        "Proponents cite compelling productivity and well-being improvements recorded during recent national trials. When given an extra day off each week, employees report dramatically lower stress, fewer medical absences, and stronger focus during working hours. Employers also discover unexpected operational gains: to meet deadlines in four days, teams eliminate unnecessary meetings, streamline internal approvals, and experience far lower staff turnover, cutting expensive hiring and training outlays.",
+        "Nevertheless, transitioning permanently to a four-day schedule poses substantial practical difficulties across many sectors. Customer-facing businesses, hospitals, and logistics warehouses that must stay open five to seven days a week often face steep payroll increases if they hire additional workers to cover rotating shifts. Furthermore, some employees in high-pressure corporate roles complain that compressing five days of client expectations into four intensifies daily workloads rather than improving work-life balance."
+      ],
+      "source_translations": [
+        "ここ数年、欧州・アジア・北米でますます多くの企業が、正社員の給与を据え置いたまま週4日勤務の実証実験を始めている。かつては小さなクリエイティブ系スタートアップに限られた非現実的な贅沢とみなされていた労働時間短縮は、現在では中堅製造業、金融コンサルティング会社、地方自治体でも真剣に評価されている。",
+        "支持者たちは、近年の全国実証試験で記録された説得力ある生産性と幸福度の向上を挙げている。毎週もう1日の休日を得ることで、従業員はストレスの大幅軽減、病欠の減少、勤務時間中の集中力向上を報告している。雇用主も予想外の運用上の利益を見出している。4日間で締切を守るため、チームは不要な会議を削り、社内承認を簡素化し、離職率が大きく下がることで高額な採用・研修費を削減できるのだ。",
+        "もっとも、週4日勤務へ恒久的に移行することは多くの業種で大きな実務的困難を伴う。週5〜7日営業し続けなければならない接客業、病院、物流倉庫では、交代シフトを埋めるため追加人員を雇えば人件費が急増しがちだ。さらに、重圧の大きい企業職の一部の社員は、5日分の顧客期待を4日に押し込むことで、ワークライフバランス改善どころか日々の業務負荷が高まると不満を述べている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：欧米やアジアの多様な業種・自治体で、給与据え置きの週4日勤務の実証導入が広がっている。",
+          "keywords": [
+            "four-day",
+            "workweek",
+            "same pay",
+            "piloting",
+            "companies"
+          ],
+          "keywords_en": [
+            "four-day",
+            "workweek",
+            "same pay",
+            "piloting",
+            "companies"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、従業員のストレス減・病欠減・集中力向上に加え、会議削減や業務効率化、離職率低下による採用費削減がある。",
+          "keywords": [
+            "stress",
+            "focus",
+            "meetings",
+            "turnover",
+            "hiring"
+          ],
+          "keywords_en": [
+            "stress",
+            "focus",
+            "meetings",
+            "turnover",
+            "hiring"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、連続稼働が必要な業種での増員に伴う人件費上昇と、5日分の業務を4日に圧縮することによる日々の過重負荷がある。",
+          "keywords": [
+            "payroll",
+            "shifts",
+            "hiring",
+            "workload",
+            "pressure"
+          ],
+          "keywords_en": [
+            "payroll",
+            "shifts",
+            "hiring",
+            "workload",
+            "pressure"
+          ]
+        }
+      ],
+      "model_answer": "Growing numbers of diverse organizations are testing four-day schedules without reducing wages. This shift lowers worker exhaustion and absenteeism while motivating teams to trim pointless meetings, simplify procedures, and retain experienced personnel. Yet permanent adoption remains difficult for hospitals, shops, and logistics centers needing continuous coverage, where extra staffing raises labor costs. Moreover, squeezing five days of demanding tasks into four can heighten daily workplace pressure.",
+      "model_answer_ja": "多様な組織が賃金を下げずに週4日勤務を試験導入する動きが広がっている。この移行は従業員の疲労や欠勤を減らす一方、チームに無意味な会議削減・手続き簡素化・熟練人材の定着を促す。しかし継続的な稼働を要する病院・店舗・物流拠点では追加採用で人件費が膨らむため恒久化が難しい。さらに5日分の厳しい業務を4日に詰め込むと日々の職場負担がかえって高まり得る。",
+      "explanation": "【要約のポイント（66語）】①第1段落（companies / four-day workweek / pay unchanged → diverse organizations / four-day schedules without reducing wages）を1文に凝縮。②第2段落の従業員側・企業側双方のメリット（疲労・欠勤減、会議削減・手続き簡素化・人材定着）を1文で網羅。③第3段落は Yet / Moreover でつなぎ、連続稼働業種の人件費増と4日圧縮による日々の負担増を的確に言い換えている。5語以上の連続コピーはゼロ。",
+      "useful_expressions": [
+        {
+          "en": "Growing numbers of diverse organizations are testing ...",
+          "ja": "ますます多くの多様な組織が〜を試験導入している"
+        },
+        {
+          "en": "This shift lowers ... while motivating teams to ...",
+          "ja": "この移行は〜を下げつつ、チームに…するよう促す"
+        },
+        {
+          "en": "Yet permanent adoption remains difficult for ... needing ...",
+          "ja": "しかし〜を要する…にとって恒久導入は依然困難である"
+        },
+        {
+          "en": "squeezing five days of demanding tasks into four can heighten ...",
+          "ja": "5日分の厳しい業務を4日に詰め込むと〜を高めかねない"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments require washing machine manufacturers to install microplastic-capture filters in all new machines?",
+      "topic_ja": "政府は洗濯機メーカーに対し、すべての新型洗濯機にマイクロプラスチック捕集フィルターを内蔵することを義務づけるべきか。",
+      "points": [
+        "Environmental impact",
+        "Consumer cost",
+        "Manufacturing innovation",
+        "Public health"
+      ],
+      "model_answer_agree": "I agree that governments should require appliance makers to equip all new washing machines with built-in microplastic filters. Stopping synthetic fiber pollution at the household drain is both practical and urgent.\n\nFirst, regarding environmental impact, domestic laundry is one of the largest sources of microplastics entering rivers and coastal waters. Because standard sewage plants cannot trap microscopic polyester fibers, capturing them inside washing machines before drainage protects shellfish, fish, and fragile marine food webs.\n\nSecond, such legislation safeguards public health. Microplastics climbing the marine food chain increasingly appear in seafood, salt, and tap water. Although scientists are still studying long-term toxicity, acting preventively reduces unnecessary human exposure to persistent synthetic chemicals.\n\nIn conclusion, mandating built-in laundry filters is a straightforward, high-impact policy that defends both ocean ecosystems and human well-being.",
+      "model_answer_agree_ja": "私は、政府が家電メーカーに対し、すべての新型洗濯機にマイクロプラスチック捕集フィルターを内蔵することを義務づけるべきだという意見に賛成である。家庭の排水口で合成繊維汚染を食い止めることは実用的かつ喫緊の課題である。\n\n第一に、環境への影響の観点では、家庭の洗濯は河川や沿岸水域へ流入するマイクロプラスチックの最大級の発生源の一つである。通常の下水処理場は微小なポリエステル繊維を捕集できないため、排水前に洗濯機内で捕らえることで貝類・魚類・脆弱な海洋食物網を守れる。\n\n第二に、このような法制化は公衆衛生を守る。海洋食物連鎖を上るマイクロプラスチックは魚介類や塩、水道水からますます検出されている。科学者たちは長期毒性をまだ研究中だが、予防的に行動することで残留性合成化学物質への不要な人体曝露を減らせる。\n\n結論として、洗濯機内蔵フィルターの義務化は海洋生態系と人々の健康の双方を守る簡潔で効果の高い政策である。",
+      "model_answer_disagree": "I disagree with forcing washing machine manufacturers to install microplastic filters in every new unit. While curbing plastic fibers matters, a universal appliance mandate carries serious practical drawbacks.\n\nFirst, from the standpoint of consumer cost, adding complex filtration pumps and replaceable cartridges would noticeably raise retail prices and recurring maintenance expenses for households. Lower-income families needing to replace broken washers would shoulder the heaviest financial burden, while improperly emptied cartridges might still end up leaking fibers into landfills.\n\nSecond, focusing solely on appliances overlooks broader manufacturing innovation at the textile source. Clothing makers can dramatically reduce shedding by designing tightly woven fabrics and switching toward durable natural fibers such as cotton, linen, and wool.\n\nTherefore, rather than inflating household appliance costs, governments should regulate textile shedding standards and upgrade municipal wastewater filtration.",
+      "model_answer_disagree_ja": "私は、洗濯機メーカーにすべての新型機へマイクロプラスチックフィルターを内蔵させる義務づけには反対である。プラスチック繊維の削減は重要だが、一律の家電義務化には深刻な実務上の欠点がある。\n\n第一に、消費者コストの観点では、複雑なろ過ポンプや交換式カートリッジの追加は小売価格と家庭の継続的な維持費を顕著に押し上げる。故障した洗濯機を買い替える必要のある低所得世帯が最も重い経済的負担を負う一方、適切に処分されないカートリッジは結局埋立地へ繊維を漏出させかねない。\n\n第二に、家電のみに焦点を当てると繊維の発生源におけるより広範な製造革新が見落とされる。衣料品メーカーは高密度な織り方の採用や、綿・麻・羊毛といった丈夫な天然繊維への転換によって抜け落ちを劇的に減らせる。\n\nしたがって、家庭用家電の価格を押し上げるのではなく、政府は衣料品の繊維脱落基準を規制し、自治体の下水ろ過設備を高度化すべきである。",
+      "explanation": "【大学中級レベル（120〜150語）の構成ガイド】賛成例では「Environmental impact（家庭洗濯からの海洋流入阻止）」と「Public health（食物連鎖を通じた人体曝露の予防的削減）」を活用。反対例では「Consumer cost（低所得世帯への価格・維持費負担とカートリッジ処分課題）」と「Manufacturing innovation（衣料メーカー側の織物改善・天然繊維転換）」を展開し、代替策を提示している。4段落構成・語数範囲（120–150語）を厳守している。",
+      "useful_expressions": [
+        {
+          "en": "Stopping ... at the household drain is both practical and urgent",
+          "ja": "家庭の排水口で〜を食い止めることは実用的かつ喫緊である"
+        },
+        {
+          "en": "acting preventively reduces unnecessary human exposure to ...",
+          "ja": "予防的に行動することで〜への不要な人体曝露を減らせる"
+        },
+        {
+          "en": "would shoulder the heaviest financial burden",
+          "ja": "最も重い経済的負担を背負うことになるだろう"
+        },
+        {
+          "en": "rather than inflating household appliance costs, governments should ...",
+          "ja": "家電コストを押し上げるのではなく、政府は…すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, your design agency just wrapped up its six-month four-day workweek trial, right? Are you keeping it?",
+            "ja": "トム、あなたのデザイン会社は6か月間の週4日勤務試験をちょうど終えたところよね？継続するの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Definitely—our client satisfaction scores actually went up, and everyone's much less burned out on Mondays.",
+            "ja": "間違いなく続けるよ。顧客満足度スコアはむしろ上がったし、月曜日の皆の疲労感もずっと減ったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So does the whole office shut down every Friday now?",
+            "ja": "じゃあ今は毎週金曜日にオフィス全体が閉まるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We tried that the first month, but overseas clients panicked when nobody answered urgent print revisions on Fridays. Now half the staff takes Wednesdays off and the other half takes Fridays, so the studio stays staffed all week.",
+            "ja": "最初の1か月はそうしてみたんだけど、金曜日に緊急の印刷修正へ誰も返事しないと海外クライアントが慌てちゃってね。今は半分の社員が水曜休み、残りの半分が金曜休みにして、スタジオは平日ずっと稼働しているよ。"
+          }
+        ],
+        "question": "Why did the man's agency stop closing completely on Fridays?",
+        "question_ja": "男性の会社が金曜日の全面休業をやめたのはなぜですか。",
+        "choices": [
+          "Employees preferred working five shorter days instead of four.",
+          "Overseas clients needed urgent support on Fridays.",
+          "Client satisfaction scores dropped during the first month.",
+          "Half the staff wanted to work overtime on Wednesdays."
+        ],
+        "choices_ja": [
+          "従業員が4日勤務より短い5日勤務を好んだから。",
+          "海外クライアントが金曜日に緊急の対応を必要としたから。",
+          "最初の1か月で顧客満足度スコアが下がったから。",
+          "社員の半分が水曜日に残業することを望んだから。"
+        ],
+        "answer": 2,
+        "explanation": "金曜全面休業にすると海外クライアントの緊急修正依頼に対応できず慌てさせたため、水曜休みと金曜休みの交代制に変えた（2）。",
+        "key_vocab": [
+          {
+            "en": "wrap up",
+            "ja": "終了する、完了する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "staffed",
+            "ja": "人員が配置された、稼働中の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you pick up one of those external microplastic filters for your apartment washing machine?",
+            "ja": "アパートの洗濯機用に、あの外付けマイクロプラスチックフィルターを買ったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I wanted to, since I wash fleece hiking gear almost every weekend, so I ordered one online last week.",
+            "ja": "毎週末フリースの登山着を洗うから欲しくて、先週ネットで注文したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Nice! Was it easy to hook up to the drain hose?",
+            "ja": "いいね！排水ホースへの取り付けは簡単だった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, when I measured the laundry closet, there wasn't enough wall space to mount the wall bracket—so I returned it and switched to washing synthetics inside a fine-mesh capture bag instead.",
+            "ja": "実は洗濯機置き場を測ったら、壁掛け金具を取り付ける壁の余裕がなくてね。それで返品して、代わりに合成繊維の服を極細メッシュ捕集袋に入れて洗う方法に切り替えたの。"
+          }
+        ],
+        "question": "Why did the woman return the external filter?",
+        "question_ja": "女性が外付けフィルターを返品した理由は何ですか。",
+        "choices": [
+          "Her laundry closet lacked wall space to install the mounting bracket.",
+          "The filter tore her fleece hiking jackets during washing.",
+          "Her landlord prohibited any changes to the apartment drain hose.",
+          "She stopped wearing polyester and fleece clothing altogether."
+        ],
+        "choices_ja": [
+          "洗濯機置き場に固定金具を取り付ける壁面スペースがなかったから。",
+          "洗濯中にフィルターがフリース登山着を傷めたから。",
+          "大家が排水ホースへの変更を一切禁止していたから。",
+          "ポリエステルやフリースの衣類を着るのを完全にやめたから。"
+        ],
+        "answer": 1,
+        "explanation": "洗濯機置き場に壁掛け金具を取り付ける壁面スペースがなかった（wasn't enough wall space to mount the wall bracket）ため返品し捕集袋へ切り替えた（1）。",
+        "key_vocab": [
+          {
+            "en": "hook up",
+            "ja": "接続する、取り付ける",
+            "pos": "句動詞"
+          },
+          {
+            "en": "bracket",
+            "ja": "取り付け金具、ブラケット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Chen, I'm preparing my presentation on Silk Road oasis architecture, and I'm fascinated by those fortified desert inns.",
+            "ja": "チェン教授、シルクロードのオアシス建築に関する発表を準備しているのですが、あの要塞化された砂漠の宿に魅了されました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ah, the caravanserais! They were usually spaced about thirty kilometers apart—precisely one day's journey for a loaded camel caravan.",
+            "ja": "ああ、キャラバンサライだね！通常約30キロ間隔で建てられていたんだ――荷を積んだラクダ隊商のちょうど1日分の行程さ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did merchants have to pay steep nightly lodging fees to stay inside the courtyard walls?",
+            "ja": "商人たちは中庭の城壁内に泊まるため高額な宿泊料を払わなければならなかったのですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Surprisingly, no—under several medieval rulers, up to three nights of shelter and water were completely free to encourage trade, since rulers recouped far more revenue through customs duties at the city gates.",
+            "ja": "驚くことに違うんだよ。中世のいくつかの統治者のもとでは、交易を促すため3泊までの宿泊と水は完全無料だった。統治者は城門での関税のほうがはるかに大きな税収になったからね。"
+          }
+        ],
+        "question": "Why did some medieval rulers offer free stays at caravanserais?",
+        "question_ja": "中世の一部の統治者がキャラバンサライでの無料宿泊を提供したのはなぜですか。",
+        "choices": [
+          "Caravan merchants rarely carried coins across desert passes.",
+          "The inns were located too far apart for paid security guards.",
+          "Encouraging trade brought in much greater tax revenue at city gates.",
+          "Buddhist monasteries paid all lodging expenses for traveling scholars."
+        ],
+        "choices_ja": [
+          "隊商の商人が砂漠の峠越えで硬貨を持ち歩くことがめったになかったから。",
+          "宿同士が離れすぎて有料警備員を置けなかったから。",
+          "交易を促すことで城門の関税からずっと大きな税収が得られたから。",
+          "仏教僧院が旅する学者の宿泊費をすべて負担していたから。"
+        ],
+        "answer": 3,
+        "explanation": "統治者は城門での関税（customs duties at the city gates）でずっと大きな歳入を回収できたため、交易促進のために3泊まで無料にした（3）。",
+        "key_vocab": [
+          {
+            "en": "recoup",
+            "ja": "回収する、取り戻す",
+            "pos": "動詞"
+          },
+          {
+            "en": "customs duties",
+            "ja": "関税",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hey Rachel, why are you buying six different kinds of beans, nuts, and vegetables at the farmer's market today? Hosting a dinner party?",
+            "ja": "ねえレイチェル、今日ファーマーズマーケットで豆やナッツや野菜を6種類も買っているの？夕食会でも開くの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No, I'm trying that 'thirty different plants a week' challenge my nutritionist mentioned for gut microbiome diversity.",
+            "ja": "ううん、栄養士さんから聞いた腸内細菌多様性のための「週30種類の植物チャレンジ」を試しているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Thirty plants in seven days sounds impossible—I barely eat five vegetables a week!",
+            "ja": "7日間で30種類の植物なんて無理そうだよ。僕なんて週に5種類の野菜もやっとだよ！"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It's way easier than it sounds because whole grains, herbs, spices, seeds, and fermented soy like miso all count too—putting sesame seeds, ginger, and scallions on brown rice already knocks out four in one bowl.",
+            "ja": "聞くよりずっと簡単よ。全粒穀物やハーブ、スパイス、種実類、味噌みたいな発酵大豆も全部数に入るから、玄米にごま・しょうが・ねぎをのせるだけで1杯で4種類クリアできるのよ。"
+          }
+        ],
+        "question": "Why does the woman say the thirty-plant challenge is easier than it sounds?",
+        "question_ja": "女性が「30種類の植物チャレンジ」は聞くより簡単だと言うのはなぜですか。",
+        "choices": [
+          "Participants have a full month rather than a single week.",
+          "Commercial probiotic pills count as ten different plants each.",
+          "Farmer's markets sell pre-mixed bowls containing thirty vegetables.",
+          "Grains, herbs, spices, seeds, and fermented plant foods all count toward the total."
+        ],
+        "choices_ja": [
+          "参加者に1週間ではなく丸1か月の期間があるから。",
+          "市販のプロバイオティクス錠剤1粒が植物10種類分として数えられるから。",
+          "ファーマーズマーケットが30種野菜入りボウルを売っているから。",
+          "穀物・ハーブ・スパイス・種実類・発酵植物食品もすべて合計に数えられるから。"
+        ],
+        "answer": 4,
+        "explanation": "全粒穀物・ハーブ・スパイス・種実類・味噌などの発酵大豆もすべて30種類にカウントされるため（4）聞くより簡単だと説明している。",
+        "key_vocab": [
+          {
+            "en": "knock out",
+            "ja": "手早く片づける、達成する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "scallion",
+            "ja": "わけぎ、青ねぎ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Ota, how did our regional river microplastic survey turn out after the autumn rainstorms?",
+            "ja": "太田先生、秋の暴風雨の後に行った地域河川のマイクロプラスチック調査はどうなりましたか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Surprisingly, synthetic clothing fibers stayed fairly steady, yet black tire-wear particles jumped nearly fourfold right below the interstate overpass.",
+            "ja": "驚くことに、合成衣料の繊維はほぼ横ばいだったのに、州間高速道路の高架下すぐの地点で黒いタイヤ摩耗粒子が4倍近くに跳ね上がったんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Whoa—is the city planning to build concrete settling tanks under the highway drains?",
+            "ja": "わあ、市は高速道路の排水口の下にコンクリート沈殿槽を建てる予定なんですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, they're testing planted bioretention rain gardens along the exit ramps first—studies in Washington State showed soil and compost beds trap over ninety percent of tire dust at a fraction of the cost.",
+            "ja": "実は、まず出口ランプ沿いに植栽型の雨水浸透ガーデンを試すんだ。ワシントン州の研究で、土と堆肥の層がずっと安い費用でタイヤ粉塵の9割以上を捕集すると示されたからね。"
+          }
+        ],
+        "question": "What solution is the city testing first to capture highway tire particles?",
+        "question_ja": "市は高速道路のタイヤ粒子を捕集するためにまずどのような対策を試験していますか。",
+        "choices": [
+          "Planted soil-and-compost rain gardens along highway exit ramps",
+          "Large underground concrete settling tanks beneath the river",
+          "A ban on rubber automobile tires during autumn rainstorms",
+          "Built-in filters inside nearby apartment washing machines"
+        ],
+        "choices_ja": [
+          "高速道路の出口ランプ沿いに設けた土壌・堆肥の植栽雨水ガーデン",
+          "河川の地下に設けた大型コンクリート沈殿槽",
+          "秋の暴風雨期間中のゴム製自動車タイヤの禁止",
+          "近隣アパートの洗濯機内蔵フィルター"
+        ],
+        "answer": 1,
+        "explanation": "出口ランプ沿いに植栽型の雨水浸透ガーデン（planted bioretention rain gardens）をまず試験すると述べている（1）。",
+        "key_vocab": [
+          {
+            "en": "fourfold",
+            "ja": "4倍の・4倍に",
+            "pos": "副詞"
+          },
+          {
+            "en": "overpass",
+            "ja": "高架橋、陸橋",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sofia, I heard our hospital's outpatient pharmacy is switching to a rotating four-day schedule next quarter. Are you excited?",
+            "ja": "ソフィア、うちの病院の外来薬局が来四半期からローテーション制の週4日勤務に切り替わるって聞いたよ。楽しみかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Mostly yes, though I'm a little hesitant about the daily hours. Unlike the marketing department, we're moving to four ten-hour shifts rather than cutting total hours to thirty-two.",
+            "ja": "だいたいは嬉しいんだけど、1日の勤務時間についてはちょっと迷っているの。マーケティング部と違って、総労働時間を32時間に減らすんじゃなく10時間×4日に移るから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ooh, ten hours on your feet filling prescriptions can be brutal by seven p.m.",
+            "ja": "うわあ、午後7時まで立ちっぱなしで10時間調剤するのはきついかもしれないね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exactly—having every Wednesday free to attend my ceramic class will be amazing, as long as we keep our staggered lunch breaks intact so nobody makes a dispensing mistake late in the afternoon.",
+            "ja": "そうなの。毎週水曜日に陶芸教室へ行けるのは最高だけど、午後遅くに調剤ミスが起きないよう交代制の昼休みがきちんと守られることが条件ね。"
+          }
+        ],
+        "question": "Why does the woman have mixed feelings about the new pharmacy schedule?",
+        "question_ja": "女性が新しい薬局の勤務形態に複雑な感情を抱いているのはなぜですか。",
+        "choices": [
+          "Her total weekly salary will be reduced by twenty percent.",
+          "Working ten-hour shifts could be tiring and risk late-day errors.",
+          "She will no longer be able to attend her Wednesday ceramic class.",
+          "The outpatient pharmacy will close completely on Wednesdays."
+        ],
+        "choices_ja": [
+          "週あたりの総給与が20％削減されるから。",
+          "10時間シフトは疲労が大きく、夕方遅くの調剤ミスにつながりかねないから。",
+          "水曜日の陶芸教室に通えなくなるから。",
+          "外来薬局が毎週水曜日に全面休業になるから。"
+        ],
+        "answer": 2,
+        "explanation": "総時間を減らすのではなく10時間×4日の圧縮シフトになるため、立ち仕事の疲労や夕方遅くの調剤ミスへの懸念（2）がある。",
+        "key_vocab": [
+          {
+            "en": "dispensing mistake",
+            "ja": "調剤ミス",
+            "pos": "名詞"
+          },
+          {
+            "en": "intact",
+            "ja": "損なわれずに、そのまま保たれて",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, have you seen the Silk Road manuscript exhibition at the National Gallery yet?",
+            "ja": "ケン、国立ギャラリーのシルクロード写本展、もう見た？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I went Thursday afternoon and spent two hours staring at those eighth-century Sogdian merchant letters—the handwriting looked almost as crisp as if it had been inked yesterday!",
+            "ja": "木曜の午後に行って、8世紀のソグド商人の手紙を2時間も見入ってしまったよ。筆跡が昨日インクで書かれたみたいに鮮明だった！"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm dying to go this Sunday. Did they allow photography inside the dim manuscript rooms?",
+            "ja": "今週日曜日に絶対行きたいの。暗い写本室の中で写真撮影は許可されていた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "No phones or cameras at all in the parchment gallery to prevent light fading, though the gallery's website offers free ultra-zoom digital scans of every single letter with side-by-side English translations.",
+            "ja": "光による退色を防ぐため羊皮紙展示室はスマホもカメラも全面禁止だったよ。でもギャラリーのウェブサイトに、全手紙の超高倍率デジタルスキャンと対訳英語が無料で載っているよ。"
+          }
+        ],
+        "question": "What does the man tell the woman about the manuscript gallery?",
+        "question_ja": "男性は写本展示室について女性に何を伝えていますか。",
+        "choices": [
+          "The exhibition closes permanently before this Sunday.",
+          "Flash-free smartphone photos are permitted for personal study.",
+          "No photography is allowed inside, but high-resolution scans are free online.",
+          "English translations are sold exclusively in the printed museum catalog."
+        ],
+        "choices_ja": [
+          "展覧会は今週日曜日前に永久終了する。",
+          "個人学習目的ならフラッシュなしのスマホ撮影が許可されている。",
+          "館内撮影は全面禁止だが、高精細スキャンがオンラインで無料公開されている。",
+          "英訳は印刷版ミュージアム図録でのみ販売されている。"
+        ],
+        "answer": 3,
+        "explanation": "光退色防止のため撮影は全面禁止だが、ウェブサイトで超高倍率スキャンと英訳が無料公開されている（3）。",
+        "key_vocab": [
+          {
+            "en": "crisp",
+            "ja": "くっきりした、鮮明な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "side-by-side",
+            "ja": "並列の、対訳形式の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Doctor, I just finished a ten-day course of antibiotics for a sinus infection. Should I buy the strongest probiotic supplement at the pharmacy to restore my gut bacteria?",
+            "ja": "先生、副鼻腔炎に対する10日間の抗生物質を飲み終えたところです。腸内細菌を回復させるために、薬局で一番強力なプロバイオティクスサプリを買うべきでしょうか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, several recent clinical studies showed that high-dose single-strain probiotic pills can sometimes slow down the return of your own native gut microbes after antibiotics.",
+            "ja": "実は、近年の複数の臨床研究で、抗生物質後に高用量の単一株プロバイオティクス錠剤を飲むと、かえってご自身の本来の腸内細菌の回復が遅れる場合があると示されているんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? I always assumed pills were the fastest fix. What should I do instead?",
+            "ja": "本当ですか？錠剤が一番手っ取り早いと思い込んでいました。代わりに何をすべきでしょう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Focus over the next few weeks on plenty of oats, bananas, lentils, and a small daily serving of plain live-culture yogurt or kefir—that feeds the diverse friendly strains already rebounding inside you.",
+            "ja": "これから数週間は、オーツ麦、バナナ、レンズ豆をたっぷり摂り、生きた菌を含む無糖ヨーグルトやケフィアを毎日少量取り入れることに集中してください。すでに回復しつつある多様な善玉菌を養ってくれますよ。"
+          }
+        ],
+        "question": "What does the doctor advise the man to do after finishing his antibiotics?",
+        "question_ja": "抗生物質を飲み終えた男性に対し、医師は何をするよう助言していますか。",
+        "choices": [
+          "Take a high-dose single-strain probiotic supplement for two weeks.",
+          "Avoid yogurt and oats until his stomach feels completely normal.",
+          "Start another ten-day antibiotic prescription just to be safe.",
+          "Support his native gut microbes with fiber-rich foods and fermented dairy."
+        ],
+        "choices_ja": [
+          "高用量の単一株プロバイオティクスサプリを2週間服用する。",
+          "胃腸が完全に元に戻るまでヨーグルトとオーツ麦を避ける。",
+          "念のためさらに10日間の抗生物質処方を開始する。",
+          "食物繊維豊富な食品と発酵乳製品で本来の腸内細菌の回復を支える。"
+        ],
+        "answer": 4,
+        "explanation": "高用量サプリではなく、オーツ麦・バナナ・レンズ豆などの食物繊維豊富な食品とヨーグルト・ケフィアなどの発酵乳製品で本来の腸内細菌を養うよう勧めている（4）。",
+        "key_vocab": [
+          {
+            "en": "sinus infection",
+            "ja": "副鼻腔炎",
+            "pos": "名詞"
+          },
+          {
+            "en": "rebound",
+            "ja": "回復する、立ち直る",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed our university's outdoor club stopped selling synthetic fleece pullovers in the campus bookstore?",
+            "ja": "うちの大学のアウトドア部が、大学生協で合成フリースのプルオーバーを販売するのをやめたのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, the sustainability committee tested wash-water samples from the dorm laundry rooms and found fleece jackets shed far more microfibers than tightly knit wool or cotton.",
+            "ja": "うん、サステナビリティ委員会が寮の洗濯室の排水サンプルを検査したら、フリースジャケットは目の詰まったウールや綿よりずっと多くマイクロファイバーを落とすことが分かったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So did they switch the club uniform entirely to merino wool?",
+            "ja": "それで部のユニフォームを全部メリノウールに切り替えたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They offered merino pullovers for new members, while encouraging returning students to keep wearing the fleece jackets they already own—since throwing away usable gear creates even more waste.",
+            "ja": "新入生向けにはメリノウール製を用意したけど、上級生にはすでに持っているフリースを着続けるよう勧めているよ。まだ使える装備を捨てるほうがもっとごみを増やすからね。"
+          }
+        ],
+        "question": "What did the outdoor club advise returning students to do?",
+        "question_ja": "アウトドア部は上級生（既存部員）にどうするよう勧めましたか。",
+        "choices": [
+          "Keep using the fleece pullovers they already own rather than discarding them.",
+          "Donate all synthetic hiking gear to the campus sustainability committee.",
+          "Purchase new merino wool uniforms before the autumn semester.",
+          "Stop using the dormitory laundry rooms for woolen sweaters."
+        ],
+        "choices_ja": [
+          "すでに持っているフリースを捨てずにそのまま着続けること。",
+          "すべての合成繊維登山着をサステナビリティ委員会へ寄付すること。",
+          "秋学期前に新しいメリノウール製ユニフォームを購入すること。",
+          "ウールのセーターに寮の洗濯室を使わないこと。"
+        ],
+        "answer": 1,
+        "explanation": "まだ使える装備を捨てるほうがごみを増やすため、既存部員にはすでに持っているフリースを着続ける（keep wearing the fleece jackets they already own）よう勧めた（1）。",
+        "key_vocab": [
+          {
+            "en": "shed",
+            "ja": "（繊維などを）抜け落とす、放出する",
+            "pos": "動詞"
+          },
+          {
+            "en": "tightly knit",
+            "ja": "目の詰まった、密に編まれた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, how is the municipal library's shorter-workweek pilot affecting evening study hours?",
+            "ja": "マヤ、市立図書館の労働時間短縮実証実験は夜間の自習室営業時間にどう影響しているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all! Patrons were initially worried we'd close on Fridays or shut down at five p.m., which would have hurt high school students preparing for exams.",
+            "ja": "まったく影響していないわ！利用者は最初、金曜休館や午後5時閉館になるのではと心配していて、受験勉強中の高校生に打撃になるところだったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How did you keep full seven-day hours if librarians are only working thirty-two hours a week?",
+            "ja": "司書が週32時間しか働かないのに、どうやって週7日のフル営業を維持できたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We automated book-return sorting with conveyor scanners, freed librarians from routine shelving, and scheduled two overlapping four-day shift teams so the reading room stays open until nine every night.",
+            "ja": "ベルトコンベア式スキャナーで返却本仕分けを自動化して司書を単純な配架作業から解放し、重なり合う2つの週4日シフト班を組むことで毎晩9時まで閲覧室を開け続けているのよ。"
+          }
+        ],
+        "question": "How did the library maintain its evening hours during the four-day workweek pilot?",
+        "question_ja": "図書館は週4日勤務の実証実験中にどのようにして夜間営業時間を維持しましたか。",
+        "choices": [
+          "By asking high school volunteers to shelve returned books at night",
+          "By automating book sorting and scheduling two overlapping shift teams",
+          "By closing the main reading room every Friday afternoon",
+          "By cutting staff salaries to hire twice as many part-time librarians"
+        ],
+        "choices_ja": [
+          "高校生のボランティアに夜間の返却本配架を依頼することで",
+          "本の仕分けを自動化し、重なり合う2つのシフト班を組むことで",
+          "毎週金曜の午後にメイン閲覧室を閉鎖することで",
+          "パート司書を倍増させるため職員の給与を削減することで"
+        ],
+        "answer": 2,
+        "explanation": "返却本仕分けを自動化して単純作業を減らし、重なり合う2つの週4日シフト班（two overlapping four-day shift teams）を組むことで毎晩9時までの営業を維持した（2）。",
+        "key_vocab": [
+          {
+            "en": "patron",
+            "ja": "（図書館・施設などの）利用者",
+            "pos": "名詞"
+          },
+          {
+            "en": "overlapping",
+            "ja": "重なり合う",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, did your fermentation workshop successfully make traditional barley miso this weekend?",
+            "ja": "デイビッド、今週末の発酵ワークショップで伝統的な麦味噌作りはうまくいった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We packed five kilos of steamed soybeans, salt, and barley koji into stoneware crocks—my kitchen smells incredible!",
+            "ja": "蒸した大豆と塩と麦麹5キロを陶器の甕に詰め込んだよ。台所がすごくいい香りなんだ！"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome! When can we taste it? Next month?",
+            "ja": "すごいわね！いつ味見できるの？来月？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not nearly that soon—our instructor said slow ambient fermentation over a full warm summer produces far richer amino acids and beneficial microbes, so I'm not unsealing the crock until late October.",
+            "ja": "そんなに早くはないよ。先生によると、暖かい夏を丸ごと越すゆっくりした常温発酵のほうがアミノ酸も有益菌もずっと豊かになるから、10月下旬まで甕の封を開けないんだ。"
+          }
+        ],
+        "question": "Why will the man wait until late October to open his miso crock?",
+        "question_ja": "男性が10月下旬まで味噌甕を開けずに待つのはなぜですか。",
+        "choices": [
+          "His instructor forgot to add salt during the weekend workshop.",
+          "Stoneware crocks cannot be unsealed safely in warm rooms.",
+          "Longer slow fermentation across summer develops richer flavor and microbes.",
+          "He plans to share the first batch at a November food-science conference."
+        ],
+        "choices_ja": [
+          "週末のワークショップ中に講師が塩を入れ忘れたから。",
+          "陶器の甕は暖かい部屋では安全に開封できないから。",
+          "夏を越す長い緩慢発酵がより豊かな旨味と微生物を育むから。",
+          "11月の食品科学学会で最初の試作品を配る予定だから。"
+        ],
+        "answer": 3,
+        "explanation": "暖かい夏を越すゆっくりした常温発酵のほうが豊かなアミノ酸と有益菌を生む（produces far richer amino acids and beneficial microbes）ため10月下旬まで待つ（3）。",
+        "key_vocab": [
+          {
+            "en": "ambient",
+            "ja": "常温の、周囲環境の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "crock",
+            "ja": "陶器の甕（かめ）、壺",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, I read your draft article on ancient Silk Road music—I had no idea the modern acoustic guitar and Japanese biwa share roots with Central Asian lutes!",
+            "ja": "エレナ、古代シルクロードの音楽についての原稿の下書きを読んだよ。現代のアコースティックギターや日本の琵琶が中央アジアのリュートと共通のルーツを持つなんて知らなかったよ！"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Isn't that wild? Caravans carried pear-shaped short-necked lutes eastward to Nara and westward through Persia into medieval Spain.",
+            "ja": "すごいでしょ？隊商が洋ナシ型の短頸リュートを東は奈良まで、西はペルシャ経由で中世スペインまで運んだのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Your historical section is super vivid. Did the magazine editor ask for any revisions before press?",
+            "ja": "歴史パートはすごく生き生きしていたよ。雑誌の編集長から印刷前の修正依頼はあった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Just one—she loved the text, but asked me to replace two dense trade-route tables with a single illustrated map showing how three instruments evolved across regions.",
+            "ja": "1つだけね。文章は絶賛してくれたんだけど、細かい交易路の表2つを、3つの楽器が地域ごとにどう進化したかを示す1枚のイラスト地図に差し替えてほしいって。"
+          }
+        ],
+        "question": "What change did the magazine editor request for the woman's article?",
+        "question_ja": "雑誌の編集長は女性の原稿にどのような変更を求めましたか。",
+        "choices": [
+          "Removing the section about the Japanese biwa and Spanish guitar",
+          "Shortening the historical narrative by two pages before press",
+          "Adding statistical tables of medieval caravan trade volumes",
+          "Swapping two detailed tables for one visual map of instrument evolution"
+        ],
+        "choices_ja": [
+          "日本の琵琶とスペインギターに関する節を削除すること",
+          "印刷前に歴史記述を2ページ短縮すること",
+          "中世隊商交易量の統計表を追加すること",
+          "2つの細かい表を楽器進化を示す1枚のイラスト地図へ差し替えること"
+        ],
+        "answer": 4,
+        "explanation": "編集長は2つの細かい表を、3つの楽器の地域別進化を示す1枚のイラスト地図（a single illustrated map）に差し替えるよう求めた（4）。",
+        "key_vocab": [
+          {
+            "en": "dense",
+            "ja": "情報量が多く詰まった、難解な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "go to press",
+            "ja": "印刷に回る、入稿される",
+            "pos": "熟語"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Tire-Wear Particles: The Hidden Majority of Urban Microplastics",
+        "speaker_gender": "female",
+        "passage": "When citizens hear warnings about microplastic pollution, they usually picture single-use shopping bags, plastic straws, or synthetic fleece clothing. Yet environmental inventories across Europe and North America reveal a startling surprise: tiny rubber-and-polymer particles abraded from vehicle tires against asphalt highways represent one of the single largest sources of microplastics entering urban waterways. Modern tires are not made purely of natural tree rubber; up to sixty percent consists of synthetic polymers blended with chemical stabilizers that prevent cracking under intense heat. As cars accelerate and brake, microscopic tire dust settles along roadside curbs and washes straight into rivers during the first minutes of a rainstorm. Researchers have already linked one tire-preservative chemical to sudden die-offs among migrating coho salmon in Pacific Northwest streams—prompting automakers and chemical engineers to urgently develop safer plant-oil tire compounds alongside roadside stormwater biofilters.",
+        "passage_ja": "市民がマイクロプラスチック汚染の警告を聞くとき、通常はレジ袋やプラスチックストロー、合成フリース衣料を思い浮かべる。しかし欧州・北米の環境排出目録は驚くべき事実を示している。自動車のタイヤがアスファルト道路で摩耗して生じる微細なゴム・ポリマー粒子が、都市水路へ流入するマイクロプラスチックの最大級の単一発生源の一つなのだ。現代のタイヤは純粋な天然ゴム製ではなく、最大60％が激しい熱によるひび割れを防ぐ化学安定剤を配合した合成ポリマーで構成される。車が加減速するたびに微小なタイヤ粉塵が路肩に堆積し、降雨開始の数分間でそのまま河川へ流れ込む。研究者たちはすでにタイヤ劣化防止化学物質の1つを米国北西部河川におけるギンザケ回遊群の大量死と結びつけており、自動車メーカーと化学技術者は路肩の雨水バイオフィルターと並行して安全な植物油由来タイヤ配合材の開発を急いでいる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why are modern automobile tires classified as a major source of microplastics?",
+            "question_ja": "現代の自動車タイヤがマイクロプラスチックの主要発生源に分類されるのはなぜですか。",
+            "choices": [
+              "They contain high proportions of synthetic polymers that wear off as roadside dust.",
+              "Drivers routinely discard worn-out tires directly into coastal rivers.",
+              "Natural tree rubber dissolves rapidly whenever asphalt becomes hot.",
+              "Highway rainstorms melt plastic guardrails onto moving tires."
+            ],
+            "choices_ja": [
+              "路肩の粉塵として摩耗し落ちる合成ポリマーを高い割合で含むから。",
+              "運転手が摩耗したタイヤを日常的に沿岸河川へ直接投棄するから。",
+              "アスファルトが熱くなると天然ゴムが急速に溶けるから。",
+              "高速道路の暴風雨がプラスチック製ガードレールを走行タイヤへ溶かすから。"
+            ],
+            "answer": 1,
+            "explanation": "現代のタイヤは最大60％が合成ポリマーと化学安定剤から成り、走行摩耗で微小粉塵となって河川へ流出する（1）。",
+            "key_vocab": [
+              {
+                "en": "abrade",
+                "ja": "摩耗させる、すり減らす",
+                "pos": "動詞"
+              },
+              {
+                "en": "die-off",
+                "ja": "大量死",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What ecological discovery accelerated efforts to redesign tire chemistry?",
+            "question_ja": "タイヤの化学配合を見直す取り組みを加速させた生態学的発見は何ですか。",
+            "choices": [
+              "Tire dust blocked sunlight from reaching Pacific coral reefs.",
+              "A tire-preservative chemical was linked to sudden deaths in migrating salmon.",
+              "Highway runoff prevented roadside trees from growing roots.",
+              "Synthetic rubber was found inside bottled city drinking water."
+            ],
+            "choices_ja": [
+              "タイヤ粉塵が太平洋のサンゴ礁に届く日光を遮ったこと。",
+              "タイヤの劣化防止化学物質が回遊サケの突然死と結びつけられたこと。",
+              "道路流出水が街路樹の根の成長を妨げたこと。",
+              "合成ゴムが市のボトル入り飲料水から検出されたこと。"
+            ],
+            "answer": 2,
+            "explanation": "タイヤ劣化防止化学物質の1つが米国北西部河川でのギンザケ大量死（sudden die-offs among migrating coho salmon）と結びつけられたことが契機となった（2）。",
+            "key_vocab": [
+              {
+                "en": "preservative",
+                "ja": "劣化防止剤、保存剤",
+                "pos": "名詞"
+              },
+              {
+                "en": "inventory",
+                "ja": "排出目録、一覧調査",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Iceland's Public-Sector Shorter Workweek Experiment",
+        "speaker_gender": "male",
+        "passage": "Between 2015 and 2019, the Reykjavik City Council and the national government of Iceland conducted one of the world's largest real-world tests of shorter working hours, enrolling over twenty-five hundred public-sector employees—more than one percent of the nation's entire workforce. Crucially, the trial did not target tech executives alone; participants included preschool teachers, social workers, hospital staff, street-maintenance crews, and accounting clerks who cut weekly hours from forty down to thirty-five or thirty-six with zero reduction in pay. Independent researchers evaluating the four-year dataset found that public service delivery remained completely stable—and in several offices actually improved—while employee stress, perceived time pressure, and burnout dropped steeply. Equally notable, working parents reported smoother division of household chores and higher family satisfaction. Following the trial's success, Icelandic labor unions negotiated permanent shorter-week contracts covering roughly eighty-six percent of the country's workforce.",
+        "passage_ja": "2015年から2019年にかけ、レイキャビク市議会とアイスランド中央政府は、同国の全労働人口の1％超にあたる2,500人以上の公務員を参加させ、世界最大級の労働時間短縮実証実験を実施した。極めて重要なことに、対象はIT幹部だけに限られず、保育士、ソーシャルワーカー、病院職員、道路維持作業班、経理職員まで含まれ、給与据え置きで週労働時間を40時間から35〜36時間へ短縮した。4年間のデータを評価した独立研究者たちは、公共サービスの提供水準が完全に維持され、複数部署ではむしろ向上した一方、職員のストレス、時間切迫感、燃え尽きが急落したことを突き止めた。同様に注目すべきは、共働きの親たちが家事分担の円滑化と家族満足度の向上を報告した点である。この成功を受け、アイスランドの労働組合は国内労働者の約86％を対象とする恒久的な時短協約を勝ち取った。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What made Iceland's 2015–2019 shorter workweek trial especially notable?",
+            "question_ja": "アイスランドの2015〜2019年の労働時間短縮実験を特に注目すべきものにした点は何ですか。",
+            "choices": [
+              "It lowered salaries slightly in exchange for five-hour workdays.",
+              "It involved exclusively private software executives in Reykjavik.",
+              "It spanned diverse public-sector roles from preschools to hospitals without pay cuts.",
+              "It forced municipal offices to close three full days every week."
+            ],
+            "choices_ja": [
+              "1日5時間労働と引き換えに給与をわずかに下げたこと。",
+              "レイキャビクの民間IT幹部のみを対象としたこと。",
+              "給与削減なしで保育園から病院まで多様な公務職種を網羅したこと。",
+              "市の庁舎を毎週3日間完全閉庁させたこと。"
+            ],
+            "answer": 3,
+            "explanation": "IT幹部だけでなく保育士・ソーシャルワーカー・病院職員・道路作業班・経理職員など多様な公務員が給与据え置きで参加した点が重要（3）。",
+            "key_vocab": [
+              {
+                "en": "public-sector",
+                "ja": "公共部門の、公務の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "perceived",
+                "ja": "主観的に感じられる、知覚された",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What major long-term outcome followed the Iceland trial?",
+            "question_ja": "アイスランドの実証実験の後に続いた大きな長期的成果は何ですか。",
+            "choices": [
+              "Most of Iceland's workforce gained union-negotiated shorter-week agreements.",
+              "The government reversed the program due to slower municipal accounting.",
+              "Hospital workers returned to forty-five-hour shifts to offset costs.",
+              "Preschool enrollment declined across Reykjavik."
+            ],
+            "choices_ja": [
+              "アイスランドの労働者の大多数が労組交渉による恒久的な時短協約を得た。",
+              "自治体の会計遅延により政府が制度を撤回した。",
+              "費用相殺のため病院職員が週45時間シフトに戻った。",
+              "レイキャビク全域で保育園の入園者数が減少した。"
+            ],
+            "answer": 1,
+            "explanation": "最終文に、労働組合が国内労働者の約86％を対象とする恒久的な時短協約を交渉・実現した（negotiated permanent shorter-week contracts covering roughly eighty-six percent）とある（1）。",
+            "key_vocab": [
+              {
+                "en": "negotiate",
+                "ja": "交渉して取りまとめる",
+                "pos": "動詞"
+              },
+              {
+                "en": "steeply",
+                "ja": "急激に、大幅に",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Fermented Foods and Traditional Microbial Wisdom",
+        "speaker_gender": "female",
+        "passage": "Long before Louis Pasteur peered through a microscope to identify bacteria and yeast, ancient civilizations on every continent mastered controlled microbial fermentation to keep seasonal harvests edible through harsh winters. Koreans perfected lacto-fermented kimchi buried in earthenware jars; West African cooks fermented locust beans into savory dawadawa; Japanese brewers cultivated Aspergillus oryzae—koji mold—to craft miso, soy sauce, and rice vinegar; and Central Asian herders fermented mare's milk inside leather pouches into tangy kumis. Modern food microbiologists are now uncovering why these culinary traditions promoted health far beyond basic preservation. During fermentation, friendly microbes pre-digest tough plant compounds, synthesize B vitamins, generate organic acids that inhibit spoilage pathogens, and release unique bioactive peptides. A 2021 Stanford clinical trial even found that volunteers eating six daily servings of fermented foods rapidly boosted gut microbial diversity while lowering nineteen key inflammatory blood markers.",
+        "passage_ja": "ルイ・パスツールが顕微鏡を覗いて細菌や酵母を同定するはるか昔から、すべての大陸の古代文明は厳しい冬を越して季節の収穫物を食べられる状態に保つため、制御された微生物発酵を習得していた。朝鮮半島では陶器甕に埋めた乳酸発酵キムチを完成させ、西アフリカの料理人はイナゴマメを発酵させて旨味豊かなダワダワを作り、日本の醸造家は麹菌を培養して味噌・醤油・米酢を生み出し、中央アジアの遊牧民は革袋の中で馬乳を発酵させて爽やかな酸味のクミスを作った。現代の食品微生物学者は今、これらの食文化が単なる保存を超えて健康を促した理由を解明しつつある。発酵中に善玉微生物が硬い植物成分を予備消化し、ビタミンB群を合成し、腐敗菌を抑える有機酸を生み、独自の生理活性ペプチドを放出するのだ。2021年のスタンフォード大学臨床試験では、発酵食品を毎日6サービング摂取した被験者が腸内細菌多様性を急速に高め、19種類の主要炎症血中マーカーを低下させたことが確認された。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Besides preserving food for winter, what nutritional benefit does microbial fermentation provide?",
+            "question_ja": "冬に向けた食品保存以外に、微生物発酵はどのような栄養上の利点をもたらしますか。",
+            "choices": [
+              "It removes all organic acids from vegetables and dairy products.",
+              "Microbes pre-digest tough plant compounds and synthesize B vitamins.",
+              "It eliminates the need to refrigerate fresh meat indefinitely.",
+              "It doubles the refined sugar content of grains and beans."
+            ],
+            "choices_ja": [
+              "野菜や乳製品からすべての有機酸を取り除く。",
+              "微生物が硬い植物成分を予備消化しビタミンB群を合成する。",
+              "生肉の冷蔵保存を永久に不要にする。",
+              "穀物や豆類の精製糖含有量を2倍にする。"
+            ],
+            "answer": 2,
+            "explanation": "発酵中に善玉微生物が硬い植物成分を予備消化し、ビタミンB群を合成し、有機酸や生理活性ペプチドを生成する（2）。",
+            "key_vocab": [
+              {
+                "en": "inhibit",
+                "ja": "抑制する、阻害する",
+                "pos": "動詞"
+              },
+              {
+                "en": "earthenware",
+                "ja": "陶器、土器",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What did the 2021 Stanford clinical trial observe in volunteers who ate fermented foods daily?",
+            "question_ja": "2021年のスタンフォード大学臨床試験では、毎日発酵食品を摂取した被験者に何が観察されましたか。",
+            "choices": [
+              "Their gut microbial diversity fell while blood sugar rose.",
+              "They lost all sensitivity to tangy flavors within two weeks.",
+              "Only volunteers consuming dairy kumis showed measurable benefits.",
+              "Their microbial diversity increased and nineteen inflammatory markers dropped."
+            ],
+            "choices_ja": [
+              "腸内微生物多様性が下がり血糖値が上がった。",
+              "2週間以内に酸味に対する感覚をすべて失った。",
+              "乳製品クミスを飲んだ被験者だけが測定可能な効果を示した。",
+              "腸内微生物多様性が高まり、19種類の炎症マーカーが低下した。"
+            ],
+            "answer": 4,
+            "explanation": "最終文に、腸内細菌多様性を急速に高めつつ19種類の主要炎症血中マーカーを低下させた（boosted gut microbial diversity while lowering nineteen key inflammatory blood markers）とある（4）。",
+            "key_vocab": [
+              {
+                "en": "inflammatory",
+                "ja": "炎症性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "tangy",
+                "ja": "ぴりっと酸味のある、爽やかな",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Dunhuang's Library Cave: A Time Capsule of the Silk Road",
+        "speaker_gender": "male",
+        "passage": "In the year 1900, a Daoist caretaker sweeping sand inside the Mogao Buddhist caves near the desert oasis of Dunhuang noticed a faint hollow sound behind a painted plaster wall. Breaking through, he uncovered a tiny hidden chamber—now famous as Cave 17, or the 'Library Cave'—packed floor to ceiling with nearly fifty thousand manuscripts, silk banners, and printed woodblocks sealed away around the year 1000 CE. Thanks to the Gobi Desert's bone-dry air, paper scrolls over a thousand years old survived in astonishing condition. Unlike royal histories that focus solely on emperors and battles, Cave 17 preserved the vibrant texture of everyday Silk Road society: business receipts, divorce agreements, students' calligraphy homework, herbal remedy recipes, and star charts written across Chinese, Tibetan, Sanskrit, Sogdian, Khotanese, and Hebrew. Today, the International Dunhuang Programme unites libraries in London, Paris, Beijing, and Tokyo to digitize these scattered treasures into a single free online archive.",
+        "passage_ja": "1900年、砂漠のオアシス敦煌近くの莫高窟仏教石窟で砂を掃いていた道士の管理人が、彩色された漆喰壁の奥から微かな空洞音がすることに気づいた。壁を破ると、現在は「蔵経洞（第17窟）」として有名な小さな隠し部屋が現れ、西暦1000年ごろに封印された約5万点もの写本・絹幡・木版印刷物が床から天井までぎっしり詰まっていた。ゴビ砂漠の極度に乾燥した空気のおかげで、1,000年以上前の紙巻物が驚くべき状態で残存していたのである。皇帝と戦乱だけに焦点を当てる正史とは異なり、第17窟は日常のシルクロード社会の生き生きとした手触りを伝えていた――商取引の領収書、離婚合意書、生徒の書道宿題、薬草処方箋、星図などが漢文・チベット語・サンスクリット語・ソグド語・コータン語・ヘブライ語で記されていたのだ。今日、国際敦煌プロジェクトはロンドン・パリ・北京・東京の図書館を結び、散逸したこれら至宝を単一の無料オンラインアーカイブへデジタル化している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why are the documents found in Cave 17 especially valuable to modern historians?",
+            "question_ja": "第17窟で見つかった文書が現代の歴史家にとって特に貴重なのはなぜですか。",
+            "choices": [
+              "They illuminate daily multilingual life rather than solely royal wars.",
+              "They were written exclusively in Chinese by Tang Dynasty emperors.",
+              "They prove that silk banners never deteriorated in humid climates.",
+              "They reveal the exact location of gold mines in the Gobi Desert."
+            ],
+            "choices_ja": [
+              "王朝の戦乱だけでなく多言語の日常社会を鮮やかに伝えているから。",
+              "唐代の皇帝たちによって漢文のみで書かれていたから。",
+              "湿潤気候でも絹幡が劣化しないことを証明しているから。",
+              "ゴビ砂漠の金鉱山の正確な位置を明らかにしているから。"
+            ],
+            "answer": 1,
+            "explanation": "皇帝と戦乱だけを扱う正史と異なり、領収書・離婚合意書・宿題・薬草処方箋など多言語の日常社会を伝えている点が極めて貴重（1）。",
+            "key_vocab": [
+              {
+                "en": "bone-dry",
+                "ja": "カラカラに乾いた、極度に乾燥した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "caretaker",
+                "ja": "管理人、番人",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What is the goal of the International Dunhuang Programme?",
+            "question_ja": "国際敦煌プロジェクトの目的は何ですか。",
+            "choices": [
+              "To physically relocate all fifty thousand scrolls back into Cave 17",
+              "To translate all Hebrew and Sogdian letters into modern woodblocks",
+              "To digitize scattered manuscripts from global libraries into one free archive",
+              "To restrict public access to fragile Mogao Buddhist paintings"
+            ],
+            "choices_ja": [
+              "5万点の巻物すべてを物理的に第17窟へ戻すこと",
+              "ヘブライ語とソグド語の手紙をすべて現代の木版へ翻訳すること",
+              "世界の図書館に散逸した写本を単一の無料アーカイブへデジタル化すること",
+              "壊れやすい莫高窟の仏教壁画への一般公開を制限すること"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、ロンドン・パリ・北京・東京の図書館に散逸した写本を単一の無料オンラインアーカイブへデジタル化すること（digitize these scattered treasures into a single free online archive）とある（3）。",
+            "key_vocab": [
+              {
+                "en": "scattered",
+                "ja": "散逸した、散らばった",
+                "pos": "形容詞"
+              },
+              {
+                "en": "woodblock",
+                "ja": "木版、版木",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "How Laundry Habits Influence Microfiber Shedding",
+        "speaker_gender": "female",
+        "passage": "While engineers race to develop built-in washing-machine filters, textile scientists at Newcastle University discovered that simple changes in how households run existing machines can slash microfiber shedding immediately—without spending a single cent. By measuring thousands of polyester and acrylic laundry loads under controlled conditions, researchers found that hot, prolonged wash cycles loosen synthetic yarn twists dramatically, releasing nearly twice as many microscopic fibers as short thirty-minute cold cycles. Washing machines filled to capacity also shed significantly fewer fibers per kilogram of clothing than half-empty drums, because crowded garments experience gentler water-to-fabric turbulence and less aggressive tumbling friction. Even switching from granular powder detergent to liquid soap reduced surface abrasion on synthetic threads. Textile researchers note that cold, full, brief washes simultaneously cut microplastic emissions, lower household electricity bills, and keep favorite garments looking new far longer.",
+        "passage_ja": "技術者たちが洗濯機内蔵フィルターの開発を急ぐ一方、ニューカッスル大学の繊維科学者たちは、家庭で既存の洗濯機を回す習慣を少し変えるだけで、1円もかけずにマイクロファイバーの流出を即座に大幅削減できることを発見した。管理条件下で何千回ものポリエステルやアクリル衣類の洗濯を計測した結果、高温で長時間の洗濯コースは合成糸の撚りを著しく緩め、30分の短い冷水コースのほぼ2倍もの微細繊維を放出することが判明した。また、満杯近くまで衣類を入れた洗濯機は半分しか入れていないドラムより衣類1キロあたりの繊維脱落が大幅に少なかった。詰まった衣類は水流の乱れや激しい叩きつけ摩擦が穏やかになるからだ。さらに粉末洗剤から液体洗剤へ変えるだけでも合成糸表面の摩耗が減った。繊維研究者たちは、低温・まとめ洗い・短時間コースがマイクロプラスチック排出削減、電気代節約、そしてお気に入り衣類の長持ちを同時に叶えると指摘している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why does washing a full load of laundry release fewer microfibers per kilogram than a half-empty load?",
+            "question_ja": "衣類をまとめ洗い（満杯近く）するほうが半分だけ洗うより1キロあたりのマイクロファイバー放出が少ないのはなぜですか。",
+            "choices": [
+              "Full loads prevent water from dissolving liquid detergent completely.",
+              "Packed garments experience less aggressive water turbulence and friction.",
+              "Washing machines automatically switch to hot water during small loads.",
+              "Half-empty drums require twice as much granular powder soap."
+            ],
+            "choices_ja": [
+              "まとめ洗いでは液体洗剤が水に完全には溶けなくなるから。",
+              "詰まった衣類は激しい水流の乱れや摩擦を受けにくいから。",
+              "少量洗濯のときは洗濯機が自動的に温水へ切り替わるから。",
+              "半量のドラムでは粉末洗剤が2倍必要になるから。"
+            ],
+            "answer": 2,
+            "explanation": "衣類が適度に詰まっていると水流と布の激しい乱れや叩きつけ摩擦（water-to-fabric turbulence and aggressive tumbling friction）が抑えられるため繊維脱落が減る（2）。",
+            "key_vocab": [
+              {
+                "en": "turbulence",
+                "ja": "乱流、激しい撹拌",
+                "pos": "名詞"
+              },
+              {
+                "en": "abrasion",
+                "ja": "摩耗、こすれ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Which combination of laundry habits do textile researchers recommend?",
+            "question_ja": "繊維研究者たちはどの洗濯習慣の組み合わせを推奨していますか。",
+            "choices": [
+              "Hot, prolonged cycles using granular powder detergent",
+              "Small half-empty loads washed twice daily in warm water",
+              "Replacing all home washers with commercial dry-cleaning",
+              "Short, cold, full-load washes using liquid detergent"
+            ],
+            "choices_ja": [
+              "粉末洗剤を使った高温・長時間のコース",
+              "温水で1日2回洗う少量の半量洗濯",
+              "すべての家庭用洗濯機を業務用ドライクリーニングに替えること",
+              "液体洗剤を使った短時間・冷水・まとめ洗い"
+            ],
+            "answer": 4,
+            "explanation": "短時間（brief）・冷水（cold）・まとめ洗い（full）および液体洗剤への切り替えが、マイクロプラスチック削減・節電・衣類長持ちの三拍子をもたらす（4）。",
+            "key_vocab": [
+              {
+                "en": "granular",
+                "ja": "粒状の、粉末状の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "slash",
+                "ja": "大幅に削減する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "The Right to Disconnect After Work Hours",
+        "speaker_gender": "male",
+        "passage": "Even in countries with strict statutory limits on daily working hours, smartphones and instant messaging apps have quietly created a 'shadow workday' stretching late into evenings and weekends. Organizational psychologists warn that merely feeling expected to monitor work email at dinner prevents the nervous system from shifting into genuine psychological detachment—leaving staff chronically fatigued even if they only reply for five minutes. To restore clear boundaries, France, Belgium, Portugal, and Australia have enacted 'right to disconnect' laws granting employees legal protection to ignore non-emergency work messages outside contracted shifts without risking disciplinary penalties or missed promotions. Progressive companies complement legislation with practical software nudges, such as scheduling email servers to hold non-urgent messages overnight until eight-thirty the next morning. Early workplace surveys show that clear after-hours rules lower emotional exhaustion while actually sharpening daytime communication discipline.",
+        "passage_ja": "1日の労働時間に厳格な法定上限がある国でさえ、スマートフォンとチャットアプリは夜遅くや週末にまで伸びる「影の労働時間」を静かに生み出してきた。組織心理学者たちは、夕食時に仕事のメールを確認すべきだと感じているだけでも神経系が真の心理的切り離しへ移行できず、たとえ5分しか返信しなくても社員が慢性的に疲弊すると警告している。明確な境界線を取り戻すため、フランス、ベルギー、ポルトガル、オーストラリアは「つながらない権利」法を制定し、契約勤務時間外の非緊急業務連絡を無視しても懲戒処分や昇進上の不利益を受けない法的保護を従業員に与えた。先進企業はこの法制に、緊急でないメールを翌朝8時半までサーバーに一時保留するといった実用的なソフト上のナッジを組み合わせている。初期の職場調査では、明確な時間外ルールが情緒的消耗を下げつつ日中の連絡規律をむしろ研ぎ澄ますことが示されている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why does checking work messages briefly at dinner still cause chronic fatigue?",
+            "question_ja": "夕食時にほんの少し仕事メールを確認するだけでも慢性疲労につながる理由は何ですか。",
+            "choices": [
+              "Feeling on call prevents genuine mental detachment from work.",
+              "Smartphone screens disable instant messaging apps overnight.",
+              "Five-minute replies legally violate statutory daytime shift caps.",
+              "Managers deduct evening email time from paid vacation days."
+            ],
+            "choices_ja": [
+              "常に待機している感覚が仕事からの真の心理的切り離しを妨げるから。",
+              "スマホ画面が夜間にチャットアプリを無効化するから。",
+              "5分間の返信が法定の日中シフト上限に法的に違反するから。",
+              "管理職が夜のメール対応時間を有給休暇から差し引くから。"
+            ],
+            "answer": 1,
+            "explanation": "たとえ5分の返信でも、確認すべきだと感じていること自体が神経系の真の心理的切り離し（genuine psychological detachment）を妨げて慢性疲労を生む（1）。",
+            "key_vocab": [
+              {
+                "en": "detachment",
+                "ja": "切り離し、距離を置くこと",
+                "pos": "名詞"
+              },
+              {
+                "en": "disciplinary",
+                "ja": "懲戒の、規律上の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do progressive companies reinforce 'right to disconnect' laws?",
+            "question_ja": "先進企業は「つながらない権利」法をどのように補強していますか。",
+            "choices": [
+              "By banning smartphones inside corporate office buildings completely",
+              "By paying double wages for every non-urgent weekend text message",
+              "By configuring email servers to delay non-urgent messages until morning",
+              "By requiring employees to turn in their laptops every Friday at noon"
+            ],
+            "choices_ja": [
+              "社内ビルへのスマートフォン持ち込みを全面禁止することによって",
+              "週末の非緊急メッセージすべてに2倍の賃金を支払うことによって",
+              "非緊急メールを翌朝まで保留するようメールサーバーを設定することによって",
+              "毎週金曜正午にノートパソコンの提出を義務づけることによって"
+            ],
+            "answer": 3,
+            "explanation": "非緊急メールを翌朝8時半までサーバーで一晩保留する（hold non-urgent messages overnight until eight-thirty the next morning）ソフト上のナッジを組み合わせている（3）。",
+            "key_vocab": [
+              {
+                "en": "shadow workday",
+                "ja": "影の労働時間（時間外の見えない労働）",
+                "pos": "名詞"
+              },
+              {
+                "en": "non-urgent",
+                "ja": "緊急でない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a university student who wants to volunteer for a four-week 'Fermented Foods and Gut Microbiome' nutrition trial. You have not taken any antibiotics this year, and you are lactose-intolerant, so you cannot consume dairy yogurt.",
+        "situation_ja": "あなたは大学生で、4週間の「発酵食品と腸内マイクロバイオーム」栄養試験にボランティア参加したいと考えています。今年は抗生物質を一切服用していませんが、乳糖不耐症のため乳製品ヨーグルトは食べられません。",
+        "question": "Can you join the study, and what should you select on the signup form?",
+        "question_ja": "あなたは研究に参加できますか。また申込フォームで何を選ぶべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is the Campus Nutrition Research Group with eligibility notes for our four-week Fermented Foods study starting next month. Anyone who took oral antibiotics within the past ninety days must wait for our winter cohort so baseline gut readings stay accurate. Good news for dairy-free students: while Group A consumes daily plain yogurt and kefir, we also run a parallel Plant-Based Group B using non-dairy fermented miso soup, sauerkraut, and kimchi—so lactose-intolerant applicants are warmly encouraged to join. Simply check the 'Plant-Based Cohort' box on the online screening form and attend our brief kit-pickup session in Science Hall Room 112 this Thursday.",
+        "announcement_ja": "こんにちは、学内栄養研究グループより来月開始の4週間「発酵食品」研究の参加条件のご案内です。過去90日以内に経口抗生物質を服用した方は、基準となる腸内測定を正確に保つため冬季グループまでお待ちいただきます。乳製品を控えている学生の方に朗報です。Aグループは毎日無糖ヨーグルトとケフィアを摂りますが、非乳製品の発酵味噌汁・ザワークラウト・キムチを用いる植物性Bグループも並行実施しているため、乳糖不耐症の方の応募も大歓迎です。オンライン事前審査フォームで「植物性コホート」欄にチェックを入れ、今週木曜日に理学棟112号室のキット受取説明会へご参加ください。",
+        "choices": [
+          "No, you must wait for the winter cohort due to lactose intolerance.",
+          "Yes; select the Plant-Based Cohort box on the online form and attend Thursday's kit pickup.",
+          "Yes; choose Group A and request lactose-free milk pills instead.",
+          "No, because only graduate nutrition majors may join Group B."
+        ],
+        "choices_ja": [
+          "いいえ、乳糖不耐症のため冬季グループまで待たなければならない。",
+          "はい。オンラインフォームで植物性コホート欄を選び、木曜日のキット受取に出席する。",
+          "はい。Aグループを選び、代わりに無乳糖ミルク錠剤を要請する。",
+          "いいえ、Bグループに参加できるのは栄養学専攻の大学院生だけだから。"
+        ],
+        "answer": 2,
+        "explanation": "今年は抗生物質を服用しておらず、乳糖不耐症でも非乳製品の植物性Bグループ（Plant-Based Cohort）で参加可能。フォームで植物性コホートにチェックし木曜日のキット受取へ行く（2）。",
+        "key_vocab": [
+          {
+            "en": "cohort",
+            "ja": "対象集団、コホート",
+            "pos": "名詞"
+          },
+          {
+            "en": "lactose-intolerant",
+            "ja": "乳糖不耐症の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are visiting the 'Treasures of the Silk Road' museum exhibition with a large heavy rolling suitcase before heading straight to the airport. You also want to borrow an English audio guide.",
+        "situation_ja": "あなたは空港へ直行する前に、大きくて重いスーツケースを持って「シルクロードの至宝」博物館展を訪れています。また、英語の音声ガイドも借りたいと思っています。",
+        "question": "What should you do before entering the exhibition gallery?",
+        "question_ja": "展示室に入る前に何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Silk Road Special Exhibition. For the safety of fragile ancient glass and silk tapestries, backpacks and wheeled luggage are strictly prohibited inside the galleries. Small daypacks fit inside the self-service coin lockers next to the east restrooms; however, large rolling suitcases must be checked at the staffed Oversized Baggage Desk located one floor down near the North Subway Entrance, where storage is complimentary with your exhibition ticket. Once your luggage is checked, pick up your multilingual audio guide at the Gallery Entrance Booth—no deposit is required, just show your timed entry pass.",
+        "announcement_ja": "シルクロード特別展へようこそ。壊れやすい古代ガラスや絹のタペストリーの保護のため、リュックサックおよび車輪付き荷物の展示室内への持ち込みは固く禁止されています。小さなデイパックは東側トイレ横のコインロッカーに入りますが、大型スーツケースは1つ下の階・北地下鉄入口付近の有人大型手荷物預かり所にお預けください。展覧会チケットがあれば保管料は無料です。お荷物を預けた後、展示室入口ブースで多言語音声ガイドをお受け取りください。保証金は不要で、時間指定入場券をご提示いただくだけです。",
+        "choices": [
+          "Place your rolling suitcase in the coin lockers near the east restrooms.",
+          "Pay a cash deposit for the audio guide at the North Subway Entrance.",
+          "Check your suitcase for free one floor down, then collect the audio guide at the gallery entrance.",
+          "Bring your suitcase inside the first gallery room only if it stays zipped shut."
+        ],
+        "choices_ja": [
+          "東側トイレ近くのコインロッカーにスーツケースを入れる。",
+          "北地下鉄入口で音声ガイドの現金保証金を支払う。",
+          "1つ下の階でスーツケースを無料で預け、展示室入口で音声ガイドを受け取る。",
+          "ファスナーを閉じたままなら最初の展示室のみスーツケースを持ち込む。"
+        ],
+        "answer": 3,
+        "explanation": "大型スーツケースは1つ下の階・北地下鉄入口付近の有人大型手荷物預かり所（チケット提示で無料）へ預け、その後展示室入口ブースで保証金不要の音声ガイドを受け取る（3）。",
+        "key_vocab": [
+          {
+            "en": "tapestry",
+            "ja": "タペストリー、つづれ織り",
+            "pos": "名詞"
+          },
+          {
+            "en": "oversized",
+            "ja": "特大の、規格外の大きさの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "Your company is launching a three-month four-day workweek pilot next Monday. You work in Customer Support and want to take Fridays off so you can visit your elderly parents on weekends, and you have worked at the firm for four years.",
+        "situation_ja": "あなたの会社は来週月曜日から3か月間の週4日勤務試験を開始します。あなたはカスタマーサポート部勤務で、週末に高齢の両親を訪ねるため金曜休みを希望しており、勤続年数は4年です。",
+        "question": "How will your day off be assigned during the pilot?",
+        "question_ja": "試験期間中、あなたの休日はどのように決定されますか。",
+        "speaker_gender": "female",
+        "announcement": "Hi team, this is Elena from Human Resources with final scheduling details for next Monday's four-day workweek pilot. Employees in Design and Research will all take Fridays off together as a single block. In Customer Support, however, our help desk must remain staffed Monday through Friday, so support staff will be split evenly between Wednesday-off and Friday-off cohorts. Because seventy percent of Customer Support requested Fridays, we cannot award Friday slots by seniority alone; instead, employees will rotate—taking Fridays off during Months One and Three, and Wednesdays off during Month Two—so everyone shares Friday availability fairly.",
+        "announcement_ja": "チームの皆さんこんにちは、人事部のエレナです。来週月曜からの週4日勤務試験の最終スケジュール案内です。デザイン部とリサーチ部の社員は全員まとめて金曜休みとなります。ただしカスタマーサポート部では月曜から金曜までヘルプデスクを稼働させ続ける必要があるため、サポート部員は水曜休み班と金曜休み班に均等に分かれます。サポート部の70％が金曜休みを希望したため、勤続年数だけで金曜枠を配分することはできません。代わりに交代制とし、1か月目と3か月目は金曜休み、2か月目は水曜休みとすることで、全員が公平に金曜休みを分かち合えるようにします。",
+        "choices": [
+          "You will get every Friday off throughout all three months based on your four years of seniority.",
+          "You will take Fridays off during Months One and Three, and Wednesdays off during Month Two.",
+          "You must take Wednesdays off for all three months while Design takes Fridays.",
+          "You must continue working five days a week until the pilot finishes."
+        ],
+        "choices_ja": [
+          "4年の勤続年数に基づき3か月間すべて金曜休みになる。",
+          "1か月目と3か月目は金曜休み、2か月目は水曜休みの交代制になる。",
+          "デザイン部が金曜休みの間、3か月すべて水曜休みになる。",
+          "試験が終わるまで週5日勤務を続けなければならない。"
+        ],
+        "answer": 2,
+        "explanation": "サポート部は70％が金曜希望のため勤続年数優先にはせず、1・3か月目は金曜休み、2か月目は水曜休みの交代制（rotate）になる（2）。",
+        "key_vocab": [
+          {
+            "en": "seniority",
+            "ja": "勤続年数、年功序列",
+            "pos": "名詞"
+          },
+          {
+            "en": "award",
+            "ja": "（枠・権利などを）割り当てる、付与する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You signed up as a citizen-science volunteer to collect a coastal water sample for microplastic testing this Saturday morning. You are planning to wear a synthetic fleece jacket because the bay is chilly.",
+        "situation_ja": "あなたは市民科学ボランティアとして、今週土曜の朝にマイクロプラスチック検査用の沿岸海水サンプルを採取する申し込みをしました。湾は肌寒いので合成フリースジャケットを着ていく予定です。",
+        "question": "What should you change about your preparation before heading to the bay?",
+        "question_ja": "湾へ向かう前に準備の何を変えるべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hi citizen scientists, this is Dr. Patel from the Bay Microplastics Project with a crucial pre-sampling reminder for Saturday morning. Please remember that cross-contamination from volunteers' own clothing is the number-one reason field samples have to be discarded in the lab! Even though the morning breeze off the bay feels crisp, do not wear fleece jackets, nylon windbreakers, or polyester raincoats while collecting water—please dress strictly in natural cotton or wool layers instead. You do not need to buy glass bottles or metal funnels; our staff will hand out sterilized steel sampling kits at Harbor Pier 3 starting at eight a.m.",
+        "announcement_ja": "市民科学者の皆さんこんにちは、湾岸マイクロプラスチック計画のパテル博士です。土曜朝に向けた重要な採水前リマインダーをお伝えします。ボランティア自身の衣類からの交差汚染は、研究室で現地サンプルを廃棄せざるを得なくなる最大の理由であることをどうか忘れないでください！湾からの朝の風が肌寒く感じられても、採水中はフリースジャケット、ナイロン製ウインドブレーカー、ポリエステル製レインコートを着用せず、代わりに必ず天然の綿またはウールの重ね着でお越しください。ガラス瓶や金属漏斗を購入する必要はありません。午前8時からハーバー3番桟橋でスタッフが滅菌済みステンレス採水キットを配布します。",
+        "choices": [
+          "Wear natural cotton or wool layers instead of your synthetic fleece jacket.",
+          "Purchase sterilized glass bottles and a metal funnel before Saturday.",
+          "Wait until noon when the bay breeze warms up before sampling.",
+          "Wash your fleece jacket in cold water Friday night so it stops shedding."
+        ],
+        "choices_ja": [
+          "合成フリースジャケットの代わりに天然の綿やウールの重ね着をする。",
+          "土曜日前に滅菌済みガラス瓶と金属漏斗を購入する。",
+          "湾の風が暖かくなる正午まで採水を待つ。",
+          "繊維脱落を止めるため金曜夜にフリースを冷水で洗っておく。"
+        ],
+        "answer": 1,
+        "explanation": "衣類からの交差汚染を防ぐため、フリースやナイロン・ポリエステルは厳禁で、綿やウールの天然素材の重ね着（natural cotton or wool layers）に変える必要がある（1）。",
+        "key_vocab": [
+          {
+            "en": "cross-contamination",
+            "ja": "交差汚染、外部混入",
+            "pos": "名詞"
+          },
+          {
+            "en": "sterilized",
+            "ja": "滅菌された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are cleaning out your closet and want to recycle three worn-out polyester jackets and two clean cotton shirts at the city's Textile Recovery Station this afternoon. None of the jackets are in wearable condition for thrift-shop resale.",
+        "situation_ja": "あなたはクローゼットを整理しており、今日の午後、市の繊維回収ステーションへ着古したポリエステルジャケット3着ときれいな綿シャツ2枚を持ち込みたいと思っています。ジャケットはいずれも古着屋で再販できる状態ではありません。",
+        "question": "Which drop-off bin should you place the three worn-out polyester jackets into?",
+        "question_ja": "着古した3着のポリエステルジャケットはどの回収ボックスに入れるべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for using the Municipal Textile Recovery Station. Sorting garments accurately keeps fabrics out of incinerators and prevents microfiber leakage. Our green Reuse Bins accept only clean, undamaged clothing suitable for local charity shops—please place wearable cotton shirts there. Torn or worn-out items that cannot be resold should be separated by fiber type: place pure cotton, linen, and wool scraps into the yellow Natural Fiber Bin for industrial insulation, and place damaged synthetic garments—including polyester, nylon, and fleece—into the blue Polymer Depolymerization Bin so chemical recyclers can convert them into new industrial yarn. Please leave zippers attached; our optical sorters remove metal automatically.",
+        "announcement_ja": "市繊維回収ステーションをご利用いただきありがとうございます。衣類を正確に分別することで焼却処分を防ぎ、マイクロファイバーの流出を抑えられます。緑色のリユースボックスは地元チャリティーショップで販売可能な清潔で破損のない衣類のみを受け付けますので、まだ着られる綿シャツはそちらへお入れください。再販できない破れたり着古した衣類は繊維種別に分けてください。純綿・麻・羊毛の端切れは工業用断熱材向けの黄色い天然繊維ボックスへ、ポリエステル・ナイロン・フリースなどの傷んだ合成繊維衣類は、化学リサイクル業者が新たな工業用糸へ再生できるよう青いポリマー解重合ボックスへお入れください。ジッパーは付けたままお出しください、光学選別機が自動で金属を除去します。",
+        "choices": [
+          "The green Reuse Bin alongside the clean cotton shirts",
+          "The yellow Natural Fiber Bin after cutting off all metal zippers",
+          "The regular municipal incinerator chute because they are torn",
+          "The blue Polymer Depolymerization Bin with zippers still attached"
+        ],
+        "choices_ja": [
+          "きれいな綿シャツと一緒に緑色のリユースボックス",
+          "金属ジッパーをすべて切り落としたうえで黄色い天然繊維ボックス",
+          "傷んでいるため通常の自治体焼却ごみ投入口",
+          "ジッパーを付けたまま青いポリマー解重合ボックス"
+        ],
+        "answer": 4,
+        "explanation": "再販不可の傷んだポリエステル衣類は、ジッパーを付けたまま青いポリマー解重合ボックス（blue Polymer Depolymerization Bin）へ入れるのが正解（4）。",
+        "key_vocab": [
+          {
+            "en": "incinerator",
+            "ja": "焼却炉",
+            "pos": "名詞"
+          },
+          {
+            "en": "depolymerization",
+            "ja": "解重合（ポリマーの化学分解再生）",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

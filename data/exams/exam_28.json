@@ -1,0 +1,2343 @@
+{
+  "exam_id": "exam_28",
+  "exam_number": 28,
+  "title": "第28回 大学中級レベル英語 模擬試験",
+  "theme_tag": "バッテリーリサイクルとEV普及・公共空間とコミュニティ形成・古代メソポタミアの法典・菌根菌ネットワークと森林",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "To accelerate the shift toward electric vehicles, the Ministry of Industry introduced generous tax rebates designed to (   ) manufacturers to invest in domestic battery recycling plants.",
+        "choices": [
+          "confiscate",
+          "incentivize",
+          "reprimand",
+          "disintegrate"
+        ],
+        "answer": 2,
+        "translation": "電気自動車への移行を加速させるため、産業省はメーカーが国内のバッテリーリサイクル工場に投資するよう動機づける手厚い税制優遇措置を導入した。",
+        "explanation": "正解は 2 の incentivize（〜に動機づけを与える、奨励する）。「手厚い税制優遇措置（generous tax rebates）」によってメーカーに投資を促す文脈に最も適する。1 の confiscate（没収する）、3 の reprimand（叱責する）、4 の disintegrate（崩壊する・分解する）はいずれも不自然。",
+        "key_vocab": [
+          {
+            "en": "incentivize",
+            "ja": "〜にインセンティブを与える、動機づける",
+            "pos": "動詞"
+          },
+          {
+            "en": "tax rebate",
+            "ja": "税の還付、税制優遇措置",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "A comprehensive audit of the hospital's emergency procedures helped (   ) public confidence after last winter's staffing crisis.",
+        "choices": [
+          "deter",
+          "stifle",
+          "evade",
+          "bolster"
+        ],
+        "answer": 4,
+        "translation": "昨冬の人員不足危機の後、同病院の救急対応手順に対する包括的な監査は、市民の信頼を強化するのに役立った。",
+        "explanation": "正解は 4 の bolster（〜を強化する、てこ入れする、支える）。監査の結果によって「市民の信頼（public confidence）」を立て直し高める文脈に合致する。1 の deter（思いとどまらせる、抑止する）、2 の stifle（抑圧する、息苦しくする）、3 の evade（回避する、逃れる）は文意と逆行する。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "〜を強化する、支える",
+            "pos": "動詞"
+          },
+          {
+            "en": "comprehensive audit",
+            "ja": "包括的な監査",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Hydrologists warned that pumping groundwater faster than seasonal rainfall can replenish it will eventually (   ) the region's aquifers beyond recovery.",
+        "choices": [
+          "deplete",
+          "consolidate",
+          "allocate",
+          "endorse"
+        ],
+        "answer": 1,
+        "translation": "水文学者たちは、季節の降雨による補充速度を上回って地下水をくみ上げ続ければ、いずれ地域の帯水層が回復不能なほど枯渇すると警告した。",
+        "explanation": "正解は 1 の deplete（〜を枯渇させる、使い果たす）。replenish（補充する）との明確な対比が手がかりとなる。2 の consolidate（統合する、強固にする）、3 の allocate（割り当てる）、4 の endorse（支持する、裏書する）は資源減少の文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "deplete",
+            "ja": "〜を枯渇させる、激減させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "replenish",
+            "ja": "〜を補充する、再び満たす",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Although the senator claimed the leaked memos were trivial, several analysts argued that the contradictions in her statements could seriously (   ) her credibility ahead of the election.",
+        "choices": [
+          "vindicate",
+          "rectify",
+          "undermine",
+          "cultivate"
+        ],
+        "answer": 3,
+        "translation": "上院議員は流出したメモは些細なものだと主張したが、複数のアナリストは、彼女の発言の矛盾が選挙前に彼女の信頼性を深刻に損なう可能性があると論じた。",
+        "explanation": "正解は 3 の undermine（〜を徐々に損なう、弱体化させる）。発言の矛盾（contradictions）が信頼性（credibility）を傷つけるという文脈に最適。1 の vindicate（無実・正当性を証明する）、2 の rectify（是正する）、4 の cultivate（培う、耕す）はいずれも肯定的な行為であり不適切。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "〜を損なう、土台を揺るがす",
+            "pos": "動詞"
+          },
+          {
+            "en": "contradiction",
+            "ja": "矛盾、食い違い",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Critics contend that relying exclusively on property taxes to fund local schools tends to (   ) socioeconomic inequality across neighboring districts.",
+        "choices": [
+          "alleviate",
+          "perpetuate",
+          "dismantle",
+          "rescind"
+        ],
+        "answer": 2,
+        "translation": "批評家たちは、地元学校の財源を固定資産税のみに依存する仕組みは、隣接する学区間の社会経済的不平等を永続させる傾向があると主張している。",
+        "explanation": "正解は 2 の perpetuate（〜を永続させる、長引かせる）。固定資産税のみに頼る財源制度が地域間格差（socioeconomic inequality）を固定化してしまうという批判的文脈に合致する。1 の alleviate（緩和する）、3 の dismantle（解体する）、4 の rescind（撤回する、廃止する）は逆の意味になる。",
+        "key_vocab": [
+          {
+            "en": "perpetuate",
+            "ja": "〜を永続させる、存続させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "socioeconomic",
+            "ja": "社会経済的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Because of the growing (   ) of cobalt and high-grade lithium, battery engineers are urgently developing alternative cathodes made from more abundant elements.",
+        "choices": [
+          "surplus",
+          "proximity",
+          "complacency",
+          "scarcity"
+        ],
+        "answer": 4,
+        "translation": "コバルトや高純度リチウムの希少性が高まっているため、バッテリー技術者たちはより豊富な元素を用いた代替正極の開発を急いでいる。",
+        "explanation": "正解は 4 の scarcity（不足、希少性）。後半の more abundant elements（より豊富な元素）との対比から明確に導ける。1 の surplus（余剰）、2 の proximity（近接）、3 の complacency（自己満足、油断）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "scarcity",
+            "ja": "不足、欠乏、希少性",
+            "pos": "名詞"
+          },
+          {
+            "en": "abundant",
+            "ja": "豊富な、潤沢な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Urban sociologists emphasize that accessible parks, libraries, and community plazas play a vital role in fostering social (   ) in rapidly diversifying neighborhoods.",
+        "choices": [
+          "cohesion",
+          "friction",
+          "attrition",
+          "seclusion"
+        ],
+        "answer": 1,
+        "translation": "都市社会学者たちは、利用しやすい公園・図書館・地域広場が、急速に多様化する地域社会において社会的結束を育むうえで不可欠な役割を果たすと強調している。",
+        "explanation": "正解は 1 の cohesion（結束、結合、一体感）。social cohesion は「社会的結束・凝集性」を表す定番の学術コロケーション。2 の friction（摩擦、対立）、3 の attrition（消耗、自然減）、4 の seclusion（隔離、隠遁）は fostering（育む）の目的語として不自然。",
+        "key_vocab": [
+          {
+            "en": "cohesion",
+            "ja": "結束、結合、一体性",
+            "pos": "名詞"
+          },
+          {
+            "en": "foster",
+            "ja": "〜を育む、促進する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Because the maritime pollution incident occurred outside national coastal waters, prosecutors had to determine which international tribunal held legal (   ) over the case.",
+        "choices": [
+          "ambivalence",
+          "redundancy",
+          "jurisdiction",
+          "discrepancy"
+        ],
+        "answer": 3,
+        "translation": "その海洋汚染事故は領海の外側で発生したため、検察官はどの国際法廷がその事案に対する法的管轄権を有するかを判断しなければならなかった。",
+        "explanation": "正解は 3 の jurisdiction（管轄権、司法権）。hold legal jurisdiction over ...（〜に対する法的管轄権を持つ）は法学・報道分野の頻出表現。1 の ambivalence（相反する感情）、2 の redundancy（冗長、余剰人員）、4 の discrepancy（食い違い、不一致）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "jurisdiction",
+            "ja": "管轄権、司法権、管轄区域",
+            "pos": "名詞"
+          },
+          {
+            "en": "tribunal",
+            "ja": "法廷、審判所",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Historians point out that Hammurabi's famous code did not emerge in a vacuum; rather, it drew extensively on legal traditions established by an earlier Sumerian (   ).",
+        "choices": [
+          "counterpart",
+          "proponent",
+          "beneficiary",
+          "predecessor"
+        ],
+        "answer": 4,
+        "translation": "歴史家たちは、有名なハンムラビ法典が何もないところから生まれたのではなく、むしろそれ以前のシュメールの前任者（先駆者）が築いた法伝統に大きく依拠していたと指摘している。",
+        "explanation": "正解は 4 の predecessor（前任者、先駆となるもの）。an earlier Sumerian（それ以前のシュメールの）という時間的前後関係から最も自然に導ける。1 の counterpart（同等の地位にある相手・対応物）、2 の proponent（提唱者）、3 の beneficiary（受益者）は時間的先行関係を示さない。",
+        "key_vocab": [
+          {
+            "en": "predecessor",
+            "ja": "前任者、先駆者、前身",
+            "pos": "名詞"
+          },
+          {
+            "en": "in a vacuum",
+            "ja": "孤立した状態で、何の背景もなく",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Introducing a non-native predator into an isolated island ecosystem can rapidly disrupt the delicate ecological (   ) that evolved over thousands of years.",
+        "choices": [
+          "turbulence",
+          "equilibrium",
+          "stagnation",
+          "provocation"
+        ],
+        "answer": 2,
+        "translation": "孤立した島の生態系に外来の捕食者を導入すると、数千年かけて形成された繊細な生態学的均衡が急速に崩れる恐れがある。",
+        "explanation": "正解は 2 の equilibrium（均衡、平衡状態）。disrupt the delicate ecological equilibrium（繊細な生態学的均衡を乱す）は環境科学の重要表現。1 の turbulence（乱気流、激動）、3 の stagnation（停滞）、4 の provocation（挑発）はいずれも不適切。",
+        "key_vocab": [
+          {
+            "en": "equilibrium",
+            "ja": "均衡、平衡",
+            "pos": "名詞"
+          },
+          {
+            "en": "non-native predator",
+            "ja": "外来捕食者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Although recycling precious metals from discarded electronics was once considered unprofitable, rising commodity prices have turned urban mining into a highly (   ) industry.",
+        "choices": [
+          "lucrative",
+          "tenuous",
+          "dormant",
+          "stringent"
+        ],
+        "answer": 1,
+        "translation": "廃棄された電子機器から貴金属を回収することはかつて採算が合わないと考えられていたが、資源価格の高騰により都市鉱山ビジネスは極めて収益性の高い産業へと変貌した。",
+        "explanation": "正解は 1 の lucrative（利益の大きい、もうかる）。前半の unprofitable（採算が合わない）との対照関係が決定的な手がかり。2 の tenuous（希薄な、根拠薄弱な）、3 の dormant（休止状態の）、4 の stringent（厳格な）は収益性を表さない。",
+        "key_vocab": [
+          {
+            "en": "lucrative",
+            "ja": "収益性の高い、もうかる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "commodity price",
+            "ja": "一次産品価格、資源価格",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Rapid breakthroughs in solid-state battery chemistry could render many current manufacturing lines (   ) within a single decade.",
+        "choices": [
+          "plausible",
+          "resilient",
+          "obsolete",
+          "impartial"
+        ],
+        "answer": 3,
+        "translation": "全固体電池の化学技術における急速な飛躍的進歩により、現行の製造ラインの多くがわずか10年以内に時代遅れになる可能性がある。",
+        "explanation": "正解は 3 の obsolete（時代遅れの、廃れた）。render ... obsolete（〜を時代遅れにする）は極めて頻出の構文。1 の plausible（もっともらしい）、2 の resilient（回復力のある）、4 の impartial（公平な）はいずれも新技術によって旧設備が陳腐化する文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "obsolete",
+            "ja": "時代遅れの、使われなくなった",
+            "pos": "形容詞"
+          },
+          {
+            "en": "breakthrough",
+            "ja": "画期的進歩、突破口",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Under high-powered microscopes, botanists discovered an (   ) web of fungal filaments linking the root tips of dozens of mature conifers.",
+        "choices": [
+          "arbitrary",
+          "intricate",
+          "negligible",
+          "complacent"
+        ],
+        "answer": 2,
+        "translation": "高性能顕微鏡の下で、植物学者たちは数十本の成熟した針葉樹の根端をつなぐ精巧で入り組んだ菌糸の網を発見した。",
+        "explanation": "正解は 2 の intricate（入り組んだ、複雑な、精巧な）。多数の根端を結ぶ菌糸ネットワーク（web of fungal filaments）を形容する語として最適。1 の arbitrary（恣意的な）、3 の negligible（無視できるほど小さい）、4 の complacent（自己満足した）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "intricate",
+            "ja": "入り組んだ、精巧な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "filament",
+            "ja": "細い繊維、菌糸",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While the museum houses artifacts from across antiquity, its newly renovated wing is (   ) devoted to cuneiform tablets excavated in southern Iraq.",
+        "choices": [
+          "inadvertently",
+          "tentatively",
+          "reluctantly",
+          "predominantly"
+        ],
+        "answer": 4,
+        "translation": "その博物館は古代全般の遺物を収蔵しているが、新たに改装された展示棟は主としてイラク南部で発掘された楔形文字の粘土板に充てられている。",
+        "explanation": "正解は 4 の predominantly（主として、大部分は）。全体としては古代全般の遺物がある一方、新展示棟は「主に」楔形文字粘土板に特化しているという対比に適合する。1 の inadvertently（うっかり、不注意に）、2 の tentatively（暫定的に）、3 の reluctantly（しぶしぶ）は不自然。",
+        "key_vocab": [
+          {
+            "en": "predominantly",
+            "ja": "主に、大部分は",
+            "pos": "副詞"
+          },
+          {
+            "en": "cuneiform tablet",
+            "ja": "楔形文字の粘土板",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Because deep-sea mining operates in poorly mapped environments, marine biologists argue that the practice is (   ) risky regardless of the equipment used.",
+        "choices": [
+          "inherently",
+          "sporadically",
+          "superficially",
+          "nominally"
+        ],
+        "answer": 1,
+        "translation": "深海採掘は十分に調査されていない環境で行われるため、海洋生物学者たちは使用する機材にかかわらず、その行為は本質的に危険であると主張している。",
+        "explanation": "正解は 1 の inherently（本質的に、本来的に）。regardless of the equipment used（機材にかかわらず）という表現と強く呼応する。2 の sporadically（散発的に）、3 の superficially（表面的に）、4 の nominally（名目上）は文脈に合致しない。",
+        "key_vocab": [
+          {
+            "en": "inherently",
+            "ja": "本質的に、本来",
+            "pos": "副詞"
+          },
+          {
+            "en": "regardless of",
+            "ja": "〜にかかわらず",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Certain woodland fungi release antimicrobial compounds around tree roots, helping host plants (   ) soil-borne pathogens during wet seasons.",
+        "choices": [
+          "gloss over",
+          "give in to",
+          "ward off",
+          "come down with"
+        ],
+        "answer": 3,
+        "translation": "ある種の森林菌類は樹木の根の周囲に抗菌化合物を放出し、雨季に宿主植物が土壌由来の病原菌を撃退するのを助けている。",
+        "explanation": "正解は 3 の ward off（〜を撃退する、寄せつけない、防ぐ）。抗菌化合物によって病原菌（pathogens）を防ぐ文脈に最適。1 の gloss over（〜をごまかす、うわべだけ取り繕う）、2 の give in to（〜に屈する）、4 の come down with（病気にかかる）はいずれも不適切。",
+        "key_vocab": [
+          {
+            "en": "ward off",
+            "ja": "〜を撃退する、防ぐ",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "pathogen",
+            "ja": "病原体、病原菌",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "The city council's decision to abolish minimum parking requirements is expected to (   ) more affordable housing and pedestrian-friendly plazas near transit hubs.",
+        "choices": [
+          "fall short of",
+          "do away with",
+          "crack down on",
+          "pave the way for"
+        ],
+        "answer": 4,
+        "translation": "市議会による最低駐車場設置義務の廃止決定は、交通拠点付近でより手頃な住宅や歩行者に優しい広場の整備に向けた道を開くものと期待されている。",
+        "explanation": "正解は 4 の pave the way for（〜への道を開く、〜を可能にする）。規制撤廃が新たな都市開発の前提を整える文脈に最適。1 の fall short of（〜に達しない）、2 の do away with（〜を廃止する）、3 の crack down on（〜を厳しく取り締まる）は文意と矛盾する。",
+        "key_vocab": [
+          {
+            "en": "pave the way for",
+            "ja": "〜への道を開く、素地を作る",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "abolish",
+            "ja": "〜を廃止する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "The economic viability of next-generation battery recycling will largely (   ) whether engineers can automate the disassembly of diverse battery packs safely.",
+        "choices": [
+          "brush aside",
+          "hinge on",
+          "stem from",
+          "run counter to"
+        ],
+        "answer": 2,
+        "translation": "次世代バッテリーリサイクルの経済的実現可能性は、技術者たちが多様なバッテリーパックの解体を安全に自動化できるかどうかに大きくかかっている。",
+        "explanation": "正解は 2 の hinge on（〜次第である、〜にかかっている）。後ろに whether 節を取り、成否の鍵を示す用法として完璧。1 の brush aside（〜を一蹴する）、3 の stem from（〜に起因する、由来する）、4 の run counter to（〜に反する）は未来の条件依存関係を表せない。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜次第である、〜にかかっている",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "economic viability",
+            "ja": "経済的実現可能性、採算性",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Closing the Loop on Electric Vehicle Batteries",
+        "paragraphs": [
+          "Global sales of electric vehicles have surged dramatically over the past decade, promising substantial reductions in urban tailpipe carbon emissions and dependence on imported petroleum. Yet this rapid transition has created a pressing industrial challenge: deciding what to do with millions of heavy lithium-ion battery packs once they lose enough capacity for reliable highway driving. Traditionally, major automakers focused almost exclusively on extending single-charge driving range, shortening charging times, and lowering upfront sticker prices for mainstream buyers. Now, however, policymakers and manufacturers increasingly recognize that truly sustainable electrification requires ( 19 ).",
+          "Recovering critical minerals such as lithium, cobalt, and nickel from retired automotive batteries is far more complex than melting down scrap steel or aluminum. Battery packs are heavily bolted, glued, and sealed to withstand severe high-speed collisions, which makes dismantling them manually both time-consuming and hazardous for technicians. Even after individual cells are safely opened, separating microscopic cathode materials demands substantial energy and chemical reagents. To make large-scale recycling commercially viable, several specialized startups have introduced hydrometallurgical methods that ( 20 ). By recovering over ninety percent of strategic metals with significantly lower carbon footprints, these facilities can supply domestic cell factories directly.",
+          "Fortunately, not every retired automotive battery needs to be shredded into raw metal immediately. Even when an electric car pack drops to seventy or eighty percent of its original storage capacity—too weak for demanding long-distance commuting—it still retains years of dependable operational life. Regional energy utilities are increasingly repurposing these aging units into stationary storage banks that absorb excess daytime electricity and stabilize intermittent solar and wind power grids. Ultimately, combining second-life grid storage with automated end-of-life recovery offers ( 21 ), transforming a looming waste crisis into a resilient circular supply chain."
+        ],
+        "paragraph_translations": [
+          "電気自動車の世界販売台数は過去10年間で劇的に急増し、都市部の走行時二酸化炭素排出量と輸入石油への依存を大幅に削減することが期待されている。しかし、この急速な移行は差し迫った産業上の課題を生み出している。安定した高速走行に十分な容量を失った数百万個もの大型リチウムイオンバッテリーパックをどう処理するかという問題である。従来、主要自動車メーカーは1回の充電での航続距離延長、充電時間の短縮、一般消費者向け初期価格の引き下げにほぼ専念してきた。しかし現在、政策立案者とメーカーは、真に持続可能な電動化には（ 19 ）ことが不可欠であると認識を強めている。",
+          "役目を終えた車載バッテリーからリチウム、コバルト、ニッケルといった重要鉱物を回収する作業は、鉄スクラップやアルミニウムを溶解するよりもはるかに複雑である。バッテリーパックは激しい高速衝突に耐えられるよう厳重にボルト締めや接着・密閉がなされており、手作業での解体は時間がかかるうえに技術者にとって危険を伴う。個々のセルを安全に開封した後も、微細な正極材を分離するには多大なエネルギーと化学試薬が必要となる。大規模リサイクルを商業的に成立させるため、複数の専門スタートアップ企業は（ 20 ）湿式製錬法を導入している。はるかに少ない炭素排出で戦略金属の9割以上を回収することで、こうした施設は国内の電池工場へ直接原料を供給できる。",
+          "幸いにも、引退した車載バッテリーのすべてを直ちに粉砕して原料金属に戻す必要があるわけではない。EV用パックが当初の蓄電容量の70〜80パーセントに低下し負担の大きい長距離通勤には不十分になっても、なお数年間の信頼できる実用寿命を残している。地域の電力会社はこれらの経年ユニットを定置型蓄電池バンクへ転用し、日中の余剰電力を吸収して断続的な太陽光や風力の発電網を安定させる取り組みを広げている。最終的に、電力網での二次利用と自動化された廃棄時回収を組み合わせることは（ 21 ）をもたらし、迫り来る廃棄物危機を強靭な循環型サプライチェーンへと転換させるのである。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "managing the entire battery life cycle responsibly",
+              "abandoning lithium chemistry in favor of diesel",
+              "restricting electric cars to short urban trips",
+              "halting battery production until mines are depleted"
+            ],
+            "choices_ja": [
+              "バッテリーのライフサイクル全体を責任をもって管理する",
+              "リチウム化学技術を放棄してディーゼルへ切り替える",
+              "電気自動車を短距離の都市移動のみに制限する",
+              "鉱山が枯渇するまでバッテリー生産を停止する"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。第1段落ではEV普及に伴い、使用済みバッテリーの処理という新課題が浮上し、従来は航続距離や初期価格に注力していたが、今は「ライフサイクル全体を責任をもって管理すること」が必要だという流れになっている。2（ディーゼル回帰）、3（都市移動のみに制限）、4（生産停止）は本文の趣旨と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "tailpipe emission",
+                "ja": "（車の排気管からの）走行時排出ガス",
+                "pos": "名詞"
+              },
+              {
+                "en": "electrification",
+                "ja": "電動化、電化",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "rely entirely on high-temperature open furnaces",
+              "discard cobalt while preserving plastic casings",
+              "extract purified metals at relatively low temperatures",
+              "prevent domestic factories from reusing mined minerals"
+            ],
+            "choices_ja": [
+              "高温の開放炉のみに完全に依存する",
+              "プラスチック外装を保ちつつコバルトを廃棄する",
+              "比較的低温で高純度の金属を抽出する",
+              "国内工場が採掘鉱物を再利用するのを妨げる"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。直前に分離作業が多大なエネルギーを要する課題が述べられ、直後に「より少ない炭素排出で主要金属の9割以上を回収する」と続くため、低温で高純度金属を抽出する湿式製錬（hydrometallurgical methods）の説明である 3 が論理的に噛み合う。1は高エネルギー消費で矛盾、2は重要鉱物を廃棄してしまい不合理、4は国内供給という記述と逆。",
+            "key_vocab": [
+              {
+                "en": "hydrometallurgical",
+                "ja": "湿式製錬の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "dismantle",
+                "ja": "〜を解体する、分解する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "a reason to phase out renewable power plants",
+              "an incentive to bury spent packs underground",
+              "a barrier that raises household electricity rates",
+              "a practical pathway toward long-term material security"
+            ],
+            "choices_ja": [
+              "再生可能エネルギー発電所を段階廃止する理由",
+              "使用済みパックを地中に埋める動機",
+              "家庭の電気料金を引き上げる障壁",
+              "長期的な資源確保に向けた実践的な道筋"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。空所の直後に「潜在的な廃棄物危機を強靭な循環型サプライチェーンへと転換させる（transforming a potential waste crisis into a resilient circular supply chain）」と肯定的な帰結が述べられているため、4 の「長期的な資源確保に向けた実践的な道筋」が最も的確。1〜3 はいずれも否定的な結果であり文脈に合わない。",
+            "key_vocab": [
+              {
+                "en": "repurpose",
+                "ja": "〜を別用途に転用する",
+                "pos": "動詞"
+              },
+              {
+                "en": "stationary storage",
+                "ja": "定置型蓄電設備",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Third Places and Civic Belonging in Modern Cities",
+        "paragraphs": [
+          "In the late twentieth century, urban sociologist Ray Oldenburg coined the influential term \"third places\" to describe informal public settings outside the private home and the formal workplace—everyday venues such as neighborhood cafés, public libraries, barbershops, community gardens, and shaded town squares. Unlike private residences or hierarchical corporate offices, these accessible spaces welcome visitors across generations, professions, and income brackets without imposing rigid social barriers or steep admission fees. Political scientists and sociologists have long observed that vibrant third places strengthen democratic life by ( 22 ).",
+          "Over recent decades, however, urban analysts across industrialized nations have documented a troubling decline in freely accessible civic gathering spaces. Escalating commercial real-estate rents have forced many independent bookstores, family-run diners, and corner cafés to close permanently, replacing them with high-turnover chain outlets engineered for rapid takeaway orders and mobile pickups rather than unhurried conversation. Simultaneously, prolonged municipal budget constraints have shortened evening and weekend operating hours at public libraries and neighborhood recreation centers. As daily shopping and administrative errands migrate online, urban residents increasingly commute directly between private apartments and workplaces, which ( 23 ).",
+          "In response, a growing coalition of architects, urban planners, and municipal officials is redesigning civic infrastructure to restore spontaneous everyday encounters. Cities from Copenhagen to Toyama have converted underused surface parking lots into tree-lined pocket parks, expanded branch library programming to include tool-lending workshops and repair cafés, and protected street-level spaces for non-commercial community lounges. Importantly, planners emphasize that attractive physical architecture alone cannot revive lasting neighborhood vitality; enduring civic spaces also require ( 24 ), ensuring that newcomers, retirees, and teenagers alike feel genuine ownership over the shared commons."
+        ],
+        "paragraph_translations": [
+          "20世紀後半、都市社会学者レイ・オルデンバーグは、私的な家庭（第一の場）や公式な職場（第二の場）の外側にある非公式な公共空間——近所のカフェ、公立図書館、理髪店、地域菜園、木陰の広場といった日常の場——を指す影響力ある言葉として「サードプレイス」を提唱した。私邸や階層的な企業オフィスとは異なり、こうした開かれた空間は厳格な社会的障壁や高額な入場料を課すことなく、多様な世代・職業・所得層の来訪者を受け入れる。政治学者や社会学者たちは長年にわたり、活気あるサードプレイスが（ 22 ）ことによって民主主義社会を強化すると観察してきた。",
+          "しかしここ数十年、先進諸国の都市アナリストたちは自由に立ち寄れる市民交流空間の憂慮すべき減少を記録している。高騰する商業不動産家賃により多くの独立系書店、家族経営の食堂、街角のカフェが閉店に追い込まれ、ゆったりした会話ではなく迅速なテイクアウト注文やモバイル受け取り向けに設計された高回転チェーン店に取って代わられた。同時に、長引く自治体の財政難によって公立図書館や地域交流センターの夜間・週末開館時間も短縮されている。日々の買い物や行政手続きがオンラインへ移行するにつれ、都市住民は自宅マンションと職場の間を直接往復するようになり、その結果（ 23 ）。",
+          "これに対し、建築家、都市計画家、自治体職員の広がる連合が、日常の自然な出会いを回復するために公共インフラを再設計している。コペンハーゲンから富山に至るまで、各地の都市が遊休平面駐車場を並木のあるポケットパークへ転用し、分館図書館の事業に工具貸出ワークショップやリペアカフェを加え、建物の路面階部分を非営利の地域ラウンジとして確保している。重要なことに、計画担当者たちは魅力的な物理建築だけでは持続的な地域の活気を取り戻せないと強調する。長く続く公共空間には（ 24 ）ことも必要であり、それによって新住民も退職者も十代の若者も共有空間に対する真の当事者意識を持てるようになるのである。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "encouraging residents to avoid unfamiliar neighbors",
+              "encouraging casual encounters among diverse citizens",
+              "requiring formal membership fees for local access",
+              "isolating older residents from commercial districts"
+            ],
+            "choices_ja": [
+              "住民に見知らぬ隣人を避けるよう促す",
+              "多様な市民同士の気軽な出会いを促す",
+              "地域の利用に正式な会費を義務づける",
+              "高齢住民を商業地区から孤立させる"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。前文に「多様な年齢層・所得層を序列なく受け入れる」とあり、それによって民主主義社会を強化する仕組みとしては「多様な市民同士の気軽な出会いを促す（encouraging casual encounters among diverse citizens）」が最も的確。1・3・4 はいずれも排他的で、本文のサードプレイスの定義と真っ向から対立する。",
+            "key_vocab": [
+              {
+                "en": "social hierarchy",
+                "ja": "社会的序列、階層構造",
+                "pos": "名詞"
+              },
+              {
+                "en": "income bracket",
+                "ja": "所得層、収入区分",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "gradually erodes mutual trust and civic participation",
+              "guarantees lower housing costs in central districts",
+              "eliminates the need for public transportation networks",
+              "accelerates the expansion of independent bookstores"
+            ],
+            "choices_ja": [
+              "相互信頼と市民参加を徐々にむしばむ",
+              "中心地区の住宅費低下を保証する",
+              "公共交通網の必要性をなくす",
+              "独立系書店の拡大を加速させる"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。第2段落全体が交流空間の減少という問題提起（troubling decline）であり、住民が自宅と職場だけを往復する生活パターンの帰結として「相互信頼と市民参加を徐々にむしばむ」が最も自然に繋がる。2・3は根拠がなく、4は独立系書店が閉店に追い込まれたという記述と真逆。",
+            "key_vocab": [
+              {
+                "en": "erode",
+                "ja": "〜を徐々にむしばむ、侵食する",
+                "pos": "動詞"
+              },
+              {
+                "en": "high-turnover",
+                "ja": "高回転率の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "strict surveillance cameras at every entrance",
+              "exclusive commercial leases for luxury brands",
+              "inclusive stewardship led by local residents",
+              "higher entrance charges during weekend events"
+            ],
+            "choices_ja": [
+              "すべての入口への厳格な監視カメラ設置",
+              "高級ブランド向けの排他的な商業賃貸契約",
+              "地域住民が主導する包摂的な運営管理",
+              "週末イベント時の入場料引き上げ"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。直後に「新住民も高齢者も十代の若者も共有空間（the commons）に対する真の当事者意識を持てるようにする」とあるため、物理設計に加えて「地域住民が主導する包摂的な運営管理（inclusive stewardship led by local residents）」が必要だという結論が完璧に呼応する。1・2・4 は包摂性や当事者意識を損なう。",
+            "key_vocab": [
+              {
+                "en": "stewardship",
+                "ja": "責任ある管理、運営",
+                "pos": "名詞"
+              },
+              {
+                "en": "civic infrastructure",
+                "ja": "公共インフラ、市民基盤",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Justice Carved in Stone: Law Codes of Ancient Mesopotamia",
+        "paragraphs": [
+          "When modern visitors encounter the imposing black basalt stele of King Hammurabi in the Louvre, they often assume it represents humanity's first written legal system. Carved around 1750 BCE in Babylon, the towering monument contains nearly three hundred provisions governing commerce, marriage, inheritance, property disputes, and physical injury. Yet systematic archaeological excavations across Iraq over the past century have decisively overturned that popular assumption. Sumerian rulers issued formal legal collections at least three centuries earlier, including the Code of Ur-Nammu around 2100 BCE and the Laws of Lipit-Ishtar around 1930 BCE.",
+          "Comparing these earlier Sumerian texts with Hammurabi's Babylonian statutes reveals a striking shift in how ancient authorities conceived of punishment. Under the Code of Ur-Nammu, most bodily injuries were settled through standardized monetary fines measured in silver shekels rather than physical retaliation. By contrast, Hammurabi's code famously introduced the principle of lex talionis—\"an eye for an eye\"—at least when offenses occurred between free citizens of equal social rank. Crucially, however, justice was never egalitarian: harming a nobleman carried far harsher penalties than inflicting the exact same injury on a commoner or an enslaved laborer.",
+          "For decades, legal historians treated these monumental inscriptions as binding statutory codes that Mesopotamian judges routinely consulted during everyday trials, much like modern courtrooms cite national constitutions. Recent scholarship, however, has seriously challenged this longstanding view. Among tens of thousands of surviving clay tablets documenting actual Babylonian lawsuits and contracts, not a single court verdict explicitly quotes Hammurabi's stele. Instead, local judges appear to have relied primarily on unwritten custom, witness testimony, and royal edicts tailored to specific disputes.",
+          "Why, then, did Mesopotamian monarchs invest immense labor in carving hundreds of clauses onto towering stone pillars? Most Assyriologists now interpret these monuments as instruments of royal ideology and legal pedagogy. By displaying concrete examples of equitable verdicts in public temples, a king projected himself as a divinely sanctioned guardian of order who protected widows, orphans, and honest merchants from exploitation. Rather than functioning as rigid manuals, the codes articulated an aspirational benchmark of royal justice—one whose influence echoed across Near Eastern legal traditions for millennia."
+        ],
+        "paragraph_translations": [
+          "現代の来館者がルーヴル美術館でハンムラビ王の威厳ある黒い玄武岩の石碑を目にするとき、それが人類最古の成文法体系であると思い込むことが多い。紀元前1750年頃にバビロンで刻まれたこのそびえ立つ記念碑には、商業・婚姻・相続・財産紛争・身体傷害を規定する約300の条項が含まれている。しかし、過去1世紀にわたるイラク各地での組織的な考古学的発掘はその広く知られた通説を決定的に覆した。シュメールの支配者たちは、紀元前2100年頃のウル・ナンム法典や紀元前1930年頃のリピト・イシュタル法典など、少なくとも3世紀も前に正式な法集成を発布していたのである。",
+          "これら初期のシュメール文書とハンムラビのバビロニア法令を比較すると、古代の当局が刑罰をどう捉えていたかに顕著な変化が見えてくる。ウル・ナンム法典では、身体への傷害の大部分は肉体的報復ではなく、銀シェケルで量られる定額の罰金によって解決された。対照的に、ハンムラビ法典は少なくとも対等な社会的身分の自由市民同士の犯罪において「目には目を」という同害報復（レクス・タリオニス）の原則を導入したことで知られる。もっとも決定的な点として、正義は決して平等主義的ではなかった。貴族を傷つけた場合、平民や奴隷にまったく同じ傷を負わせた場合よりはるかに重い罰則が科されたのである。",
+          "何十年もの間、法制史家たちはこれらの壮大な碑文を、現代の法廷が憲法を引用するようにメソポタミアの裁判官が日常の審理で慣例的に参照する拘束力ある成文法典とみなしてきた。しかし近年の研究はこの長年の見解に深刻な異議を唱えている。実際のバビロニアの訴訟や契約を記録した数万枚もの現存する粘土板の中で、ハンムラビの石碑を明示的に引用した判決は1件も見つかっていない。代わりに、地域の裁判官は主として不文の慣習、証人尋問、そして個別紛争に応じた王の勅令に依拠していたようである。",
+          "ではなぜメソポタミアの君主たちは、そびえ立つ石柱に何百もの条項を刻むために膨大な労力を投じたのか。現在、大半のアッシリア学者はこれらの記念碑を王権イデオロギーおよび法学教育の道具と解釈している。公共の神殿に公正な判決の具体例を掲げることで、王は寡婦・孤児・誠実な商人を搾取から守る、神に認められた秩序の守護者として自らを印象づけたのである。法典は硬直的な実務マニュアルとして機能したのではなく、王の正義の理想像を示す指針であり、その影響は数千年にわたり近東の法伝統に響き渡った。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "How did the Code of Ur-Nammu differ from Hammurabi's code regarding bodily injuries?",
+            "question_ja": "身体傷害に関して、ウル・ナンム法典はハンムラビ法典とどのように異なっていたか。",
+            "choices": [
+              "It imposed identical physical punishments on nobles and enslaved people.",
+              "It delegated all criminal sentencing to temple priests rather than kings.",
+              "It relied mainly on public exile instead of silver payments.",
+              "It generally resolved injuries through monetary compensation rather than physical retaliation."
+            ],
+            "choices_ja": [
+              "貴族と奴隷に対して同一の肉体的刑罰を科した。",
+              "すべての刑事量刑を王ではなく神殿の祭司に委任した。",
+              "銀による支払いの代わりに主として公的追放に頼った。",
+              "肉体的報復ではなく、一般に金銭的補償によって傷害を解決した。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 2: 'Under the Code of Ur-Nammu, most bodily injuries were settled through standardized monetary fines measured in silver shekels rather than physical retaliation.'",
+            "explanation": "正解は 4。第2段落に、ウル・ナンム法典では身体傷害の大部分が肉体的報復ではなく銀シェケルによる定額罰金（monetary fines）で解決されたと明記されている。1 は身分差による非平等という記述と逆、2・3 は本文に記載がない。",
+            "key_vocab": [
+              {
+                "en": "retaliation",
+                "ja": "報復、仕返し",
+                "pos": "名詞"
+              },
+              {
+                "en": "egalitarian",
+                "ja": "平等主義の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What evidence led recent scholars to question the traditional view of Hammurabi's stele?",
+            "question_ja": "近年の研究者たちがハンムラビ石碑に関する従来の見解に疑問を抱くに至った根拠は何か。",
+            "choices": [
+              "Linguists discovered that the monument was written in an unreadable dialect.",
+              "Surviving Babylonian trial records do not cite the stele in their rulings.",
+              "Archaeologists proved that the stone pillar remained hidden inside a private tomb.",
+              "Later Babylonian kings ordered judges to destroy all copies of the code."
+            ],
+            "choices_ja": [
+              "言語学者たちが、その記念碑が解読不能な方言で書かれていることを発見した。",
+              "現存するバビロニアの裁判記録が、判決の中でその石碑を引用していない。",
+              "考古学者たちが、石柱は私的な墓の内部に隠されたままだったと証明した。",
+              "後代のバビロニア王が裁判官たちに法典の写しをすべて破棄するよう命じた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'Among tens of thousands of surviving clay tablets documenting actual Babylonian lawsuits, not a single court verdict explicitly quotes Hammurabi's stele.'",
+            "explanation": "正解は 2。第3段落に「実際のバビロニアの訴訟を記録した数万枚の現存する粘土板の中で、ハンムラビの石碑を明示的に引用した判決は1件もない」とある。1・4 は本文に記述がなく、3 は第4段落の「公共の神殿に掲げられた（displaying ... in public temples）」と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "verdict",
+                "ja": "判決、評決",
+                "pos": "名詞"
+              },
+              {
+                "en": "royal edict",
+                "ja": "王の勅令",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to most Assyriologists today, what was a primary purpose of carving law codes onto stone monuments?",
+            "question_ja": "現在のアッシリア学者の大半によれば、法典を石碑に刻んだ主たる目的は何だったか。",
+            "choices": [
+              "To portray the monarch as a legitimate upholder of fairness and social order",
+              "To standardize tax collection rates across rival Mesopotamian empires",
+              "To replace local customary courts with a single centralized judiciary",
+              "To record detailed biographies of merchants who funded temple construction"
+            ],
+            "choices_ja": [
+              "君主を公正さと社会秩序の正当な守護者として印象づけること",
+              "敵対するメソポタミア諸帝国間で徴税率を統一すること",
+              "地域の慣習裁判所を単一の中央集権的司法機関に置き換えること",
+              "神殿建設に出資した商人たちの詳細な伝記を記録すること"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'By displaying concrete examples of equitable verdicts in public temples, a king projected himself as a divinely sanctioned guardian of order who protected widows, orphans, and honest merchants from exploitation.'",
+            "explanation": "正解は 1。第4段落では、これらの石碑は王権イデオロギーと法教育の道具であり、神に認められた秩序の守護者（guardian of order）としての王の姿を公共の神殿で誇示する役割があったと述べられている。2・4 は本文に言及がなく、3 は実際の裁判が地域の慣習に依拠し続けたという第3段落の内容と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "divinely sanctioned",
+                "ja": "神によって承認された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "benchmark",
+                "ja": "基準、指標",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Beneath the Forest Floor: Rethinking Mycorrhizal Networks",
+        "paragraphs": [
+          "For much of the twentieth century, forest ecology viewed woodland trees primarily as solitary competitors locked in a zero-sum struggle for sunlight, water, and mineral nutrients. That competitive paradigm began to shift dramatically in 1997, when Canadian ecologist Suzanne Simard conducted radioisotope experiments in British Columbia. By tracing carbon isotopes moving between paper birch and Douglas fir saplings, her team demonstrated that trees could exchange organic compounds underground through shared mats of symbiotic fungi called mycorrhizae. Popular science writers soon dubbed these subterranean webs the \"Wood Wide Web,\" portraying forests as altruistic communities in which towering \"mother trees\" deliberately nurture shaded seedlings.",
+          "The biological basis of the tree-fungus partnership itself is beyond dispute. Roughly ninety percent of land plants form associations with mycorrhizal fungi, whose microscopic threads extend far beyond what tree roots can reach alone. In this ancient exchange, plants deliver up to a third of their photosynthesized sugars to the fungi, which in return forage for phosphorus, nitrogen, and trace minerals locked inside soil particles. Because a single fungal individual can colonize the roots of multiple adjacent trees simultaneously, physical conduits—known technically as common mycorrhizal networks (CMNs)—undoubtedly exist beneath forest soils.",
+          "In recent years, however, a wave of rigorous meta-analyses has urged caution against stretching this discovery into sweeping claims of woodland altruism. In a landmark 2023 review published in Nature Ecology & Evolution, Justine Karst, Melanie Jones, and Jason Hoeksema examined hundreds of field studies and concluded that solid evidence for net resource transfer benefiting recipient seedlings in natural forests remains surprisingly scarce. Many widely cited experiments were conducted in greenhouse pots or could not rule out alternative pathways, such as nutrients diffusing passively through soil water or moving along root grafts rather than fungal threads.",
+          "Even when carbon does travel from one tree to another via a fungal network, evolutionary biologists question whether the transfer reflects parental generosity. Fungi are independent organisms driven by their own reproductive interests, not passive fiber-optic cables serving trees. A fungal colony may hoard carbon or shunt nutrients toward whichever host tree promises the highest sugar return, functioning less like a charitable postal service and more like a self-interested commodity broker. Indeed, in several field trials, mature trees linked to seedlings through shared fungi actually reduced seedling survival—likely because the larger trees drained soil moisture or harbored shared pathogens.",
+          "None of this skepticism diminishes the ecological importance of mycorrhizal fungi, which remain indispensable for forest resilience, soil carbon storage, and recovery after wildfires. Yet the debate illustrates a recurring tension in science communication: vivid metaphors such as \"mother trees\" inspire public stewardship of threatened ecosystems, even as they risk oversimplifying complex evolutionary dynamics. As researchers deploy finer molecular tracking tools in undisturbed woodlands, a more nuanced portrait is emerging—one in which cooperation, self-interest, and competition coexist in intricate subterranean balance."
+        ],
+        "paragraph_translations": [
+          "20世紀の大半を通じて、森林生態学は森林の樹木を主として日光・水・無機養分をめぐるゼロサム競争に閉じ込められた孤立した競争者とみなしていた。その競争パラダイムは1997年、カナダの生態学者スザンヌ・シマードがブリティッシュコロンビア州で放射性同位体実験を行ったことで劇的に転換し始めた。シラカバとダグラスファーの幼木間で移動する炭素同位体を追跡することにより、彼女の研究チームは、樹木が菌根菌と呼ばれる共生菌類の共有マットを通じて地下で有機化合物を交換できることを示した。科学啓蒙ライターたちはやがてこの地下網を「ウッド・ワイド・ウェブ」と名づけ、そびえ立つ「マザーツリー」が日陰の苗木を意図的に育む利他的な共同体として森林を描くようになった。",
+          "樹木と菌類の共生関係そのものの生物学的基盤に異論はない。陸上植物のおよそ9割は菌根菌と結びついており、菌根菌の微細な菌糸は樹木の根だけでは到底届かない範囲まで伸びている。この太古の取引において、植物は光合成で作った糖の最大3分の1を菌類に供給し、見返りに菌類は土壌粒子の中に閉じ込められたリン・窒素・微量ミネラルを探索して運ぶ。単一の菌類個体が隣接する複数の樹木の根に同時に定着し得るため、専門用語で共通菌根菌ネットワーク（CMN）と呼ばれる物理的経路が森林土壌の地下に存在することは疑いない。",
+          "しかし近年、厳密なメタ分析が相次ぎ、この発見を森林の利他主義という大げさな主張へ拡大解釈することに対して慎重論が唱えられている。2023年に『ネイチャー・エコロジー＆エボリューション』誌に発表された画期的な総説論文で、ジャスティン・カースト、メラニー・ジョーンズ、ジェイソン・フックセマは数百件の野外研究を精査し、自然林で受け手となる苗木に実質的な利益をもたらす資源移転の確かな証拠は驚くほど乏しいと結論づけた。広く引用されている実験の多くは温室の鉢植えで行われたか、あるいは菌糸ではなく土壌水を通じた受動的な拡散や根の癒着による移動といった別の経路を排除できていなかった。",
+          "仮に炭素が菌類ネットワークを介してある木から別の木へ移動するとしても、進化生物学者たちはその移転が親としての寛大さを反映しているのか疑問視している。菌類は樹木に奉仕する受動的な光ファイバーケーブルではなく、自らの繁殖利益によって動く独立した生物である。菌類のコロニーは炭素を蓄えたり、最も多くの糖の見返りを約束する宿主樹木へと養分を振り向けたりする可能性があり、慈善的な郵便局というよりは自己利益を追求する商品仲買人のように振る舞う。実際、複数の野外試験では、共有菌類を通じて苗木とつながった成木がかえって苗木の生存率を低下させた。大木が土壌水分を吸い上げたり、共通の病原菌を媒介したりしたためと考えられる。",
+          "こうした懐疑論はいずれも、森林の回復力・土壌炭素貯蔵・山火事後の再生に不可欠であり続ける菌根菌の生態学的重要性を損なうものではない。むしろこの論争は科学コミュニケーションに繰り返し現れる緊張関係を浮き彫りにしている。「マザーツリー」のような鮮烈な比喩は危機に瀕した生態系を市民が守ろうとする意識を高める一方で、複雑な進化的力学を過度に単純化する危険もはらむ。研究者たちが手つかずの森林でより精密な分子追跡ツールを投入するにつれ、より繊細な全体像——協力・自己利益・競争が精巧な地下の均衡の中で共存する姿——が浮かび上がりつつある。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "What did Suzanne Simard's 1997 experiment demonstrate?",
+            "question_ja": "スザンヌ・シマードによる1997年の実験は何を示したか。",
+            "choices": [
+              "Trees compete only for sunlight and rarely share soil moisture.",
+              "Only coniferous species are capable of forming symbiotic ties with fungi.",
+              "Carbon compounds can move underground between trees via shared mycorrhizal fungi.",
+              "Radioisotopes accelerate the growth of shaded Douglas fir seedlings."
+            ],
+            "choices_ja": [
+              "樹木は日光のみをめぐって競争し、土壌水分を共有することはめったにない。",
+              "針葉樹種のみが菌類と共生関係を築くことができる。",
+              "共有された菌根菌を介して、炭素化合物が樹木間を地下移動し得る。",
+              "放射性同位体は日陰のダグラスファーの苗木の成長を加速させる。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 1: 'By tracing carbon isotopes moving between paper birch and Douglas fir saplings, her team demonstrated that trees could exchange organic compounds underground through shared mats of symbiotic fungi called mycorrhizae.'",
+            "explanation": "正解は 3。第1段落に、シラカバとダグラスファーの幼木間で炭素同位体の移動を追跡し、菌根菌を介して有機化合物が地下でやり取りされ得ることを示したとある。1 は従来の競争観の誇張であり誤り、2 はシラカバ（広葉樹）も実験対象であるため誤り、4 は同位体が追跡手段に過ぎないため誤り。",
+            "key_vocab": [
+              {
+                "en": "radioisotope",
+                "ja": "放射性同位体",
+                "pos": "名詞"
+              },
+              {
+                "en": "altruistic",
+                "ja": "利他的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why did Karst, Jones, and Hoeksema criticize many widely cited studies on mycorrhizal networks?",
+            "question_ja": "カースト、ジョーンズ、フックセマは、菌根菌ネットワークに関する広く引用された多くの研究をなぜ批判したのか。",
+            "choices": [
+              "Those studies failed to confirm that fungi exist in mature woodlands.",
+              "Many relied on artificial greenhouse settings or did not exclude non-fungal transfer routes.",
+              "They ignored the role of photosynthesis in producing sugars for tree growth.",
+              "They overestimated the number of land plants that associate with soil bacteria."
+            ],
+            "choices_ja": [
+              "それらの研究は成熟した森林に菌類が存在することを確認できなかった。",
+              "多くが人工的な温室環境に依存しているか、菌類以外の移動経路を排除していなかった。",
+              "樹木の成長に必要な糖を作る光合成の役割を無視していた。",
+              "土壌細菌と結びつく陸上植物の数を過大評価していた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'Many widely cited experiments were conducted in greenhouse pots or could not rule out alternative pathways, such as nutrients diffusing passively through soil water or moving along root grafts rather than fungal threads.'",
+            "explanation": "正解は 2。第3段落に、広く引用された実験の多くは温室の鉢植えで行われたか、土壌水を通じた受動拡散や根の癒着といった菌糸以外の代替経路を排除できていなかったと明記されている。1 は第2段落で物理的ネットワークの存在自体は疑いないとされており誤り、3・4 は本文と無関係。",
+            "key_vocab": [
+              {
+                "en": "rule out",
+                "ja": "〜を排除する、除外する",
+                "pos": "熟語・句動詞"
+              },
+              {
+                "en": "diffuse",
+                "ja": "拡散する、広がる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why does the author compare a fungal colony to a \"self-interested commodity broker\" in Paragraph 4?",
+            "question_ja": "第4段落で筆者が菌類のコロニーを「自己利益を追求する商品仲買人」に例えているのはなぜか。",
+            "choices": [
+              "To show that fungi sell excess water to commercial timber plantations",
+              "To argue that fungi distribute nutrients evenly to preserve weak seedlings",
+              "To explain why fungi stop colonizing roots once trees reach maturity",
+              "To emphasize that fungi allocate resources to maximize their own sugar supply"
+            ],
+            "choices_ja": [
+              "菌類が商業用植林地に余剰水分を供給することを示すため",
+              "菌類が弱い苗木を守るために養分を均等に分配していると論じるため",
+              "樹木が成熟すると菌類が根への定着をやめる理由を説明するため",
+              "菌類が自らの糖供給を最大化するよう資源を配分していることを強調するため"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'A fungal colony may hoard carbon or shunt nutrients toward whichever host tree promises the highest sugar return, functioning less like a charitable postal service and more like a self-interested commodity broker.'",
+            "explanation": "正解は 4。第4段落では、菌類は自らの繁殖利益で動く独立生物であり、最も多くの糖の見返りを約束する宿主樹木に養分を回す（shunt nutrients toward whichever host tree promises the highest sugar return）ため、慈善的な郵便局ではなく自己利益的な商品仲買人に近いと説明している。1・3 は本文に記述がなく、2 は真逆の主張。",
+            "key_vocab": [
+              {
+                "en": "shunt",
+                "ja": "〜を別の方向へ振り向ける、移す",
+                "pos": "動詞"
+              },
+              {
+                "en": "harbor",
+                "ja": "（病原菌などを）宿す、抱え込む",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What is the author's overall perspective on the \"mother trees\" metaphor in the final paragraph?",
+            "question_ja": "最終段落における「マザーツリー」の比喩に対する筆者の全体的な見解はどれか。",
+            "choices": [
+              "It helps motivate public conservation efforts, though it can oversimplify biological reality.",
+              "It should be banned from scientific journals because fungi play no role in forest health.",
+              "It has been conclusively verified by new molecular tracking experiments in wild forests.",
+              "It discourages ordinary citizens from supporting wildfire recovery initiatives."
+            ],
+            "choices_ja": [
+              "生物学的現実を過度に単純化する恐れはあるものの、市民の保全活動を促すのに役立つ。",
+              "菌類は森林の健康に何の役割も果たさないため、科学誌から追放されるべきである。",
+              "自然林での新たな分子追跡実験によって決定的に立証された。",
+              "一般市民が山火事後の再生事業を支持する意欲をそいでいる。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 5: 'vivid metaphors such as \"mother trees\" inspire public stewardship of threatened ecosystems, even as they risk oversimplifying complex evolutionary dynamics.'",
+            "explanation": "正解は 1。最終段落で筆者は、「マザーツリー」のような鮮烈な比喩は危機にある生態系への市民の保護意識（public stewardship）を高める一方で、複雑な進化的力学を過度に単純化するリスクもあるとバランスよく評価している。2 は菌類の重要性を否定しており誤り、3・4 は本文の記述と反対。",
+            "key_vocab": [
+              {
+                "en": "nuanced",
+                "ja": "微妙な差異を踏まえた、繊細な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "diminish",
+                "ja": "〜を減じる、価値を下げる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In recent decades, municipal planners across Europe and Asia have increasingly converted congested downtown avenues into permanent car-free pedestrian zones. Originally introduced to preserve fragile historic districts from vibration and soot, pedestrianized streets are now widely adopted as a central pillar of sustainable urban design. By restricting private automobiles during peak hours or eliminating them altogether, cities aim to reshape how residents commute, socialize, and experience shared civic environments.",
+        "Proponents highlight measurable environmental and social gains from these urban initiatives. Removing combustion-engine traffic lowers localized nitrogen dioxide emissions and ambient street noise, creating healthier corridors for pedestrians and cyclists alike. Moreover, wider tree-lined walkways and open plazas encourage spontaneous interactions among neighbors, strengthening everyday community ties. Many local cafés and independent retailers also report steadier foot traffic once streets become safer and more inviting for families lingering outdoors.",
+        "Nevertheless, car-free policies frequently provoke sharp resistance from certain local stakeholders. Freight operators and shop owners who depend on daytime deliveries complain that restricted vehicle access complicates logistics and inflates operating expenses. Furthermore, commuters living in outer suburbs with limited rail connections often argue that banning cars penalizes households lacking viable transit alternatives, while diverted traffic can worsen congestion along surrounding arterial roads."
+      ],
+      "source_translations": [
+        "ここ数十年、欧州やアジアの都市計画担当者たちは、渋滞する中心街の大通りを恒久的な歩行者専用区域へと転換する動きを広げている。当初は脆弱な歴史地区を振動や煤煙から保全するために導入された歩行者天国だが、現在では持続可能な都市設計の中核として広く採用されている。ピーク時の自家用車乗り入れを制限したり完全に排除したりすることで、都市は住民の通勤・交流・共有公共空間の体験のあり方を刷新しようとしている。",
+        "賛成派は、こうした都市施策がもたらす目に見える環境面・社会面の利点を強調する。内燃機関車の交通を排除することで、局所的な二酸化窒素排出量と街路の環境騒音が低下し、歩行者にも自転車利用者にも健康的な空間が生まれる。さらに、広くなった並木歩道や開放的な広場は住民同士の自然な交流を促し、日々の地域の絆を強める。通りの安全性が増し、家族連れが屋外でくつろぎやすくなると、地元のカフェや個人商店の多くも来客数の安定を報告している。",
+        "にもかかわらず、車の乗り入れ禁止政策は地元の特定利害関係者から強い反発を招くことが多い。日中の搬入に依存する貨物業者や商店主は、車両制限によって物流が煩雑になり運営費が膨らむと不満を訴える。さらに、鉄道網の限られた郊外に住む通勤者は、実用的な公共交通の代替手段を持たない世帯に不利益を与えると主張し、迂回した車両が周辺の幹線道路の渋滞を悪化させる恐れもある。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "多くの都市が持続可能な都市設計の一環として、渋滞する中心街の通りを歩行者専用区域へ転換している。",
+          "keywords": [
+            "car-free zones",
+            "sustainable urban design",
+            "downtown streets"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "支持派は、大気・騒音汚染の軽減、地域コミュニティの結束強化、地元商店の集客向上といった利点を挙げている。",
+          "keywords": [
+            "air and noise pollution",
+            "community ties",
+            "local businesses"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "一方、反対派は配送コスト増加、公共交通が乏しい郊外住民への負担、周辺道路の渋滞悪化を懸念している。",
+          "keywords": [
+            "delivery logistics",
+            "suburban commuters",
+            "surrounding congestion"
+          ]
+        }
+      ],
+      "model_answer": "Many metropolitan authorities are transforming busy central streets into vehicle-free areas to promote sustainable living. Supporters note that curbing automobile traffic reduces air and noise pollution, fosters stronger neighborhood bonds, and boosts patronage for small businesses. However, critics contend that delivery schedules become costlier for merchants, suburban residents lacking adequate public transit face unfair burdens, and rerouted vehicles often intensify congestion on nearby roads.",
+      "model_answer_ja": "多くの大都市当局は持続可能な暮らしを推進するため、混雑した中心部の通りを車両進入禁止区域へと転換している。賛成派は、自動車交通を抑制することで大気・騒音汚染が減り、地域の絆が深まり、小規模商店の集客も伸びると指摘する。一方で反対派は、商店にとって配送計画のコストが増大し、十分な公共交通のない郊外住民が不当な負担を強いられ、迂回車両が周辺道路の渋滞を悪化させがちだと主張している。",
+      "explanation": "第1段落の背景（都市中心部の歩行者専用化）、第2段落の利点3点（環境改善・地域の絆・商店の集客）、第3段落の課題3点（配送費増・郊外通勤者への負担・周辺渋滞）をバランスよく64語に圧縮している。原文の表現（converted congested downtown avenues → transforming busy central streets、nitrogen dioxide emissions and ambient noise → air and noise pollution、complicates logistics and inflates operating expenses → delivery schedules become costlier）を的確に言い換え、5語以上の連続コピーを完全に避けている点が高評価につながる。",
+      "useful_expressions": [
+        {
+          "en": "transform A into B",
+          "ja": "AをBへと転換する"
+        },
+        {
+          "en": "curb automobile traffic",
+          "ja": "自動車交通を抑制する"
+        },
+        {
+          "en": "foster stronger neighborhood bonds",
+          "ja": "より強い地域の絆を育む"
+        },
+        {
+          "en": "intensify congestion on nearby roads",
+          "ja": "周辺道路の渋滞を激化させる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should mandate the recycling of all electric vehicle batteries rather than relying on voluntary industry initiatives.",
+      "topic_ja": "賛成か反対か：政府は産業界の自主的な取り組みに委ねるのではなく、すべての電気自動車用バッテリーのリサイクルを法的に義務づけるべきである。",
+      "points": [
+        "Environmental protection",
+        "Economic cost",
+        "Resource security",
+        "Technological innovation"
+      ],
+      "model_answer_agree": "I agree that governments should legally mandate the recycling of all electric vehicle batteries rather than leaving the matter to voluntary corporate programs. Binding regulations are essential for environmental protection and long-term resource security.\n\nFirst, strict mandates are vital for environmental protection. Spent lithium-ion batteries contain toxic heavy metals and flammable electrolytes that can contaminate groundwater if discarded improperly. Without enforceable legal standards, smaller firms may cut corners to reduce expenses, creating severe ecological hazards.\n\nSecond, mandatory recovery strengthens national resource security. Critical minerals such as cobalt, nickel, and lithium are concentrated in a few regions, leaving manufacturers vulnerable to geopolitical disruptions. Recovering these materials domestically ensures a stable supply chain as electric vehicle adoption accelerates.\n\nIn conclusion, compulsory battery recycling safeguards ecosystems and secures vital raw materials more reliably than voluntary efforts ever could.",
+      "model_answer_agree_ja": "私は、企業の自主的なプログラムに任せるのではなく、政府がすべての電気自動車用バッテリーのリサイクルを法的に義務づけるべきだという意見に賛成である。拘束力のある規制は、環境保護と長期的な資源安全保障にとって不可欠である。\n\n第一に、厳格な義務化は環境保護のために極めて重要である。使用済みリチウムイオンバッテリーには有害な重金属や可燃性の電解液が含まれており、不適切に廃棄されれば地下水を汚染しかねない。強制力のある法的基準がなければ、小規模事業者が経費削減のために手抜きをし、深刻な生態系リスクを生む恐れがある。\n\n第二に、回収の義務化は国家の資源安全保障を強化する。コバルト、ニッケル、リチウムなどの重要鉱物は特定地域に偏在しており、メーカーは地政学的混乱に対して脆弱である。国内でこれらの原料を回収すれば、EV普及が加速する中でも安定したサプライチェーンを確保できる。\n\n結論として、バッテリーリサイクルの義務化は、自主的努力よりもはるかに確実に生態系を守り、重要な原材料を確保するのである。",
+      "model_answer_disagree": "I disagree with the idea that governments should impose rigid recycling mandates on all electric vehicle batteries. Although sustainability matters, binding quotas could create excessive economic costs and hinder technological innovation.\n\nFirst, universal mandates impose heavy economic costs across the automotive sector. Collection networks and chemical extraction facilities require massive capital investment, and strict compliance rules would disproportionately burden emerging manufacturers. Ultimately, higher production expenses would be passed on to consumers, slowing the transition away from gasoline vehicles.\n\nSecond, flexible industry initiatives better support technological innovation. Battery chemistries are evolving rapidly, and some newer designs use abundant, less toxic materials whose recycling pathways differ significantly. Rigid legal frameworks often lock companies into outdated processes rather than encouraging creative reuse, such as stationary grid storage.\n\nTherefore, governments should offer targeted incentives that reward voluntary innovation instead of enforcing inflexible recycling mandates.",
+      "model_answer_disagree_ja": "私は、政府がすべての電気自動車用バッテリーに対して厳格なリサイクル義務を課すべきだという考えに反対である。持続可能性は重要だが、拘束力のある割当規制は過度な経済的コストを生み、技術革新を阻害しかねない。\n\n第一に、一律の義務化は自動車業界全体に重い経済的コストを強いる。回収網や化学的抽出施設には巨額の設備投資が必要であり、厳格な法令順守は新興メーカーに不均衡な負担をかける。最終的に上昇した製造費は消費者に転嫁され、ガソリン車からの移行を遅らせるだろう。\n\n第二に、柔軟な業界の自主的取り組みの方が技術革新をよりよく後押しする。電池の化学組成は急速に進化しており、豊富で毒性の低い材料を用いる新型設計ではリサイクル工程も大きく異なる。硬直的な法制度は、定置型電力網蓄電のような創造的再利用を促すどころか、企業を旧式の工程に縛り付けがちである。\n\nしたがって政府は、融通の利かない義務化を強制する代わりに、自主的な革新に報いる的確なインセンティブを提供すべきである。",
+      "explanation": "賛成案（137語）は「Environmental protection」と「Resource security」の2観点を採用し、有害物質による汚染防止と重要鉱物の供給安定化という説得力ある根拠を4段落で展開している。反対案（139語）は「Economic cost」と「Technological innovation」を用い、製造コスト転嫁によるEV普及遅延と、急速な電池化学の進化に対する一律規制の硬直性を論理的に論じている。いずれも序論で立場と2観点を明示し、本論で具体例を添え、結論で簡潔に締めくくる模範構成である。",
+      "useful_expressions": [
+        {
+          "en": "impose rigid mandates on ...",
+          "ja": "〜に厳格な義務を課す"
+        },
+        {
+          "en": "cut corners to reduce expenses",
+          "ja": "経費削減のために手抜きをする"
+        },
+        {
+          "en": "be vulnerable to geopolitical disruptions",
+          "ja": "地政学的な混乱に対して脆弱である"
+        },
+        {
+          "en": "pass higher expenses on to consumers",
+          "ja": "上昇した費用を消費者に転嫁する"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, did the ethics board finally sign off on our sleep-deprivation study?",
+            "ja": "ハンナ、倫理委員会はついに僕たちの睡眠不足研究を承認してくれた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not quite. They liked our experimental protocol, but they raised concerns about how we're storing participants' biometric records.",
+            "ja": "あと一歩なの。実験手順は評価してくれたけれど、被験者の生体データの保管方法について懸念を示されたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't we promise to strip out their names before uploading the spreadsheets?",
+            "ja": "待って、スプレッドシートをアップロードする前に名前を削除するって約束しなかったっけ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, but they want the files moved from the shared cloud drive to the department's encrypted offline server before we recruit anyone.",
+            "ja": "ええ、でも被験者を募集する前に、ファイルを共有クラウドドライブから学部専用の暗号化オフラインサーバーへ移してほしいって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Fine. I'll call IT this afternoon so we can resubmit the form by Friday.",
+            "ja": "分かった。今日の午後にIT部門へ電話して、金曜日までに申請書を再提出できるようにするよ。"
+          }
+        ],
+        "question": "Why has the study not been approved yet?",
+        "question_ja": "その研究がまだ承認されていないのはなぜか。",
+        "choices": [
+          "The researchers failed to recruit enough volunteers.",
+          "The experimental design was judged physically unsafe.",
+          "The data storage method did not meet security requirements.",
+          "The department missed the board's annual submission deadline."
+        ],
+        "choices_ja": [
+          "研究者たちが十分な被験者を集められなかったから。",
+          "実験設計が身体的に危険だと判断されたから。",
+          "データ保管方法がセキュリティ要件を満たしていなかったから。",
+          "学部が委員会の年次提出期限に間に合わなかったから。"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。女性は実験手順（experimental protocol）は評価されたものの、被験者の生体記録を共有クラウドではなく暗号化オフラインサーバーに保管するよう求められたと述べている。1 はまだ募集前、2・4 は会話内容と矛盾。",
+        "key_vocab": [
+          {
+            "en": "sign off on",
+            "ja": "〜を正式に承認する",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "encrypted",
+            "ja": "暗号化された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "You look thrilled, Marcus. Did your pitch to the municipal arts council go well?",
+            "ja": "すごく嬉しそうね、マーカス。市芸術評議会へのプレゼンはうまくいったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Better than I hoped—well, mostly. They awarded us the full grant for the riverside sculpture trail, on one condition.",
+            "ja": "期待以上だったよ——まあ、だいたいね。川沿いの彫刻トレイルに満額の助成金を出してくれることになったんだけど、1つ条件がついたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me guess: they want you to trim the timeline so it opens before the autumn tourism festival?",
+            "ja": "当ててみせるわ。秋の観光フェスティバルに間に合うように工期を短縮してほしいんでしょ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, they gave us an extra month. The catch is that at least half of the commissioned pieces have to be created by artists based within the prefecture.",
+            "ja": "いや、実は工期は1か月延ばしてくれたんだ。条件というのは、委託作品の少なくとも半数を県内に拠点を置くアーティストが制作することなんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's totally manageable. I know three sculptors in the northern district who'd jump at the chance.",
+            "ja": "それなら十分対応できるわ。北部地区に飛びついてきそうな彫刻家を3人知っているのよ。"
+          }
+        ],
+        "question": "What condition did the arts council attach to the grant?",
+        "question_ja": "芸術評議会は助成金にどのような条件をつけたか。",
+        "choices": [
+          "A significant share of the artworks must be made by local artists.",
+          "The trail must open in time for the autumn tourism festival.",
+          "The organizers must reduce the total number of sculptures by half.",
+          "The project must be relocated to the northern district."
+        ],
+        "choices_ja": [
+          "作品の相当な割合を地元のアーティストが制作しなければならない。",
+          "トレイルは秋の観光フェスティバルに間に合うよう開場しなければならない。",
+          "主催者は彫刻の総数を半分に減らさなければならない。",
+          "計画を北部地区へ移転しなければならない。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。男性は「委託作品の少なくとも半数を県内に拠点を置くアーティストが制作すること（at least half of the commissioned pieces have to be created by artists based within the prefecture）」が条件（the catch）だと説明している。2 は女性の推測だが男性が否定しており、3・4 は誤読を誘うひっかけ。",
+        "key_vocab": [
+          {
+            "en": "the catch",
+            "ja": "（うまい話の）落とし穴、付帯条件",
+            "pos": "名詞"
+          },
+          {
+            "en": "commissioned piece",
+            "ja": "委託制作された作品",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I reserved a hybrid compact for three days under the name David Chen.",
+            "ja": "すみません、デイビッド・チェンの名義でハイブリッドのコンパクトカーを3日間予約しているのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me pull up your confirmation, Mr. Chen. Oh, I'm terribly sorry—the previous renter returned that vehicle with a cracked windshield, and our other compacts are all out.",
+            "ja": "予約確認書を呼び出しますね、チェン様。申し訳ございません——前のご利用者がフロントガラスにひびの入った状態で返却されまして、他のコンパクトカーもすべて出払っております。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I have a client meeting two hours north at noon. What are my options?",
+            "ja": "正午に北へ2時間の場所で取引先との会議があるんです。ほかに選択肢はありますか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We have a mid-size electric SUV ready right now, and I can waive the upgrade fee. However, since you're heading up into the mountains, you might prefer our gas-powered sedan if you don't want to plan around charging stops.",
+            "ja": "中型の電動SUVでしたら今すぐご用意でき、アップグレード料金も免除いたします。ただ、山間部へ向かわれるのでしたら、充電のための立ち寄りを気にしたくない場合、ガソリン車のセダンの方がよいかもしれません。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good call. My schedule is way too tight to hunt for chargers today.",
+            "ja": "いい指摘ですね。今日は充電器を探している余裕はまったくないので。"
+          }
+        ],
+        "question": "Which vehicle will the man probably rent?",
+        "question_ja": "男性はどの車を借りる可能性が高いか。",
+        "choices": [
+          "The hybrid compact he originally booked",
+          "A mid-size electric SUV at no extra charge",
+          "A smaller car transferred from another branch",
+          "A gasoline-powered sedan"
+        ],
+        "choices_ja": [
+          "当初予約していたハイブリッドのコンパクトカー",
+          "追加料金なしの中型電動SUV",
+          "他支店から回送される小型車",
+          "ガソリン車のセダン"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。女性が「充電のための立ち寄りを気にしたくないならガソリン車のセダン（gas-powered sedan）の方がよいかも」と提案し、男性が「Good call. 充電器を探す余裕がない」と同意しているため、ガソリンセダンを選ぶと分かる。1 は修理必要で不可、2 は充電の手間を理由に見送った。",
+        "key_vocab": [
+          {
+            "en": "waive a fee",
+            "ja": "料金を免除する",
+            "pos": "熟語"
+          },
+          {
+            "en": "good call",
+            "ja": "よい判断・的確な助言",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how few students have been showing up for the Wednesday evening writing clinic this semester?",
+            "ja": "今学期、水曜夕方のライティング相談室に来る学生がずいぶん減ったのに気づいてる？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I figured it was because Professor Sato started offering extra office hours on Wednesdays.",
+            "ja": "ああ、佐藤教授が水曜日に追加のオフィスアワーを始めたせいだと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That might explain a few absences, but I surveyed two sophomore classes yesterday. Most of them didn't even realize the clinic moved from the library basement to the new humanities annex.",
+            "ja": "数人の欠席はそれで説明できるかもだけど、昨日2年生の2クラスにアンケートを取ったの。ほとんどが相談室が図書館の地下から新しい人文学部別館に移ったことすら知らなかったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No wonder! The old basement signs are still up, aren't they? Let's replace those posters and ask faculty advisors to mention the new room in their newsletters.",
+            "ja": "なるほどね！古い地下の案内板がまだ貼られたままじゃないか？ポスターを張り替えて、指導教員にもニュースレターで新しい部屋を周知してもらおう。"
+          }
+        ],
+        "question": "What is the main reason for the drop in attendance at the writing clinic?",
+        "question_ja": "ライティング相談室の参加者が減った主な理由は何か。",
+        "choices": [
+          "Professor Sato's competing office hours drew most students away.",
+          "Most students were unaware of the clinic's new location.",
+          "The clinic was temporarily closed for library renovations.",
+          "Sophomore students were no longer required to submit essays."
+        ],
+        "choices_ja": [
+          "佐藤教授の重なるオフィスアワーがほとんどの学生を奪った。",
+          "大半の学生が相談室の新しい場所を知らなかった。",
+          "図書館の改修工事のため相談室が一時閉鎖されていた。",
+          "2年生はエッセイ提出を義務づけられなくなった。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。女性のアンケート調査により、大半の学生が図書館地下から人文学部別館への移転（moved from the library basement to the new humanities annex）に気づいていなかったことが判明した。1 は男性の当初の推測であり、女性は「一部の欠席しか説明できない」と限定している。",
+        "key_vocab": [
+          {
+            "en": "annex",
+            "ja": "別館、増築棟",
+            "pos": "名詞"
+          },
+          {
+            "en": "no wonder",
+            "ja": "どうりで、それも当然だ",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Clara, I just reviewed the quarterly warehouse metrics. Our shipping accuracy hit ninety-nine percent, which is fantastic.",
+            "ja": "クララ、四半期の倉庫指標を確認したよ。出荷精度が99パーセントに達して素晴らしいね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The barcode scanners really paid off. Still, I wouldn't celebrate too soon—our overtime expenses jumped nearly twenty percent over the same period.",
+            "ja": "バーコードスキャナーが本当に効果を発揮したわ。でもまだ喜ぶのは早いかも——同じ期間に残業代が2割近く跳ね上がっているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait, why? Order volume only rose by about five percent.",
+            "ja": "え、どうして？注文量は5パーセント程度しか増えていないのに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Because the new quality-control checklist adds an extra manual inspection step for every fragile parcel. If we automate the weight verification on the conveyor belt, we can keep accuracy high without burning out the night shift.",
+            "ja": "新しい品質管理チェックリストで、壊れやすい荷物すべてに手作業の追加検品工程が加わったからよ。コンベヤーベルト上の重量確認を自動化すれば、夜勤スタッフを疲弊させずに高い精度を維持できるわ。"
+          }
+        ],
+        "question": "What problem does the woman point out?",
+        "question_ja": "女性が指摘している問題点は何か。",
+        "choices": [
+          "Overtime costs rose sharply due to an added manual inspection step.",
+          "The new barcode scanners frequently misread fragile packages.",
+          "Order volume surged faster than the warehouse could handle.",
+          "Shipping accuracy declined on the night shift."
+        ],
+        "choices_ja": [
+          "手作業の検品工程が追加されたことで残業費が急増した。",
+          "新しいバーコードスキャナーが壊れやすい荷物を頻繁に誤読する。",
+          "注文量が倉庫の処理能力を上回る速さで急増した。",
+          "夜勤シフトでの出荷精度が低下した。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。女性は出荷精度は上がったものの、壊れやすい荷物に対する手作業の追加検品（extra manual inspection step）によって残業費が約20%増えたと指摘している。2・4 はバーコードの効果と高精度に反し、3 は注文量増が5%のみという男性の発言と矛盾する。",
+        "key_vocab": [
+          {
+            "en": "pay off",
+            "ja": "成果を上げる、報われる",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "burn out",
+            "ja": "〜を燃え尽きさせる、疲弊させる",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, are we still hosting the neighborhood composting workshop in Maple Park this Saturday?",
+            "ja": "ケンジ、今週土曜日のメープル公園での地域コンポスト講習会はまだ開催予定よね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I've been watching the radar all morning. A heavy coastal front is forecast to roll in right around ten, with gusty winds.",
+            "ja": "今朝ずっと気象レーダーを見ていたんだ。強い沿岸前線がちょうど10時頃に強風を伴って流れ込む予報だよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh no—we have forty people registered, and the demonstration bins are already packed. Should we postpone it until next weekend?",
+            "ja": "困ったわ——40人も登録していて、実演用の容器ももう荷造り済みなのに。来週末に延期すべきかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, the community center next door has an open courtyard with a covered pavilion. I called the director, and she said we can use it at the exact same time if we sweep up afterward.",
+            "ja": "実は、隣のコミュニティセンターに屋根付きパビリオンのある中庭が空いているんだ。館長に電話したら、後片付けをしてくれればまったく同じ時間に使えるって言ってくれたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What a relief! I'll email all the registrants about the venue switch right away.",
+            "ja": "ほっとしたわ！すぐに登録者全員に会場変更のメールを送るわね。"
+          }
+        ],
+        "question": "What will the speakers do about Saturday's workshop?",
+        "question_ja": "話し手たちは土曜日の講習会についてどうするか。",
+        "choices": [
+          "Postpone it until the following weekend",
+          "Cancel it due to insufficient registrations",
+          "Hold it at the scheduled time in a covered space nearby",
+          "Stream the demonstration online from Maple Park"
+        ],
+        "choices_ja": [
+          "翌週末まで延期する",
+          "登録者不足のため中止する",
+          "近くの屋根付きスペースで予定通りの時間に開催する",
+          "メープル公園からオンラインで実演を配信する"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。男性が隣のコミュニティセンターの屋根付きパビリオン（covered pavilion）を同じ時間に借りられる手配をし、女性が会場変更（venue switch）を連絡すると述べている。1 は女性の提案だが却下され、2・4 は本文にない。",
+        "key_vocab": [
+          {
+            "en": "gusty",
+            "ja": "突風を伴う、風が強い",
+            "pos": "形容詞"
+          },
+          {
+            "en": "registrant",
+            "ja": "登録者、申込者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I can't believe the symphony orchestra's outdoor concert sold out in ten minutes. Did you manage to grab seats?",
+            "ja": "交響楽団の野外コンサートが10分で完売するなんて信じられないよ。君は席を取れた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not through the public sale—the website froze on me twice. Luckily, my sister works as an usher there, so she told me about the dress rehearsal open to museum members.",
+            "ja": "一般発売ではダメだったの——サイトが2回もフリーズして。運よく妹がそこの案内係をしていて、美術館会員に公開されるゲネプロ（通し稽古）のことを教えてくれたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait, isn't that on Friday afternoon? You'd have to take half a day off.",
+            "ja": "待って、それって金曜の午後じゃない？半休を取らないといけないよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Normally yes, except I already worked last Sunday's trade expo, so HR gave me Friday afternoon as comp time anyway.",
+            "ja": "普段ならそうなんだけど、先週日曜の展示会に出勤したから、人事部からどうせ金曜午後の代休をもらっていたのよ。"
+          }
+        ],
+        "question": "How is the woman able to attend the orchestra's performance?",
+        "question_ja": "女性はどうやって楽団の演奏会に参加できるのか。",
+        "choices": [
+          "Her sister gave her complimentary tickets to the main outdoor concert.",
+          "She will go to a rehearsal using compensatory time off.",
+          "She successfully bought seats after the website reopened.",
+          "Her company is sponsoring a private Friday evening recital."
+        ],
+        "choices_ja": [
+          "妹が本番の野外コンサートの招待券をくれた。",
+          "代休を使って公開リハーサル（通し稽古）に行く。",
+          "ウェブサイト再開後に座席の購入に成功した。",
+          "勤務先が金曜夕方の貸切リサイタルを後援している。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。女性は美術館会員向けの通し稽古（dress rehearsal）に行く予定で、先週日曜の出勤による代休（comp time＝compensatory time off）を金曜午後に使えるため参加できる。1 は本番チケットではなくリハーサル情報の提供のみ、3 は購入失敗、4 は記述なし。",
+        "key_vocab": [
+          {
+            "en": "dress rehearsal",
+            "ja": "通し稽古、ゲネプロ",
+            "pos": "名詞"
+          },
+          {
+            "en": "comp time",
+            "ja": "代休（compensatory time off の略）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Patel, I finished drafting the press release for our solar-desalination prototype. Could you check the wording on the energy efficiency figures?",
+            "ja": "パテル博士、太陽光淡水化試作機のプレスリリース草稿を書き終えました。エネルギー効率の数値表現をご確認いただけますか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sure—let's see. Hmm, you wrote that the unit cuts electricity consumption by forty percent compared to conventional plants.",
+            "ja": "いいよ、どれどれ。うーん、従来のプラントと比べて電力消費を40パーセント削減すると書いているね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right, that's what our August coastal trials recorded.",
+            "ja": "はい、8月の沿岸部試験で記録された数値です。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Under peak summer sunlight, yes. Under overcast winter skies, the savings dropped to eighteen percent. If we publish only the best-case headline, peer reviewers—and investors—will tear us apart. Let's report the full seasonal range.",
+            "ja": "真夏のピーク日照下ではね。曇天の冬空の下では削減率は18パーセントまで下がったんだ。最良ケースの見出しだけ公表すれば、査読者にも投資家にも厳しく批判されるよ。季節ごとの幅をすべて記載しよう。"
+          }
+        ],
+        "question": "What does Dr. Patel advise the woman to change in the press release?",
+        "question_ja": "パテル博士はプレスリリースのどこを修正するよう女性に助言しているか。",
+        "choices": [
+          "Remove all references to the August coastal trials",
+          "Delay publication until the winter tests are repeated",
+          "Emphasize investor profits rather than energy efficiency",
+          "Include performance figures across different weather conditions"
+        ],
+        "choices_ja": [
+          "8月の沿岸部試験に関する言及をすべて削除すること",
+          "冬季試験を再実施するまで公表を延期すること",
+          "エネルギー効率よりも投資家の利益を強調すること",
+          "異なる気象条件における性能数値を含めること"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。パテル博士は真夏の好条件での40%削減だけでなく、冬の曇天時の18%も含めた「季節ごとの全範囲（full seasonal range）」を公表すべきだと助言している。1 は8月の結果削除ではなく補足、2 は再試験ではなく既存データの併記、3 は本文と逆。",
+        "key_vocab": [
+          {
+            "en": "overcast",
+            "ja": "曇天の、一面に雲に覆われた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "tear someone apart",
+            "ja": "〜を徹底的に批判する、こき下ろす",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Welcome back from Lisbon, Naomi. How was the international librarians' conference?",
+            "ja": "リスボンからお帰り、ナオミ。国際図書館員会議はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exhausting, but genuinely eye-opening. I went expecting to spend most of my time in the AI cataloging workshops.",
+            "ja": "へとへとだったけど、本当に目からうろこだったわ。行く前はAI目録作成のワークショップに大半の時間を割くつもりだったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Were they as practical as the brochure promised?",
+            "ja": "パンフレットで謳っていたほど実用的だった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Honestly, those sessions felt a bit premature for small municipal branches like ours. What really blew me away was a panel on lending musical instruments and sewing machines—several Finnish libraries saw foot traffic double in a year.",
+            "ja": "正直、あのセッションはうちのような小規模自治体図書館には少し時期尚早に感じたわ。本当に圧倒されたのは楽器やミシンの貸出に関するパネル討論よ——フィンランドの複数の図書館では1年で来館者が倍増したそうよ。"
+          }
+        ],
+        "question": "What does the woman say about the conference?",
+        "question_ja": "女性はその会議について何と言っているか。",
+        "choices": [
+          "The AI workshops offered tools her library can adopt immediately.",
+          "The conference was poorly organized and not worth attending.",
+          "A session on lending non-book items impressed her most.",
+          "She met several colleagues who plan to visit her branch soon."
+        ],
+        "choices_ja": [
+          "AIワークショップは彼女の図書館がすぐ導入できるツールを提供した。",
+          "会議の運営がお粗末で参加する価値がなかった。",
+          "書籍以外の物品貸出に関するセッションが最も印象深かった。",
+          "近く彼女の分館を訪問予定の同僚数名と知り合った。"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。女性はAI目録作成のセッションは小規模館には時期尚早（premature）だったが、楽器やミシンなど書籍以外の貸出（lending musical instruments and sewing machines）に関するパネル討論に最も感銘を受けた（really blew me away）と述べている。",
+        "key_vocab": [
+          {
+            "en": "premature",
+            "ja": "時期尚早な、早すぎる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "blow someone away",
+            "ja": "〜を圧倒する、深く感銘させる",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Before we sign this lease for the studio loft, did you ask the landlord about the freight elevator?",
+            "ja": "このスタジオロフトの賃貸契約書に署名する前に、大家さんに貨物用エレベーターのことを確認した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, it runs until nine p.m. on weekdays, which easily covers our photography equipment deliveries.",
+            "ja": "ああ、平日は夜9時まで稼働しているから、撮影機材の搬入には十分間に合うよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good. And what about the clause restricting wall modifications? We'll need to mount heavy lighting tracks across the ceiling.",
+            "ja": "よかった。それと壁の改装を制限する条項はどうなった？天井に重い照明用レールを取り付ける必要があるでしょ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "He verbally agreed to let us install them as long as we patch everything when we leave, though he hasn't added that amendment to the contract yet.",
+            "ja": "退去時にすべて原状回復するなら設置していいと口頭では同意してくれたよ。ただ、まだ契約書にその修正条項は追記されていないんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then let's hold off on signing until it's in writing. Verbal promises disappear fast when ownership changes.",
+            "ja": "それなら書面に入るまで署名は控えましょう。所有者が変わったら口約束なんてすぐ消えてしまうわ。"
+          }
+        ],
+        "question": "What does the woman want to do before signing the lease?",
+        "question_ja": "女性は賃貸契約に署名する前に何をしたいと考えているか。",
+        "choices": [
+          "Have the landlord's permission for lighting installation added in writing",
+          "Request extended weekend hours for the freight elevator",
+          "Negotiate a lower security deposit for wall repairs",
+          "Verify whether the building is about to be sold"
+        ],
+        "choices_ja": [
+          "照明設備の設置許可を大家に書面で追記してもらうこと",
+          "貨物用エレベーターの週末稼働時間の延長を求めること",
+          "壁の修繕費用の敷金引き下げを交渉すること",
+          "建物が売却される予定かどうか確認すること"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。男性が「照明レール設置について口頭同意は得たが契約書に未追記」と述べたのを受け、女性は「書面に記載されるまで署名を控える（hold off on signing until it's in writing）」と言っている。4 は「所有者が変わった場合に口約束は通用しない」という一般論であり、売却予定の確認ではない。",
+        "key_vocab": [
+          {
+            "en": "amendment",
+            "ja": "修正条項、改訂",
+            "pos": "名詞"
+          },
+          {
+            "en": "hold off on",
+            "ja": "〜を先延ばしにする、見合わせる",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you tried the new express ferry from Harbor East? I'm thinking of taking it instead of the commuter train.",
+            "ja": "エレナ、ハーバーイースト発の新しい高速フェリーにもう乗ってみた？通勤電車の代わりに使おうか迷ってるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I took it all last week. The cabin is spotless, there's reliable Wi-Fi, and watching the sunrise over the bay beats staring at a subway wall.",
+            "ja": "先週ずっと乗ったわ。客室はピカピカだし、Wi-Fiも安定してるし、湾に昇る朝日を眺めるのは地下鉄の壁を見つめるよりずっと素敵よ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds ideal. Does it shave much time off your commute?",
+            "ja": "理想的だね。通勤時間はかなり短縮される？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, once you factor in the fifteen-minute walk from the pier to our office, it takes about ten minutes longer than the train—and a monthly pass costs thirty dollars more. Still, I arrive far less stressed.",
+            "ja": "実は、桟橋からうちのオフィスまでの徒歩15分を計算に入れると、電車より10分ほど長くかかるの——それに定期券も30ドル高いわ。それでも、ずっとストレスが少ない状態で出社できるのよ。"
+          }
+        ],
+        "question": "What does the woman say is a drawback of taking the express ferry?",
+        "question_ja": "女性が高速フェリー利用の欠点として挙げていることは何か。",
+        "choices": [
+          "The Wi-Fi signal frequently drops during the crossing.",
+          "The cabin tends to be overcrowded during morning rush hour.",
+          "Rough bay weather often causes sudden cancellations.",
+          "It is slightly slower and more expensive than the train."
+        ],
+        "choices_ja": [
+          "航行中にWi-Fiの電波が頻繁に途切れる。",
+          "朝のラッシュ時に客室が非常に混雑しがちである。",
+          "湾の荒天により急な欠航が頻繁に起きる。",
+          "電車よりわずかに時間がかかり、料金も高い。"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。女性は桟橋からの徒歩を含めると電車より約10分長くかかり、定期券も30ドル高い（ten minutes longer than the train—and a monthly pass costs thirty dollars more）と述べている。1 は安定したWi-Fiと矛盾し、2・3 は触れられていない。",
+        "key_vocab": [
+          {
+            "en": "factor in",
+            "ja": "〜を要因として計算に入れる",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "shave time off",
+            "ja": "時間を短縮する、削る",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, I noticed you withdrew your name from the committee overseeing next year's curriculum revision.",
+            "ja": "サム、来年度のカリキュラム改定を監督する委員会から名前を取り下げたのね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I hated stepping back, especially since I've been advocating for stronger statistics courses for years.",
+            "ja": "うん、身を引くのは本当に残念だったよ。特に何年も統計学講座の強化を訴えてきたからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Was there a disagreement with the dean over the scope of the reform?",
+            "ja": "改革の範囲をめぐって学部長と意見の対立でもあったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not at all—she's been super supportive. I was just appointed to supervise four doctoral theses this fall, and trying to do both would mean doing neither justice.",
+            "ja": "ぜんぜん——学部長はとても協力的だよ。ただこの秋、博士論文を4本指導することになってね、両方こなそうとすればどちらも中途半端になってしまうんだ。"
+          }
+        ],
+        "question": "Why did the man leave the curriculum committee?",
+        "question_ja": "男性がカリキュラム委員会を離れた理由は何か。",
+        "choices": [
+          "He disagreed with the dean about expanding statistics courses.",
+          "His workload increased due to supervising doctoral students.",
+          "The committee postponed the curriculum revision until next fall.",
+          "He felt his colleagues ignored his earlier reform proposals."
+        ],
+        "choices_ja": [
+          "統計学講座の拡充をめぐって学部長と意見が合わなかった。",
+          "博士課程の学生指導によって業務負荷が増えた。",
+          "委員会がカリキュラム改定を来秋まで延期した。",
+          "同僚たちが以前の改革案を無視したと感じた。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。男性はこの秋に4本の博士論文の指導（supervise four doctoral theses）を任され、両方引き受けるとどちらも十分に果たせない（doing neither justice）ため辞退したと述べている。1 は学部長が非常に協力的（super supportive）と明確に否定している。",
+        "key_vocab": [
+          {
+            "en": "do something justice",
+            "ja": "〜を十分にこなす、〜の真価を引き出す",
+            "pos": "熟語"
+          },
+          {
+            "en": "curriculum revision",
+            "ja": "教育課程の改定",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Urban Heat Mitigation Through Cool Pavements",
+        "speaker_gender": "female",
+        "passage": "Dark asphalt roads cover up to forty percent of surface area in many modern cities, absorbing intense solar radiation throughout the day and releasing stored heat long after sunset. To counter this urban heat island effect, municipalities from Phoenix to Tokyo have begun testing reflective \"cool pavements\" coated with light-colored mineral pigments. Early satellite measurements showed promising drops of up to six degrees Celsius in surface temperatures during midsummer afternoons. Yet recent street-level studies have revealed an unexpected trade-off. Because reflective coatings bounce ultraviolet and infrared rays upward rather than absorbing them, pedestrians walking across freshly treated plazas can actually experience higher perceived radiant heat at midday. Urban climatologists therefore caution that cool pavements work best when paired with shade trees and canopies, rather than deployed as a standalone remedy.",
+        "passage_ja": "多くの現代都市では暗いアスファルト道路が地表面積の最大4割を占め、日中に強い太陽放射を吸収して日没後も蓄えた熱を長時間放出し続ける。このヒートアイランド現象に対抗するため、フェニックスから東京に至る各自治体は、淡色の鉱物顔料を塗布した反射型の「遮熱性舗装（クールペイブメント）」の実証実験を始めている。初期の衛星観測では真夏の午後に路面温度が最大摂氏6度低下するという有望な結果が示された。しかし最近の街路レベルの研究により、予想外のトレードオフが明らかになった。反射塗装は紫外線や赤外線を吸収せず上方へ跳ね返すため、塗装直後の広場を歩く歩行者は正午にかえって高い体感放射熱を受ける場合があるのだ。そのため都市気候学者たちは、遮熱性舗装は単独の対策として導入するのではなく、街路樹の日陰やひさしと組み合わせることで最も効果を発揮すると注意を促している。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What unexpected drawback of cool pavements did recent street-level studies reveal?",
+            "question_ja": "最近の街路レベルの研究が明らかにした、遮熱性舗装の予想外の欠点は何か。",
+            "choices": [
+              "They degrade twice as fast as conventional dark asphalt.",
+              "Reflected solar radiation can make midday feel hotter for pedestrians.",
+              "They prevent rainwater from draining into underground sewers.",
+              "Their light-colored coatings absorb more heat after sunset."
+            ],
+            "choices_ja": [
+              "従来の暗いアスファルトの2倍の速さで劣化する。",
+              "反射された太陽放射により、正午の歩行者にとってかえって暑く感じられることがある。",
+              "雨水が地下下水道へ排水されるのを妨げる。",
+              "淡色の塗装が日没後により多くの熱を吸収してしまう。"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。本文では「反射塗装が紫外線や赤外線を上方へ跳ね返すため、歩行者は正午にかえって高い体感放射熱（higher perceived radiant heat）を受ける場合がある」と述べられている。1・3 は言及がなく、4 は従来アスファルトの特性との混同。",
+            "key_vocab": [
+              {
+                "en": "trade-off",
+                "ja": "トレードオフ、二律背反",
+                "pos": "名詞"
+              },
+              {
+                "en": "radiant heat",
+                "ja": "放射熱、輻射熱",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What do urban climatologists recommend regarding the use of cool pavements?",
+            "question_ja": "都市気候学者たちは遮熱性舗装の利用について何を推奨しているか。",
+            "choices": [
+              "Limiting their use strictly to highway bridges outside city centers",
+              "Replacing all existing urban tree canopies with reflective concrete",
+              "Suspending further trials until satellite instruments are upgraded",
+              "Combining them with shaded structures and street trees"
+            ],
+            "choices_ja": [
+              "使用を都市中心部外の高速道路橋のみに厳格に限定すること",
+              "既存の都市街路樹をすべて反射コンクリートに置き換えること",
+              "衛星観測機器が更新されるまでさらなる試験を中断すること",
+              "日陰を作る構造物や街路樹と組み合わせること"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。最後の文に「単独の対策ではなく、街路樹の日陰やひさしと組み合わせたときに最もよく機能する（work best when paired with shade trees and canopies, rather than deployed as a standalone remedy）」と明言されている。",
+            "key_vocab": [
+              {
+                "en": "canopy",
+                "ja": "天蓋、ひさし、樹冠",
+                "pos": "名詞"
+              },
+              {
+                "en": "standalone remedy",
+                "ja": "単独の解決策",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Forgotten Genius of Ancient Babylonian Astronomy",
+        "speaker_gender": "male",
+        "passage": "For generations, historians of science assumed that geometric methods for calculating planetary motion first emerged in medieval Europe during the fourteenth century. That timeline was dramatically revised in 2016, when science historian Mathieu Ossendrijver deciphered five previously puzzling cuneiform clay tablets preserved at the British Museum. Dating from between 350 and 50 BCE, the Babylonian tablets track the apparent velocity of Jupiter across the night sky. Remarkably, instead of relying solely on simple arithmetic tables, Babylonian scribes computed the planet's total displacement by measuring the area of a trapezoid plotted on a time-velocity graph—an insight closely anticipating modern integral calculus. Although these astronomers applied their mathematics primarily to astrological omens and temple calendars, their abstract reasoning proved far more sophisticated than Western scholarship had long recognized.",
+        "passage_ja": "何世代にもわたり、科学史家たちは惑星の運動を計算する幾何学的手法が最初に現れたのは14世紀の中世ヨーロッパであると思い込んでいた。その年表は2016年、科学史家マチュー・オッセンドライファーが大英博物館に所蔵されていた、それまで謎に包まれていた5枚の楔形文字粘土板を解読したことで劇的に書き換えられた。紀元前350年から50年頃にさかのぼるこれらのバビロニア粘土板は、夜空を横切る木星の見かけの速度を追跡している。驚くべきことに、バビロニアの書記たちは単なる算術表だけに頼るのではなく、時間と速度のグラフ上に描いた台形の面積を算出することで惑星の総移動距離を求めていた——これは近代の積分学を先取りする洞察である。これら天文学者たちは主として占星術の予兆や神殿暦のために数学を用いたものの、その抽象的推論力は西洋の学界が長年認識していたよりもはるかに高度だったのである。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What made the Babylonian clay tablets deciphered in 2016 historically significant?",
+            "question_ja": "2016年に解読されたバビロニアの粘土板が歴史的に重要だった理由は何か。",
+            "choices": [
+              "They showed that geometric motion calculations existed centuries before medieval Europe.",
+              "They proved that Babylonian scribes had invented optical telescopes.",
+              "They contained the earliest written records of solar eclipses in Greece.",
+              "They revealed that medieval European scholars copied Greek geometry."
+            ],
+            "choices_ja": [
+              "中世ヨーロッパより何世紀も前に幾何学的な運動計算が存在していたことを示した。",
+              "バビロニアの書記たちが光学望遠鏡を発明していたことを証明した。",
+              "ギリシャにおける日食の最古の文字記録を含んでいた。",
+              "中世ヨーロッパの学者がギリシャ幾何学を模写していたことを明らかにした。"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。従来は14世紀の中世ヨーロッパが初出と考えられていた惑星運動の幾何学的計算が、紀元前350〜50年頃のバビロニアで既に台形面積計算として実践されていたことを示した点が最大の意義である。",
+            "key_vocab": [
+              {
+                "en": "decipher",
+                "ja": "（暗号・古文書を）解読する",
+                "pos": "動詞"
+              },
+              {
+                "en": "displacement",
+                "ja": "変位、移動距離",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "According to the speaker, what was the main practical purpose of Babylonian astronomical calculations?",
+            "question_ja": "話し手によれば、バビロニアの天文計算の主な実用目的は何だったか。",
+            "choices": [
+              "Guiding merchant ships across the Mediterranean Sea",
+              "Mapping underground irrigation canals across Mesopotamia",
+              "Interpreting astrological omens and maintaining temple calendars",
+              "Designing stone monuments dedicated to Jupiter"
+            ],
+            "choices_ja": [
+              "地中海を航行する商船を誘導すること",
+              "メソポタミア全域の地下灌漑水路を測量すること",
+              "占星術の予兆を解釈し、神殿の暦を維持すること",
+              "木星に捧げる石造記念碑を設計すること"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。終盤に「これら天文学者たちは主として占星術の予兆と神殿暦に数学を応用した（applied their mathematics primarily to astrological omens and temple calendars）」と明確に述べられている。",
+            "key_vocab": [
+              {
+                "en": "omen",
+                "ja": "前兆、予兆",
+                "pos": "名詞"
+              },
+              {
+                "en": "anticipate",
+                "ja": "〜を先取りする、予見する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Second-Life Batteries on Remote Islands",
+        "speaker_gender": "female",
+        "passage": "Small island communities far from mainland power grids have traditionally depended on diesel generators shipped in by barge, leaving residents exposed to volatile fuel prices and frequent supply disruptions during typhoon season. Recently, several Japanese and Scottish islands have piloted an innovative alternative: pairing local wind turbines with banks of retired electric vehicle batteries. Although an automotive battery loses its appeal for highway driving once storage capacity falls below eighty percent, it can still absorb surplus wind energy cleanly for another seven to ten years. Installing repurposed modules costs roughly half as much as buying brand-new utility-scale storage. The main engineering hurdle is diagnostic consistency—because packs arrive from different car models with varying wear histories, technicians must use automated impedance testing to group compatible cells safely before connecting them to a village microgrid.",
+        "passage_ja": "本土の電力網から遠く離れた小規模な離島社会は、伝統的に艀（はしけ）で運ばれるディーゼル発電機に依存してきたため、住民は燃料価格の激しい変動や台風シーズンの頻繁な供給途絶にさらされてきた。近年、日本やスコットランドの複数の離島が革新的な代替策を試験導入している。地域の風力タービンと役目を終えた電気自動車用バッテリーの蓄電バンクを組み合わせる手法である。車載バッテリーは蓄電容量が80パーセントを下回ると高速走行用の魅力を失うが、その後も7年から10年間は余剰風力エネルギーをクリーンに蓄えることができる。転用モジュールの導入コストは、新品の電力網向け大型蓄電池を購入する場合のおよそ半額で済む。最大の技術的障壁は診断の一貫性であり、劣化履歴の異なる様々な車種からパックが集まるため、技術者は村のマイクログリッドへ接続する前に自動インピーダンス検査で適合するセル同士を安全に選別しなければならない。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why are remote islands adopting retired electric vehicle batteries?",
+            "question_ja": "離島が役目を終えた電気自動車用バッテリーを導入している理由は何か。",
+            "choices": [
+              "They store more electricity than brand-new utility-scale batteries.",
+              "They eliminate the need for wind turbines during winter storms.",
+              "Local automakers provide them exclusively to island ferries.",
+              "They offer an affordable way to store renewable power and cut diesel reliance."
+            ],
+            "choices_ja": [
+              "新品の電力網用大型蓄電池よりも多くの電力を蓄えられるから。",
+              "冬の嵐の間、風力タービンの必要性をなくすから。",
+              "地元の自動車メーカーが島のフェリー専用に提供しているから。",
+              "再生可能電力を手頃に蓄え、ディーゼル依存を減らす手段になるから。"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。離島はディーゼル依存の課題を解決するため、新品蓄電池の約半額（roughly half as much）という手頃なコストで余剰風力電力を蓄えられる転用EVバッテリーを導入している。1 は新品より高性能ではなく、2・3 は本文の内容と一致しない。",
+            "key_vocab": [
+              {
+                "en": "volatile",
+                "ja": "変動しやすい、不安定な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "microgrid",
+                "ja": "小規模独立電力網、マイクログリッド",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What technical challenge must engineers overcome when reusing these batteries?",
+            "question_ja": "これらのバッテリーを再利用する際、技術者たちはどの技術的課題を克服しなければならないか。",
+            "choices": [
+              "Transporting heavy wind turbines across shallow coastal reefs",
+              "Testing and matching cells with different usage histories safely",
+              "Converting diesel generators into solar inverters",
+              "Preventing salt spray from dissolving glass solar panels"
+            ],
+            "choices_ja": [
+              "浅い沿岸の岩礁を越えて重い風力タービンを運ぶこと",
+              "使用履歴の異なるセルを検査して安全に組み合わせること",
+              "ディーゼル発電機を太陽光インバーターへ改造すること",
+              "潮風がガラス製太陽光パネルを腐食するのを防ぐこと"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。終盤に「劣化履歴の異なる様々な車種からパックが集まるため、自動インピーダンス検査を用いて適合するセル同士を安全にグループ化（group compatible cells safely）しなければならない」とある。",
+            "key_vocab": [
+              {
+                "en": "diagnostic consistency",
+                "ja": "診断の一貫性",
+                "pos": "名詞"
+              },
+              {
+                "en": "compatible",
+                "ja": "互換性のある、適合する",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "How Forest Fires Shape Underground Fungal Communities",
+        "speaker_gender": "male",
+        "passage": "When a severe crown wildfire sweeps through a pine forest, the blackened landscape above ground looks lifeless for months. Yet ecologists sampling soil cores after recent western North American fires discovered a far more dynamic story just centimeters below the ash. While intense surface heat destroys heat-sensitive mycorrhizal species in the top litter layer, deeper mineral soil insulates dormant fungal spores that actually require heat shock or wood smoke chemicals to germinate. Within a single growing season, these fire-adapted \"pyrophilous\" fungi rapidly colonize the roots of emerging pine seedlings, helping them absorb phosphorus released by the ash. However, researchers warn that when megafires burn hotter and more frequently than historical cycles, even deep spore banks can be sterilized—delaying natural woodland recovery by decades.",
+        "passage_ja": "激しい樹冠火災がマツ林を焼き尽くすと、地上の黒焦げの風景は何カ月も生命が絶えたように見える。しかし、近年の北米西部での山火事後に土壌コアを採取した生態学者たちは、灰のわずか数センチ下に広がるはるかに動的な物語を発見した。地表の激しい熱は表層の落葉層にいる熱に弱い菌根菌種を死滅させる一方、より深い鉱質土壌は休眠中の菌類胞子を断熱保護しており、これらの胞子は実際には熱ショックや木煙の化学物質をきっかけに発芽するのである。わずか1生育期のうちに、こうした火災適応型の「好火性（パイロフィラス）」菌類は芽生えたマツの苗木の根に素早く定着し、灰から放出されたリンの吸収を助ける。しかし研究者たちは、巨大山火事が歴史的周期より高温かつ高頻度で発生するようになると、深い胞子バンクまでもが滅菌されてしまい、自然の森林回復が数十年遅れる恐れがあると警告している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "How do pyrophilous fungi respond after a typical forest fire?",
+            "question_ja": "典型的な山火事の後、好火性菌類はどのように反応するか。",
+            "choices": [
+              "They migrate into nearby rivers to escape ash deposits.",
+              "They remain dormant until mature trees grow back completely.",
+              "Heat or smoke triggers their spores to germinate and aid new seedlings.",
+              "They consume pine seeds before seedlings can sprout."
+            ],
+            "choices_ja": [
+              "灰の堆積を避けるため近くの河川へ移動する。",
+              "成木が完全に再生するまで休眠状態を維持する。",
+              "熱や煙をきっかけに胞子が発芽し、新たな苗木を助ける。",
+              "苗木が発芽する前にマツの種子を消費してしまう。"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。本文に「休眠中の胞子は熱ショックや木煙の化学物質で発芽し（require heat shock or wood smoke chemicals to germinate）、1生育期以内にマツの苗木の根に定着して灰から出たリンの吸収を助ける」とある。",
+            "key_vocab": [
+              {
+                "en": "germinate",
+                "ja": "発芽する",
+                "pos": "動詞"
+              },
+              {
+                "en": "insulate",
+                "ja": "〜を断熱する、保護する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "Why are ecologists concerned about increasingly intense megafires?",
+            "question_ja": "生態学者たちが激しさを増す巨大山火事を懸念している理由は何か。",
+            "choices": [
+              "They can kill even deep fungal spore banks and slow forest regrowth.",
+              "They prevent wood ash from releasing phosphorus into the soil.",
+              "They encourage invasive grasses to produce excess smoke.",
+              "They permanently block rainfall from reaching the litter layer."
+            ],
+            "choices_ja": [
+              "深い土壌の菌類胞子バンクまで死滅させ、森林再生を遅らせかねないから。",
+              "木灰が土壌へリンを放出するのを妨げるから。",
+              "外来草本が過剰な煙を発生させるのを促すから。",
+              "降雨が落葉層へ届くのを恒久的に遮断するから。"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。最終文に「巨大山火事が歴史的周期より高温かつ高頻度になると、深い胞子バンクまでもが滅菌され（even deep spore banks can be sterilized）、自然の森林回復が数十年遅れる」と明記されている。",
+            "key_vocab": [
+              {
+                "en": "sterilize",
+                "ja": "〜を滅菌する、不毛にする",
+                "pos": "動詞"
+              },
+              {
+                "en": "litter layer",
+                "ja": "（森林土壌の）落葉層",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Acoustic Architecture in Public Libraries",
+        "speaker_gender": "female",
+        "passage": "For much of the twentieth century, the defining acoustic rule of a public library was absolute silence. Today, however, municipal libraries double as coworking hubs, toddler story halls, and language-exchange venues, creating a delicate acoustic dilemma. When architects first opened up floor plans to bring in natural light, glass walls and polished concrete floors amplified footsteps and casual conversations, driving away students who needed quiet study space. Rather than returning to grim, walled-off reading rooms, contemporary library designers now employ \"acoustic zoning.\" By arranging noisy children's areas near the entrance, installing perforated timber ceilings that absorb mid-frequency speech, and separating quiet study wings with sound-masking water features or bookstack buffers, libraries can host vibrant civic chatter without sacrificing scholarly focus.",
+        "passage_ja": "20世紀の大半を通じて、公立図書館を特徴づける音響ルールは絶対的な静寂であった。しかし今日、自治体図書館はコワーキング拠点、幼児の読み聞かせホール、語学交流会場を兼ねており、繊細な音響上のジレンマが生じている。建築家たちが当初、自然光を取り込むために開放的なフロア設計を採用したところ、ガラス壁や磨かれたコンクリート床が足音や雑談を増幅させ、静かな学習空間を求める学生たちを遠ざけてしまった。薄暗く壁で仕切られた閲覧室へ逆戻りするのではなく、現代の図書館設計者は「音響ゾーニング」を採用している。にぎやかな児童エリアを入口近くに配置し、中音域の話し声を吸収する有孔木材の天井を設置し、静かな学習棟を書架の緩衝帯や音を紛らわせる水景設備で隔てることで、図書館は学習への集中を犠牲にすることなく活気ある市民の語らいを受け入れられるのである。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What problem arose when libraries first adopted open-plan layouts with glass and concrete?",
+            "question_ja": "図書館が当初ガラスとコンクリートを用いた開放的レイアウトを採用した際、どのような問題が生じたか。",
+            "choices": [
+              "Natural daylight faded rare archival manuscripts too quickly.",
+              "Amplified background noise drove away visitors seeking quiet study.",
+              "Construction expenses exceeded most municipal arts budgets.",
+              "Parents complained that children's areas lacked adequate visibility."
+            ],
+            "choices_ja": [
+              "自然光が貴重な古文書を急速に退色させてしまった。",
+              "増幅された環境音が静かな学習を求める利用者を遠ざけた。",
+              "建設費が多くの自治体の文化予算を超過した。",
+              "保護者たちが児童エリアの見通しが悪いと苦情を言った。"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。本文に「ガラス壁や磨かれたコンクリート床が足音や雑談を増幅させ、静かな学習空間を求める学生たちを遠ざけてしまった（driving away students who needed quiet study space）」とある。",
+            "key_vocab": [
+              {
+                "en": "amplify",
+                "ja": "（音などを）増幅する",
+                "pos": "動詞"
+              },
+              {
+                "en": "acoustic zoning",
+                "ja": "音響ゾーニング（音環境による空間区分）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How do contemporary designers solve the library noise dilemma?",
+            "question_ja": "現代の設計者たちは図書館の騒音ジレンマをどのように解決しているか。",
+            "choices": [
+              "By banning group conversations during weekday afternoons",
+              "By enclosing every reading desk inside a soundproof glass booth",
+              "By relocating children's story programs to separate neighborhood schools",
+              "By dividing spaces by noise level and using sound-absorbing materials"
+            ],
+            "choices_ja": [
+              "平日の午後はグループでの会話を全面禁止することによって",
+              "すべての閲覧机を防音ガラスブース内に囲い込むことによって",
+              "児童の読み聞かせ事業を別の地域学校へ移転することによって",
+              "騒音レベルごとに空間を区分し吸音材を活用することによって"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。終盤で「音響ゾーニング（acoustic zoning）」として、児童エリアの入口配置・吸音性の有孔木材天井・書架緩衝帯や水景による分離など、音量別の空間区分と吸音材活用が説明されている。",
+            "key_vocab": [
+              {
+                "en": "perforated",
+                "ja": "小さな穴の開いた、有孔の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "buffer",
+                "ja": "緩衝材、緩衝帯",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "The Economics of Repairable Consumer Electronics",
+        "speaker_gender": "male",
+        "passage": "For the past two decades, smartphones and laptops have grown steadily thinner, faster, and more water-resistant—often at the expense of repairability. Manufacturers routinely seal batteries with industrial adhesives and solder memory chips directly onto circuit boards, making minor fixes cost nearly as much as buying a replacement device. In response, right-to-repair laws recently enacted in the European Union and several U.S. states now require producers to publish repair manuals, sell spare parts for up to seven years, and allow independent shops to calibrate replacement components. Industry critics initially warned that modular designs would inflate retail prices and stifle sleek engineering. Yet early market results tell a more encouraging story: brands offering user-replaceable batteries and transparent repair scores have recorded stronger customer loyalty and higher resale values, suggesting that durability itself is becoming a competitive advantage.",
+        "passage_ja": "過去20年間、スマートフォンやノートパソコンは着実に薄型化・高速化・耐水化してきたが、それはしばしば修理のしやすさを犠牲にしてのことだった。メーカーは日常的にバッテリーを工業用接着剤で密閉し、メモリチップを基板に直接はんだ付けするため、軽微な修理でも買い替えとほぼ同額の費用がかかる。これに対し、欧州連合や米国の複数の州で最近制定された「修理する権利」法は、メーカーに修理マニュアルの公開、最長7年間の交換部品販売、そして独立系修理店による交換部品の校正許可を義務づけている。業界の批判派は当初、モジュール設計が小売価格を押し上げ洗練された設計を阻害すると警告していた。しかし初期の市場動向はより前向きな結果を示している。ユーザーが交換可能なバッテリーや透明性の高い修理スコアを掲げるブランドは、より強い顧客忠誠度と高い再販価値を記録しており、耐久性そのものが競争優位になりつつあることを示唆している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why have minor repairs on modern electronics often become nearly as expensive as replacing the device?",
+            "question_ja": "現代の電子機器の軽微な修理が、しばしば本体買い替えとほぼ同額になってきたのはなぜか。",
+            "choices": [
+              "Components are frequently glued or soldered in ways that impede repairs.",
+              "Governments impose heavy environmental taxes on independent repair shops.",
+              "Consumers prefer discarding devices whenever software updates arrive.",
+              "Spare circuit boards can only be manufactured in the European Union."
+            ],
+            "choices_ja": [
+              "部品が修理を妨げる方法で接着やはんだ付けされていることが多いから。",
+              "政府が独立系修理店に重い環境税を課しているから。",
+              "ソフトウェア更新のたびに消費者が機器を廃棄するのを好むから。",
+              "交換用基板は欧州連合内でのみ製造できるから。"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。本文第2文に「メーカーがバッテリーを工業用接着剤で密閉し、メモリチップを基板に直接はんだ付けしているため（seal batteries with industrial adhesives and solder memory chips directly onto circuit boards）」軽微な修理が高額になると説明されている。",
+            "key_vocab": [
+              {
+                "en": "solder",
+                "ja": "〜をはんだ付けする",
+                "pos": "動詞"
+              },
+              {
+                "en": "calibrate",
+                "ja": "〜を校正する、精密調整する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What do early market results suggest about brands that emphasize repairability?",
+            "question_ja": "初期の市場結果は、修理しやすさを重視するブランドについて何を示唆しているか。",
+            "choices": [
+              "They have suffered sharp drops in global unit sales.",
+              "They have been forced to abandon water-resistant casings completely.",
+              "They benefit from greater customer loyalty and stronger resale values.",
+              "They rely primarily on government subsidies to remain profitable."
+            ],
+            "choices_ja": [
+              "世界販売台数の急激な落ち込みに苦しんでいる。",
+              "耐水外装を完全に放棄せざるを得なくなっている。",
+              "顧客忠誠度の向上と高い再販価値の恩恵を受けている。",
+              "収益維持のため主として政府補助金に依存している。"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。最終文に「ユーザーが交換可能なバッテリーや透明な修理スコアを提供するブランドは、より強い顧客忠誠度と高い再販価値（stronger customer loyalty and higher resale values）を記録している」と明言されている。",
+            "key_vocab": [
+              {
+                "en": "resale value",
+                "ja": "再販価値、リセールバリュー",
+                "pos": "名詞"
+              },
+              {
+                "en": "competitive advantage",
+                "ja": "競争優位",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a graduate student attending an international urban-planning conference in Yokohama. You registered for the afternoon workshop on pedestrian plazas, and you want to claim your printed certificate of attendance before catching a 5:30 p.m. train.",
+        "situation_ja": "あなたは横浜で開催される国際都市計画会議に参加している大学院生です。午後の歩行者広場ワークショップに登録しており、午後5時30分の電車に乗る前に印刷された参加証明書を受け取りたいと考えています。",
+        "question": "What should you do to get your printed certificate on time?",
+        "question_ja": "時間通りに印刷された参加証明書を受け取るには、どうすればよいか。",
+        "speaker_gender": "female",
+        "announcement": "Attention conference delegates. Please note an update regarding afternoon workshop certificates. While general lecture attendees will receive digital certificates by email next Monday, participants in the afternoon workshops may pick up printed copies today. However, the main registration desk on the first floor closes sharply at four-thirty, before the pedestrian plaza session finishes at five. If you are attending that session and require a paper copy today, please submit your badge number at the third-floor lounge desk during the three o'clock coffee break; staff will print it in advance so you can collect it directly outside Room 304 right at five.",
+        "announcement_ja": "会議参加者の皆様へお知らせいたします。午後のワークショップの参加証明書について変更点がございます。一般講演の参加者には来週月曜日にメールでデジタル証明書をお送りしますが、午後のワークショップ参加者は本日中に印刷版をお受け取りいただけます。ただし、1階の総合受付は歩行者広場セッションが午後5時に終了する前の午後4時30分に厳密に閉まります。同セッションに参加され本日中に紙の証明書が必要な方は、午後3時のコーヒーブレイク中に3階ラウンジ受付へバッジ番号をご提出ください。スタッフが事前に印刷し、午後5時ちょうどに304号室の外で直接お受け取りいただけるようにいたします。",
+        "choices": [
+          "Submit your badge number at the third-floor desk during the 3:00 p.m. break.",
+          "Go to the first-floor registration desk immediately after the workshop ends at 5:00 p.m.",
+          "Wait for the conference organizers to email your printed certificate next Monday.",
+          "Leave the pedestrian plaza workshop early to reach the first-floor desk before 4:30 p.m."
+        ],
+        "choices_ja": [
+          "午後3時の休憩中に3階受付へバッジ番号を提出する。",
+          "午後5時にワークショップが終わった直後に1階総合受付へ行く。",
+          "主催者が来週月曜日に印刷版証明書をメール送付するのを待つ。",
+          "午後4時30分前に1階受付へ着くよう歩行者広場ワークショップを早退する。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。1階総合受付は4時30分に閉まるため、5時終了の歩行者広場セッション参加者が本日中に紙の証明書を受け取るには、3時の休憩中に3階ラウンジ受付へバッジ番号を提出し（submit your badge number at the third-floor lounge desk during the three o'clock coffee break）、5時ちょうどに304号室外で受け取るのが正解。",
+        "key_vocab": [
+          {
+            "en": "delegate",
+            "ja": "（会議の）代表者、参加者",
+            "pos": "名詞"
+          },
+          {
+            "en": "in advance",
+            "ja": "事前に、あらかじめ",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You own an older electric scooter whose lithium battery no longer holds a charge. You live in Greenwood Ward and want to dispose of the damaged battery safely without paying a fee this week.",
+        "situation_ja": "あなたは充電できなくなった古い電動スクーターのリチウムバッテリーを持っています。グリーンウッド区に住んでおり、今週中に無料で安全に破損バッテリーを処分したいと考えています。",
+        "question": "What should you do with the battery?",
+        "question_ja": "バッテリーをどうすべきか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling the Greenwood Ward Recycling Hotline. Please remember that lithium-ion batteries must never be placed in curbside metal bins, as they pose a fire hazard in collection trucks. Undamaged phone and laptop batteries may be dropped into the yellow boxes at local supermarkets. However, swollen or damaged mobility batteries—including those from e-bikes and electric scooters—cannot be accepted at retail stores. Residents can bring damaged mobility batteries free of charge to the Westside Eco-Depot on Thursdays and Saturdays between nine and four, provided the metal terminals are taped over beforehand. Home pickup is available for a fifteen-dollar handling fee.",
+        "announcement_ja": "グリーンウッド区リサイクルホットラインにお電話いただきありがとうございます。リチウムイオン電池は収集車内で火災の危険があるため、絶対に路上の金属ゴミ箱へ出さないでください。破損していない携帯電話やノートパソコンの電池は地元スーパーの黄色い回収箱に入れられます。ただし、電動自転車や電動スクーターのものを含め、膨張または破損したモビリティ用バッテリーは小売店では受け付けられません。区民の方は、金属端子を事前にテープで絶縁していただければ、木曜と土曜の午前9時から午後4時の間にウエストサイド・エコデポへ無料でお持ち込みいただけます。自宅回収は手数料15ドルでご利用いただけます。",
+        "choices": [
+          "Drop the battery into a yellow collection box at a local supermarket.",
+          "Schedule a home pickup through the recycling hotline for free.",
+          "Tape the metal terminals and bring it to the Westside Eco-Depot on Thursday or Saturday.",
+          "Place the battery beside your curbside metal bin after taping the casing."
+        ],
+        "choices_ja": [
+          "地元スーパーの黄色い回収箱にバッテリーを入れる。",
+          "リサイクルホットラインで無料の自宅回収を予約する。",
+          "金属端子をテープで覆い、木曜か土曜にウエストサイド・エコデポへ持参する。",
+          "外装にテープを貼ったうえで路上の金属ゴミ箱の横に置く。"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。破損した電動スクーター用バッテリーは小売店では不可、路上ゴミ箱は厳禁、自宅回収は15ドルかかる。無料で処分するには、金属端子を事前にテープで覆い（provided the metal terminals are taped over beforehand）、木曜または土曜の9〜16時にウエストサイド・エコデポへ持ち込む必要がある。",
+        "key_vocab": [
+          {
+            "en": "curbside",
+            "ja": "歩道端の、戸別収集の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "terminal",
+            "ja": "（電池などの）端子",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are visiting the National Antiquities Museum on a Sunday afternoon. You have a regular admission ticket and want to see the special Mesopotamia clay-tablet exhibition without waiting in a long line.",
+        "situation_ja": "あなたは日曜日の午後に国立古代遺物博物館を訪れています。通常入館券を持っており、長い行列に並ばずにメソポタミア粘土板特別展を見たいと考えています。",
+        "question": "What should you do next?",
+        "question_ja": "次に何をすべきか。",
+        "speaker_gender": "female",
+        "announcement": "Good afternoon, visitors, and welcome to the National Antiquities Museum. Due to high weekend turnout, the standby queue for our special Mesopotamia clay-tablet exhibition in Gallery B currently has a forty-five-minute wait. Regular admission tickets do not include direct access to Gallery B, so please visit the blue kiosk next to the café to purchase a five-dollar timed-entry supplement. Although the two-thirty and three o'clock slots are already full, plenty of spots remain for the three-thirty entry, which allows you to walk right in without waiting in the standby line. Museum annual pass holders may enter any slot for free.",
+        "announcement_ja": "こんにちは、国立古代遺物博物館へようこそ。週末の混雑により、ギャラリーBで開催中のメソポタミア粘土板特別展の当日待機列は現在45分待ちとなっております。通常入館券にはギャラリーBへの直接入場は含まれておりませんので、カフェ横の青い発券機にて5ドルの時間指定追加券をお買い求めください。2時30分と3時の枠はすでに満席ですが、3時30分の回には十分空きがあり、待機列に並ばずそのままご入場いただけます。年間パスをお持ちの方はどの時間帯も無料でご入場いただけます。",
+        "choices": [
+          "Walk directly into Gallery B using your regular admission ticket.",
+          "Buy a five-dollar timed-entry ticket for 3:30 p.m. at the blue kiosk near the café.",
+          "Join the standby queue outside Gallery B for the 2:30 p.m. entry slot.",
+          "Ask the café staff to upgrade your ticket to an annual museum pass."
+        ],
+        "choices_ja": [
+          "通常入館券を使ってギャラリーBへ直接入場する。",
+          "カフェ近くの青い発券機で午後3時30分回の5ドルの時間指定券を購入する。",
+          "午後2時30分の枠を狙ってギャラリーB外の待機列に並ぶ。",
+          "カフェのスタッフに年間パスへのアップグレードを頼む。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。通常券だけでは直接入れず、2時30分と3時の枠は満席だが、カフェ横の青い発券機で5ドルの時間指定追加券（five-dollar timed-entry supplement）の3時30分枠を買えば待機列に並ばず入場できる。",
+        "key_vocab": [
+          {
+            "en": "turnout",
+            "ja": "来場者数、参加者数",
+            "pos": "名詞"
+          },
+          {
+            "en": "supplement",
+            "ja": "追加料金、追加券",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You have signed up for a guided Saturday forest-ecology walk focusing on wild mushrooms. You do not own hiking boots and plan to arrive by local bus.",
+        "situation_ja": "あなたは野生キノコをテーマにした土曜日の森林生態ガイドウォークに申し込みました。トレッキングブーツを持っておらず、路線バスで現地へ行く予定です。",
+        "question": "What should you do before the walk starts?",
+        "question_ja": "ガイドウォーク開始前に何をすべきか。",
+        "speaker_gender": "male",
+        "announcement": "Hi everyone, this is David from Cedar Ridge Nature Center calling about tomorrow's mushroom-ecology walk. Because heavy rain soaked the lower trail last night, regular sneakers will not be safe on the muddy slopes. We have sturdy waterproof boots available to borrow at the visitor center, so if you need a pair, please email us your shoe size by six o'clock tonight so we can set them aside. Also, remember that the weekend shuttle bus stops at the East Gate—ten minutes below the visitor center—so please catch the eight-twenty bus rather than the eight-fifty one to make our nine o'clock departure.",
+        "announcement_ja": "皆さんこんにちは、シーダーリッジ自然センターのデイビッドです。明日のキノコ生態ガイドウォークについてお電話しています。昨夜の大雨で下部トレイルがぬかるんでいるため、通常のスニーカーでは泥の斜面で危険です。ビジターセンターで丈夫な防水ブーツを貸し出していますので、必要な方は確保のため今夜6時までに靴のサイズをメールでお知らせください。また、週末のシャトルバスはビジターセンターから歩いて10分下の東ゲートに停まりますので、9時の出発に間に合うよう8時50分発ではなく8時20分発のバスにご乗車ください。",
+        "choices": [
+          "Wear regular sneakers and board the 8:50 a.m. shuttle bus.",
+          "Bring your own boots to the East Gate at 9:00 a.m.",
+          "Cancel your booking because the lower trail is closed due to mud.",
+          "Email your shoe size by 6:00 p.m. tonight and take the 8:20 a.m. bus."
+        ],
+        "choices_ja": [
+          "通常のスニーカーを履き、午前8時50分発のシャトルバスに乗る。",
+          "午前9時に自分のブーツを持って東ゲートへ行く。",
+          "ぬかるみで下部トレイルが閉鎖されたため予約をキャンセルする。",
+          "今夜6時までに靴のサイズをメールし、午前8時20分発のバスに乗る。"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。トレッキングブーツを持っていないため今夜6時までに靴のサイズをメールして防水ブーツを予約し、さらに東ゲートから徒歩10分かかるため9時出発に間に合う8時20分発のバス（the eight-twenty bus）に乗る必要がある。",
+        "key_vocab": [
+          {
+            "en": "set aside",
+            "ja": "〜を取り置いておく、確保する",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "sturdy",
+            "ja": "頑丈な、しっかりした",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a part-time researcher who wants to reserve the library's quiet soundproof booth for a live video interview tomorrow morning from 10:00 to 11:00 a.m. You do not have a faculty ID card.",
+        "situation_ja": "あなたは非常勤研究員で、明日の午前10時から11時までオンライン面接のために図書館の防音ブースを予約したいと考えています。常勤教員用IDカードは持っていません。",
+        "question": "How can you reserve a booth for your interview?",
+        "question_ja": "面接のためにブースを予約するにはどうすればよいか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Central Research Library automated booking line. Please note that our new third-floor media booths are now open for online interviews and lectures. Full-time faculty members may reserve Booths A and B up to two weeks in advance through the online portal using their faculty ID. Part-time researchers and visiting scholars without a faculty ID cannot use the online portal, but Booths C and D are reserved specifically for same-day bookings. To secure Booth C or D for a morning slot, please bring your research affiliation letter to the second-floor reference desk starting at eight-thirty on the morning of your session.",
+        "announcement_ja": "中央研究図書館の自動予約案内へようこそ。3階の新しいメディアブースがオンライン面接や講義向けに利用可能になりました。常勤教員の方は教員IDを使ってオンラインポータルから2週間前までブースAおよびBをご予約いただけます。教員IDをお持ちでない非常勤研究員や客員研究員の方はオンラインポータルをご利用いただけませんが、ブースCおよびDが当日予約専用として確保されております。午前の枠でブースCまたはDを確保されるには、ご利用当日の午前8時30分以降、所属証明書をお持ちのうえ2階レファレンスデスクへお越しください。",
+        "choices": [
+          "Bring your affiliation letter to the second-floor reference desk tomorrow morning from 8:30 a.m.",
+          "Log into the online portal today to reserve Booth A or B in advance.",
+          "Ask a full-time faculty member to book Booth C online for you tonight.",
+          "Go directly to the third-floor booths at 10:00 a.m. without making a reservation."
+        ],
+        "choices_ja": [
+          "明日の朝8時30分以降に所属証明書を持って2階レファレンスデスクへ行く。",
+          "今日オンラインポータルにログインしてブースAかBを事前予約する。",
+          "常勤教員に今夜オンラインでブースCを代理予約してもらう。",
+          "予約なしで午前10時に直接3階ブースへ行く。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。教員IDがない非常勤研究員はオンラインポータルを使えないが、当日予約専用のブースC・Dを利用でき、当日朝8時30分以降に所属証明書（research affiliation letter）を持って2階レファレンスデスクへ行くことで確保できる。",
+        "key_vocab": [
+          {
+            "en": "affiliation letter",
+            "ja": "所属証明書",
+            "pos": "名詞"
+          },
+          {
+            "en": "same-day booking",
+            "ja": "当日予約",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

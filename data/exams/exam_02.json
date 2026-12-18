@@ -1,0 +1,2347 @@
+{
+  "exam_id": "exam_02",
+  "exam_number": 2,
+  "title": "第2回 大学中級レベル英語 模擬試験",
+  "theme_tag": "再生可能エネルギー蓄電・都市緑化とメンタルヘルス・少数言語の継承・宇宙デブリ問題",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Urban meteorologists caution that paving over neighborhood parks will only (   ) extreme summer heat waves across low-income districts.",
+        "choices": [
+          "rectify",
+          "reimburse",
+          "illuminate",
+          "exacerbate"
+        ],
+        "answer": 4,
+        "translation": "都市気象学者たちは、地域の公園を舗装して潰してしまうことは、低所得地区における極端な夏の熱波を悪化させるだけだと警告している。",
+        "explanation": "exacerbate は「（問題・状況・症状などを）悪化させる」。公園を減らすと熱波がいっそう深刻になる文脈に最適。rectify（是正する）、illuminate（照らす・解明する）、reimburse（払い戻す）は不適。",
+        "key_vocab": [
+          {
+            "en": "exacerbate",
+            "ja": "悪化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "meteorologist",
+            "ja": "気象学者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "As rocket launch prices fell sharply over the last decade, small commercial communication satellites began to (   ) in low Earth orbit.",
+        "choices": [
+          "abdicate",
+          "stagnate",
+          "confide",
+          "proliferate"
+        ],
+        "answer": 4,
+        "translation": "過去10年間でロケット打ち上げ費用が急落するにつれ、小型の商業通信衛星が地球低軌道で急速に増殖し始めた。",
+        "explanation": "proliferate は「急増する、急速に広まる」。打ち上げコスト低下に伴い小型衛星が一気に増えた文脈にぴったり。stagnate（停滞する）、confide（打ち明ける）、abdicate（退位する・放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "proliferate",
+            "ja": "急増する、拡散する",
+            "pos": "動詞"
+          },
+          {
+            "en": "low Earth orbit",
+            "ja": "地球低軌道",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "During sunny afternoons, rooftop solar panels automatically (   ) the community center's lithium-iron battery bank for nighttime lighting.",
+        "choices": [
+          "evacuate",
+          "repudiate",
+          "replenish",
+          "intervene"
+        ],
+        "answer": 3,
+        "translation": "晴れた午後の間、屋上の太陽光パネルは夜間照明に備えてコミュニティセンターのリン酸鉄リチウム蓄電池を自動的に補充（再充電）する。",
+        "explanation": "replenish は「（在庫・エネルギー・資源などを）再び満たす、補充する」。蓄電池を再充電する文脈に最適。evacuate（避難させる）、repudiate（拒絶する）、intervene（介入する）は不適。",
+        "key_vocab": [
+          {
+            "en": "replenish",
+            "ja": "補充する、再び満たす",
+            "pos": "動詞"
+          },
+          {
+            "en": "battery bank",
+            "ja": "蓄電池群、バッテリーバンク",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "City officials simplified online permit applications to (   ) the construction of neighborhood microgrids ahead of hurricane season.",
+        "choices": [
+          "prolong",
+          "dispute",
+          "forfeit",
+          "expedite"
+        ],
+        "answer": 4,
+        "translation": "市当局は、ハリケーンの季節が来る前に地域マイクログリッドの建設を促進するため、オンライン許可申請を簡素化した。",
+        "explanation": "expedite は「（手続き・処理・計画などを）迅速化する、促進する」。申請手続きを簡素化して建設を早める文脈に一致。prolong（長引かせる）は逆、dispute（異議を唱える）、forfeit（没収される・放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "expedite",
+            "ja": "迅速化する、促進する",
+            "pos": "動詞"
+          },
+          {
+            "en": "microgrid",
+            "ja": "小規模分散型電力網",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Linguists warn that banning indigenous dialects in primary schools can quickly (   ) children's confidence in speaking with their grandparents.",
+        "choices": [
+          "navigate",
+          "substantiate",
+          "commend",
+          "undermine"
+        ],
+        "answer": 4,
+        "translation": "言語学者たちは、小学校で先住民の方言を禁止すると、祖父母と話す際の子どもたちの自信を急速に損ないかねないと警告している。",
+        "explanation": "undermine は「（自信・信頼・基盤などを）徐々に損なう、弱体化させる」。undermine one's confidence は頻出表現。substantiate（立証する）、commend（称賛する）、navigate（進路を定める）は不適。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "損なう、弱体化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "indigenous",
+            "ja": "先住民の、固有の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Before investing millions in thermal sand batteries, utility engineers conducted a year-long pilot study to confirm their commercial (   ).",
+        "choices": [
+          "serenity",
+          "viability",
+          "courtesy",
+          "brevity"
+        ],
+        "answer": 2,
+        "translation": "熱蓄電用サンドバッテリーに数百万ドルを投資する前に、電力会社の技術者たちは商業的な実現可能性を確かめるため1年間の実証試験を行った。",
+        "explanation": "viability は「実現可能性、存続可能性、採算性」。commercial viability（商業的実現性）はビジネス・技術分野の定番コロケーション。serenity（静けさ）、courtesy（礼儀）、brevity（簡潔さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "viability",
+            "ja": "実現可能性、採算性",
+            "pos": "名詞"
+          },
+          {
+            "en": "pilot study",
+            "ja": "予備調査、実証試験",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Ground radar stations continuously calculate the exact (   ) of defunct rocket stages so active satellites can steer clear of collisions.",
+        "choices": [
+          "metaphor",
+          "appetite",
+          "trajectory",
+          "testimony"
+        ],
+        "answer": 3,
+        "translation": "地上のレーダー局は、稼働中の衛星が衝突を避けて進路変更できるよう、役目を終えたロケット段の正確な軌道を常時計算している。",
+        "explanation": "trajectory は「（飛翔体・衛星などの）軌道、弾道、推移」。宇宙ゴミの進路を計算する文脈に完璧に一致する。metaphor（比喩）、appetite（食欲・欲求）、testimony（証言）は不適。",
+        "key_vocab": [
+          {
+            "en": "trajectory",
+            "ja": "軌道、進路",
+            "pos": "名詞"
+          },
+          {
+            "en": "defunct",
+            "ja": "機能停止した、現存しない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Legal scholars noted that the court's ruling against the satellite operator set an important international (   ) for enforcing orbital cleanup duties.",
+        "choices": [
+          "artifact",
+          "symptom",
+          "glacier",
+          "precedent"
+        ],
+        "answer": 4,
+        "translation": "法学者たちは、その衛星運用会社に対する裁判所の判決は、軌道上の清掃義務を執行するうえで重要な国際的前例を築いたと指摘した。",
+        "explanation": "precedent は「前例、先例、判例」。set a precedent for ...（〜の前例を作る）は法律・報道で極めてよく使われる表現。artifact（遺物）、symptom（症状）、glacier（氷河）は不適。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "前例、判例",
+            "pos": "名詞"
+          },
+          {
+            "en": "enforce",
+            "ja": "執行する、強制する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Rapid (   ) of cobalt and nickel reserves has spurred battery researchers to explore abundant sodium-based chemistry instead.",
+        "choices": [
+          "depletion",
+          "hospitality",
+          "harmony",
+          "aspiration"
+        ],
+        "answer": 1,
+        "translation": "コバルトやニッケルの埋蔵量の急速な枯渇を受け、電池研究者たちは豊富なナトリウムを用いた化学反応の探求を急いでいる。",
+        "explanation": "depletion は「（資源・エネルギー・在庫などの）枯渇、消耗」。資源が減るため代替材料を探す文脈に最適。hospitality（歓待）、harmony（調和）、aspiration（大志）は不適。",
+        "key_vocab": [
+          {
+            "en": "depletion",
+            "ja": "枯渇、消耗",
+            "pos": "名詞"
+          },
+          {
+            "en": "spur",
+            "ja": "刺激する、駆り立てる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Public awareness campaigns over the past decade have gradually reduced the social (   ) once attached to seeking professional mental health counseling.",
+        "choices": [
+          "dividend",
+          "stigma",
+          "blueprint",
+          "surplus"
+        ],
+        "answer": 2,
+        "translation": "過去10年間の啓発キャンペーンにより、かつて専門的なメンタルヘルスカウンセリングを受けることに伴っていた社会的偏見（汚名）は徐々に薄れてきた。",
+        "explanation": "stigma は「社会的偏見、汚名、負の烙印」。reduce the social stigma attached to ...（〜に伴う社会的偏見を減らす）は頻出の学術・社会表現。dividend（配当）、blueprint（青写真）、surplus（余剰）は不適。",
+        "key_vocab": [
+          {
+            "en": "stigma",
+            "ja": "汚名、社会的偏見",
+            "pos": "名詞"
+          },
+          {
+            "en": "awareness campaign",
+            "ja": "啓発キャンペーン",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Many residents remain (   ) about the proposed rooftop wind turbines: they support clean power, yet they worry about low-frequency humming at night.",
+        "choices": [
+          "unanimous",
+          "elated",
+          "ambivalent",
+          "oblivious"
+        ],
+        "answer": 3,
+        "translation": "多くの住民は提案された屋上風力タービンに対して複雑な感情を抱いたままだ。クリーンエネルギーには賛成だが、夜間の低周波音を懸念しているのだ。",
+        "explanation": "ambivalent は「相反する感情を抱いた、賛否両論で迷っている」。賛成と懸念を同時に持つ文脈にぴったり。unanimous（満場一致の）、elated（大喜びした）、oblivious（気づいていない）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambivalent",
+            "ja": "相反する感情を抱いた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "low-frequency",
+            "ja": "低周波の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Under the agency's (   ) new orbital guidelines, operators must deorbit retired spacecraft within five years rather than twenty-five.",
+        "choices": [
+          "lenient",
+          "erratic",
+          "frivolous",
+          "stringent"
+        ],
+        "answer": 4,
+        "translation": "同機関の厳格な新軌道ガイドラインのもとでは、運用事業者は引退した宇宙機を25年ではなく5年以内に軌道から離脱させなければならない。",
+        "explanation": "stringent は「（規則・基準・要件などが）厳格な、厳しい」。25年から5年へ規制を大きく強化した文脈に一致する。lenient（寛大な）は逆、erratic（不規則な）、frivolous（軽薄な）は不適。",
+        "key_vocab": [
+          {
+            "en": "stringent",
+            "ja": "厳格な、厳しい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "deorbit",
+            "ja": "軌道から離脱させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Because digital archiving formats evolve rapidly, libraries must migrate rare voice recordings before older playback hardware becomes (   ).",
+        "choices": [
+          "obsolete",
+          "plausible",
+          "eloquent",
+          "lucrative"
+        ],
+        "answer": 1,
+        "translation": "デジタル保存形式は急速に進化するため、図書館は旧式の再生機器が時代遅れになって使えなくなる前に、貴重な音声記録を移行しなければならない。",
+        "explanation": "obsolete は「時代遅れの、廃れた、もはや使われない」。古い再生機器が廃れる前にデータを移行する文脈に最適。plausible（もっともらしい）、eloquent（雄弁な）、lucrative（利益の上がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "obsolete",
+            "ja": "時代遅れの、廃れた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "migrate",
+            "ja": "（データを）移行する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Historically, the island's heritage language was preserved (   ) through oral storytelling and seasonal folk songs rather than printed textbooks.",
+        "choices": [
+          "recklessly",
+          "predominantly",
+          "reluctantly",
+          "adversely"
+        ],
+        "answer": 2,
+        "translation": "歴史的に、その島の継承言語は印刷された教科書ではなく、主として口承物語や季節の民謡を通じて受け継がれてきた。",
+        "explanation": "predominantly は「主として、大部分は」。印刷教材ではなく主に口承で継承されてきたという文脈に合う。recklessly（無謀に）、reluctantly（しぶしぶ）、adversely（不利に・悪影響を与える形で）は不適。",
+        "key_vocab": [
+          {
+            "en": "predominantly",
+            "ja": "主として、大部分は",
+            "pos": "副詞"
+          },
+          {
+            "en": "oral storytelling",
+            "ja": "口承物語、語り部",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Prolonged drought lowered water levels in the mountain reservoir by forty percent; (   ), the utility had to draw power from backup batteries.",
+        "choices": [
+          "ironically",
+          "tentatively",
+          "consequently",
+          "allegedly"
+        ],
+        "answer": 3,
+        "translation": "長引く干ばつにより山間貯水池の水位が40％低下した。その結果、電力会社は予備蓄電池から電力を引き出さざるを得なかった。",
+        "explanation": "consequently は「その結果として、したがって」。前文の原因（水位40％低下）から後文の結果（予備蓄電池からの給電）を論理的につなぐ接続副詞。ironically（皮肉にも）、tentatively（暫定的に）、allegedly（伝えられるところによると）は不適。",
+        "key_vocab": [
+          {
+            "en": "consequently",
+            "ja": "その結果として",
+            "pos": "副詞"
+          },
+          {
+            "en": "reservoir",
+            "ja": "貯水池",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Although the city planted three thousand saplings last spring, total canopy coverage still (   ) the twenty-five percent target set by urban planners.",
+        "choices": [
+          "caught up with",
+          "gave in to",
+          "made up for",
+          "fell short of"
+        ],
+        "answer": 4,
+        "translation": "市は昨春3,000本の若木を植えたものの、全体の樹冠被覆率は都市計画家が定めた25％の目標に依然として届かなかった。",
+        "explanation": "fall short of ... は「（目標・期待・基準など）に達しない、及ばない」。Although で譲歩しつつ目標未達を表す文脈にぴったり。catch up with（追いつく）、give in to（屈する）、make up for（埋め合わせる）は不適。",
+        "key_vocab": [
+          {
+            "en": "fall short of",
+            "ja": "〜に達しない、及ばない",
+            "pos": "熟語"
+          },
+          {
+            "en": "sapling",
+            "ja": "若木、苗木",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "According to recent orbital catalogs, fragments smaller than ten centimeters (   ) the vast majority of hazardous debris circling Earth.",
+        "choices": [
+          "account for",
+          "preside over",
+          "refrain from",
+          "abide by"
+        ],
+        "answer": 1,
+        "translation": "最新の軌道カタログによると、10センチ未満の破片が地球を周回する危険なデブリの大多数を占めている。",
+        "explanation": "account for ... は「（割合・数量を）占める、（理由を）説明する」。統計データで the vast majority（大多数）を占める文脈の定番句動詞。preside over（主宰する）、refrain from（控える）、abide by（遵守する）は不適。",
+        "key_vocab": [
+          {
+            "en": "account for",
+            "ja": "〜の割合を占める、説明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "hazardous",
+            "ja": "危険な、有害な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Lower-cost iron-air batteries could (   ) multi-day renewable energy storage that keeps regional power grids stable during calm winter weeks.",
+        "choices": [
+          "put an end to",
+          "pave the way for",
+          "turn a blind eye to",
+          "run counter to"
+        ],
+        "answer": 2,
+        "translation": "低コストの鉄空気電池は、風の弱い冬の週でも地域の電力網を安定させられる複数日間の再生可能エネルギー蓄電への道を開く可能性がある。",
+        "explanation": "pave the way for ... は「〜への道を開く、〜を可能にする準備を整える」。新技術が次世代の長期蓄電を実現する文脈に最適。put an end to（終わらせる）、turn a blind eye to（見て見ぬふりをする）、run counter to（〜に反する）は不適。",
+        "key_vocab": [
+          {
+            "en": "pave the way for",
+            "ja": "〜への道を開く",
+            "pos": "熟語"
+          },
+          {
+            "en": "power grid",
+            "ja": "電力網、送電網",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Storing Sunshine and Wind Beyond Lithium Batteries",
+        "paragraphs": [
+          "Over the past decade, utility-scale solar panels and modern wind turbines have become the cheapest sources of newly built electricity across much of the world. Yet expanding clean generation capacity alone cannot retire fossil-fuel power plants because sunlight fades every evening and regional wind speeds fluctuate unpredictably across seasons. To keep residential lights on and industrial factories running smoothly around the clock, electrical grids require dependable ways to bank surplus renewable energy during sunny, breezy afternoons and release it when skies turn dark or still. Consequently, grid-scale energy storage has emerged as ( 19 ).",
+          "Currently, utility-scale lithium-ion battery parks dominate short-term grid storage, discharging electricity rapidly for two to four hours to bridge evening demand peaks. However, lithium-ion packs remain prohibitively expensive for storing power across several consecutive cloudy, windless winter days, and they rely heavily on scarce mined minerals. In response, energy engineers are developing diverse long-duration alternatives suited to stationary power stations where physical weight is irrelevant. These innovations include iron-air batteries that store electricity through reversible rusting, insulated tanks of heated volcanic rock, and mechanical gravity towers that lift massive concrete blocks when power is plentiful and lower them to ( 20 ).",
+          "Selecting the optimal storage mix depends heavily on regional geography, climate patterns, and existing high-voltage transmission infrastructure. Mountainous regions with abundant freshwater still favor pumped-storage hydropower, which moves water uphill into elevated reservoirs for release through turbines later, while arid plains may pair solar farms with modular thermal tanks. Energy economists emphasize that no single chemistry or mechanical device will dominate everywhere; rather, resilient zero-carbon grids will weave multiple storage durations together seamlessly so that ( 21 )."
+        ],
+        "paragraph_translations": [
+          "過去10年間で、電力会社規模の太陽光パネルと近代的な風力タービンは世界の多くの地域で新設電源として最も安価な電力源となった。しかし、太陽光は毎晩消え、地域の風速は季節をまたいで予測不能に変動するため、クリーン発電容量を増やすだけでは化石燃料発電所を廃止できない。24時間体制で家庭の照明を灯し工場を円滑に動かし続けるには、晴れや風の強い午後に余剰の再生可能エネルギーを蓄え、空が暗くなったり無風になったりした際に放出する信頼性の高い手段が電力網に必要だ。その結果、系統規模のエネルギー蓄電が「クリーンエネルギー移行における中心的な工学的優先課題」として浮上している。",
+          "現在、電力会社向けの大規模リチウムイオン蓄電池施設は、夕方の需要ピークを乗り切るために2〜4時間急速放電する短期系統蓄電の主流を占めている。しかし、リチウムイオン電池は曇天無風の冬の日が数日続いた際に備えて電力を蓄えるには法外に高価であり、希少な採掘鉱物にも大きく依存している。これに対し、エネルギー技術者たちは物理的重量が問題にならない定置型発電所に適した多様な長期蓄電の代替技術を開発中だ。これには可逆的な酸化（錆び）反応で蓄電する鉄空気電池、加熱した火山岩を収めた断熱タンク、電力が豊富なときに巨大なコンクリート塊を持ち上げ、再エネ出力が下がった際に降下させて発電機を回す機械式重力タワーなどが含まれる。",
+          "最適な蓄電の組み合わせを選ぶことは、地域の地理条件、気候パターン、既存の高圧送電インフラに大きく左右される。豊富な淡水に恵まれた山岳地域では、高所の貯水池へ水をくみ上げて後から水車で発電する揚水発電が依然として有利である一方、乾燥した平野部では太陽光発電所とモジュール式蓄熱タンクを組み合わせるかもしれない。エネルギー経済学者たちは、単一の化学方式や機械装置がすべての場所を独占するわけではなく、強靭なゼロカーボン電力網は複数の蓄電時間を継ぎ目なく組み合わせ、短期の急変も複数日の天候停滞も手頃なコストで乗り切れるようにするだろうと強調している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "the central engineering priority of the clean-energy transition",
+              "an outdated technology replaced by coal-fired steam engines",
+              "a minor expense restricted to remote mountain ski resorts",
+              "the primary cause of rising daytime solar panel prices"
+            ],
+            "choices_ja": [
+              "クリーンエネルギー移行における中心的な工学的優先課題",
+              "石炭火力蒸気機関に取って代わられた時代遅れの技術",
+              "人里離れた山岳スキー場だけに限られる些細な費用",
+              "日中の太陽光パネル価格上昇の主因"
+            ],
+            "answer": 1,
+            "explanation": "第1段落は再エネ発電が安くなった一方、天候変動を補う蓄電が不可欠であることを論じ、第2段落以降で各種蓄電技術を紹介している。したがって「クリーンエネルギー移行の中心的な工学的優先課題」（1）が文脈に完全に合致する。",
+            "key_vocab": [
+              {
+                "en": "grid-scale",
+                "ja": "電力系統規模の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "prohibitively",
+                "ja": "手が出ないほど（高価に）",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "prevent underground reservoirs from freezing in summer",
+              "spin electric generators whenever renewable output drops",
+              "replace steel transmission cables across metropolitan suburbs",
+              "extract lithium and cobalt directly from volcanic rock"
+            ],
+            "choices_ja": [
+              "夏に地下貯水池が凍結するのを防ぐこと",
+              "再生可能エネルギーの出力が落ちたときに発電機を回すこと",
+              "大都市圏郊外の鋼鉄製送電線を置き換えること",
+              "火山岩からリチウムとコバルトを直接抽出すること"
+            ],
+            "answer": 2,
+            "explanation": "機械式重力蓄電タワーは、電力が余るときにコンクリート塊を持ち上げ（位置エネルギーを蓄え）、再エネ出力が下がったときに降ろして発電機を回す（2）仕組みである。",
+            "key_vocab": [
+              {
+                "en": "stationary",
+                "ja": "定置型の、動かない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "insulated",
+                "ja": "断熱された",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "utility companies can stop maintaining regional transmission lines",
+              "households no longer need electrical wiring inside apartments",
+              "both brief surges and multi-day weather lulls stay affordable",
+              "governments can eliminate hydroelectric dams in mountainous areas"
+            ],
+            "choices_ja": [
+              "電力会社が地域の送電線の保守をやめられるように",
+              "各家庭がアパート内の電気配線を不要にできるように",
+              "短期の急変も複数日の天候停滞も手頃なコストで乗り切れるように",
+              "政府が山岳地域の水力ダムを撤廃できるように"
+            ],
+            "answer": 3,
+            "explanation": "短期用（リチウムイオン）と長期用（鉄空気・蓄熱・揚水など）の複数方式を組み合わせる目的を述べているため、「短期の急変も数日間の天候停滞も手頃に対処できる」（3）が最も論理的。",
+            "key_vocab": [
+              {
+                "en": "lull",
+                "ja": "小康状態、一時的な停滞",
+                "pos": "名詞"
+              },
+              {
+                "en": "modular",
+                "ja": "モジュール式の、組み立て式の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Urban Tree Canopies and Psychological Well-Being",
+        "paragraphs": [
+          "Historically, municipal forestry departments justified planting street trees primarily in physical and economic terms: summer shade reduces residential air-conditioning demand, deep roots absorb heavy stormwater runoff, and leafy avenues noticeably raise adjacent property values. Over the past fifteen years, however, a growing body of epidemiological and neuroscientific research has highlighted an equally vital public health return. Longitudinal studies tracking tens of thousands of urban adults across Europe, North America, and East Asia consistently indicate that living along tree-lined streets is strongly linked to ( 22 ).",
+          "Environmental psychologists attribute these measurable mental health benefits to two distinct yet complementary mechanisms. First, according to attention restoration theory, navigating noisy traffic intersections, flashing commercial billboards, and crowded sidewalks constantly taxes the brain's directed attention, leaving daily commuters cognitively fatigued. Looking at natural branching patterns, shifting foliage, and dappled afternoon sunlight engages effortless 'soft fascination,' allowing depleted mental resources to recover gradually. Second, shaded pocket parks and tree-lined walkways encourage casual outdoor exercise and friendly neighborly conversations, which help buffer urban residents against ( 23 ).",
+          "Crucially, municipal health audits reveal that urban greenery is rarely distributed evenly across metropolitan neighborhoods. Historically underserved districts often contain far more heat-trapping asphalt and far fewer mature street trees than wealthier residential quarters, widening disparities in both summer heat illness and chronic stress. Rather than merely planting saplings in already leafy suburbs, progressive city planners are now adopting '3-30-300' planning benchmarks—aiming for every resident to see three trees from home, enjoy thirty percent neighborhood canopy cover, and live within three hundred meters of a public park—in order to ( 24 )."
+        ],
+        "paragraph_translations": [
+          "歴史的に、自治体の林業・緑化部門が街路樹の植栽を正当化してきた理由は、主に物理的・経済的な観点にあった。夏の日陰が住宅の冷房需要を抑え、深い根が豪雨時の雨水流出を吸収し、緑豊かな並木道が隣接不動産の価値を顕著に高めるというものである。しかし過去15年間で、疫学および神経科学の研究が蓄積されるにつれ、同等に重要な公衆衛生上のリターンが注目されるようになった。欧州・北米・東アジアの数万人の都市成人を追跡した縦断研究は一貫して、並木道沿いに住むことが「不安の発生率低下と心理的回復力の向上」と強く結びついていることを示している。",
+          "環境心理学者たちは、こうした測定可能なメンタルヘルス上の恩恵を、異なるが補完し合う2つのメカニズムによるものと考えている。第一に「注意回復理論」によれば、騒がしい交通交差点や点滅する商業看板、混雑した歩道を進むことは脳の意識的注意力を絶えず消耗させ、日々の通勤者を認知的に疲労させる。自然な枝ぶりや揺れる葉、午後の木漏れ日を眺めることは無理のない「穏やかな魅了」を引き起こし、枯渇した精神的資源を徐々に回復させる。第二に、木陰のあるポケットパークや並木歩道は気軽な屋外運動や親しみやすい近所同士の会話を促し、それが都市住民を「社会的孤立と慢性的な都市ストレスの蓄積」から守る緩衝材となる。",
+          "極めて重要なことに、自治体の保健監査は、都市の緑が大都市圏の地区ごとに均等に配分されていることはめったにないという事実を明らかにしている。歴史的に公共投資が乏しかった地区は、富裕層の住宅街に比べて熱をため込むアスファルトがはるかに多く成熟した街路樹がはるかに少ない傾向があり、夏の熱中症と慢性ストレスの双方で格差を広げている。すでに緑豊かな郊外に苗木を足すのではなく、先進的な都市計画家は現在「3-30-300」計画基準――すべての住民が自宅から3本の木を見られ、地区の樹冠被覆率30％を享受し、公共公園から300メートル以内に住むことを目指す――を採用し、自然の健康上の恩恵を市内全域に公平に行き渡らせようとしている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "lower rates of anxiety and improved psychological resilience",
+              "longer daily commutes on suburban commuter trains",
+              "higher electricity consumption in historic apartment buildings",
+              "stronger preference for shopping inside enclosed malls"
+            ],
+            "choices_ja": [
+              "不安の発生率低下と心理的回復力の向上",
+              "郊外通勤電車での日々の通勤時間の長期化",
+              "歴史的アパートでの電力消費量の増加",
+              "密閉型ショッピングモールでの買い物志向の強まり"
+            ],
+            "answer": 1,
+            "explanation": "直前に public health return（公衆衛生上の恩恵）とあり、第2段落冒頭で these measurable mental health benefits（これらの測定可能なメンタルヘルス上の恩恵）と受けている。よって（1）が唯一論理的に接続する。",
+            "key_vocab": [
+              {
+                "en": "epidemiological",
+                "ja": "疫学的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "longitudinal study",
+                "ja": "縦断研究、長期追跡調査",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "seasonal pollen allergies caused by ornamental flowers",
+              "rising municipal taxes on residential landscaping",
+              "unpredictable winter snowfall along coastal highways",
+              "social isolation and the buildup of chronic urban stress"
+            ],
+            "choices_ja": [
+              "観賞用花木による季節性の花粉アレルギー",
+              "住宅の造園に対する自治体課税の上昇",
+              "沿岸高速道路沿いの予測不能な冬季降雪",
+              "社会的孤立と慢性的な都市ストレスの蓄積"
+            ],
+            "answer": 4,
+            "explanation": "気軽な屋外運動や近所同士の会話（casual outdoor exercise and neighborly conversations）が何に対する緩衝材（buffer ... against）になるかを考えれば、「社会的孤立と慢性ストレスの蓄積」（4）が最適。",
+            "key_vocab": [
+              {
+                "en": "buffer",
+                "ja": "和らげる、緩衝材として守る",
+                "pos": "動詞"
+              },
+              {
+                "en": "foliage",
+                "ja": "木々の葉、群葉",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "restrict commercial real-estate development in downtown zones",
+              "distribute the health benefits of nature equitably citywide",
+              "replace neighborhood playgrounds with parking structures",
+              "encourage residents to relocate to rural agricultural valleys"
+            ],
+            "choices_ja": [
+              "都心部での商業不動産開発を制限すること",
+              "自然の健康上の恩恵を市内全域に公平に行き渡らせること",
+              "地域の遊び場を立体駐車場に置き換えること",
+              "住民に地方の農業地帯へ移住するよう促すこと"
+            ],
+            "answer": 2,
+            "explanation": "第3段落は地区間の緑の偏在（格差）を指摘し、すでに緑の多い富裕層地域ではなく「すべての住民（every resident）」を対象とした3-30-300基準を導入する目的を述べている。よって（2）が正解。",
+            "key_vocab": [
+              {
+                "en": "equitably",
+                "ja": "公平に、公正に",
+                "pos": "副詞"
+              },
+              {
+                "en": "disparity",
+                "ja": "格差、不均衡",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Rebuilding Fluency: Community-Led Revival of Endangered Languages",
+        "paragraphs": [
+          "Linguists estimate that roughly half of the world's seven thousand living languages could fall silent by the end of this century. Throughout the twentieth century, rapid urbanization, standardized national schooling, and global broadcast media accelerated language shift, persuading many minority-language parents that raising children solely in a dominant national tongue offered stronger economic and social prospects. Once a language stops being spoken naturally at the family dinner table, even vibrant vocabularies encoding centuries of local ecological knowledge, medicinal plant names, and regional oral history can disappear almost entirely within two generations.",
+          "Early preservation projects led by outside universities often focused heavily on compiling comprehensive dictionaries, formal grammar manuals, and archived magnetic audio tapes of elderly speakers. While those scholarly records remain invaluable to comparative linguistics, researchers eventually recognized a sobering reality: documenting a language neatly on university library shelves does not keep it alive. True revitalization requires creating vibrant everyday spaces where younger generations feel both comfortable and motivated to speak the heritage language spontaneously rather than reciting isolated vocabulary lists during one-hour weekly classroom sessions.",
+          "One of the most influential grassroots models originated in New Zealand in the early 1980s with the creation of 'language nests'—community preschools where fluent elders interacted with toddlers exclusively in Māori. By immersing young children before formal elementary schooling began, families rebuilt an unbroken chain of natural transmission, inspiring similar immersion programs for Hawaiian, Welsh, and Basque. Crucially, these community initiatives expanded beyond school classrooms to encompass youth sports leagues, local radio stations, and family cooking workshops so children associated their ancestral tongue with contemporary social life rather than solely with the distant past.",
+          "In the past decade, digital tools have opened promising new avenues for small language communities scattered across modern cities. Youth-led collectives now produce subtitled short videos, smartphone predictive keyboards, and voice-driven story apps that allow heritage learners to practice daily even when living far from ancestral villages. Still, sociolinguists stress that digital technology acts merely as an amplifier. Without visible institutional backing—such as bilingual public signage, teacher-training scholarships, and parents willing to use imperfect speech proudly at home—smartphone apps alone cannot sustain intergenerational fluency."
+        ],
+        "paragraph_translations": [
+          "言語学者たちは、世界に現存する約7,000の言語のうちおよそ半数が今世紀末までに途絶える可能性があると推計している。20世紀を通じて、急速な都市化、画一化された国民教育、グローバルな放送メディアが言語移行を加速させ、多くの少数言語の親たちに、優勢な国語だけで子どもを育てるほうが経済的・社会的将来性が高いと思い込ませた。ひとたび家庭の食卓で自然に話されなくなると、何世紀もの地域生態学の知見や薬草名、地域の口承史を織り込んだ豊かな語彙でさえ、2世代以内にほぼ完全に消滅しかねない。",
+          "外部の大学が主導した初期の保存プロジェクトは、多くの場合、網羅的な辞書や正式な文法書の編纂、高齢話者の磁気音声テープのアーカイブ化に重点を置いていた。そうした学術記録は比較言語学にとって今なお計り知れない価値があるものの、研究者たちはやがて厳しい現実に気づいた。大学図書館の棚に言語をきれいに記録するだけでは、その言語を生かし続けることはできないのである。真の再活性化には、週1時間の教室授業で孤立した単語リストを暗唱するのではなく、若い世代が継承言語を自然に話すことに心地よさと意欲を感じられる生き生きとした日常空間を創り出すことが不可欠だ。",
+          "最も影響力のある草の根モデルの一つは、1980年代初頭のニュージーランドで誕生した「言語の巣（ランゲージ・ネスト）」――流暢な高齢者が幼児とマオリ語だけで交流する地域保育園――である。正式な初等教育が始まる前に幼い子どもを言語環境に浸すことで、家庭は自然な継承の途切れない鎖を再構築し、ハワイ語、ウェールズ語、バスク語でも同様のイマージョン・プログラムが広がった。決定的に重要なのは、これらの地域主導の取り組みが学校の教室を超え、青少年スポーツリーグ、地域ラジオ局、家族料理教室へと広がったことであり、子どもたちにとって祖先の言葉が遠い過去だけのものではなく現代の社会生活と結びつくようになった。",
+          "過去10年間で、デジタルツールは現代の都市に点在する小さな言語コミュニティに有望な新たな道を開いた。若者主導の団体は現在、字幕付き短編動画、スマホの予測変換キーボード、音声対話型ストーリーアプリを制作し、継承言語学習者が祖先の村から遠く離れて暮らしていても毎日練習できるようにしている。もっとも社会言語学者たちは、デジタル技術はあくまで増幅器にすぎないと強調する。二言語表記の公共標識、教員養成奨学金、そして完璧でなくても家庭で誇りを持って話そうとする親たちの姿勢といった目に見える制度的・社会的支えがなければ、スマホアプリだけでは世代を超えた流暢さを維持できないのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What limitation of early university-led preservation projects does the passage highlight?",
+            "question_ja": "本文は、大学主導の初期の言語保存プロジェクトのどのような限界を指摘していますか。",
+            "choices": [
+              "Elderly speakers refused to have their voices recorded on tape.",
+              "Dictionaries and archives alone do not keep a language actively spoken.",
+              "Universities lacked sufficient funding to publish bilingual grammar books.",
+              "Weekly language classes confused students about dominant national tongues."
+            ],
+            "choices_ja": [
+              "高齢話者が自分の声をテープに録音されることを拒否した。",
+              "辞書やアーカイブだけでは言語を日常的に話され続ける状態に保てない。",
+              "大学には二言語文法書を出版する十分な資金がなかった。",
+              "週1回の語学授業が優勢な国語について生徒を混乱させた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'researchers eventually recognized a sobering reality: documenting a language neatly on university library shelves does not keep it alive.'",
+            "explanation": "第2段落に、辞書・文法書・録音アーカイブとして記録するだけでは言語を生かし続けられない（documenting a language neatly on university library shelves does not keep it alive）と明記されている（2）。",
+            "key_vocab": [
+              {
+                "en": "sobering",
+                "ja": "冷静にさせる、厳しい現実を突きつける",
+                "pos": "形容詞"
+              },
+              {
+                "en": "spontaneously",
+                "ja": "自然に、自発的に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why was extending immersion programs into sports leagues and local radio considered crucial?",
+            "question_ja": "イマージョン・プログラムをスポーツリーグや地域ラジオへ広げたことが決定的に重要だったのはなぜですか。",
+            "choices": [
+              "It helped children connect their heritage language with modern everyday life.",
+              "It generated enough advertising money to replace preschool tuition fees.",
+              "It prevented universities from collecting oral histories from elders.",
+              "It allowed toddlers to skip formal elementary schooling altogether."
+            ],
+            "choices_ja": [
+              "子どもたちが継承言語を現代の日常生活と結びつけられるようにしたから。",
+              "保育園の授業料を賄えるだけの広告収入を生み出したから。",
+              "大学が高齢者から口承史を収集するのを防いだから。",
+              "幼児が正式な初等教育をすべて免除されるようにしたから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'so children associated their ancestral tongue with contemporary social life rather than solely with the distant past.'",
+            "explanation": "第3段落最終文より、教室外のスポーツ・ラジオ・料理教室へ広げたことで、子どもたちが祖先の言語を遠い過去ではなく現代の社会生活と結びつけられるようになった（1）。",
+            "key_vocab": [
+              {
+                "en": "grassroots",
+                "ja": "草の根の、市民主導の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "encompass",
+                "ja": "包含する、網羅する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What do sociolinguists conclude about digital apps for minority languages?",
+            "question_ja": "社会言語学者たちは少数言語向けデジタルアプリについてどのような結論を述べていますか。",
+            "choices": [
+              "They have completely replaced the need for bilingual teachers.",
+              "They work effectively only inside remote ancestral villages.",
+              "They reinforce learning, yet still require institutional and family support.",
+              "They discourage young people from creating short video content."
+            ],
+            "choices_ja": [
+              "二言語対応の教員の必要性を完全に置き換えた。",
+              "人里離れた祖先の村の中でのみ効果的に機能する。",
+              "学習を補強するものの、依然として制度的・家庭的な支えを必要とする。",
+              "若者が短編動画コンテンツを制作する意欲をそいでいる。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'Still, sociolinguists stress that digital technology acts merely as an amplifier. Without visible institutional backing... smartphone apps alone cannot sustain intergenerational fluency.'",
+            "explanation": "第4段落より、技術はあくまで増幅器（merely as an amplifier）であり、公共標識・教員育成・家庭での使用といった支えがなければ世代間継承は維持できない（3）。",
+            "key_vocab": [
+              {
+                "en": "amplifier",
+                "ja": "増幅器、拡大させるもの",
+                "pos": "名詞"
+              },
+              {
+                "en": "intergenerational",
+                "ja": "世代を超えた、世代間の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Traffic Jam Above Earth: Confronting the Space Debris Crisis",
+        "paragraphs": [
+          "High above Earth's atmosphere, an invisible infrastructure underpins almost every aspect of modern civilization. Global navigation systems guide cargo ships and ambulances, meteorological satellites forecast cyclones days in advance, and orbital broadband networks connect remote schools and hospitals. Yet this vital orbital corridor is growing dangerously crowded. Decades of rocket launches, retired spacecraft, accidental collisions, and anti-satellite weapons tests have left more than forty thousand tracked objects larger than ten centimeters—along with over a million untracked millimeter-scale fragments—hurtling around our planet at speeds exceeding twenty-seven thousand kilometers per hour.",
+          "At orbital velocities, even a fleck of dried paint or a stray bolt carries kinetic energy comparable to a speeding bowling ball, capable of shattering solar arrays or puncturing pressurized modules. Aerospace scientists have long warned of a theoretical tipping point known as the Kessler Syndrome, named after NASA researcher Donald Kessler. In this cascading scenario, a single high-speed collision creates thousands of new shards, each capable of striking other satellites and triggering a chain reaction. Left unchecked, certain heavily used altitudes could become so dense with shrapnel that launching new weather or communications missions through them would grow prohibitively hazardous for decades.",
+          "The recent explosion of commercial 'megaconstellations'—fleets of thousands of compact broadband satellites deployed in low Earth orbit—has intensified urgency. Satellite operators now perform tens of thousands of automated collision-avoidance maneuvers every year, consuming precious onboard propellant and shortening spacecraft lifespans. Although newer constellations are designed to burn up safely in Earth's upper atmosphere within a few years after retirement, atmospheric chemists have begun investigating whether vaporizing thousands of aluminum-rich satellites annually could subtly alter stratospheric ozone chemistry—an unforeseen environmental question still under active study.",
+          "Engineering teams in Europe, Japan, and the United States are now testing 'active debris removal' missions designed to capture defunct satellites and pull them down into controlled atmospheric re-entry. Prototypes have experimented with robotic grasping arms, weighted tether nets, and magnetic docking plates mounted on newly launched spacecraft before liftoff so future tow-trucks can latch onto them easily. Removing large derelict rocket bodies is widely seen as the highest priority, because a single multi-ton booster struck by small debris could spawn thousands of fresh fragments overnight. Nevertheless, orbital cleanup missions remain eye-wateringly expensive, raising the delicate question of who should foot the bill.",
+          "Legal frameworks have lagged far behind orbital realities. Under the 1967 Outer Space Treaty, a launching state retains permanent jurisdiction over its spacecraft—meaning no foreign company or government may legally touch or remove a dead rocket without the owner's explicit consent, even if it threatens international navigation satellites. Policy experts argue that safeguarding near-Earth space requires binding global rules combining mandatory five-year deorbit deadlines, transparent orbital-traffic sharing, and a shared international fund financed by launch fees. Just as maritime nations eventually forged rules of the sea to protect shared shipping lanes, humanity now faces the test of turning Earth's orbit into a responsibly governed commons."
+        ],
+        "paragraph_translations": [
+          "地球の大気圏のはるか上空では、目に見えないインフラが現代文明のほぼあらゆる側面を支えている。全地球測位システムは貨物船や救急車を導き、気象衛星は数日前にサイクロンを予報し、軌道ブロードバンド網は遠隔地の学校や病院を結んでいる。しかしこの不可欠な軌道回廊は危険なほど過密化しつつある。何十年ものロケット打ち上げ、引退した宇宙機、偶発的衝突、衛星破壊実験の結果、時速2万7,000キロを超える猛スピードで地球を周回する10センチ超の追跡対象物体が4万個以上、さらに未追跡のミリ単位破片が100万個以上残されている。",
+          "軌道速度では、乾燥した塗料のひとかけらや外れたボルト1本でさえ高速のボウリング球に匹敵する運動エネルギーを持ち、太陽電池パネルを粉砕したり与圧モジュールに穴を開けたりし得る。航空宇宙科学者たちは長年、NASAの研究者ドナルド・ケスラーにちなんで名付けられた「ケスラーシンドローム」と呼ばれる理論上の臨界点を警告してきた。この連鎖的シナリオでは、1回の高速衝突が何千もの新たな破片を生み、それぞれが別の衛星に衝突して連鎖反応を引き起こす。放置されれば、頻繁に使われる特定高度は破片で過密になり、新たな気象・通信ミッションをそこへ打ち上げることが数十年にわたり極めて危険になりかねない。",
+          "近年における商業用「メガコンステレーション」――地球低軌道に配備される数千基規模の小型ブロードバンド衛星群――の急増が切迫度を高めている。衛星運用事業者は現在、年間数万回もの自動衝突回避マニューバを実行しており、貴重な搭載推進剤を消費して宇宙機の寿命を縮めている。新型衛星群は引退後数年以内に地球上層大気で安全に燃え尽きる設計になっているものの、大気化学者たちは、アルミニウムを多く含む衛星が毎年何千基も気化することで成層圏のオゾン化学に微妙な変化が生じないか調査を始めた。これは現在も活発に研究されている予期せぬ環境問題である。",
+          "欧州・日本・米国の工学チームは現在、役目を終えた衛星を捕獲し制御された大気圏再突入へ引き降ろす「能動的デブリ除去」ミッションを試験している。試作機ではロボット把持アーム、重り付き捕獲網、さらには将来の牽引機が容易にドッキングできるよう打ち上げ前に新型衛星へ装着しておく磁気ドッキングプレートなどが検証されてきた。放置された大型ロケット段の除去は最優先事項と広く見なされている。数トン級のブースター1基に小破片が当たれば、一夜にして何千もの新たな破片が生じ得るからだ。しかし軌道清掃ミッションは依然として目が飛び出るほど高価であり、誰が費用を負担すべきかという微妙な問題を生んでいる。",
+          "法的枠組みは軌道の現実に大きく立ち遅れている。1967年の宇宙条約のもとでは、打ち上げ国が自国の宇宙機に対する恒久的な管轄権を保持するため、たとえ国際的な測位衛星を脅かしていても、所有国の明示的同意なしに外国企業や他国政府が機能停止ロケットに触れたり除去したりすることは法的にできない。政策専門家たちは、地球近傍宇宙を守るには、5年以内の軌道離脱義務、透明な軌道交通データの共有、打ち上げ課徴金で賄う国際共同基金を組み合わせた拘束力ある国際ルールが必要だと主張する。海洋国家がかつて共有航路を守るために海のルールを築いたのと同様に、人類は今、地球軌道を責任ある管理下の共有地（コモンズ）へと変えられるか試されている。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "What does the 'Kessler Syndrome' describe?",
+            "question_ja": "「ケスラーシンドローム」は何を表していますか。",
+            "choices": [
+              "The rapid heating of aluminum satellites during atmospheric re-entry",
+              "A self-sustaining chain reaction of collisions that fills orbits with debris",
+              "A technical malfunction that disables global navigation receivers on ships",
+              "The gradual depletion of rocket fuel inside commercial megaconstellations"
+            ],
+            "choices_ja": [
+              "大気圏再突入時にアルミニウム製衛星が急速に加熱される現象",
+              "衝突の自己持続的な連鎖反応によって軌道が破片で埋め尽くされる事態",
+              "船舶上の全地球測位受信機を機能停止させる技術的故障",
+              "商業メガコンステレーション内でのロケット燃料の段階的枯渇"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'In this cascading scenario, a single high-speed collision creates thousands of new shards, each capable of striking other satellites and triggering a chain reaction.'",
+            "explanation": "第2段落より、ケスラーシンドロームは1回の高速衝突が無数の破片を生み、それが次々に別衛星に当たる連鎖反応（chain reaction）を指す（2）。",
+            "key_vocab": [
+              {
+                "en": "cascading",
+                "ja": "連鎖的な、雪崩式の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "shrapnel",
+                "ja": "破片、散乱片",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What unexpected concern have atmospheric chemists raised about retiring megaconstellation satellites?",
+            "question_ja": "大気化学者たちは、引退するメガコンステレーション衛星についてどのような予期せぬ懸念を提起していますか。",
+            "choices": [
+              "Their magnetic docking plates may fall intact onto populated cities.",
+              "Their collision-avoidance thrusters emit visible smoke trails at night.",
+              "Thousands of vaporizing aluminum satellites could affect stratospheric ozone.",
+              "Their radio signals interfere with ground-based cyclone forecasting radar."
+            ],
+            "choices_ja": [
+              "磁気ドッキングプレートが燃え残って人口密集都市に落下する恐れがあること。",
+              "衝突回避スラスタが夜間に目に見える煙の筋を排出すること。",
+              "毎年何千基ものアルミニウム製衛星が気化することで成層圏オゾンに影響し得ること。",
+              "衛星の電波が地上のサイクロン予報レーダーに干渉すること。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'atmospheric chemists have begun investigating whether vaporizing thousands of aluminum-rich satellites annually could subtly alter stratospheric ozone chemistry'",
+            "explanation": "第3段落に、大気圏で燃え尽きる設計の衛星でも、アルミニウムを多く含む衛星が毎年何千基も気化すると成層圏のオゾン化学に変化をもたらすのではないか（3）と調査が進められているとある。",
+            "key_vocab": [
+              {
+                "en": "vaporize",
+                "ja": "気化する、蒸発させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "propellant",
+                "ja": "推進剤",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why do engineers prioritize removing large derelict rocket bodies first?",
+            "question_ja": "技術者たちが放置された大型ロケット段の除去を最優先するのはなぜですか。",
+            "choices": [
+              "They contain valuable metals that fully cover the cost of cleanup missions.",
+              "A single impact on a heavy booster could generate thousands of new fragments.",
+              "They orbit at much lower altitudes than commercial broadband satellites.",
+              "International treaties already permit any nation to remove rocket boosters freely."
+            ],
+            "choices_ja": [
+              "清掃ミッションの全費用を賄えるほど高価な金属を含んでいるから。",
+              "大型ブースターへのたった1回の衝突で何千もの新たな破片が生じ得るから。",
+              "商業ブロードバンド衛星よりもはるかに低い高度を周回しているから。",
+              "国際条約によってどの国もロケット段を自由に除去することがすでに認められているから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Removing large derelict rocket bodies is widely seen as the highest priority, because a single multi-ton booster struck by small debris could spawn thousands of fresh fragments overnight.'",
+            "explanation": "第4段落より、数トン級の大型ブースター1基に小さな破片が衝突するだけで一夜にして何千もの新たな破片が発生し得るため最優先される（2）。",
+            "key_vocab": [
+              {
+                "en": "derelict",
+                "ja": "放棄された、廃物の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "spawn",
+                "ja": "大量に生み出す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "According to the final paragraph, what legal obstacle complicates international debris removal?",
+            "question_ja": "最終段落によると、国際的なデブリ除去を複雑にしている法的障害は何ですか。",
+            "choices": [
+              "The 1967 Outer Space Treaty prohibits all commercial launches into low Earth orbit.",
+              "Maritime nations refuse to share orbital tracking radar with space agencies.",
+              "The United Nations has banned launch fees for environmental cleanup funds.",
+              "Launching states retain jurisdiction, so foreign actors cannot remove debris without consent."
+            ],
+            "choices_ja": [
+              "1967年の宇宙条約が地球低軌道へのすべての商業打ち上げを禁じていること。",
+              "海洋国家が宇宙機関と軌道追跡レーダーを共有することを拒んでいること。",
+              "国連が環境清掃基金のための打ち上げ課徴金を禁止していること。",
+              "打ち上げ国が管轄権を保持するため、同意なしに他国がデブリを除去できないこと。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'Under the 1967 Outer Space Treaty, a launching state retains permanent jurisdiction over its spacecraft—meaning no foreign company or government may legally touch or remove a dead rocket without the owner's explicit consent'",
+            "explanation": "第5段落に、1967年宇宙条約により打ち上げ国が恒久的な管轄権を保持するため、所有国の明示的同意がなければ他国や外国企業は除去できない（4）とある。",
+            "key_vocab": [
+              {
+                "en": "explicit consent",
+                "ja": "明示的な同意",
+                "pos": "名詞"
+              },
+              {
+                "en": "commons",
+                "ja": "共有資源、共有地",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Over the past decade, metropolitan governments across Europe, North America, and East Asia have increasingly promoted green roofs—building rooftops covered with engineered soil layers, hardy native grasses, and small shrubs. Once regarded mainly as decorative architectural features reserved for luxury hotels, vegetated rooftops are now legally mandated on many newly constructed commercial buildings to strengthen long-term urban climate adaptation.",
+        "Supporters highlight multiple environmental and economic advantages of installing green roofs across dense downtown districts. By shading dark asphalt surfaces and releasing cooling moisture through plant transpiration, vegetated roofs noticeably lower peak summer rooftop temperatures and cut building air-conditioning expenses. Furthermore, layered soil beds absorb heavy rainfall during sudden summer storms, easing pressure on aging municipal sewer systems while creating miniature stepping-stone habitats for urban bees and migrating birds.",
+        "Despite these appealing benefits, widespread adoption across older neighborhoods remains constrained by practical financial and structural obstacles. Retrofitting older office towers or residential apartment blocks is often impossible or extremely costly because wet soil and saturated vegetation add substantial structural weight that aging roofs cannot safely support. In addition, green roofs require regular irrigation, seasonal weeding, and waterproof-membrane inspections, leading many private property owners to hesitate over ongoing maintenance fees."
+      ],
+      "source_translations": [
+        "過去10年間で、欧州・北米・東アジアの大都市圏政府は、設計された土壌層や丈夫な在来草花・低木で建物の屋上を覆う「屋上緑化（グリーンルーフ）」の普及をますます推進している。かつては主に高級ホテルに限られた装飾的な建築要素とみなされていた植栽屋上は、現在では長期的な都市の気候適応力を高めるため、多くの新築商業ビルで法的に義務づけられるようになっている。",
+        "支持者たちは、過密な都心部に屋上緑化を導入することの多様な環境的・経済的利点を強調している。暗いアスファルト面を遮光し植物の蒸散作用で冷却水分を放出することで、植栽屋上は夏のピーク時の屋上温度を顕著に下げ、建物の冷房費を削減する。さらに、層状の土壌は突発的な夏の豪雨を吸収して老朽化した自治体下水道への負荷を和らげると同時に、都市のハチや渡り鳥のための小さな飛び石生息地を生み出す。",
+        "こうした魅力的な利点にもかかわらず、古い地区全体での広範な普及は実務的な財政・構造上の障壁によって制約され続けている。湿った土と水を含んだ植栽は老朽屋根が安全に支えられないほどの大きな構造荷重を加えるため、古いオフィスビルや集合住宅への後付け改修はしばしば不可能か極めて高額になる。加えて、屋上緑化には定期的な灌水・季節ごとの除草・防水膜点検が必要であり、多くの民間建物所有者が継続的な維持費を前にためらっている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：都市の気候適応策として、大都市圏で新築商業ビルを中心に屋上緑化の導入・義務化が広がっている。",
+          "keywords": [
+            "green roofs",
+            "cities",
+            "climate",
+            "mandatory",
+            "buildings"
+          ],
+          "keywords_en": [
+            "green roofs",
+            "cities",
+            "climate",
+            "mandatory",
+            "buildings"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、夏の冷却効果と冷房費削減、豪雨時の雨水吸収による下水道負荷軽減、都市の昆虫や鳥の生息地創出がある。",
+          "keywords": [
+            "cooling",
+            "energy",
+            "rainfall",
+            "sewers",
+            "wildlife",
+            "habitats"
+          ],
+          "keywords_en": [
+            "cooling",
+            "energy",
+            "rainfall",
+            "sewers",
+            "wildlife",
+            "habitats"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、湿った土壌の重量による既存建物への改修の困難さと高額費用、継続的な維持管理費の負担がある。",
+          "keywords": [
+            "weight",
+            "older",
+            "costly",
+            "maintenance",
+            "owners"
+          ],
+          "keywords_en": [
+            "weight",
+            "older",
+            "costly",
+            "maintenance",
+            "owners"
+          ]
+        }
+      ],
+      "model_answer": "Major cities increasingly mandate plant-covered rooftops on new commercial structures to handle climate pressures. Such greenery cools buildings and trims summer electricity bills, while retaining storm runoff to protect drainage networks and shelter urban wildlife. Yet broader expansion faces serious hurdles: adding heavy wet soil to older properties is frequently unaffordable or structurally unsafe, and persistent upkeep costs deter many landlords from participating.",
+      "model_answer_ja": "主要都市は気候負荷に対処するため、新築商業建築への植栽屋上の設置をますます義務づけている。こうした緑地は建物を冷やして夏の電気代を抑える一方、雨水を保持して排水網を守り都市の野生生物に棲み処を提供する。しかしさらなる普及には深刻な障壁がある。古い物件に重い湿潤土壌を追加するのは高額すぎたり構造上危険だったりすることが多く、継続的な管理費も多くの建物所有者の参加をためらわせている。",
+      "explanation": "【要約のポイント（64語）】①第1段落の普及・義務化（green roofs → plant-covered rooftops, climate adaptation → climate pressures）を1文で表現。②第2段落の3大メリット（冷却・冷房費削減、雨水保持・排水負荷軽減、野生生物保護）を言い換えて1文に凝縮。③第3段落は Yet で逆接し、既存建築の荷重・改修費問題と継続的な管理費による所有者のためらいを過不足なくカバーしている。5語以上の連続コピーはゼロ。",
+      "useful_expressions": [
+        {
+          "en": "Major cities increasingly mandate ... to handle ...",
+          "ja": "主要都市は〜に対処するため…をますます義務づけている"
+        },
+        {
+          "en": "Such greenery cools ... while retaining ...",
+          "ja": "こうした緑地は〜を冷やしつつ、…を保持する"
+        },
+        {
+          "en": "Yet broader expansion faces serious hurdles:",
+          "ja": "しかしさらなる拡大には深刻な障壁がある："
+        },
+        {
+          "en": "persistent upkeep costs deter many landlords from ...",
+          "ja": "継続的な維持費が多くの建物所有者の〜をためらわせる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should private satellite companies be required to pay an international orbital cleanup tax?",
+      "topic_ja": "民間の衛星企業は国際的な軌道清掃税の支払いを義務づけられるべきか。",
+      "points": [
+        "Environmental responsibility",
+        "Innovation and startups",
+        "Global fairness",
+        "Enforcement challenges"
+      ],
+      "model_answer_agree": "I believe private satellite companies should be required to pay an international orbital cleanup tax. As commercial launches multiply, dedicated funding is essential to keep Earth's orbit safe.\n\nFirst, from the standpoint of environmental responsibility, firms that profit from deploying thousands of satellites ought to internalize the ecological cost of orbital congestion. Just as factories pay fees to treat industrial waste, launch operators should finance active debris-removal missions rather than leaving hazardous junk for taxpayers.\n\nSecond, such a tax promotes global fairness. Developing countries rely heavily on weather and agricultural satellites operated in the same shared orbital lanes. Requiring heavy commercial users to fund cleanup prevents wealthy corporations from monopolizing safe altitudes at the expense of emerging nations.\n\nIn conclusion, an international orbital cleanup tax is a fair and practical way to protect space as a shared resource.",
+      "model_answer_agree_ja": "私は、民間の衛星企業に国際的な軌道清掃税の支払いを義務づけるべきだと考える。商業打ち上げが急増する中、地球軌道の安全を保つための専用財源が不可欠である。\n\n第一に、環境責任の観点では、数千基の衛星を配備して利益を得る企業は軌道過密の環境コストを内部化すべきである。工場が産業廃棄物の処理費用を負担するのと同様に、打ち上げ事業者は危険なごみを納税者に押しつけるのではなく能動的デブリ除去ミッションに資金拠出すべきだ。\n\n第二に、このような課税は国際的な公平性を促進する。発展途上国も同じ共有軌道帯で運用される気象・農業衛星に大きく依存している。大規模な商業利用者に清掃費を負担させることで、裕福な企業が新興国の犠牲のもとに安全な高度を独占するのを防げる。\n\n結論として、国際的な軌道清掃税は宇宙を共有資源として守る公正かつ実用的な方法である。",
+      "model_answer_disagree": "I do not think private satellite companies should be forced to pay an international orbital cleanup tax. Although reducing space debris is urgent, a global tax would be counterproductive and hard to administer.\n\nFirst, regarding innovation and startups, extra launch levies would disproportionately burden small aerospace startups and university research teams. While giant corporations could easily absorb higher fees, smaller innovators developing disaster-monitoring sensors or rural broadband tools might be priced out of orbit, slowing valuable technological progress.\n\nSecond, severe enforcement challenges make a universal tax unrealistic. Because no single world authority governs commercial spaceflight, nations eager to attract launch business could simply offer tax-free shelters, undermining compliance and penalizing only responsible operators.\n\nTherefore, instead of creating a flawed global tax, governments should enforce strict technical deorbit deadlines and reward companies that design recyclable spacecraft.",
+      "model_answer_disagree_ja": "私は、民間衛星企業に国際的な軌道清掃税の支払いを強制すべきではないと考える。宇宙デブリの削減は急務だが、世界統一課税は逆効果であり運用も困難である。\n\n第一に、技術革新とスタートアップの観点では、追加の打ち上げ課徴金は小規模な宇宙スタートアップや大学研究チームに不均衡な負担を強いることになる。巨大企業は手数料上昇を容易に吸収できる一方、災害監視センサーや地方ブロードバンド機器を開発する小規模革新者は軌道から締め出され、有益な技術進歩が遅れかねない。\n\n第二に、深刻な執行上の課題により統一課税は非現実的である。商業宇宙飛行を統括する単一の世界機関は存在しないため、打ち上げ誘致を急ぐ国が非課税の抜け道を提供しかねず、遵守が損なわれ誠実な事業者だけが不利になる。\n\nしたがって、欠陥のある世界課税を設けるのではなく、政府は厳格な技術的軌道離脱期限を課し、再利用可能な宇宙機を設計する企業を優遇すべきである。",
+      "explanation": "【大学中級レベル（120〜150語）の構成ガイド】賛成例では「Environmental responsibility（汚染者負担の原則＝環境コストの内部化）」と「Global fairness（途上国の気象・農業衛星を守る国際的公平性）」を選択。反対例では「Innovation and startups（小規模ベンチャー・大学研究の締め出し）」と「Enforcement challenges（単一監督機関不在によるタックスヘイブン化）」を選択。いずれも4段落構成で、結論段落では代替案や主張の再確認で締めている。",
+      "useful_expressions": [
+        {
+          "en": "ought to internalize the ecological cost of ...",
+          "ja": "〜の環境コストを内部化すべきである"
+        },
+        {
+          "en": "at the expense of emerging nations",
+          "ja": "新興国の犠牲のもとに"
+        },
+        {
+          "en": "would disproportionately burden small startups",
+          "ja": "小規模スタートアップに不均衡な負担をかけるだろう"
+        },
+        {
+          "en": "instead of creating a flawed global tax, governments should ...",
+          "ja": "欠陥のある世界課税を設ける代わりに、政府は…すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, did the city approve our neighborhood association's grant for planting fifty shade trees along Cedar Street?",
+            "ja": "マヤ、シーダー通りに50本の木陰用街路樹を植える町内会の助成金、市から承認された？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good news—they approved the full amount! We can pick up the saplings from the municipal nursery next Thursday.",
+            "ja": "いいニュースよ、満額承認されたわ！来週木曜日に市の苗圃から苗木を受け取れるの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Fantastic! Let's schedule the community planting party for next Saturday morning.",
+            "ja": "最高だね！来週土曜の朝に地域住民の植樹会を予定しようよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hold on—the parks engineer said utility crews still need to mark underground gas and fiber lines along Cedar Street, and they can't finish until the following Tuesday.",
+            "ja": "待って。公園課の技師によると、公益事業の作業班がまだシーダー通りの地下ガス管と光回線に目印をつける必要があって、再来週の火曜まで終わらないんだって。"
+          }
+        ],
+        "question": "Why can they not hold the tree-planting event next Saturday?",
+        "question_ja": "来週土曜日に植樹会を開けないのはなぜですか。",
+        "choices": [
+          "The city rejected part of the association's grant application.",
+          "The municipal nursery ran out of shade-tree saplings.",
+          "Underground utility lines will not be marked in time.",
+          "Volunteers are unavailable on Saturday mornings."
+        ],
+        "choices_ja": [
+          "市が町内会の助成金申請の一部を却下したから。",
+          "市の苗圃で街路樹の苗木が品切れになったから。",
+          "地下の配管・回線の位置表示が間に合わないから。",
+          "土曜日の朝はボランティアが集まらないから。"
+        ],
+        "answer": 3,
+        "explanation": "地下ガス管と光回線の位置表示（mark underground gas and fiber lines）が再来週火曜まで終わらないため、来週土曜には開催できない（3）。",
+        "key_vocab": [
+          {
+            "en": "nursery",
+            "ja": "苗圃、種苗場",
+            "pos": "名詞"
+          },
+          {
+            "en": "utility crew",
+            "ja": "公益事業（ガス・電気・通信）作業班",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, you look exhausted. Are you still wrestling with the battery-storage spreadsheet for the regional grid proposal?",
+            "ja": "デイビッド、すごく疲れた顔をしているわね。地域電力網提案書の蓄電池スプレッドシートとまだ格闘しているの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, the finance director asked me to re-run every twenty-year projection using updated sodium-ion cost estimates.",
+            "ja": "うん、財務部長から最新のナトリウムイオン電池のコスト推計を使って、20年予測を全部やり直してほしいと言われたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—didn't Priya already build an automated script for comparing battery chemistries last quarter?",
+            "ja": "ちょっと待って、プリヤが前四半期に各種電池の化学方式を比較する自動スクリプトをもう作っていなかったっけ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Seriously? I've been updating forty tabs manually since nine this morning! I'm going to walk over to her desk right now.",
+            "ja": "本当に？今朝9時から40個ものタブを手作業で更新していたんだよ！今すぐ彼女のデスクへ行ってみるよ。"
+          }
+        ],
+        "question": "What will the man probably do next?",
+        "question_ja": "男性は次に何をすると思われますか。",
+        "choices": [
+          "Ask a colleague about an automated comparison script.",
+          "Tell the finance director to keep the old lithium projections.",
+          "Spend the evening editing forty spreadsheet tabs by hand.",
+          "Cancel the regional grid proposal due to high costs."
+        ],
+        "choices_ja": [
+          "同僚に自動比較スクリプトについて尋ねる。",
+          "財務部長に古いリチウム電池の予測を維持するよう伝える。",
+          "夜までかけて40個のスプレッドシートタブを手作業で編集する。",
+          "高コストを理由に地域電力網の提案を取り下げる。"
+        ],
+        "answer": 1,
+        "explanation": "同僚のプリヤが自動比較スクリプトをすでに作っていると聞き、男性は今すぐ彼女のデスクへ行く（walk over to her desk right now）と述べている（1）。",
+        "key_vocab": [
+          {
+            "en": "wrestle with",
+            "ja": "〜と格闘する、苦心して取り組む",
+            "pos": "句動詞"
+          },
+          {
+            "en": "projection",
+            "ja": "予測、見通し",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Okada, I recorded three hours of interviews with elder speakers of the island dialect, and I want to upload the audio to the public archive.",
+            "ja": "岡田教授、島の方言の高齢話者への3時間のインタビューを録音したので、音声を一般公開アーカイブにアップロードしたいんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's wonderful fieldwork, Daniel. Did each interviewee sign the updated public-release consent form?",
+            "ja": "素晴らしいフィールドワークね、ダニエル。各話者には最新の一般公開同意書に署名してもらった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Two of them signed the full public form, while Mr. Kudo said he's happy for university researchers to listen but doesn't want his family stories posted on open websites.",
+            "ja": "2人は完全公開の同意書に署名しましたが、工藤さんは大学研究者が聴くのは構わないけれど、家族の話を一般のウェブサイトに載せてほしくないとおっしゃいました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We must honor that strictly. Place Mr. Kudo's recordings in the restricted scholarly vault rather than the public portal.",
+            "ja": "その意向は厳格に尊重しなければなりません。工藤さんの録音は公開ポータルではなく、研究者限定の保管庫に入れてくださいね。"
+          }
+        ],
+        "question": "What does the professor instruct the man to do with Mr. Kudo's recordings?",
+        "question_ja": "教授は工藤さんの録音について男性にどう指示していますか。",
+        "choices": [
+          "Delete the audio files immediately to protect privacy.",
+          "Store them in a restricted archive accessible only to researchers.",
+          "Post them online after removing his family stories.",
+          "Ask Mr. Kudo again to sign the full public-release form."
+        ],
+        "choices_ja": [
+          "プライバシー保護のため音声ファイルを直ちに削除する。",
+          "研究者のみアクセスできる限定アーカイブに保管する。",
+          "家族の話を削除したうえでオンライン公開する。",
+          "工藤さんに再度完全公開同意書への署名を頼む。"
+        ],
+        "answer": 2,
+        "explanation": "教授は工藤さんの意向を厳格に尊重し、公開ポータルではなく研究者限定の保管庫（restricted scholarly vault）に入れるよう指示している（2）。",
+        "key_vocab": [
+          {
+            "en": "honor",
+            "ja": "（約束・意向などを）尊重する、守る",
+            "pos": "動詞"
+          },
+          {
+            "en": "vault",
+            "ja": "保管庫、アーカイブ庫",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Are we still on for the stargazing hike at Pine Ridge Observatory tonight?",
+            "ja": "今夜のパインリッジ天文台での星空ハイキング、予定通り行く？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm excited, though I just read an astronomy club alert saying a bright train of newly launched communication satellites will cross the sky right around nine.",
+            "ja": "楽しみなんだけど、さっき天文クラブの通知を見たら、ちょうど9時ごろに打ち上げられたばかりの明るい通信衛星群が夜空を横切るんだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, that could ruin long-exposure astrophotography! Should we reschedule for Friday?",
+            "ja": "あら、それだと長時間露光の天体写真が台無しになるかも！金曜日に延期すべきかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "No need—the satellite pass only lasts about twelve minutes, and skies are forecast to be crystal clear all night, whereas Friday looks overcast.",
+            "ja": "その必要はないよ。衛星の通過は12分くらいだし、今夜は一晩中快晴の予報だよ。逆に金曜は曇りになりそうだしね。"
+          }
+        ],
+        "question": "Why does the man want to keep tonight's stargazing plan?",
+        "question_ja": "男性が今夜の星空観察の予定を維持したいのはなぜですか。",
+        "choices": [
+          "The observatory is closed to hikers on Friday nights.",
+          "He specifically wants to photograph the communication satellites.",
+          "The satellite pass is brief and tonight's weather is clearer than Friday's.",
+          "He already paid a non-refundable parking fee for tonight."
+        ],
+        "choices_ja": [
+          "金曜の夜はハイカー向けに天文台が閉鎖されるから。",
+          "通信衛星をどうしても撮影したいから。",
+          "衛星の通過は短時間で、今夜は金曜より天気が澄んでいるから。",
+          "今夜分の返金不可の駐車料金をすでに支払ったから。"
+        ],
+        "answer": 3,
+        "explanation": "衛星通過は12分程度と短く、今夜は快晴だが金曜は曇り予報（Friday looks overcast）だから予定通り今夜行くべきだと男性は述べている（3）。",
+        "key_vocab": [
+          {
+            "en": "long-exposure",
+            "ja": "長時間露光の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "overcast",
+            "ja": "曇天の、一面雲に覆われた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I bought this indoor herb planter kit here last week, and the LED grow light keeps flickering off after ten minutes.",
+            "ja": "すみません、先週こちらでこの室内ハーブ栽培キットを買ったのですが、LED育成ライトが10分経つとチカチカ消えてしまうんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm sorry about that. Do you have your receipt? We can swap the defective power adapter right away.",
+            "ja": "申し訳ございません。レシートはお持ちですか。不良の電源アダプターをすぐ交換いたしますよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I brought the digital receipt on my phone, though I'd actually prefer a full refund—my apartment window gets more sunlight than I thought, so I don't really need an electric lamp.",
+            "ja": "スマホに電子レシートは持っていますが、実は全額返金のほうが助かるんです。アパートの窓が思ったより日当たりがよくて、電気ランプはあまり必要ないと分かったので。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No problem at all. Since it's within thirty days and the box is complete, I'll credit the full amount back to your card.",
+            "ja": "まったく問題ございません。30日以内で箱も揃っておりますので、全額をカードへ返金いたします。"
+          }
+        ],
+        "question": "Why does the man ask for a refund instead of a replacement?",
+        "question_ja": "男性が交換ではなく返金を希望する理由は何ですか。",
+        "choices": [
+          "The store does not have any replacement adapters in stock.",
+          "He forgot to bring his digital purchase receipt.",
+          "The herbs included in the kit failed to sprout.",
+          "His apartment receives enough natural sunlight without an electric light."
+        ],
+        "choices_ja": [
+          "店に交換用のアダプターの在庫がないから。",
+          "電子購入レシートを持参し忘れたから。",
+          "キット付属のハーブの種が発芽しなかったから。",
+          "電気ライトがなくてもアパートに十分な自然光が入るから。"
+        ],
+        "answer": 4,
+        "explanation": "アパートの窓が思ったより日当たりがよく、電気ランプは不要だと分かったため（4）交換ではなく返金を希望している。",
+        "key_vocab": [
+          {
+            "en": "flicker",
+            "ja": "ちらつく、明滅する",
+            "pos": "動詞"
+          },
+          {
+            "en": "credit back",
+            "ja": "（カード口座などへ）返金処理する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you tried the new bilingual audio guide at the Heritage Folk Museum yet?",
+            "ja": "郷土民俗博物館の新しい二言語音声ガイド、もう試した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, I went Sunday afternoon. Hearing traditional fishing songs narrated in both the local island dialect and standard Japanese was genuinely moving.",
+            "ja": "ええ、日曜の午後に行ったよ。伝統的な漁師唄が島の地元方言と標準語の双方で語られるのを聴いて、本当に感動したよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did the headset work smoothly? Earlier visitors complained that the infrared sensors triggered the wrong rooms.",
+            "ja": "ヘッドセットは順調に動いた？以前の来館者からは赤外線センサーが違う部屋の解説を再生してしまうと苦情が出ていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "They switched to QR codes printed beside each display case instead, so you just scan whatever exhibit you want on your own phone—zero glitches.",
+            "ja": "各展示ケースの横に印刷されたQRコード方式に切り替わっていたよ。見たい展示を自分のスマホでスキャンするだけだから不具合ゼロだった。"
+          }
+        ],
+        "question": "How did the museum solve the earlier problem with its audio guide?",
+        "question_ja": "博物館は以前の音声ガイドの問題をどのように解決しましたか。",
+        "choices": [
+          "By replacing infrared sensors with QR codes scanned on visitors' phones",
+          "By hiring bilingual tour guides to lead every visitor group",
+          "By removing the local dialect track from the museum headsets",
+          "By limiting audio guide access to Sunday afternoons only"
+        ],
+        "choices_ja": [
+          "赤外線センサーを利用者のスマホで読み取るQRコードに置き換えた",
+          "すべての来館者グループに二言語ガイドを配置した",
+          "博物館のヘッドセットから地元方言の音声を削除した",
+          "音声ガイドの利用を日曜日の午後のみに制限した"
+        ],
+        "answer": 1,
+        "explanation": "赤外線センサーの誤作動に対し、各展示ケース横のQRコードを自分のスマホで読み取る方式へ切り替えて不具合を解消した（1）。",
+        "key_vocab": [
+          {
+            "en": "glitch",
+            "ja": "小さな不具合、誤作動",
+            "pos": "名詞"
+          },
+          {
+            "en": "narrate",
+            "ja": "語る、ナレーションを入れる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sarah, I thought you were installing rooftop solar panels this month. Did the contractor delay the job?",
+            "ja": "サラ、今月屋上に太陽光パネルを設置する予定だったよね。業者が工事を延期したの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, we paused it ourselves after the structural inspector checked our attic rafters.",
+            "ja": "実は、構造検査官が屋根裏の垂木を確認した後、私たちの判断で一時停止したの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Uh-oh—is the roof too weak to hold the mounting racks?",
+            "ja": "うわあ、屋根が架台を支えきれないほど弱っていたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The beams are solid, thankfully, but our shingles are already eighteen years old. The inspector advised reroofing first so we don't have to pay twice to remove and reinstall the panels in five years.",
+            "ja": "ありがたいことに梁は頑丈だったんだけど、屋根材がもう築18年なの。5年後にパネルを一旦外して再設置する二重費用を避けるため、先に屋根を葺き替えるよう勧められたのよ。"
+          }
+        ],
+        "question": "Why did the woman postpone installing solar panels?",
+        "question_ja": "女性が太陽光パネルの設置を延期した理由は何ですか。",
+        "choices": [
+          "The attic beams were too damaged to support heavy racks.",
+          "She wants to replace her aging roof surface before mounting the panels.",
+          "The solar contractor raised prices unexpectedly this month.",
+          "Her city revoked residential solar rebates last week."
+        ],
+        "choices_ja": [
+          "屋根裏の梁が傷んでいて重い架台を支えられなかったから。",
+          "パネルを取り付ける前に老朽化した屋根材を葺き替えたいから。",
+          "太陽光業者が今月突然値上げしたから。",
+          "市が先週住宅用太陽光補助金を廃止したから。"
+        ],
+        "answer": 2,
+        "explanation": "梁は頑丈だが築18年の屋根材（shingles）を先に葺き替えておかないと5年後にパネル脱着の二重出費になるため、先に屋根を張り替えることにした（2）。",
+        "key_vocab": [
+          {
+            "en": "shingle",
+            "ja": "屋根板、屋根葺き材",
+            "pos": "名詞"
+          },
+          {
+            "en": "reinstall",
+            "ja": "再設置する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, have you heard back from the university counseling center about our department's stress-management workshop?",
+            "ja": "トム、うちの学科のストレス管理ワークショップについて、大学カウンセリングセンターから返事は来た？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, Dr. Alvarez agreed to lead the session on Tuesday the fourteenth, and she's bringing biofeedback monitors for students to test.",
+            "ja": "うん、アルバレス先生が14日の火曜日に講師を引き受けてくれて、学生が試せるバイオフィードバック計測器も持ってきてくれるよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome—wait, isn't the fourteenth right in the middle of graduate midterm presentations?",
+            "ja": "すごい――ちょっと待って、14日って大学院生の中間発表の真っ最中じゃない？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good catch! Almost nobody would show up during midterms. I'll email Dr. Alvarez today to see if the following Thursday works instead.",
+            "ja": "よく気づいてくれた！中間発表中じゃほとんど誰も来ないね。代わりに翌週の木曜日が空いているか今日アルバレス先生にメールしてみるよ。"
+          }
+        ],
+        "question": "What problem did the woman notice about the scheduled workshop?",
+        "question_ja": "女性が予定されたワークショップについて気づいた問題は何ですか。",
+        "choices": [
+          "Dr. Alvarez forgot to reserve the biofeedback monitors.",
+          "The counseling center's room is too small for graduate students.",
+          "The chosen date conflicts with graduate midterm presentations.",
+          "Attendance at stress-management workshops is mandatory for freshmen."
+        ],
+        "choices_ja": [
+          "アルバレス先生が計測器の予約を忘れていること。",
+          "カウンセリングセンターの部屋が大学院生には狭すぎること。",
+          "選んだ日程が大学院生の中間発表と重なっていること。",
+          "ストレス管理ワークショップへの参加が1年生に義務づけられていること。"
+        ],
+        "answer": 3,
+        "explanation": "女性が14日は大学院生の中間発表（graduate midterm presentations）の真っ最中だと指摘し、日程変更を打診することになった（3）。",
+        "key_vocab": [
+          {
+            "en": "show up",
+            "ja": "現れる、出席する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "conflict with",
+            "ja": "〜と日程が重なる、衝突する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, how is the aerospace engineering club's miniature satellite prototype coming along?",
+            "ja": "エレナ、航空宇宙工学サークルの超小型衛星の試作機はどう進んでいる？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The onboard camera and radio transmitter passed thermal-vacuum testing yesterday with flying colors.",
+            "ja": "搭載カメラも無線送信機も昨日の熱真空試験を優秀な成績で通過したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Nice! So you're ready to hand it over for the autumn rocket rideshare?",
+            "ja": "すごいね！じゃあ秋のロケット相乗り打ち上げに引き渡す準備は万端かい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not quite—our team is still thirty grams over the strict launch weight limit, so we're redesigning the aluminum frame with lighter honeycomb cutouts this weekend.",
+            "ja": "まだ完全じゃないの。厳格な打ち上げ重量制限を30グラム超えていて、今週末にアルミ枠を軽いハニカム肉抜き構造に設計し直すところよ。"
+          }
+        ],
+        "question": "What remains to be fixed before the club can hand over its prototype?",
+        "question_ja": "サークルが試作機を引き渡す前に解決しなければならない点は何ですか。",
+        "choices": [
+          "The radio transmitter failed during thermal-vacuum testing.",
+          "The autumn rocket launch was delayed until winter.",
+          "The onboard camera needs a sharper optical lens.",
+          "The satellite exceeds the allowable weight limit."
+        ],
+        "choices_ja": [
+          "熱真空試験中に無線送信機が故障したこと。",
+          "秋のロケット打ち上げが冬まで延期されたこと。",
+          "搭載カメラにより鮮明な光学レンズが必要なこと。",
+          "衛星が許容重量制限を超過していること。"
+        ],
+        "answer": 4,
+        "explanation": "カメラや送信機は合格したが、厳格な重量制限を30グラム超過（thirty grams over the strict launch weight limit）しているためフレームを軽量化中である（4）。",
+        "key_vocab": [
+          {
+            "en": "with flying colors",
+            "ja": "大成功で、優秀な成績で",
+            "pos": "熟語"
+          },
+          {
+            "en": "rideshare",
+            "ja": "（ロケットなどの）相乗り打ち上げ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how lively the pocket park behind the train station has become since they put in those bamboo benches and maple trees?",
+            "ja": "駅裏のポケットパークに竹のベンチとカエデの木が入ってから、すごく賑やかになったのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Definitely. I eat my lunch there whenever the weather holds. Even the neighboring print shop put out potted ferns along the alley.",
+            "ja": "間違いないね。天気がよければいつもあそこで昼食を食べるよ。隣の印刷屋まで路地沿いに鉢植えのシダを置いたくらいだし。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I just wish they'd empty the recycling bins more often—by Friday afternoon they're always overflowing.",
+            "ja": "ただ、リサイクルごみ箱をもっと頻繁に回収してほしいのよね。金曜の午後にはいつも溢れかえっているから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let's submit a quick photo through the city's neighborhood maintenance app; they fixed the broken water fountain within forty-eight hours when I reported it.",
+            "ja": "市の地域保守アプリからさっと写真を送ろうよ。壊れた水飲み場を報告したときは48時間以内に直してくれたからね。"
+          }
+        ],
+        "question": "What complaint does the woman have about the renovated park?",
+        "question_ja": "改装された公園について女性が抱いている不満は何ですか。",
+        "choices": [
+          "Recycling bins are not emptied frequently enough.",
+          "The bamboo benches are uncomfortable to sit on.",
+          "The water fountain has been broken for several weeks.",
+          "Potted plants from the print shop block the alley."
+        ],
+        "choices_ja": [
+          "リサイクルごみ箱の回収頻度が十分でないこと。",
+          "竹のベンチの座り心地が悪いこと。",
+          "水飲み場が何週間も壊れたままになっていること。",
+          "印刷屋の鉢植えが路地をふさいでいること。"
+        ],
+        "answer": 1,
+        "explanation": "女性は I just wish they'd empty the recycling bins more often（リサイクルごみ箱をもっと頻繁に空にしてほしい）と述べている（1）。",
+        "key_vocab": [
+          {
+            "en": "overflow",
+            "ja": "溢れかえる",
+            "pos": "動詞"
+          },
+          {
+            "en": "pocket park",
+            "ja": "街角の小公園",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I heard the regional electric utility is offering discounts if homeowners let them adjust smart thermostats slightly during summer peak hours.",
+            "ja": "地域の電力会社が、夏のピーク時間帯にスマートサーモスタットを少し遠隔調整させてくれた家庭に割引を出しているって聞いたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yeah, we enrolled last June. Between three and six p.m. on heat-wave days, they raise our air conditioning by two degrees automatically.",
+            "ja": "ええ、うちは去年の6月に登録したわ。猛暑日の午後3時から6時の間、冷房設定を自動で2度上げる仕組みなの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Doesn't the house get uncomfortably warm when you have guests over?",
+            "ja": "お客さんが来ているときに家の中が不快なくらい暑くならないかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not really—they pre-cool the house right before three, and you can always override it on the app whenever you want, though you only earn the full monthly rebate if you stay opted in most days.",
+            "ja": "そうでもないわ。3時直前にあらかじめ冷やしてくれるし、好きなときにアプリで手動解除もできるの。ただし月額満額割引をもらうにはたいていの日は参加したままにする必要があるけどね。"
+          }
+        ],
+        "question": "What does the woman explain about the utility's smart thermostat program?",
+        "question_ja": "女性は電力会社のスマートサーモスタット制度について何を説明していますか。",
+        "choices": [
+          "Homeowners are locked out of changing the temperature during heat waves.",
+          "Participants can manually override adjustments if needed.",
+          "The utility turns off air conditioning completely from three to six p.m.",
+          "Enrollment is available only to newly constructed apartments."
+        ],
+        "choices_ja": [
+          "猛暑日には住宅所有者は温度設定を変更できなくなる。",
+          "参加者は必要に応じて手動で設定を上書き解除できる。",
+          "電力会社は午後3時から6時まで冷房を完全に停止する。",
+          "登録できるのは新築アパートのみに限られている。"
+        ],
+        "answer": 2,
+        "explanation": "女性は you can always override it on the app whenever you want（必要なときはいつでもアプリで手動解除できる）と説明している（2）。",
+        "key_vocab": [
+          {
+            "en": "override",
+            "ja": "（自動制御を）手動で上書き解除する",
+            "pos": "動詞"
+          },
+          {
+            "en": "rebate",
+            "ja": "割引、払い戻し金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, how is your daughter enjoying the Saturday heritage-language storytelling circle at the community library?",
+            "ja": "ケン、娘さんは地域図書館の土曜日の継承言語読み聞かせサークルを楽しんでいる？"
+          },
+          {
+            "speaker": "Man",
+            "text": "At first she was super shy and barely said a word, because she felt self-conscious about her accent.",
+            "ja": "最初は発音を気にしてすごく恥ずかしがって、一言もほとんど話さなかったんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's completely normal for eight-year-olds. Did she warm up to the group?",
+            "ja": "8歳の子にはまったく普通のことよ。グループに打ち解けてきた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Once the volunteer teacher switched from grammar drills to puppet skits, everything clicked—now she insists on practicing her lines with her grandmother over video call every Wednesday.",
+            "ja": "ボランティアの先生が文法ドリルから人形劇の寸劇に切り替えた途端、一気にハマったよ。今では毎週水曜日にビデオ通話でおばあちゃんとセリフを練習すると言って聞かないんだ。"
+          }
+        ],
+        "question": "What helped the man's daughter become more comfortable using the heritage language?",
+        "question_ja": "男性の娘が継承言語を気楽に使えるようになる助けとなったのは何ですか。",
+        "choices": [
+          "Completing extra grammar worksheets at home every Wednesday",
+          "Transferring to a private bilingual elementary school",
+          "Participating in playful puppet skits instead of formal drills",
+          "Recording her grandmother's stories for a radio broadcast"
+        ],
+        "choices_ja": [
+          "毎週水曜日に自宅で追加の文法プリントをこなしたこと",
+          "私立のバイリンガル小学校へ転校したこと",
+          "形式的なドリルの代わりに楽しい人形劇の寸劇に参加したこと",
+          "ラジオ放送のためにおばあちゃんの話を録音したこと"
+        ],
+        "answer": 3,
+        "explanation": "文法ドリルから人形劇の寸劇（puppet skits）に切り替えた途端に打ち解け、自分から練習するようになった（3）。",
+        "key_vocab": [
+          {
+            "en": "self-conscious",
+            "ja": "人目を気にする、照れくさい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "click",
+            "ja": "しっくりくる、急にうまくいく",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Closed-Loop Pumped-Storage Hydropower",
+        "speaker_gender": "female",
+        "passage": "When people hear the word hydropower, they usually picture massive concrete dams blocking wild rivers and disrupting salmon migration. Today, however, energy engineers are increasingly building 'closed-loop' pumped-storage plants that never dam an active river at all. Instead, these facilities link two artificial reservoirs—one positioned atop a hill or ridge and another several hundred meters lower—through underground steel tunnels. When wind farms or solar arrays generate cheap surplus electricity, reversible pumps push water uphill into the upper basin, storing energy purely as gravity. Hours later, when evening demand surges, operators open the intake valves so water rushes back downhill through turbines to supply clean power within seconds. Because closed-loop sites can even repurpose flooded abandoned quarries or former open-pit mines, they provide decades-long grid reliability with a fraction of the ecological footprint of traditional river dams.",
+        "passage_ja": "水力発電と聞くと、多くの人は自然の川をせき止めサケの遡上を妨げる巨大なコンクリートダムを思い浮かべる。しかし今日、エネルギー技術者たちは現役の河川を一切せき止めない「閉ループ式」揚水発電所の建設をますます進めている。これらの施設は、丘や尾根の上にある人工貯水池と数百メートル下方にあるもう一つの人工貯水池を地下の鋼鉄トンネルで結ぶ仕組みだ。風力や太陽光発電が安価な余剰電力を生み出すと、可逆ポンプが水を上部貯水池へ押し上げ、エネルギーを純粋に重力として蓄える。数時間後、夕方の電力需要が急増すると、運転員が取水弁を開き、水が勢いよく下方へ流れ落ちて水車を回し、数秒以内にクリーン電力を供給する。閉ループ施設は水没した廃採石場や旧露天掘り鉱山さえ再利用できるため、従来の河川ダムのほんの一部の環境負荷で数十年にわたる系統の安定性を実現する。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How does closed-loop pumped storage differ from traditional hydroelectric dams?",
+            "question_ja": "閉ループ式揚水発電は従来の水力ダムとどのように異なりますか。",
+            "choices": [
+              "It uses two separate artificial basins without blocking a flowing river.",
+              "It relies on chemical lithium packs rather than water turbines.",
+              "It can operate only during winter when mountain rivers freeze.",
+              "It releases water continuously instead of during evening peaks."
+            ],
+            "choices_ja": [
+              "流れる川をせき止めず、2つの独立した人工貯水池を使う。",
+              "水車の代わりに化学リチウム電池パックに依存している。",
+              "山岳河川が凍結する冬期のみ稼働できる。",
+              "夕方のピーク時ではなく常時水を放流し続ける。"
+            ],
+            "answer": 1,
+            "explanation": "閉ループ式は現役の川をせき止めず（never dam an active river at all）、高低差のある2つの人工貯水池を地下トンネルで結ぶ（1）。",
+            "key_vocab": [
+              {
+                "en": "repurpose",
+                "ja": "別用途に再利用する",
+                "pos": "動詞"
+              },
+              {
+                "en": "quarry",
+                "ja": "採石場",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What environmental advantage of repurposing old quarries or mines is mentioned?",
+            "question_ja": "古い採石場や鉱山を再利用することのどのような環境上の利点が述べられていますか。",
+            "choices": [
+              "It eliminates the need for underground steel tunnels.",
+              "It cools regional summer temperatures around nearby towns.",
+              "It achieves long-term grid stability with far less ecological disruption.",
+              "It restores natural salmon migration routes inside abandoned mines."
+            ],
+            "choices_ja": [
+              "地下の鋼鉄トンネルを不要にする。",
+              "近隣の町の夏の気温を下げる。",
+              "環境負荷を大幅に抑えつつ長期的な系統安定を実現できる。",
+              "廃鉱山内に自然なサケの遡上経路を復活させる。"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、従来の河川ダムのほんの一部の環境負荷（a fraction of the ecological footprint）で数十年の系統信頼性を提供するとある（3）。",
+            "key_vocab": [
+              {
+                "en": "a fraction of",
+                "ja": "〜のほんの一部",
+                "pos": "熟語"
+              },
+              {
+                "en": "intake valve",
+                "ja": "取水弁",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Therapeutic Hospital Gardens",
+        "speaker_gender": "male",
+        "passage": "In 1984, environmental researcher Roger Ulrich published a landmark hospital study comparing surgical patients recovering in identical wards. Half looked out onto a brick courtyard wall, while the other half had views of mature deciduous trees. Remarkably, patients facing greenery required significantly fewer strong painkillers, experienced fewer minor postoperative complications, and were discharged nearly a day earlier on average. Over the following decades, healthcare architects translated those insights into purposefully designed therapeutic gardens inside rehabilitation centers, oncology clinics, and memory-care homes. Unlike ornamental lawns meant merely to be admired from behind glass, modern healing gardens feature wheelchair-accessible looping paths, fragrant non-toxic herbs, shaded benches, and gentle water features that mask jarring street sirens. Surveys indicate these courtyards benefit exhausted nurses and visiting relatives just as much as patients, lowering burnout rates across high-stress hospital departments.",
+        "passage_ja": "1984年、環境研究者ロジャー・ウルリッヒは同じ構造の病棟で回復中の外科患者を比較する画期的な病院研究を発表した。半数はレンガの中庭の壁を眺め、残りの半数は成熟した落葉樹の眺めを持っていた。驚くべきことに、緑に面した患者は強力な鎮痛剤の必要量が大幅に少なく、術後の軽微な合併症も少なく、平均でほぼ1日早く退院した。その後の数十年で、医療建築家たちはこの知見をリハビリ施設や腫瘍クリニック、認知症ケアホーム内の意図的に設計された癒やしの庭園へと具現化した。ガラス越しに眺めるだけの装飾的な芝生とは異なり、現代の癒やしの庭は車椅子で通れる周回歩道、香り高い無毒のハーブ、木陰のベンチ、そして耳障りな街のサイレン音を和らげる穏やかな水景を備えている。調査によれば、これらの中庭は患者だけでなく疲労した看護師や見舞いの家族にも同様の恩恵を与え、ストレスの高い病棟での燃え尽き症候群率を下げている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What did Roger Ulrich's 1984 hospital study find about patients with tree views?",
+            "question_ja": "ロジャー・ウルリッヒの1984年の病院研究は、木々の見える患者について何を発見しましたか。",
+            "choices": [
+              "They needed longer hospital stays to adjust to bright sunlight.",
+              "They used fewer strong painkillers and recovered slightly faster.",
+              "They preferred walking along brick walls over shaded benches.",
+              "They reported higher stress levels than patients in windowless rooms."
+            ],
+            "choices_ja": [
+              "明るい日光に慣れるためより長い入院期間を要した。",
+              "強力な鎮痛剤の使用が少なく、やや早く回復・退院した。",
+              "木陰のベンチよりもレンガ壁沿いを歩くことを好んだ。",
+              "窓のない部屋の患者より高いストレスを報告した。"
+            ],
+            "answer": 2,
+            "explanation": "木々が見える患者は強力な鎮痛剤の必要量が大幅に少なく、合併症も少なく、平均でほぼ1日早く退院した（2）。",
+            "key_vocab": [
+              {
+                "en": "postoperative",
+                "ja": "術後の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "discharge",
+                "ja": "退院させる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "Why are gentle water features often included in modern healing gardens?",
+            "question_ja": "現代の癒やしの庭園に穏やかな水景がよく取り入れられるのはなぜですか。",
+            "choices": [
+              "To irrigate ornamental lawns automatically at night",
+              "To cool hospital surgical suites without electricity",
+              "To train rehabilitation patients in aquatic physical therapy",
+              "To soften harsh outdoor noise such as street sirens"
+            ],
+            "choices_ja": [
+              "夜間に装飾用の芝生へ自動散水するため",
+              "電力を使わずに病院の手術室を冷却するため",
+              "リハビリ患者に水中理学療法の訓練を行うため",
+              "街のサイレンなどの耳障りな屋外騒音を和らげるため"
+            ],
+            "answer": 4,
+            "explanation": "本文に gentle water features that mask jarring street sirens（耳障りな街のサイレンを覆い隠す穏やかな水景）とあるため（4）が正解。",
+            "key_vocab": [
+              {
+                "en": "jarring",
+                "ja": "耳障りな、神経に障る",
+                "pos": "形容詞"
+              },
+              {
+                "en": "burnout",
+                "ja": "燃え尽き症候群",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Laser Ranging and Orbital Traffic Control",
+        "speaker_gender": "female",
+        "passage": "Tracking thousands of fast-moving objects hundreds of kilometers overhead is far trickier than monitoring commercial airplanes. Radar arrays can pinpoint large retired satellites, yet their accuracy declines sharply for jagged metal fragments just a few centimeters wide. To narrow those margins of uncertainty, observatories in Europe, Australia, and Japan now combine optical telescopes with high-powered satellite laser ranging. By firing brief, harmless pulses of infrared light at sunlit debris during twilight hours and measuring the exact nanosecond the reflection returns, stations can determine an object's position down to a few meters. Better precision matters enormously: currently, satellite operators perform thousands of unnecessary avoidance burns each year simply because orbital predictions carry wide error boxes. Sharing high-precision laser data across international traffic platforms helps spacecraft conserve fuel while reducing the odds of a catastrophic miss.",
+        "passage_ja": "上空数百キロを高速で移動する何千もの物体を追跡するのは、民間航空機を監視するよりはるかに難しい。レーダー網は大型の引退衛星の位置を特定できるが、わずか数センチ幅のギザギザした金属破片に対しては精度が急落する。この不確実性の幅を縮めるため、欧州・オーストラリア・日本の観測所は現在、光学望遠鏡と高出力の衛星レーザー測距を組み合わせている。薄明時間帯に太陽光を浴びるデブリへ短く無害な赤外線パルスを照射し、反射光が戻る正確なナノ秒を計測することで、物体の位置を数メートル単位まで特定できる。精度の向上は極めて重要だ。現在、衛星運用事業者は軌道予測の誤差範囲が広いという理由だけで、毎年何千回もの不要な回避噴射を行っている。高精度レーザーデータを国際交通プラットフォーム間で共有することで、宇宙機は燃料を節約しつつ壊滅的な衝突ミスを減らすことができる。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How does satellite laser ranging improve upon standard radar tracking?",
+            "question_ja": "衛星レーザー測距は従来のレーダー追跡よりどのような点で優れていますか。",
+            "choices": [
+              "It vaporizes jagged fragments before they strike active satellites.",
+              "It pinpoints the position of small debris with much higher precision.",
+              "It operates strictly through thick daytime cloud cover.",
+              "It eliminates the need for international data sharing."
+            ],
+            "choices_ja": [
+              "稼働衛星に衝突する前にギザギザの破片を気化させる。",
+              "小さなデブリの位置をはるかに高い精度で特定できる。",
+              "厚い日中の雲を突き抜けても稼働する。",
+              "国際的なデータ共有の必要性をなくす。"
+            ],
+            "answer": 2,
+            "explanation": "レーダーでは小破片の精度が落ちるが、レーザー測距により数メートル単位まで高精度に位置特定できる（2）。",
+            "key_vocab": [
+              {
+                "en": "pinpoint",
+                "ja": "正確に特定する",
+                "pos": "動詞"
+              },
+              {
+                "en": "jagged",
+                "ja": "ギザギザした、鋭利な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "Why do operators currently execute many unnecessary avoidance maneuvers?",
+            "question_ja": "運用事業者が現在多くの不要な回避マニューバを実行しているのはなぜですか。",
+            "choices": [
+              "Orbital position predictions still have wide margins of error.",
+              "Infrared laser pulses accidentally push satellites off course.",
+              "Spacecraft carry more propellant than international laws permit.",
+              "Optical telescopes misidentify commercial airplanes as satellites."
+            ],
+            "choices_ja": [
+              "軌道位置予測に依然として広い誤差範囲があるから。",
+              "赤外線レーザーパルスが誤って衛星を軌道から逸らすから。",
+              "宇宙機が国際法の許容量を超える推進剤を積んでいるから。",
+              "光学望遠鏡が民間航空機を衛星と誤認するから。"
+            ],
+            "answer": 1,
+            "explanation": "軌道予測が広い誤差範囲（wide error boxes）を持つため、安全のため不要な回避噴射を毎年何千回も行っている（1）。",
+            "key_vocab": [
+              {
+                "en": "margin of uncertainty",
+                "ja": "不確実性の幅、誤差範囲",
+                "pos": "名詞"
+              },
+              {
+                "en": "conserve",
+                "ja": "節約する、温存する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Indigenous Community Radio and Language Survival",
+        "speaker_gender": "male",
+        "passage": "In mountainous parts of southern Mexico and the Andes, commercial television and streaming services rarely broadcast in local indigenous languages, leaving young listeners surrounded almost entirely by Spanish. Over the past two decades, however, volunteer-run community radio stations have emerged as a surprisingly potent force for linguistic preservation. Operating on low-cost solar-powered transmitters from village halls, these stations air agricultural weather bulletins, local council debates, youth hip-hop playlists, and call-in comedy shows entirely in ancestral tongues. Because radio requires neither expensive broadband subscriptions nor formal literacy, farmers listening in cornfields and teenagers tuning in on basic mobile phones share the same cultural space. Linguists studying these regions have observed a remarkable shift in attitude: hearing their heritage language carry modern news and humor elevates its social prestige, encouraging young people to speak it openly in town markets.",
+        "passage_ja": "メキシコ南部やアンデス山脈の山岳地帯では、民放テレビや動画配信サービスが地元の先住民言語で放送することはめったになく、若い視聴者はほぼ完全にスペイン語に囲まれている。しかし過去20年間で、ボランティア運営のコミュニティラジオ局が言語保存のための驚くほど強力な原動力として台頭してきた。村の集会所から低コストの太陽光発電送信機で運用されるこれらの局は、農業向け気象速報、村議会討論、若者のヒップホップ番組、電話参加型コメディ番組をすべて祖先の言葉で放送している。ラジオは高額なブロードバンド契約も正式な識字能力も必要としないため、トウモロコシ畑で聴く農家も基本的な携帯電話で聴く10代も同じ文化空間を共有できる。これらの地域を研究する言語学者は顕著な意識変化を観察している。継承言語で現代のニュースやユーモアが語られるのを聴くことでその社会的威信が高まり、若者が町の市場でも堂々と話すようになっているのだ。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why is community radio especially accessible across mountainous rural regions?",
+            "question_ja": "山岳の農村地域でコミュニティラジオが特に利用しやすいのはなぜですか。",
+            "choices": [
+              "It relies on government satellites installed in every village home.",
+              "It broadcasts exclusively in Spanish with printed study guides.",
+              "It requires neither costly internet plans nor formal reading skills.",
+              "It receives full funding from commercial television networks."
+            ],
+            "choices_ja": [
+              "各村の家庭に設置された政府衛星に依存しているから。",
+              "印刷された学習ガイド付きでスペイン語のみで放送されるから。",
+              "高額なネット契約も正式な読解力も必要としないから。",
+              "民放テレビネットワークから全額資金提供を受けているから。"
+            ],
+            "answer": 3,
+            "explanation": "本文に Because radio requires neither expensive broadband subscriptions nor formal literacy（高額なネット契約も正式な識字力も不要なため）とある（3）。",
+            "key_vocab": [
+              {
+                "en": "potent",
+                "ja": "強力な、有力な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "prestige",
+                "ja": "威信、社会的評価",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How have these broadcasts changed young people's attitudes toward their heritage language?",
+            "question_ja": "こうした放送は、継承言語に対する若者の態度をどのように変えましたか。",
+            "choices": [
+              "They now prefer watching global streaming shows instead of radio.",
+              "They view the language as prestigious enough to speak proudly in public.",
+              "They stopped attending village council meetings in person.",
+              "They use the heritage language only when speaking to farmers."
+            ],
+            "choices_ja": [
+              "ラジオより国際的な配信番組を見るほうを好むようになった。",
+              "人前でも誇りを持って話せるほど威信のある言語とみなすようになった。",
+              "村議会に直接参加するのをやめた。",
+              "農家と話すときにだけ継承言語を使うようになった。"
+            ],
+            "answer": 2,
+            "explanation": "現代のニュースやユーモアに使われることで社会的威信（social prestige）が高まり、町の市場でも堂々と話すようになった（2）。",
+            "key_vocab": [
+              {
+                "en": "bulletin",
+                "ja": "速報、告知",
+                "pos": "名詞"
+              },
+              {
+                "en": "tune in",
+                "ja": "（ラジオ・番組に）チャンネルを合わせる",
+                "pos": "句動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Biophilic Design in Urban Schools",
+        "speaker_gender": "female",
+        "passage": "Walk into a traditional mid-century city school, and you are likely to encounter windowless corridors, buzzing fluorescent tubes, and asphalt playgrounds surrounded by chain-link fences. Recently, however, school districts from Copenhagen to Melbourne have embraced 'biophilic architecture'—designing learning spaces that intentionally weave natural daylight, untreated timber, indoor greenery, and outdoor courtyards into daily instruction. Classroom studies comparing renovated biophilic schools with conventional buildings report noteworthy gains: students in naturally lit rooms with garden views showed faster reading progress and fewer afternoon concentration lapses. Equally striking, converting paved schoolyards into shaded micro-forests with logs, rain gardens, and native shrubs encouraged more cooperative, imaginative play and reduced playground conflicts. Architects point out that biophilic upgrades need not require tearing down existing schools; even installing skylight tunnels, acoustic wood panels, and student-tended window planters can transform dreary classrooms.",
+        "passage_ja": "20世紀半ばの伝統的な都市部の学校に入ると、窓のない廊下、ブーンと唸る蛍光灯、金網フェンスに囲まれたアスファルトの校庭を目にすることが多い。しかし近年、コペンハーゲンからメルボルンまでの学区が「バイオフィリック建築」――自然採光、無塗装木材、室内緑化、屋外中庭を日々の授業空間へ意図的に織り込む設計――を取り入れている。改修されたバイオフィリック校と従来校舎を比較した教室研究では注目すべき成果が報告された。自然光が入り庭が見える部屋の生徒は読解力の伸びが速く、午後の集中力途切れも少なかったのである。同様に印象的なことに、舗装された校庭を丸太や雨庭、在来低木のある木陰のミニ森林へ作り替えると、より協力的で想像力豊かな遊びが増え、校庭でのいざこざが減った。建築家たちは、バイオフィリック改修は既存校舎を取り壊す必要はなく、天窓チューブや吸音木製パネル、生徒が育てる窓辺プランターを設置するだけでも殺風景な教室を一変できると指摘している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What behavioral change occurred when paved schoolyards were turned into shaded micro-forests?",
+            "question_ja": "舗装された校庭を木陰のミニ森林へ作り替えたとき、どのような行動上の変化が起きましたか。",
+            "choices": [
+              "Children spent less time outdoors during warm afternoons.",
+              "Play became more cooperative and conflicts declined.",
+              "Students preferred studying inside windowless corridors.",
+              "Teachers canceled outdoor recess to protect native shrubs."
+            ],
+            "choices_ja": [
+              "子どもたちが暖かい午後に屋外で過ごす時間が減った。",
+              "遊びがより協力的になり、いざこざが減った。",
+              "生徒が窓のない廊下で勉強するのを好むようになった。",
+              "在来低木を守るため教員が屋外休み時間を中止した。"
+            ],
+            "answer": 2,
+            "explanation": "校庭をミニ森林に作り替えた結果、より協力的で想像力豊かな遊びが増え、校庭での衝突・いざこざが減った（reduced playground conflicts）（2）。",
+            "key_vocab": [
+              {
+                "en": "lapse",
+                "ja": "一時的な途切れ、ミス",
+                "pos": "名詞"
+              },
+              {
+                "en": "dreary",
+                "ja": "殺風景な、陰気な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What do architects say about adding biophilic elements to older schools?",
+            "question_ja": "建築家たちは古い学校にバイオフィリック要素を取り入れることについて何と言っていますか。",
+            "choices": [
+              "Existing buildings must be demolished and rebuilt from scratch.",
+              "Only schools in cold European climates can benefit from daylight.",
+              "Untreated timber is prohibited inside modern urban school districts.",
+              "Modest retrofits such as wood panels and planters can make a big difference."
+            ],
+            "choices_ja": [
+              "既存の校舎を取り壊して一から建て直す必要がある。",
+              "寒冷な欧州気候の学校だけが自然採光の恩恵を受けられる。",
+              "現代の都市学区では無塗装木材の使用が禁じられている。",
+              "木製パネルやプランターなどの控えめな改修でも大きな効果がある。"
+            ],
+            "answer": 4,
+            "explanation": "最終文に、既存校舎を取り壊す必要はなく、天窓チューブや木製パネル、窓辺プランターだけでも殺風景な教室を一変できるとある（4）。",
+            "key_vocab": [
+              {
+                "en": "retrofit",
+                "ja": "既存設備への後付け改修",
+                "pos": "名詞"
+              },
+              {
+                "en": "untreated",
+                "ja": "未処理の、無塗装の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Second-Life Electric Vehicle Batteries on the Grid",
+        "speaker_gender": "male",
+        "passage": "As millions of electric vehicles reach ten years on the road, automakers face a mounting question: what should happen to their heavy lithium-ion battery packs once driving range drops? For highway commuting, a battery that has lost twenty to thirty percent of its original capacity is often considered due for replacement. Yet for stationary power storage, that same battery still holds seventy to eighty percent of its useful life—more than enough to soak up midday solar power and stabilize neighborhood electrical feeders for another decade. Across Europe, Japan, and California, energy startups are now linking hundreds of retired car batteries inside shipping-container storage hubs at roughly half the cost of brand-new utility packs. Before full recycling becomes necessary, giving vehicle batteries a productive 'second life' delays mining pressure for fresh lithium while accelerating affordable grid storage.",
+        "passage_ja": "何百万台もの電気自動車が走行10年を迎える中、自動車メーカーは「航続距離が低下した重いリチウムイオン電池パックをどうすべきか」という増大する課題に直面している。高速道路での通勤用としては、当初容量の20〜30％を失った電池は交換時期とみなされることが多い。しかし定置型電力貯蔵用としては、その同じ電池になお70〜80％の有効寿命が残っており、日中の太陽光電力を吸収して地域の配電線をあと10年安定させるには十分すぎるほどだ。欧州・日本・カリフォルニアでは、エネルギー系スタートアップが何百個もの車載引退電池を輸送コンテナ型の蓄電ハブに連結し、新品の電力会社向けパックの約半額で運用している。完全リサイクルが必要になる前に車載電池に生産的な「セカンドライフ」を与えることは、新たなリチウム採掘圧力を遅らせつつ手頃な系統蓄電を加速させる。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why are retired electric vehicle batteries well suited for stationary grid storage?",
+            "question_ja": "引退した電気自動車のバッテリーが定置型の系統蓄電に適しているのはなぜですか。",
+            "choices": [
+              "They retain seventy to eighty percent of their capacity for years of grid use.",
+              "They recharge twice as fast as brand-new utility battery packs.",
+              "They no longer contain any lithium or scarce metallic minerals.",
+              "Automakers give them away permanently at zero shipping cost."
+            ],
+            "choices_ja": [
+              "系統利用に何年も使える70〜80％の容量をなお保持しているから。",
+              "新品の電力会社向け電池パックの2倍の速さで充電できるから。",
+              "リチウムや希少金属鉱物を一切含んでいないから。",
+              "自動車メーカーが輸送費無料で永久に無償提供しているから。"
+            ],
+            "answer": 1,
+            "explanation": "車載用としては航続距離が落ちても、定置型蓄電用にはなお70〜80％の有効寿命が残っており、約10年間配電線安定化に十分使える（1）。",
+            "key_vocab": [
+              {
+                "en": "soak up",
+                "ja": "吸収する",
+                "pos": "句動詞"
+              },
+              {
+                "en": "driving range",
+                "ja": "航続距離",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How does reusing retired car batteries benefit the environment?",
+            "question_ja": "引退した車載電池を再利用することは環境にどのような利益をもたらしますか。",
+            "choices": [
+              "It prevents electric cars from needing highway charging stations.",
+              "It replaces shipping containers with biodegradable wooden crates.",
+              "It eases demand for newly mined lithium before final recycling.",
+              "It eliminates the need to ever recycle old lithium-ion packs."
+            ],
+            "choices_ja": [
+              "電気自動車に高速道路の充電スタンドを不要にする。",
+              "輸送コンテナを生分解性の木箱に置き換える。",
+              "最終リサイクルの前に新たなリチウム採掘需要を和らげる。",
+              "古いリチウムイオン電池をリサイクルする必要性を永久になくす。"
+            ],
+            "answer": 3,
+            "explanation": "完全リサイクルが必要になる前にセカンドライフを与えることで、新たなリチウム採掘の圧力を遅らせる（delays mining pressure for fresh lithium）（3）。",
+            "key_vocab": [
+              {
+                "en": "mounting",
+                "ja": "増大する、高まる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "second life",
+                "ja": "二次利用、セカンドライフ",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You own an older single-family house and already had rooftop solar panels installed three years ago. You now want to add a home backup battery and apply for your city's residential energy-storage rebate.",
+        "situation_ja": "あなたは築年数の経った一戸建て住宅を所有しており、3年前にすでに屋上太陽光パネルを設置済みです。今回、家庭用蓄電池を追加し、市の住宅用蓄電補助金を申請したいと考えています。",
+        "question": "What must you do before purchasing the home battery?",
+        "question_ja": "家庭用蓄電池を購入する前に何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Municipal Clean Energy Rebate Hotline. Our residential battery incentive covers up to thirty percent of installation costs for both new solar-plus-storage projects and standalone battery upgrades on existing solar homes. Please note two important eligibility rules before signing a contract. First, homeowners installing new solar panels must submit a roof-age certificate, though households adding a battery to an existing solar array are exempt from that step. Second, every applicant—new or existing—must obtain a pre-approval voucher from our online portal before purchasing equipment; batteries bought prior to pre-approval cannot be reimbursed retroactively. Applications are reviewed within five business days.",
+        "announcement_ja": "市クリーンエネルギー補助金ホットラインへのお電話ありがとうございます。当市の住宅用蓄電池助成制度は、太陽光と蓄電池の新規同時導入および既存太陽光住宅への蓄電池単独増設の双方について、設置費用の最大30％を補助します。ご契約前に重要な適用条件を2点ご確認ください。第一に、太陽光パネルを新規設置する方は屋根築年証明書を提出する必要がありますが、既存太陽光設備に蓄電池を追加する世帯はその手続きが免除されます。第二に、新規・既存を問わずすべての申請者は、機器購入前に当市オンラインポータルで事前承認バウチャーを取得しなければなりません。事前承認前に購入された蓄電池は遡って払い戻しできません。審査は5営業日以内に行われます。",
+        "choices": [
+          "Submit a roof-age certificate to the municipal office.",
+          "Replace your three-year-old solar panels with a new array.",
+          "Obtain an online pre-approval voucher before buying the battery.",
+          "Buy the battery first and submit the receipt within five days."
+        ],
+        "choices_ja": [
+          "市役所に屋根築年証明書を提出する。",
+          "3年前の太陽光パネルを新しい設備に交換する。",
+          "蓄電池を購入する前にオンラインで事前承認バウチャーを取得する。",
+          "先に蓄電池を購入し5日以内に領収書を提出する。"
+        ],
+        "answer": 3,
+        "explanation": "既存太陽光への蓄電池増設なので屋根築年証明書は免除（exempt）だが、新規・既存を問わず機器購入前にオンラインポータルで事前承認バウチャー（pre-approval voucher）の取得が必須（3）。",
+        "key_vocab": [
+          {
+            "en": "exempt from",
+            "ja": "〜を免除されて",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "retroactively",
+            "ja": "遡って、遡及的に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You want to join a weekend 'Forest Bathing and Stress Relief' guided walk at the city botanical conservatory. You have mild seasonal pollen allergies, and you prefer going on Sunday morning.",
+        "situation_ja": "あなたは市立植物園で開催される週末の「森林浴とストレス緩和」ガイド付き散策に参加したいと思っています。軽度の季節性花粉アレルギーがあり、日曜日の午前中の参加を希望しています。",
+        "question": "Which session should you register for?",
+        "question_ja": "どの回に申し込むべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello, this is the City Botanical Conservatory program desk with details on this weekend's guided mindfulness walks. On Saturday morning at nine, we host our Cedar Trail walk outdoors, which explores towering conifers and wildflower meadows—ideal for hikers without spring pollen sensitivities. On Sunday morning at nine-thirty, we offer our Glasshouse Canopy session inside our climate-controlled tropical conservatory, where filtered air keeps pollen counts near zero while guests practice breathing exercises beneath towering palms and waterfalls. For evening visitors, Sunday's five p.m. twilight stroll tours the outdoor rose garden. All sessions cost fifteen dollars and include herbal tea afterward.",
+        "announcement_ja": "こんにちは、市立植物園プログラム受付より今週末のガイド付きマインドフルネス散策のご案内です。土曜午前9時は屋外のシダートレイル散策を開催し、高い針葉樹と野花の草地を巡るため春の花粉に敏感でないハイカーに最適です。日曜午前9時半は、空調管理された熱帯ガラス温室で行うグラスハウス・キャノピー回を開催します。ろ過された空気により花粉数がほぼゼロに保たれた中で、背の高いヤシや滝の下で呼吸法を実践できます。夕方ご希望の方には、日曜午後5時から屋外バラ園を巡る夕暮れ散策があります。全回15ドルで終了後のハーブティー付きです。",
+        "choices": [
+          "Saturday's 9:00 a.m. Cedar Trail walk",
+          "Sunday's 9:30 a.m. Glasshouse Canopy session",
+          "Sunday's 5:00 p.m. twilight stroll",
+          "An unguided weekday visit to the wildflower meadows"
+        ],
+        "choices_ja": [
+          "土曜午前9時のシダートレイル散策",
+          "日曜午前9時半のグラスハウス・キャノピー回",
+          "日曜午後5時の夕暮れ散策",
+          "平日の野花草地の自由見学"
+        ],
+        "answer": 2,
+        "explanation": "日曜午前中希望で花粉アレルギーもあるため、空調ろ過で花粉がほぼゼロの日曜午前9時半のグラスハウス・キャノピー回（2）が完璧に一致する。",
+        "key_vocab": [
+          {
+            "en": "conservatory",
+            "ja": "植物温室、植物園",
+            "pos": "名詞"
+          },
+          {
+            "en": "conifer",
+            "ja": "針葉樹",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a visiting linguist who wants to listen to fragile 1960s reel-to-reel recordings of an endangered northern dialect at the National Oral History Archive. You have never visited the archive before.",
+        "situation_ja": "あなたは客員言語学者で、国立口承史アーカイブにある1960年代の絶滅危惧北方方言の貴重なオープンリール録音を聴きたいと思っています。このアーカイブを訪れるのは初めてです。",
+        "question": "What do you need to arrange before your visit?",
+        "question_ja": "訪問前に何を手配しておく必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the National Oral History Archive visitor line. Please note that original magnetic tapes recorded prior to 1980 are never played directly in the public reading room due to fragility; instead, all pre-1980 collections have been digitized for listening at our soundproof workstations. Returning cardholders may drop in without an appointment on weekdays. However, first-time visitors wishing to access endangered-language collections must complete our brief online ethics orientation and request a listening workstation at least forty-eight hours ahead of arrival. You do not need to bring personal headphones—calibrated studio headsets are supplied at every desk.",
+        "announcement_ja": "国立口承史アーカイブ来館案内へようこそ。1980年以前に録音されたオリジナルの磁気テープは劣化しやすいため一般閲覧室では直接再生されず、代わりに1980年以前の全コレクションが防音ワークステーションで聴取できるようデジタル化されています。登録済みカードをお持ちの再訪者は平日に予約なしで来館できます。しかし、絶滅危惧言語コレクションの利用を希望する初回訪問者は、来館の少なくとも48時間前までに短いオンライン倫理オリエンテーションを完了し、聴取ワークステーションを予約する必要があります。個人用ヘッドホンの持参は不要で、各デスクに調整済みスタジオヘッドセットをご用意しています。",
+        "choices": [
+          "Bring your own calibrated studio headphones to the reading room.",
+          "Submit a written request to play the original 1960s magnetic tape.",
+          "Drop in on any weekday morning without booking in advance.",
+          "Finish the online ethics orientation and book a workstation 48 hours ahead."
+        ],
+        "choices_ja": [
+          "閲覧室へ自分の調整済みスタジオヘッドホンを持参する。",
+          "1960年代のオリジナル磁気テープ再生の書面申請を出す。",
+          "事前予約なしで平日の朝いつでも立ち寄る。",
+          "48時間前までにオンライン倫理オリエンテーションを修了し席を予約する。"
+        ],
+        "answer": 4,
+        "explanation": "初回訪問者（first-time visitors）は来館48時間前までにオンライン倫理オリエンテーションを修了し、聴取ワークステーションを予約する必要がある（4）。ヘッドホン持参は不要。",
+        "key_vocab": [
+          {
+            "en": "fragility",
+            "ja": "壊れやすさ、脆弱性",
+            "pos": "名詞"
+          },
+          {
+            "en": "calibrated",
+            "ja": "較正された、調整済みの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You reserved two seats for tonight's public lecture on space-debris tracking at the Science Museum Planetarium. It is currently 6:15 p.m., and your friend is stuck in subway traffic and will not arrive until 6:50 p.m.",
+        "situation_ja": "あなたは今夜、科学博物館プラネタリウムで行われる宇宙デブリ追跡に関する公開講座の席を2つ予約しました。現在午後6時15分で、友人は地下鉄の遅延に巻き込まれ、午後6時50分まで到着できません。",
+        "question": "What should you do so your friend can still attend the lecture?",
+        "question_ja": "友人が講座に参加できるようにするため、あなたは何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Good evening, Science Museum guests. Tonight's planetarium lecture on orbital debris begins promptly at seven o'clock inside the North Dome. Doors open at six-thirty, and all unclaimed online reservations are released to the standby line at six-forty-five sharp. If you are holding tickets for a companion who is running late, you may check in for both seats at the dome entrance before six-forty-five and leave their wristband at the late-arrival desk right outside Door B. Please note that once the dome lights dim at seven, latecomers cannot enter until the fifteen-minute Q&A intermission, so arriving before seven is strongly advised.",
+        "announcement_ja": "こんばんは、科学博物館へお越しの皆様。今夜の軌道デブリに関するプラネタリウム講座は北ドーム内で7時ちょうどに開演します。開場は6時半で、未受付のオンライン予約は6時45分ちょうどに当日キャンセル待ちの列へ解放されます。遅れている同行者のチケットをお持ちの方は、6時45分前にドーム入口で2席分まとめてチェックインし、ドアBのすぐ外にある遅刻受付デスクに同行者用のリストバンドを預けておくことができます。なお、7時にドーム照明が暗くなると遅刻者は15分間の質疑休憩まで入場できませんので、7時前のご到着を強くお勧めします。",
+        "choices": [
+          "Check in for both seats before 6:45 and leave your friend's wristband at Door B.",
+          "Wait in the lobby until 6:50 before checking in for either seat.",
+          "Join the standby line at 6:45 to request a replacement ticket.",
+          "Tell your friend to wait until the Q&A intermission since doors lock at 6:45."
+        ],
+        "choices_ja": [
+          "6時45分前に2席分チェックインし、ドアBの受付に友人のリストバンドを預ける。",
+          "どちらの席もチェックインせず6時50分までロビーで待つ。",
+          "6時45分にキャンセル待ちの列に並び替えのチケットを頼む。",
+          "6時45分に閉門されるので質疑休憩まで待つよう友人に伝える。"
+        ],
+        "answer": 1,
+        "explanation": "6時45分に未受付予約が解放されるため、6時45分前に2席分チェックインし、ドアB外の遅刻受付デスクに友人のリストバンドを預けておけば、6時50分着の友人も7時開演に間に合う（1）。",
+        "key_vocab": [
+          {
+            "en": "standby line",
+            "ja": "キャンセル待ちの列",
+            "pos": "名詞"
+          },
+          {
+            "en": "unclaimed",
+            "ja": "未引き取りの、未受付の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "Your neighborhood committee wants to apply for a municipal tree-planting grant to shade a sunny elementary school walkway. Your group has already collected signatures from 25 nearby residents, and the sidewalk belongs to the city.",
+        "situation_ja": "あなたの地域委員会は、日差しの強い小学校通学路に木陰を作るため市の植樹助成金に応募したいと考えています。すでに近隣住民25名分の署名を集めており、歩道は市が所有しています。",
+        "question": "Which item does your committee still need before submitting the application?",
+        "question_ja": "申請書を提出する前に、委員会がまだ用意しなければならないものはどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Hi, this is Jordan from the Urban Canopy Grant Office calling to clarify our spring application packet. Every community proposal must include at least twenty resident signatures—which most block clubs easily meet—plus a signed maintenance pledge naming three local volunteers willing to water the young trees during their first two dry summers. If you are planting on private apartment property, you must also attach written permission from the building owner; however, proposals located strictly along city-owned sidewalks do not need an ownership letter since our forestry inspectors handle that clearance internally. Please upload all required documents by five p.m. Friday.",
+        "announcement_ja": "こんにちは、都市樹冠助成金事務局のジョーダンです。春の応募書類について補足のご案内です。すべての地域提案には少なくとも20名の住民署名――これはほとんどの町内会が容易に満たせます――に加えて、植樹後の最初の2回の乾燥した夏に若木へ水やりをしてくれる地元ボランティア3名を明記した署名入り維持管理誓約書が必要です。民間アパートの敷地に植える場合は建物所有者の書面許可も添付必須ですが、市有歩道沿いのみを対象とする提案は当課の林業検査官が庁内で確認するため所有承諾書は不要です。金曜午後5時までに必要書類をすべてアップロードしてください。",
+        "choices": [
+          "Five additional signatures from elementary school parents",
+          "A written property-permission letter from the city forestry department",
+          "A signed watering-maintenance pledge listing three local volunteers",
+          "An engineering invoice from a private tree nursery"
+        ],
+        "choices_ja": [
+          "小学校保護者からの追加署名5名分",
+          "市林業課からの書面による所有承諾書",
+          "地元ボランティア3名を明記した署名入り水やり維持管理誓約書",
+          "民間の苗圃からの工事見積書"
+        ],
+        "answer": 3,
+        "explanation": "署名は20名以上の条件を25名で満たしており、市有歩道なので所有承諾書も不要。まだ必要なのは地元ボランティア3名を明記した署名入り水やり維持管理誓約書（signed maintenance pledge）（3）。",
+        "key_vocab": [
+          {
+            "en": "pledge",
+            "ja": "誓約書、約束",
+            "pos": "名詞"
+          },
+          {
+            "en": "clearance",
+            "ja": "許可、認可手続き",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

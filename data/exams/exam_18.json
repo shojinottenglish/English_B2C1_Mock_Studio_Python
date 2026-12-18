@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_18",
+  "exam_number": 18,
+  "title": "第18回 大学中級レベル英語 模擬試験",
+  "theme_tag": "脳コンピュータインターフェース・国際貿易とサプライチェーン強靭化・江戸時代の循環型社会・外来種管理と生態系保全",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "After invasive freshwater mussels clogged regional hydroelectric intakes, port authorities introduced mandatory hull inspections to (   ) the spread of aquatic pests.",
+        "choices": [
+          "accelerate",
+          "endorse",
+          "fabricate",
+          "curtail"
+        ],
+        "answer": 4,
+        "translation": "外来の淡水二枚貝が地域の水力発電所取水口を詰まらせた後、港湾当局は水生害虫の拡散を抑制するため船体検査を義務付けた。",
+        "explanation": "curtail は「（拡散・支出・活動などを）削減する、抑制する、切り詰める」。外来種の拡散を抑える文脈に最適。accelerate（加速する）、endorse（支持する）、fabricate（捏造する）は不適。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "抑制する、削減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "hull",
+            "ja": "船体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Neuroethicists are working with device manufacturers to (   ) rapid commercial innovation in brain-sensing headsets with robust safeguards for mental privacy.",
+        "choices": [
+          "sever",
+          "dismantle",
+          "reconcile",
+          "repudiate"
+        ],
+        "answer": 3,
+        "translation": "神経倫理学者たちは機器メーカーと協力し、脳計測ヘッドセットにおける急速な商業革新と、精神的プライバシーの強固な保護とを両立させようとしている。",
+        "explanation": "reconcile A with B は「AとBを両立させる、調和させる」。商業革新とプライバシー保護という対立しがちな要素を調和させる文脈にぴったり。sever（断ち切る）、dismantle（解体する）、repudiate（拒絶する）は不適。",
+        "key_vocab": [
+          {
+            "en": "reconcile",
+            "ja": "両立させる、調和させる、和解させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "safeguard",
+            "ja": "安全策、保護措置",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Trade analysts cautioned that relying on a single overseas supplier for specialized semiconductor wafers could (   ) domestic medical-device production during geopolitical crises.",
+        "choices": [
+          "jeopardize",
+          "revitalize",
+          "fortify",
+          "subsidize"
+        ],
+        "answer": 1,
+        "translation": "貿易アナリストたちは、特殊な半導体ウエハーを単一の海外供給元に依存することは、地政学的危機の際に国内の医療機器生産を危険にさらしかねないと警告した。",
+        "explanation": "jeopardize は「（計画・生産・安全などを）危険にさらす、危うくする」。単一供給元依存のリスクを述べる文脈に合致。revitalize（活性化する）、fortify（強化する）、subsidize（補助金を出す）は逆意。",
+        "key_vocab": [
+          {
+            "en": "jeopardize",
+            "ja": "危険にさらす、危うくする",
+            "pos": "動詞"
+          },
+          {
+            "en": "geopolitical",
+            "ja": "地政学的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "By sharing open-source neural decoding datasets across universities, the consortium aims to (   ) interdisciplinary collaboration between neuroscientists and rehabilitation therapists.",
+        "choices": [
+          "impede",
+          "alienate",
+          "foster",
+          "suppress"
+        ],
+        "answer": 3,
+        "translation": "大学間でオープンソースの神経解読データセットを共有することにより、そのコンソーシアムは神経科学者とリハビリ療法士との学際的協力を促進することを目指している。",
+        "explanation": "foster は「（協力・成長・革新などを）促進する、育む」。foster collaboration（協力を促す）は学術・ビジネスでの頻出表現。impede（妨げる）、alienate（疎遠にする）、suppress（抑圧する）は逆意。",
+        "key_vocab": [
+          {
+            "en": "foster",
+            "ja": "促進する、育む",
+            "pos": "動詞"
+          },
+          {
+            "en": "interdisciplinary",
+            "ja": "学際的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "The updated maritime treaty will (   ) that all cargo vessels treat ballast water with ultraviolet light before discharging it inside foreign ports.",
+        "choices": [
+          "speculate",
+          "hesitate",
+          "stipulate",
+          "fluctuate"
+        ],
+        "answer": 3,
+        "translation": "改定された海事条約は、すべての貨物船が外国港内でバラスト水を排出する前に紫外線処理を行うことを明確に規定する予定だ。",
+        "explanation": "stipulate は「（条約・契約・規則などが）明記する、規定する」。stipulate that ... の形で法的要件を定める文脈に最適。speculate（推測する）、hesitate（ためらう）、fluctuate（変動する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stipulate",
+            "ja": "（条約・契約で）規定する、明記する",
+            "pos": "動詞"
+          },
+          {
+            "en": "ballast water",
+            "ja": "バラスト水（船の安定用重り水）",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Although assembly factories resumed full shifts within a week, a persistent customs (   ) at the container terminal delayed component deliveries for nearly a month.",
+        "choices": [
+          "bottleneck",
+          "remedy",
+          "dividend",
+          "sanctuary"
+        ],
+        "answer": 1,
+        "translation": "組立工場は1週間以内に通常稼働を再開したものの、コンテナターミナルでの長引く通関のボトルネック（隘路）により部品配送が約1か月遅れた。",
+        "explanation": "bottleneck は「ボトルネック、進行を滞らせる隘路・詰まり」。物流・生産の停滞原因を指す定番語。remedy（治療法・是正策）、dividend（配当）、sanctuary（保護区）は不適。",
+        "key_vocab": [
+          {
+            "en": "bottleneck",
+            "ja": "ボトルネック、進行を妨げる隘路",
+            "pos": "名詞"
+          },
+          {
+            "en": "persistent",
+            "ja": "長引く、持続的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "For patients with severe spinal cord injuries, operating a motorized wheelchair through decoded brain signals can restore a precious sense of personal (   ).",
+        "choices": [
+          "compliance",
+          "fatigue",
+          "autonomy",
+          "obscurity"
+        ],
+        "answer": 3,
+        "translation": "重度の脊髄損傷を持つ患者にとって、解読された脳信号で電動車椅子を操作できることは、かけがえのない個人の自律性（自立感）を取り戻すことにつながる。",
+        "explanation": "autonomy は「自律性、自主性、自立」。患者が自力で移動や操作を行えるようになる文脈に最適。compliance（順守）、fatigue（疲労）、obscurity（無名・不明瞭）は不適。",
+        "key_vocab": [
+          {
+            "en": "autonomy",
+            "ja": "自律性、自立",
+            "pos": "名詞"
+          },
+          {
+            "en": "motorized",
+            "ja": "電動式の、動力付きの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "A: What finally convinced electronics firms to diversify their parts suppliers?\nB: The global port shutdown acted as a powerful (   ) for rethinking just-in-time logistics.",
+        "choices": [
+          "obstacle",
+          "remnant",
+          "symptom",
+          "catalyst"
+        ],
+        "answer": 4,
+        "translation": "A: 電子機器メーカーが部品供給元の分散化に踏み切った決定的なきっかけは何だったのですか。\nB: 世界的な港湾停止が、ジャストインタイム物流を見直す強力な触媒（契機）となったのです。",
+        "explanation": "catalyst は「触媒、変化を促す強力な契機」。act as a catalyst for ...（〜の強力な契機となる）は頻出表現。obstacle（障害）、remnant（残存物）、symptom（症状）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "catalyst",
+            "ja": "触媒、変化を促す契機",
+            "pos": "名詞"
+          },
+          {
+            "en": "diversify",
+            "ja": "多様化する、分散させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "During the Edo period, high prices for woven cotton created a strong financial (   ) for households to mend, resell, and recycle worn garments down to the last scrap.",
+        "choices": [
+          "deterrent",
+          "penalty",
+          "incentive",
+          "burden"
+        ],
+        "answer": 3,
+        "translation": "江戸時代、綿織物の価格が高かったため、各家庭が着古した衣類を端切れの最後まで修繕・転売・再利用する強い経済的動機（インセンティブ）が生まれた。",
+        "explanation": "incentive は「動機づけ、誘因、インセンティブ」。綿布の高値が修繕・再利用を促した経済的理由に最適。deterrent（抑止力）、penalty（罰則）、burden（負担）は逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "incentive",
+            "ja": "動機づけ、誘因、奨励策",
+            "pos": "名詞"
+          },
+          {
+            "en": "garment",
+            "ja": "衣類、衣服",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Ecologists warn that introducing even a single predatory reptile onto an isolated Pacific island can shatter an ecological (   ) shaped over millions of years.",
+        "choices": [
+          "monopoly",
+          "deficit",
+          "hierarchy",
+          "equilibrium"
+        ],
+        "answer": 4,
+        "translation": "生態学者たちは、孤立した太平洋の島に捕食性爬虫類をたった1種持ち込むだけでも、何百万年もかけて形成された生態学的均衡を破壊しかねないと警告している。",
+        "explanation": "equilibrium は「均衡、平衡状態」。ecological equilibrium（生態学的均衡）は環境科学の定番語。monopoly（独占）、deficit（赤字・不足）、hierarchy（階層構造）は不適。",
+        "key_vocab": [
+          {
+            "en": "equilibrium",
+            "ja": "均衡、平衡状態",
+            "pos": "名詞"
+          },
+          {
+            "en": "predatory",
+            "ja": "捕食性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Companies that maintain regional buffer inventories and dual-sourcing agreements proved far more (   ) when extreme weather closed major shipping canals.",
+        "choices": [
+          "fragile",
+          "complacent",
+          "resilient",
+          "erratic"
+        ],
+        "answer": 3,
+        "translation": "地域的な緩衝在庫と複数調達契約を維持していた企業は、異常気象で主要運河が閉鎖された際、はるかに強靭（回復力が高い）であることが実証された。",
+        "explanation": "resilient は「強靭な、危機からの回復力が高い」。緩衝在庫と複数調達を備えた企業の強さにぴったり。fragile（脆い）、complacent（油断した）、erratic（不安定な）は不適。",
+        "key_vocab": [
+          {
+            "en": "resilient",
+            "ja": "強靭な、回復力のある",
+            "pos": "形容詞"
+          },
+          {
+            "en": "buffer inventory",
+            "ja": "緩衝在庫、安全在庫",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Unlike today's electronics, which are frequently discarded once software updates end, handcrafted Edo tools were repaired by itinerant smiths and rarely became (   ).",
+        "choices": [
+          "obsolete",
+          "durable",
+          "indispensable",
+          "versatile"
+        ],
+        "answer": 1,
+        "translation": "ソフトウェア更新が終わると頻繁に廃棄される今日の電子機器とは異なり、江戸の手作り道具は巡回職人によって修繕され、時代遅れになって捨てられることはめったになかった。",
+        "explanation": "obsolete は「時代遅れになった、廃れた、使えなくなった」。現代電子機器の陳腐化との対比に最適。durable（丈夫な）、indispensable（不可欠な）、versatile（多用途の）は文意と逆になる。",
+        "key_vocab": [
+          {
+            "en": "obsolete",
+            "ja": "時代遅れの、廃れた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "itinerant",
+            "ja": "巡回する、渡り歩く",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "The consumer headband was marketed (   ) as a meditation aid, yet privacy investigators discovered that its companion app transmitted raw brainwave logs to advertising brokers.",
+        "choices": [
+          "genuinely",
+          "inadvertently",
+          "exclusively",
+          "ostensibly"
+        ],
+        "answer": 4,
+        "translation": "その消費者向けヘッドバンドは表面上は瞑想補助機器として販売されていたが、プライバシー調査員は連携アプリが生の脳波ログを広告仲介業者へ送信していたことを発見した。",
+        "explanation": "ostensibly は「表面上は、表向きは（実態は異なる含み）」。yet 以下で裏の実態が暴かれる対比構文に完璧に一致する。genuinely（心から）、inadvertently（うっかり）、exclusively（もっぱら）は不適。",
+        "key_vocab": [
+          {
+            "en": "ostensibly",
+            "ja": "表面上は、表向きは",
+            "pos": "副詞"
+          },
+          {
+            "en": "broker",
+            "ja": "仲介業者、ブローカー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "In a landmark clinical trial, a paralyzed volunteer typed sixty-five words per minute using a wireless cortical implant—an (   ) speed for assistive neural technology.",
+        "choices": [
+          "obsolete",
+          "unprecedented",
+          "arbitrary",
+          "intermittent"
+        ],
+        "answer": 2,
+        "translation": "画期的な臨床試験において、麻痺のあるボランティアが無線大脳皮質インプラントを用いて1分間に65語を入力した――これは支援用神経技術として前例のない速度である。",
+        "explanation": "unprecedented は「前例のない、空前の」。画期的な臨床成果（landmark clinical trial）の記録的速度を形容する定番語。obsolete（時代遅れの）、arbitrary（恣意的な）、intermittent（断続的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "unprecedented",
+            "ja": "前例のない、画期的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cortical",
+            "ja": "大脳皮質の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "A: Are the island rangers confident that the invasive ants have been completely eradicated?\nB: Their findings are still (   ); we need two more years of trap surveys to be certain.",
+        "choices": [
+          "definitive",
+          "unanimous",
+          "tentative",
+          "perpetual"
+        ],
+        "answer": 3,
+        "translation": "A: 島のレンジャーたちは外来アリが完全に根絶されたと確信していますか。\nB: 結論はまだ暫定的なものです。確信を得るにはさらに2年間のトラップ調査が必要です。",
+        "explanation": "tentative は「暫定的な、仮の、試験的な」。あと2年間の調査が必要でまだ確定していない状況にぴったり。definitive（決定的な）、unanimous（満場一致の）、perpetual（永続的な）は文意と矛盾する。",
+        "key_vocab": [
+          {
+            "en": "tentative",
+            "ja": "暫定的な、仮の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "eradicate",
+            "ja": "根絶する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Native island birds often lack instinctive behaviors to (   ) mammalian predators because they evolved for millennia in environments free of rats and cats.",
+        "choices": [
+          "ward off",
+          "hand over",
+          "settle down",
+          "bring up"
+        ],
+        "answer": 1,
+        "translation": "島嶼固有の鳥類はネズミやネコのいない環境で何千年も進化してきたため、哺乳類捕食者を撃退する本能的行動を欠いていることが多い。",
+        "explanation": "ward off ... は「（危険・敵・病気などを）撃退する、追い払う、防ぐ」。捕食者から身を守る文脈に最適。hand over（引き渡す）、settle down（落ち着く）、bring up（育てる・話題に出す）は不適。",
+        "key_vocab": [
+          {
+            "en": "ward off",
+            "ja": "撃退する、追い払う、防ぐ",
+            "pos": "句動詞"
+          },
+          {
+            "en": "instinctive",
+            "ja": "本能的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Supply-chain economists emphasize that long-term industrial stability will (   ) transparent data sharing among raw-material miners, shippers, and manufacturers.",
+        "choices": [
+          "refrain from",
+          "dispose of",
+          "look past",
+          "hinge on"
+        ],
+        "answer": 4,
+        "translation": "サプライチェーン経済学者たちは、長期的な産業安定は原材料採掘業者、海運会社、製造業者間での透明なデータ共有にかかっていると強調している。",
+        "explanation": "hinge on ... は「〜次第である、〜にかかっている」（= depend crucially on）。安定性がデータ共有という重要条件に依存する文脈に適合。refrain from（控える）、dispose of（処分する）、look past（見過ごす）は不適。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜にかかっている、〜次第である",
+            "pos": "句動詞"
+          },
+          {
+            "en": "transparent",
+            "ja": "透明な、隠蔽のない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Contemporary urban sustainability designers increasingly (   ) historical craft guilds from Edo-period Japan for inspiration on zero-waste neighborhood repair networks.",
+        "choices": [
+          "run short of",
+          "draw on",
+          "back out of",
+          "give in to"
+        ],
+        "answer": 2,
+        "translation": "現代の都市持続可能性デザイナーたちは、廃棄物ゼロの地域修繕ネットワークの着想を得るため、江戸時代の日本の歴史的な職人ギルドの知恵をますます活用している。",
+        "explanation": "draw on ... は「（知識・経験・先例・資源など）を活用する、参考にする、引き出す」。歴史的先例から着想を得る文脈に最適。run short of（不足する）、back out of（手を引く）、give in to（屈する）は不適。",
+        "key_vocab": [
+          {
+            "en": "draw on",
+            "ja": "〜を活用する、参考にする",
+            "pos": "句動詞"
+          },
+          {
+            "en": "craft guild",
+            "ja": "職人ギルド、同業組合",
+            "pos": "名詞句"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Building Resilience into Global Supply Chains",
+        "paragraphs": [
+          "For nearly four decades, multinational manufacturers perfected \"just-in-time\" supply chains engineered to squeeze out every excess dollar of warehousing cost. Parts crossed oceans on tightly synchronized container schedules, arriving at assembly lines hours before installation. While this lean model lowered consumer prices for electronics, vehicles, and apparel, recent global shocks—including pandemic factory closures, drought-parched shipping canals, and regional trade disputes—exposed its hidden fragility. Because companies held minimal safety stock and relied on single-country clusters for specialized components, a localized disruption in one industrial port could ( 19 ).",
+          "In response, corporate boards and national trade ministries are redesigning logistics around resilience rather than pure cost minimization. Many manufacturers now pursue \"China-plus-one\" or \"nearshoring\" strategies, splitting production across multiple countries closer to end markets so no single storm or export restriction halts final assembly. Simultaneously, firms are investing in real-time digital mapping tools that trace not only their primary contractors, but also second- and third-tier sub-suppliers providing raw chemicals or precision alloys. By identifying hidden choke points early, logistics teams can ( 20 ).",
+          "Yet strengthening supply chains carries unavoidable economic trade-offs that challenge executives and consumers alike. Maintaining duplicate tooling, leasing regional warehouses, and certifying backup factories require substantial capital that inevitably raises unit production costs. Furthermore, economists caution that sweeping attempts to bring every manufacturing stage strictly within national borders can backfire: if a domestic earthquake or labor shortage hits an insulated economy, firms lose the flexibility of global alternatives. True trade resilience therefore lies not in rigid isolation, but in ( 21 )."
+        ],
+        "paragraph_translations": [
+          "約40年間、多国籍製造企業は倉庫保管コストの無駄を1ドル残らず削ぎ落とすよう設計された「ジャストインタイム」サプライチェーンを磨き上げてきた。部品は綿密に同期されたコンテナ輸送日程で海を渡り、取り付けの数時間前に組立ラインへ届いた。この無駄のないモデルは電子機器、自動車、衣料品の消費者価格を押し下げた一方、パンデミックによる工場閉鎖、干ばつで水位低下した運河、地域貿易摩擦といった近年の世界的衝撃は、その隠れた脆さを露呈させた。企業が最小限の安全在庫しか持たず特殊部品を単一国の集積地に依存していたため、ある工業港での局所的な混乱が（ 19 ）。",
+          "これに対応し、企業経営陣や各国の貿易省庁は純粋なコスト最小化ではなく強靭性を軸に物流を再設計している。多くの製造業者は現在「チャイナ・プラス・ワン」や「ニアショアリング」戦略を進め、単一の嵐や輸出規制で最終組立が止まらないよう最終消費地に近い複数国へ生産を分散している。同時に企業は、一次請負業者だけでなく原材料化学薬品や精密合金を供給する二次・三次下請け業者まで追跡するリアルタイムのデジタル可視化ツールに投資している。隠れた隘路を早期に特定することで、物流チームは（ 20 ）。",
+          "しかしサプライチェーンの強化には、経営者と消費者の双方に課題を突きつける避けがたい経済的トレードオフが伴う。重複する金型設備の維持、地域倉庫の賃借、予備工場の認証には多額の資本が必要となり、不可避的に製品単価を押し上げる。さらに経済学者は、すべての製造工程を厳格に自国内へ戻そうとする全面的な試みは裏目に出かねないと警告する。孤立した経済圏を国内の地震や人手不足が襲えば、企業は国際的な代替手段の柔軟性を失うからである。したがって真の貿易強靭性は硬直的な孤立ではなく、（ 21 ）にある。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "paralyze assembly plants across several continents within weeks",
+              "cut ocean freight charges by half for regional retailers",
+              "persuade competitors to eliminate all safety inventories",
+              "simplify customs paperwork at major container terminals"
+            ],
+            "choices_ja": [
+              "数週間以内に複数大陸の組立工場を麻痺させかねなかった",
+              "地域小売業者の海上運賃を半減させた",
+              "競合他社に安全在庫を全廃するよう説得した",
+              "主要コンテナターミナルの通関書類を簡素化した"
+            ],
+            "answer": 1,
+            "explanation": "ジャストインタイムの隠れた脆さを説明する文脈。安全在庫が最小で単一国に依存していたため、1つの港での局所混乱が「数週間以内に複数大陸の組立工場を麻痺させる」ことにつながる。選択肢1が的確。",
+            "key_vocab": [
+              {
+                "en": "paralyze",
+                "ja": "麻痺させる、機能停止に陥らせる",
+                "pos": "動詞"
+              },
+              {
+                "en": "fragility",
+                "ja": "脆さ、脆弱性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "replace all ocean vessels with domestic highway freight",
+              "reroute orders and activate backup suppliers before shortages cascade",
+              "freeze production schedules for an entire fiscal year",
+              "conceal raw-material origins from regulatory inspectors"
+            ],
+            "choices_ja": [
+              "すべての外航船を国内の高速道路貨物に置き換えられる",
+              "不足が連鎖する前に発注先を切り替え予備供給元を稼働できる",
+              "会計年度全体を通じて生産計画を凍結できる",
+              "原材料の原産地を規制検査官から隠蔽できる"
+            ],
+            "answer": 2,
+            "explanation": "二次・三次下請けまでデジタル可視化して隠れた隘路（choke points）を早期に特定する利点。不足が連鎖する前に「発注先を切り替え予備供給元を稼働できる」とする選択肢2が最も論理的。",
+            "key_vocab": [
+              {
+                "en": "choke point",
+                "ja": "隘路、物流の要衝・詰まり箇所",
+                "pos": "名詞句"
+              },
+              {
+                "en": "nearshoring",
+                "ja": "ニアショアリング（近隣国への生産拠点移管）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "banning all cross-border component trade permanently",
+              "returning entirely to zero-inventory single-factory sourcing",
+              "diversified international partnerships backed by prudent reserves",
+              "subsidizing shipping firms regardless of canal delays"
+            ],
+            "choices_ja": [
+              "国境を越えた部品貿易を永久に全面禁止すること",
+              "無在庫の単一工場調達へ完全に回帰すること",
+              "慎重な予備在庫に裏打ちされた多様な国際パートナーシップ",
+              "運河遅延にかかわらず海運会社に補助金を出し続けること"
+            ],
+            "answer": 3,
+            "explanation": "硬直的な自国孤立（rigid isolation）と対比される結論。「慎重な予備在庫に裏打ちされた多様な国際パートナーシップ」とする選択肢3が段落全体の論理を完璧に締めくくる。",
+            "key_vocab": [
+              {
+                "en": "backfire",
+                "ja": "裏目に出る、逆効果になる",
+                "pos": "動詞"
+              },
+              {
+                "en": "insulated",
+                "ja": "孤立した、外部から遮断された",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Managing Invasive Species in Island Ecosystems",
+        "paragraphs": [
+          "Oceanic islands account for barely five percent of Earth's landmass, yet they harbor nearly twenty percent of all known bird, reptile, and plant species. Because island wildlife evolved in geographic isolation over millennia, many native species lost defensive traits against mainland predators and competitors. Once global shipping and air travel connected remote archipelagos to continental ports, however, stowaway rats, feral goats, fast-spreading vines, and predatory snakes arrived with devastating speed. Today, invasive non-native species represent the single leading driver of documented extinctions on islands, often ( 22 ) before conservationists even notice their arrival.",
+          "Historically, wildlife agencies relied on labor-intensive trapping, fencing, and selective chemical baits to clear small uninhabited islands of invasive mammals. Several high-profile projects—from sub-Antarctic South Georgia to subtropical islets in the Pacific—achieved dramatic rebounds: once introduced rodents were removed, burrowing seabirds returned in tens of thousands, bringing ocean nutrients that revived native coastal forests. Yet on larger inhabited islands with dense towns, agricultural orchards, and steep volcanic ridges, conventional eradication techniques frequently fail because ( 23 ).",
+          "Consequently, conservation biologists are expanding their toolkit beyond traditional traps toward biosecurity screening, environmental DNA sampling, and carefully tested biological controls. By filtering tiny genetic traces from harbor water or soil swabs, rangers can now detect invasive frogs or beetles while populations remain small enough to contain. At the same time, scientists stress that high-tech monitoring must be paired with sustained public engagement. Because ornamental gardening, pet releases, and contaminated hiking boots remain common entry pathways, protecting fragile island biodiversity ultimately depends on ( 24 )."
+        ],
+        "paragraph_translations": [
+          "海洋島は地球の陸地面積のわずか5％を占めるに過ぎないが、既知の鳥類・爬虫類・植物種の約20％を育んでいる。島嶼の野生生物は何千年もの地理的孤立のなかで進化してきたため、多くの固有種は本土の捕食者や競争種に対する防御形質を失っている。しかし国際海運や航空網が遠隔の群島を大陸の港と結びつけると、密航ネズミ、野生化ヤギ、急速に広がるつる植物、捕食性ヘビが壊滅的な速さで上陸した。今日、侵略的外来種は島嶼における記録上の絶滅の最大の要因となっており、保全専門家が到来に気づく前にさえしばしば（ 22 ）。",
+          "歴史的に野生生物保護機関は、小さな無人島から外来哺乳類を一掃するため、人手を要する罠掛け、柵設置、選択的化学毒餌に頼ってきた。亜南極のサウスジョージア島から太平洋の亜熱帯小島に至る複数の注目プロジェクトは劇的な回復を遂げた。移入されたネズミ類を駆除すると、巣穴を掘る海鳥が数万羽規模で戻り、海の栄養分を運んで固有の沿岸林を再生させたのである。しかし人口密集地や果樹園、険しい火山稜線のある大きな有人島では、従来の根絶手法はしばしば失敗する。なぜなら（ 23 ）からである。",
+          "そのため保全生物学者は、従来の罠を超えてバイオセキュリティ検疫、環境DNAサンプリング、慎重に検証された生物的防除へと手段を広げている。港の海水や土壌拭い液から微細な遺伝的痕跡をろ過することで、レンジャーは現在、個体群が封じ込め可能なほど小さいうちに外来のカエルや甲虫を検出できる。同時に科学者たちは、先端監視技術は継続的な市民参加と組み合わせなければならないと強調する。観賞用園芸、ペットの遺棄、土の付いた登山靴が依然として一般的な侵入経路であるため、脆弱な島の生物多様性を守ることは結局のところ（ 24 ）にかかっている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "outcompeting native flora and collapsing local food webs",
+              "increasing genetic diversity among endangered flightless birds",
+              "helping coastal forests absorb excess ocean salt rapidly",
+              "reducing commercial cargo volumes at continental ports"
+            ],
+            "choices_ja": [
+              "固有植物を駆逐し地域の食物網を崩壊させている",
+              "絶滅危惧の飛べない鳥の遺伝的多様性を高めている",
+              "沿岸林が過剰な海塩を急速に吸収するのを助けている",
+              "大陸港湾での商業貨物量を減少させている"
+            ],
+            "answer": 1,
+            "explanation": "侵略的外来種が島嶼の絶滅の最大要因となっている壊滅的影響を述べる箇所。「固有植物を駆逐し地域の食物網を崩壊させている」とする選択肢1が文脈に完璧に一致する。",
+            "key_vocab": [
+              {
+                "en": "archipelago",
+                "ja": "群島、列島",
+                "pos": "名詞"
+              },
+              {
+                "en": "stowaway",
+                "ja": "密航者（転じて荷物に紛れ込んだ外来生物）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "seabirds refuse to nest near volcanic mountain ridges",
+              "complete removal risks harming pets, crops, and inaccessible terrain pockets",
+              "chemical baits become completely ineffective near salt water",
+              "island residents generally prefer keeping feral goats inside orchards"
+            ],
+            "choices_ja": [
+              "海鳥が火山稜線の近くに営巣するのを拒むから",
+              "完全駆除はペットや作物への悪影響や到達困難な地形の取り残しリスクを伴うから",
+              "化学毒餌は海水の近くでは完全に効力を失うから",
+              "島民が一般に果樹園の中で野生化ヤギを飼うことを好むから"
+            ],
+            "answer": 2,
+            "explanation": "直前の dense towns, agricultural orchards, and steep volcanic ridges（人口密集地、果樹園、険しい火山稜線）という有人島特有の制約を受け、「ペットや作物への悪影響や到達困難箇所の取り残しリスク」を説明する選択肢2が論理的につながる。",
+            "key_vocab": [
+              {
+                "en": "feral",
+                "ja": "野生化した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "rodent",
+                "ja": "げっ歯類（ネズミ類）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "halting all scientific fieldwork across oceanic archipelagos",
+              "relying solely on chemical fencing around national parks",
+              "replacing native island forests with hardier mainland trees",
+              "preventing new introductions through everyday citizen vigilance"
+            ],
+            "choices_ja": [
+              "海洋群島全域でのあらゆる科学野外調査を停止すること",
+              "国立公園周囲の化学的柵のみに頼ること",
+              "固有の島嶼林をより丈夫な本土の樹木に植え替えること",
+              "日々の市民の警戒心によって新たな侵入自体を未然に防ぐこと"
+            ],
+            "answer": 4,
+            "explanation": "観賞用園芸、ペットの遺棄、登山靴の付着土といった市民の日常行動が侵入経路であるという直前の記述を受け、「日々の市民の警戒心によって新たな侵入を未然に防ぐこと」とする選択肢4が的確。",
+            "key_vocab": [
+              {
+                "en": "vigilance",
+                "ja": "警戒、注意深さ",
+                "pos": "名詞"
+              },
+              {
+                "en": "ornamental",
+                "ja": "観賞用の、装飾用の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "The Circular Economy of Edo-Period Japan",
+        "paragraphs": [
+          "By the early eighteenth century, Edo—modern-day Tokyo—had grown into one of the most populous metropolises on Earth, housing more than one million residents within a tightly bounded urban footprint. Because Japan's rulers severely restricted overseas trade and the archipelago possessed limited arable land and mineral reserves, Edo could not rely on cheap imported raw materials or sprawling peripheral landfills. Instead, economic scarcity combined with ingenious civic organization produced a remarkably self-sustaining circular economy in which nearly every household byproduct—from metal scraps and wax drippings to human waste—retained measurable commercial value.",
+          "Nowhere was this resource loop more vivid than in Edo's clothing and paper industries. Hand-woven cotton kimonos were costly investments worn for decades, altered as children grew, and traded through specialized secondhand garment districts. Once a robe became too frayed to mend, families stitched the sturdy panels into cleaning cloths or bedding, and final tattered rags were purchased by itinerant collectors who sold them to papermakers. Similarly, spent paper from merchant ledgers and woodblock prints was pulped and recast into lower-grade \"reborn paper\" (sukigaeshi), recognizable by its pale gray tint from recycled ink, for wrapping parcels and lining sliding doors.",
+          "Even urban sanitation functioned as a profitable agricultural supply chain rather than a municipal disposal expense. Rather than dumping household sewage into rivers—a practice that fueled deadly cholera outbreaks in contemporaneous European capitals—Edo's landlords collected night soil in sealed barrels and sold it to boatmen representing suburban vegetable farmers. Remarkably, fertilizer prices varied by neighborhood wealth: waste from affluent samurai quarters commanded higher bids because residents consumed richer protein diets, yielding superior nutrients for nearby radish and cabbage farms.",
+          "Environmental historians caution against romanticizing Edo society as an effortless ecological utopia. Its zero-waste discipline arose largely from material deprivation, rigid class hierarchies, and backbreaking manual labor rather than modern environmental idealism. Yet studying how Edo's repair guilds—tinkers who mended cracked pottery with lacquer, umbrella re-oilers, and ash buyers who supplied dyers—embedded durability into everyday commerce offers valuable lessons today. It reminds contemporary cities that circular economies flourish not merely through voluntary consumer slogans, but when repair and reuse are built directly into accessible local markets."
+        ],
+        "paragraph_translations": [
+          "18世紀初頭までに、江戸――現在の東京――は狭い都市域に100万人以上を擁する地球上で最も人口の多い大都市の一つへと成長していた。日本の支配者が海外貿易を厳しく制限しており、列島には限られた耕地と鉱物資源しかなかったため、江戸は安価な輸入原材料や広大な郊外埋立地に頼ることができなかった。その代わりに、経済的希少性と巧みな都市組織が結びつき、金属くずやロウの垂れかすから人の排泄物に至るまで、ほぼすべての家庭副産物が明確な商業的価値を保持する驚くほど自立的な循環型経済が生み出された。",
+          "この資源循環が最も鮮やかに表れていたのは江戸の衣類および製紙産業であった。手織りの綿着物は高価な投資であり、何十年も着用され、子どもの成長に合わせて仕立て直され、専門の古着街で取引された。修繕できないほど擦り切れると、家庭は丈夫な布地を雑巾や寝具に縫い直し、最後のぼろ切れは巡回の回収業者が買い取って製紙業者へ売り渡した。同様に、商家の帳簿や浮世絵木版画の古紙も繊維にほぐされ、再生インクによる淡い灰色が特徴の「漉き返し紙」へと再生され、荷物包装や襖の下張りに使われた。",
+          "都市衛生でさえ、自治体の廃棄コストではなく収益性の高い農業供給網として機能していた。同時代のヨーロッパの首都で致死的なコレラ流行を引き起こしたような河川への生活汚水投棄ではなく、江戸の家主たちは密閉樽に下肥を集め、郊外の野菜農家を代理する船頭に売却した。驚くべきことに、肥料価格は地域の富裕度によって異なっていた。富裕な武家屋敷の下肥は住民がより豊富なタンパク質食を摂っていたため高い値がつき、近郊の大根や菜類の農地に優れた栄養をもたらしたのである。",
+          "環境史家たちは、江戸社会を手軽な生態学的ユートピアとして美化しすぎないよう戒めている。その廃棄物ゼロの規律は、現代的な環境理想主義というよりも、主に物質的欠乏、厳格な身分制度、過酷な肉体労働から生じたものであった。しかし、漆で割れた陶器を直す焼き継ぎ屋、傘の張り替え職人、染物屋へ灰を供給する灰買いといった江戸の修繕業者がいかにして耐久性を日常商業に組み込んでいたかを学ぶことは、今日に貴重な教訓を与える。循環型経済は単なる消費者の自主的スローガンではなく、修繕と再利用が身近な地域市場へ直接組み込まれて初めて花開くことを、現代都市に思い出させてくれるのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to the first paragraph, what conditions pushed Edo to develop a circular resource system?",
+            "question_ja": "第1段落によると、どのような条件が江戸に循環型資源システムを発達させる要因となりましたか。",
+            "choices": [
+              "Strict limits on foreign trade alongside scarce farmland and minerals",
+              "Generous government subsidies paid to European recycling guilds",
+              "Abundant underground coal deposits discovered beneath the city",
+              "Low urban population density that allowed large rural landfills"
+            ],
+            "choices_ja": [
+              "海外貿易の厳格な制限と乏しい耕地・鉱物資源",
+              "ヨーロッパのリサイクルギルドへ支払われた手厚い政府補助金",
+              "都市の地下で発見された豊富な石炭鉱床",
+              "広大な地方埋立地を可能にした低い都市人口密度"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 1: 'Because Japan's rulers severely restricted overseas trade and the archipelago possessed limited arable land and mineral reserves, Edo could not rely on cheap imported raw materials or sprawling peripheral landfills.'",
+            "explanation": "第1段落に「海外貿易の厳格な制限、限られた耕地と鉱物資源（restricted overseas trade and ... limited arable land and mineral reserves）」により輸入原材料や大規模埋立地に頼れなかったことが挙げられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "arable",
+                "ja": "耕作に適した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "sprawling",
+                "ja": "無秩序に広がる、広大な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why did night soil from wealthy samurai districts sell for higher prices than that from poorer areas?",
+            "question_ja": "富裕な武家屋敷地区の下肥が貧しい地区のものより高値で取引されたのはなぜですか。",
+            "choices": [
+              "Samurai landlords delivered the sealed barrels directly to farms themselves.",
+              "Richer protein diets produced more nutrient-dense fertilizer for crops.",
+              "Suburban boatmen were legally required to bid first in samurai wards.",
+              "It contained recycled ash used by nearby silk dyers."
+            ],
+            "choices_ja": [
+              "武家の家主が自ら密閉樽を農場へ直接配達したから。",
+              "より豊かなタンパク質食により作物向けにより栄養価の高い肥料になったから。",
+              "郊外の船頭はまず武家地区で入札するよう法律で義務付けられていたから。",
+              "近隣の絹染物屋が使う再生灰が含まれていたから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'waste from affluent samurai quarters commanded higher bids because residents consumed richer protein diets, yielding superior nutrients for nearby radish and cabbage farms.'",
+            "explanation": "第3段落で「住民がより豊かなタンパク質食を摂っていたため近郊農地に優れた栄養をもたらした（consumed richer protein diets, yielding superior nutrients）」ことが高値の理由として述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "command a higher bid",
+                "ja": "より高い入札価格がつく",
+                "pos": "熟語"
+              },
+              {
+                "en": "contemporaneous",
+                "ja": "同時代の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What key lesson do environmental historians draw from Edo's circular economy in the final paragraph?",
+            "question_ja": "最終段落で、環境史家たちは江戸の循環型経済からどのような重要な教訓を引き出していますか。",
+            "choices": [
+              "Modern cities should restore Edo's social hierarchy to reduce household trash.",
+              "Zero-waste habits succeed mainly when consumers adopt environmental idealism.",
+              "Circular systems thrive when repair and reuse are woven into practical local markets.",
+              "Handcrafted lacquer repairs are cheaper than modern industrial manufacturing."
+            ],
+            "choices_ja": [
+              "現代都市は家庭ごみを減らすため江戸の身分制度を復活させるべきだ。",
+              "廃棄物ゼロの習慣は主に消費者が環境理想主義を受け入れたときに成功する。",
+              "循環システムは修繕と再利用が実用的な地域市場に組み込まれてこそ繁栄する。",
+              "手作業の漆修繕は現代の工業製造より安価である。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'circular economies flourish not merely through voluntary consumer slogans, but when repair and reuse are built directly into accessible local markets.'",
+            "explanation": "最終段落で、江戸を理想化しすぎぬよう注意しつつも、「循環型経済は消費者の自主的スローガンだけでなく、修繕と再利用が身近な地域市場に直接組み込まれることで繁栄する」という現代への教訓を導いている。選択肢3が的確。",
+            "key_vocab": [
+              {
+                "en": "romanticize",
+                "ja": "美化する、ロマンチックに描く",
+                "pos": "動詞"
+              },
+              {
+                "en": "deprivation",
+                "ja": "欠乏、困窮",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Brain-Computer Interfaces: Clinical Breakthroughs and Neural Ethics",
+        "paragraphs": [
+          "For decades, establishing a direct communication link between the human brain and external software belonged strictly to science fiction. Yet over the past ten years, rapid advances in microelectronics and machine learning have transformed brain-computer interfaces—or BCIs—into working clinical tools. By translating patterns of electrical brain activity into digital commands, experimental BCIs now allow individuals with severe paralysis or neurodegenerative diseases to move robotic arms, control computer cursors, and synthesize audible speech merely by imagining physical movements or attempted articulation.",
+          "Current BCI designs fall broadly into two technical camps, each involving a sharp trade-off between signal fidelity and surgical risk. Invasive interfaces place microscopic electrode arrays directly on or inside the cerebral cortex through brain surgery. Because these sensors sit fractions of a millimeter from firing neurons, they capture crisp, high-bandwidth signals capable of decoding dozens of intended words per minute. However, surgical implantation carries risks of infection, tissue scarring that gradually weakens signal quality, and complex maintenance if hardware fails. Non-invasive systems—such as electroencephalography (EEG) caps worn on the scalp—eliminate surgical danger entirely, yet the human skull blurs faint electrical currents, limiting accuracy to simpler tasks like selecting menu icons or monitoring drowsiness.",
+          "Recently, biomedical engineers have pursued a middle path known as minimally invasive endovascular BCIs. Rather than opening the skull, physicians thread a tiny mesh-like stent equipped with sensors upward through a blood vessel in the neck until it rests inside a vein adjacent to the motor cortex. Once deployed, the device records neural intentions safely from within the vascular wall. Although its bandwidth currently trails deep cortical implants, early trials show stable multi-year operation without open-brain surgery, suggesting a more scalable clinical route for patients worldwide.",
+          "As hardware matures and consumer technology firms begin developing non-invasive neural earbuds and headbands for gaming, workplace focus tracking, and hands-free typing, legal scholars warn that existing privacy laws are woefully outdated. Conventional data regulations protect banking records, search histories, and fingerprints, but rarely address \"neural data\"—raw electrical signals that could inadvertently reveal emotional fatigue, hidden cognitive biases, early signs of neurological illness, or subconscious reactions to advertisements. Without strict statutory protections, critics fear employers or commercial platforms might pressure users into sharing brain metrics under vague terms of service.",
+          "Ethicists also raise deeper philosophical concerns regarding personal agency and social equity. When predictive AI algorithms autocomplete a user's imagined speech or filter noisy neural signals, determining where human intention ends and machine inference begins becomes unexpectedly blurred. Moreover, if future assistive implants eventually evolve into costly cognitive enhancers available only to affluent buyers, societies could face a novel biological divide. Navigating the BCI frontier will therefore demand proactive international standards that protect \"neurorights\"—cognitive liberty and mental privacy—while ensuring transformative medical therapies remain accessible to the patients who need them most."
+        ],
+        "paragraph_translations": [
+          "何十年もの間、人間の脳と外部ソフトウェアの間に直接的な通信リンクを確立することは完全にSFの領域に属していた。しかし過去10年間で、微細電子工学と機械学習の急速な進歩により、脳コンピュータインターフェース（BCI）は実用的な臨床ツールへと変貌した。脳の電気活動パターンをデジタル命令へと変換することで、実験的BCIは現在、重度の麻痺や神経変性疾患を持つ人々が、身体動作や発話試行を頭の中で思い描くだけでロボットアームを動かし、コンピュータカーソルを操作し、音声を合成することを可能にしている。",
+          "現在のBCI設計は大きく2つの技術陣営に分かれており、それぞれが信号精度と外科的リスクの鋭いトレードオフを抱えている。侵襲型インターフェースは開頭手術によって微小電極アレイを大脳皮質の表面または内部に直接配置する。センサーが発火するニューロンから1ミリに満たない距離にあるため、1分間に数十語の意図された言葉を解読できる鮮明で高帯域な信号を捉えられる。しかし外科的埋め込みには感染症のリスク、信号品質を徐々に劣化させる組織瘢痕化、ハードウェア故障時の複雑な保守といった課題が伴う。一方、頭皮に装着する脳波（EEG）キャップのような非侵襲型システムは手術の危険を完全に排除するものの、人間の頭蓋骨が微弱な電流をぼかしてしまうため、精度はメニューアイコン選択や眠気監視といったより単純な作業に制限される。",
+          "近年、生体医工学者は低侵襲の血管内BCIという中間路線を追求している。頭蓋骨を開く代わりに、医師はセンサーを備えた極小の網状ステントを首の血管から上方へ通し、運動野に隣接する静脈内に留置する。展開されると、装置は血管壁の内側から安全に神経意図を記録する。帯域幅は現時点で深部皮質インプラントに及ばないものの、初期臨床試験では開頭手術なしで複数年にわたる安定動作が示されており、世界中の患者にとってより普及しやすい臨床ルートを示唆している。",
+          "ハードウェアが成熟し、消費者向けテクノロジー企業がゲーム、職場の集中度追跡、ハンズフリー入力用の非侵襲型神経イヤホンやヘッドバンドの開発を始めるにつれ、法学者たちは既存のプライバシー法が甚だしく時代遅れであると警告している。従来のデータ規制は銀行記録、検索履歴、指紋を保護するが、「神経データ」――すなわち感情的疲労、隠れた認知バイアス、神経疾患の初期兆候、広告への無意識の反応を意図せず露呈し得る生の電気信号――を扱うことはめったにない。厳格な法定保護がなければ、雇用主や商業プラットフォームが曖昧な利用規約のもとで利用者に脳指標の共有を迫る恐れがあると批判派は懸念している。",
+          "倫理学者たちはまた、個人の主体性と社会的公平性に関するより深い哲学的懸念も提起している。予測AIアルゴリズムが利用者の想像した発話を自動補完したり雑音の多い神経信号をフィルタリングしたりするとき、人間の意図がどこで終わり機械の推論がどこから始まるかの境界が思いがけず曖昧になる。さらに、将来の支援インプラントがいずれ裕福な購買層のみが利用できる高価な認知増強装置へと進化すれば、社会は新たな生物学的格差に直面しかねない。したがってBCIの最前線を舵取りするには、認知の自由や精神的プライバシーといった「ニューロライツ（神経権利）」を守りつつ、革新的な医療療法を最も必要とする患者が利用できるよう保証する先見的な国際基準が不可欠となる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the second paragraph, why do non-invasive EEG headsets have lower decoding accuracy than surgical implants?",
+            "question_ja": "第2段落によると、非侵襲型EEGヘッドセットの解読精度が外科的インプラントより低いのはなぜですか。",
+            "choices": [
+              "Scalp sensors cause tissue scarring within a few months of wear.",
+              "The skull distorts faint electrical brain signals before they reach external sensors.",
+              "Non-invasive devices cannot connect wirelessly to modern machine-learning software.",
+              "EEG caps only function when users speak their commands aloud."
+            ],
+            "choices_ja": [
+              "頭皮センサーが数か月の装着で組織瘢痕化を引き起こすから。",
+              "頭蓋骨が外部センサーに届く前に微弱な脳の電気信号をぼかしてしまうから。",
+              "非侵襲型機器は現代の機械学習ソフトに無線接続できないから。",
+              "EEGキャップは利用者が命令を声に出して発話したときにしか機能しないから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Non-invasive systems—such as electroencephalography (EEG) caps worn on the scalp—eliminate surgical danger entirely, yet the human skull blurs faint electrical currents, limiting accuracy'",
+            "explanation": "第2段落に「人間の頭蓋骨が微弱な電流をぼかしてしまうため精度が制限される（the human skull blurs faint electrical currents, limiting accuracy）」と明記されている。選択肢2が正解。1は侵襲型のリスク。",
+            "key_vocab": [
+              {
+                "en": "fidelity",
+                "ja": "忠実度、精度",
+                "pos": "名詞"
+              },
+              {
+                "en": "scarring",
+                "ja": "瘢痕化、傷跡が残ること",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What advantage of endovascular BCIs is highlighted in the third paragraph?",
+            "question_ja": "第3段落では、血管内BCIのどのような利点が強調されていますか。",
+            "choices": [
+              "They achieve higher signal bandwidth than deep cortical electrode arrays.",
+              "They can be inserted through a blood vessel without opening the skull and work reliably for years.",
+              "They are worn externally behind the ear like ordinary wireless headphones.",
+              "They completely eliminate the need for physicians during device deployment."
+            ],
+            "choices_ja": [
+              "深部皮質電極アレイよりも高い信号帯域幅を達成している点。",
+              "頭蓋骨を開かずに血管経由で留置でき、複数年にわたり安定動作する点。",
+              "通常の無線イヤホンのように耳の後ろに外付け装着できる点。",
+              "装置留置の際に医師を完全に不要にする点。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'Rather than opening the skull, physicians thread a tiny mesh-like stent ... through a blood vessel ... early trials show stable multi-year operation without open-brain surgery'",
+            "explanation": "第3段落では、開頭手術なしで首の血管からステント型センサーを留置し、初期試験で複数年の安定動作を示している点が強調されている。選択肢2が正確。1は本文の「帯域幅は深部皮質インプラントに及ばない（trails deep cortical implants）」と逆。",
+            "key_vocab": [
+              {
+                "en": "endovascular",
+                "ja": "血管内の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "scalable",
+                "ja": "拡大普及しやすい、拡張性のある",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why do legal scholars consider current privacy regulations inadequate for consumer BCI devices?",
+            "question_ja": "法学者たちが現行のプライバシー規制を消費者向けBCI機器に対して不十分だと考えるのはなぜですか。",
+            "choices": [
+              "Existing laws ban all consumer gaming companies from testing neural headsets.",
+              "Most regulations overlook raw neural signals that can expose health, emotions, or biases.",
+              "Employers are already legally barred from reading employees' emails or search logs.",
+              "Fingerprint scanners are no longer permitted inside modern corporate offices."
+            ],
+            "choices_ja": [
+              "現行法がすべてのゲーム企業による神経ヘッドセット試験を禁止しているから。",
+              "大半の規制が健康状態・感情・偏見を露呈し得る生の神経信号を対象外にしているから。",
+              "雇用主が従業員のメールや検索履歴を読むことがすでに法的に禁じられているから。",
+              "現代の企業オフィス内で指紋スキャナーの使用が許可されなくなったから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Conventional data regulations ... rarely address \"neural data\"—raw electrical signals that could inadvertently reveal emotional fatigue, hidden cognitive biases, early signs of neurological illness'",
+            "explanation": "第4段落で、従来のデータ規制は感情的疲労・認知バイアス・神経疾患の初期兆候などを意図せず暴き得る「神経データ」をほとんどカバーしていないと警告されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "statutory",
+                "ja": "法定の、法律で定められた",
+                "pos": "形容詞"
+              },
+              {
+                "en": "woefully",
+                "ja": "甚だしく、嘆かわしいほど",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What concern about personal agency is raised in the final paragraph?",
+            "question_ja": "最終段落では、個人の主体性に関してどのような懸念が提起されていますか。",
+            "choices": [
+              "Patients may forget how to use conventional keyboards after receiving an implant.",
+              "AI algorithms filling in neural signals may blur the line between human intent and machine guesses.",
+              "International standards will slow down clinical trials for paralyzed volunteers permanently.",
+              "Affluent consumers will lose interest in medical rehabilitation devices."
+            ],
+            "choices_ja": [
+              "インプラントを受けた患者が従来のキーボードの使い方を忘れてしまうかもしれないこと。",
+              "神経信号を補完するAIアルゴリズムが人間の意図と機械の推測の境界を曖昧にし得ること。",
+              "国際基準が麻痺患者向け臨床試験を永久に遅らせること。",
+              "裕福な消費者が医療リハビリ機器への関心を失うこと。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 5: 'When predictive AI algorithms autocomplete a user's imagined speech or filter noisy neural signals, determining where human intention ends and machine inference begins becomes unexpectedly blurred.'",
+            "explanation": "最終段落で、予測AIが想像された発話を自動補完・ノイズ処理すると「人間の意図がどこで終わり機械の推論がどこから始まるか」が曖昧になるという主体性の問題が提起されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "agency",
+                "ja": "主体性、行為能力",
+                "pos": "名詞"
+              },
+              {
+                "en": "inference",
+                "ja": "推論、推定",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Following severe international shipping disruptions, port bottlenecks, and rising geopolitical tensions, many large manufacturers are rethinking decades of distant offshore production. Rather than concentrating factories in a single low-cost region, corporate executives are increasingly adopting \"nearshoring\" by relocating assembly lines to neighboring countries and diversifying their networks of parts suppliers.",
+        "Advocates argue that shorter, geographically varied supply chains deliver critical operational advantages for global industries. Moving production closer to consumer markets trims maritime transit times, lowers exposure to canal blockages or ocean freight spikes, and enables engineering teams in similar time zones to resolve quality glitches rapidly. Moreover, maintaining alternative suppliers across multiple nations prevents a localized natural disaster or trade dispute from halting factory output completely.",
+        "Nevertheless, restructuring entrenched global logistics carries substantial financial and practical drawbacks for businesses and shoppers alike. Building regional plants, hiring trained local technicians, and operating duplicate facilities require massive capital outlays that often drive up retail prices for everyday consumer goods. Economists also warn that nearby nations may lack the dense supplier ecosystems and specialized infrastructure needed for complex electronics, limiting how swiftly companies can decouple from established manufacturing hubs."
+      ],
+      "source_translations": [
+        "深刻な国際海運の混乱、港湾ボトルネック、高まる地政学的緊張を受け、多くの大手製造業者が何十年も続いた遠隔地でのオフショア生産を見直している。単一の低コスト地域に工場を集中させるのではなく、企業経営陣は近隣国へ組立ラインを移す「ニアショアリング」を採用し、部品供給元のネットワークを分散させる動きを強めている。",
+        "賛成派は、より短く地理的に分散されたサプライチェーンが世界産業に不可欠な運用上の利点をもたらすと主張する。消費市場の近くへ生産を移せば海上輸送時間が短縮され、運河封鎖や海上運賃高騰への露出が減り、近い時間帯にいる技術チームが品質不具合を迅速に解決できる。さらに、複数国に代替供給元を維持することで、局所的な自然災害や貿易紛争によって工場生産が完全停止するのを防げる。",
+        "しかし、定着した国際物流の再編には企業と消費者の双方にとって多大な財務的・実務的欠点が伴う。地域工場の建設、熟練した現地技術者の雇用、重複設備の稼働には巨額の資本支出が必要であり、日常消費財の小売価格を押し上げがちである。経済学者はまた、近隣国には複雑な電子機器に必要な高密度の部品供給生態系や専門インフラが不足している場合があり、企業が既存の製造拠点からどれだけ速やかに切り離せるかには限界があると警告している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：国際物流の混乱や地政学リスクを受け、遠隔地集中生産から近隣国移転（ニアショアリング）や供給元分散へ舵を切る製造業が増えている。",
+          "keywords": [
+            "nearshoring",
+            "diversifying",
+            "supply chains",
+            "disruptions"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、輸送時間の短縮や品質問題の迅速対応が可能になり、災害・紛争時にも生産完全停止を防げる。",
+          "keywords": [
+            "shorter transit",
+            "quality",
+            "disasters",
+            "halt"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、工場新設・重複運用コストが小売価格を押し上げ、近隣国では高度産業の部品網やインフラ不足が移行速度を制約する。",
+          "keywords": [
+            "higher prices",
+            "investment",
+            "infrastructure",
+            "limits"
+          ]
+        }
+      ],
+      "model_answer": "Global firms are increasingly shifting production to neighboring nations and adding backup vendors to guard against shipping shocks. Proponents note that shorter routes speed up delivery, simplify quality troubleshooting, and prevent regional crises from paralyzing manufacturing. Conversely, critics caution that duplicating factories raises investment expenses and consumer prices, while nearby countries often lack the specialized supplier infrastructure required for rapid transition.",
+      "model_answer_ja": "世界的企業は輸送ショックに備えるため、生産を近隣国へ移し予備の供給元を増やす動きを強めている。賛成派は、輸送経路の短縮により配送が速まり、品質トラブル対応が容易になり、地域危機による生産麻痺を防げると指摘する。一方、批判派は工場の重複設置が投資費用と消費者価格を押し上げ、近隣国には迅速な移行に必要な専門供給インフラが不足しがちだと警告している。",
+      "explanation": "【要約のポイント（61語）】①第1段落：large manufacturers → Global firms、relocating assembly lines to neighboring countries → shifting production to neighboring nations、diversifying their networks of parts suppliers → adding backup vendors と言い換え。②第2段落：Proponents note that ... で「配送迅速化」「品質トラブル対応の容易化」「地域危機での生産麻痺防止」を1文に凝縮。③第3段落：Conversely, critics caution that ... で「工場重複による投資・小売価格上昇」と「近隣国の専門供給インフラ不足による迅速移行の制約」を的確に対比し、5語以上の連続コピーをゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "Global firms are increasingly shifting ... to guard against ...",
+          "ja": "世界的企業は〜に備えるため…をますます移行させている"
+        },
+        {
+          "en": "Proponents note that shorter routes prevent crises from paralyzing ...",
+          "ja": "賛成派は短い経路が危機による〜の麻痺を防ぐと指摘する"
+        },
+        {
+          "en": "Conversely, critics caution that duplicating ... raises ...",
+          "ja": "反対に、批判派は〜の重複が…を引き上げると警告する"
+        },
+        {
+          "en": "lack the specialized infrastructure required for rapid transition",
+          "ja": "迅速な移行に必要な専門インフラを欠いている"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should strict international regulations be placed on non-medical brain-computer interface devices before they enter consumer markets?",
+      "topic_ja": "非医療用の脳コンピュータインターフェース機器が消費者市場に投入される前に、厳格な国際規制を設けるべきですか。",
+      "points": [
+        "Mental privacy",
+        "Technological competitiveness",
+        "Safety standards",
+        "Social equity"
+      ],
+      "model_answer_agree": "I strongly believe that strict international regulations should govern non-medical brain-computer interface devices before commercial release. Neural hardware interacts directly with human cognition and requires proactive global oversight.\n\nFirst, enforceable rules are essential to protect mental privacy. Raw brainwave signals can unintentionally reveal emotional states, fatigue, or neurological conditions. Without clear global boundaries, corporations or employers could monetize intimate neural metrics under confusing user agreements, threatening fundamental cognitive freedom.\n\nSecond, binding rules promote social equity. If unregulated consumer headsets evolve into cognitive enhancers sold exclusively to affluent buyers, educational and workplace disparities could widen dramatically. Coordinated international policies can prevent coercive workplace monitoring and ensure fair ethical limits across borders.\n\nIn conclusion, establishing rigorous global safeguards before mass commercialization is vital to defend mental privacy and preserve an equitable society.",
+      "model_answer_agree_ja": "私は、商業発売の前に非医療用の脳コンピュータインターフェース機器を厳格な国際規制で規律すべきだと強く考えます。神経ハードウェアは人間の認知に直接関わるため、先見的な国際監視が不可欠です。\n\n第一に、強制力のある規則は精神的プライバシーを守るために不可欠です。生の脳波信号は感情状態や疲労、神経疾患を意図せず露呈し得ます。明確な国際基準がなければ、企業や雇用主が分かりにくい利用規約のもとで極めて私的な神経指標を収益化し、基本的な認知の自由を脅かしかねません。\n\n第二に、拘束力のある規則は社会的公平性を促進します。無規制の消費者向けヘッドセットが裕福な層だけへ販売される認知増強機器へ発展すれば、教育や職場の格差が劇的に拡大し得ます。協調した国際政策により、強制的な職場監視を防ぎ国境を越えた公正な倫理限界を保てます。\n\n結論として、大量商業化の前に厳格な国際安全策を確立することは、精神的プライバシーと公平な社会を守るために不可欠です。",
+      "model_answer_disagree": "I do not think strict international regulations should be imposed on non-medical brain-computer interface devices prior to market entry. While basic consumer protection matters, rigid global restrictions right now would prove counterproductive.\n\nFirst, premature international rules could stifle technological competitiveness. Consumer BCI hardware is still evolving rapidly, and negotiating binding global treaties often takes years. Overly restrictive licensing would burden innovative startups with heavy legal costs, slowing breakthroughs that could later benefit medical rehabilitation.\n\nSecond, existing national safety standards can already address realistic risks. Unlike surgical cortical implants, non-medical wearables rely on external sensors that pose minimal physical danger. Updating domestic data-privacy and electrical-safety laws allows governments to respond flexibly as concrete problems emerge without halting innovation.\n\nTherefore, adaptable national oversight is far more sensible than sweeping, preemptive international controls on consumer neural devices.",
+      "model_answer_disagree_ja": "私は、市場投入前に非医療用の脳コンピュータインターフェース機器へ厳格な国際規制を課すべきだとは思いません。基本的な消費者保護は重要ですが、現時点での硬直的な国際制限は逆効果になります。\n\n第一に、時期尚早な国際規則は技術競争力を阻害しかねません。消費者向けBCI機器は依然として急速に進化しており、拘束力のある国際条約の交渉には何年もかかります。過度な許認可規制は革新的なスタートアップに重い法務コストを課し、後に医療リハビリへ応用し得る技術革新を遅らせます。\n\n第二に、既存の国内安全基準で現実的なリスクに十分対処できます。外科的な皮質インプラントと異なり、非医療用ウェアラブルは身体的危険が極めて低い外部センサーを用います。国内のデータ保護法や電気安全法を更新すれば、革新を止めずに具体的課題へ柔軟に対応できます。\n\nしたがって、消費者向け神経機器に対する包括的・先制的な国際統制よりも、柔軟な国内監視のほうがはるかに理にかなっています。",
+      "explanation": "【構成のポイント】賛成モデル（130語）は POINTS から「Mental privacy（生の脳波からの感情・健康情報流出防止と認知の自由保護）」と「Social equity（富裕層限定の認知増強による格差拡大・職場監視の防止）」を選択。反対モデル（134語）は「Technological competitiveness（条約交渉の遅れやスタートアップ負担による革新阻害）」と「Safety standards（非侵襲型は身体的リスクが低く国内法更新で柔軟対応可能）」を展開。いずれも4段落・120〜150語の基準を厳守している。",
+      "useful_expressions": [
+        {
+          "en": "Neural hardware requires proactive global oversight.",
+          "ja": "神経ハードウェアには先見的な国際監視が必要である"
+        },
+        {
+          "en": "Without clear boundaries, firms could monetize intimate data.",
+          "ja": "明確な境界がなければ企業は私的データを収益化しかねない"
+        },
+        {
+          "en": "Premature international rules could stifle technological competitiveness.",
+          "ja": "時期尚早な国際規則は技術競争力を阻害しかねない"
+        },
+        {
+          "en": "Adaptable domestic laws allow governments to respond flexibly.",
+          "ja": "柔軟な国内法により政府は臨機応変に対応できる"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, did the Tokyo museum approve our loan request for those Edo-period recycled paper ledgers?",
+            "ja": "トム、東京の博物館はあの江戸時代の漉き返し紙の帳簿の貸出申請を承認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They approved three of the four volumes, Claire. The earliest seventeenth-century ledger was ruled too fragile to travel by air.",
+            "ja": "4冊のうち3冊は承認されたよ、クレア。最も古い17世紀の帳簿だけは航空輸送するには脆すぎると判断されたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's understandable. Should we adjust the exhibition gallery layout now?",
+            "ja": "それは仕方ないわね。展示室のレイアウトを今調整したほうがいいかな？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes—their conservation team offered to send us a life-sized digital facsimile of the fourth volume for the touch-screen display, so we can keep the exact same timeline sequence.",
+            "ja": "うん、向こうの保存修復チームがタッチスクリーン展示用に4冊目の原寸大デジタル複製を送ると申し出てくれたから、年表の構成自体はまったく変えずに済むよ。"
+          }
+        ],
+        "question": "How will the fourth Edo-period ledger be included in the exhibition?",
+        "question_ja": "4冊目の江戸時代の帳簿は展示にどのように組み込まれますか。",
+        "choices": [
+          "It will be transported by sea instead of by air.",
+          "It will be removed from the exhibition timeline completely.",
+          "It will be represented by a full-sized digital reproduction.",
+          "It will be restored at the local museum before opening night."
+        ],
+        "choices_ja": [
+          "航空便の代わりに船便で輸送される。",
+          "展示の年表構成から完全に除外される。",
+          "原寸大のデジタル複製によって展示される。",
+          "開幕前夜に現地博物館で修復される。"
+        ],
+        "answer": 3,
+        "explanation": "最も古い4冊目は脆すぎて航空輸送できないが、相手先チームから原寸大デジタル複製（a life-sized digital facsimile）の提供を受け、同じ年表構成で展示する。",
+        "key_vocab": [
+          {
+            "en": "facsimile",
+            "ja": "精巧な複製、模写",
+            "pos": "名詞"
+          },
+          {
+            "en": "ledger",
+            "ja": "帳簿、元帳",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are we still switching our circuit-board orders to the new factory in northern Mexico next quarter?",
+            "ja": "来四半期に回路基板の発注をメキシコ北部の新工場へ切り替える予定はまだそのまま？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only partially. We're moving forty percent of our volume there first, while keeping sixty percent with our current supplier in Malaysia.",
+            "ja": "一部だけよ。まず数量の40％をそちらへ移して、60％は現在のマレーシアの供給元に残すの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I thought the board wanted to cut ocean transit times completely.",
+            "ja": "取締役会は海上輸送時間を完全に削減したいのかと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They do eventually, but the Mexico plant still imports specialized microchips from Asia. Keeping dual sourcing protects us while local chip suppliers build out capacity.",
+            "ja": "最終的にはそうしたいんだけど、メキシコ工場はまだ特殊マイクロチップをアジアから輸入しているの。現地のチップ供給網が整備される間、二社購買体制を維持することでリスクを守れるのよ。"
+          }
+        ],
+        "question": "Why is the company keeping part of its production in Malaysia for now?",
+        "question_ja": "会社が当面マレーシアでの生産を一部残すのはなぜですか。",
+        "choices": [
+          "Because the new factory in Mexico still depends on Asian microchips",
+          "Because ocean shipping from Asia became cheaper than rail transport",
+          "Because Malaysian labor unions signed an exclusive five-year contract",
+          "Because the board rejected the nearshoring strategy completely"
+        ],
+        "choices_ja": [
+          "メキシコの新工場がまだアジア製マイクロチップに依存しているから",
+          "アジアからの海上輸送が鉄道輸送より安くなったから",
+          "マレーシアの労働組合が5年間の独占契約を結んだから",
+          "取締役会がニアショアリング戦略を全面却下したから"
+        ],
+        "answer": 1,
+        "explanation": "メキシコ工場が依然としてアジアから特殊マイクロチップを輸入しているため、現地供給網が整うまでの間はマレーシアと併用（dual sourcing）してリスクを抑える。",
+        "key_vocab": [
+          {
+            "en": "dual sourcing",
+            "ja": "二社購買、複数調達体制",
+            "pos": "名詞句"
+          },
+          {
+            "en": "build out capacity",
+            "ja": "生産能力を拡張整備する",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Morales, our latest volunteer finished the neural cursor calibration in half the usual time today.",
+            "ja": "モラレス博士、最新の被験者が今日、通常の半分の時間で神経カーソルの較正を終えましたよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's remarkable! Did the updated noise-filtering algorithm make that big a difference?",
+            "ja": "それは素晴らしい！更新したノイズ除去アルゴリズムがそれほど大きな違いを生んだのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It definitely helped smooth out muscle artifacts, though I think the main factor was switching from a twenty-minute nonstop block to four short sessions with two-minute breaks.",
+            "ja": "筋電ノイズを滑らかにする助けには確実になりましたが、一番の要因は20分連続のブロックから2分休憩を挟む4回の短時間セッションへ切り替えたことだと思います。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Mental fatigue always degrades EEG signals faster than people realize. Let's adopt the shorter-block schedule for all participants starting Monday.",
+            "ja": "精神的疲労は人が思う以上に速く脳波信号を劣化させるからね。月曜から全被験者に短時間ブロック方式を採用しよう。"
+          }
+        ],
+        "question": "What does the woman think mainly improved the calibration speed?",
+        "question_ja": "較正速度が向上した主な要因は何だと女性は考えていますか。",
+        "choices": [
+          "Replacing the scalp headset with an endovascular sensor",
+          "Breaking the calibration into shorter sessions with brief rests",
+          "Training the volunteer on computer games beforehand",
+          "Removing the noise-filtering software during the final block"
+        ],
+        "choices_ja": [
+          "頭皮ヘッドセットを血管内センサーに交換したこと",
+          "短い休憩を挟む短時間セッションへ分割したこと",
+          "事前に被験者をコンピュータゲームで訓練したこと",
+          "最終ブロックでノイズ除去ソフトを外したこと"
+        ],
+        "answer": 2,
+        "explanation": "女性は「一番の要因は20分連続から2分休憩を挟む4回の短時間セッションへ切り替えたこと（four short sessions with two-minute breaks）」と述べている。",
+        "key_vocab": [
+          {
+            "en": "artifact",
+            "ja": "（計測データ上の）ノイズ、偽信号",
+            "pos": "名詞"
+          },
+          {
+            "en": "degrade",
+            "ja": "劣化させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm trying to check in for the early ferry to Cedar Island, and the ranger asked me to inspect my hiking boots first.",
+            "ja": "すみません、シダー島行きの早朝フェリーにチェックインしようとしたら、レンジャーにまず登山靴を点検するよう言われたのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, sir—Cedar Island is a protected native bird reserve, so every passenger's footwear and backpack must be free of mainland soil and plant seeds.",
+            "ja": "はい、シダー島は固有鳥類の保護区ですので、全乗客の靴とリュックに本土の土や植物の種が付着していないか確認しております。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, I walked through a muddy park yesterday, so there's definitely dirt in the treads. Do I have to miss the eight o'clock boat?",
+            "ja": "ああ、昨日ぬかるんだ公園を歩いたから靴底の溝に確実に泥が付いています。8時の船に乗り遅れてしまいますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all. Just step over to the biosecurity wash station beside Gate Two—scrubbing with the disinfectant brush takes about three minutes, and boarding doesn't close until seven fifty.",
+            "ja": "全然大丈夫ですよ。第2ゲート横の検疫洗浄ステーションへお越しください。消毒ブラシで3分ほど洗えば済みますし、乗船締切は7時50分ですから。"
+          }
+        ],
+        "question": "What should the man do before boarding the ferry?",
+        "question_ja": "男性はフェリーに乗船する前に何をすべきですか。",
+        "choices": [
+          "Leave his backpack in a storage locker on the mainland",
+          "Rent a pair of sterilized reserve boots at the ticket office",
+          "Switch his reservation to the afternoon ferry to Cedar Island",
+          "Clean his boots at the biosecurity station beside Gate Two"
+        ],
+        "choices_ja": [
+          "本土の収納ロッカーにリュックを預ける",
+          "チケット売場で滅菌済み保護区ブーツを借りる",
+          "予約を午後のシダー島行きフェリーに変更する",
+          "第2ゲート横の検疫洗浄ステーションで靴を洗う"
+        ],
+        "answer": 4,
+        "explanation": "係員は「第2ゲート横の検疫洗浄ステーションで消毒ブラシを使って3分ほど洗えば7時50分の乗船締切に間に合う」と案内している。",
+        "key_vocab": [
+          {
+            "en": "tread",
+            "ja": "靴底の溝・パターン",
+            "pos": "名詞"
+          },
+          {
+            "en": "disinfectant",
+            "ja": "消毒液、殺菌剤",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kevin, are you still bringing your antique ceramic teapot to the weekend repair cafe?",
+            "ja": "ケビン、週末のリペアカフェにアンティークの陶製ティーポットをまだ持っていくつもり？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'd love to, though the handle broke clean off, and I'm worried ordinary superglue won't hold up to boiling water.",
+            "ja": "ぜひ持っていきたいんだけど、取っ手がきれいに折れてしまって、普通の瞬間接着剤では熱湯に耐えられないんじゃないかと心配でね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, a retired ceramic restorer is volunteering this Saturday, and she specializes in traditional lacquer joining—the food-safe technique from Edo craftsmanship.",
+            "ja": "実は今週の土曜日、退職した陶磁器修復家がボランティアで来ていて、江戸の工芸から伝わる食品安全な伝統的漆継ぎを専門にしているのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? In that case, I'll definitely sign up for her afternoon slot—even if it takes a couple of weeks to cure properly.",
+            "ja": "本当？それなら完全に硬化するのに2週間ほどかかるとしても、ぜひ彼女の午後枠に申し込むよ。"
+          }
+        ],
+        "question": "Why does Kevin decide to bring his teapot to the repair cafe?",
+        "question_ja": "ケビンがティーポットをリペアカフェに持っていくことに決めたのはなぜですか。",
+        "choices": [
+          "A volunteer specialist can fix it using a food-safe traditional lacquer method.",
+          "He wants to sell the antique teapot to a local collector.",
+          "The cafe provides free replacement ceramic handles on the spot.",
+          "He learned that ordinary superglue works safely with boiling water."
+        ],
+        "choices_ja": [
+          "専門ボランティアが食品安全な伝統的漆継ぎで直せるから。",
+          "アンティークのティーポットを地元の収集家に売りたいから。",
+          "カフェがその場で無料の交換用陶器取っ手を提供しているから。",
+          "普通の瞬間接着剤が熱湯でも安全に使えると知ったから。"
+        ],
+        "answer": 1,
+        "explanation": "女性が「食品安全な伝統的漆継ぎを専門とする退職修復家がボランティアで参加する」と教えたため、ケビンは午後枠への申し込みを決めた。",
+        "key_vocab": [
+          {
+            "en": "lacquer",
+            "ja": "漆（うるし）",
+            "pos": "名詞"
+          },
+          {
+            "en": "cure",
+            "ja": "（接着剤や漆などが）硬化する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did our legal department clear the new employee wellness app that comes with a focus-tracking headband?",
+            "ja": "法務部は集中力測定ヘッドバンド付きの新しい社員ウェルネスアプリを承認したの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They flagged serious privacy issues and blocked the rollout yesterday.",
+            "ja": "深刻なプライバシー上の問題を指摘して、昨日導入を差し止めたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't the vendor promise that managers wouldn't see individual stress scores?",
+            "ja": "待って、業者は管理職には個人のストレススコアを見せないと約束していなかったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Managers couldn't see them, yes, but the fine print allowed the vendor itself to retain anonymized brainwave profiles indefinitely for training third-party commercial AI models.",
+            "ja": "管理職には見えない仕様だったけど、細かい規約の条項で、業者自身が匿名化した脳波プロファイルを第三者の商業AIモデル訓練のために無期限保持できることになっていたのよ。"
+          }
+        ],
+        "question": "Why did the legal department block the wellness app?",
+        "question_ja": "法務部がウェルネスアプリの導入を差し止めたのはなぜですか。",
+        "choices": [
+          "Department managers could view employees' personal stress ratings.",
+          "The headbands caused mild headaches during long office meetings.",
+          "The vendor's terms allowed keeping neural profiles indefinitely to train outside AI.",
+          "Employees refused to pay the monthly subscription fee for the app."
+        ],
+        "choices_ja": [
+          "部門管理職が社員の個人ストレス評価を閲覧できたから。",
+          "ヘッドバンドが長い会議中に軽い頭痛を引き起こしたから。",
+          "業者の規約が外部AI訓練のため神経プロファイルを無期限保持することを認めていたから。",
+          "社員がアプリの月額利用料の支払いを拒否したから。"
+        ],
+        "answer": 3,
+        "explanation": "細かい規約（fine print）により、業者自身が匿名化脳波プロファイルを第三者の商業AI訓練のために無期限保持できる仕様だったため法務部が差し止めた。",
+        "key_vocab": [
+          {
+            "en": "fine print",
+            "ja": "（契約書などの）細かい但し書き",
+            "pos": "名詞句"
+          },
+          {
+            "en": "rollout",
+            "ja": "（新制度・製品の）導入、展開",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Marcus, our quarterly container shipment from Rotterdam was supposed to dock this morning, right?",
+            "ja": "マーカス、ロッテルダムからの四半期コンテナ便は今朝入港するはずだったよね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "It was, until heavy fog closed the outer harbor channel overnight. The port authority pushed berthing back by eighteen hours.",
+            "ja": "そのはずだったんだけど、昨夜濃霧で外港水路が閉鎖されてしまってね。港湾当局が接岸を18時間後ろ倒しにしたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Will that stall the Monday assembly shift?",
+            "ja": "それで月曜の組立シフトが止まってしまうかな？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Luckily no—remember we built up a five-day regional safety buffer last spring? Warehouse Two already released enough valves to keep the line running through Wednesday.",
+            "ja": "幸い大丈夫だよ。昨春に5日分の地域安全在庫を積み増したのを覚えているだろ？第2倉庫がすでに水曜までラインを動かせる分のバルブを出庫してくれたよ。"
+          }
+        ],
+        "question": "Why will the delayed ship not halt Monday's assembly line?",
+        "question_ja": "船の遅延が月曜日の組立ラインを止めないのはなぜですか。",
+        "choices": [
+          "The fog cleared early enough for the ship to dock at noon.",
+          "The missing valves were flown in overnight from Rotterdam.",
+          "Monday's assembly shift had already been canceled for routine repairs.",
+          "The company has enough backup parts stored in its regional safety inventory."
+        ],
+        "choices_ja": [
+          "霧が早く晴れて船が正午に接岸できたから。",
+          "不足していたバルブがロッテルダムから一晩で空輸されたから。",
+          "月曜の組立シフトは定期修理のためすでに中止されていたから。",
+          "会社が地域安全在庫に十分な予備部品を保管しているから。"
+        ],
+        "answer": 4,
+        "explanation": "昨春に積み増した5日分の地域安全在庫（five-day regional safety buffer）から第2倉庫が水曜分までのバルブを出庫したため、月曜のラインは止まらない。",
+        "key_vocab": [
+          {
+            "en": "berthing",
+            "ja": "（船舶の）接岸、着岸",
+            "pos": "名詞"
+          },
+          {
+            "en": "stall",
+            "ja": "停滞させる、止める",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you presenting your invasive-vine mapping project at the ecology symposium next week, Naomi?",
+            "ja": "ナオミ、来週の生態学シンポジウムで侵略的つる植物のマッピング研究を発表するの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm co-presenting with my graduate advisor, actually. We used drone infrared images to spot early outbreaks along riverbank trails.",
+            "ja": "実は大学院の指導教員と共同発表するの。ドローンの赤外線画像を使って川岸の遊歩道沿いの初期発生箇所を特定したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Impressive! Are you nervous about the question-and-answer period?",
+            "ja": "すごいね！質疑応答の時間は緊張している？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "A bit—our drone accuracy drops sharply under dense evergreen canopies, so I'm spending tonight preparing clear slides explaining how we combine aerial data with ground-level DNA swabs.",
+            "ja": "少しね。鬱蒼とした常緑樹林冠の下だとドローンの精度が大きく落ちるから、空撮データと地上でのDNA拭い液検査をどう組み合わせているか明確に説明するスライドを今夜準備しているの。"
+          }
+        ],
+        "question": "What limitation of her project is Naomi preparing to address during Q&A?",
+        "question_ja": "ナオミは質疑応答で自分の研究のどの限界について説明できるよう準備していますか。",
+        "choices": [
+          "Drone batteries run out too quickly along steep riverbanks.",
+          "Thick evergreen tree cover reduces the accuracy of drone imaging.",
+          "DNA swabs are too expensive for university ecology departments.",
+          "Her graduate advisor cannot attend the symposium next week."
+        ],
+        "choices_ja": [
+          "険しい川岸沿いではドローンのバッテリーが速く切れること。",
+          "厚い常緑樹の林冠がドローン撮影の精度を低下させること。",
+          "DNA拭い液検査が大学の生態学科には高価すぎること。",
+          "指導教員が来週のシンポジウムに出席できないこと。"
+        ],
+        "answer": 2,
+        "explanation": "女性は「鬱蒼とした常緑樹林冠の下ではドローンの精度が大きく落ちる（drone accuracy drops sharply under dense evergreen canopies）」ため、地上DNA検査との併用を説明するスライドを準備している。",
+        "key_vocab": [
+          {
+            "en": "infrared",
+            "ja": "赤外線の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "outbreak",
+            "ja": "（病害虫・外来種などの）発生、大発生",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you find a venue for the regional textile-mending workshop next month?",
+            "ja": "来月の地域テキスタイル修繕ワークショップの会場は見つかった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I looked at the downtown community hall first, which has great natural light, though they charge extra if we bring electric sewing machines.",
+            "ja": "最初に中心街のコミュニティホールを見たんだけど、自然光は素晴らしいのに電動ミシンを持ち込むと追加料金がかかるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What about the craft studio inside the old railway warehouse?",
+            "ja": "旧鉄道倉庫の中のクラフトスタジオはどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's the one I reserved! Not only do they waive equipment surcharges for nonprofit workshops, they already have twelve heavy-duty worktables we can use.",
+            "ja": "そこを予約したんだよ！非営利ワークショップなら機材追加料金を免除してくれるうえ、使える頑丈な作業台がすでに12台も備わっているんだ。"
+          }
+        ],
+        "question": "Why did the man book the old railway warehouse studio?",
+        "question_ja": "男性が旧鉄道倉庫のスタジオを予約したのはなぜですか。",
+        "choices": [
+          "It had brighter natural daylight than the downtown community hall.",
+          "It supplies free electric sewing machines to every participant.",
+          "It charges no extra equipment fee for nonprofits and provides worktables.",
+          "The downtown community hall was fully booked for next month."
+        ],
+        "choices_ja": [
+          "中心街のコミュニティホールより自然光が明るかったから。",
+          "すべての参加者に無料の電動ミシンを支給してくれるから。",
+          "非営利団体への機材追加料金がなく作業台も備わっているから。",
+          "中心街のコミュニティホールが来月満室だったから。"
+        ],
+        "answer": 3,
+        "explanation": "非営利ワークショップは機材追加料金が免除され（waive equipment surcharges）、さらに頑丈な作業台が12台あるため旧鉄道倉庫のスタジオを予約した。",
+        "key_vocab": [
+          {
+            "en": "waive",
+            "ja": "（料金・要件などを）免除する",
+            "pos": "動詞"
+          },
+          {
+            "en": "surcharge",
+            "ja": "追加料金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good afternoon. I bought a refurbished ergonomic office chair here last month, and the height-adjustment cylinder just started sinking.",
+            "ja": "こんにちは。先月こちらで整備済みの人間工学オフィスチェアを買ったのですが、高さ調節シリンダーが沈み始めてしまって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm sorry for the trouble. Because it's part of our Circular Furniture program, structural parts like gas cylinders are covered for three full years.",
+            "ja": "ご不便をおかけし申し訳ございません。当店のサーキュラー家具プログラムの対象品ですので、ガスシリンダーなどの構造部品は丸3年間保証されます。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Do I need to haul the whole chair back into the store?",
+            "ja": "椅子丸ごと店舗まで運び戻す必要がありますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not unless you prefer to. Our mobile repair van visits your side of town every Wednesday afternoon and can swap the cylinder in your driveway in fifteen minutes at no cost.",
+            "ja": "ご希望でなければ不要です。当店の巡回修理バンが毎週水曜午後にそちらの地区を回っており、ご自宅前で15分ほどで無料交換できますよ。"
+          }
+        ],
+        "question": "How can the man get his chair repaired most conveniently?",
+        "question_ja": "男性が最も手軽に椅子を修理してもらうにはどうすればよいですか。",
+        "choices": [
+          "Bring the entire chair back to the store for a replacement",
+          "Pay a small fee to upgrade to a brand-new chair model",
+          "Order a new gas cylinder online and install it himself",
+          "Have the store's mobile repair van replace the cylinder at his home on Wednesday"
+        ],
+        "choices_ja": [
+          "交換のため椅子丸ごと店舗へ持ち帰る",
+          "少額の手数料を払って新品モデルへアップグレードする",
+          "オンラインで新しいガスシリンダーを注文し自分で取り付ける",
+          "水曜日に店の巡回修理バンに自宅でシリンダーを交換してもらう"
+        ],
+        "answer": 4,
+        "explanation": "店員は「巡回修理バンが毎週水曜午後にそちらの地区を回り、15分ほどで無料交換できる（swap the cylinder in your driveway in fifteen minutes at no cost）」と案内している。",
+        "key_vocab": [
+          {
+            "en": "ergonomic",
+            "ja": "人間工学に基づいた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "haul",
+            "ja": "（重い物を）苦労して運ぶ",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you read the trade ministry's new guideline on disclosing tier-two mineral suppliers?",
+            "ja": "貿易省が出した二次鉱物供給元の開示に関する新指針、読んだ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes—it looks like battery makers will have to audit smelting plants starting next April, not just final assembly contractors.",
+            "ja": "うん、来年4月からバッテリーメーカーは最終組立請負業者だけでなく製錬工場まで監査しなきゃならなくなりそうだね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That sounds like a nightmare for smaller firms without overseas compliance teams.",
+            "ja": "海外の法令順守チームを持たない中小企業にとっては悪夢みたいに聞こえるわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The ministry anticipated that, actually. Companies with fewer than two hundred employees get an eighteen-month grace period and access to a shared industry verification database.",
+            "ja": "実は省庁もそれを織り込んでいたんだ。従業員200人未満の企業には18か月の猶予期間と、業界共通の検証データベースへのアクセス権が与えられるんだよ。"
+          }
+        ],
+        "question": "How is the trade ministry easing the burden on smaller companies?",
+        "question_ja": "貿易省は中小企業の負担をどのように軽減していますか。",
+        "choices": [
+          "By granting an 18-month grace period and access to a shared verification database",
+          "By exempting small battery makers from supplier audits permanently",
+          "By paying for every small firm to hire overseas compliance lawyers",
+          "By postponing the entire guideline for large manufacturers until next year"
+        ],
+        "choices_ja": [
+          "18か月の猶予期間と業界共通検証データベースの利用を認めることで",
+          "小規模バッテリーメーカーの供給元監査を永久に免除することで",
+          "すべての中小企業が海外法務弁護士を雇う費用を負担することで",
+          "大手製造業者向けの指針全体を来年まで延期することで"
+        ],
+        "answer": 1,
+        "explanation": "従業員200人未満の企業には「18か月の猶予期間と業界共通検証データベースへのアクセス（an eighteen-month grace period and access to a shared industry verification database）」が提供される。",
+        "key_vocab": [
+          {
+            "en": "grace period",
+            "ja": "猶予期間",
+            "pos": "名詞句"
+          },
+          {
+            "en": "smelting plant",
+            "ja": "製錬工場",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Lisa, you've been testing that hands-free voice-and-EEG controller for our robotics lab all week. How is it holding up?",
+            "ja": "リサ、今週ずっとロボティクス研究室用のハンズフリー音声・脳波コントローラーを試験していたよね。調子はどう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "In the quiet testing room, it responds accurately nine times out of ten.",
+            "ja": "静かな試験室の中では10回中9回正確に反応するわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Awesome! Does that mean we're ready to demo it at the industrial fair?",
+            "ja": "すごい！じゃあ産業見本市で実演する準備が整ったってこと？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not quite—when I tried it near the running CNC milling machines yesterday, electrical interference from the motors scrambled the EEG signal. We'll need better shielding before any public demonstration.",
+            "ja": "まだ完全じゃないの。昨日稼働中のCNC切削機の近くで試したら、モーターからの電気的干渉で脳波信号が乱れてしまったの。公開実演の前にもっと優れた電磁遮蔽が必要よ。"
+          }
+        ],
+        "question": "Why is the controller not yet ready for the industrial fair?",
+        "question_ja": "コントローラーがまだ産業見本市に出せる状態ではないのはなぜですか。",
+        "choices": [
+          "Its accuracy in quiet rooms is still below fifty percent.",
+          "Electrical interference from nearby machinery disrupts its EEG signal.",
+          "The voice microphone stopped recognizing technical robotics commands.",
+          "The industrial fair organizers banned wireless demonstration booths."
+        ],
+        "choices_ja": [
+          "静かな部屋での精度がまだ50％未満だから。",
+          "近くの機械からの電気的干渉が脳波信号を乱すから。",
+          "音声マイクが専門的なロボット命令を認識しなくなったから。",
+          "産業見本市の主催者が無線実演ブースを禁止したから。"
+        ],
+        "answer": 2,
+        "explanation": "稼働中の工作機械モーターからの電気的干渉で脳波信号が乱れる（electrical interference from the motors scrambled the EEG signal）ため、公開実演前に遮蔽性能を高める必要がある。",
+        "key_vocab": [
+          {
+            "en": "scramble",
+            "ja": "（信号などを）乱す、混線させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "shielding",
+            "ja": "遮蔽、シールド処理",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Secondhand Clothing Merchants of Edo",
+        "speaker_gender": "female",
+        "passage": "In nineteenth-century Edo, buying a brand-new kimono was an expense comparable to purchasing a modern household appliance. Because cotton and silk fabrics were hand-spun and hand-loomed, ordinary townspeople relied on a thriving secondhand clothing trade centered in neighborhoods like Tomizawacho. At dawn every morning, hundreds of licensed dealers spread thousands of neatly folded garments along wooden stalls, sorting them by season, weave, and durability. Remarkably, kimono tailoring itself facilitated endless reuse: garments were constructed from straight rectangular strips sewn with simple running stitches rather than curved, heavily cut seams. Whenever a sleeve wore thin or a child outgrew a robe, tailors simply unpicked the threads, washed the flat cloth panels, flipped worn sections inward, and restitched them—proving that modular product design existed centuries before modern industrial sustainability movements.",
+        "passage_ja": "19世紀の江戸では、新品の着物を買うことは現代の大型家電を購入するのに匹敵する出費であった。綿や絹の布地が手紡ぎ・手織りされていたため、一般の町人たちは富沢町などの地区を中心とする活気ある古着商業に頼っていた。毎朝夜明けに何百人もの公認古着商が木製露店に何千着もの丁寧に畳まれた衣類を並べ、季節や織り、耐久性ごとに仕分けた。注目すべきことに、着物の仕立て方そのものが果てしない再利用を容易にしていた。衣類は曲線的に大きく裁断された縫い目ではなく、単純な並縫いで縫い合わされた直線的な長方形の反物から構成されていたのである。袖が擦り切れたり子どもが成長して合わなくなったりすると、仕立て屋は糸をほどいて平らな布を洗い、傷んだ部分を内側へ入れ替えて縫い直した――モジュール式製品設計が現代の産業持続可能性運動より何世紀も前に存在していた証明である。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How did traditional kimono construction make recycling and resizing easier?",
+            "question_ja": "伝統的な着物の仕立て方は、どのように再利用やサイズ変更を容易にしていましたか。",
+            "choices": [
+              "Kimonos used synthetic threads that never tore during washing.",
+              "Dealers dyed all secondhand fabrics dark black to hide worn seams.",
+              "Townspeople wore identical one-size-fits-all robes throughout every season.",
+              "Garments were sewn from straight rectangular cloth strips that could be easily unstitched."
+            ],
+            "choices_ja": [
+              "洗濯中に決して切れない合成糸を使っていた。",
+              "古着商が傷んだ縫い目を隠すためすべての古着を黒く染めていた。",
+              "町人たちはすべての季節を通じて同一のフリーサイズ衣類を着ていた。",
+              "簡単にほどける直線的な長方形の布地から縫い合わされていた。"
+            ],
+            "answer": 4,
+            "explanation": "着物は曲線裁断ではなく直線的な長方形の布地を単純な並縫いで構成しているため、糸をほどいて洗い、傷んだ箇所を入れ替えて縫い直すことが容易だった。",
+            "key_vocab": [
+              {
+                "en": "unpick",
+                "ja": "（縫い目を）ほどく",
+                "pos": "動詞"
+              },
+              {
+                "en": "modular",
+                "ja": "モジュール式の、部品交換可能な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What broader conclusion does the speaker draw from Edo's garment system?",
+            "question_ja": "話し手は江戸の衣類システムからどのような広い結論を引き出していますか。",
+            "choices": [
+              "Hand-loomed fabrics were more affordable than modern factory clothing.",
+              "Modular, repair-friendly design existed long before today's sustainability movement.",
+              "Secondhand markets in Tomizawacho disappeared because silk became too cheap.",
+              "Curved garment seams were banned by municipal trade guilds in Edo."
+            ],
+            "choices_ja": [
+              "手織り布は現代の工場製衣料より手頃な価格だった。",
+              "修繕しやすいモジュール式設計は今日の持続可能性運動よりずっと前から存在した。",
+              "絹が安くなりすぎたため富沢町の古着市場は消滅した。",
+              "江戸の同業組合が曲線的な衣類の縫い目を禁止していた。"
+            ],
+            "answer": 2,
+            "explanation": "最後の文で「モジュール式製品設計が現代の産業持続可能性運動より何世紀も前に存在していたことを証明している（proving that modular product design existed centuries before modern industrial sustainability movements）」と結論づけている。",
+            "key_vocab": [
+              {
+                "en": "thriving",
+                "ja": "繁盛している、活気ある",
+                "pos": "形容詞"
+              },
+              {
+                "en": "facilitate",
+                "ja": "容易にする、促進する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Ballast Water Treaties and Marine Biosecurity",
+        "speaker_gender": "male",
+        "passage": "Every year, giant cargo ships transport billions of tons of seawater across the oceans—not as merchandise, but as ballast pumped into lower hull tanks to keep unloaded vessels stable in rough seas. When a freighter loads cargo in East Asia and discharges its ballast water in a North American harbor weeks later, thousands of microscopic larvae, algae, and juvenile crabs are released into foreign ecosystems where they have no natural predators. Invasive zebra mussels carried this way have caused billions of dollars in damage to freshwater pipes and power plants across the Great Lakes. Under an international maritime treaty that recently entered full enforcement, ocean-going vessels must now install onboard treatment systems—combining fine mechanical filters with ultraviolet sterilization—to neutralize aquatic organisms before discharging ballast, turning global shipping into a frontline defense for marine ecosystems.",
+        "passage_ja": "毎年、巨大な貨物船は何十億トンもの海水を海を越えて運んでいる――商品としてではなく、空荷の船を荒海で安定させるために船底タンクへ汲み入れるバラスト水としてである。貨物船が東アジアで貨物を積み込み数週間後に北米の港でバラスト水を排出すると、何千もの微小な幼生、藻類、幼ガニが天敵のいない外来生態系へと放出される。こうして運ばれた外来のカワホトトギスガイは、五大湖全域の淡水管や発電所に何十億ドルもの被害をもたらしてきた。最近完全施行された国際海事条約のもとで、外航船は現在、微細な機械フィルターと紫外線殺菌を組み合わせた船内処理装置を設置して排出前に水生生物を無害化する義務を負っており、国際海運は海洋生態系を守る最前線の防波堤へと変わりつつある。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do cargo vessels pump large quantities of seawater into their hull tanks?",
+            "question_ja": "貨物船が大量の海水を船底タンクに汲み入れるのはなぜですか。",
+            "choices": [
+              "To stabilize unloaded ships while sailing through rough ocean waters",
+              "To cool down their engines during long tropical voyages",
+              "To rinse freshwater zebra mussels off their outer hulls",
+              "To supply drinking water after ultraviolet filtration at port"
+            ],
+            "choices_ja": [
+              "荒海を航行する際に空荷の船を安定させるため",
+              "長い熱帯航海中にエンジンを冷却するため",
+              "外船体から淡水のカワホトトギスガイを洗い流すため",
+              "港で紫外線ろ過した後に飲料水を供給するため"
+            ],
+            "answer": 1,
+            "explanation": "「空荷の船を荒海で安定させるため（to keep unloaded vessels stable in rough seas）」にバラスト水として海水を汲み入れると説明されている。",
+            "key_vocab": [
+              {
+                "en": "larva",
+                "ja": "幼生、幼虫（複数形 larvae）",
+                "pos": "名詞"
+              },
+              {
+                "en": "sterilization",
+                "ja": "殺菌、滅菌",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What does the recently enforced international maritime treaty require ships to do?",
+            "question_ja": "最近施行された国際海事条約は船舶に何を義務付けていますか。",
+            "choices": [
+              "Avoid carrying any ballast water across the Pacific Ocean",
+              "Pay an annual maintenance fee to Great Lakes power plants",
+              "Filter and sterilize ballast water onboard before discharging it",
+              "Discharge all hull seawater exclusively inside East Asian harbors"
+            ],
+            "choices_ja": [
+              "太平洋を横断してバラスト水を一切運ばないこと",
+              "五大湖の発電所に年次維持費を支払うこと",
+              "排出前に船内でバラスト水をろ過・殺菌すること",
+              "すべての船底海水を東アジアの港内でのみ排出すること"
+            ],
+            "answer": 3,
+            "explanation": "外航船は「微細な機械フィルターと紫外線殺菌を組み合わせた船内処理装置を設置し、排出前に水生生物を無害化すること（filter and sterilize ballast water onboard before discharging it）」が義務付けられた。",
+            "key_vocab": [
+              {
+                "en": "neutralize",
+                "ja": "無害化する、中和する",
+                "pos": "動詞"
+              },
+              {
+                "en": "enforcement",
+                "ja": "施行、法執行",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Tactile Feedback in Modern Neuro-Prosthetics",
+        "speaker_gender": "female",
+        "passage": "Early motorized prosthetic hands could open and close smoothly in response to neural signals, yet amputees still struggled with surprisingly simple tasks like picking up a paper cup or buttoning a shirt. Without the sense of touch, users had to stare continuously at their artificial fingers to judge whether they were gripping too softly or crushing the object. Researchers have recently bridged this gap with bidirectional brain-computer interfaces. Tiny pressure sensors embedded in prosthetic fingertips convert contact force into gentle electrical pulses sent back to remaining sensory nerves in the arm—or directly to the brain's somatosensory cortex. Clinical trial volunteers receiving this synthetic touch feedback immediately halved the time needed to sort delicate objects while blindfolded, and many reported an unexpected psychological benefit: the bionic hand began feeling less like an external tool and more like part of their own body.",
+        "passage_ja": "初期の電動義手は神経信号に応じて滑らかに開閉できたものの、切断障害者は紙コップをつかんだりシャツのボタンを留めたりする驚くほど単純な動作に依然として苦労していた。触覚がないため、利用者は握り方が弱すぎるか物体を潰してしまっているかを判断するために人工の指先を絶えず凝視しなければならなかったのである。研究者たちは近年、双方向型の脳コンピュータインターフェースでこの隔たりを埋めた。義手の指先に埋め込まれた極小圧力センサーが接触力を穏やかな電気パルスへ変換し、腕に残る感覚神経――あるいは脳の体性感覚野へ直接――送り返すのである。この人工触覚フィードバックを受けた臨床試験のボランティアは、目隠し状態で壊れやすい物を仕分ける時間を即座に半減させ、多くが予想外の心理的利点も報告した。生体工学義手が外部の道具というより自分の身体の一部のように感じられ始めたのである。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why did users of early motorized prosthetic hands struggle to hold fragile items like paper cups?",
+            "question_ja": "初期の電動義手の利用者が紙コップのような壊れやすい物を持つのに苦労したのはなぜですか。",
+            "choices": [
+              "The prosthetic fingers moved too slowly to catch falling objects.",
+              "Without touch sensation, they had to rely entirely on eyesight to judge grip strength.",
+              "Motor batteries lost power whenever artificial hands bent downward.",
+              "Remaining arm nerves rejected external pressure sensors."
+            ],
+            "choices_ja": [
+              "義手の指の動きが遅すぎて落ちる物を掴めなかったから。",
+              "触覚がないため握力の強弱を完全に視覚に頼って判断しなければならなかったから。",
+              "人工の手が下向きに曲がるたびにモーターのバッテリーが切れたから。",
+              "腕に残った神経が外部圧力センサーを拒絶したから。"
+            ],
+            "answer": 2,
+            "explanation": "触覚がないため「弱すぎるか潰しているかを判断するために人工指先を絶えず凝視しなければならなかった（Without the sense of touch, users had to stare continuously ... to judge）」ことが原因。",
+            "key_vocab": [
+              {
+                "en": "bidirectional",
+                "ja": "双方向の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "amputee",
+                "ja": "四肢切断者",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What unexpected psychological effect did clinical trial volunteers report?",
+            "question_ja": "臨床試験のボランティアはどのような予想外の心理的効果を報告しましたか。",
+            "choices": [
+              "They felt anxious about removing their blindfolds during tests.",
+              "They experienced stronger phantom pain after receiving electrical pulses.",
+              "They preferred using purely visual guidance when buttoning shirts.",
+              "They began perceiving the bionic hand more as part of their own body."
+            ],
+            "choices_ja": [
+              "試験中に目隠しを外すことに不安を覚えたこと。",
+              "電気パルスを受けた後に強い幻肢痛を経験したこと。",
+              "シャツのボタン留めには純粋な視覚誘導を好むようになったこと。",
+              "生体工学義手を外部の道具ではなく自分の身体の一部のように感じ始めたこと。"
+            ],
+            "answer": 4,
+            "explanation": "末尾で「生体工学義手が外部の道具というより自分の身体の一部のように感じられ始めた（began feeling less like an external tool and more like part of their own body）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "bionic",
+                "ja": "生体工学の、人工臓器的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "blindfolded",
+                "ja": "目隠しをされた",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Lessons from the Global Semiconductor Crunch",
+        "speaker_gender": "male",
+        "passage": "When global demand for laptops and medical monitors surged suddenly several years ago, automakers worldwide were forced to park tens of thousands of unfinished cars in empty lots for lack of a single component: five-dollar microcontroller chips. Surprisingly, the shortage did not stem solely from cutting-edge smartphone processors; rather, it centered on older, legacy silicon chips used to control brakes, airbags, and power windows. Because semiconductor fabrication plants require billions of dollars and years to construct, foundries had prioritized newer, higher-margin chips while automakers had canceled orders early during initial lockdowns. Once vehicle sales rebounded rapidly, carmakers discovered they had lost their place in manufacturing queues. The episode taught industrial planners a sobering lesson: low-cost legacy components can become just as critical a choke point as frontier technology when production capacity is rigidly specialized.",
+        "passage_ja": "数年前、ノートパソコンや医療モニターの世界需要が突如急増した際、世界中の自動車メーカーはわずか1種類の部品――5ドルのマイクロコントローラーチップ――の不足のために何万台もの未完成車を空き地に留め置かざるを得なくなった。驚くべきことに、この不足は最先端のスマートフォン用プロセッサだけに起因したわけではなく、ブレーキ、エアバッグ、パワーウィンドウを制御する旧世代のレガシーシリコンチップに集中していた。半導体製造工場の建設には何十億ドルもの資金と数年の歳月を要するため、ファウンドリーは利益率の高い新型チップを優先し、一方の自動車メーカーは初期ロックダウン時に発注を早々に取り消していた。自動車販売が急速に回復すると、メーカーは製造順番待ちの列から脱落していたことに気づいた。この出来事は産業計画担当者に厳しい教訓を残した。生産能力が硬直的に特化している場合、安価な旧世代部品も最先端技術と同じほど致命的な隘路になり得るのである。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why did automakers struggle to obtain five-dollar microcontroller chips once car sales recovered?",
+            "question_ja": "自動車販売が回復した際、自動車メーカーが5ドルのマイクロコントローラーチップを入手するのに苦労したのはなぜですか。",
+            "choices": [
+              "Five-dollar chips were banned by international automotive safety regulators.",
+              "Smartphones stopped using silicon wafers altogether during the pandemic.",
+              "They had canceled earlier orders, and foundries had shifted capacity to higher-margin chips.",
+              "Car buyers suddenly refused to purchase vehicles equipped with power windows."
+            ],
+            "choices_ja": [
+              "5ドルチップが国際自動車安全規制当局によって禁止されたから。",
+              "パンデミック中にスマートフォンがシリコンウエハーの使用を完全にやめたから。",
+              "初期に発注を取り消しており、ファウンドリーが利益率の高いチップへ生産枠を移していたから。",
+              "自動車購入者がパワーウィンドウ装備車の購入を突然拒否したから。"
+            ],
+            "answer": 3,
+            "explanation": "ファウンドリーが利益率の高い新型チップを優先するなか、自動車メーカーがロックダウン初期に発注を取り消したため製造順番待ちから外れてしまったことが原因。",
+            "key_vocab": [
+              {
+                "en": "foundry",
+                "ja": "半導体受託製造工場（ファウンドリー）",
+                "pos": "名詞"
+              },
+              {
+                "en": "sobering",
+                "ja": "ハッとさせる、厳粛な現実を突きつける",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What key lesson did industrial planners draw from the shortage?",
+            "question_ja": "産業計画担当者はこの不足からどのような重要な教訓を得ましたか。",
+            "choices": [
+              "Inexpensive legacy parts can halt entire industries just as easily as frontier chips.",
+              "Legacy vehicle components can be replaced instantly by smartphone processors.",
+              "Building new semiconductor plants takes less than six months when funded jointly.",
+              "Automakers should stop installing electronic brake controllers in new cars."
+            ],
+            "choices_ja": [
+              "安価な旧世代部品でも最先端チップと同様に産業全体を止め得ること。",
+              "旧世代自動車部品はスマホ用プロセッサで即座に代替できること。",
+              "共同出資すれば新しい半導体工場の建設は6か月未満で終わること。",
+              "自動車メーカーは新車への電子ブレーキ制御装置の搭載をやめるべきこと。"
+            ],
+            "answer": 1,
+            "explanation": "最終文で「生産能力が硬直的に特化しているとき、安価な旧世代部品も最先端技術とまったく同じほど致命的な隘路になり得る（low-cost legacy components can become just as critical a choke point as frontier technology）」と総括している。",
+            "key_vocab": [
+              {
+                "en": "frontier technology",
+                "ja": "最先端技術",
+                "pos": "名詞句"
+              },
+              {
+                "en": "queue",
+                "ja": "順番待ちの列",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Host-Specific Biological Control of Invasive Weeds",
+        "speaker_gender": "female",
+        "passage": "In the early twentieth century, introducing one foreign species to control another earned a notorious reputation after cane toads released in Australia ignored sugarcane beetles and devastated native reptiles instead. Modern biological control, however, operates under extraordinarily strict scientific screening. Before releasing a natural enemy—such as a tiny leaf-eating beetle—to curb an invasive weed choking island rivers, entomologists spend five to ten years running \"starvation tests\" inside sealed quarantine greenhouses. Candidate insects are offered dozens of closely related native plants and local crops alongside the target weed. Only if the insects refuse to feed or reproduce on anything except the invasive weed—literally starving rather than touching native flora—do regulators grant release approval. When rigorously vetted this way, host-specific insects have safely reduced destructive aquatic weeds by over eighty percent without a single chemical herbicide.",
+        "passage_ja": "20世紀初頭、オーストラリアで放たれたオオヒキガエルがサトウキビ害虫を無視して代わりに固有の爬虫類に壊滅的打撃を与えたことから、別の外来種を導入して駆除する手法は悪評を得た。しかし現代の生物的防除は極めて厳格な科学的審査のもとで運用されている。島の河川を塞ぐ侵略的雑草を抑えるために葉を食べる小型甲虫などの天敵を放つ前、昆虫学者は密閉された検疫温室内で5〜10年かけて「飢餓試験」を行う。候補昆虫には標的雑草と並べて何十種類もの近縁固有植物や地域作物が与えられる。侵略的雑草以外のものを一切食べず繁殖もしない――固有植物に手を出すくらいなら文字通り餓死する――場合に限り、規制当局は放虫を許可する。こうして厳密に審査された宿主特異的昆虫は、除草剤を一切使わずに破壊的な水生雑草を80％以上安全に削減してきた。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why do entomologists conduct years of 'starvation tests' inside quarantine greenhouses?",
+            "question_ja": "昆虫学者が検疫温室内で何年も「飢餓試験」を行うのはなぜですか。",
+            "choices": [
+              "To train beetles to survive long shipping voyages without food",
+              "To teach cane toads to eat sugarcane beetles rather than reptiles",
+              "To determine which chemical herbicide works fastest alongside leaf beetles",
+              "To verify that candidate insects will feed exclusively on the target invasive weed"
+            ],
+            "choices_ja": [
+              "甲虫が餌なしで長い船旅を生き延びられるよう訓練するため",
+              "オオヒキガエルに爬虫類ではなくサトウキビ害虫を食べるよう教えるため",
+              "葉食い甲虫と併用して最も速く効く除草剤を特定するため",
+              "候補昆虫が標的の侵略的雑草だけを食べることを厳密に確認するため"
+            ],
+            "answer": 4,
+            "explanation": "固有植物や作物には一切手を出さず標的の侵略的雑草だけを食べて繁殖する（宿主特異性）ことを確かめるために5〜10年かけて飢餓試験を行う。",
+            "key_vocab": [
+              {
+                "en": "quarantine",
+                "ja": "検疫、隔離",
+                "pos": "名詞"
+              },
+              {
+                "en": "vet",
+                "ja": "厳密に審査する、適格性を調べる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What result has carefully screened biological control achieved against invasive aquatic weeds?",
+            "question_ja": "慎重に審査された生物的防除は侵略的水生雑草に対してどのような成果を上げていますか。",
+            "choices": [
+              "It lowered weed coverage by more than eighty percent without herbicides.",
+              "It eliminated all native river plants within five years of release.",
+              "It proved less effective than spraying aquatic chemical herbicides.",
+              "It required releasing new beetles every month because they could not reproduce."
+            ],
+            "choices_ja": [
+              "除草剤を使わずに雑草を80％以上削減した。",
+              "放虫から5年以内にすべての固有河川植物を消失させた。",
+              "水生化学除草剤の散布より効果が低いことが判明した。",
+              "繁殖できないため毎月新たに甲虫を放つ必要があった。"
+            ],
+            "answer": 1,
+            "explanation": "最終文で「化学除草剤を一切使わずに破壊的水生雑草を80％以上安全に削減した（safely reduced destructive aquatic weeds by over eighty percent without a single chemical herbicide）」と述べている。",
+            "key_vocab": [
+              {
+                "en": "herbicide",
+                "ja": "除草剤",
+                "pos": "名詞"
+              },
+              {
+                "en": "notorious",
+                "ja": "悪名高い",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "The Modern Revival of Sashiko Visible Mending",
+        "speaker_gender": "male",
+        "passage": "In the snowy farming and fishing villages of northern Edo-period Japan, cotton fabric was far too scarce to discard when work jackets tore. Households developed sashiko—literally \"little stabs\"—a geometric running-stitch technique using thick white cotton thread layered across indigo-dyed scraps to reinforce knees, elbows, and shoulders. Far from hiding patches, the dense stitched grids trapped tiny pockets of warm air inside worn garments, making mended coats actually warmer and tougher than brand-new cloth. Today, sashiko has experienced an unexpected global revival as a cornerstone of the \"visible mending\" movement. Rather than concealing wear on denim jeans or canvas bags, younger consumers intentionally highlight repairs with contrasting geometric stitches—transforming an ancient rural survival craft into a quiet cultural protest against disposable fast fashion.",
+        "passage_ja": "江戸時代北日本の雪深い農村や漁村では、綿布はあまりに希少で作業着が破れても捨てることはできなかった。各家庭は刺し子――文字通り「小さな刺し縫い」――を発達させ、藍染めの端切れの上に太い白木綿糸で幾何学的な並縫いを重ねて膝、肘、肩を補強した。継ぎ当てを隠すどころか、密な刺し縫いの格子は着古した衣類の内部に微細な暖かい空気層を閉じ込め、修繕した上着を新品の布より実際により暖かく丈夫なものにした。今日、刺し子は「見せる修繕（ビジブル・メンディング）」運動の要として思いがけない世界的復興を遂げている。デニムジーンズやキャンバスバッグの傷みを隠すのではなく、若い消費者は意図的に対照的な幾何学ステッチで修繕箇所を際立たせ、かつての農村の生活の知恵を使い捨てファストファッションに対する静かな文化的抗議へと昇華させている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Besides repairing tears, what practical benefit did dense sashiko stitching provide in northern Japan?",
+            "question_ja": "破れの修繕以外に、密な刺し子の縫い目は北日本でどのような実用的利点をもたらしましたか。",
+            "choices": [
+              "It made garments waterproof during summer fishing trips.",
+              "It trapped insulating air pockets, making mended coats warmer and stronger.",
+              "It allowed farmers to dye white cotton without indigo plants.",
+              "It reduced the weight of heavy winter coats by half."
+            ],
+            "choices_ja": [
+              "夏の漁業中に衣類を完全防水にした。",
+              "断熱性の空気層を閉じ込め、修繕した上着をより暖かく丈夫にした。",
+              "藍植物を使わずに農家が白木綿を染められるようにした。",
+              "重い冬用コートの重さを半分に減らした。"
+            ],
+            "answer": 2,
+            "explanation": "密な格子状の縫い目が「暖かい空気の小さな層を閉じ込め、修繕した上着を新品の布より実際に暖かく丈夫にした（trapped tiny pockets of warm air ... making mended coats actually warmer and tougher）」点が述べられている。",
+            "key_vocab": [
+              {
+                "en": "geometric",
+                "ja": "幾何学的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "disposable",
+                "ja": "使い捨ての",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do younger consumers today view the revival of visible sashiko mending?",
+            "question_ja": "今日の若い消費者は、見せる刺し子修繕の復興をどのように捉えていますか。",
+            "choices": [
+              "As a way to disguise stains so old jeans look factory-new",
+              "As a mandatory craft requirement in Japanese high schools",
+              "As an intentional aesthetic statement opposing disposable fast fashion",
+              "As a cheaper alternative to buying thick winter blankets"
+            ],
+            "choices_ja": [
+              "古いジーンズが新品のように見えるよう汚れを隠す方法として",
+              "日本の高校における必修工芸課題として",
+              "使い捨てファストファッションに対抗する意図的な美的表現として",
+              "厚手の冬用毛布を買うより安い代替手段として"
+            ],
+            "answer": 3,
+            "explanation": "傷みを隠すのではなく意図的に対照的な幾何学ステッチで修繕を際立たせ、「使い捨てファストファッションに対する静かな文化的抗議（a quiet cultural protest against disposable fast fashion）」としている。",
+            "key_vocab": [
+              {
+                "en": "cornerstone",
+                "ja": "礎、要（かなめ）",
+                "pos": "名詞"
+              },
+              {
+                "en": "conceal",
+                "ja": "隠す、覆い隠す",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a supply-chain manager for a medical-electronics company attending a trade-resilience seminar tomorrow morning. You want to join the small-group roundtable on Southeast Asian supplier auditing, which is separate from the main keynote lecture.",
+        "situation_ja": "あなたは医療電子機器会社のサプライチェーン管理者で、明朝開催される貿易強靭化セミナーに出席します。メインの基調講演とは別に行われる東南アジアの供給元監査に関する少人数円卓会議に参加したいと考えています。",
+        "question": "What should you do first to secure a seat at the roundtable?",
+        "question_ja": "円卓会議の席を確保するために、まず何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Annual Global Trade Resilience Forum attendee hotline. Registration check-in for tomorrow's nine a.m. keynote opens at eight fifteen in the Main Atrium, and general badges grant automatic entry to all morning plenary talks. However, afternoon breakout roundtables—including the Southeast Asian Supplier Auditing session—are capped at twenty-five participants to encourage candid discussion. General badges do not reserve roundtable seats. Attendees who did not pre-select a roundtable during online registration must pick up a colored seating voucher at the Information Kiosk on Level Two, which opens strictly at eight a.m. Vouchers are issued first-come, first-served, and cannot be reserved by phone or email.",
+        "announcement_ja": "年次グローバル貿易強靭化フォーラム参加者ホットラインへようこそ。明朝9時の基調講演の受付チェックインは8時15分からメインアトリウムで開始し、一般バッジで午前の全体講演すべてに自動入場できます。ただし、東南アジア供給元監査セッションを含む午後の分科円卓会議は率直な議論を促すため定員25名に制限されており、一般バッジでは席は確保されません。オンライン登録時に円卓会議を事前選択していない参加者は、きっかり午前8時に開く2階インフォメーションキオスクで色別着席バウチャーを受け取る必要があります。バウチャーは先着順で発行され、電話やメールでの予約はできません。",
+        "choices": [
+          "Go to the Level Two Information Kiosk at 8:00 a.m. to get a seating voucher.",
+          "Check in at the Main Atrium at 8:15 a.m. and show your general badge.",
+          "Email the forum organizer tonight to reserve one of the twenty-five seats.",
+          "Arrive directly at the afternoon roundtable room ten minutes early."
+        ],
+        "choices_ja": [
+          "午前8時に2階インフォメーションキオスクへ行き着席バウチャーを受け取る。",
+          "午前8時15分にメインアトリウムでチェックインし一般バッジを提示する。",
+          "今夜フォーラム主催者へメールして25席のうち1席を予約する。",
+          "午後の円卓会議室へ10分前に直接向かう。"
+        ],
+        "answer": 1,
+        "explanation": "円卓会議は定員25名で電話・メール予約不可、一般バッジでも入場不可。きっかり午前8時に開く2階インフォメーションキオスクで先着順の着席バウチャーを受け取る必要がある。",
+        "key_vocab": [
+          {
+            "en": "plenary talk",
+            "ja": "全体講演、本会議講演",
+            "pos": "名詞句"
+          },
+          {
+            "en": "first-come, first-served",
+            "ja": "先着順で",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a university student volunteering to help test a non-invasive EEG headset at a neuroscience research center this Friday. You wear contact lenses and normally drink two cups of coffee every morning.",
+        "situation_ja": "あなたは大学生で、今週金曜日に神経科学研究センターで非侵襲型EEGヘッドセットの試験ボランティアに参加します。コンタクトレンズを着用しており、毎朝普段コーヒーを2杯飲んでいます。",
+        "question": "How should you prepare on Friday morning before arriving?",
+        "question_ja": "金曜日の朝、到着前にどのように準備すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello, this is the Clinical Neurotechnology Lab calling with preparation instructions for Friday's EEG headset study. Please arrive with clean, completely dry hair free of styling gels or conditioner, as residue interferes with electrode contact. Because our session tracks subtle alpha-wave attention patterns, we ask volunteers to avoid caffeine—including coffee, black tea, and energy drinks—for at least four hours prior to their appointment. Finally, staring at high-contrast calibration dots for forty minutes can dry out eyes quickly; therefore, volunteers who normally wear contact lenses are strongly requested to wear regular eyeglasses instead during the test. Light water and decaf herbal tea will be provided at check-in.",
+        "announcement_ja": "こんにちは、臨床神経技術研究室より金曜日のEEGヘッドセット研究の準備案内です。整髪料やコンディショナーの残留物が電極接触を妨げるため、清潔で完全に乾いた髪でお越しください。今回のセッションでは繊細なアルファ波の注意パターンを追跡するため、予約時刻の少なくとも4時間前からはコーヒー、紅茶、エナジードリンクを含むカフェイン摂取を控えていただくようお願いしています。最後に、高コントラストの較正点を40分間注視すると目が急速に乾燥するため、普段コンタクトレンズを着用されている方は試験中は代わりに通常の眼鏡を着用していただくよう強くお願いしております。受付で水とカフェインレスハーブティーをご用意しています。",
+        "choices": [
+          "Avoid drinking water for four hours before checking in at the lab.",
+          "Apply light hair conditioner so the scalp electrodes slide smoothly into place.",
+          "Drink your normal morning coffee but remove your eyeglasses during calibration.",
+          "Skip caffeine for at least four hours beforehand and wear eyeglasses instead of contacts."
+        ],
+        "choices_ja": [
+          "研究室チェックイン前の4時間は水を飲まないようにする。",
+          "頭皮電極が滑らかに装着できるよう軽いコンディショナーを塗る。",
+          "普段通り朝のコーヒーを飲むが較正中は眼鏡を外す。",
+          "少なくとも4時間前からカフェインを控え、コンタクトの代わりに眼鏡を着用する。"
+        ],
+        "answer": 4,
+        "explanation": "予約の少なくとも4時間前からのカフェイン禁止と、目の乾燥防止のためコンタクトレンズではなく通常の眼鏡着用が求められている。",
+        "key_vocab": [
+          {
+            "en": "residue",
+            "ja": "残留物、残りかす",
+            "pos": "名詞"
+          },
+          {
+            "en": "electrode",
+            "ja": "電極",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a recreational kayaker planning to paddle on Lake Mirror this Sunday. You used your kayak last weekend on a river in a neighboring county where invasive freshwater mussels were recently detected.",
+        "situation_ja": "あなたはレジャーカヤック愛好家で、今週日曜日にミラー湖で漕ぐ予定です。先週末、外来の淡水二枚貝が最近検出された隣県の川で自分のカヤックを使用しました。",
+        "question": "What must you do before launching your kayak on Lake Mirror?",
+        "question_ja": "ミラー湖にカヤックを進水させる前に何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Attention boaters and paddlers visiting Lake Mirror State Park. To protect our watershed from invasive freshwater mussels, all motorized boats and non-motorized craft—including kayaks and paddleboards—must obtain a Clean-Hull Inspection Tag before launching. Craft that have been dry and out of any water for at least thirty days may receive an express visual check at the North Ramp. However, any vessel used within the past thirty days on a county-listed infested waterway—regardless of whether it looks dry—must undergo a complimentary hot-water pressure wash at the West Entry Decontamination Station between seven a.m. and two p.m. before approaching the boat ramp.",
+        "announcement_ja": "ミラー湖州立公園を訪れるボート・パドル利用者の皆様にお知らせいたします。流域を外来淡水二枚貝から守るため、動力船およびカヤック・パドルボードを含む無動力艇すべてが進水前に船体清浄検査タグを取得する必要があります。少なくとも30日間どの水域にも入らず乾燥していた艇は北スロープで簡易目視検査を受けられます。しかし過去30日以内に県指定の侵入確認水域で使用された艇は、見た目が乾いているかどうかにかかわらず、ボートスロープへ近づく前に午前7時から午後2時の間に西入口除染ステーションで無料の温水高圧洗浄を受ける必要があります。",
+        "choices": [
+          "Go straight to the North Ramp for an express visual check since kayaks have no motor.",
+          "Take your kayak to the West Entry station for a free hot-water pressure wash first.",
+          "Wait thirty minutes in the parking lot until the kayak hull looks completely dry.",
+          "Pay for an inspection tag online and launch after two p.m."
+        ],
+        "choices_ja": [
+          "カヤックは無動力なので簡易目視検査のため直接北スロープへ向かう。",
+          "まず西入口ステーションへカヤックを運び無料の温水高圧洗浄を受ける。",
+          "船体が完全に乾いて見えるまで駐車場で30分待つ。",
+          "オンラインで検査タグを購入し午後2時以降に進水する。"
+        ],
+        "answer": 2,
+        "explanation": "カヤックも対象であり、過去30日以内に外来二枚貝検出水域（先週末）で使用しているため、北スロープへ行く前に西入口除染ステーション（7時〜14時）で無料の温水高圧洗浄を受ける必要がある。",
+        "key_vocab": [
+          {
+            "en": "watershed",
+            "ja": "流域、分水界",
+            "pos": "名詞"
+          },
+          {
+            "en": "decontamination",
+            "ja": "除染、汚染除去",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You want to donate two bags of clean wool sweaters and a broken electric toaster to your town's Monthly Circular Exchange Fair this Saturday morning.",
+        "situation_ja": "あなたは今週土曜日の朝、町の月例循環交換フェアに清潔なウールセーター2袋と壊れた電気トースター1台を寄付したいと考えています。",
+        "question": "How should you drop off your items at the fair?",
+        "question_ja": "フェアで自分の品物をどのように持ち込むべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for supporting the Municipal Circular Exchange Fair, open this Saturday from nine a.m. to two p.m. at Civic Square. Clean, wearable seasonal clothing may be dropped off directly at Tent A throughout the event, where volunteers sort items for free community swap racks. Please note that small household appliances are handled differently depending on their condition: working appliances go to Tent B for direct resale, whereas non-working electrical items—like faulty kettles or toasters—are accepted only at the Repair & Parts Shed beside the east gate before eleven thirty a.m., so our volunteer technicians have enough time to either mend them or salvage reusable copper wiring.",
+        "announcement_ja": "今週土曜日午前9時から午後2時まで市民広場で開催される自治体循環交換フェアにご協力いただきありがとうございます。清潔で着用可能な季節衣類は開催中いつでもテントAへ直接お持ちいただけ、ボランティアが無料の地域交換ラック用に仕分けます。小型家電は状態によって扱いが異なりますのでご注意ください。正常に動く家電は直接再販用のテントBへお持ちください。一方、故障したケトルやトースターなど動作しない電気製品は、ボランティア技術者が修理または再利用可能な銅線の回収を行う十分な時間を確保するため、午前11時30分までに東ゲート横の「修繕・部品小屋（Repair & Parts Shed）」でのみ受け付けます。",
+        "choices": [
+          "Bring both the sweaters and the broken toaster to Tent B before two p.m.",
+          "Leave all electrical items at Tent A so volunteers can test them afterward.",
+          "Drop the sweaters at Tent A and take the broken toaster to the East Gate shed before 11:30 a.m.",
+          "Wait until after eleven thirty a.m. to drop off non-working appliances at the east gate."
+        ],
+        "choices_ja": [
+          "午後2時前にセーターと壊れたトースターの両方をテントBへ持ち込む。",
+          "ボランティアが後で点検できるよう電気製品はすべてテントAに置いていく。",
+          "セーターはテントAに渡し、壊れたトースターは午前11時30分前に東ゲート横の小屋へ持っていく。",
+          "動作しない家電を東ゲートへ出すのは午前11時30分以降まで待つ。"
+        ],
+        "answer": 3,
+        "explanation": "清潔な衣類（セーター）はテントAへ持ち込み、動作しない電気製品（壊れたトースター）は午前11時30分までに東ゲート横の修繕・部品小屋へ持ち込む必要がある。",
+        "key_vocab": [
+          {
+            "en": "salvage",
+            "ja": "（廃品から使える部品を）回収する、救い出す",
+            "pos": "動詞"
+          },
+          {
+            "en": "faulty",
+            "ja": "故障した、欠陥のある",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You work for an import business whose shipment of ceramic tableware was selected for a random customs inspection at Harbor Port. You want to collect the crates tomorrow morning so you do not incur storage fees.",
+        "situation_ja": "あなたは輸入会社に勤務しており、陶磁器食器の貨物がハーバー港で無作為の税関検査対象に選ばれました。保管料が発生しないよう、明朝木箱を引き取りたいと考えています。",
+        "question": "What must you complete by five p.m. today?",
+        "question_ja": "本日午後5時までに何を完了しなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "This is an automated notice from Harbor Port Freight Services. Your container lot has been flagged for routine secondary inspection and moved to Bonded Warehouse Four. Importers receive forty-eight hours of free storage from arrival, after which daily holding charges apply automatically. Because Bonded Warehouse Four requires pre-authorized gate clearance, truck drivers arriving without an approved release code will be turned away at the security barrier. To schedule a morning pickup slot for tomorrow and prevent storage charges, your licensed broker must upload the updated commercial packing list to our PortClear portal no later than five p.m. today; physical paper copies handed in at the gate are no longer accepted.",
+        "announcement_ja": "ハーバー港貨物サービスからの自動通知です。お客様のコンテナロットは通常の二次検査対象に指定され、保税倉庫4号へ移動されました。輸入業者には到着から48時間の無料保管期間が付与され、それを超えると日額保管料が自動適用されます。保税倉庫4号では事前のゲート通過許可が必要なため、承認済み引渡コードを持たずに到着したトラック運転手は保安ゲートで引き返すことになります。明朝の引取枠を予約し保管料の発生を防ぐには、認可通関業者が本日午後5時までに更新版の商業梱包明細書をPortClearポータルへアップロードする必要があります。ゲートでの紙の写しの手渡しは現在受け付けておりません。",
+        "choices": [
+          "Ensure your licensed broker uploads the updated packing list to the PortClear portal.",
+          "Have your driver bring a paper packing list directly to Bonded Warehouse Four.",
+          "Pay forty-eight hours of advance holding fees at the security barrier.",
+          "Call the customs inspector to request moving the crates back to the main dock."
+        ],
+        "choices_ja": [
+          "認可通関業者に更新版梱包明細書をPortClearポータルへアップロードしてもらう。",
+          "運転手に紙の梱包明細書を保税倉庫4号へ直接持参させる。",
+          "保安ゲートで48時間分の保管料を前払いする。",
+          "税関検査官に電話して木箱をメイン埠頭へ戻すよう要請する。"
+        ],
+        "answer": 1,
+        "explanation": "明朝の引取枠と承認済み引渡コードを得て保管料を防ぐには、本日午後5時までに認可通関業者が更新版商業梱包明細書をPortClearポータルへアップロードする必要がある（紙の手渡しは不可）。",
+        "key_vocab": [
+          {
+            "en": "bonded warehouse",
+            "ja": "保税倉庫",
+            "pos": "名詞句"
+          },
+          {
+            "en": "incur",
+            "ja": "（費用・損害などを）被る、発生させる",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ]
+  }
+}

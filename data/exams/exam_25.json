@@ -1,0 +1,2339 @@
+{
+  "exam_id": "exam_25",
+  "exam_number": 25,
+  "title": "第25回 大学中級レベル英語 模擬試験",
+  "theme_tag": "脱炭素鉄鋼（グリーンスチール）・選挙制度と市民参加・認知バイアスと意思決定・氷河期の人類移動",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "The sudden collapse of the coastal breakwater helped (   ) hesitant regional lawmakers into passing a multi-billion-dollar climate adaptation bill.",
+        "choices": [
+          "galvanize",
+          "pacify",
+          "stifle",
+          "relinquish"
+        ],
+        "answer": 1,
+        "translation": "沿岸防波堤の突然の崩壊は、ためらっていた地域の議員たちを突き動かし、数十億ドル規模の気候適応法案を可決させる契機となった。",
+        "explanation": "galvanize は「（人・組織など）を奮起させる、急に行動へ駆り立てる」（galvanize A into -ing）。ためらっていた議員たちを即行動に動かした文脈に最適。pacify（鎮める）、stifle（抑圧する）、relinquish（放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "galvanize",
+            "ja": "奮起させる、行動へ駆り立てる",
+            "pos": "動詞"
+          },
+          {
+            "en": "breakwater",
+            "ja": "防波堤",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Meteorologists advised coastal ferry operators to keep vessels moored in sheltered harbors until gale-force gusts finally (   ) late Tuesday evening.",
+        "choices": [
+          "escalate",
+          "subside",
+          "proliferate",
+          "fluctuate"
+        ],
+        "answer": 2,
+        "translation": "気象学者たちは沿岸フェリー運航会社に対し、火曜夜遅くに強風突風がついに収まるまで船舶を遮蔽された港に繋留しておくよう助言した。",
+        "explanation": "subside は「（嵐・風・騒ぎ・水位などが）静まる、収まる、引く」。強風が収まるまで港に停泊させる文脈にぴったり。escalate（激化する）、proliferate（急増する）、fluctuate（変動する）は不適。",
+        "key_vocab": [
+          {
+            "en": "subside",
+            "ja": "静まる、収まる",
+            "pos": "動詞"
+          },
+          {
+            "en": "moor",
+            "ja": "（船を）繋留する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Independent watchdogs alleged that anonymous social-media bots were deployed to (   ) public distrust ahead of the municipal referendum on transit reform.",
+        "choices": [
+          "alleviate",
+          "corroborate",
+          "instigate",
+          "reimburse"
+        ],
+        "answer": 3,
+        "translation": "独立監視団体は、交通改革に関する住民投票を前に市民の不信感を煽る目的で匿名のSNSボットが投入されたと告発した。",
+        "explanation": "instigate は「（対立・不信・暴動など）を煽る、引き起こす、扇動する」。SNSボットが住民の不信を意図的に煽動した文脈に最適。alleviate（和らげる）、corroborate（裏づける）、reimburse（払い戻す）は不適。",
+        "key_vocab": [
+          {
+            "en": "instigate",
+            "ja": "煽る、扇動する、引き起こす",
+            "pos": "動詞"
+          },
+          {
+            "en": "referendum",
+            "ja": "住民投票、国民投票",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "After an internal review uncovered systematic bias in its mortgage-scoring model, the regional bank pledged to (   ) the algorithm and reevaluate declined applications.",
+        "choices": [
+          "circumvent",
+          "exacerbate",
+          "withhold",
+          "rectify"
+        ],
+        "answer": 4,
+        "translation": "内部検証で住宅ローン審査モデルに体系的な偏りがあることが判明した後、その地方銀行はアルゴリズムを是正し却下された申請を再審査すると誓約した。",
+        "explanation": "rectify は「（誤り・欠陥・不公正など）を是正する、修正する」。アルゴリズムの偏りを正す文脈に最適。circumvent（回避する）、exacerbate（悪化させる）、withhold（差し控える）は不適。",
+        "key_vocab": [
+          {
+            "en": "rectify",
+            "ja": "是正する、正す",
+            "pos": "動詞"
+          },
+          {
+            "en": "mortgage",
+            "ja": "住宅ローン",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Archaeologists cautioned that finding stone tools along the Pacific coast does not (   ) the possibility that earlier hunter-gatherers also traveled via inland corridors.",
+        "choices": [
+          "preclude",
+          "endorse",
+          "expedite",
+          "replicate"
+        ],
+        "answer": 1,
+        "translation": "考古学者たちは、太平洋沿岸で石器が見つかったからといって、より初期の狩猟採集民が内陸回廊も通って移動した可能性を排除するものではないと注意を促した。",
+        "explanation": "preclude は「〜を排除する、不可能にする、あらかじめ防ぐ」。does not preclude the possibility that ...（〜の可能性を排除しない）は学術論文の定番表現。endorse（支持する）、expedite（促進する）、replicate（再現する）は不適。",
+        "key_vocab": [
+          {
+            "en": "preclude",
+            "ja": "排除する、不可能にする",
+            "pos": "動詞"
+          },
+          {
+            "en": "hunter-gatherer",
+            "ja": "狩猟採集民",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Political analysts warn that intensifying partisan (   ) often discourages moderate candidates from running and stalls bipartisan infrastructure legislation.",
+        "choices": [
+          "solidarity",
+          "polarization",
+          "viability",
+          "serenity"
+        ],
+        "answer": 2,
+        "translation": "政治アナリストたちは、激化する党派的分極化がしばしば穏健派候補の出馬をためらわせ、超党派のインフラ法案を停滞させていると警告している。",
+        "explanation": "polarization は「二極化、分極化」。partisan polarization（党派的分極化）は現代政治・選挙研究の重要語。solidarity（連帯）、viability（実行可能性）、serenity（静穏）は不適。",
+        "key_vocab": [
+          {
+            "en": "polarization",
+            "ja": "分極化、二極化",
+            "pos": "名詞"
+          },
+          {
+            "en": "bipartisan",
+            "ja": "超党派の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Having won sixty-four percent of the vote in the mayoral election, the reformist coalition claimed a clear democratic (   ) to modernize municipal transit.",
+        "choices": [
+          "deficit",
+          "remnant",
+          "mandate",
+          "sanction"
+        ],
+        "answer": 3,
+        "translation": "市長選で64％の得票を獲得した改革派連立は、市営交通を近代化する明確な民主的負託を得たと宣言した。",
+        "explanation": "mandate は「（選挙民からの）負託、権限委任、公的指令」。claim a democratic mandate to ...（〜する民主的負託を主張する）が政治文脈に最適。deficit（赤字）、remnant（残り）、sanction（制裁）は不適。",
+        "key_vocab": [
+          {
+            "en": "mandate",
+            "ja": "負託、委任権限、指令",
+            "pos": "名詞"
+          },
+          {
+            "en": "coalition",
+            "ja": "連立、連合",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Behavioral economists point to the sunk-cost (   ) to explain why executives keep pouring capital into failing software ventures simply because millions have already been spent.",
+        "choices": [
+          "catalyst",
+          "consensus",
+          "threshold",
+          "fallacy"
+        ],
+        "answer": 4,
+        "translation": "行動経済学者たちは、経営幹部がすでに数百万ドルを投じたというだけの理由で失敗しつつあるソフトウェア事業に資本を注ぎ込み続ける現象を説明するため、サンクコストの誤謬を挙げている。",
+        "explanation": "fallacy は「誤謬、誤った推論、錯覚」。sunk-cost fallacy（サンクコストの誤謬）は認知バイアス分野の代表的用語。catalyst（触媒）、consensus（合意）、threshold（閾値）は不適。",
+        "key_vocab": [
+          {
+            "en": "fallacy",
+            "ja": "誤謬、誤った推論",
+            "pos": "名詞"
+          },
+          {
+            "en": "sunk cost",
+            "ja": "埋没費用、サンクコスト",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "When the new green-steel plant broke ground outside the northern port town, local schools prepared for a rapid (   ) of engineering families relocating from abroad.",
+        "choices": [
+          "influx",
+          "scarcity",
+          "exodus",
+          "anomaly"
+        ],
+        "answer": 1,
+        "translation": "北部の港町郊外で新しいグリーンスチール工場が着工した際、地元学校は海外から移住してくる技術者家族の急速な流入に備えた。",
+        "explanation": "influx は「（人・資金・物資などの）大量流入」。新工場建設に伴う海外技術者家族の流入を表すのに最適。exodus（大量流出）は逆の意味、scarcity（不足）、anomaly（異常）は不適。",
+        "key_vocab": [
+          {
+            "en": "influx",
+            "ja": "流入、殺到",
+            "pos": "名詞"
+          },
+          {
+            "en": "break ground",
+            "ja": "着工する、起工する",
+            "pos": "動詞句"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Because winter supply lines across the mountain pass are frequently severed by avalanches, hospital administrators drafted a detailed (   ) plan covering backup oxygen reserves.",
+        "choices": [
+          "discrepancy",
+          "contingency",
+          "obsolescence",
+          "complacency"
+        ],
+        "answer": 2,
+        "translation": "峠を越える冬季補給路が雪崩で頻繁に寸断されるため、病院管理者たちは予備酸素備蓄を含む詳細な緊急事態対応計画を策定した。",
+        "explanation": "contingency は「不測の事態、緊急事態」。contingency plan（緊急事態対応計画、危機対応策）はビジネス・防災の頻出表現。discrepancy（食い違い）、obsolescence（陳腐化）、complacency（慢心）は不適。",
+        "key_vocab": [
+          {
+            "en": "contingency plan",
+            "ja": "緊急事態対応計画",
+            "pos": "名詞"
+          },
+          {
+            "en": "avalanche",
+            "ja": "雪崩",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Metallurgists emphasize that smelting iron ore with coking coal is (   ) carbon-intensive because coal acts not only as fuel but also as the chemical reducing agent.",
+        "choices": [
+          "sporadically",
+          "ostensibly",
+          "inherently",
+          "tentatively"
+        ],
+        "answer": 3,
+        "translation": "冶金学者たちは、石炭が燃料としてだけでなく化学的還元剤としても働くため、原料炭による鉄鉱石の精錬は本質的に炭素集約的であると強調している。",
+        "explanation": "inherently は「本質的に、本来的に」。化学反応の仕組みそのものから不可避に炭素を多く出す性質を表すのに最適。sporadically（散発的に）、ostensibly（表向きは）、tentatively（暫定的に）は不適。",
+        "key_vocab": [
+          {
+            "en": "inherently",
+            "ja": "本質的に、本来的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "reducing agent",
+            "ja": "還元剤",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Psychologists stress that even seasoned financial analysts remain (   ) to confirmation bias, unconsciously seeking market reports that validate their prior forecasts.",
+        "choices": [
+          "immune",
+          "indifferent",
+          "averse",
+          "susceptible"
+        ],
+        "answer": 4,
+        "translation": "心理学者たちは、熟練した金融アナリストでさえ確証バイアスの影響を受けやすく、無意識に自らの事前予測を裏づける市場報告を探してしまうと強調している。",
+        "explanation": "susceptible は「〜の影響を受けやすい、〜に陥りやすい」（susceptible to ...）。熟練者でも確証バイアスに陥りやすい文脈に最適。immune（免れた、影響を受けない）は正反対、indifferent（無関心な）、averse（嫌がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "susceptible to",
+            "ja": "〜の影響を受けやすい",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "seasoned",
+            "ja": "経験豊富な、熟練した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "As global automakers race to meet net-zero supply-chain pledges, producing certified low-emission steel has become an unexpectedly (   ) niche for Nordic mills.",
+        "choices": [
+          "lucrative",
+          "precarious",
+          "negligible",
+          "redundant"
+        ],
+        "answer": 1,
+        "translation": "世界の自動車メーカーがネットゼロ・サプライチェーン公約の達成を急ぐなか、認証済み低排出鉄鋼の生産は北欧の製鉄所にとって予想外に収益性の高いニッチ分野となった。",
+        "explanation": "lucrative は「儲かる、収益性の高い」。自動車メーカーからの需要急増で高収益分野になった文脈に最適。precarious（不安定な）、negligible（微々たる）、redundant（余分な）は不適。",
+        "key_vocab": [
+          {
+            "en": "lucrative",
+            "ja": "収益性の高い、儲かる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "niche",
+            "ja": "ニッチ分野、すき間市場",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Replacing first-past-the-post districts with proportional representation proved deeply (   ), sparking heated parliamentary debates that lasted well past midnight.",
+        "choices": [
+          "unanimous",
+          "contentious",
+          "compatible",
+          "lenient"
+        ],
+        "answer": 2,
+        "translation": "小選挙区制を比例代表制へ置き換える案は激しい議論を呼ぶものとなり、深夜をはるかに過ぎる白熱した議会討論を引き起こした。",
+        "explanation": "contentious は「議論を呼ぶ、論争の的となる」。白熱した議会討論を引き起こした（sparking heated parliamentary debates）という後続説明に完全一致。unanimous（満場一致の）、compatible（両立する）、lenient（寛大な）は不適。",
+        "key_vocab": [
+          {
+            "en": "contentious",
+            "ja": "議論を呼ぶ、論争の的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "proportional representation",
+            "ja": "比例代表制",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Given that industrial steelmaking emits roughly eight percent of global greenhouse gases, decarbonizing blast furnaces is widely regarded as (   ) to meeting 2050 climate goals.",
+        "choices": [
+          "optional",
+          "arbitrary",
+          "imperative",
+          "superficial"
+        ],
+        "answer": 3,
+        "translation": "工業製鉄が世界の温室効果ガスの約8％を排出していることを踏まえ、高炉の脱炭素化は2050年気候目標の達成にとって不可欠であると広く見なされている。",
+        "explanation": "imperative は「不可欠な、極めて重要な、必須の」。気候目標達成に絶対欠かせないことを表すフォーマル語彙。optional（任意の）、arbitrary（恣意的な）、superficial（表面的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "imperative",
+            "ja": "不可欠な、極めて重要な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "blast furnace",
+            "ja": "高炉",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Economists cautioned that without targeted worker retraining funds, coal-mining regions would (   ) the rapid transition toward hydrogen-based steel production.",
+        "choices": [
+          "pave the way for",
+          "fall back on",
+          "look up to",
+          "bear the brunt of"
+        ],
+        "answer": 4,
+        "translation": "経済学者たちは、対象を絞った労働者再訓練基金がなければ、炭鉱地域が水素製鉄への急速な移行の矢面に立たされ最大の打撃を受けるだろうと警告した。",
+        "explanation": "bear the brunt of ... は「（変化・災害・批判などの）矢面に立つ、最大の打撃を受ける」。脱炭素移行に伴う炭鉱地域の経済的打撃を表す高度イディオム。pave the way for（道を開く）、fall back on（頼る）、look up to（尊敬する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bear the brunt of",
+            "ja": "〜の矢面に立つ、最大の打撃を受ける",
+            "pos": "熟語"
+          },
+          {
+            "en": "retraining",
+            "ja": "再訓練、リスキリング",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "After analyzing ancient mitochondrial DNA extracted from coastal cave fossils, geneticists were able to (   ) the hypothesis of a single isolated migration wave.",
+        "choices": [
+          "rule out",
+          "stem from",
+          "phase out",
+          "cater to"
+        ],
+        "answer": 1,
+        "translation": "沿岸洞窟化石から抽出した古代ミトコンドリアDNAを解析した結果、遺伝学者たちは単一の孤立した移住波という仮説を除外することができた。",
+        "explanation": "rule out ... は「（可能性・仮説など）を除外する、否定する」。DNA解析結果によって旧仮説を否定した学術文脈に最適。stem from（起因する）、phase out（段階的廃止する）、cater to（応じる）は不適。",
+        "key_vocab": [
+          {
+            "en": "rule out",
+            "ja": "除外する、排除する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "mitochondrial DNA",
+            "ja": "ミトコンドリアDNA",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Although the hospital's pilot checklist aimed to curb diagnostic anchoring bias, administrators will wait six months to see whether the training program actually (   ).",
+        "choices": [
+          "tapers off",
+          "pans out",
+          "boils down",
+          "backs down"
+        ],
+        "answer": 2,
+        "translation": "その病院の試行チェックリストは診断時のアンカリング・バイアスを抑えることを目的としているが、管理者たちは研修プログラムが実際にうまく機能するか6か月待って確認する予定だ。",
+        "explanation": "pan out は「（計画・試みなどが）うまくいく、成功する、結果が出る」。試行プログラムが狙い通りに成果を出すか見守る文脈に最適。taper off（次第に減る）、boil down（要約される）、back down（引き下がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "pan out",
+            "ja": "うまくいく、結果が出る",
+            "pos": "句動詞"
+          },
+          {
+            "en": "anchoring bias",
+            "ja": "アンカリング・バイアス",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Hydrogen-Based Reduction and the Transition to Green Steel",
+        "paragraphs": [
+          "Steel underpins virtually every pillar of modern civilization, from suspension bridges and wind-turbine towers to cargo vessels and surgical instruments. Yet manufacturing this indispensable alloy carries an enormous environmental toll: global steelmaking accounts for roughly seven to eight percent of all human-generated carbon dioxide emissions. Traditional blast furnaces rely on coking coal not merely to generate intense heat, but to strip oxygen atoms away from raw iron ore—a chemical reaction that inevitably releases nearly two metric tons of carbon dioxide for every ton of crude steel produced. Because carbon is built into the chemistry itself, improving furnace insulation alone cannot ( 19 ).",
+          "To break this century-old chemical link, metallurgical pioneers in Sweden, Germany, and Japan are developing hydrogen-based direct reduction. In this breakthrough process, renewable electricity splits water molecules into 'green hydrogen,' which is then piped into reduction shafts to strip oxygen from iron ore. Instead of billowing plumes of carbon dioxide, the primary chemical byproduct is harmless water vapor, and the resulting metallic sponge iron is subsequently melted inside electric arc furnaces powered by wind or solar energy. Early commercial shipments of fossil-free steel have already reached European automakers and heavy-equipment manufacturers. Nevertheless, scaling green steel from boutique pilot mills to global commodity volumes faces daunting bottlenecks, ( 20 ).",
+          "Overcoming these barriers will require coordinated public-private demand signals alongside vast grid investments. Because blast furnaces operate continuously for thirty to forty years, steelmakers cannot risk replacing multibillion-dollar facilities without guaranteed buyers willing to pay a temporary 'green premium.' Encouragingly, public procurement standards requiring low-carbon steel in state-funded railways and bridges are starting to provide that revenue certainty. As renewable electrolyzer costs decline over the coming decade, analysts project that green steel will gradually achieve price parity, ( 21 )."
+        ],
+        "paragraph_translations": [
+          "鉄鋼は吊り橋や風力発電タービン塔から貨物船や手術器具に至るまで、現代文明のほぼあらゆる柱を支えている。しかし、この不可欠な合金の製造には莫大な環境負荷が伴う。世界の製鉄業は人為的な二酸化炭素排出全体のおよそ7〜8％を占めているのだ。従来の高炉は、単に高温を生むためだけでなく原料鉄鉱石から酸素原子を取り除くためにも原料炭に依存しており、この化学反応は粗鋼1トンを生産するごとに必然的に約2トンの二酸化炭素を放出する。炭素が化学反応そのものに組み込まれているため、炉の断熱性を高めるだけでは（19）のである。",
+          "この1世紀にわたる化学的結びつきを断ち切るため、スウェーデン、ドイツ、日本の冶金分野の先駆者たちは水素直接還元法を開発している。この画期的工程では、再生可能エネルギー電力で水分子を「グリーン水素」に分解し、還元炉へ送り込んで鉄鉱石から酸素を取り除く。二酸化炭素の噴煙の代わりに生じる主な化学副産物は無害な水蒸気であり、得られた海綿状の還元鉄はその後風力や太陽光で動く電炉で溶解される。化石燃料不使用鉄鋼の初期商業出荷はすでに欧州の自動車メーカーや重機メーカーへ届いている。それにもかかわらず、グリーンスチールを小規模実証炉から世界的な汎用規模へ拡大することは手強いボトルネックに直面しており、（20）。",
+          "これらの障壁を克服するには、大規模な送電網投資と並行した官民協調の需要シグナルが必要になる。高炉は30〜40年間連続稼働するため、製鉄会社は一時的な「グリーンプレミアム」を支払う意思のある保証された買い手なしには数十億ドル規模の設備更新のリスクを負えない。心強いことに、国費の鉄道や橋梁に低炭素鋼の使用を求める公共調達基準がそうした収益の確実性を提供し始めている。今後10年間で再エネ水電解装置のコストが下がるにつれ、アナリストたちはグリーンスチールが徐々に価格均衡に達し、（21）と予測している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "deliver the deep emissions cuts required for climate neutrality",
+              "maintain the structural strength expected in suspension bridges",
+              "increase global demand for recycled surgical instruments",
+              "reduce the amount of iron ore extracted from coastal mines"
+            ],
+            "choices_ja": [
+              "気候中立に求められる抜本的な排出削減を達成する",
+              "吊り橋に求められる構造的強度を維持する",
+              "再生手術器具に対する世界需要を押し上げる",
+              "沿岸鉱山から採掘される鉄鉱石の量を減らす"
+            ],
+            "answer": 1,
+            "explanation": "炭素が還元化学反応そのものに組み込まれているため、単なる高炉の断熱改善だけでは「気候中立に求められる抜本的な排出削減を達成する（deliver the deep emissions cuts）」ことができない。1が正解。",
+            "key_vocab": [
+              {
+                "en": "crude steel",
+                "ja": "粗鋼",
+                "pos": "名詞"
+              },
+              {
+                "en": "byproduct",
+                "ja": "副産物",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "because water vapor corrodes wind-turbine towers rapidly",
+              "chiefly the enormous supply of cheap clean electricity required",
+              "since European automakers refuse to test fossil-free alloys",
+              "as electric arc furnaces release twice as much coal exhaust"
+            ],
+            "choices_ja": [
+              "水蒸気が風力タービン塔を急速に腐食させるため",
+              "主として膨大な量の安価なクリーン電力の供給が必要になる点である",
+              "欧州の自動車メーカーが化石燃料不使用合金の試験を拒んでいるため",
+              "電炉が石炭排ガスの2倍の量を放出するため"
+            ],
+            "answer": 2,
+            "explanation": "水素直接還元＋電炉を世界規模へ広げる最大のボトルネックは、グリーン水素製造と電炉稼働に膨大な安価な再エネ電力が必要なこと（次段落の vast grid investments とも照応）。2が正解。",
+            "key_vocab": [
+              {
+                "en": "billowing",
+                "ja": "もうもうと立ち上る",
+                "pos": "形容詞"
+              },
+              {
+                "en": "electrolyzer",
+                "ja": "水電解装置",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "extending the operating lifespans of conventional coal blast furnaces",
+              "making state-funded railway projects financially unviable nationwide",
+              "transforming one of industry's hardest-to-abate sectors into a clean foundation",
+              "replacing wind and solar power with natural gas across Nordic grids"
+            ],
+            "choices_ja": [
+              "従来の石炭高炉の稼働寿命を延長する",
+              "国費の鉄道事業を全国的に採算不能にする",
+              "産業界で最も脱炭素が困難な分野の一つをクリーンな基盤へ変革する",
+              "北欧の送電網全体で風力・太陽光を天然ガスへ置き換える"
+            ],
+            "answer": 3,
+            "explanation": "価格均衡（price parity）に達した帰結として、「産業界で最も脱炭素が困難な分野の一つ（hardest-to-abate sectors）をクリーンな基盤へ変革する」が文章全体の締めくくりとして最適。",
+            "key_vocab": [
+              {
+                "en": "price parity",
+                "ja": "価格均衡、同等価格",
+                "pos": "名詞"
+              },
+              {
+                "en": "hard-to-abate",
+                "ja": "排出削減が困難な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Ranked-Choice Voting and Civic Engagement",
+        "paragraphs": [
+          "In many modern democracies, single-seat elections use a traditional plurality format—commonly called 'first-past-the-post'—in which each citizen casts one vote and the candidate with the largest tally wins, even without securing an absolute majority. When three or more contenders enter a crowded municipal or parliamentary race, this simple rule often produces troubling side effects. Voters fear 'wasting' their ballot on an independent or third-party favorite who might inadvertently help their least preferred rival prevail. As a result, citizens frequently vote defensively against a disliked opponent rather than enthusiastically for their true choice, ( 22 ).",
+          "To counter such strategic voting and bitter attack campaigning, several jurisdictions—including Australia, Ireland, and dozens of American cities—have adopted ranked-choice voting. Under this system, voters rank candidates in order of preference: first choice, second choice, third choice, and so forth. If no contender earns over fifty percent of first-preference votes initially, the lowest-scoring candidate is eliminated, and ballots cast for that contender automatically transfer to each voter's next ranked choice until a winner crosses the fifty-percent majority threshold. Advocates point out that because candidates must appeal for second- and third-place backing from rival supporters, ranked ballots encourage coalition building and noticeably reduce harsh personal mudslinging, ( 23 ).",
+          "Nevertheless, electoral scholars caution that ranked-choice voting is no effortless cure-all for democratic malaise. In contests featuring lengthy candidate lists, ranking numerous unfamiliar names increases cognitive complexity, leading some confused voters to leave later ranks blank—so-called 'ballot exhaustion'—or mistakenly mark multiple choices in the same column. Furthermore, multi-round tabulation can delay official election results for several days, creating fertile ground for partisan suspicion if public education falls short. Ultimately, political scientists emphasize that voting reform succeeds only when paired with clear ballot design and transparent civic outreach that ( 24 )."
+        ],
+        "paragraph_translations": [
+          "多くの現代民主主義国家では、単一議席選挙において「小選挙区相対多数制（first-past-the-post）」と呼ばれる伝統的多数決形式が用いられており、各市民が1票を投じ、絶対過半数を得られなくても最多得票の候補が当選する。3人以上の候補者がひしめく市長選や議会選では、この単純な規則がしばしば厄介な副作用を生む。有権者は、無所属や第三党の推し候補に票を投じても「死票」になり、意図せず最も好まない対立候補を利してしまうのではないかと恐れるのだ。その結果、市民は本当に支持したい候補へ積極的に投じるのではなく、嫌いな候補を落とすために防衛的に投票することが多く、（22）のである。",
+          "こうした戦略的投票や激しいネガティブ選挙運動に対抗するため、オーストラリア、アイルランド、米国の数十の都市を含む複数の地域が「順位選択投票制（ranked-choice voting）」を導入している。この制度では、有権者は候補者を第1希望、第2希望、第3希望という優先順位で並べる。最初の第1希望集計で過半数（50％超）を得る候補がいなければ、最下位候補が脱落し、その候補に投じられた票が各人の次順位候補へ自動的に移され、誰かが50％の過半数基準を超えるまで繰り返される。推進派は、候補者が他陣営の支持者からも第2・第3希望の支持を得る必要があるため、順位付き投票は連合形成を促し苛烈な個人中傷を目に見えて減らし、（23）と指摘する。",
+          "それでもなお、選挙研究者は順位選択投票制が民主主義の停滞に対する安易な万能薬ではないと警鐘を鳴らす。候補者名簿が長い選挙では、なじみの薄い多数の候補に順位をつけることが認知的複雑さを増大させ、混乱した有権者が下位欄を空欄のままにする「票の枯渇（ballot exhaustion）」や同じ列に複数記入するミスを招く。さらに、複数ラウンドの集計は公式結果の確定を数日遅らせることがあり、事前の市民啓発が不十分であれば党派的疑念の温床となりかねない。結局のところ、政治学者たちは選挙制度改革が成功するのは、明確な投票用紙設計と（24）透明な市民周知が組み合わされた場合に限られると強調している。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "fueling voter cynicism and depressing long-term civic turnout",
+              "guaranteeing every winner over fifty percent of total ballots",
+              "eliminating strategic voting across multi-candidate districts",
+              "expanding the number of independent candidates elected annually"
+            ],
+            "choices_ja": [
+              "有権者の冷笑主義を煽り長期的な投票率を押し下げている",
+              "すべての当選者に総投票数の50％超を保証している",
+              "複数候補選挙区全体で戦略的投票を排除している",
+              "毎年当選する無所属候補の数を拡大している"
+            ],
+            "answer": 1,
+            "explanation": "本当に支持したい候補に投じられず嫌いな候補を落とす防衛的投票を強いられる副作用の帰結として、「有権者の冷笑主義を煽り長期的な投票率を押し下げている」が最も自然につながる。",
+            "key_vocab": [
+              {
+                "en": "plurality",
+                "ja": "相対多数（過半数未満でも最多得票）",
+                "pos": "名詞"
+              },
+              {
+                "en": "turnout",
+                "ja": "投票率、参加者数",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "forcing smaller parties to withdraw before election day",
+              "fostering broader consensus and more civil campaign dialogue",
+              "preventing ballot counts from lasting beyond election evening",
+              "requiring voters to memorize lengthy parliamentary rulebooks"
+            ],
+            "choices_ja": [
+              "小政党に投票日前の撤退を強いている",
+              "より広い合意と節度ある選挙戦の対話を育んでいる",
+              "開票作業が投票日の夜を越えて長引くのを防いでいる",
+              "有権者に長い議会規則集の暗記を求めている"
+            ],
+            "answer": 2,
+            "explanation": "連合形成を促し苛烈な個人中傷を減らす（encourage coalition building and noticeably reduce harsh personal mudslinging）という肯定的効果の続きなので、「より広い合意と節度ある選挙戦の対話を育んでいる」が最適。",
+            "key_vocab": [
+              {
+                "en": "mudslinging",
+                "ja": "泥仕合、人格攻撃・中傷合戦",
+                "pos": "名詞"
+              },
+              {
+                "en": "tabulation",
+                "ja": "集計、製表",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "discourages voters from ranking more than a single candidate",
+              "replaces independent election boards with partisan committees",
+              "eliminates the need to verify multi-round ballot transfers",
+              "builds genuine public confidence in how every ballot is counted"
+            ],
+            "choices_ja": [
+              "有権者に2人以上の候補へ順位付けするのを控えさせる",
+              "独立選挙管理委員会を党派的委員会へ置き換える",
+              "複数ラウンドの票移行を検証する必要性をなくす",
+              "すべての票がどのように集計されるかへの確かな市民の信頼を築く"
+            ],
+            "answer": 4,
+            "explanation": "直前で「市民啓発が不十分なら集計遅延が党派的疑念の温床になる」と述べているため、明確な投票用紙設計と透明な周知が「すべての票がどう集計されるかへの確かな市民の信頼を築く」ことで改革が成功するという結論につながる。4が正解。",
+            "key_vocab": [
+              {
+                "en": "cure-all",
+                "ja": "万能薬",
+                "pos": "名詞"
+              },
+              {
+                "en": "malaise",
+                "ja": "停滞、閉塞感、不調",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Cognitive Biases in Institutional Decision-Making",
+        "paragraphs": [
+          "When major corporations approve disastrous acquisitions or hospital boards miss obvious warning signs before a safety failure, observers routinely blame carelessness or inadequate technical expertise. Yet decades of behavioral decision research pioneered by Daniel Kahneman and Amos Tversky reveal a far more unsettling truth: highly intelligent specialists are just as vulnerable to systematic mental shortcuts—known as cognitive biases—as anyone else. Worse still, inside hierarchical organizations, individual blind spots frequently amplify one another, turning subtle judgment errors into costly institutional blunders.",
+          "Among the most pervasive organizational pitfalls is 'anchoring bias,' the tendency to rely too heavily on the very first piece of numerical information encountered when making subsequent estimates. In controlled judicial studies, experienced trial judges who rolled a pair of rigged dice before sentencing unknowingly recommended significantly longer prison terms after seeing a high number than after seeing a low number—even though they knew the dice were completely irrelevant. Inside corporate boardrooms, an optimistic preliminary sales forecast proposed early in a strategy meeting often anchors every later budget revision, preventing teams from recognizing steep market downturns until capital has already been exhausted.",
+          "Equally damaging is 'groupthink,' a social dynamic in which cohesive teams prioritize internal harmony and consensus over rigorous critical scrutiny. When a charismatic chief executive opens a meeting by enthusiastically endorsing a preferred project, junior analysts subconsciously filter out contradictory risk data—an effect reinforced by confirmation bias—so as not to appear disloyal or obstructive. Historical postmortems of both the 1986 Challenger space shuttle disaster and the 2008 global financial crisis documented engineers and risk officers who possessed troubling data beforehand yet stayed silent amid intense institutional pressure to stay on schedule.",
+          "Because simply instructing smart professionals to 'try to be unbiased' rarely alters subconscious habits, leading hospitals, aviation crews, and investment committees now embed structural 'debiasing' routines directly into workflow design. One widely adopted technique is the 'premortem' exercise: before launching a major initiative, a team imagines that the project has failed catastrophically one year later and asks every member independently to write down the most plausible causes. By legitimizing dissent before reputations become tied to a plan, premortems—paired with anonymous initial voting and rotating devil's advocates—transform institutional humility into a practical defense against foreseeable errors."
+        ],
+        "paragraph_translations": [
+          "大企業が破滅的な買収を承認したり、病院理事会が安全事故の前の明白な警告兆候を見落としたりするとき、観察者は決まって不注意や専門知識不足を非難しがちだ。しかしダニエル・カーネマンとエイモス・トベルスキーが切り開いた数十年にわたる行動意思決定研究は、はるかに気がかりな真実を明らかにしている。極めて知的な専門家でさえ、「認知バイアス」として知られる体系的な思考の近道に対して一般人とまったく同様に脆弱なのである。さらに悪いことに、階層的組織の内部では個人の盲点が互いに増幅し合い、ささいな判断ミスを代償の大きい組織的大失態へ変えてしまう。",
+          "最も広く見られる組織的落とし穴の一つが「アンカリング・バイアス」――その後の見積もりを行う際に最初に目にした数値情報へ過度に依存してしまう傾向――である。統制された司法研究では、量刑判断の前に細工されたサイコロを振った経験豊富な裁判官でさえ、サイコロが完全に無関係だと知っていながら、大きい目を見た後には小さい目を見た後より著しく長い禁錮刑を無意識に求めた。企業の取締役会でも、戦略会議の序盤で示された楽観的な暫定売上予測がその後のあらゆる予算修正の錨（アンカー）となり、資本が尽きるまでチームが急激な市場悪化に気づけなくなることが多い。",
+          "同様に破壊的なのが「集団浅慮（グループシンク）」――結束力の強いチームが厳密な批判的精査よりも内部の調和と合意を優先してしまう社会力学――である。カリスマ的な最高経営責任者が会議の冒頭で推しの計画を熱烈に支持すると、若手アナリストは不忠実や妨害者と見られないよう、確証バイアスにも後押しされて矛盾するリスクデータを無意識に除外してしまう。1986年のチャレンジャー号スペースシャトル事故や2008年の世界金融危機の事後検証でも、事前に懸念すべきデータを持っていた技術者やリスク管理官が、予定通り進めるよう求める強い組織圧力の中で沈黙を守っていた事実が記録されている。",
+          "優秀な専門家に「偏見を持たないように努力せよ」と単に指示しても無意識の習慣はほとんど変わらないため、先進的な病院、航空機乗務員、投資委員会は現在、構造的な「バイアス除去（デバイアス）」手順を業務設計そのものに組み込んでいる。広く採用されている手法の一つが「事前検死（プレモータム）」演習だ。大型施策の開始前に、1年後に計画が破滅的に失敗した場面をチーム全体で想定し、各メンバーに独立して最もあり得る原因を書き出させるのである。個人の評判が計画と結びつく前に異論を正当化することで、事前検死は――匿名の初期投票や持ち回りの反論役（悪魔の代弁者）と相まって――組織的な謙虚さを予見可能な誤りに対する実用的な防壁へと変えている。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What did the controlled judicial experiment with rigged dice illustrate?",
+            "question_ja": "細工されたサイコロを用いた統制司法実験は何を例証したか。",
+            "choices": [
+              "Irrelevant initial numbers can subconsciously sway even experienced experts' judgments.",
+              "Trial judges tend to recommend shorter prison sentences when working in cohesive teams.",
+              "Experienced legal specialists easily ignore arbitrary cues once they know they are random.",
+              "Corporate executives rely on numerical forecasts far more heavily than courtroom judges."
+            ],
+            "choices_ja": [
+              "無関係な初期数値であっても熟練専門家の判断を無意識に左右し得る。",
+              "裁判官は結束の強いチームで働くと短い禁錮刑を勧告する傾向がある。",
+              "熟練した法律専門家はランダムだと分かれば恣意的な手がかりを容易に無視できる。",
+              "企業幹部は法廷の裁判官よりはるかに強く数値予測に依存している。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'experienced trial judges who rolled a pair of rigged dice... unknowingly recommended significantly longer prison terms after seeing a high number... even though they knew the dice were completely irrelevant.'",
+            "explanation": "第2段落より、サイコロが完全に無関係だと知っていた経験豊富な裁判官でさえ、大きい目を見た後に無意識に重い量刑を求めたことから、無関係な初期数値が熟練専門家の判断を無意識に揺さぶるアンカリング・バイアスを例証している。1が正解。",
+            "key_vocab": [
+              {
+                "en": "rigged",
+                "ja": "細工された、不正操作された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "blunder",
+                "ja": "大失敗、重大な過失",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the third paragraph, why did some engineers and risk officers remain silent before major historical disasters?",
+            "question_ja": "第3段落によれば、重大な歴史的惨事の前に一部の技術者やリスク管理官が沈黙した理由は何か。",
+            "choices": [
+              "They lacked access to reliable risk data until after the failures occurred.",
+              "They faced strong organizational pressure to maintain consensus and meet schedules.",
+              "They were prohibited by corporate law from sharing preliminary sales forecasts.",
+              "They believed charismatic executives had already resolved every technical flaw."
+            ],
+            "choices_ja": [
+              "失敗が起きた後になるまで信頼できるリスクデータを入手できなかったから。",
+              "合意とスケジュール遵守を重視する強い組織圧力に直面していたから。",
+              "会社法によって暫定売上予測の共有を禁じられていたから。",
+              "カリスマ経営者がすべての技術的欠陥をすでに解決したと信じていたから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'documented engineers and risk officers who possessed troubling data beforehand yet stayed silent amid intense institutional pressure to stay on schedule.'",
+            "explanation": "第3段落より、事前に懸念すべきデータを持っていたにもかかわらず、予定通り進めることや内部調和を求める強い組織圧力の中で沈黙していた。2が正解。",
+            "key_vocab": [
+              {
+                "en": "postmortem",
+                "ja": "事後検証、原因究明分析",
+                "pos": "名詞"
+              },
+              {
+                "en": "disloyal",
+                "ja": "不忠実な、裏切りの",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "How does a 'premortem' exercise help organizations counter cognitive biases?",
+            "question_ja": "「事前検死（プレモータム）」演習は組織が認知バイアスに対抗するうえでどのように役立つか。",
+            "choices": [
+              "By punishing managers whose completed initiatives fail after twelve months",
+              "By replacing human investment committees with automated scoring software",
+              "By instructing specialists repeatedly to try harder to stay objective",
+              "By making it socially acceptable to voice potential failure scenarios before a launch"
+            ],
+            "choices_ja": [
+              "12か月後に失敗した施策の責任者を処罰することで",
+              "人間の投資委員会を自動スコアリングソフトへ置き換えることで",
+              "専門家に客観性を保つよう繰り返し努力を指示することで",
+              "計画開始前に起こり得る失敗シナリオを遠慮なく出し合える環境を作ることで"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'By legitimizing dissent before reputations become tied to a plan, premortems... transform institutional humility into a practical defense against foreseeable errors.'",
+            "explanation": "最終段落より、計画に個人の面目が結びつく前に独立して失敗原因を書き出させ異論を正当化する（legitimizing dissent）ことで、集団浅慮やバイアスを防ぐ実用的な防壁となる。4が正解。",
+            "key_vocab": [
+              {
+                "en": "legitimize",
+                "ja": "正当化する、公認する",
+                "pos": "動詞"
+              },
+              {
+                "en": "dissent",
+                "ja": "異論、反対意見",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Paleolithic Migrations Across Ice Age Land Bridges",
+        "paragraphs": [
+          "Today, the Bering Strait separates Siberia from Alaska by eighty-five kilometers of frigid ocean, while deep shipping channels divide mainland Southeast Asia from the islands of Sumatra, Java, and Borneo. Yet during the peak of the Last Glacial Maximum roughly twenty thousand years ago, Earth's geography looked radically different. Vast continental ice sheets up to three kilometers thick locked away so much planetary water that global sea levels plunged roughly one hundred twenty meters below present shorelines. Exposed across the shallow ocean floor were immense low-lying plains—most famously Beringia between Asia and North America, and Sundaland across Southeast Asia—forming fertile, ice-free land bridges that transformed human prehistory.",
+          "For much of the twentieth century, archaeologists investigating the initial peopling of the Americas championed the 'Clovis-first' model. Named after finely fluted stone spear points discovered near Clovis, New Mexico, this orthodoxy held that Paleolithic hunters migrated eastward across Beringia and marched southward through an ice-free inland corridor that opened between retreating Canadian glaciers around thirteen thousand years ago. Because Clovis points appeared abruptly across North America during that exact window, scholars long viewed that inland trek as humanity's earliest entry into the Western Hemisphere.",
+          "Over the past three decades, however, radiocarbon dating, ancient DNA sequencing, and submarine geology have dismantled that tidy single-route narrative. Excavations at Monte Verde in southern Chile revealed wooden hearth structures, knotted plant fibers, and medicinal seaweeds securely dated to at least 14,500 years ago—well before the inland Canadian corridor became passable or supported enough vegetation to sustain migrating families. More recently, fossilized human footprints preserved in ancient lakebed gypsum at White Sands, New Mexico, pushed evidence of human presence in North America back even further, sparking intense reevaluation of when and how the earliest pioneers arrived.",
+          "To reconcile these early dates with massive continental glaciers blocking the interior, a growing consensus favors the 'kelp highway' hypothesis. Paleoceanographers note that even while towering ice walls covered inland Canada, coastal glaciers retreated along the North Pacific rim far earlier, leaving chains of ice-free islands and rich nearshore kelp forests teeming with shellfish, sea otters, salmon, and seabirds. Skilled Paleolithic mariners paddling skin-covered watercraft could have skirted this ecologically uniform coastal highway from northeastern Asia around Alaska down to South America without ever needing to adapt to stark inland tundra.",
+          "Testing the kelp highway directly poses a unique archaeological challenge: as the Ice Age ended and glaciers melted, rising oceans submerged almost all late-Pleistocene coastal campsites beneath tens of meters of seawater. In response, interdisciplinary teams now combine high-resolution sonar seabed mapping, underwater sediment coring, and Indigenous oral histories of ancestral shorelines to locate intact artifacts along drowned river deltas. Together, these emerging clues remind us that Ice Age humans were not passive wanderers trapped by frozen barriers, but resourceful navigators and coastal innovators who charted planetary frontiers thousands of years earlier than textbooks once imagined."
+        ],
+        "paragraph_translations": [
+          "今日、ベーリング海峡はシベリアとアラスカを85キロメートルの極寒の海で隔てており、深い航路が東南アジア本土とスマトラ、ジャワ、ボルネオの各島々を分けている。しかしおよそ2万年前の最終氷期最盛期（LGM）には、地球の地形は劇的に異なっていた。厚さ最大3キロメートルに及ぶ広大な大陸氷床が膨大な地球の水分を閉じ込めたため、世界海面は現在の海岸線より約120メートルも低下していたのである。浅い海底の上に露出した広大な低地平原――とりわけアジアと北米を結ぶベーリンジア、そして東南アジアに広がるスンダランド――は、肥沃で氷のない陸橋を形成し、人類の先史時代を一変させた。",
+          "20世紀の大半を通じて、アメリカ大陸への最初期の人類到達を調査する考古学者たちは「クローヴィス先行説（Clovis-first）」を支持していた。ニューメキシコ州クローヴィス近郊で発見された精巧な溝付き石製槍先にちなんで名づけられたこの通説は、旧石器時代の狩猟民がベーリンジアを東へ渡り、約1万3000年前に後退するカナダ氷床の間に開いた無氷の内陸回廊を通って南下したと主張した。まさにその時期にクローヴィス尖頭器が北米全域へ突如現れたため、学者たちは長年この内陸踏破こそ西半球への人類最初の進入だと見なしていた。",
+          "しかし過去30年間、放射性炭素年代測定、古代DNA配列解析、海底地質学が、この整然とした単一経路説を覆した。チリ南部のモンテ・ヴェルデ遺跡の発掘では、木製炉跡構造、結ばれた植物繊維、薬用海藻が見つかり、少なくとも1万4500年前と確実に年代測定された――これはカナダの内陸回廊が通行可能になったり移動する家族を支える植生が育ったりするはるか前の時期である。さらに近年、ニューメキシコ州ホワイトサンズの古代湖底石膏層に保存された人類の足跡化石が、北米における人類存在の証拠をさらに古く押し上げ、最初期の開拓者たちがいつどのように到達したかの激しい再評価を引き起こしている。",
+          "内陸を塞いでいた巨大大陸氷床とこれらの古い年代を整合させるため、高まる合意は「ケルプ・ハイウェイ（昆布海道）仮説」を支持している。古海洋学者によれば、カナダ内陸が高い氷壁に覆われていた間も、北太平洋縁辺の沿岸氷河ははるかに早く後退し、無氷の島々の連なりと、貝類、ラッコ、サケ、海鳥が豊富に棲む沿岸ケルプ林を残した。獣皮張りの舟を操る熟練した旧石器時代の航海者たちは、厳しい内陸ツンドラに適応する必要すらないまま、この生態学的に均一な沿岸ルートを北東アジアからアラスカを経て南米までたどることができたのである。",
+          "ケルプ・ハイウェイ仮説を直接検証することには特有の考古学的難題が伴う。氷河期が終わり氷河が融けると、上昇した海面が更新世末期の沿岸キャンプ遺跡のほぼすべてを水深数十メートルの海中に沈めてしまったのだ。これに対し、学際チームは現在、高解像度ソナー海底地形図、海底堆積物コア採取、そして先祖の海岸線に関する先住民の口承歴史を組み合わせ、水没した河川三角州沿いに無傷の遺物を探している。これらの新たな手がかりは、氷河期の人類が凍結した障壁に閉じ込められた受動的な放浪者ではなく、かつて教科書が想像していたより何千年も早く地球規模のフロンティアを切り開いた機知に富む航海者・沿岸革新者であったことを教えてくれる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "What caused vast land bridges such as Beringia and Sundaland to emerge around twenty thousand years ago?",
+            "question_ja": "およそ2万年前にベーリンジアやスンダランドのような広大な陸橋が出現した原因は何か。",
+            "choices": [
+              "Volcanic uplifts raised shallow seabeds across the North Pacific and Southeast Asia.",
+              "Enormous continental ice sheets trapped planetary water, lowering sea levels sharply.",
+              "Warming ocean currents evaporated coastal seas between Siberia and Alaska.",
+              "Retreating Canadian glaciers carved deep channels that drained surrounding oceans."
+            ],
+            "choices_ja": [
+              "火山隆起によって北太平洋と東南アジアの浅い海底が持ち上がったから。",
+              "巨大な大陸氷床が地球の水分を閉じ込め、海面が大幅に低下したから。",
+              "暖流がシベリアとアラスカ間の沿岸海域を蒸発させたから。",
+              "後退するカナダ氷河が周囲の海水を排水する深い水路を刻んだから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'Vast continental ice sheets up to three kilometers thick locked away so much planetary water that global sea levels plunged roughly one hundred twenty meters below present shorelines.'",
+            "explanation": "第1段落より、厚さ最大3キロメートルの大陸氷床が膨大な水を閉じ込めた結果、世界海面が約120メートル低下し浅い海底が陸橋として露出した。2が正解。",
+            "key_vocab": [
+              {
+                "en": "plunge",
+                "ja": "急落する、大幅に低下する",
+                "pos": "動詞"
+              },
+              {
+                "en": "prehistory",
+                "ja": "先史時代",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why did archaeological findings at Monte Verde in southern Chile challenge the 'Clovis-first' model?",
+            "question_ja": "チリ南部のモンテ・ヴェルデ遺跡での発掘成果が「クローヴィス先行説」に疑問を投げかけたのはなぜか。",
+            "choices": [
+              "The site contained Clovis stone spear points made from Siberian volcanic rock.",
+              "The artifacts dated to at least 14,500 years ago, before the inland Canadian corridor opened.",
+              "Ancient DNA from Monte Verde proved that early settlers originated in Southeast Asia.",
+              "The hearth structures showed that settlers could survive only inside frozen inland tundra."
+            ],
+            "choices_ja": [
+              "遺跡からシベリア産火山岩で作られたクローヴィス尖頭器が見つかったから。",
+              "遺物が内陸カナダ回廊の開通前である少なくとも1万4500年前と年代測定されたから。",
+              "モンテ・ヴェルデの古代DNAが初期移住者の東南アジア起源を証明したから。",
+              "炉跡構造が移住者は凍結した内陸ツンドラでしか生存できないことを示したから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'dated to at least 14,500 years ago—well before the inland Canadian corridor became passable or supported enough vegetation to sustain migrating families.'",
+            "explanation": "第3段落より、モンテ・ヴェルデ遺跡が約1万3000年前の内陸カナダ回廊開通よりはるか前の少なくとも1万4500年前と確実に年代測定されたため、クローヴィス先行説が覆された。2が正解。",
+            "key_vocab": [
+              {
+                "en": "dismantle",
+                "ja": "解体する、覆す",
+                "pos": "動詞"
+              },
+              {
+                "en": "passable",
+                "ja": "通行可能な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "According to the 'kelp highway' hypothesis, what advantage did a Pacific coastal route offer Ice Age migrants?",
+            "question_ja": "「ケルプ・ハイウェイ仮説」によれば、太平洋沿岸ルートは氷河期の移住者にどのような利点をもたらしたか。",
+            "choices": [
+              "A consistent nearshore marine ecosystem rich in seafood and free of inland tundra",
+              "A dry paved shoreline linking Siberia directly to southern Chile on foot",
+              "Warm tropical waters that prevented winter storms throughout the Last Glacial Maximum",
+              "Abundant gypsum lakebeds ideal for carving fluted stone spear points"
+            ],
+            "choices_ja": [
+              "内陸ツンドラを避けられ海産資源が豊富な一貫した沿岸海洋生態系",
+              "シベリアとチリ南部を徒歩で直結する乾いた海岸線",
+              "最終氷期最盛期を通じて冬の嵐を防いだ温暖な熱帯海域",
+              "溝付き石製槍先の加工に理想的な豊富な石膏湖底"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'rich nearshore kelp forests teeming with shellfish, sea otters, salmon, and seabirds... skirted this ecologically uniform coastal highway... without ever needing to adapt to stark inland tundra.'",
+            "explanation": "第4段落より、内陸ツンドラに適応する必要なく、貝類・ラッコ・サケ・海鳥が豊かな生態学的に均一な沿岸ケルプ林を舟でたどれた点が大きな利点だった。1が正解。",
+            "key_vocab": [
+              {
+                "en": "teeming with",
+                "ja": "〜で満ちあふれている",
+                "pos": "形容詞句"
+              },
+              {
+                "en": "skirt",
+                "ja": "〜の縁に沿って進む",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why is it difficult for archaeologists to find direct physical evidence along the proposed kelp highway?",
+            "question_ja": "考古学者が提唱されたケルプ・ハイウェイ沿いで直接の物的証拠を見つけるのが難しいのはなぜか。",
+            "choices": [
+              "High-resolution sonar equipment cannot penetrate freshwater river deltas.",
+              "Indigenous communities have lost all oral traditions regarding ancient shorelines.",
+              "Post-glacial sea-level rise flooded almost all ancient coastal campsites underwater.",
+              "Skin-covered watercraft decomposed faster in cold Pacific waters than in Chile."
+            ],
+            "choices_ja": [
+              "高解像度ソナー機器が淡水の河川三角州を透過できないから。",
+              "先住民社会が古代の海岸線に関する口承伝承をすべて失ったから。",
+              "氷河期後の海面上昇によって古代の沿岸キャンプ遺跡のほぼすべてが水没したから。",
+              "獣皮張りの舟がチリより冷たい太平洋海水中で速く分解したから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 5: 'as the Ice Age ended and glaciers melted, rising oceans submerged almost all late-Pleistocene coastal campsites beneath tens of meters of seawater.'",
+            "explanation": "最終段落より、氷河期終了に伴う海面上昇によって更新世末期の沿岸キャンプ遺跡のほぼすべてが水深数十メートルの海中に沈んでしまった（submerged beneath tens of meters of seawater）ため直接調査が難しい。3が正解。",
+            "key_vocab": [
+              {
+                "en": "submerge",
+                "ja": "水没させる、沈める",
+                "pos": "動詞"
+              },
+              {
+                "en": "interdisciplinary",
+                "ja": "学際的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Faced with steadily declining voter participation across numerous modern democracies, some political reformers have proposed adopting compulsory voting, a legal system already practiced in nations such as Australia and Belgium. Under mandatory voting laws, every eligible adult citizen is legally required to register and appear at a polling station on election day or submit a mail-in ballot, with non-voters facing modest administrative fines.",
+        "Supporters contend that compulsory voting strengthens democratic legitimacy and policy fairness. When turnout exceeds ninety percent, elected governments reflect the preferences of the entire public rather than only wealthy, older, or fiercely partisan demographics who reliably show up at the polls. Moreover, because political parties no longer need to spend massive campaign budgets motivating reluctant supporters to cast ballots, candidates can devote greater energy to explaining substantive policy platforms.",
+        "Critics, however, raise serious constitutional and practical objections. Many civil-liberties advocates argue that the freedom to participate in elections necessarily includes the right to abstain as a form of political protest. Skeptics also warn that forcing uninformed or disengaged citizens to visit polling booths may boost random 'donkey voting'—simply marking the first name listed on the ballot—potentially distorting electoral outcomes without genuinely deepening civic engagement."
+      ],
+      "source_translations": [
+        "多くの現代民主主義国家で投票率の着実な低下に直面し、一部の政治改革派はオーストラリアやベルギーなどの国々ででに実施されている法制度である「義務投票制」の導入を提案している。義務投票法のもとでは、すべての有権者成人は選挙人登録をして投票日に投票所へ出向くか郵送投票を行う法的義務を負い、棄権者には軽微な行政罰金が科される。",
+        "支持派は、義務投票制が民主的正統性と政策の公平性を強化すると主張する。投票率が90％を超えれば、選出された政権は確実に投票へ行く裕福層・高齢者層・熱烈な党派層だけでなく国民全体の意向を反映するようになる。さらに、政党が消極的な支持者を投票へ向かわせるため莫大な選挙運動費を費やす必要がなくなるため、候補者は実質的な政策綱領の説明により多くの力を注げる。",
+        "しかし批判派は、深刻な憲法上および実務上の異議を唱えている。多くの市民的自由擁護派は、選挙に参加する自由には政治的抗議の一形態として棄権する権利も必然的に含まれると主張する。懐疑派はまた、情報不足や無関心な市民を無理に投票所へ行かせれば、投票用紙の先頭の候補に機械的に印をつける「ドンキー・ボーティング」が増え、真の市民参加を深めることなく選挙結果を歪めかねないと警告している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：投票率低下を受け、オーストラリア等で実施されている罰金付きの義務投票制の導入が提案されている。",
+          "keywords": [
+            "compulsory voting",
+            "turnout",
+            "fines",
+            "eligible citizens",
+            "ballots"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、幅広い民意の反映による民主的正統性の強化と、動員費削減による実質的な政策論争への注力がある。",
+          "keywords": [
+            "legitimacy",
+            "entire public",
+            "campaign spending",
+            "policy platforms",
+            "fairness"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、抗議としての棄権の自由の侵害と、無関心層の機械的・無作為な投票による選挙結果の歪みがある。",
+          "keywords": [
+            "right to abstain",
+            "protest",
+            "uninformed",
+            "random voting",
+            "distort"
+          ]
+        }
+      ],
+      "model_answer": "To counter falling turnout, some reformers advocate mandatory voting backed by minor penalties for non-participation. Proponents argue that near-universal participation ensures governments represent all social groups fairly and frees parties from costly mobilization drives to focus on real policies. Conversely, opponents insist that civic freedom encompasses choosing to abstain in protest, warning that compelling apathetic voters to cast ballots encourages arbitrary selections that may skew election results.",
+      "model_answer_ja": "投票率低下に対抗するため、一部の改革派は不参加への軽微な罰則を伴う義務投票制を提唱している。推進派は、ほぼ全員の参加によって政権がすべての社会層を公正に代表し、政党が高額な動員運動から解放されて実質的政策に集中できると主張する。反対に、反対派は市民的自由には抗議のため棄権を選ぶ権利も含まれると訴え、無関心層に投票を強制すれば恣意的な選択が増えて選挙結果を歪めかねないと警告している。",
+      "explanation": "【要約のポイント】第1段落の背景と義務投票制の仕組みを1文に圧縮。第2段落の2つの利点（全社会層の公正な代表＋動員費削減による政策重視）を並列で簡潔に言い換え。第3段落は Conversely で対比し、抗議としての棄権権の擁護と無関心層の恣意投票による結果歪曲リスクを統合している（計67語）。本文の語句をそのまま借用せず、modest administrative fines → minor penalties、motivating reluctant supporters → costly mobilization drives、donkey voting → arbitrary selections と高度に言い換えている。",
+      "useful_expressions": [
+        {
+          "en": "backed by minor penalties for non-participation",
+          "ja": "不参加への軽微な罰則を伴う"
+        },
+        {
+          "en": "free parties from costly mobilization drives",
+          "ja": "政党を高額な動員運動から解放する"
+        },
+        {
+          "en": "encompass choosing to abstain in protest",
+          "ja": "抗議として棄権を選ぶ権利を含む"
+        },
+        {
+          "en": "encourage arbitrary selections that may skew results",
+          "ja": "結果を歪めかねない恣意的な選択を招く"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Heavy industries should receive substantial public subsidies to accelerate their transition to carbon-neutral production.",
+      "topic_ja": "賛成か反対か：重工業がカーボンニュートラル生産への移行を加速させるため、多額の公的補助金を受け取るべきである。",
+      "points": [
+        "Climate targets",
+        "Taxpayer burden",
+        "Industrial competitiveness",
+        "Technological innovation"
+      ],
+      "model_answer_agree": "I agree that heavy industries should receive substantial public subsidies to accelerate their transition to carbon-neutral production. This investment is crucial for meeting climate targets and driving technological innovation.\n\nFirst, public funding is indispensable for achieving national climate targets. Sectors such as steel, cement, and chemicals emit massive volumes of carbon dioxide yet require multibillion-dollar furnace overhauls that private firms cannot finance overnight. Targeted grants bridge this financial gap and cut industrial emissions years earlier.\n\nSecond, strategic subsidies stimulate vital technological innovation. Early-stage breakthroughs like hydrogen-based reduction and clean electrolyzers carry high commercial risks. Government co-funding lowers initial costs, enabling domestic engineers to refine next-generation processes and build scalable clean supply chains.\n\nIn conclusion, subsidizing industrial decarbonization speeds up emission reductions and sparks clean-tech leadership, delivering long-term environmental and economic dividends for society.",
+      "model_answer_agree_ja": "私は、重工業がカーボンニュートラル生産への移行を加速するため多額の公的補助金を受け取るべきだという意見に賛成である。この投資は気候目標の達成と技術革新の推進にとって極めて重要である。\n\n第一に、公的資金は国の気候目標を達成するうえで不可欠である。鉄鋼、セメント、化学といった部門は膨大な二酸化炭素を排出している一方、民間企業が短期間で自力調達できない数十億ドル規模の炉改修を必要とする。対象を絞った補助金はこの資金ギャップを埋め、産業排出を何年も早く削減できる。\n\n第二に、戦略的補助金は不可欠な技術革新を刺激する。水素直接還元やクリーン水電解装置のような初期段階の革新には高い商業リスクが伴う。政府の共同出資が初期コストを下げ、国内技術者が次世代工程を磨き拡張可能なクリーン供給網を築くことを可能にする。\n\n結論として、産業の脱炭素化への助成は排出削減を早めクリーンテック分野の主導力を生み出し、社会に長期的な環境・経済的配当をもたらす。",
+      "model_answer_disagree": "I disagree with granting heavy industries substantial public subsidies to transition to carbon-neutral production. Doing so creates an unfair taxpayer burden and can distort industrial competitiveness.\n\nFirst, massive corporate grants place an excessive taxpayer burden on ordinary households. Many heavy manufacturers are highly profitable global corporations capable of raising private capital or reinvesting earnings. Channeling billions in public funds toward large conglomerates diverts scarce budgets away from public healthcare, schools, and local transit.\n\nSecond, generous state subsidies often weaken true industrial competitiveness. When firms rely on government handouts rather than market incentives, they may delay genuine efficiency upgrades or lobby endlessly for extended support. Instead, predictable carbon pricing rewards clean innovators automatically without forcing taxpayers to pick corporate winners.\n\nTherefore, governments should rely on fair carbon pricing and clear regulations rather than costly industrial subsidies.",
+      "model_answer_disagree_ja": "私は、重工業にカーボンニュートラル生産移行のための多額の公的補助金を支給することには反対である。そうすることは不公正な納税者負担を生み、産業競争力を歪めかねない。\n\n第一に、巨額の企業補助金は一般家計に過度な納税者負担を強いる。多くの重工業メーカーは民間資本の調達や利益の再投資が可能な高収益グローバル企業である。巨大企業集団へ何十億ドルもの公金を投じることは、公的医療、学校、地域交通から限られた予算を奪うことになる。\n\n第二に、手厚い国家補助金は真の産業競争力を弱めがちだ。企業が市場の誘因ではなく政府の給付に頼ると、本質的な効率改善を先送りしたり支援延長のロビー活動を際限なく続けたりしかねない。代わりに予見可能なカーボンプライシングを用いれば、納税者に勝ち組企業を選ばせることなくクリーン革新者へ自動的に報いることができる。\n\nしたがって、高額な産業補助金ではなく公正なカーボンプライシングと明確な規制に依拠すべきである。",
+      "explanation": "【エッセイ構成のコツ】4つのPOINTSから2つを選び、序論・本論1・本論2・結論の4段落で120〜150語に収める。賛成例では Climate targets（鉄鋼・セメント等の巨額炉改修ギャップ解消）と Technological innovation（水素還元・水電解など初期高リスク技術の商業化支援）を展開し133語で構成。反対例では Taxpayer burden（高収益大企業への公金投入による医療・教育予算圧迫）と Industrial competitiveness（補助金依存による効率改善の遅れとカーボンプライシングの優位性）を対置し135語で構成している。",
+      "useful_expressions": [
+        {
+          "en": "bridge this financial gap",
+          "ja": "この資金ギャップを埋める"
+        },
+        {
+          "en": "build scalable clean supply chains",
+          "ja": "拡張可能なクリーン供給網を築く"
+        },
+        {
+          "en": "divert scarce budgets away from ...",
+          "ja": "限られた予算を〜から逸らす"
+        },
+        {
+          "en": "predictable carbon pricing",
+          "ja": "予見可能なカーボンプライシング（炭素価格付け）"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Liam, did the regional transit board approve our proposal to extend evening subway service until one a.m. on weekends?",
+            "ja": "リアム、地域交通委員会は週末の地下鉄夜間運行を午前1時まで延長する私たちの提案を承認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not for the subway itself—maintenance crews insisted they need that full overnight window to inspect aging signaling cables along the red line.",
+            "ja": "地下鉄そのものは無理だったよ――保守班がレッドラインの老朽信号ケーブルを点検するためにあの夜間帯丸ごと必要だと譲らなかったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's disappointing for restaurant workers and concertgoers trying to get home late.",
+            "ja": "遅くに帰宅する飲食店スタッフやコンサート客にはがっかりね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, the board compromised by funding three high-frequency express night-bus routes that mirror the subway stops from midnight to two a.m. at the exact same metro fare.",
+            "ja": "いや、委員会は妥協案として、午前0時から2時まで地下鉄の停車駅をそのままなぞる高頻度急行ナイトバス3路線を地下鉄と全く同じ運賃で運行する予算を承認してくれたよ。"
+          }
+        ],
+        "question": "What alternative did the transit board approve?",
+        "question_ja": "交通委員会が承認した代替策はどれですか。",
+        "choices": [
+          "Running express night buses along the subway corridor at regular fares",
+          "Moving red-line cable maintenance from weekends to Tuesday nights",
+          "Extending subway hours until one a.m. during major concert weekends",
+          "Offering subsidized taxi vouchers to late-shift restaurant staff"
+        ],
+        "choices_ja": [
+          "地下鉄沿いに通常運賃で急行ナイトバスを運行すること",
+          "レッドラインのケーブル保守を週末から火曜夜へ移すこと",
+          "大規模コンサートの週末のみ地下鉄を午前1時まで延長すること",
+          "遅番の飲食店スタッフへ補助付きタクシー券を配布すること"
+        ],
+        "answer": 1,
+        "explanation": "地下鉄延長は保守時間確保のため見送られたが、妥協案として午前0〜2時に地下鉄駅沿いを走る高頻度急行ナイトバス3路線を同一運賃で運行する案が承認された。1が正解。",
+        "key_vocab": [
+          {
+            "en": "mirror",
+            "ja": "そのままなぞる、反映する",
+            "pos": "動詞"
+          },
+          {
+            "en": "high-frequency",
+            "ja": "高頻度の、本数の多い",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Ortiz, I'm trying to design my psychology experiment on anchoring bias, and I planned to recruit thirty undergraduate volunteers.",
+            "ja": "オルティス教授、アンカリング・バイアスに関する心理学実験を設計していて、学部生ボランティアを30人集める予定にしました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me look at your experimental design, Noah. You're dividing participants into three different numerical anchor groups, right?",
+            "ja": "実験計画を見せてちょうだい、ノア。被験者を3つの異なる数値アンカー群に分けるのよね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes—ten people in the low-anchor group, ten in the high-anchor group, and ten in the control group.",
+            "ja": "はい、低アンカー群10人、高アンカー群10人、対照群10人です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ten per cell gives you very weak statistical power—even a real effect could look like random noise. Try expanding to at least ninety participants, or simplify to just two groups so each cell has enough people.",
+            "ja": "1群10人では統計的検出力がとても弱くて、実際の効果があっても偶然の雑音に見えてしまうわ。最低90人まで増やすか、各群に十分な人数が入るよう2群だけに単純化してみて。"
+          }
+        ],
+        "question": "Why does Professor Ortiz critique Noah's proposed sample size?",
+        "question_ja": "オルティス教授がノアの提案した標本サイズを批判しているのはなぜですか。",
+        "choices": [
+          "Undergraduate volunteers are already too familiar with anchoring studies.",
+          "Having only ten participants per group may fail to detect a genuine effect.",
+          "Recruiting thirty volunteers exceeds the department's research budget.",
+          "Control groups are unnecessary when comparing high and low anchors."
+        ],
+        "choices_ja": [
+          "学部生ボランティアはすでにアンカリング研究に詳しすぎるから。",
+          "1群10人だけでは本当の効果を検出できない恐れがあるから。",
+          "30人のボランティア募集は学科の研究予算を超えてしまうから。",
+          "高低アンカーを比較する際に対照群は不要だから。"
+        ],
+        "answer": 2,
+        "explanation": "教授は「1群10人では統計的検出力が非常に弱く、本当の効果があっても偶然の雑音に見えてしまう（even a real effect could look like random noise）」と指摘している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "statistical power",
+            "ja": "統計的検出力",
+            "pos": "名詞"
+          },
+          {
+            "en": "control group",
+            "ja": "対照群",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hi, I'm calling to reschedule my home energy audit with EcoInspect from Thursday morning to next Monday.",
+            "ja": "こんにちは、エコインスペクトの自宅エネルギー診断の予約を木曜午前から来週月曜へ変更したくてお電話しました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sure thing, Ms. Watanabe. Just checking—did you apply for the municipal insulation rebate that requires the audit report by the end of this month?",
+            "ja": "かしこまりました、渡辺様。念のため確認ですが、今月末までに診断報告書の提出が必要な市の断熱改修補助金に申請されていますか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, yes! I completely forgot the rebate portal closes on the thirty-first. Will Monday still leave enough time?",
+            "ja": "あっ、はい！補助金ポータルが31日で閉まるのをすっかり忘れていました。月曜でも間に合いますか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Our engineers need three business days to compile the thermal-imaging report, so Monday the twenty-ninth would miss the deadline. However, we do have a cancellation open this Friday afternoon at two.",
+            "ja": "技術者が赤外線熱画像報告書をまとめるのに3営業日かかるため、29日月曜だと締切に間に合いません。ただ今週金曜午後2時にキャンセル空きが1枠ございますよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Thank goodness you checked! Please move me to Friday at two then.",
+            "ja": "確認してくださって本当に助かりました！それでは金曜の2時へ変更してください。"
+          }
+        ],
+        "question": "Why does Ms. Watanabe choose the Friday afternoon slot?",
+        "question_ja": "渡辺さんが金曜午後の枠を選んだのはなぜですか。",
+        "choices": [
+          "Friday inspections include a free municipal insulation upgrade.",
+          "EcoInspect engineers do not conduct thermal imaging on Mondays.",
+          "A Monday audit would be too late to meet the rebate submission deadline.",
+          "Her home heating system is scheduled for repair next Monday morning."
+        ],
+        "choices_ja": [
+          "金曜の診断には市の無料断熱アップグレードが含まれるから。",
+          "エコインスペクトの技術者が月曜日に熱画像撮影を行わないから。",
+          "月曜の診断では補助金申請の締切に報告書が間に合わないから。",
+          "来週月曜朝に自宅の暖房設備の修理が予定されているから。"
+        ],
+        "answer": 3,
+        "explanation": "報告書の作成に3営業日かかるため月曜29日だと31日の補助金申請締切に間に合わず（would miss the deadline）、空きのある今週金曜午後2時を選んだ。3が正解。",
+        "key_vocab": [
+          {
+            "en": "rebate",
+            "ja": "補助金、還付金、払戻金",
+            "pos": "名詞"
+          },
+          {
+            "en": "thermal imaging",
+            "ja": "赤外線熱画像撮影",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you tried the newly renovated reading wing at the municipal library?",
+            "ja": "エレナ、改装された市立図書館の閲覧棟、もう使ってみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I spent Saturday morning there. The floor-to-ceiling windows overlooking the river make the space feel remarkably bright and open.",
+            "ja": "土曜の午前中ずっとそこにいたわ。川を見渡す床から天井までの窓のおかげで空間が驚くほど明るくて開放的よ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds great—did they add more electrical outlets at the study tables?",
+            "ja": "良さそうだね――学習机にコンセントは増えた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Every single desk now has USB-C ports and power sockets. My only gripe is that the architect replaced the carpeted floors with polished concrete, so even whispered conversations echo across the whole hall.",
+            "ja": "どの机にもUSB-C端子と電源ソケットが付いたわ。唯一の不満は、建築家がカーペット床を磨きコンクリートに変えたせいで、ささやき声さえホール全体に反響することね。"
+          }
+        ],
+        "question": "What complaint does Elena have about the renovated reading wing?",
+        "question_ja": "エレナは改装された閲覧棟についてどのような不満を持っていますか。",
+        "choices": [
+          "The large windows create uncomfortable glare on laptop screens.",
+          "Study tables still lack enough power sockets for weekend visitors.",
+          "The library removed its river-view reading tables during remodeling.",
+          "Hard concrete flooring causes faint sounds to echo throughout the hall."
+        ],
+        "choices_ja": [
+          "大きな窓がノートパソコン画面に不快な反射を生じさせること。",
+          "週末の来館者に対して学習机の電源コンセントがまだ足りないこと。",
+          "改装中に図書館が川向きの閲覧机を撤去してしまったこと。",
+          "硬いコンクリート床のせいで小さな音までホール全体に反響すること。"
+        ],
+        "answer": 4,
+        "explanation": "エレナの唯一の不満はカーペットが磨きコンクリートに代わり、ささやき声までホール全体に反響すること（even whispered conversations echo across the whole hall）。4が正解。",
+        "key_vocab": [
+          {
+            "en": "gripe",
+            "ja": "不満、愚痴",
+            "pos": "名詞"
+          },
+          {
+            "en": "polished concrete",
+            "ja": "磨きコンクリート",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Taro, how did our pilot run of recycled aluminum cans perform at the Osaka bottling facility?",
+            "ja": "タロウ、大阪のボトリング工場での再生アルミ缶の試験導入はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Mechanically, they ran smoothly through the high-speed fillers with zero dents or seam leaks.",
+            "ja": "機械面では、へこみも継ぎ目漏れもゼロで高速充填ラインを滑らかに通過したよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Fantastic! Are we ready to switch all beverage lines to ninety-percent recycled cans next quarter?",
+            "ja": "素晴らしいわ！来四半期には全飲料ラインを90％再生缶へ切り替える準備ができたのね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost, except our regional metal supplier can guarantee only half our monthly volume right now. Until their new sorting furnace opens in November, we'll convert our flagship green-tea line first and phase in the sparkling waters later.",
+            "ja": "もう少しだよ、ただ地域の金属供給業者が今すぐ保証できるのは月間必要量の半分だけなんだ。11月に新選別炉が稼働するまでは主力緑茶ラインを先行切替し、炭酸水は後から段階導入するよ。"
+          }
+        ],
+        "question": "Why can't the company convert all beverage lines immediately?",
+        "question_ja": "会社が直ちにすべての飲料ラインを切り替えられない理由はなぜですか。",
+        "choices": [
+          "The supplier cannot yet provide enough recycled cans for every line.",
+          "The recycled cans developed seam leaks on high-speed filling machines.",
+          "The Osaka facility is shutting down for furnace repairs until November.",
+          "Customers preferred conventional cans for sparkling water products."
+        ],
+        "choices_ja": [
+          "供給業者が全ライン分の再生缶をまだ十分に供給できないから。",
+          "高速充填機上で再生缶に継ぎ目漏れが発生したから。",
+          "大阪工場が11月まで炉の修理で操業停止するから。",
+          "顧客が炭酸水製品には従来の缶を好んだから。"
+        ],
+        "answer": 1,
+        "explanation": "地域の金属供給業者が現時点で保証できるのは月間必要量の半分だけ（guarantee only half our monthly volume right now）なため、主力緑茶ラインから先行導入する。1が正解。",
+        "key_vocab": [
+          {
+            "en": "seam leak",
+            "ja": "継ぎ目からの漏れ",
+            "pos": "名詞"
+          },
+          {
+            "en": "phase in",
+            "ja": "段階的に導入する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm a visiting delegate for the Arctic Geology Conference. I seem to have misplaced my printed name badge at the hotel.",
+            "ja": "すみません、北極地質学会議の参加代表者なのですが、印刷された名札をホテルに置き忘れたようです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Don't worry, Dr. Novak—that happens all the time. I can issue a replacement badge right here once I verify your photo ID.",
+            "ja": "ご心配なさらず、ノヴァク博士――よくあることですので。顔写真付き身分証を確認できれば今すぐここで再発行できますよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Thanks so much! Also, my original badge had a meal ticket clipped inside for tonight's harbor reception. Does that carry over?",
+            "ja": "ありがとうございます！それと元の名札の中に今夜の港湾レセプションの食事券を挟んであったのですが、それも引き継がれますか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, reception admission is encoded directly in the QR barcode on your new badge—I'll deactivate the lost one so nobody else can scan it.",
+            "ja": "はい、レセプション入場権は新しい名札のQRバーコードに直接記録されます――紛失された方は他人がスキャンできないよう無効化いたしますね。"
+          }
+        ],
+        "question": "How will Dr. Novak gain entry to tonight's reception?",
+        "question_ja": "ノヴァク博士は今夜のレセプションへどのように入場しますか。",
+        "choices": [
+          "By returning to his hotel to retrieve the clipped paper meal ticket",
+          "By purchasing a second reception ticket at the registration desk",
+          "By showing his government photo ID directly at the harbor pier",
+          "By scanning the QR code printed on his newly issued replacement badge"
+        ],
+        "choices_ja": [
+          "ホテルへ戻って挟んであった紙の食事券を取りに行くことで",
+          "登録デスクでレセプション券をもう1枚買い直すことで",
+          "港の桟橋で公的顔写真付き身分証を直接提示することで",
+          "新しく再発行された名札に印刷されたQRコードをスキャンすることで"
+        ],
+        "answer": 4,
+        "explanation": "係員が「レセプション入場権は新しい名札のQRバーコードに直接記録される（encoded directly in the QR barcode on your new badge）」と説明している。4が正解。",
+        "key_vocab": [
+          {
+            "en": "misplace",
+            "ja": "置き忘れる、見失う",
+            "pos": "動詞"
+          },
+          {
+            "en": "carry over",
+            "ja": "引き継がれる、繰り越される",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Victor, I heard our university choir's spring tour to Vienna was nearly canceled last week. What happened?",
+            "ja": "ヴィクター、うちの大学合唱団の春のウィーン演奏旅行が先週あやうく中止になりかけたって聞いたわ。何があったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The charter airline we booked raised fuel surcharges by thirty percent, which pushed the total trip cost nine thousand dollars over what our student fund could cover.",
+            "ja": "予約していたチャーター航空会社が燃油サーチャージを30％引き上げて、旅費総額が学生基金で賄える額を9000ドルも超えてしまったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ouch! How did you manage to keep the tour alive?",
+            "ja": "うわあ！どうやって旅行を実現にこぎつけたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Two alumni music patrons chipped in half the shortfall, and the choir voted to perform an extra ticketed benefit concert on campus this Friday night to raise the remaining four thousand five hundred dollars.",
+            "ja": "卒業生の音楽後援者2人が不足分の半分を寄付してくれて、残りの4500ドルを集めるため今週金曜夜に学内で有料チャリティー演奏会を追加開催することを団員投票で決めたんだよ。"
+          }
+        ],
+        "question": "How is the choir covering the remaining half of its budget shortfall?",
+        "question_ja": "合唱団は予算不足の残り半分をどのように賄いますか。",
+        "choices": [
+          "By switching from a charter flight to commercial regional trains",
+          "By asking alumni patrons to donate the full nine thousand dollars",
+          "By staging an extra paid concert on campus this Friday evening",
+          "By reducing the number of choir members traveling to Vienna"
+        ],
+        "choices_ja": [
+          "チャーター便から民間の地域列車へ切り替えることで",
+          "卒業生後援者へ9000ドル全額の寄付を依頼することで",
+          "今週金曜夜に学内で追加の有料演奏会を開催することで",
+          "ウィーンへ同行する合唱団員の人数を減らすことで"
+        ],
+        "answer": 3,
+        "explanation": "卒業生後援者が不足分の半分を出し、残りの4500ドルは今週金曜夜の学内有料チャリティー演奏会（an extra ticketed benefit concert on campus this Friday night）で集める。3が正解。",
+        "key_vocab": [
+          {
+            "en": "chip in",
+            "ja": "出し合う、寄付する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "shortfall",
+            "ja": "不足額",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Keiko, did you notice our customer retention rate improved after we redesigned the smartphone subscription cancellation page?",
+            "ja": "ケイコ、スマートフォンのサブスクリプション解約ページを刷新してから顧客定着率が上がったのに気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—I thought making cancellation simpler and easier to find would cause more people to leave!",
+            "ja": "ちょっと待って――解約をもっと簡単で見つけやすくしたら、もっと多くの人が退会すると思っていたわ！"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's what marketing worried about, too. Previously, subscribers had to phone a call center to cancel, which irritated people so much they quit permanently.",
+            "ja": "マーケティング部も同じことを心配していたんだよ。以前は解約するのにコールセンターへ電話しなければならず、皆ひどく苛立って二度と戻らなかったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So what changed with the one-click online screen?",
+            "ja": "じゃあワンクリックのオンライン画面で何が変わったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right next to the cancel button, we added a transparent 'pause membership for two months' option. Nearly forty percent of people who clicked through chose to pause temporarily instead of canceling outright.",
+            "ja": "解約ボタンのすぐ横に分かりやすい「2か月間会員一時休止」ボタンを置いたんだ。遷移してきた人の約40％が完全解約ではなく一時休止を選んだよ。"
+          }
+        ],
+        "question": "Why did customer retention rise after the website redesign?",
+        "question_ja": "ウェブサイト刷新後に顧客定着率が上昇したのはなぜですか。",
+        "choices": [
+          "Call-center agents offered steeper discounts to departing callers.",
+          "Subscribers found it harder to locate the online cancellation button.",
+          "Customers who quit permanently rejoined after two months.",
+          "Many departing users chose a newly visible temporary pause option."
+        ],
+        "choices_ja": [
+          "コールセンター担当者が退会希望者へ大幅割引を提示したから。",
+          "契約者がオンライン解約ボタンを見つけにくくなったから。",
+          "完全解約した顧客が2か月後に再入会したから。",
+          "退会を検討した多くの利用者が新設の一時休止オプションを選んだから。"
+        ],
+        "answer": 4,
+        "explanation": "解約ボタン横に「2か月間会員一時休止」オプションを明確に配置したところ、約40％が完全解約ではなく一時休止を選んだ（chose to pause temporarily instead of canceling outright）。4が正解。",
+        "key_vocab": [
+          {
+            "en": "outright",
+            "ja": "完全に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "click through",
+            "ja": "（リンクをクリックして）遷移する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I'm trying to pick up a reserved archival map reel at the Geology Department library, and the desk attendant sent me down to Room B12.",
+            "ja": "すみません、地質学科図書館で予約していた古地図マイクロフィルムを受け取りに来たのですが、窓口係員にB12室へ行くよう案内されました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "You're in the right spot—we moved all fragile rolled maps and film reels down here while the upstairs ceiling sprinklers are being upgraded.",
+            "ja": "ここで合っていますよ――上階の天井スプリンクラー改修工事の間、繊細な巻物地図とフィルム類をすべてこちらへ避難させているんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Is the microfilm scanner down here too? I need to export three coastal elevation cross-sections for my thesis.",
+            "ja": "マイクロフィルム・スキャナーもこちらにありますか？論文用に沿岸標高断面図を3枚書き出す必要があるんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, stations one and two are ready right behind that glass partition—just bring your own USB flash drive because the basement machines aren't linked to campus Wi-Fi yet.",
+            "ja": "はい、あのガラス仕切りのすぐ奥に1号機と2号機が稼働しています。ただ地下の端末はまだ学内Wi-Fiに接続されていないので、ご自身のUSBメモリをお持ちくださいね。"
+          }
+        ],
+        "question": "Why does the man mention bringing a USB flash drive?",
+        "question_ja": "男性がUSBメモリの持参に言及したのはなぜですか。",
+        "choices": [
+          "The basement scanners are not currently connected to campus Wi-Fi.",
+          "Students are prohibited from emailing archival maps to personal accounts.",
+          "Upstairs library printers are offline during the sprinkler upgrade.",
+          "The Geology Department charges a fee for cloud downloads."
+        ],
+        "choices_ja": [
+          "地下のスキャナーが現在学内Wi-Fiに接続されていないから。",
+          "学生が古地図を個人アカウントへメール送信するのが禁じられているから。",
+          "スプリンクラー改修中に上階の図書館プリンターが停止しているから。",
+          "地質学科がクラウドダウンロードに手数料を課しているから。"
+        ],
+        "answer": 1,
+        "explanation": "地下のスキャナー端末がまだ学内Wi-Fiに接続されていない（the basement machines aren't linked to campus Wi-Fi yet）ためUSBメモリが必要。1が正解。",
+        "key_vocab": [
+          {
+            "en": "cross-section",
+            "ja": "断面図",
+            "pos": "名詞"
+          },
+          {
+            "en": "partition",
+            "ja": "仕切り、間仕切り",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Chloe, are we still hosting our municipal voter-education workshop at Oakridge Community Hall next Thursday?",
+            "ja": "クロエ、来週木曜日にオークリッジ市民ホールで予定している有権者教育ワークショップ、まだ開催予定だよね？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, though we had to change the format slightly. The city elections office asked us to add a live demonstration of the new ranked-choice ballot machines.",
+            "ja": "ええ、ただ形式を少し変える必要があったの。市選挙管理委員会から、新しい順位選択投票機のライブ実演を加えてほしいって依頼されたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a smart addition—people were really confused by the sample ballots in the newspaper. Are we still inviting the two local university professors for the panel discussion?",
+            "ja": "それは賢明な追加だね――新聞の模擬投票用紙を見て皆すごく混乱していたからね。パネル討論に地元大学の教授2人を招く予定は変わらない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Both professors are confirmed, and we shortened their opening talks from twenty minutes to ten so residents have a full half hour to practice feeding mock ballots into the scanners.",
+            "ja": "両教授とも確定しているわ。住民が模擬投票用紙をスキャナーに通す練習にたっぷり30分取れるよう、冒頭講演を20分から10分に短縮したのよ。"
+          }
+        ],
+        "question": "How was the workshop schedule adjusted?",
+        "question_ja": "ワークショップの日程はどのように調整されましたか。",
+        "choices": [
+          "The panel discussion with university professors was canceled.",
+          "Newspaper sample ballots were replaced with an online voting quiz.",
+          "The workshop was relocated to the city elections office downtown.",
+          "The professors' opening talks were shortened to allow hands-on ballot practice."
+        ],
+        "choices_ja": [
+          "大学教授によるパネル討論が中止された。",
+          "新聞の模擬投票用紙がオンライン投票クイズに置き換えられた。",
+          "ワークショップの会場が中心街の市選挙管理委員会へ移された。",
+          "実機での投票練習時間を確保するため教授の冒頭講演が短縮された。"
+        ],
+        "answer": 4,
+        "explanation": "住民が模擬投票用紙をスキャナーに通す実地練習に30分確保できるよう、教授らの冒頭講演を20分から10分に短縮した（shortened their opening talks from twenty minutes to ten so residents have a full half hour to practice）。4が正解。",
+        "key_vocab": [
+          {
+            "en": "mock ballot",
+            "ja": "模擬投票用紙",
+            "pos": "名詞"
+          },
+          {
+            "en": "hands-on",
+            "ja": "実践的な、体験型の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you spoken with our Berlin supplier about the delayed shipment of precision optical lenses?",
+            "ja": "精密光学レンズの出荷遅延について、ベルリンの供給業者と話した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I just got off a video call with their operations lead. Good news—the lenses passed final laser calibration this morning and are packed for dispatch.",
+            "ja": "ちょうど業務責任者とビデオ通話を終えたところだよ。朗報だ――レンズは今朝最終レーザー較正に合格して出荷梱包が済んだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Phew! If they go by standard ocean-and-rail freight, though, they won't reach our assembly plant before our client's penalty clause kicks in on the fifteenth.",
+            "ja": "ほっとしたわ！でも通常の海運・鉄道貨物だと、15日にクライアントの遅延違約金条項が発動するまでに組立工場へ届かないわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I brought that up, and because the initial calibration snag was on their end, the supplier agreed to cover the extra cost of express air courier so the crate lands here by Tuesday morning.",
+            "ja": "その点を伝えたよ。最初の較正トラブルは向こう側の落ち度だったから、供給業者が急便航空貨物の追加費用を負担することに同意してくれて、火曜朝までには木箱がこちらに着くはずだ。"
+          }
+        ],
+        "question": "Why will the optical lenses arrive before the fifteenth?",
+        "question_ja": "光学レンズが15日より前に届くのはなぜですか。",
+        "choices": [
+          "The Berlin supplier is paying to ship them via express air freight.",
+          "The client agreed to waive the contractual penalty clause until Tuesday.",
+          "Standard ocean-and-rail transit times fell unexpectedly this week.",
+          "The company ordered replacement lenses from a domestic factory."
+        ],
+        "choices_ja": [
+          "ベルリンの供給業者が費用負担して急便航空貨物で発送するから。",
+          "クライアントが火曜日まで契約違約金条項の免除に同意したから。",
+          "通常の海運・鉄道輸送時間が今週予想外に短縮されたから。",
+          "会社が国内工場へ代替レンズを発注したから。"
+        ],
+        "answer": 1,
+        "explanation": "供給業者側の落ち度だったため、業者が追加費用を負担して急便航空貨物（express air courier）で発送し火曜朝までに届くことになった。1が正解。",
+        "key_vocab": [
+          {
+            "en": "penalty clause",
+            "ja": "違約金条項",
+            "pos": "名詞"
+          },
+          {
+            "en": "kick in",
+            "ja": "効力を発揮し始める、発動する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sarah, did you hear the municipal parks department is testing quiet electric leaf blowers across all downtown plazas this autumn?",
+            "ja": "サラ、市の公園局がこの秋、都心のすべての広場で静音の電動ブロワーを試験導入するって聞いた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, finally! Those two-stroke gasoline blowers used to rattle my apartment windows every Tuesday at seven in the morning.",
+            "ja": "ああ、ようやくね！あの2ストローク式ガソリンブロワー、毎週火曜朝7時にうちのマンションの窓をガタガタ揺らしていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Plus, environmental tests showed that running a commercial gas leaf blower for an hour emits as much smog-forming pollution as driving a sedan hundreds of kilometers.",
+            "ja": "それに環境試験で、業務用ガソリンブロワーを1時間動かすと乗用車を何百キロも走らせるのと同じくらいのスモッグ原因物質を出すと分かったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm curious whether the battery packs last long enough for heavy wet leaves after November storms.",
+            "ja": "11月の嵐の後の重く濡れた落ち葉に対して、バッテリーが十分長持ちするか気になるところね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The supervisor said crews are carrying swappable backpack batteries on their maintenance vans specifically for wet-leaf mornings.",
+            "ja": "現場監督によれば、濡れた落ち葉の朝向けに保守バンに交換式の背負いバッテリーを積んで対応するそうだよ。"
+          }
+        ],
+        "question": "How do park crews plan to handle heavy battery drain on wet autumn mornings?",
+        "question_ja": "公園作業班は濡れた秋の朝のバッテリー消耗の激しさにどう対処する予定ですか。",
+        "choices": [
+          "By switching back to gasoline blowers after November storms",
+          "By delaying downtown plaza sweeping until noon when leaves dry",
+          "By keeping spare swappable backpack batteries inside their vans",
+          "By plugging electric blowers directly into plaza lamppost outlets"
+        ],
+        "choices_ja": [
+          "11月の嵐の後はガソリンブロワーへ戻すことで",
+          "落ち葉が乾く正午まで都心広場の清掃を遅らせることで",
+          "作業バンに交換用の予備背負いバッテリーを常備することで",
+          "電動ブロワーを広場の街灯コンセントへ直接つなぐことで"
+        ],
+        "answer": 3,
+        "explanation": "濡れた落ち葉の朝向けに保守バンに交換式の背負いバッテリーを積む（carrying swappable backpack batteries on their maintenance vans）ことで対応する。3が正解。",
+        "key_vocab": [
+          {
+            "en": "rattle",
+            "ja": "ガタガタ揺らす",
+            "pos": "動詞"
+          },
+          {
+            "en": "swappable",
+            "ja": "交換可能な",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "How Ancient Polynesian Wayfinders Crossed the Pacific",
+        "speaker_gender": "female",
+        "passage": "Centuries before European ships ventured beyond sight of land with magnetic compasses, Polynesian master navigators routinely sailed double-hulled wooden canoes across thousands of kilometers of open Pacific Ocean, settling remote archipelagos from Tahiti to Hawaii and Aotearoa. Working entirely without written charts or metal instruments, these 'wayfinders' relied on an extraordinary multisensory mental map passed down through rigorous oral apprenticeships. At night, they steered by a memorized star compass—tracking where more than two hundred stars rose and set along the horizon. During daylight or overcast weather, navigators lay inside the hull to feel subtle rhythms of ocean swells refracting off distant, unseen islands up to fifty kilometers away, while observing nesting seabirds such as terns that fly out to fish at dawn and return landward every dusk.",
+        "passage_ja": "欧州の船舶が磁気羅針盤を持って陸地の視界外へ乗り出す何世紀も前、ポリネシアの熟練航海士たちは木造双胴カヌーで何千キロメートルもの太平洋外洋を日常的に航行し、タヒチからハワイ、アオテアロア（ニュージーランド）に至る遠隔群島へ定住した。紙の海図も金属計器も一切持たず、これら「ウェイファインダー」は厳格な口承徒弟制度で受け継がれた驚異的な多感覚の心象地図に依拠していた。夜間は200以上の星が水平線から昇り沈む位置を暗記した星羅針盤で舵を取り、昼間や曇天時には船体内に横たわって最大50キロ先の見えない島々で屈折した海のうねりの微細なリズムを感じ取るとともに、夜明けに沖へ漁に出て夕暮れごとに陸へ戻るアジサシなどの営巣海鳥を観察した。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How could Polynesian navigators detect an unseen island during cloudy daylight hours?",
+            "question_ja": "曇った昼間にポリネシアの航海士たちは視界外の島をどのように感知できたか。",
+            "choices": [
+              "By measuring noon sun angles with carved wooden cross-staffs",
+              "By sensing distinctive ocean-swell reflections and watching seabird flights",
+              "By dropping weighted ropes to sample coastal sand along the seabed",
+              "By tracking magnetic ironstones floating inside water-filled bowls"
+            ],
+            "choices_ja": [
+              "木彫りのクロススタッフで正午太陽の角度を測ることで",
+              "特有の海のうねりの屈折を感じ取り海鳥の飛翔を観察することで",
+              "おもりの付いた綱を垂らして海底の沿岸砂を採取することで",
+              "水を満たした鉢に浮かべた磁鉄鉱を追跡することで"
+            ],
+            "answer": 2,
+            "explanation": "昼間や曇天時には船体内で島から屈折する海のうねりの微細なリズムを感じ取り（feel subtle rhythms of ocean swells refracting off distant, unseen islands）、さらに夕暮れに陸へ戻る海鳥を観察した。2が正解。",
+            "key_vocab": [
+              {
+                "en": "double-hulled",
+                "ja": "双胴の（2つの船体を連結した）",
+                "pos": "形容詞"
+              },
+              {
+                "en": "refract",
+                "ja": "屈折する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How was wayfinding knowledge preserved across generations?",
+            "question_ja": "ウェイファインディングの知識は世代を超えてどのように継承されたか。",
+            "choices": [
+              "Through strict oral instruction and apprenticeship without written maps",
+              "By carving star constellations onto stone pillars at island harbors",
+              "Through illustrated sea journals traded between Tahiti and Hawaii",
+              "By training crews exclusively during clear, storm-free summer seasons"
+            ],
+            "choices_ja": [
+              "書面の海図を使わない厳格な口承指導と徒弟制度を通じて",
+              "島の港の石柱に星座を刻み込むことで",
+              "タヒチとハワイ間で交易された挿絵入り航海日誌を通じて",
+              "晴天で嵐のない夏季にのみ乗組員を訓練することで"
+            ],
+            "answer": 1,
+            "explanation": "書面の海図や金属計器を一切用いず、厳格な口承徒弟制度を通じて受け継がれた（passed down through rigorous oral apprenticeships）。1が正解。",
+            "key_vocab": [
+              {
+                "en": "apprenticeship",
+                "ja": "徒弟修業、見習い期間",
+                "pos": "名詞"
+              },
+              {
+                "en": "landward",
+                "ja": "陸地へ向かって",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Why Metric Prefixes Were Designed Around Powers of Ten",
+        "speaker_gender": "male",
+        "passage": "Before the late eighteenth century, commercial weights and measures across Europe formed a bewildering patchwork: in pre-revolutionary France alone, historians estimate that more than two hundred fifty thousand local variations of the foot, pint, and pound existed from one town market to the next. This chaos hindered scientific collaboration and invited routine fraud whenever merchants crossed provincial boundaries. In 1790, the French National Assembly commissioned mathematicians and astronomers—including Pierre-Simon Laplace and Joseph-Louis Lagrange—to design a universal, rational system grounded in nature rather than a monarch's body dimensions. The committee anchored the meter to one ten-millionth of the distance from the North Pole to the equator and scaled every unit strictly by powers of ten. Although peasants initially resisted abandoning familiar local bushels, decimal consistency simplified engineering calculations dramatically and gradually made the metric system the shared language of global science and commerce.",
+        "passage_ja": "18世紀後半以前、欧州全域の商業計量単位は当惑するほどの寄せ集めだった。革命前夜のフランスだけでも、町ごとの市場でフィート、パイント、ポンドの地域変種が25万通り以上存在したと歴史家は推定している。この混乱は科学協力を妨げ、商人が州境を越えるたびに日常的な不正を招いた。1790年、フランス国民議会はピエール＝シモン・ラプラスやジョゼフ＝ルイ・ラグランジュを含む数学者・天文学者に、君主の身体寸法ではなく自然に基づく普遍的かつ合理的な制度の設計を委嘱した。委員会はメートルを北極から赤道までの距離の1000万分の1に定め、あらゆる単位を厳密に10のべき乗で統一した。当初農民たちは慣れ親しんだ地域単位の放棄に抵抗したが、十進法の一貫性は工学計算を劇的に簡素化し、メートル法を徐々に世界の科学と商業の共通言語へと押し上げた。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What major problem did France's pre-1790 measurement patchwork create?",
+            "question_ja": "1790年以前のフランスにおける計量単位の乱立はどのような大きな問題を生んでいたか。",
+            "choices": [
+              "It prevented astronomers from measuring the distance to the equator.",
+              "It slowed agricultural harvests across rural provincial markets.",
+              "It forced monarchs to redesign royal coin weights every decade.",
+              "It complicated scientific exchange and facilitated trade dishonesty."
+            ],
+            "choices_ja": [
+              "天文学者が赤道までの距離を測るのを妨げた。",
+              "地方の農村市場全体で農作物の収穫を遅らせた。",
+              "君主に10年ごとの王室貨幣重量の再設計を強いた。",
+              "科学交流を複雑にし商業上の不正を容易にした。"
+            ],
+            "answer": 4,
+            "explanation": "単位の混乱が科学協力を妨げ、州境を越える商取引での日常的不正を招いた（hindered scientific collaboration and invited routine fraud）。4が正解。",
+            "key_vocab": [
+              {
+                "en": "bewildering",
+                "ja": "当惑させる、混乱させる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "decimal",
+                "ja": "十進法の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "On what physical reference did the French committee base the original definition of the meter?",
+            "question_ja": "フランスの委員会はメートルの当初の定義をどのような物理的基準に置いたか。",
+            "choices": [
+              "The length of a standard steel pendulum swinging once per second",
+              "The average stride length of adult citizens measured in Paris",
+              "A tiny fraction of the Earth's distance from the North Pole to the equator",
+              "The exact diagonal width of a standardized commercial grain bushel"
+            ],
+            "choices_ja": [
+              "1秒に1回振動する標準鋼鉄振り子の長さ",
+              "パリで測定された成人市民の平均歩幅",
+              "北極から赤道までの地球上の距離のごく小さな分数",
+              "標準化された商業用穀物ブッシェル容器の正確な対角幅"
+            ],
+            "answer": 3,
+            "explanation": "北極から赤道までの距離の1000万分の1（one ten-millionth of the distance from the North Pole to the equator）にメートルの基準を置いた。3が正解。",
+            "key_vocab": [
+              {
+                "en": "commission",
+                "ja": "委嘱する、依頼する",
+                "pos": "動詞"
+              },
+              {
+                "en": "power of ten",
+                "ja": "10のべき乗",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Desert Beetles Harvest Drinking Water from Fog",
+        "speaker_gender": "female",
+        "passage": "In Africa's hyper-arid Namib Desert, annual rainfall averages barely two centimeters, yet a tiny insect known as the Namib Desert beetle thrives without ever drinking from a pond or stream. Its survival secret unfolds at dawn, when cool Atlantic winds sweep dense coastal fog inland across the sand dunes. Climbing to the crest of a dune, the beetle tilts its body forward at a forty-five-degree angle facing the breeze. Under an electron microscope, its armored wing covers reveal an ingenious microscopic pattern: tiny raised bumps with water-attracting tips surrounded by waxy, water-repelling troughs. Airborne fog droplets cling to the hydrophilic peaks until they coalesce into beads heavy enough to roll smoothly down the waxy channels directly into the beetle's mouth. Materials engineers now mimic this dual-surface texture on passive fog-catching meshes to supply clean drinking water to arid mountain villages in Chile and Morocco.",
+        "passage_ja": "アフリカの極乾燥地域ナミブ砂漠では年間降水量がわずか2センチメートル程度だが、ナミブ砂漠ゴミムシダマシという小さな昆虫は池や小川から水を飲むことなく繁栄している。その生存の秘密は夜明けに展開される。冷たい大西洋の風が濃い沿岸霧を砂丘の内陸へ運んでくるのだ。砂丘の頂へ登った甲虫は、風に向かって体を45度前傾させる。電子顕微鏡で見ると、その硬い翅鞘には巧みな微細構造がある。水を吸い寄せる先端を持つ小さな隆起の周囲を、水を弾くワックス状の溝が囲んでいるのである。空気中の霧の微滴は親水性の頂点に付着し、やがて十分重くなった水滴へ合体すると、ワックス状の溝を滑らかに転がり落ちて直接甲虫の口元へ届く。材料技術者たちは現在、チリやモロッコの乾燥山村へ清潔な飲料水を供給するため、この二面性表面構造を受動的な霧採取メッシュに模倣している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How does the microscopic surface of the Namib beetle's back collect fog?",
+            "question_ja": "ナミブ砂漠甲虫の背中の微細構造はどのように霧を集めているか。",
+            "choices": [
+              "Water-attracting bumps capture droplets while waxy grooves guide them to its mouth.",
+              "Tiny hollow hairs absorb morning mist and pump it through its legs.",
+              "Dark armored scales heat the fog so it condenses into underground sand.",
+              "Smooth metallic wings reflect cool Atlantic breezes toward dune crests."
+            ],
+            "choices_ja": [
+              "親水性の突起が水滴を捉え、ワックス状の溝がそれを口元へ導く。",
+              "極小の中空毛が朝霧を吸収して脚から体内へ送り込む。",
+              "黒い硬い鱗が霧を温めて砂の下へ凝結させる。",
+              "滑らかな金属質の翅が冷たい大西洋の風を砂丘頂上へ反射する。"
+            ],
+            "answer": 1,
+            "explanation": "水を吸い寄せる突起先端（water-attracting tips）が霧粒を捉えて合体させ、水を弾くワックス状の溝（waxy, water-repelling troughs）が水滴を口元へ導く仕組み。1が正解。",
+            "key_vocab": [
+              {
+                "en": "coalesce",
+                "ja": "合体する、融合する",
+                "pos": "動詞"
+              },
+              {
+                "en": "hydrophilic",
+                "ja": "親水性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How are modern engineers applying the beetle's adaptation?",
+            "question_ja": "現代の技術者たちはこの甲虫の適応をどのように応用しているか。",
+            "choices": [
+              "To design waterproof coatings for solar panels in Atlantic storms",
+              "To build wind-powered desalination pumps along African beaches",
+              "To create energy-free fog-harvesting nets for dry mountain towns",
+              "To prevent desert insects from damaging agricultural irrigation channels"
+            ],
+            "choices_ja": [
+              "大西洋の嵐に備えた太陽光パネルの防水塗料を設計するため",
+              "アフリカ沿岸に風力駆動の淡水化ポンプを建設するため",
+              "乾燥山村向けに無電力の霧採取ネットを製作するため",
+              "砂漠の昆虫が農業用水路を傷めるのを防ぐため"
+            ],
+            "answer": 3,
+            "explanation": "チリやモロッコの乾燥山村へ清潔な飲料水を届ける受動的（無電力）霧採取メッシュ（passive fog-catching meshes）にこの表面構造を応用している。3が正解。",
+            "key_vocab": [
+              {
+                "en": "trough",
+                "ja": "溝、くぼみ",
+                "pos": "名詞"
+              },
+              {
+                "en": "hyper-arid",
+                "ja": "極乾燥の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "The Hidden Role of Sleep in Clearing Brain Waste",
+        "speaker_gender": "male",
+        "passage": "For generations, neuroscientists understood that sleep consolidates new memories and restores physical alertness, yet struggled to explain why virtually every animal species risks hours of vulnerability to predators simply to slumber. A major piece of the puzzle emerged in 2013, when researchers at the University of Rochester uncovered a specialized fluid-cleaning network inside the brain dubbed the 'glymphatic system.' While an animal is awake, brain cells swell tightly together, leaving narrow spaces between them. During deep slow-wave sleep, however, glial cells shrink noticeably—expanding interstitial channels by up to sixty percent—so cerebrospinal fluid can pulse rhythmically through brain tissue and flush away toxic metabolic waste, including beta-amyloid proteins linked to neurodegenerative disease. These findings help explain why chronic sleep deprivation impairs focus immediately and elevates long-term risks to cognitive health.",
+        "passage_ja": "何世代もの間、神経科学者たちは睡眠が新しい記憶を定着させ身体的覚醒を回復させることは理解していたものの、ほぼすべての動物種が捕食者に無防備になるリスクを冒してまで何時間も眠る理由を説明しきれずにいた。その謎の重要なピースが2013年に明らかになった。ロチェスター大学の研究者らが脳内に「グリンパティック・システム」と名づけられた特殊な体液洗浄網を発見したのである。覚醒中、脳細胞は密に膨らんで細胞間の隙間が狭い。しかし深い徐波睡眠中にはグリア細胞が顕著に収縮し――細胞間隙の流路が最大60％も広がり――脳脊髄液が脳組織内をリズミカルに流れて、神経変性疾患と関連するベータアミロイドタンパク質などの有害な代謝老廃物を洗い流すことができる。これらの知見は、慢性的な睡眠不足が即座に集中力を損なうだけでなく長期的な認知健康リスクも高める理由を説明する手がかりとなっている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What physical change inside the brain enables the glymphatic system to work efficiently during deep sleep?",
+            "question_ja": "深い睡眠中にグリンパティック・システムが効率的に働くことを可能にする脳内の物理的変化は何か。",
+            "choices": [
+              "Brain cells expand to push metabolic waste directly into blood vessels.",
+              "Glial cells contract, widening spaces so cleansing fluid can flow through tissue.",
+              "Beta-amyloid proteins dissolve naturally whenever heart rates rise.",
+              "Memory-storing neurons shut down completely to stop generating heat."
+            ],
+            "choices_ja": [
+              "脳細胞が膨張して代謝老廃物を直接血管へ押し出す。",
+              "グリア細胞が収縮して隙間が広がり、洗浄液が組織を流れやすくなる。",
+              "心拍数が上がるたびにベータアミロイドタンパク質が自然に溶解する。",
+              "記憶を司る神経細胞が熱発生を止めるため完全に停止する。"
+            ],
+            "answer": 2,
+            "explanation": "深い徐波睡眠中にグリア細胞が収縮し細胞間隙が最大60％広がることで（glial cells shrink noticeably—expanding interstitial channels by up to sixty percent）、脳脊髄液が組織を流れて老廃物を洗い流せる。2が正解。",
+            "key_vocab": [
+              {
+                "en": "interstitial",
+                "ja": "細胞間隙の、組織間の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "flush away",
+                "ja": "洗い流す",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "Why does the speaker mention beta-amyloid proteins?",
+            "question_ja": "話し手がベータアミロイドタンパク質に言及しているのはなぜか。",
+            "choices": [
+              "As an example of harmful metabolic waste cleared during deep sleep",
+              "As a beneficial hormone produced exclusively during slow-wave sleep",
+              "As a nutrient that helps glial cells shrink after waking up",
+              "As evidence that animals can recover lost sleep within a single nap"
+            ],
+            "choices_ja": [
+              "深い睡眠中に洗い流される有害な代謝老廃物の一例として",
+              "徐波睡眠中にのみ生成される有益なホルモンとして",
+              "起床後にグリア細胞の収縮を助ける栄養素として",
+              "動物が一度の昼寝で睡眠不足を取り戻せる証拠として"
+            ],
+            "answer": 1,
+            "explanation": "深い睡眠中に脳脊髄液が洗い流す有害な代謝老廃物（toxic metabolic waste）の具体例として、神経変性疾患と関連するベータアミロイドタンパク質を挙げている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "slumber",
+                "ja": "眠る、まどろむ",
+                "pos": "動詞"
+              },
+              {
+                "en": "deprivation",
+                "ja": "剥奪、不足",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "The Rise of District Heating Networks in Northern Europe",
+        "speaker_gender": "female",
+        "passage": "In most North American and British cities, every apartment block and office building operates its own private furnace or boiler to stay warm through winter. Across Denmark, Sweden, and Finland, however, more than half of all urban homes receive heat through centralized underground pipes known as district heating networks. Rather than burning fossil fuels separately inside thousands of basements, a central thermal plant heats water to nearly ninety degrees Celsius and circulates it through insulated loops to radiators across entire neighborhoods before returning cooled water to be reheated. Crucially, these municipal grids are 'fuel-agnostic': cities can seamlessly plug in waste heat recovered from garbage incinerators, industrial steel mills, massive computer data centers, or coastal seawater heat pumps. Copenhagen now warms roughly ninety-eight percent of its buildings this way, proving that shared urban infrastructure can slash winter heating emissions far faster than upgrading individual boilers one by one.",
+        "passage_ja": "北米や英国の大半の都市では、冬を暖かく過ごすために各マンションやオフィスビルが独自の暖房炉やボイラーを稼働させている。しかしデンマーク、スウェーデン、フィンランド各地では、都市部住宅の半数以上が「地域熱供給網（ディストリクト・ヒーティング）」と呼ばれる集中地下配管を通じて暖房を受けている。何千もの地下室で個別に化石燃料を燃やす代わりに、中央熱供給プラントが水を摂氏約90度まで温め、断熱配管ループを通して街区全体のラジエーターへ循環させた後、冷えた水を戻して再加熱する。決定的な点として、この自治体熱網は「燃料を選ばない」――都市はごみ焼却炉、製鉄所、大型データセンター、沿岸海水ヒートポンプから回収した廃熱を途切れなく接続できるのだ。コペンハーゲンは今や市内の約98％の建物をこの方式で暖めており、共有都市インフラが個別ボイラーを1台ずつ更新するよりはるかに速く冬季暖房排出を削減できることを実証している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What makes district heating systems especially adaptable as cities decarbonize?",
+            "question_ja": "都市が脱炭素を進めるなかで地域熱供給システムが特に適応力に優れている点は何か。",
+            "choices": [
+              "Individual homeowners can adjust water temperatures inside central plants.",
+              "Insulated underground loops eliminate the need to reheat returning water.",
+              "The pipe networks can easily integrate waste heat from diverse clean sources.",
+              "Building boilers can switch automatically from coal to data-center electricity."
+            ],
+            "choices_ja": [
+              "個々の住宅所有者が中央プラント内の水温を自在に調整できる点。",
+              "断熱地下ループが戻ってきた水を再加熱する必要をなくす点。",
+              "配管網が多様なクリーン熱源からの廃熱を容易に統合できる点。",
+              "各ビルのボイラーが石炭からデータセンター電力へ自動切替できる点。"
+            ],
+            "answer": 3,
+            "explanation": "地域熱網は「燃料を選ばない（fuel-agnostic）」ため、焼却炉、製鉄所、大型データセンター、海水ヒートポンプなど多様なクリーン熱源・廃熱を途切れなく接続できる。3が正解。",
+            "key_vocab": [
+              {
+                "en": "fuel-agnostic",
+                "ja": "特定の燃料に依存しない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "incinerator",
+                "ja": "焼却炉",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What does Copenhagen's experience with district heating demonstrate?",
+            "question_ja": "コペンハーゲンの地域熱供給の経験は何を実証しているか。",
+            "choices": [
+              "Only small coastal towns can afford insulated underground heating loops.",
+              "Upgrading private apartment furnaces one by one cuts emissions fastest.",
+              "Data centers produce enough excess heat to warm ninety-eight percent of Europe.",
+              "Shared municipal heat grids can reduce winter emissions more rapidly than individual upgrades."
+            ],
+            "choices_ja": [
+              "小規模な沿岸の町だけが断熱地下暖房ループを維持できること。",
+              "マンションの個別暖房炉を1台ずつ更新するのが最も速く排出を減らせること。",
+              "データセンターの廃熱だけで欧州の98％を暖められること。",
+              "共有の自治体熱供給網は個別更新よりはるかに速く冬季排出を減らせること。"
+            ],
+            "answer": 4,
+            "explanation": "コペンハーゲンが建物の98％を地域熱供給で暖めている事実は、共有都市インフラが個別ボイラー更新よりはるかに速く冬季暖房排出を削減できる（slash winter heating emissions far faster than upgrading individual boilers one by one）ことを実証している。4が正解。",
+            "key_vocab": [
+              {
+                "en": "insulated",
+                "ja": "断熱された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "radiator",
+                "ja": "放熱器、ラジエーター",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "How Deliberative Citizens' Assemblies Tackle Polarized Issues",
+        "speaker_gender": "male",
+        "passage": "When parliaments confront deeply divisive topics—such as climate taxation, electoral reform, or end-of-life legislation—party leaders frequently stall out of fear of alienating core voters before the next election. To break such legislative deadlocks, countries from Ireland to France and Japan have increasingly experimented with deliberative citizens' assemblies. Rather than relying on self-selected activists, organizers draw fifty to one hundred fifty ordinary residents by stratified random lottery so the group mirrors the nation's exact mix of ages, genders, regions, and income levels. Meeting over several weekends, members hear balanced briefings from independent scientists and affected stakeholders before debating recommendations in small, professionally moderated tables. Surveys show that participants rarely stay trapped in partisan slogans; instead, face-to-face dialogue fosters surprising cross-cutting compromise, equipping lawmakers with trusted public recommendations that carry far greater legitimacy than brief opinion polls.",
+        "passage_ja": "気候課税、選挙改革、終末期医療法制といった深刻に意見が割れる議題に直面すると、議会の政党指導者は次の選挙前に中核支持層を失うことを恐れてしばしば停滞してしまう。こうした立法上の行き詰まりを打開するため、アイルランドからフランス、日本に至る各国が「熟議市民会議（シチズンズ・アセンブリー）」の実験を増やしている。自ら名乗りを上げた活動家に頼るのではなく、主催者は年齢・性別・地域・所得層の国民構成を正確に映し出すよう層化無作為抽選で50〜150人の一般住民を選出する。複数の週末にわたって集まった参加者は、独立した科学者や当事者から均衡の取れた説明を受けた後、専門司会者のもと少人数テーブルで提言を議論する。調査によれば、参加者が党派的スローガンにとどまることはめったになく、対面対話が驚くほどの妥協と合意を生み、短い世論調査よりはるかに高い正統性を持つ信頼できる市民提言を議員たちへ提供している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How are participants chosen for a deliberative citizens' assembly?",
+            "question_ja": "熟議市民会議の参加者はどのように選出されるか。",
+            "choices": [
+              "By political parties nominating volunteers from their core voter bases",
+              "Through a demographic lottery designed to reflect the wider population",
+              "By inviting self-selected community activists and independent scientists",
+              "Through ranked-choice elections held across municipal neighborhoods"
+            ],
+            "choices_ja": [
+              "各政党が中核支持層からボランティアを指名することで",
+              "幅広い国民構成を反映するよう設計された層化無作為抽選によって",
+              "自ら名乗り出た地域活動家と独立科学者を招待することで",
+              "各自治体地区で行われる順位選択選挙によって"
+            ],
+            "answer": 2,
+            "explanation": "活動家に頼るのではなく、年齢・性別・地域・所得層の構成を正確に反映する層化無作為抽選（stratified random lottery so the group mirrors the nation's exact mix）で選出する。2が正解。",
+            "key_vocab": [
+              {
+                "en": "stratified",
+                "ja": "層化された、階層別に区分された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "deliberative",
+                "ja": "熟議の、慎重討議に基づく",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What outcome do surveys commonly observe during these citizen meetings?",
+            "question_ja": "こうした市民会議において調査が一般的に観察する結果とは何か。",
+            "choices": [
+              "Direct dialogue helps ordinary citizens move past party slogans toward compromise.",
+              "Participants reject scientific briefings in favor of short opinion polls.",
+              "Assemblies permanently replace national parliaments on tax legislation.",
+              "Moderated small-group tables widen disagreement among regional groups."
+            ],
+            "choices_ja": [
+              "対面対話により一般市民が党派的スローガンを越えて妥協へ歩み寄る。",
+              "参加者が科学的説明を退けて短い世論調査を優先する。",
+              "市民会議が税制立法で国会を恒久的に代替する。",
+              "司会付きの少人数テーブルが地域グループ間の対立を広げる。"
+            ],
+            "answer": 1,
+            "explanation": "参加者が党派的スローガンにとどまることはめったになく、対面対話が驚くほどの横断的妥協を育む（face-to-face dialogue fosters surprising cross-cutting compromise）。1が正解。",
+            "key_vocab": [
+              {
+                "en": "cross-cutting",
+                "ja": "既存の対立軸を横断する",
+                "pos": "形容詞"
+              },
+              {
+                "en": "legitimacy",
+                "ja": "正統性、正当性",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a registered voter who will be traveling overseas on a business trip during next month's municipal election. You want to cast an early absentee ballot before departing next Friday afternoon, and you listen to the City Elections Office recorded guidance.",
+        "situation_ja": "あなたは来月の市議会議員選挙の当日、海外出張で不在となる有権者です。来週金曜午後の出発前に期日前不在者投票を済ませたいと考えており、市選挙管理委員会の録音案内を聞きます。",
+        "question": "What is the most reliable way for you to cast your vote before leaving next Friday?",
+        "question_ja": "来週金曜日の出発前に投票を済ませる最も確実な方法はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the City Elections Office Voter Information Line. Next month's municipal election will be held on Saturday, May sixteenth. Registered voters traveling outside the country may request a mail-in absentee ballot online; however, please note that mail-in packets require seven business days for postal delivery and cannot be guaranteed to arrive before next weekend. For travelers departing sooner, our Downtown Early Voting Center inside City Hall Annex opens this Monday, May fourth, from eight-thirty a.m. to seven p.m. daily through May fifteenth. No advance application is needed for in-person early voting—simply bring one government-issued photo ID such as a passport or driver's license.",
+        "announcement_ja": "市選挙管理委員会・有権者案内ダイヤルへお電話ありがとうございます。来月の市議選は5月16日土曜日に実施されます。海外渡航予定の登録有権者はオンラインで郵送不在者投票用紙を請求できますが、郵送キットは配達に7営業日を要するため来週末までの到着は保証できません。それより早くご出発される渡航者の方は、市庁舎別館の都心期日前投票所が今週月曜5月4日から15日まで毎日午前8時30分から午後7時まで開設されます。対面での期日前投票に事前申請は不要です――パスポートや運転免許証などの公的顔写真付き身分証を1点お持ちになるだけで投票いただけます。",
+        "choices": [
+          "Request a mail-in ballot online today and wait for postal delivery",
+          "Submit a written travel application at your neighborhood polling school",
+          "Vote in person at the City Hall Annex Early Voting Center with photo ID",
+          "Authorize a coworker to cast your ballot on May sixteenth by proxy"
+        ],
+        "choices_ja": [
+          "今日オンラインで郵送投票用紙を請求して郵送到着を待つ",
+          "近所の投票所となる学校へ書面による渡航申請書を提出する",
+          "顔写真付き身分証を持って市庁舎別館の期日前投票所で対面投票する",
+          "5月16日に同僚へ代理投票を委任する"
+        ],
+        "answer": 3,
+        "explanation": "郵送キットは7営業日かかり来週末までの到着が保証されないため、事前申請不要で公的顔写真付き身分証1点を持参すれば投票できる市庁舎別館の期日前投票所（Downtown Early Voting Center inside City Hall Annex）へ行くのが最も確実。3が正解。",
+        "key_vocab": [
+          {
+            "en": "absentee ballot",
+            "ja": "不在者投票用紙",
+            "pos": "名詞"
+          },
+          {
+            "en": "by proxy",
+            "ja": "代理で、委任によって",
+            "pos": "前置詞句"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are visiting a northern European industrial heritage museum and want to join the special guided tour of the historic blast furnace tower today. You are wearing leather dress shoes because you came straight from a client meeting. You listen to the museum lobby announcement.",
+        "situation_ja": "あなたは北欧の産業遺産博物館を訪れており、今日、歴史的な高炉タワーの特別ガイドツアーに参加したいと考えています。クライアントとの打ち合わせから直行したため革のドレスシューズを履いています。博物館ロビーの放送を聞きます。",
+        "question": "What should you do before joining the one-thirty furnace tower tour?",
+        "question_ja": "午後1時30分の高炉タワーツアーに参加する前に何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Attention, visitors to the Ironworks Heritage Museum. Our next forty-five-minute guided tour of the Historic Blast Furnace Tower departs from Courtyard Gate Two at one-thirty p.m. Because the upper catwalks consist of steep metal grates that can be slippery, strict footwear safety rules apply: open-toed sandals, high heels, and smooth-soled leather dress shoes are not permitted on the tower. Visitors wearing unsuitable shoes do not need to miss the tour—free rubber-soled safety overshoes in all adult sizes, along with required hard hats, are available to borrow at the Equipment Desk opposite the cafe starting fifteen minutes before departure. Large umbrellas and tote bags must be left in the free lobby lockers.",
+        "announcement_ja": "製鉄遺産博物館ご来館の皆様にお知らせいたします。次の45分間の歴史的高炉タワー・ガイドツアーは、中庭2番ゲートを午後1時30分に出発いたします。上部の作業用通路は滑りやすい急勾配の金属格子でできているため、厳格な履物安全規定が適用されます。つま先の開いたサンダル、ハイヒール、靴底が滑らかな革のドレスシューズでの登塔はできません。適さない靴をお履きのお客様もツアーを諦める必要はありません――出発15分前からカフェ向かいの装備デスクにて、必須のヘルメットに加え、全大人サイズのゴム底安全オーバーシューズを無料でお貸し出ししております。大型傘とトートバッグは無料ロビーロッカーへお預けください。",
+        "choices": [
+          "Borrow rubber-soled safety overshoes and a hard hat at the Equipment Desk",
+          "Wait for the later tour after the metal grates dry out in the afternoon",
+          "Walk up the lower blast furnace catwalks carefully in your leather shoes",
+          "Purchase grip-soled hiking boots at the museum cafe before one-thirty"
+        ],
+        "choices_ja": [
+          "装備デスクでゴム底の安全オーバーシューズとヘルメットを借りる",
+          "午後に金属格子が乾いてからの後続ツアーを待つ",
+          "革靴のまま注意深く高炉タワー下部の通路を歩く",
+          "1時半前に博物館カフェで滑り止め付きハイキング靴を購入する"
+        ],
+        "answer": 1,
+        "explanation": "革のドレスシューズは登塔不可だが、出発15分前からカフェ向かいの装備デスクで全大人サイズのゴム底安全オーバーシューズと必須ヘルメットを無料で借りられる。1が正解。",
+        "key_vocab": [
+          {
+            "en": "catwalk",
+            "ja": "高所の狭い作業用通路",
+            "pos": "名詞"
+          },
+          {
+            "en": "overshoe",
+            "ja": "靴の上から履くカバー靴、オーバーシューズ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a university student who volunteered for a weekend coastal-archaeology dig led by your anthropology department. You do not own a car and need to catch the department's chartered bus tomorrow morning. You listen to the field coordinator's voicemail update.",
+        "situation_ja": "あなたは人類学科が主導する週末の沿岸考古学発掘調査にボランティア参加する大学生です。車を持っておらず、明朝学科のチャーターバスに乗る必要があります。現地調整担当者からの留守電更新メッセージを聞きます。",
+        "question": "Where and when should you board the bus tomorrow morning?",
+        "question_ja": "明朝、あなたはいつどこでバスに乗車すべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hi archaeology dig volunteers, this is Tessa from Anthropology Field Operations with an important update for tomorrow morning's departure. Because campus road crews are repaving University Avenue directly outside the Humanities Building tonight, our chartered coach cannot pull up to the usual Humanities pickup bay. Instead, the bus will board from the North Science Parking Loop beside the greenhouse. Also, low tide at the coastal dig site peaks thirty minutes earlier than originally calculated, so we are shifting departure up from seven-thirty to seven a.m. sharp—please arrive by six-fifty so we can load shovels and waterproof boots on time. Boxed lunches will be distributed at the beach.",
+        "announcement_ja": "考古学発掘ボランティアの皆さん、人類学野外調査室のテッサです。明朝の出発について重要なお知らせがあります。今夜、キャンパスの道路工事班が人文学部棟正面の大学通りを再舗装するため、チャーターバスは通常の人文学部乗降所へ入れません。代わりにバスは温室横の北サイエンス駐車場ロータリーから乗車となります。また、沿岸発掘現場の干潮ピークが当初計算より30分早まったため、出発を午前7時30分から7時ちょうどへ前倒しします――スコップや長靴を時間通り積み込めるよう6時50分までに集合してください。弁当は浜辺で配布します。",
+        "choices": [
+          "At the Humanities pickup bay by seven-thirty a.m.",
+          "At the North Science Parking Loop before seven a.m.",
+          "Outside the beach dig site at six-fifty a.m.",
+          "Along University Avenue beside the greenhouse at seven-thirty a.m."
+        ],
+        "choices_ja": [
+          "午前7時30分までに人文学部乗降所で",
+          "午前7時前に北サイエンス駐車場ロータリーで",
+          "午前6時50分に浜辺の発掘現場外で",
+          "午前7時30分に温室横の大学通り沿いで"
+        ],
+        "answer": 2,
+        "explanation": "乗車場所が人文学部乗降所から温室横の北サイエンス駐車場ロータリー（North Science Parking Loop）へ変更され、出発も7時30分から7時ちょうどへ前倒し（6時50分集合）になった。2が正解。",
+        "key_vocab": [
+          {
+            "en": "pull up to",
+            "ja": "（車などが）〜に横付けする、停車する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "low tide",
+            "ja": "干潮",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are flying into an international airport with a two-hour layover before your connecting domestic flight. You checked one large suitcase at your departure city and are unsure whether you need to collect it during your transfer. You hear the pre-landing cabin announcement.",
+        "situation_ja": "あなたは国際空港へ到着し、2時間の乗り継ぎ時間で国内線へ乗り換えます。出発地で大型スーツケースを1個預けており、乗り継ぎ時に一度受け取る必要があるか確認したいと思っています。着陸前の機内アナウンスを聞きます。",
+        "question": "What must you do after clearing immigration at Terminal One?",
+        "question_ja": "第1ターミナルで入国審査を通過した後、何をしなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "Ladies and gentlemen, we are beginning our descent into International Terminal One. Passengers connecting onward to another international destination need not collect checked luggage—your bags will transfer automatically, so simply follow purple signs to International Transit Security. However, under national customs regulations, all travelers transferring onto a domestic flight must clear passport control, retrieve every checked bag from Baggage Carousel Four, pass through the Customs Inspection Hall, and then drop tagged suitcases onto the Express Domestic Re-Check Belt right outside Exit A before taking the free monorail to Domestic Terminal Two. Boarding passes for domestic connections can be reprinted at Gate B if needed.",
+        "announcement_ja": "皆様、当機は国際線第1ターミナルへ向け降下を開始いたしました。別の国際線へお乗り継ぎのお客様はお預け手荷物のお受け取りは不要です――お荷物は自動転送されますので紫色の案内に従い国際線乗り継ぎ保安検査場へお進みください。ただし国の税関規定により、国内線へお乗り継ぎのお客様は全員、入国審査を通過後、手荷物受取所4番ターンテーブルで預け荷物をすべて受け取り、税関検査場を通過したうえで、A出口すぐ外の国内線急行再預けベルトにタグ付きスーツケースを載せてから無料モノレールで国内線第2ターミナルへご移動ください。国内線搭乗券は必要に応じてBゲートで再印刷できます。",
+        "choices": [
+          "Follow the purple signs straight to International Transit Security",
+          "Board the free monorail immediately while your suitcase transfers automatically",
+          "Pick up your checked suitcase at Carousel Four, clear customs, and re-check it at Exit A",
+          "Wait at Gate B to collect your luggage and reprint your domestic boarding pass"
+        ],
+        "choices_ja": [
+          "紫色の案内に従い直接国際線乗り継ぎ保安検査場へ進む",
+          "スーツケースが自動転送される間に直ちに無料モノレールへ乗る",
+          "4番ターンテーブルでスーツケースを受け取り税関を通過しA出口で再預けする",
+          "Bゲートで荷物を待ち国内線搭乗券を再印刷する"
+        ],
+        "answer": 3,
+        "explanation": "国内線への乗り継ぎ客は税関規定により、入国審査後4番ターンテーブルで預け荷物を受け取り、税関を通過し、A出口すぐ外の急行再預けベルトへ載せてから第2ターミナル行きモノレールへ乗る必要がある。3が正解。",
+        "key_vocab": [
+          {
+            "en": "layover",
+            "ja": "（飛行機の）乗り継ぎ待ち時間",
+            "pos": "名詞"
+          },
+          {
+            "en": "carousel",
+            "ja": "（空港の）手荷物受取ターンテーブル",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "Your neighborhood apartment association is installing shared electric-vehicle chargers in the underground garage next month. You own a plug-in hybrid car and want to sign up for overnight charging at the lowest monthly rate. You listen to the garage committee's recorded message.",
+        "situation_ja": "あなたのマンション管理組合は来月、地下駐車場に共用EV充電器を設置します。あなたはプラグインハイブリッド車を所有しており、最も安い月額料金で夜間充電を申し込みたいと考えています。駐車場委員会の録音案内を聞きます。",
+        "question": "Which charging plan should you register for by Friday?",
+        "question_ja": "金曜日までにどの充電プランへ申し込むべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello Oakwood Towers residents. Thank you for calling the Garage EV Charging Enrollment Line. Ten new shared charging bays will go live on Level B2 starting June first. We are offering three monthly plans. The Anytime Fast-Charge Plan costs seventy-five dollars per month for unlimited daytime and evening charging at high-speed stalls one through four. The Standard Evening Plan costs forty-five dollars for six p.m. to midnight access. Finally, our Off-Peak Overnight Plan costs just twenty-five dollars per month for residents who plug in between eleven p.m. and six a.m., when municipal utility rates drop by half—ideal for plug-in hybrids and commuters who drive modest daily distances. To lock in June enrollment, select your tier on the resident portal by Friday at five p.m.",
+        "announcement_ja": "オークウッド・タワーズご入居の皆様、地下駐車場EV充電登録ダイヤルへお電話ありがとうございます。6月1日より地下2階で新しい共用充電区画10台分が稼働いたします。月額プランは3種類ご用意しております。「いつでも急速充電プラン」は高速区画1〜4番で日中・夜間無制限利用でき月額75ドル。「標準イブニングプラン」は午後6時から午前0時までの利用で月額45ドルです。最後に「オフピーク夜間プラン」は、市営電力料金が半額になる午後11時から午前6時の間に接続する方向けで月額わずか25ドル――プラグインハイブリッド車や日々の走行距離が控えめな通勤者の方に最適です。6月からの登録を確定するには金曜午後5時までに住民ポータルでプランをお選びください。",
+        "choices": [
+          "The Anytime Fast-Charge Plan at stalls one through four",
+          "The Standard Evening Plan running from six p.m. to midnight",
+          "Pay-per-use daytime charging without registering on the portal",
+          "The Off-Peak Overnight Plan for eleven p.m. to six a.m. charging"
+        ],
+        "choices_ja": [
+          "1〜4番区画のいつでも急速充電プラン",
+          "午後6時から午前0時までの標準イブニングプラン",
+          "ポータル登録不要の日中都度払い充電",
+          "午後11時から午前6時まで充電するオフピーク夜間プラン"
+        ],
+        "answer": 4,
+        "explanation": "夜間充電で最安の月額プランは、市営電力が半額になる午後11時〜午前6時利用の「オフピーク夜間プラン（Off-Peak Overnight Plan）」で月額25ドルであり、プラグインハイブリッド車にも最適と明言されている。4が正解。",
+        "key_vocab": [
+          {
+            "en": "off-peak",
+            "ja": "需要の少ない時間帯の、オフピークの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "lock in",
+            "ja": "確定する、確保する",
+            "pos": "句動詞"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2347 @@
+{
+  "exam_id": "exam_01",
+  "exam_number": 1,
+  "title": "第1回 大学中級レベル英語 模擬試験",
+  "theme_tag": "海洋プラスチック対策・リモートワーク経済・古代建築保存・AI医療診断",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Municipal engineers installed permeable pavements throughout the district to (   ) the severity of flash floods during intense seasonal storms.",
+        "choices": [
+          "alienate",
+          "fabricate",
+          "speculate",
+          "mitigate"
+        ],
+        "answer": 4,
+        "translation": "自治体の技術者たちは、激しい季節性の嵐の際に発生する鉄砲水の深刻さを和らげるため、地区全体に透水性舗装を設置した。",
+        "explanation": "mitigate は「（被害・痛み・深刻さなどを）緩和する、和らげる」。透水性舗装で洪水の深刻さを抑える文脈に最適。fabricate（でっち上げる・製造する）、speculate（推測する・投機する）、alienate（疎外する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "緩和する、和らげる",
+            "pos": "動詞"
+          },
+          {
+            "en": "permeable",
+            "ja": "透水性の、浸透性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Before approving the clinical trial, independent ethics committees must carefully (   ) every stage of the research protocol for potential patient risks.",
+        "choices": [
+          "fluctuate",
+          "commemorate",
+          "improvise",
+          "scrutinize"
+        ],
+        "answer": 4,
+        "translation": "臨床試験を承認する前に、独立した倫理委員会は患者への潜在的なリスクがないか、研究計画書のあらゆる段階を綿密に精査しなければならない。",
+        "explanation": "scrutinize は「〜を綿密に調べる、精査する」。倫理委員会が研究計画を細かく審査する文脈にぴったり。fluctuate（変動する）、improvise（即興で作る）、commemorate（記念する）は不適。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "精査する、綿密に調べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "protocol",
+            "ja": "実施計画書、手順書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Archaeologists discovered charred olive seeds in the ancient harbor that strongly (   ) historical records describing maritime trade across the region.",
+        "choices": [
+          "confiscate",
+          "dismantle",
+          "corroborate",
+          "relinquish"
+        ],
+        "answer": 3,
+        "translation": "考古学者たちは古代の港から炭化したオリーブの種子を発見したが、それはこの地域の海上交易を記した歴史的記録を力強く裏づけるものだった。",
+        "explanation": "corroborate は「（証拠・データなどが説や記録を）裏づける、確証する」。物的証拠が歴史記録を補強する学術文脈の定番動詞。confiscate（没収する）、dismantle（解体する）、relinquish（放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏づける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "maritime",
+            "ja": "海上の、海事の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Expanding subsidized childcare centers is widely viewed as an effective measure to (   ) the financial strain placed on young working families.",
+        "choices": [
+          "aggravate",
+          "prosecute",
+          "interrogate",
+          "alleviate"
+        ],
+        "answer": 4,
+        "translation": "助成金付きの保育施設を拡充することは、共働きの若い家庭にかかる経済的負担を軽減する有効な対策と広く見なされている。",
+        "explanation": "alleviate は「（苦痛・負担・問題などを）軽減する、和らげる」。financial strain（経済的負担）とよく共起する。aggravate（悪化させる）は逆の意味、prosecute（起訴する）、interrogate（尋問する）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "軽減する、和らげる",
+            "pos": "動詞"
+          },
+          {
+            "en": "subsidized",
+            "ja": "助成金が出た、補助付きの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Without regular drainage maintenance and protective coatings, historic limestone facades tend to (   ) rapidly when exposed to acid rain.",
+        "choices": [
+          "recuperate",
+          "assimilate",
+          "calibrate",
+          "deteriorate"
+        ],
+        "answer": 4,
+        "translation": "定期的な排水設備の保守と保護コーティングがなければ、歴史的な石灰岩の外壁は酸性雨にさらされると急速に劣化する傾向がある。",
+        "explanation": "deteriorate は「劣化する、悪化する」。酸性雨によって石造建築の外壁が傷む文脈に一致する。assimilate（同化する・吸収する）、calibrate（較正する・調整する）、recuperate（回復する）は不適。",
+        "key_vocab": [
+          {
+            "en": "deteriorate",
+            "ja": "劣化する、悪化する",
+            "pos": "動詞"
+          },
+          {
+            "en": "facade",
+            "ja": "建物の正面、外壁",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Auditors flagged a noticeable (   ) between the warehouse's reported shipping volume and the invoices submitted by regional distributors.",
+        "choices": [
+          "hospitality",
+          "discrepancy",
+          "proximity",
+          "authenticity"
+        ],
+        "answer": 2,
+        "translation": "監査人たちは、倉庫が報告した出荷量と地域の流通業者が提出した請求書との間に明らかな食い違いがあることを指摘した。",
+        "explanation": "discrepancy は「（数値・報告・証言などの）食い違い、不一致」。discrepancy between A and B の形で頻出する。hospitality（もてなし）、proximity（近接）、authenticity（真正性）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "auditor",
+            "ja": "監査人、会計検査官",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Despite five consecutive years without a major cybersecurity breach, the director warned staff against (   ) regarding software updates.",
+        "choices": [
+          "eloquence",
+          "gratitude",
+          "complacency",
+          "solidarity"
+        ],
+        "answer": 3,
+        "translation": "5年連続で重大なサイバーセキュリティ侵害が起きていないにもかかわらず、部長はソフトウェア更新に対する油断（慢心）を戒めた。",
+        "explanation": "complacency は「自己満足、油断、慢心」。安全が続いた後に警戒を緩めるなと警告する文脈に最適。eloquence（雄弁）、gratitude（感謝）、solidarity（連帯）は不適。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "油断、慢心、自己満足",
+            "pos": "名詞"
+          },
+          {
+            "en": "consecutive",
+            "ja": "連続した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Coastal communities that restored natural salt marshes demonstrated far greater (   ) when recovering from severe hurricane storm surges.",
+        "choices": [
+          "monopoly",
+          "prejudice",
+          "nostalgia",
+          "resilience"
+        ],
+        "answer": 4,
+        "translation": "自然の塩性湿地を回復させた沿岸地域は、激しいハリケーンによる高潮から立ち直る際に、はるかに高い回復力を示した。",
+        "explanation": "resilience は「（災害や困難からの）回復力、強靭さ」。災害後の復旧力を表す最重要B2–C1名詞の一つ。monopoly（独占）、prejudice（偏見）、nostalgia（郷愁）は不適。",
+        "key_vocab": [
+          {
+            "en": "resilience",
+            "ja": "回復力、強靭さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "storm surge",
+            "ja": "高潮",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Tax rebates on electric cargo vans provided small delivery firms with a compelling financial (   ) to modernize their aging fleets.",
+        "choices": [
+          "incentive",
+          "symptom",
+          "verdict",
+          "artifact"
+        ],
+        "answer": 1,
+        "translation": "電動配送バンに対する税額控除は、小規模な配送業者に老朽化した保有車両を刷新する説得力のある経済的動機づけをもたらした。",
+        "explanation": "incentive は「動機づけ、インセンティブ、奨励策」。provide A with an incentive to do（Aに〜する動機を与える）が定番用法。symptom（症状）、verdict（評決）、artifact（人工遺物）は不適。",
+        "key_vocab": [
+          {
+            "en": "incentive",
+            "ja": "動機づけ、奨励策",
+            "pos": "名詞"
+          },
+          {
+            "en": "compelling",
+            "ja": "説得力のある、強い",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "After three days of intense negotiation, delegates from forty nations finally reached a broad (   ) on limiting deep-sea plastic dumping.",
+        "choices": [
+          "dilemma",
+          "consensus",
+          "handicap",
+          "paradox"
+        ],
+        "answer": 2,
+        "translation": "3日間の激しい交渉の末、40か国の代表団は深海へのプラスチック投棄を制限する点で大筋の合意に達した。",
+        "explanation": "consensus は「（集団全体の）合意、総意」。reach a consensus on ...（〜について合意に達する）は頻出コロケーション。dilemma（ジレンマ）、handicap（不利な条件）、paradox（逆説）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "consensus",
+            "ja": "合意、総意",
+            "pos": "名詞"
+          },
+          {
+            "en": "delegate",
+            "ja": "代表者、使節",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Once considered a luxury for executives, high-speed wireless internet has become virtually (   ) in cafés, commuter trains, and public libraries.",
+        "choices": [
+          "obsolete",
+          "negligible",
+          "ubiquitous",
+          "clandestine"
+        ],
+        "answer": 3,
+        "translation": "かつては経営幹部向けの贅沢品と考えられていた高速無線インターネットは、カフェや通勤電車、公立図書館で事実上どこにでもある存在になった。",
+        "explanation": "ubiquitous は「至る所にある、偏在する」。カフェ・電車・図書館のどこにでも普及している状況を表す。obsolete（時代遅れの）、negligible（取るに足りない）、clandestine（秘密の）は不適。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、遍在する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "virtually",
+            "ja": "事実上、ほとんど",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Economists warned that relying on a single tourist season puts small island municipalities in a (   ) fiscal position whenever flights are disrupted.",
+        "choices": [
+          "lavish",
+          "courteous",
+          "serene",
+          "precarious"
+        ],
+        "answer": 4,
+        "translation": "経済学者たちは、単一の観光シーズンに依存していると、航空便が乱れるたびに小さな島の自治体は不安定で危うい財政状況に置かれると警告した。",
+        "explanation": "precarious は「不安定な、危うい、心もとない」。precarious fiscal position（危うい財政状況）が自然な組み合わせ。lavish（豪勢な）、courteous（礼儀正しい）、serene（穏やかな）は不適。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "fiscal",
+            "ja": "財政の、会計の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than debating abstract ideals, the committee adopted a (   ) approach that prioritized affordable repairs to the city's oldest bridges.",
+        "choices": [
+          "pragmatic",
+          "whimsical",
+          "frivolous",
+          "redundant"
+        ],
+        "answer": 1,
+        "translation": "抽象的な理想を議論するのではなく、委員会は市内で最も古い橋の手頃な補修を優先する現実的・実務的な手法を採用した。",
+        "explanation": "pragmatic は「現実的な、実用本位の」。abstract ideals（抽象的な理想）と対比される文脈に最適。whimsical（気まぐれな）、frivolous（軽薄な）、redundant（余分な・冗長な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "現実的な、実用主義の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "prioritize",
+            "ja": "〜を優先する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While updating the hospital database, a technician (   ) deleted two weeks of appointment logs, forcing staff to verify bookings by phone.",
+        "choices": [
+          "defiantly",
+          "inadvertently",
+          "eloquently",
+          "unanimously"
+        ],
+        "answer": 2,
+        "translation": "病院のデータベースを更新している際、ある技術者がうっかり2週間分の予約記録を削除してしまい、職員は電話で予約を確認せざるを得なくなった。",
+        "explanation": "inadvertently は「うっかり、不注意にも、意図せず」。意図的なミスではなく不注意でデータを消してしまった文脈に合う。defiantly（反抗的に）、eloquently（雄弁に）、unanimously（満場一致で）は不適。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "うっかり、意図せず",
+            "pos": "副詞"
+          },
+          {
+            "en": "verify",
+            "ja": "確認する、検証する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "In her keynote address, the marine biologist (   ) rejected claims that biodegradable plastics break down rapidly in freezing ocean waters.",
+        "choices": [
+          "vaguely",
+          "leniently",
+          "unequivocally",
+          "marginally"
+        ],
+        "answer": 3,
+        "translation": "基調講演の中で、その海洋生物学者は、生分解性プラスチックが極寒の海水中でも急速に分解されるという主張をきっぱりと否定した。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。unequivocally reject（断固として・明確に否定する）は学術・報道で頻出。vaguely（漠然と）、leniently（寛大に）、marginally（わずかに）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "biodegradable",
+            "ja": "生分解性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Under the updated regional transit plan, the city will gradually (   ) diesel buses over the next decade and replace them with zero-emission vehicles.",
+        "choices": [
+          "ward off",
+          "gloss over",
+          "dwell on",
+          "phase out"
+        ],
+        "answer": 4,
+        "translation": "改訂された地域交通計画のもと、市は今後10年間でディーゼルバスを段階的に廃止し、ゼロエミッション車両へ置き換えていく予定だ。",
+        "explanation": "phase out は「〜を段階的に廃止する」。gradually（徐々に）および replace them with ...（置き換える）と最もよく結びつく。ward off（防ぐ・かわす）、gloss over（取り繕う・ごまかす）、dwell on（くよくよ考え続ける）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "〜を段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "zero-emission",
+            "ja": "排出ガスゼロの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Many of the staffing shortages currently troubling rural clinics (   ) decades of underinvestment in regional medical training programs.",
+        "choices": [
+          "stem from",
+          "comply with",
+          "preside over",
+          "capitalize on"
+        ],
+        "answer": 1,
+        "translation": "現在地方の診療所を悩ませている人手不足の多くは、地域の医療研修プログラムに対する何十年もの投資不足に起因している。",
+        "explanation": "stem from は「〜に起因する、〜から生じる」。人手不足の原因を過去の投資不足に求める文脈に最適。comply with（〜に従う）、preside over（〜の議長を務める）、capitalize on（〜を利用する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に起因する、〜から生じる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "underinvestment",
+            "ja": "投資不足",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Environmental inspectors announced stricter maritime patrols to (   ) commercial vessels that illegally discharge synthetic waste near protected reefs.",
+        "choices": [
+          "brush up on",
+          "crack down on",
+          "fill in for",
+          "fall back on"
+        ],
+        "answer": 2,
+        "translation": "環境監視官たちは、保護されたサンゴ礁の近くで合成廃棄物を違法投棄する商業船舶を厳しく取り締まるため、海上巡視の強化を発表した。",
+        "explanation": "crack down on は「〜を厳しく取り締まる」。違法投棄を行う船舶への監視強化の文脈にぴったり。brush up on（〜を復習する・磨き直す）、fill in for（〜の代理を務める）、fall back on（〜を頼みの綱にする）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "discharge",
+            "ja": "排出する、放出する",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Intercepting Ocean Plastic Before It Reaches the Sea",
+        "paragraphs": [
+          "For decades, international efforts to address marine plastic pollution concentrated heavily on sweeping floating debris from vast open-ocean gyres where rotating currents accumulate discarded waste. Although offshore collection vessels attracted widespread global media attention and charitable donations, marine scientists gradually realized that retrieving plastic once it has dispersed across thousands of kilometers of open water is extraordinarily expensive and energy-intensive. Moreover, harsh ultraviolet sunlight and constant wave action rapidly fragment floating bottles and packaging into microscopic particles that surface nets can no longer capture. Consequently, oceanographers began advocating a strategic shift toward ( 19 ).",
+          "Recent global hydrographic studies revealed a striking geographic pattern: a relatively small fraction of the world's rivers—roughly one thousand heavily urbanized waterways—account for the vast majority of plastic entering the oceans each year. Armed with this empirical insight, coastal engineering teams have deployed solar-powered conveyor barges and floating bubble barriers near crowded river mouths. Bubble barriers operate by pumping compressed air through perforated pipes laid diagonally along the riverbed, generating a continuous upward curtain of air that redirects submerged debris toward riverside collection bins while still allowing ( 20 ).",
+          "Nevertheless, environmental policy analysts caution that river interception devices should never be mistaken for a complete cure to the plastic crisis. Collected river plastic is frequently contaminated with silt, organic matter, and mixed polymers, making mechanical recycling technically difficult and forcing municipalities to fund safe disposal or specialized chemical processing. Furthermore, without upstream reforms such as deposit-return schemes, standardized packaging materials, and dependable municipal waste collection in rapidly growing coastal cities, river barriers will simply keep filling indefinitely. Effective long-term ocean stewardship therefore requires combining smart interception engineering with ( 21 )."
+        ],
+        "paragraph_translations": [
+          "何十年もの間、海洋プラスチック汚染に対処する国際的な取り組みは、回転する海流が投棄ごみを集める広大な外洋の還流帯から漂流ごみを回収することに大きく集中してきた。沖合の回収船は世界中のメディアの注目と慈善寄付を集めたものの、海洋科学者たちは、プラスチックが何千キロもの外洋に拡散してしまった後で回収するのは途方もなく高価でエネルギー消費が大きいことに次第に気づいた。さらに、強い紫外線と絶え間ない波の作用により、浮かぶボトルや包装材は水面ネットではもはや捕らえられない微小な粒子へと急速に砕けてしまう。その結果、海洋学者たちは「プラスチックが外洋に拡散する前に河川で食い止めること」への戦略的転換を提唱し始めた。",
+          "近年の世界的な水路学研究によって驚くべき地理的傾向が明らかになった。世界の河川の比較的小さな割合――高度に都市化された約1,000本の水路――が、毎年海へ流入するプラスチックの大多数を占めているのである。この実証的知見を武器に、沿岸工学チームは過密な河口付近に太陽光発電のベルトコンベア船や浮遊式の気泡バリアを配備してきた。気泡バリアは川底に斜めに敷設した穴あきパイプから圧縮空気を送り込む仕組みで、連続的に上昇する空気のカーテンを生み出して水中のごみを川岸の回収箱へ誘導する一方、船舶や魚が妨げられることなく通過できるようにしている。",
+          "もっとも、環境政策のアナリストたちは、河川での捕捉装置をプラスチック危機の完全な解決策と決して誤解してはならないと警告している。川で回収されたプラスチックは泥や有機物、異種ポリマーで汚れていることが多く、機械的リサイクルを技術的に難しくするため、自治体は安全な処分や特殊な化学処理の費用を負担せざるを得ない。さらに、急成長する沿岸都市でのデポジット返却制度、包装材の規格化、信頼できる自治体ごみ収集といった上流での改革がなければ、河川バリアは際限なくごみで満杯になり続けるだけだ。したがって、長期的に効果的な海洋保全には、高度な捕捉工学と、発生源におけるプラスチック廃棄物の削減を組み合わせることが求められる。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "stopping plastic waste in rivers before ocean dispersal",
+              "banning commercial fishing boats from coastal harbors",
+              "building larger storage warehouses on remote islands",
+              "encouraging tourists to collect seashells along beaches"
+            ],
+            "choices_ja": [
+              "海へ拡散する前に河川でプラスチックごみを食い止めること",
+              "沿岸の港から商業漁船を全面禁止すること",
+              "離島により大きな保管倉庫を建設すること",
+              "観光客に浜辺で貝殻を集めるよう奨励すること"
+            ],
+            "answer": 1,
+            "explanation": "第1段落では外洋での回収が高コストで困難である理由を述べたうえで戦略的転換を示唆し、続く第2段落が「河川からの流入」に焦点を当てている。したがって、外洋拡散前に河川で食い止める（1）が論理的につながる。他は本文の論点と無関係。",
+            "key_vocab": [
+              {
+                "en": "dispersal",
+                "ja": "拡散、分散",
+                "pos": "名詞"
+              },
+              {
+                "en": "fragment",
+                "ja": "砕ける、破片化する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "factories to pump untreated wastewater directly downstream",
+              "ships and fish to pass through without obstruction",
+              "coastal authorities to close rivers during heavy rainfall",
+              "plastic fragments to sink permanently into the mud"
+            ],
+            "choices_ja": [
+              "工場が未処理の排水をそのまま下流へ流すこと",
+              "船舶や魚が妨げられることなく通過すること",
+              "沿岸当局が大雨の際に河川を封鎖すること",
+              "プラスチック片が泥の中へ永久に沈み込むこと"
+            ],
+            "answer": 2,
+            "explanation": "気泡バリア（bubble barriers）が物理的な壁ではなく「空気のカーテン」を使う利点を while still allowing ... で説明している。ごみを川岸へ誘導しつつ、船や魚の通行を妨げない（2）が最も論理的。1・3・4は装置の利点として不自然。",
+            "key_vocab": [
+              {
+                "en": "submerged",
+                "ja": "水中に沈んだ",
+                "pos": "形容詞"
+              },
+              {
+                "en": "obstruction",
+                "ja": "妨害、障害物",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "higher admission fees at national marine aquariums",
+              "faster cargo vessels transporting imported consumer goods",
+              "systemic policies that reduce plastic waste at its source",
+              "strict limits on solar power installations near rivers"
+            ],
+            "choices_ja": [
+              "国立水族館の入館料引き上げ",
+              "輸入消費財を運ぶより高速な貨物船",
+              "発生源でプラスチック廃棄物を削減する体系的な政策",
+              "河川付近への太陽光発電設置に対する厳しい制限"
+            ],
+            "answer": 3,
+            "explanation": "第3段落では「上流での改革（upstream reforms：デポジット制・包装規格化・ごみ収集整備）がなければ際限なく溜まり続ける」と論じ、therefore で結論をまとめている。よって発生源で廃棄物を減らす体系的政策（3）が正解。",
+            "key_vocab": [
+              {
+                "en": "stewardship",
+                "ja": "管理責任、保全活動",
+                "pos": "名詞"
+              },
+              {
+                "en": "contaminated",
+                "ja": "汚染された、不純物が混じった",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "How Remote Work Is Reshaping Suburban Economies",
+        "paragraphs": [
+          "For much of the twentieth century, major metropolitan economies operated like giant daily pendulums: millions of white-collar employees commuted by train or highway from quiet residential suburbs into dense downtown business districts every morning and returned home each evening. Commercial property values, municipal transit fare revenues, and weekday lunchtime restaurant sales all depended heavily on this highly predictable tidal flow of office workers. When widespread remote and hybrid work arrangements suddenly took hold in the 2020s, however, downtown office occupancy fell sharply across North America and Europe, prompting urban economists to reassess ( 22 ).",
+          "While central business districts struggled with half-empty office towers and declining commuter rail fares, many outer suburbs and mid-sized regional towns experienced an unexpected commercial revival. Employees working from home three or four days a week no longer purchased morning coffee, midday lunches, or dry-cleaning services near downtown corporate headquarters; instead, they directed their daily spending toward neighborhood bakeries, local fitness studios, and independent coworking lounges. Urban economists refer to this striking geographic redistribution of consumer spending as the 'donut effect,' noting that regional economic vitality did not vanish altogether but rather ( 23 ).",
+          "Still, this structural transition has generated complex policy challenges for municipal planners on both sides of the metropolitan divide. Downtown city governments face shrinking commercial property tax bases even as they must maintain aging subways and underground water networks originally sized for peak commuter crowds. Conversely, rapidly expanding suburban towns are confronting worsening housing affordability pressures and congested local roads that were never engineered for steady daytime commercial traffic. Long-term regional prosperity will likely depend on converting surplus downtown offices into mixed-income apartments while ( 24 )."
+        ],
+        "paragraph_translations": [
+          "20世紀の大半を通じて、主要大都市圏の経済は巨大な日次の振り子のように機能してきた。何百万人ものホワイトカラー労働者が毎朝鉄道や高速道路で静かな住宅地の郊外から高密度な都心のビジネス街へ通勤し、毎晩帰宅していたのである。商業用不動産の価値、公営交通の運賃収入、平日昼食時の飲食店売上はいずれもオフィスワーカーのこの極めて予測可能な人の流れに大きく依存していた。しかし2020年代にリモートワークやハイブリッド勤務が突然広く定着すると、北米や欧州全域で都心オフィスの稼働率が急落し、都市経済学者たちは「都市の繁栄が実際にどこで、どのように生み出されるのか」を再評価せざるを得なくなった。",
+          "中心業務地区が半分空室のオフィスビルや通勤鉄道運賃の減少に苦しむ一方、多くの外縁部の郊外や中規模の地方都市は思いがけない商業的再生を経験した。週3〜4日自宅で働く従業員は、都心の本社近くで朝のコーヒーや昼食、クリーニングを利用しなくなり、その代わりに日々の支出を近所のパン屋や地元のフィットネススタジオ、独立系コワーキングラウンジへ向けるようになった。都市経済学者たちはこの消費支出の顕著な地理的再配分を「ドーナツ効果」と呼び、地域の経済的活力は完全に消滅したのではなく、都市の中心部から周囲の住宅街へと外側に移動したのだと指摘している。",
+          "それでも、この構造転換は大都市圏の双方の自治体計画担当者に複雑な政策課題をもたらしている。都心の行政は、ピーク時の通勤客に合わせて設計された老朽地下鉄や地下水道網を維持しなければならない一方で、商業用固定資産税基盤の縮小に直面している。反対に、急拡大する郊外の町は住宅の手頃さの悪化や、定常的な日中の商業交通を想定して設計されていなかった地元道路の渋滞に直面している。長期的な地域の繁栄は、都心の余剰オフィスを多様な所得層向けのアパートへ転用しつつ、郊外の地域社会における交通網と住宅供給を強化することにかかっているだろう。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "whether agricultural exports could replace manufacturing",
+              "where and how urban prosperity is actually generated",
+              "how airline pilots schedule international cargo flights",
+              "why factories stopped using automated assembly lines"
+            ],
+            "choices_ja": [
+              "農産物輸出が製造業に取って代われるかどうか",
+              "都市の繁栄が実際にどこで、どのように生み出されるのか",
+              "航空機のパイロットが国際貨物便をどう組むか",
+              "なぜ工場が自動組立ラインの使用をやめたのか"
+            ],
+            "answer": 2,
+            "explanation": "都心への通勤に依存していた従来の都市経済モデルがリモートワークで揺らぎ、第2段落では郊外への経済活力の移動が語られている。したがって「都市の繁栄がどこでどう生み出されるか」（2）を再評価する流れが自然。",
+            "key_vocab": [
+              {
+                "en": "occupancy",
+                "ja": "稼働率、入居率",
+                "pos": "名詞"
+              },
+              {
+                "en": "reassess",
+                "ja": "再評価する、見直す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "concentrated exclusively inside major international airports",
+              "disappeared completely from national retail statistics",
+              "forced small neighborhood shops to close permanently",
+              "shifted outward from city centers into surrounding neighborhoods"
+            ],
+            "choices_ja": [
+              "主要な国際空港の内部だけに集中した",
+              "国の小売統計から完全に姿を消した",
+              "近所の小さな商店を永久閉鎖に追い込んだ",
+              "都市の中心部から周囲の住宅街へと外側に移動した"
+            ],
+            "answer": 4,
+            "explanation": "「ドーナツ効果（donut effect）」とは中心が空洞化し周囲が活性化する現象を指す。not vanish but rather ... の対比から「都心から周辺地域へ外側に移った」（4）が完璧に一致する。",
+            "key_vocab": [
+              {
+                "en": "redistribution",
+                "ja": "再配分",
+                "pos": "名詞"
+              },
+              {
+                "en": "vitality",
+                "ja": "活力、生命力",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "upgrading transit links and housing supply in suburban communities",
+              "forbidding companies from hiring employees outside downtown",
+              "demolishing historic residential neighborhoods near parks",
+              "eliminating broadband internet infrastructure in rural towns"
+            ],
+            "choices_ja": [
+              "郊外の地域社会における交通網と住宅供給を強化すること",
+              "企業が都心外で従業員を雇用することを禁じること",
+              "公園近くの歴史的な住宅街を取り壊すこと",
+              "地方の町でブロードバンド基盤を撤廃すること"
+            ],
+            "answer": 1,
+            "explanation": "直前の文で郊外が「住宅の手頃さ（housing affordability pressures）」と「道路渋滞（congested local roads）」に直面していると述べられている。都心のオフィス転用と対になる郊外側の処方箋は「交通網と住宅供給の強化」（1）である。",
+            "key_vocab": [
+              {
+                "en": "affordability",
+                "ja": "手頃さ、購入可能性",
+                "pos": "名詞"
+              },
+              {
+                "en": "surplus",
+                "ja": "余剰の、余った",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Protecting Ancient Stone Monuments in a Changing Climate",
+        "paragraphs": [
+          "Ancient stone temples, amphitheaters, and aqueducts have endured wars, earthquakes, and centuries of wind. Yet conservation scientists warn that accelerating climate change is subjecting historic masonry to forms of deterioration far faster than those recorded in previous eras. In Mediterranean and arid regions alike, stone structures are now exposed to sharper swings between extreme daytime heat and cool nights, interspersed with sudden torrential downpours. Because different minerals inside sandstone, marble, and granite expand and contract at slightly different rates, repeated thermal stress gradually creates microscopic fractures along load-bearing surfaces.",
+          "Even more destructive than temperature swings alone is a process known as salt crystallization. Groundwater drawn upward into porous ancient stone naturally carries dissolved mineral salts. Under stable seasonal climates, moisture evaporates slowly near the surface, leaving harmless deposits that wind washes away. When prolonged droughts alternate abruptly with intense rainfall, however, water penetrates deeper into walls and then evaporates rapidly beneath the stone's outer crust. As dissolved salts crystallize inside tiny pores, they exert tremendous internal pressure—enough to flake off carved inscriptions and centuries-old decorative reliefs in a matter of years.",
+          "To combat these threats without altering the visual integrity of heritage sites, restoration experts have largely moved away from heavy synthetic sealants used in the mid-twentieth century. Those waterproof coatings often trapped moisture inside walls, inadvertently accelerating hidden decay. Today, conservation teams employ non-invasive diagnostic tools such as infrared thermography and three-dimensional laser scanning to map internal dampness and millimeter-scale cracks before they become visible to the naked eye. In several pilot projects across southern Europe, engineers have also tested sacrificial lime-based plasters—thin, reversible mineral layers applied to vulnerable stonework that absorb migrating salts first and can later be gently replaced.",
+          "Still, technology alone cannot safeguard thousands of scattered monuments operating on modest municipal budgets. Heritage specialists emphasize that routine preventive care—clearing blocked ancient drainage channels, trimming invasive tree roots, and managing visitor humidity inside enclosed tombs—often delivers greater protection per dollar than dramatic emergency interventions. Ultimately, preserving stone heritage in the twenty-first century demands treating monuments not as static museum objects, but as living structures that must continuously adapt to an unpredictable environment."
+        ],
+        "paragraph_translations": [
+          "古代の石造神殿、円形劇場、水道橋は、戦争や地震、何世紀もの風に耐え抜いてきた。しかし保存科学者たちは、加速する気候変動が歴史的石造建築に、かつての時代には記録されなかったほど速いペースの劣化をもたらしていると警告している。地中海地域でも乾燥地帯でも、石造建造物は現在、極端な日中の高温と涼しい夜間の激しい温度差に加え、突発的な豪雨にさらされている。砂岩・大理石・花崗岩の内部に含まれる異なる鉱物はわずかに異なる割合で膨張・収縮するため、繰り返される熱ストレスが荷重を支える面に微細な亀裂を徐々に生み出す。",
+          "温度変化単独よりもさらに破壊的なのが、塩類風化（塩の結晶化）として知られる現象である。多孔質の古代石材へ吸い上げられた地下水には、自然に溶解した鉱物塩が含まれている。安定した季節気候のもとでは、水分は表面付近でゆっくり蒸発し、風で洗い流される無害な堆積物を残すだけだ。しかし長期の干ばつと激しい降雨が急激に交互に訪れると、水は壁の奥深くまで浸透し、その後石材の外殻の内側で急速に蒸発する。溶けていた塩が微細な孔の中で結晶化すると、すさまじい内部圧力が生じ、刻まれた碑文や何世紀も前の装飾レリーフを数年で剥離させるほどになる。",
+          "文化遺産の視覚的完全性を損なうことなくこれらの脅威に対処するため、修復専門家たちは20世紀半ばに使われていた厚手の合成防水剤からほぼ撤退した。そうした防水コーティングはしばしば壁の内部に湿気を閉じ込め、意図せず隠れた腐食を加速させてしまったのである。今日、保存チームは赤外線サーモグラフィーや3次元レーザースキャンなどの非侵襲的な診断機器を用い、肉眼で見える前に内部の湿気やミリ単位のひびを可視化している。南欧各地の複数の試験プロジェクトでは、脆弱な石材に薄く可逆的な石灰系しっくい（犠牲層）を施し、移動してきた塩を先に吸収させて後で穏やかに張り替える手法も検証されている。",
+          "とはいえ、限られた自治体予算で運営されている数千もの点在する遺跡を、技術だけで守り抜くことはできない。遺産保護の専門家たちは、詰まった古代の排水路の清掃、侵入した木の根の剪定、密閉された墓室内の観覧客由来の湿度管理といった日常的な予防保守のほうが、劇的な緊急修復よりも費用対効果が高いことが多いと強調する。つまるところ、21世紀に石造遺産を守り抜くには、遺跡を静的な博物館の展示品ではなく、予測不能な環境に適応し続けねばならない生きた構造物として扱うことが求められる。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "Why does salt crystallization become especially damaging under erratic weather patterns?",
+            "question_ja": "不規則な気象パターンのもとで、塩の結晶化が特に大きな被害をもたらすのはなぜですか。",
+            "choices": [
+              "Heavy storms wash away the outer mineral layers of granite walls.",
+              "Salts crystallize beneath the surface and build up pressure that flakes stone apart.",
+              "Higher temperatures permanently melt dissolved minerals inside underground rivers.",
+              "Prolonged droughts prevent groundwater from reaching ancient stone foundations."
+            ],
+            "choices_ja": [
+              "激しい嵐が花崗岩の壁の外側にある鉱物層を洗い流すから。",
+              "塩が表面下で結晶化し、石材を剥離させる内部圧力を生み出すから。",
+              "高温が地下水中の溶解鉱物を永久に溶かしてしまうから。",
+              "長期の干ばつが地下水の古代石造基礎への到達を妨げるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'As dissolved salts crystallize inside tiny pores, they exert tremendous internal pressure—enough to flake off carved inscriptions and centuries-old decorative reliefs in a matter of years.'",
+            "explanation": "第2段落より、干ばつと豪雨が交互に起きると水が奥まで入り表面下で急蒸発し、微細な孔の中で塩が結晶化して強い内部圧力を生み、石の表面を剥離させる（2）が正解。",
+            "key_vocab": [
+              {
+                "en": "porous",
+                "ja": "多孔質の、小さな穴の多い",
+                "pos": "形容詞"
+              },
+              {
+                "en": "flake off",
+                "ja": "薄片になって剥がれ落ちる",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What problem was associated with the synthetic sealants commonly applied in the mid-twentieth century?",
+            "question_ja": "20世紀半ばに一般的に使われていた合成防水剤にはどのような問題がありましたか。",
+            "choices": [
+              "They were too expensive for European museums to purchase.",
+              "They faded rapidly when exposed to artificial gallery lighting.",
+              "They sealed moisture inside stonework and worsened hidden deterioration.",
+              "They prevented laser scanners from measuring structural dimensions."
+            ],
+            "choices_ja": [
+              "ヨーロッパの博物館が購入するには高価すぎた。",
+              "館内の人工照明にさらされると急速に退色した。",
+              "石材の内部に湿気を閉じ込め、目に見えない劣化を悪化させた。",
+              "レーザースキャナーが構造寸法を測定するのを妨げた。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'Those waterproof coatings often trapped moisture inside walls, inadvertently accelerating hidden decay.'",
+            "explanation": "第3段落に、20世紀半ばの合成防水剤（waterproof coatings）は壁の内部に湿気を閉じ込め、意図せず隠れた劣化を加速させた（3）と明記されている。",
+            "key_vocab": [
+              {
+                "en": "non-invasive",
+                "ja": "非侵襲的な、傷つけない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "reversible",
+                "ja": "可逆的な、元に戻せる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What is the main point of the final paragraph?",
+            "question_ja": "最終段落の主な主張は何ですか。",
+            "choices": [
+              "Ancient monuments should be relocated indoors to control air temperature.",
+              "Municipal governments should stop funding laser-scanning research.",
+              "Tourist access to European tombs should be permanently prohibited.",
+              "Consistent preventive maintenance is vital alongside advanced conservation tools."
+            ],
+            "choices_ja": [
+              "気温を管理するため、古代遺跡は屋内へ移設すべきである。",
+              "自治体はレーザースキャン研究への資金提供をやめるべきである。",
+              "ヨーロッパの墓室への観光客の立ち入りは永久に禁止すべきである。",
+              "先端的な保存技術と並び、日常的な予防保守が不可欠である。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'Heritage specialists emphasize that routine preventive care... often delivers greater protection per dollar than dramatic emergency interventions.'",
+            "explanation": "第4段落では、技術だけでは予算の限られた遺跡を守りきれず、排水路清掃や湿度管理などの日常的な予防保守（routine preventive care）が極めて重要であると述べている（4）。",
+            "key_vocab": [
+              {
+                "en": "preventive",
+                "ja": "予防的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "intervention",
+                "ja": "介入、処置",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Artificial Intelligence in Medical Diagnostics: Promise, Pitfalls, and Oversight",
+        "paragraphs": [
+          "Over the past decade, artificial intelligence has moved rapidly from university computer science laboratories into hospital radiology suites, pathology departments, and dermatology clinics. Trained on hundreds of thousands of anonymized medical scans, deep-learning algorithms can now detect subtle patterns—such as early-stage pulmonary nodules, retinal micro-hemorrhages, or irregular skin lesions—at speeds no human specialist could match. In healthcare systems burdened by aging populations and chronic shortages of radiologists, these diagnostic support tools promise faster triage, fewer missed anomalies, and earlier treatment for life-threatening conditions.",
+          "Early benchmark studies generated headlines claiming that machine-learning models outperformed veteran physicians in controlled image-reading contests. Closer clinical evaluation, however, has revealed that laboratory accuracy does not automatically translate into real-world reliability. One recurring vulnerability is 'dataset shift': an algorithm trained predominantly on high-resolution scans from urban research hospitals may stumble when deployed in rural clinics equipped with older imaging machines or serving populations with different demographic profiles. Even minor differences in scanner calibration, lighting, or patient posture have occasionally caused high-scoring models to produce misleading confidence ratings.",
+          "A second concern centers on what clinicians call 'automation bias'—the human tendency to defer uncritically to recommendations generated by an apparently authoritative computer system. In a 2024 hospital trial examining breast-cancer screening workflows, researchers observed that when an AI assistant highlighted suspicious regions accurately, physicians improved both their speed and diagnostic sensitivity. Yet when the software occasionally flagged a benign shadow or missed an atypical tumor, tired clinicians reviewing heavy caseloads were noticeably more likely to accept the algorithm's erroneous suggestion than they were when working unaided. Far from eliminating human judgment, diagnostic AI reshapes the cognitive demands placed on medical staff.",
+          "Transparency poses another formidable hurdle. Unlike traditional clinical checklists whose rules physicians can trace step by step, many deep neural networks operate as opaque 'black boxes,' making it difficult to explain precisely why a particular scan triggered a high-risk alert. When a machine's reasoning cannot be inspected, doctors struggle to weigh its output against a patient's medical history, laboratory blood work, and physical symptoms. Legal scholars also note that unclear accountability complicates malpractice disputes: if an automated recommendation contributes to a misdiagnosis, responsibility may be blurred among the software developer, the hospital administration, and the attending clinician.",
+          "In response, medical regulators and hospital networks are shifting toward a framework known as 'human-in-the-loop' oversight. Under this approach, AI systems are cleared primarily as second readers or workflow prioritizers rather than autonomous decision-makers, and hospitals must continuously audit model performance across diverse patient groups after deployment. Medical schools are likewise updating their curricula so future physicians learn not only how to interpret algorithmic probability scores, but also when to challenge them. Used with disciplined governance, diagnostic AI appears poised not to replace doctors, but to augment clinical expertise where human attention is stretched thinnest."
+        ],
+        "paragraph_translations": [
+          "過去10年間で、人工知能は大学の計算機科学研究室から病院の放射線科、病理部門、皮膚科クリニックへと急速に進出した。何十万件もの匿名化された医療画像で学習した深層学習アルゴリズムは、早期の肺結節や網膜の微小出血、不規則な皮膚病変といった微細なパターンを、人間の専門医には到底及ばない速度で検出できる。高齢化と慢性的な放射線科医不足に悩む医療制度において、こうした診断支援ツールはトリアージの迅速化、異常の見落とし削減、そして命に関わる疾患の早期治療を約束している。",
+          "初期のベンチマーク研究では、管理された画像読影コンテストにおいて機械学習モデルがベテラン医師を上回ったという見出しが躍った。しかし、より踏み込んだ臨床評価により、研究室での精度が現実世界での信頼性にそのまま結びつくわけではないことが明らかになった。繰り返し生じる脆弱性の一つが「データセット・シフト」である。都市部の研究病院の高解像度スキャンを主に学習したアルゴリズムは、旧式の撮影機器を備えたり異なる人口構成の患者を診たりする地方の診療所に配備されるとつまずくことがある。機器の較正や照明、患者の姿勢のわずかな違いでさえ、高評価モデルに誤解を招く確信度を出させる事例が起きている。",
+          "2つ目の懸念は、臨床医が「自動化バイアス」と呼ぶ現象――一見権威あるコンピュータシステムが出した推奨を無批判に受け入れてしまう人間の傾向――をめぐるものである。乳がん検診の業務手順を検証した2024年の病院試験では、AIアシスタントが疑わしい領域を正確に強調表示した場合、医師の読影速度と診断感度の双方が向上することが確認された。しかし、ソフトが時折良性の影に印をつけたり非典型的な腫瘍を見逃したりした際、大量の症例を抱えて疲労した臨床医は、AIなしで作業する場合よりもアルゴリズムの誤った提案を受け入れる傾向が顕著に高かった。人間の判断を不要にするどころか、診断AIは医療従事者に課される認知的負荷の形を変えるのである。",
+          "透明性もまた手ごわい障壁となっている。医師が規則を一段階ずつたどれる従来の臨床チェックリストとは異なり、多くの深層ニューラルネットワークは不透明な「ブラックボックス」として機能するため、特定の画像がなぜ高リスク警告を発したのかを正確に説明するのが難しい。機械の推論根拠を検証できなければ、医師はその出力を患者の病歴や血液検査結果、身体症状と照らし合わせて判断するのに苦労する。また法学者たちは、責任の所在が曖昧なことで医療過誤訴訟が複雑になると指摘する。自動化された推奨が誤診につながった場合、ソフト開発者、病院経営陣、担当医の間で責任がぼやけかねないのだ。",
+          "これに対応し、医療規制当局と病院ネットワークは「ヒューマン・イン・ザ・ループ（人間参加型）」の監督枠組みへと移行しつつある。この方針のもとでは、AIシステムは自律的な意思決定者ではなく主にセカンドリーダー（二重確認役）や優先順位づけツールとして承認され、病院は導入後も多様な患者集団にわたってモデルの性能を継続的に監査しなければならない。医学部も同様にカリキュラムを刷新し、将来の医師がアルゴリズムの確率スコアを解釈する方法だけでなく、いつそれに異議を唱えるべきかも学べるようにしている。規律ある統治のもとで用いられれば、診断AIは医師に取って代わるのではなく、人間の注意力が最も逼迫する場面で臨床の専門性を補強する存在となるだろう。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the passage, what causes 'dataset shift' in diagnostic AI systems?",
+            "question_ja": "本文によると、診断AIシステムにおける「データセット・シフト」を引き起こす原因は何ですか。",
+            "choices": [
+              "Differences between training environments and real-world clinical settings",
+              "Deliberate attempts by hospital staff to alter anonymized patient records",
+              "A shortage of high-speed internet connections in urban research centers",
+              "Software updates that remove older cancer cases from medical databases"
+            ],
+            "choices_ja": [
+              "学習環境と実際の臨床現場との間の違い",
+              "病院職員による匿名化患者記録の意図的な改ざん",
+              "都市部の研究拠点における高速インターネット回線の不足",
+              "医療データベースから古い症例を削除するソフトウェア更新"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'an algorithm trained predominantly on high-resolution scans from urban research hospitals may stumble when deployed in rural clinics equipped with older imaging machines or serving populations with different demographic profiles.'",
+            "explanation": "第2段落より、都市部の研究病院の高解像度データで学習したAIが、旧式機器や異なる患者層を持つ地方診療所に配備されると精度が落ちる現象が「データセット・シフト」である（1）。",
+            "key_vocab": [
+              {
+                "en": "vulnerability",
+                "ja": "脆弱性、弱点",
+                "pos": "名詞"
+              },
+              {
+                "en": "demographic",
+                "ja": "人口統計学的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What did the 2024 hospital trial on breast-cancer screening reveal about automation bias?",
+            "question_ja": "乳がん検診に関する2024年の病院試験は、自動化バイアスについて何を明らかにしましたか。",
+            "choices": [
+              "Clinicians ignored AI recommendations whenever their caseloads were heavy.",
+              "AI software consistently failed to detect any early-stage abnormalities.",
+              "Fatigued doctors were more inclined to follow erroneous AI prompts.",
+              "Experienced radiologists refused to participate in automated trials."
+            ],
+            "choices_ja": [
+              "臨床医は担当症例が多いときには常にAIの推奨を無視した。",
+              "AIソフトウェアは早期の異常をまったく検出できなかった。",
+              "疲労した医師は誤ったAIの提示に従ってしまう傾向が高まった。",
+              "熟練した放射線科医は自動化試験への参加を拒否した。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'when the software occasionally flagged a benign shadow or missed an atypical tumor, tired clinicians reviewing heavy caseloads were noticeably more likely to accept the algorithm's erroneous suggestion than they were when working unaided.'",
+            "explanation": "第3段落より、大量の症例を抱えて疲労した臨床医は、AIが誤った提示をした場合でも、AIなしで作業するときよりその誤りを受け入れやすかった（3）。",
+            "key_vocab": [
+              {
+                "en": "defer to",
+                "ja": "〜に従う、〜に譲る",
+                "pos": "句動詞"
+              },
+              {
+                "en": "erroneous",
+                "ja": "誤った、間違った",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why does the 'black box' nature of deep neural networks create difficulties for physicians?",
+            "question_ja": "深層ニューラルネットワークの「ブラックボックス」的な性質が、医師にとって困難を生むのはなぜですか。",
+            "choices": [
+              "The software takes longer to process scans than traditional checklists.",
+              "Doctors cannot easily examine how the AI reached a high-risk warning.",
+              "Patients are legally barred from seeing computerized imaging reports.",
+              "Hospitals must purchase separate computers for every medical department."
+            ],
+            "choices_ja": [
+              "従来のチェックリストよりも画像処理に時間がかかるから。",
+              "AIがどのように高リスク警告に至ったかを医師が容易に検証できないから。",
+              "患者はコンピュータ化された画像報告書を見ることが法的に禁じられているから。",
+              "病院はすべての診療科ごとに別々のコンピュータを購入しなければならないから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'many deep neural networks operate as opaque \"black boxes,\" making it difficult to explain precisely why a particular scan triggered a high-risk alert. When a machine's reasoning cannot be inspected, doctors struggle to weigh its output...'",
+            "explanation": "第4段落に、AIがなぜ高リスク警告を出したのか推論根拠を検証できない（2）ため、患者の病歴や検査結果と照らし合わせて重みづけするのが難しくなると述べられている。",
+            "key_vocab": [
+              {
+                "en": "opaque",
+                "ja": "不透明な、分かりにくい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "accountability",
+                "ja": "説明責任、責任の所在",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Which of the following best describes the 'human-in-the-loop' oversight approach mentioned in the last paragraph?",
+            "question_ja": "最終段落で言及されている「ヒューマン・イン・ザ・ループ」の監督方針を最もよく表しているのはどれですか。",
+            "choices": [
+              "Allowing AI tools to issue final treatment prescriptions independently.",
+              "Restricting diagnostic algorithms strictly to university research labs.",
+              "Replacing traditional medical school courses with computer programming.",
+              "Using AI as a support tool subject to ongoing audits and physician review."
+            ],
+            "choices_ja": [
+              "AIツールが単独で最終的な治療処方を行えるようにすること。",
+              "診断アルゴリズムの使用を大学の研究室のみに厳格に限定すること。",
+              "従来の医学部の授業をコンピュータプログラミングに置き換えること。",
+              "継続的な監査と医師の確認のもとでAIを支援ツールとして活用すること。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'AI systems are cleared primarily as second readers or workflow prioritizers rather than autonomous decision-makers, and hospitals must continuously audit model performance across diverse patient groups after deployment.'",
+            "explanation": "最終段落より、AIを自律的な意思決定者ではなくセカンドリーダーや優先順位づけ支援ツールとして位置づけ、導入後も継続的に監査し医師が検証できるようにする方針（4）が正解。",
+            "key_vocab": [
+              {
+                "en": "autonomous",
+                "ja": "自律的な、独立した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "augment",
+                "ja": "補強する、増強する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In recent years, many large corporations across North America, Europe, and Asia have permanently adopted hybrid work policies that allow employees to split their weekly hours between home and the office. Initially introduced as a temporary emergency measure during public health disruptions, flexible scheduling has rapidly evolved into a standard expectation among skilled professionals working in finance, technology, and management consulting.",
+        "Advocates argue that hybrid work yields substantial gains for both staff and employers. By cutting out tiring daily commuting two or three days a week, workers save valuable hours of travel time, experience lower stress levels, and consistently report higher overall job satisfaction. Companies also benefit from significantly wider recruitment pools, since they can hire talented specialists living farther from corporate headquarters while downsizing expensive downtown office leases.",
+        "However, managing partially remote teams has introduced notable organizational drawbacks that executives cannot ignore. Supervisors frequently report that spontaneous mentoring for junior staff and cross-departmental collaboration decline when colleagues rarely cross paths in person. In addition, workplace studies suggest that employees who spend fewer days at headquarters sometimes receive slower promotions than peers who remain visibly present, raising serious concerns about workplace fairness and long-term team cohesion."
+      ],
+      "source_translations": [
+        "近年、北米・欧州・アジアの多くの大企業が、従業員が週の勤務時間を在宅と出社に分けて働けるハイブリッド勤務制度を恒久的に導入している。当初は公衆衛生上の混乱時の一時的な緊急措置として始まった柔軟な勤務形態は、金融・IT・経営コンサルティング分野の専門職の間で急速に標準的な期待へと発展した。",
+        "支持者たちは、ハイブリッド勤務が従業員と雇用主の双方に大きな利益をもたらすと主張している。週に2〜3日、疲れる日々の通勤をなくすことで、労働者は貴重な移動時間を節約し、ストレスを減らし、一貫して全体的な職務満足度の向上を報告している。企業側も、本社から離れた場所に住む優秀な専門人材を採用できるため採用母集団が大幅に広がり、高額な都心オフィスの賃料も削減できるという恩恵を得る。",
+        "一方で、部分的にリモートで働くチームの管理は、経営陣が無視できない顕著な組織上の課題も生んでいる。管理職は、同僚同士が対面で顔を合わせる機会が減ると、若手社員への偶発的な指導（メンタリング）や部署を超えた協働が低下すると頻繁に報告している。さらに、職場研究によれば、本社への出社日数が少ない従業員は、常に姿が見える同僚よりも昇進が遅れがちであり、職場の公平性や長期的なチームの一体感に対する深刻な懸念が高まっている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：大企業の間で在宅と出社を組み合わせるハイブリッド勤務が恒久的な制度として定着している。",
+          "keywords": [
+            "hybrid",
+            "flexible",
+            "corporations",
+            "permanent",
+            "work"
+          ],
+          "keywords_en": [
+            "hybrid",
+            "flexible",
+            "corporations",
+            "permanent",
+            "work"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、通勤削減による従業員のストレス軽減・満足度向上と、企業側の採用範囲拡大・オフィス経費削減がある。",
+          "keywords": [
+            "commuting",
+            "satisfaction",
+            "recruitment",
+            "talent",
+            "office",
+            "costs"
+          ],
+          "keywords_en": [
+            "commuting",
+            "satisfaction",
+            "recruitment",
+            "talent",
+            "office",
+            "costs"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、対面での偶発的な指導や部署間連携の減少、出社頻度の差による昇進の不公平感や一体感の低下がある。",
+          "keywords": [
+            "collaboration",
+            "mentoring",
+            "promotions",
+            "fairness",
+            "cohesion"
+          ],
+          "keywords_en": [
+            "collaboration",
+            "mentoring",
+            "promotions",
+            "fairness",
+            "cohesion"
+          ]
+        }
+      ],
+      "model_answer": "Many major firms now permanently offer blended office-and-home schedules to skilled staff. This arrangement boosts employee morale and lowers stress by eliminating regular travel, while enabling employers to recruit geographically distant talent and cut costly real-estate expenses. Nevertheless, reduced face-to-face contact weakens informal coaching and interdepartmental teamwork. Furthermore, personnel working remotely more often may encounter unequal advancement opportunities, sparking serious worries over workplace equity and organizational unity.",
+      "model_answer_ja": "多くの大手企業が現在、専門職に対して出社と在宅を組み合わせた勤務形態を恒久的に提供している。この仕組みは定期的な移動をなくすことで従業員の士気を高めストレスを減らす一方、雇用主が遠方の優秀な人材を採用し高額な不動産経費を抑えることを可能にする。もっとも、対面接触の減少は非公式な指導や部署間の連携を弱める。さらに、リモート勤務が多い職員は昇進機会の不平等に直面しかねず、職場の公平性や組織の一体感への深刻な懸念を呼んでいる。",
+      "explanation": "【要約のポイント（65語）】①第1段落の背景（large corporations / hybrid work → major firms / blended office-and-home schedules）を簡潔に1文にまとめる。②第2段落の従業員・企業双方の利点（commuting削減・ストレス低下・満足度向上・採用拡大・オフィス賃料削減）を言い換えて統合。③第3段落は Nevertheless / Furthermore で転換し、対面指導・部署連携の低下と昇進の公平性・一体感の懸念を網羅する。本文から5語以上の連続コピーを避け、語彙を自在に言い換えることが高得点の鍵。",
+      "useful_expressions": [
+        {
+          "en": "Many major firms now permanently offer ...",
+          "ja": "多くの大手企業が現在〜を恒久的に提供している"
+        },
+        {
+          "en": "This model boosts ... while enabling employers to ...",
+          "ja": "この方式は〜を高めつつ、雇用主が…することを可能にする"
+        },
+        {
+          "en": "Nevertheless, reduced ... weakens ...",
+          "ja": "もっとも、〜の減少は…を弱める"
+        },
+        {
+          "en": "sparking worries over equity and unity",
+          "ja": "公平性と一体感への懸念を呼び起こしつつ"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should ban all single-use plastic packaging for consumer goods.",
+      "topic_ja": "賛成か反対か：政府は消費財における使い捨てプラスチック包装を全面的に禁止すべきである。",
+      "points": [
+        "Environmental protection",
+        "Economic cost",
+        "Consumer convenience",
+        "Technological alternatives"
+      ],
+      "model_answer_agree": "I agree that governments should prohibit all single-use plastic packaging for consumer goods. Strong legislation is the most effective way to accelerate ecological recovery and sustainable innovation.\n\nFirst, regarding environmental protection, disposable packaging accounts for a massive share of coastal and marine debris. Because conventional plastics persist for centuries and break into harmful microplastics, voluntary recycling alone has failed to prevent severe damage to wildlife and ecosystems.\n\nSecond, technological alternatives have advanced rapidly in recent years. Reusable container networks, plant-based fibers, and compostable coatings can already replace plastic wraps across supermarkets and beverage chains. A nationwide ban would expand production scale and make these eco-friendly materials far more affordable.\n\nIn conclusion, banning single-use plastic packaging is essential to safeguard our oceans and speed up the transition to safer alternatives.",
+      "model_answer_agree_ja": "私は、政府が消費財の使い捨てプラスチック包装を全面的に禁止すべきだという意見に賛成である。強力な法規制こそが、生態系の回復と持続可能な技術革新を加速させる最も効果的な方法である。\n\n第一に、環境保護の観点では、使い捨て包装が沿岸および海洋ごみの膨大な割合を占めている。従来のプラスチックは何世紀も残留し有害なマイクロプラスチックへ分解されるため、自主的なリサイクルだけでは野生生物や生態系への深刻な被害を防げていない。\n\n第二に、技術的な代替手段が近年急速に進歩している。再利用可能な容器網、植物由来繊維、堆肥化可能なコーティングは、すでにスーパーや飲料チェーンでプラスチック包装を代替できる。全国的な禁止措置は生産規模を拡大し、これらの環境配慮型素材をはるかに手頃な価格にするだろう。\n\n結論として、使い捨てプラスチック包装の禁止は海を守り、より安全な代替材への移行を早めるために不可欠である。",
+      "model_answer_disagree": "I disagree with the idea that governments should completely ban all single-use plastic packaging for consumer goods. While reducing waste is vital, an absolute ban would create severe unintended consequences.\n\nFirst, from the standpoint of economic cost, replacing affordable plastic films with glass, metal, or biodegradable substitutes would substantially raise manufacturing and shipping expenses. Small food producers would struggle to absorb these costs, ultimately driving up everyday grocery prices for lower-income households.\n\nSecond, consumer convenience and food preservation cannot be overlooked. Lightweight sealed plastic prevents fresh produce, dairy products, and medicines from spoiling quickly. Without durable moisture barriers, food waste would surge, ironically creating additional greenhouse gas emissions across supply chains.\n\nTherefore, rather than imposing a blanket ban, policymakers should invest in better recycling infrastructure and targeted reductions for unnecessary packaging.",
+      "model_answer_disagree_ja": "私は、政府が消費財の使い捨てプラスチック包装を全面的に禁止すべきだという考えには反対である。廃棄物削減は不可欠だが、全面禁止は深刻な意図せざる結果をもたらすだろう。\n\n第一に、経済的コストの観点では、手頃なプラスチックフィルムをガラスや金属、生分解性代替材に置き換えると、製造費と輸送費が大幅に上昇する。小規模な食品生産者はこの費用を吸収できず、最終的に低所得世帯の日々の食料品価格を押し上げることになる。\n\n第二に、消費者の利便性と食品保存も見過ごせない。軽量で密閉性の高いプラスチックは、生鮮品や乳製品、医薬品の急速な劣化を防いでいる。丈夫な防湿バリアがなければ食品ロスが急増し、皮肉にもサプライチェーン全体でさらなる温室効果ガス排出を生むだろう。\n\nしたがって、一律の全面禁止を科すのではなく、政策立案者はリサイクル基盤の整備と不要な包装の段階的削減に投資すべきである。",
+      "explanation": "【大学中級レベル（120〜150語）の構成ガイド】4つのPOINTSから2つを選び、4段落構成（序論→本論1→本論2→結論）で論理を展開する。賛成例では「Environmental protection（海洋ごみ・マイクロプラスチック問題）」と「Technological alternatives（代替素材の進歩と規模の経済）」を使用。反対例では「Economic cost（中小企業と低所得層への価格転嫁）」と「Consumer convenience（食品保存機能の喪失と食品ロス増大）」を使用している。単なる一般論に終わらせず、因果関係と具体例を1〜2文で補強すると内容・構成点が大きく伸びる。",
+      "useful_expressions": [
+        {
+          "en": "regarding environmental protection, ... accounts for a massive share of ...",
+          "ja": "環境保護に関しては、〜が…の膨大な割合を占めている"
+        },
+        {
+          "en": "from the standpoint of economic cost, ...",
+          "ja": "経済的コストの観点からは、〜"
+        },
+        {
+          "en": "would create severe unintended consequences",
+          "ja": "深刻な意図せざる結果を生み出すだろう"
+        },
+        {
+          "en": "rather than imposing a blanket ban, policymakers should ...",
+          "ja": "一律の全面禁止を科すのではなく、政策立案者は…すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you hear that the regional architecture grant committee pushed the submission deadline back by ten days?",
+            "ja": "地域の建築助成金委員会が応募締切を10日延期したって聞いた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? That's a relief. I was worried our structural survey wouldn't be finalized in time.",
+            "ja": "本当？それは安心したよ。構造調査が間に合わないんじゃないかと心配していたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—there's a catch. The extension only applies to projects restoring buildings constructed before 1920.",
+            "ja": "ちょっと待って、条件があるの。延長が適用されるのは1920年以前に建てられた建造物の修復計画だけなんだって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh no, the old train depot we're documenting went up in 1928. Guess I'll be pulling a late night after all.",
+            "ja": "うわあ、僕たちが調査している旧駅舎は1928年築だよ。やっぱり今夜も残業することになりそうだな。"
+          }
+        ],
+        "question": "Why will the man probably work late?",
+        "question_ja": "男性がおそらく夜遅くまで働くことになるのはなぜですか。",
+        "choices": [
+          "The grant committee moved his deadline earlier.",
+          "His building does not qualify for the deadline extension.",
+          "He forgot to schedule the structural survey team.",
+          "The train depot is closing permanently next week."
+        ],
+        "choices_ja": [
+          "助成金委員会が彼の締切を前倒ししたから。",
+          "彼の対象建物が締切延長の条件を満たさないから。",
+          "構造調査チームの日程調整を忘れたから。",
+          "旧駅舎が来週永久に閉鎖されるから。"
+        ],
+        "answer": 2,
+        "explanation": "女性は「延長は1920年以前の建造物のみ適用」と伝え、男性は「自分たちの旧駅舎は1928年築だ（条件外）」と気づいて今夜遅くまで作業する羽目になると述べている（2）。",
+        "key_vocab": [
+          {
+            "en": "a catch",
+            "ja": "隠れた条件、落とし穴",
+            "pos": "名詞"
+          },
+          {
+            "en": "pull a late night",
+            "ja": "夜遅くまで作業する",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Helen, I noticed you turned down the transfer to the downtown headquarters. Didn't it come with a higher salary?",
+            "ja": "ヘレン、都心本社への異動を断ったそうだね。給料が上がるんじゃなかったのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It did, about eight percent more. But they require staff there to be on-site five days a week.",
+            "ja": "ええ、約8％増える予定だったわ。でもあそこは週5日出社が必須なの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right, and you live almost ninety minutes outside the city. That commute would eat up your entire bonus in train passes and exhaustion.",
+            "ja": "なるほど、君は郊外から片道90分近くかかるもんな。その通勤だと昇給分も定期代と疲労で消えちゃうよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exactly. Staying at the suburban branch lets me work remotely three days a week and still finish my evening graduate seminar.",
+            "ja": "その通り。郊外支店に残れば週3日リモートで働けるし、夜間の大学院ゼミも続けられるから。"
+          }
+        ],
+        "question": "Why did the woman decline the transfer?",
+        "question_ja": "女性が異動を辞退した理由は何ですか。",
+        "choices": [
+          "She was not offered any salary increase.",
+          "She wanted to preserve her flexible schedule and avoid a long commute.",
+          "The downtown office does not have a marketing department.",
+          "Her graduate school advisor told her to quit her job."
+        ],
+        "choices_ja": [
+          "給与の引き上げがまったく提示されなかったから。",
+          "柔軟な勤務形態を保ち、長距離通勤を避けたかったから。",
+          "都心本社にはマーケティング部門がないから。",
+          "大学院の指導教員に退職するよう言われたから。"
+        ],
+        "answer": 2,
+        "explanation": "都心本社は週5日出社が必須で片道90分の通勤になるため、週3日リモート勤務ができて夜間ゼミにも通える郊外支店に残ることを選んだ（2）。",
+        "key_vocab": [
+          {
+            "en": "turn down",
+            "ja": "〜を断る、辞退する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "on-site",
+            "ja": "現場での、出社しての",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Sato, how is the hospital's new diagnostic imaging software performing in the emergency wing?",
+            "ja": "佐藤先生、救急棟での病院の新しい画像診断ソフトの調子はいかがですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "It flags lung fractures remarkably fast, which saves us precious minutes during busy night shifts.",
+            "ja": "肺や胸部の骨折を驚くほど速く検出してくれるので、忙しい夜勤中に貴重な数分を節約できますよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So the residents are completely comfortable relying on it now?",
+            "ja": "では、研修医たちも今は安心して頼っているんですね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Well, we've had to remind them not to take its alerts at face value. Last week it missed a subtle hairline crack because the patient moved slightly during the X-ray.",
+            "ja": "それが、警告を鵜呑みにしないよう注意喚起し続けているんです。先週、撮影中に患者が少し動いたせいで微細なひびを見落としましてね。"
+          }
+        ],
+        "question": "What caution does the man express about the software?",
+        "question_ja": "男性はソフトウェアについてどのような注意を述べていますか。",
+        "choices": [
+          "It takes too long to process images during night shifts.",
+          "Residents refuse to install it on emergency computers.",
+          "Doctors must not trust its results without checking carefully themselves.",
+          "It can only analyze scans taken from older X-ray machines."
+        ],
+        "choices_ja": [
+          "夜勤中の画像処理に時間がかかりすぎる。",
+          "研修医が救急用パソコンへの導入を拒んでいる。",
+          "医師は自ら慎重に確認せずに結果を鵜呑みにしてはならない。",
+          "旧式のX線機器で撮った画像しか解析できない。"
+        ],
+        "answer": 3,
+        "explanation": "男性は not to take its alerts at face value（警告を額面どおり鵜呑みにしないように）と注意喚起しており、患者の動きで見落としがあった例を挙げている（3）。",
+        "key_vocab": [
+          {
+            "en": "at face value",
+            "ja": "額面どおりに、鵜呑みにして",
+            "pos": "熟語"
+          },
+          {
+            "en": "subtle",
+            "ja": "微細な、捉えにくい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you still organizing the harbor cleanup volunteer day this Saturday?",
+            "ja": "今週土曜日の港湾清掃ボランティアの日、まだ企画しているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, we already have sixty university students signed up, and the city lent us reusable mesh sacks.",
+            "ja": "ええ、もう大学生60人が申し込んでいて、市が再利用できるメッシュ袋を貸してくれたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—have you checked the marine forecast? Strong coastal gusts are expected after noon.",
+            "ja": "ちょっと待って、海上予報は見た？正午以降は沿岸で強風が吹く見込みだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good catch. I'll email everyone tonight to shift the start time to eight a.m. so we wrap up before the wind picks up.",
+            "ja": "よく気づいてくれたわ。風が強まる前に終えられるよう、開始を午前8時に前倒しするメールを今夜全員に送るわね。"
+          }
+        ],
+        "question": "What will the woman do tonight?",
+        "question_ja": "女性は今夜何をしますか。",
+        "choices": [
+          "Cancel the volunteer cleanup completely.",
+          "Ask the city for sixty additional mesh sacks.",
+          "Wait until Saturday noon to check the weather.",
+          "Notify volunteers that the event will begin earlier."
+        ],
+        "choices_ja": [
+          "清掃ボランティアを完全に中止する。",
+          "市にメッシュ袋をさらに60枚頼む。",
+          "土曜日の正午まで天気を待つ。",
+          "開始時刻が早まることを参加者にメールで知らせる。"
+        ],
+        "answer": 4,
+        "explanation": "午後から強風予報と聞き、女性は開始を午前8時にずらす（shift the start time to eight a.m.）旨を今夜メールで連絡すると言っている（4）。",
+        "key_vocab": [
+          {
+            "en": "gust",
+            "ja": "突風、強風",
+            "pos": "名詞"
+          },
+          {
+            "en": "wrap up",
+            "ja": "〜を終える、切り上げる",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I checked out this anthology on Mediterranean archaeology last month, and I'd like to renew it for two more weeks.",
+            "ja": "すみません、先月借りた地中海考古学の論文集をあと2週間延長したいのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me scan the barcode... Hmm, I'm afraid another patron placed a hold on this volume yesterday afternoon.",
+            "ja": "バーコードをスキャンしますね……うーん、申し訳ありませんが、昨日の午後に別の利用者がこの巻に予約を入れています。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, that's unfortunate. I still need two chapters for my literature review due Friday.",
+            "ja": "あら、困ったわ。金曜日提出の先行研究レビューのためにあと2章必要なのに。"
+          },
+          {
+            "speaker": "Man",
+            "text": "You're welcome to scan those chapters on the third-floor copier before returning it today, or check if our digital database carries the same articles.",
+            "ja": "本日ご返却前に3階のコピー機でその章をスキャンしていただくか、当館の電子データベースに同じ論文がないか確認できますよ。"
+          }
+        ],
+        "question": "Why can the woman not renew the book?",
+        "question_ja": "女性が本を延長できないのはなぜですか。",
+        "choices": [
+          "Someone else has reserved it.",
+          "The library is closed on Fridays.",
+          "Her student library card has expired.",
+          "The book is already damaged and missing two chapters."
+        ],
+        "choices_ja": [
+          "他の利用者が予約を入れているから。",
+          "図書館が金曜日に休館だから。",
+          "彼女の学生図書館カードが期限切れだから。",
+          "本がすでに破損し2章欠けているから。"
+        ],
+        "answer": 1,
+        "explanation": "司書が another patron placed a hold on this volume（別の利用者が予約を入れた）と説明しているため、（1）が正解。",
+        "key_vocab": [
+          {
+            "en": "place a hold on",
+            "ja": "〜を予約・取り置きする",
+            "pos": "熟語"
+          },
+          {
+            "en": "literature review",
+            "ja": "先行研究レビュー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "How did the client presentation on our biodegradable packaging line go?",
+            "ja": "生分解性パッケージ製品の顧客プレゼンはどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They loved the durability tests and the compostable seal, so I thought we had the contract in the bag.",
+            "ja": "耐久試験も堆肥化可能な密閉構造もすごく気に入ってくれて、契約は確実だと思ったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "You sound hesitant. Did something come up during the pricing discussion?",
+            "ja": "少し歯切れが悪いね。価格交渉で何かあったのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes—their procurement officer wants us to guarantee a 15-percent volume discount before they sign, which would wipe out our profit margin unless our supplier lowers pulp prices.",
+            "ja": "そうなの。調達担当者が契約前に15％の大口割引を保証してほしいと言ってきて、仕入先がパルプ価格を下げない限り利益率が吹き飛んでしまうのよ。"
+          }
+        ],
+        "question": "What is preventing the contract from being signed right away?",
+        "question_ja": "契約がすぐに締結されない原因は何ですか。",
+        "choices": [
+          "The packaging failed the client's durability tests.",
+          "The client requested a steep discount that threatens profitability.",
+          "The pulp supplier went out of business last week.",
+          "The woman forgot to bring the price list to the meeting."
+        ],
+        "choices_ja": [
+          "包装材が顧客の耐久試験に不合格だったこと。",
+          "顧客が採算性を脅かす大幅な割引を求めたこと。",
+          "パルプの仕入先が先週倒産したこと。",
+          "女性が会議に価格表を持参し忘れたこと。"
+        ],
+        "answer": 2,
+        "explanation": "顧客の調達担当者が15％の大口割引を求め、それが利益率を吹き飛ばす（wipe out our profit margin）ため即契約に至っていない（2）。",
+        "key_vocab": [
+          {
+            "en": "in the bag",
+            "ja": "確実で、手中に収めて",
+            "pos": "熟語"
+          },
+          {
+            "en": "procurement",
+            "ja": "調達、仕入れ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how quiet our neighborhood café has become on weekday mornings lately?",
+            "ja": "最近、平日の朝に近所のカフェがずいぶん静かになったのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, I was just chatting with the owner. She said her morning rush dropped off, yet her overall revenue is higher than ever.",
+            "ja": "実はちょうど店主と話していたんだよ。朝の混雑は減ったけれど、全体の売上はこれまでで一番高いって言っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How does that work if fewer commuters stop by before work?",
+            "ja": "出勤前に立ち寄る通勤客が減っているのに、どうしてそうなるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Remote workers drift in around ten-thirty and stay through lunch ordering specialty sandwiches and refills—her mid-day sales practically doubled.",
+            "ja": "リモートワーカーが10時半ごろにふらっと来て昼食時まで滞在し、特製サンドイッチやおかわりを注文するんだ。日中の売上が実質2倍になったそうだよ。"
+          }
+        ],
+        "question": "Why has the café's total revenue increased?",
+        "question_ja": "カフェの総売上が増えたのはなぜですか。",
+        "choices": [
+          "The owner raised coffee prices for morning commuters.",
+          "It started staying open twenty-four hours a day.",
+          "Remote workers spend more money there during mid-day hours.",
+          "A competing bakery across the street recently closed."
+        ],
+        "choices_ja": [
+          "店主が朝の通勤客向けにコーヒーを値上げしたから。",
+          "24時間営業を始めたから。",
+          "リモートワーカーが日中の時間帯に多くのお金を使うから。",
+          "向かいの競合パン屋が最近閉店したから。"
+        ],
+        "answer": 3,
+        "explanation": "朝の通勤ラッシュは減ったが、10時半ごろからリモートワーカーが来て昼食やおかわりを注文し、日中の売上が倍増した（3）。",
+        "key_vocab": [
+          {
+            "en": "drop off",
+            "ja": "減少する、落ち込む",
+            "pos": "句動詞"
+          },
+          {
+            "en": "drift in",
+            "ja": "ふらっと入ってくる",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Lin, I'm trying to narrow down a topic for my capstone paper on heritage conservation.",
+            "ja": "リン教授、遺産保存に関する卒業論文のテーマを絞り込もうとしているんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What did you have in mind? Last week you mentioned studying stone temples across all of Asia.",
+            "ja": "何を考えていたの？先週はアジア全域の石造寺院を研究したいと言っていたわよね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I realized that's way too broad for a twenty-page paper. What if I focus exclusively on lime-plaster restoration trials at two coastal sites in Italy?",
+            "ja": "ええ、20ページの論文には広すぎると気づきました。イタリアの沿岸部にある2遺跡での石灰しっくい修復試験だけに絞るのはどうでしょう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Now you're talking. That's focused enough to analyze primary field reports in real depth.",
+            "ja": "それは素晴らしいわ。一次の現地報告書を本格的に深く分析できるくらい焦点が絞れているわよ。"
+          }
+        ],
+        "question": "How does the professor react to the man's revised topic?",
+        "question_ja": "教授は男性の修正後のテーマにどう反応していますか。",
+        "choices": [
+          "She warns that Italian field reports are unavailable in English.",
+          "She asks him to expand the paper to forty pages.",
+          "She suggests returning to his original topic on Asian temples.",
+          "She approves of it because its narrower scope allows deeper analysis."
+        ],
+        "choices_ja": [
+          "イタリアの現地報告書は英語で入手できないと警告する。",
+          "論文を40ページに増やすよう求める。",
+          "最初のアジアの寺院のテーマに戻るよう勧める。",
+          "範囲が絞られて深い分析ができるため賛成する。"
+        ],
+        "answer": 4,
+        "explanation": "教授は Now you're talking.（それだ・素晴らしい）と高く評価し、一次資料を深く分析できるほど焦点が絞れている（4）と述べている。",
+        "key_vocab": [
+          {
+            "en": "narrow down",
+            "ja": "絞り込む",
+            "pos": "句動詞"
+          },
+          {
+            "en": "capstone paper",
+            "ja": "卒業論文、総仕上げ論文",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, are we ready to ship the prototype water-quality sensors to the river monitoring station?",
+            "ja": "健二、試作の水質センサーを河川監視ステーションへ発送する準備はできた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost. The hardware passed every waterproof test, and the solar battery holds a charge for five cloudy days.",
+            "ja": "ほぼ完了だよ。ハードウェアは防水試験をすべて通過したし、太陽光バッテリーも曇天5日分の充電が持つ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then what's holding up the shipment?",
+            "ja": "それなら何が発送を止めているの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The customs broker just informed us that the lithium cells require an updated safety declaration form before air freight will accept the crates.",
+            "ja": "通関業者から連絡があって、航空貨物で木箱を引き受けてもらう前に、リチウム電池の最新の安全申告書が必要なんだって。"
+          }
+        ],
+        "question": "Why has the shipment been delayed?",
+        "question_ja": "発送が遅れている理由は何ですか。",
+        "choices": [
+          "Updated paperwork is needed for the batteries before air transport.",
+          "The sensors leaked water during final laboratory testing.",
+          "The river monitoring station postponed its installation date.",
+          "The solar batteries failed to charge on cloudy days."
+        ],
+        "choices_ja": [
+          "航空輸送の前に電池に関する最新の書類が必要だから。",
+          "最終試験中にセンサーに浸水が起きたから。",
+          "河川監視ステーションが設置日を延期したから。",
+          "太陽光バッテリーが曇りの日に充電できなかったから。"
+        ],
+        "answer": 1,
+        "explanation": "ハードウェアやバッテリーは問題ないが、航空貨物に載せる前にリチウム電池の最新安全申告書（updated safety declaration form）が必要（1）と男性が述べている。",
+        "key_vocab": [
+          {
+            "en": "hold up",
+            "ja": "〜を遅らせる、滞らせる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "customs broker",
+            "ja": "通関業者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I'm thinking of signing up for the city's shared electric bicycle plan instead of renewing my parking permit.",
+            "ja": "駐車場の定期契約を更新する代わりに、市の電動シェアサイクルプランに申し込もうかと思っているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I've been using it since April and love how quickly I get past traffic jams on River Avenue.",
+            "ja": "私は4月から使っているけど、リバー通りの渋滞をスイスイ抜けられてすごく気に入っているわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Is it easy to find an available bike near our apartment complex around eight in the morning?",
+            "ja": "朝の8時ごろ、僕たちのマンションの近くで空き自転車を見つけるのは簡単かい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's the one headache—the dock right outside our building empties out by seven-forty, so I usually walk three blocks south to the library station.",
+            "ja": "そこが唯一の悩みの種なの。うちのビルの前のポートは7時40分には空になるから、私はいつも3ブロック南の図書館ステーションまで歩いているわ。"
+          }
+        ],
+        "question": "What drawback of the bike-share system does the woman mention?",
+        "question_ja": "女性が挙げたシェアサイクル制度の欠点は何ですか。",
+        "choices": [
+          "The monthly subscription costs more than a parking permit.",
+          "Bikes run out early at the dock closest to their building.",
+          "Electric bicycles are banned on River Avenue during rush hour.",
+          "The library station closes before eight in the morning."
+        ],
+        "choices_ja": [
+          "月額料金が駐車場契約より高いこと。",
+          "建物に一番近い駐輪ポートで朝早く自転車がなくなること。",
+          "ラッシュ時はリバー通りで電動自転車が禁止されていること。",
+          "図書館ステーションが朝8時前に閉鎖されること。"
+        ],
+        "answer": 2,
+        "explanation": "女性は「唯一の悩みの種（the one headache）」として、ビルの前のポートが7時40分には空になってしまうこと（2）を挙げている。",
+        "key_vocab": [
+          {
+            "en": "empty out",
+            "ja": "空になる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "headache",
+            "ja": "悩みの種、厄介事",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you get a chance to review the annual clinic survey? Patient wait times fell by twenty minutes on average.",
+            "ja": "年間の診療所アンケートを見た？患者の待ち時間が平均20分も短縮されたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's encouraging, especially after we switched to the online pre-registration portal.",
+            "ja": "それは心強いね、特にオンライン事前受付ポータルに切り替えた後だから。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Still, if you look at the comments from patients over seventy, quite a few felt frustrated trying to upload insurance forms on their smartphones.",
+            "ja": "でも、70歳以上の患者のコメントを見ると、スマホで保険書類をアップロードするのに苦労して不満を感じた人がかなりいたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good point. Let's keep a dedicated paper check-in desk staffed every morning so nobody feels locked out.",
+            "ja": "いい指摘だ。誰も取り残されないように、毎朝専任スタッフを置いた紙の受付窓口を残すことにしよう。"
+          }
+        ],
+        "question": "What do the speakers agree to do?",
+        "question_ja": "話者たちは何をすることで合意していますか。",
+        "choices": [
+          "Shut down the online pre-registration portal immediately.",
+          "Ask elderly patients to schedule appointments only in the afternoon.",
+          "Maintain an in-person paper check-in option alongside the digital system.",
+          "Hire more physicians to cut wait times by another twenty minutes."
+        ],
+        "choices_ja": [
+          "オンライン事前受付ポータルを直ちに閉鎖する。",
+          "高齢の患者には午後のみ予約するよう求める。",
+          "デジタル方式と並行して対面の紙受付窓口を維持する。",
+          "待ち時間をさらに20分減らすため医師を増員する。"
+        ],
+        "answer": 3,
+        "explanation": "高齢患者がスマホ操作に苦戦しているという指摘を受け、誰も排除されないよう毎朝紙の受付窓口を残す（3）ことで合意している。",
+        "key_vocab": [
+          {
+            "en": "dedicated",
+            "ja": "専用の、専任の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "locked out",
+            "ja": "締め出された、利用できない状態の",
+            "pos": "形容詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Lisa, I just got back from inspecting the vacant third floor in our downtown office tower.",
+            "ja": "リサ、都心オフィスビルの空室になっている3階を視察してきたところだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Any luck finding a new corporate tenant?",
+            "ja": "新しい法人テナントは見つかりそう？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not for traditional cubicles—most companies want half the square footage they used five years ago. However, a culinary institute is interested in converting it into teaching kitchens.",
+            "ja": "従来のオフィス区画としては厳しいね。たいていの企業は5年前の半分の面積しか欲しがらないんだ。ただ、調理専門学校が実習キッチンに改装したいと関心を示しているよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Interesting! We'd better have an engineer verify whether the ventilation shafts can handle commercial stoves before we quote a lease.",
+            "ja": "面白いわね！賃貸条件を提示する前に、換気ダクトが業務用コンロに対応できるか技術者に確認してもらったほうがいいわね。"
+          }
+        ],
+        "question": "What does the woman suggest doing before offering a lease?",
+        "question_ja": "女性は賃貸条件を提示する前に何をするよう提案していますか。",
+        "choices": [
+          "Lowering the monthly rent by fifty percent.",
+          "Dividing the third floor into smaller office cubicles.",
+          "Advertising the vacant floor to residential apartment renters.",
+          "Checking whether the building's ventilation can support kitchen equipment."
+        ],
+        "choices_ja": [
+          "月額賃料を50％引き下げること。",
+          "3階を小さなオフィス区画に分割すること。",
+          "空きフロアを居住用アパート入居者向けに広告すること。",
+          "建物の換気設備が厨房機器に対応できるか確認すること。"
+        ],
+        "answer": 4,
+        "explanation": "女性は見積もり・賃貸条件を出す前に、換気ダクト（ventilation shafts）が業務用コンロに対応できるか技術者に確認させようと提案している（4）。",
+        "key_vocab": [
+          {
+            "en": "square footage",
+            "ja": "床面積",
+            "pos": "名詞"
+          },
+          {
+            "en": "ventilation",
+            "ja": "換気、通風",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Acoustic Reef Restoration",
+        "speaker_gender": "female",
+        "passage": "Healthy coral reefs are surprisingly noisy environments, filled with the crackling sounds of snapping shrimp and the low grunts of reef fish. Marine ecologists have discovered that tiny fish larvae drifting in the open ocean actually use these underwater soundscapes as navigational beacons to locate suitable habitats. When a reef suffers severe bleaching or storm damage, however, it falls eerily silent, causing passing larvae to swim right past it and slowing natural recovery. To break this cycle, researchers in Australia and Indonesia placed waterproof underwater loudspeakers on degraded reefs and broadcast recordings of thriving coral communities. Within six weeks, sound-enriched patches attracted twice as many juvenile fish as silent control sites. While acoustics alone cannot reverse ocean warming, scientists view sound playback as a low-cost tool that can jump-start ecological recovery once water conditions stabilize.",
+        "passage_ja": "健康なサンゴ礁は驚くほど賑やかな環境であり、テッポウエビのパチパチという音やサンゴ礁の魚の低い唸り声で満ちている。海洋生態学者たちは、外洋を漂う小さな魚の幼生が、実はこうした水中の音風景を適切な生息地を見つけるための誘導灯として使っていることを発見した。しかしサンゴ礁が深刻な白化や嵐の被害を受けると不気味なほど静まり返り、通りかかった幼生は素通りしてしまい、自然回復が遅れてしまう。この悪循環を断ち切るため、オーストラリアとインドネシアの研究者たちは劣化したサンゴ礁に防水の水中スピーカーを設置し、豊かなサンゴ群落の録音音声を流した。6週間以内に、音を流した区域には無音の対照区域の2倍もの幼魚が集まった。音響だけでは海洋温暖化を逆転できないが、科学者たちは水質条件が安定した後で生態系回復に弾みをつける低コストの手段として音再生を評価している。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why do degraded coral reefs often recover slowly on their own?",
+            "question_ja": "劣化したサンゴ礁が自力で回復するのに時間がかかることが多いのはなぜですか。",
+            "choices": [
+              "Loud ship engines frighten adult fish away from healthy habitats.",
+              "The absence of reef sounds fails to guide drifting fish larvae to settle there.",
+              "Waterproof speakers block sunlight needed for coral growth.",
+              "Snapping shrimp consume juvenile fish before they mature."
+            ],
+            "choices_ja": [
+              "船の大きなエンジン音が成魚を健康な生息地から追い払うから。",
+              "サンゴ礁の音が失われることで、漂う魚の幼生が定着する目印を失うから。",
+              "防水スピーカーがサンゴの成長に必要な日光を遮るから。",
+              "テッポウエビが幼魚を成長前に食べてしまうから。"
+            ],
+            "answer": 2,
+            "explanation": "サンゴ礁が傷むと静まり返り（falls eerily silent）、音を手がかりにする魚の幼生が素通りしてしまうため回復が遅れる（2）。",
+            "key_vocab": [
+              {
+                "en": "navigational beacon",
+                "ja": "航行の目印、誘導灯",
+                "pos": "名詞"
+              },
+              {
+                "en": "degraded",
+                "ja": "劣化した、荒廃した",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How do scientists view the role of underwater sound playback?",
+            "question_ja": "科学者たちは水中での音再生の役割をどのように見ていますか。",
+            "choices": [
+              "As an inexpensive way to accelerate recovery once water quality improves",
+              "As a complete solution capable of cooling warming ocean currents",
+              "As an emergency measure that only works in freshwater lakes",
+              "As a replacement for protecting reefs from storm damage"
+            ],
+            "choices_ja": [
+              "水質条件が改善した後に回復を後押しする低コストな手段として",
+              "温暖化する海流を冷却できる完全な解決策として",
+              "淡水湖でのみ効果を発揮する緊急措置として",
+              "嵐の被害からサンゴ礁を保護することの代替手段として"
+            ],
+            "answer": 1,
+            "explanation": "最終文に、温暖化自体は逆転できないが水質条件が安定した後で生態系回復に弾みをつける低コストの道具（low-cost tool that can jump-start ecological recovery）と述べられている（1）。",
+            "key_vocab": [
+              {
+                "en": "jump-start",
+                "ja": "勢いづける、始動させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "thriving",
+                "ja": "繁栄している、豊かな",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Why Roman Concrete Outlasts Modern Steel-Reinforced Structures",
+        "speaker_gender": "male",
+        "passage": "Modern concrete piers exposed to seawater typically begin crumbling within fifty years as saltwater corrodes the steel bars embedded inside them. In striking contrast, ancient Roman harbors built two millennia ago remain remarkably intact despite relentless Mediterranean waves. For years, historians assumed Roman builders simply benefited from superior volcanic ash. Recent microscopic analyses, however, uncovered a crucial secret in the tiny white mineral chunks long dismissed as sloppy mixing. Engineers discovered that Romans mixed quicklime at high temperatures, leaving reactive calcium pockets scattered throughout the mortar. Whenever seawater seeps into a newly formed hairline crack, it dissolves those calcium reserves and triggers a chemical reaction that recrystallizes inside the gap, effectively sealing the fracture on its own. Materials scientists are now adapting this self-healing chemistry to extend the lifespan of modern bridges and cut cement-related carbon emissions.",
+        "passage_ja": "海水にさらされた現代のコンクリート桟橋は、内部に埋め込まれた鉄筋が塩水で腐食するため、通常50年以内に崩れ始める。対照的に、2,000年前に建設された古代ローマの港湾は、絶え間ない地中海の波を受けながらも驚くほど無傷のまま残っている。長年の間、歴史家たちはローマの建築家が単に優れた火山灰に恵まれていただけだと考えていた。しかし近年の顕微鏡分析により、長らく雑な撹拌の産物と軽視されてきた小さな白い鉱物片に重要な秘密があることが判明した。技術者たちは、ローマ人が生石灰を高温で混ぜ、反応性の高いカルシウムの塊をモルタル全体に残していたことを突き止めた。新たに生じた微細なひびに海水が染み込むと、このカルシウム貯蔵分が溶け出して化学反応を起こし、隙間の内部で再結晶化することで亀裂を自然に塞ぐのである。材料科学者たちは現在、現代の橋の寿命を延ばしセメント由来の炭素排出を削減するため、この自己修復化学の応用を進めている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What had scientists previously misunderstood about the tiny white chunks in Roman concrete?",
+            "question_ja": "ローマのコンクリートに含まれる小さな白い塊について、科学者たちは以前どのような誤解をしていましたか。",
+            "choices": [
+              "They thought the chunks were crushed seashells added for decoration.",
+              "They believed the chunks were evidence of careless mixing.",
+              "They assumed the chunks came from corroded medieval iron tools.",
+              "They suspected the chunks caused Roman harbors to collapse rapidly."
+            ],
+            "choices_ja": [
+              "装飾のために加えられた砕いた貝殻だと思っていた。",
+              "雑な混ぜ方の証拠だと考えていた。",
+              "腐食した中世の鉄製道具に由来すると思い込んでいた。",
+              "ローマの港を急速に崩壊させた原因だと疑っていた。"
+            ],
+            "answer": 2,
+            "explanation": "本文に tiny white mineral chunks long dismissed as sloppy mixing（長らく雑な撹拌の産物と軽視されてきた小さな白い鉱物片）とあるため（2）が正解。",
+            "key_vocab": [
+              {
+                "en": "corrode",
+                "ja": "腐食させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "dismiss as",
+                "ja": "〜として軽視する・退ける",
+                "pos": "熟語"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What happens when seawater enters a small crack in ancient Roman mortar?",
+            "question_ja": "古代ローマのモルタルの小さなひびに海水が入り込むと何が起きますか。",
+            "choices": [
+              "The volcanic ash washes out and widens the gap.",
+              "Internal steel bars expand and split the stone.",
+              "Reactive calcium dissolves and recrystallizes to seal the crack.",
+              "The mortar turns completely soft until the tide retreats."
+            ],
+            "choices_ja": [
+              "火山灰が流れ出して隙間が広がる。",
+              "内部の鉄筋が膨張して石を割る。",
+              "反応性の高いカルシウムが溶けて再結晶化し、ひびを塞ぐ。",
+              "潮が引くまでモルタルが完全に柔らかくなる。"
+            ],
+            "answer": 3,
+            "explanation": "海水が染み込むとカルシウム貯蔵分を溶かし、隙間の内部で再結晶化して亀裂を自然に塞ぐ（effectively sealing the fracture on its own）と説明されている（3）。",
+            "key_vocab": [
+              {
+                "en": "seep into",
+                "ja": "〜に染み込む",
+                "pos": "句動詞"
+              },
+              {
+                "en": "self-healing",
+                "ja": "自己修復性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Cross-Border Tax Puzzles for Remote Workers",
+        "speaker_gender": "female",
+        "passage": "As cloud collaboration tools have made working from anywhere technically effortless, thousands of professionals now spend several months each year logging in from abroad. Yet national tax laws, drafted largely in an era when employees worked inside a single physical office, have struggled to keep pace. Under most international agreements, staying in a foreign country for more than one hundred eighty-three days can trigger local income-tax residency—even if your employer has no branch there. Furthermore, companies risk unexpectedly establishing what accountants call a 'permanent corporate presence' abroad when senior managers negotiate contracts remotely from another jurisdiction. To attract remote talent without creating bureaucratic nightmares, more than forty nations have introduced dedicated remote-work visas with simplified tax rules. Even so, human-resources departments increasingly require staff to obtain formal approval before taking work laptops across national borders.",
+        "passage_ja": "クラウド協働ツールの普及によりどこからでも働くことが技術的に容易になった結果、何千人もの専門職が毎年数か月間を海外からオンライン勤務して過ごしている。しかし、従業員が単一の物理オフィスで働いていた時代に大半が起草された各国の税法は、その変化に追いつけていない。多くの国際協定では、雇用主の支店が現地になくても、外国に183日を超えて滞在すると現地の所得税上の居住者となる可能性がある。さらに、上級管理職が別の法域からリモートで契約交渉を行うと、企業が予期せず会計士の言う「恒久的施設（法人拠点）」を海外に形成したとみなされるリスクもある。煩雑な事務手続きを避けつつリモート人材を呼び込むため、40か国以上が簡素な税制を伴う専用のリモートワークビザを導入した。それでも人事部門は、業務パソコンを国外へ持ち出す前に正式な承認を得ることを従業員に求めるケースが増えている。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What unexpected legal risk can companies face when senior managers work from abroad?",
+            "question_ja": "上級管理職が海外からリモート勤務する際、企業はどのような予期せぬ法的リスクに直面する可能性がありますか。",
+            "choices": [
+              "Losing copyright ownership over their cloud software",
+              "Being treated as having established a permanent corporate presence in that country",
+              "Having their domestic office leases automatically canceled",
+              "Paying double salaries to employees who stay under thirty days"
+            ],
+            "choices_ja": [
+              "クラウドソフトの著作権を失うこと",
+              "その国に恒久的な法人拠点を設けたとみなされること",
+              "国内のオフィス賃貸契約が自動的に解約されること",
+              "30日未満の滞在者に対し給与を2倍支払うこと"
+            ],
+            "answer": 2,
+            "explanation": "上級管理職が他国からリモートで契約交渉すると、企業が予期せず恒久的施設（permanent corporate presence）を形成したリスクが生じる（2）。",
+            "key_vocab": [
+              {
+                "en": "jurisdiction",
+                "ja": "法域、管轄区域",
+                "pos": "名詞"
+              },
+              {
+                "en": "bureaucratic",
+                "ja": "官僚的な、手続きが煩雑な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How have many human-resources departments responded to these cross-border rules?",
+            "question_ja": "多くの人事部門はこうした国境を越える規則にどう対応していますか。",
+            "choices": [
+              "By banning employees from taking international vacations",
+              "By closing all foreign branches permanently",
+              "By asking all remote workers to switch to paper files",
+              "By requiring prior permission before staff work internationally"
+            ],
+            "choices_ja": [
+              "従業員の海外旅行を禁止することによって",
+              "すべての海外支店を永久閉鎖することによって",
+              "全リモート社員に紙の書類へ切り替えるよう求めることによって",
+              "国外で勤務する前に事前承認を得ることを義務づけることによって"
+            ],
+            "answer": 4,
+            "explanation": "最終文に、人事部門は業務パソコンを国境を越えて持ち出す前に正式な承認（formal approval）を得ることを求めるようになっているとある（4）。",
+            "key_vocab": [
+              {
+                "en": "trigger",
+                "ja": "〜を引き起こす、発動させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "obtain",
+                "ja": "取得する、得る",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Eye-Tracking Insights in Radiology Training",
+        "speaker_gender": "male",
+        "passage": "How does a veteran radiologist spot a tiny abnormality on a complex chest scan in less than five seconds while a medical student stares at the same image for a minute and misses it? Cognitive psychologists recently answered this question by fitting doctors with lightweight infrared eye-tracking glasses. Surprisingly, experts did not examine every corner of an X-ray methodically from top to bottom as textbooks traditionally advise. Instead, within the first second, veteran specialists took in a rapid global overview of the entire scan, immediately sensing areas that looked subtly asymmetrical, and then zoomed directly onto those suspicious zones. Novices, by contrast, moved their gaze erratically and lingered far too long on harmless background structures. Medical educators are now turning expert gaze heatmaps into interactive training videos so junior doctors can learn how skilled clinicians visually prioritize complex images.",
+        "passage_ja": "熟練した放射線科医は複雑な胸部スキャン上の小さな異常を5秒未満で見抜くのに、医学生は同じ画像を1分間見つめても見落としてしまうのはなぜだろうか。認知心理学者たちは最近、医師に軽量の赤外線視線計測メガネを装着させてこの疑問に答えた。驚くべきことに、専門医は教科書が従来推奨してきたようにX線画像の隅々まで上から下へ几帳面に見ていたわけではなかった。その代わり、最初の1秒以内に画像全体の素早い大局的把握を行い、わずかに左右非対称に見える領域を直感的に察知して、即座にその疑わしい部位へ視線を集中させていたのだ。対照的に初心者は視線を不規則に動かし、無害な背景構造に長すぎるとどまっていた。医学教育者たちは現在、専門医の視線ヒートマップを対話型研修動画に活用し、若手医師が熟練医の視覚的な優先順位づけを学べるようにしている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What surprised psychologists about how veteran radiologists inspect scans?",
+            "question_ja": "熟練放射線科医のスキャン観察方法について、心理学者たちを驚かせたのは何ですか。",
+            "choices": [
+              "They rely on a quick holistic glance before focusing on suspicious areas.",
+              "They follow textbook top-to-bottom scanning rules strictly.",
+              "They spend more time looking at harmless background structures than novices.",
+              "They need at least a full minute to detect obvious fractures."
+            ],
+            "choices_ja": [
+              "疑わしい部位に集中する前に、素早い全体把握に頼っていること。",
+              "教科書の上から下への走査手順を厳密に守っていること。",
+              "初心者よりも無害な背景構造を見るのに時間をかけていること。",
+              "明白な骨折を見つけるのにも少なくとも1分を要すること。"
+            ],
+            "answer": 1,
+            "explanation": "熟練医は教科書通りに隅々まで順に見るのではなく、最初の1秒で全体像を素早く捉え（rapid global overview）、非対称な疑わしい部位へ直行していた（1）。",
+            "key_vocab": [
+              {
+                "en": "asymmetrical",
+                "ja": "非対称の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "erratically",
+                "ja": "不規則に、気まぐれに",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How are medical educators applying the eye-tracking findings?",
+            "question_ja": "医学教育者たちは視線計測の発見をどのように応用していますか。",
+            "choices": [
+              "By replacing radiologists with infrared eye-tracking glasses",
+              "By designing shorter exams with fewer chest images",
+              "By creating interactive training videos based on expert gaze patterns",
+              "By requiring all patients to wear protective eyewear during scans"
+            ],
+            "choices_ja": [
+              "放射線科医を赤外線視線計測メガネに置き換えることで",
+              "胸部画像の少ないより短い試験を設計することで",
+              "専門医の視線パターンに基づく対話型研修動画を作ることで",
+              "スキャン中に全患者へ保護メガネの着用を義務づけることで"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、専門医の視線ヒートマップを対話型研修動画（interactive training videos）に変えて若手医師の教育に活かしているとある（3）。",
+            "key_vocab": [
+              {
+                "en": "linger",
+                "ja": "長居する、とどまる",
+                "pos": "動詞"
+              },
+              {
+                "en": "novice",
+                "ja": "初心者、駆け出し",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Mangrove Forests as Natural Coastal Defenses",
+        "speaker_gender": "female",
+        "passage": "For much of the late twentieth century, coastal developers cleared vast stretches of tropical mangrove swamps to make room for shrimp farms, ports, and beachfront resorts. Only after devastating cyclones struck unprotected shorelines did governments begin calculating the true economic value of these tangled coastal forests. Unlike rigid concrete seawalls that eventually crack and require costly rebuilding, living mangrove roots weave together into dense underwater barriers that absorb up to two-thirds of incoming wave energy. Better yet, mangroves trap floating silt and organic sediment, gradually raising coastal land elevation even as sea levels creep upward. Today, insurers and coastal cities are investing in 'hybrid engineering'—planting wide mangrove belts in front of smaller concrete levees. Early assessments show this blended approach protects towns far more reliably while simultaneously restoring nursery habitats for commercial fisheries.",
+        "passage_ja": "20世紀後半の大半において、沿岸開発業者はエビ養殖場や港湾、海辺のリゾート地を作るために広大な熱帯マングローブ湿地を切り開いてきた。無防備な海岸線を壊滅的なサイクロンが襲って初めて、政府はこの絡み合った沿岸林の真の経済的価値を算出し始めたのである。やがてひび割れ高価な再建が必要になる硬いコンクリート製防潮堤とは異なり、生きたマングローブの根は水中で密な障壁を織りなし、押し寄せる波のエネルギーの最大3分の2を吸収する。さらに素晴らしいことに、マングローブは浮遊する泥や有機堆積物を捕捉し、海面がじわじわと上昇しても沿岸の地盤高を徐々に押し上げる。今日、保険会社や沿岸都市は、小規模なコンクリート堤防の手前に幅広のマングローブ帯を植える「ハイブリッド工学」に投資している。初期評価では、この複合手法が町をはるかに確実に守ると同時に、商業漁業の稚魚育成場も回復させることが示されている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What advantage do mangrove forests have over concrete seawalls as sea levels rise?",
+            "question_ja": "海面が上昇する中で、マングローブ林にはコンクリート防潮堤にないどのような利点がありますか。",
+            "choices": [
+              "They prevent tropical cyclones from forming over warm oceans.",
+              "They trap sediment and naturally elevate coastal land over time.",
+              "They can be constructed overnight after a severe storm.",
+              "They completely stop seawater from entering shrimp farms."
+            ],
+            "choices_ja": [
+              "暖かい海上で熱帯サイクロンが発生するのを防ぐ。",
+              "堆積物を捕捉し、時間とともに沿岸の地盤を自然に高める。",
+              "激しい嵐の後に一晩で建設できる。",
+              "エビ養殖場への海水流入を完全に止める。"
+            ],
+            "answer": 2,
+            "explanation": "マングローブは泥や有機堆積物を捕捉し、海面が上昇しても沿岸の地盤高を徐々に押し上げる（gradually raising coastal land elevation）とある（2）。",
+            "key_vocab": [
+              {
+                "en": "sediment",
+                "ja": "堆積物、沈殿物",
+                "pos": "名詞"
+              },
+              {
+                "en": "levee",
+                "ja": "堤防、土手",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What secondary benefit of 'hybrid engineering' is mentioned at the end?",
+            "question_ja": "最後で言及されている「ハイブリッド工学」の副次的な利点は何ですか。",
+            "choices": [
+              "It eliminates the need for coastal property insurance.",
+              "It expands beachfront space for luxury resorts.",
+              "It lowers international shipping fees at nearby ports.",
+              "It rebuilds breeding and nursery habitats for fisheries."
+            ],
+            "choices_ja": [
+              "沿岸の損害保険の必要性をなくす。",
+              "高級リゾート向けの浜辺スペースを広げる。",
+              "近隣港湾での国際海運手数料を下げる。",
+              "漁業のための稚魚育成場・生息地を回復させる。"
+            ],
+            "answer": 4,
+            "explanation": "最終文に、町を守ると同時に商業漁業の稚魚育成場（nursery habitats for commercial fisheries）も回復させると明記されている（4）。",
+            "key_vocab": [
+              {
+                "en": "nursery habitat",
+                "ja": "稚魚・幼生の育成場",
+                "pos": "名詞"
+              },
+              {
+                "en": "devastating",
+                "ja": "壊滅的な、甚大な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Rethinking Museum Climate Standards",
+        "speaker_gender": "male",
+        "passage": "For over half a century, major art museums enforced extraordinarily rigid climate rules, keeping galleries locked at precisely twenty-one degrees Celsius and fifty percent relative humidity around the clock. Maintaining such narrow bands required massive heating and cooling systems that accounted for up to seventy percent of a museum's carbon footprint and electricity bill. Surprisingly, recent conservation research revealed that many historic oil paintings, wooden sculptures, and textiles are far more resilient to gradual seasonal drift than once feared—it is sudden, sharp spikes in humidity that warp wood and crack varnish. Guided by these findings, leading institutions in London, Amsterdam, and Kyoto have cautiously widened their indoor temperature and humidity ranges while still protecting fragile parchment and metal artifacts inside micro-climate display cases. The policy shift has trimmed energy use by nearly a third without compromising collection safety.",
+        "passage_ja": "半世紀以上にわたり、主要美術館は極めて厳格な空調基準を課し、展示室を24時間体制で正確に摂氏21度・相対湿度50％に保ってきた。これほど狭い範囲を維持するには巨大な冷暖房設備が必要であり、美術館の炭素排出量と電気代の最大70％を占めていた。驚くべきことに、近年の保存研究により、歴史的な油彩画・木彫・染織品の多くはかつて懸念されていたよりも緩やかな季節変動に対してはるかに強い耐性を持つことが判明した。木材を反らせたりニスにひびを入れたりするのは、急激で極端な湿度の跳ね上がりなのである。この知見に基づき、ロンドン、アムステルダム、京都の主要施設は、脆弱な羊皮紙や金属遺物を微気候展示ケース内で守りつつ、館内の温湿度許容幅を慎重に広げた。この方針転換により、収蔵品の安全性を損なうことなくエネルギー消費を約3分の1削減できた。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "According to recent conservation research, what poses the greatest threat to wooden sculptures and paintings?",
+            "question_ja": "近年の保存研究によると、木彫や絵画にとって最大の脅威となるのは何ですか。",
+            "choices": [
+              "Abrupt, sharp fluctuations in indoor humidity",
+              "Gradual seasonal changes over several months",
+              "Displaying artworks inside sealed glass cases",
+              "Lowering gallery temperatures slightly during winter"
+            ],
+            "choices_ja": [
+              "館内湿度の急激で極端な変動",
+              "数か月にわたる緩やかな季節変化",
+              "密閉されたガラスケース内での作品展示",
+              "冬場に展示室の温度をわずかに下げること"
+            ],
+            "answer": 1,
+            "explanation": "緩やかな季節変動には強い耐性がある一方、木材を反らせニスをひび割れさせるのは「急激で極端な湿度の跳ね上がり（sudden, sharp spikes in humidity）」である（1）。",
+            "key_vocab": [
+              {
+                "en": "warp",
+                "ja": "反らせる、歪める",
+                "pos": "動詞"
+              },
+              {
+                "en": "carbon footprint",
+                "ja": "炭素排出量",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do museums protect especially delicate items under the new energy-saving standards?",
+            "question_ja": "新しい省エネ基準のもとで、美術館は特に壊れやすい収蔵品をどのように保護していますか。",
+            "choices": [
+              "By keeping them permanently in underground vaults",
+              "By shipping them to drier climates during summer",
+              "By placing them in specialized micro-climate display cases",
+              "By turning off gallery lighting whenever visitors leave"
+            ],
+            "choices_ja": [
+              "地下収蔵庫に永久に保管することによって",
+              "夏の間だけより乾燥した地域へ輸送することによって",
+              "専用の微気候展示ケースに収めることによって",
+              "来館者が退出するたびに展示室照明を消すことによって"
+            ],
+            "answer": 3,
+            "explanation": "羊皮紙や金属遺物などの脆弱な品は微気候展示ケース（micro-climate display cases）の中で保護しつつ、館内全体の許容幅を広げたとある（3）。",
+            "key_vocab": [
+              {
+                "en": "parchment",
+                "ja": "羊皮紙",
+                "pos": "名詞"
+              },
+              {
+                "en": "compromise",
+                "ja": "損なう、危うくする",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a university student who needs a routine blood test before an overseas internship next month. You do not have a severe fever, and you want to minimize your waiting time at the campus health center.",
+        "situation_ja": "あなたは大学生で、来月の海外インターンシップ前に定期血液検査を受ける必要があります。高熱はなく、学内保健センターでの待ち時間を最小限にしたいと考えています。",
+        "question": "What should you do first?",
+        "question_ja": "あなたは最初に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the University Health Center. Please listen carefully, as our check-in procedures have recently changed. Students experiencing high fever or respiratory symptoms should call our triage nurse line directly rather than coming to the lobby. For routine physicals, vaccinations, and internship lab work, walk-in appointments are no longer accepted after ten a.m. Instead, log into the student health portal to select a morning laboratory slot and upload your internship form twenty-four hours in advance. Please note that you do not need to visit the billing counter beforehand; laboratory fees are automatically added to your tuition account once your sample is collected.",
+        "announcement_ja": "大学保健センターにお電話いただきありがとうございます。受付手順が最近変更されましたので、よくお聞きください。高熱や呼吸器症状のある学生は、ロビーへ来るのではなくトリアージ看護師直通回線へお電話ください。定期健康診断、予防接種、インターンシップ用の検査については、午前10時以降の予約なし受付は終了いたしました。代わりに、学生健康ポータルにログインして午前の検査枠を選び、インターンシップの書類を24時間前までにアップロードしてください。なお、事前に会計窓口へ行く必要はありません。検査料は検体採取後に学費口座へ自動加算されます。",
+        "choices": [
+          "Call the triage nurse line immediately.",
+          "Walk into the lobby after ten a.m. without a booking.",
+          "Book a morning slot and upload your form on the student portal.",
+          "Pay the laboratory fee at the campus billing counter in advance."
+        ],
+        "choices_ja": [
+          "直ちにトリアージ看護師直通回線へ電話する。",
+          "予約なしで午前10時以降にロビーへ直接行く。",
+          "学生ポータルで午前の検査枠を予約し書類をアップロードする。",
+          "学内の会計窓口で事前に検査料を支払う。"
+        ],
+        "answer": 3,
+        "explanation": "高熱はないため看護師直通回線は対象外。インターンシップ用検査（internship lab work）は学生健康ポータルで午前枠を予約し24時間前に書類をアップロードする必要がある（3）。事前会計は不要。",
+        "key_vocab": [
+          {
+            "en": "walk-in appointment",
+            "ja": "予約なしの当日受付",
+            "pos": "名詞"
+          },
+          {
+            "en": "in advance",
+            "ja": "事前に、あらかじめ",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are visiting an ancient stone fortress that is currently undergoing conservation work. You want to see the newly discovered frescoes inside the eastern tower, and you have already bought a standard general admission ticket.",
+        "situation_ja": "あなたは現在保存修復工事が行われている古代の石造要塞を訪れています。東の塔内部で新たに発見されたフレスコ画を見たいと思っており、すでに通常の一般入場券を購入しています。",
+        "question": "How can you view the frescoes in the eastern tower?",
+        "question_ja": "東の塔のフレスコ画を見るにはどうすればよいですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to Castel Vecchio Historic Fortress. While our outdoor ramparts and central courtyard are open freely to all ticket holders, preservation teams are currently monitoring humidity inside the eastern tower where fourteenth-century frescoes were recently uncovered. To prevent moisture buildup, entry to the eastern tower is limited to groups of twelve departing every half hour. Standard admission tickets do cover the tower at no extra charge, so you do not need to buy a separate pass; however, you must pick up a timed entry voucher at the courtyard information kiosk. Please note that large backpacks are prohibited inside the tower and should be left in the free lockers near the south gate.",
+        "announcement_ja": "カステル・ヴェッキオ歴史要塞へようこそ。屋外の城壁と中央中庭はすべてのチケット所持者に自由公開されていますが、14世紀のフレスコ画が最近発見された東の塔内部では、保存チームが現在湿度を監視しています。湿気の蓄積を防ぐため、東の塔への入場は30分ごとに出発する12名までのグループに制限されています。一般入場券に追加料金なしで塔の見学も含まれていますので別途パスを買う必要はありませんが、中庭の案内キオスクで時間指定入場券を受け取る必要があります。なお、大きなリュックサックは塔内持ち込み禁止ですので、南門付近の無料ロッカーにお預けください。",
+        "choices": [
+          "Purchase a separate conservation pass at the south gate.",
+          "Obtain a free timed entry voucher at the courtyard kiosk.",
+          "Walk directly into the eastern tower whenever you finish the courtyard.",
+          "Wait until the conservation team finishes work next month."
+        ],
+        "choices_ja": [
+          "南門で別途保存修復パスを購入する。",
+          "中庭の案内キオスクで無料の時間指定入場券を受け取る。",
+          "中庭を見終えたらいつでも直接東の塔へ入る。",
+          "保存チームが来月作業を終えるまで待つ。"
+        ],
+        "answer": 2,
+        "explanation": "一般入場券に追加料金なしで含まれているが、中庭の案内キオスクで時間指定入場券（timed entry voucher）を受け取る必要がある（2）。",
+        "key_vocab": [
+          {
+            "en": "rampart",
+            "ja": "城壁、防壁",
+            "pos": "名詞"
+          },
+          {
+            "en": "voucher",
+            "ja": "引換券、入場券",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You work remotely three days a week and want to join a suburban coworking space. You frequently hold confidential video calls with clients, and you want to keep your monthly expenses under 180 dollars.",
+        "situation_ja": "あなたは週3日リモート勤務をしており、郊外のコワーキングスペースに入会したいと考えています。顧客との機密ビデオ会議が頻繁にあり、月額費用は180ドル未満に抑えたいと思っています。",
+        "question": "Which membership option best fits your needs?",
+        "question_ja": "あなたの条件に最も合う会員プランはどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to Harborview Coworking. Let me briefly outline our three monthly plans. Our Open Lounge plan is 110 dollars a month and gives unlimited weekday desk seating, though voice and video calls are restricted to the main lobby café where background noise can be noticeable. Our Flex Booth plan costs 165 dollars a month for up to twelve visits per month and includes unlimited access to soundproof private call booths—ideal for hybrid workers hosting client meetings. Finally, our Dedicated Studio plan is 290 dollars a month with a personal locked desk and twenty-four-hour access. All plans include high-speed fiber internet and complimentary coffee.",
+        "announcement_ja": "ハーバービュー・コワーキングへようこそ。3つの月額プランを簡単にご案内します。オープンラウンジ・プランは月額110ドルで平日の座席が無制限ですが、音声・ビデオ通話は周囲の雑音が気になるメインロビーカフェに限られます。フレックスブース・プランは月額165ドルで月12回まで利用でき、防音個室通話ブースが無制限に使えるため、顧客会議を行うハイブリッド勤務者に最適です。最後に専用スタジオ・プランは月額290ドルで施錠可能な個人デスクと24時間利用が付きます。全プランに高速光回線と無料コーヒーが含まれます。",
+        "choices": [
+          "The Open Lounge plan",
+          "The Dedicated Studio plan",
+          "The Flex Booth plan",
+          "A daily lobby café pass"
+        ],
+        "choices_ja": [
+          "オープンラウンジ・プラン",
+          "専用スタジオ・プラン",
+          "フレックスブース・プラン",
+          "ロビーカフェの1日利用パス"
+        ],
+        "answer": 3,
+        "explanation": "週3日（月約12回）利用でき、機密ビデオ会議に適した防音個室ブース付きで月額165ドル（180ドル未満）のフレックスブース・プラン（3）が条件に完全に合致する。",
+        "key_vocab": [
+          {
+            "en": "confidential",
+            "ja": "機密の、内密の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "complimentary",
+            "ja": "無料の、サービスの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are taking part in a coastal plastic-sorting project on Sunday. You do not own waterproof boots, and you are taking the public bus to the beach entrance.",
+        "situation_ja": "あなたは日曜日の沿岸プラスチック分別プロジェクトに参加します。防水長靴を持っておらず、公共バスで浜辺の入口へ向かう予定です。",
+        "question": "What should you do when you arrive at the beach entrance?",
+        "question_ja": "浜辺の入口に着いたら何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hi volunteers, this is Mark from the Coastal Stewardship Team with final instructions for Sunday's river-mouth cleanup. Parking at the North Pier lot is reserved exclusively for equipment trucks, so drivers should park at the civic stadium and catch the shuttle. If you are arriving by public bus, get off at Marine Park Gate and walk straight to the blue registration canopy—do not head down to the sand yet. There, staff will issue heavy gloves, tally clipboards, and loaner rubber boots in all sizes for anyone who didn't bring their own. Sorting into clear, colored, and foam bins will begin right after the ten-minute safety briefing at nine sharp.",
+        "announcement_ja": "ボランティアの皆さん、沿岸保全チームのマークです。日曜日の河口清掃の最終案内です。北桟橋駐車場は資材トラック専用ですので、お車の方は市民スタジアムに停めてシャトルをご利用ください。公共バスでお越しの方は、マリンパーク・ゲートで下車し、まだ砂浜へは降りずに青い受付テントへまっすぐお進みください。そこでスタッフが厚手の手袋、集計用クリップボード、そして持参していない方全員分の各サイズ貸出用ゴム長靴をお渡しします。9時ちょうどからの10分間の安全説明の後、すぐ透明・着色・発泡材ごとの分別作業を開始します。",
+        "choices": [
+          "Catch the shuttle bus from the civic stadium.",
+          "Walk straight down to the sand to start sorting foam bins.",
+          "Borrow boots from an equipment truck at North Pier lot.",
+          "Go directly to the blue registration canopy to get loaner gear."
+        ],
+        "choices_ja": [
+          "市民スタジアムからシャトルバスに乗る。",
+          "発泡材分別を始めるためすぐ砂浜へ降りる。",
+          "北桟橋駐車場の資材トラックから長靴を借りる。",
+          "貸出装備を受け取るため青い受付テントへ直接行く。"
+        ],
+        "answer": 4,
+        "explanation": "公共バス利用者はマリンパーク・ゲートで下車し、砂浜へ降りずに青い受付テント（blue registration canopy）へ行き、手袋や貸出用長靴を受け取るよう指示されている（4）。",
+        "key_vocab": [
+          {
+            "en": "loaner",
+            "ja": "貸出用の、代替の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "canopy",
+            "ja": "天幕、屋根付きテント",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a graduate researcher submitting a paper to an international medical AI conference. Your paper uses anonymized hospital X-rays, and you want to qualify for the discounted student registration rate.",
+        "situation_ja": "あなたは大学院の研究者で、国際医療AI学会に論文を投稿しようとしています。論文では匿名化された病院のX線画像を使用しており、割安な学生参加登録料の適用を受けたいと考えています。",
+        "question": "Which extra document must you attach along with your paper?",
+        "question_ja": "論文と一緒に添付しなければならない追加書類はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Attention all authors submitting manuscripts to the Annual Medical AI Symposium. Please double-check our compliance checklist before the midnight portal cutoff. Any paper analyzing human clinical images—even fully anonymized datasets—must include an institutional ethics-waiver PDF in the supplementary file slot; submissions missing that form are automatically returned without peer review. Note that we no longer require authors to upload raw patient datasets during initial review. Finally, if you plan to claim the reduced student registration fee upon acceptance, you do not need a faculty letter right now—simply submit a scan of your valid student ID when registration opens next month.",
+        "announcement_ja": "年次医療AIシンポジウムへ原稿を投稿する著者の皆様へのお知らせです。深夜0時のポータル締切前に、遵守チェックリストを再確認してください。人間の臨床画像を解析する論文は、完全に匿名化されたデータセットであっても、補足ファイル欄に所属機関の倫理審査免除証明書PDFを添付しなければなりません。この書類が欠けている投稿は査読なしで自動返却されます。なお、初回査読時に生の患者データセットをアップロードする必要はなくなりました。最後に、採択後に学生割引登録料を申請予定の方も、今すぐ指導教員の証明書は不要です。来月の登録開始時に有効な学生証のスキャンをご提出ください。",
+        "choices": [
+          "An institutional ethics-waiver PDF",
+          "A signed recommendation letter from a faculty advisor",
+          "The raw hospital X-ray dataset in a compressed folder",
+          "A scan of your student ID uploaded before midnight"
+        ],
+        "choices_ja": [
+          "所属機関の倫理審査免除証明書PDF",
+          "指導教員の署名入り推薦状",
+          "圧縮フォルダに入れた生の病院X線データセット",
+          "深夜0時までにアップロードする学生証スキャン"
+        ],
+        "answer": 1,
+        "explanation": "匿名化された臨床画像でも倫理審査免除証明書PDF（institutional ethics-waiver PDF）を論文と一緒に補足ファイル欄へ添付必須。生データは不要、学生証は来月の登録開始時でよいため（1）が正解。",
+        "key_vocab": [
+          {
+            "en": "manuscript",
+            "ja": "投稿原稿、草稿",
+            "pos": "名詞"
+          },
+          {
+            "en": "waiver",
+            "ja": "免除証明書、権利放棄書",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

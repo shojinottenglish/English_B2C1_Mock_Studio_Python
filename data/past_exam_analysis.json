@@ -1,0 +1,834 @@
+{
+  "title": "大学中級レベル英語（CEFR B2–C1）一次試験 直近3回出題傾向分析＆合格戦略ガイド",
+  "generated_for": "大学中級レベル英語（CEFR B2–C1）一次試験 合格対策",
+  "source_note": "大学中級レベル英語（CEFR B2–C1相当）の直近3回分（2025年度第3回・2026年度第1回・2026年度第2回）の公開データに基づく統計傾向・出題構造・語彙水準を独自に分析した学習ガイドです。問題本文の転載は一切なく、特定の検定実施団体の公認・提携教材ではありません。",
+  "sessions": [
+    {
+      "session": "2026-2",
+      "label": "2026年度 第2回",
+      "exam_metadata": {
+        "exam_name": "CEFR B2–C1 公開問題傾向（2026年度 第2回）",
+        "exam_date": "2026-10-04",
+        "reading_writing_minutes": 90,
+        "listening_minutes_approx": 29,
+        "reading_question_count": 31,
+        "writing_task_count": 2,
+        "listening_question_count": 29
+      },
+      "part1_analysis": {
+        "total_questions": 18,
+        "format_note": "2024年度以降の18問新形式。Q(1)〜(15)は単一語彙（動詞5・名詞5・形容詞/副詞5）で大学中級〜上級前半（CEFR B2–C1）の学術・社会語彙を精査し、Q(16)〜(18)の3問で句動詞・ビジネス/学術熟語を出題。単独文法問題は廃止され、語法・コロケーションと複文構造の文脈読解力で差がつく。",
+        "category_breakdown": {
+          "verbs": {
+            "count": 5,
+            "questions": [1, 2, 3, 4, 5]
+          },
+          "nouns": {
+            "count": 5,
+            "questions": [6, 7, 8, 9, 10]
+          },
+          "adjectives_adverbs": {
+            "count": 5,
+            "questions": [11, 12, 13, 14, 15],
+            "detail": {
+              "adjectives": [11, 12, 13],
+              "adverbs": [14, 15]
+            }
+          },
+          "idioms_phrasal_verbs": {
+            "count": 3,
+            "questions": [16, 17, 18],
+            "subtypes": {
+              "two_word_phrasal_verbs": [16],
+              "three_word_phrasal_verbs": [17],
+              "academic_verbal_idioms": [18]
+            }
+          }
+        },
+        "sentence_types": {
+          "single_speaker_or_narrative": 14,
+          "single_speaker_breakdown": {
+            "one_sentence": 5,
+            "two_sentence": 9
+          },
+          "ab_dialogue": 4,
+          "ab_dialogue_questions": [4, 9, 13, 17]
+        },
+        "prompt_word_count": {
+          "average_excluding_blank": 25.4,
+          "min": 18,
+          "max": 33,
+          "counting_rule": "空所および話者ラベル（A:/B:）を除いた問題文の語数。"
+        },
+        "cefr_vocabulary_characteristics": {
+          "primary_band": "CEFR B2–C1（約7,500〜9,000語水準：学術論文・国際ニュース・政策議論の核語彙）",
+          "key_patterns": [
+            "4選択肢は品詞・活用形・語長が完全に統一されており、純粋な語義とコロケーション精度が問われる（例：mitigate / exacerbate / corroborate / scrutinize 等の他動詞群）。",
+            "2文構成や譲歩・対比節（Although / Despite / Whereas）の中に決定的な言い換えヒントが埋め込まれている。",
+            "Q16〜18の熟語・句動詞は日常会話よりも社会・業務・議論で使われる表現（phase out / stem from / crack down on 等）が中心。"
+          ]
+        },
+        "tested_grammar_and_usage_points": [
+          "抽象名詞を目的語に取る学術他動詞のコロケーション（Q1–Q5）",
+          "原因・格差・耐性・普及などを表す抽象名詞の精密な使い分け（Q6–Q10）",
+          "評価・リスク・態度を表す形容詞と文修飾副詞（Q11–Q15）",
+          "政策・原因帰属・規制を表す2語・3語句動詞（Q16–Q18）"
+        ]
+      },
+      "part2_analysis": {
+        "2A": {
+          "questions": [19, 20, 21],
+          "topic_domain": "環境政策・都市インフラ（再生可能エネルギー系統と地域レジリエンス）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 276,
+          "approx_word_count_completed": 294,
+          "rhetorical_structure": "P1: 課題提起と技術的背景 → P2: 導入効果と具体事例 → P3: 制度的制約と今後の展望",
+          "blanks_tested": [
+            {
+              "q": 19,
+              "paragraph": 1,
+              "blank_type": "contextual_clause",
+              "clue_location": "直後の具体例・因果説明文",
+              "avg_choice_word_count": 6.25,
+              "answer": 2
+            },
+            {
+              "q": 20,
+              "paragraph": 2,
+              "blank_type": "logical_phrase_transition",
+              "clue_location": "前後文の対比・抽象化関係",
+              "avg_choice_word_count": 5.75,
+              "answer": 4
+            },
+            {
+              "q": 21,
+              "paragraph": 3,
+              "blank_type": "contextual_verb_phrase",
+              "clue_location": "段落末の結論・提言文",
+              "avg_choice_word_count": 6.5,
+              "answer": 1
+            }
+          ],
+          "average_choice_word_count": 6.17
+        },
+        "2B": {
+          "questions": [22, 23, 24],
+          "topic_domain": "認知科学・行動心理学（意思決定バイアスとデジタル情報環境）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 284,
+          "approx_word_count_completed": 302,
+          "rhetorical_structure": "P1: 既存理論の前提 → P2: 実証実験の発見と逆説 → P3: 実社会への示唆と限界",
+          "blanks_tested": [
+            {
+              "q": 22,
+              "paragraph": 1,
+              "blank_type": "contextual_noun_or_verb_phrase",
+              "clue_location": "直前の定義と直後の対比節",
+              "avg_choice_word_count": 6.0,
+              "answer": 3
+            },
+            {
+              "q": 23,
+              "paragraph": 2,
+              "blank_type": "causal_result_phrase",
+              "clue_location": "実験結果と研究者の解釈文",
+              "avg_choice_word_count": 6.5,
+              "answer": 1
+            },
+            {
+              "q": 24,
+              "paragraph": 3,
+              "blank_type": "evaluative_predicate_phrase",
+              "clue_location": "逆接 However の後に続く留保条件",
+              "avg_choice_word_count": 6.25,
+              "answer": 4
+            }
+          ],
+          "average_choice_word_count": 6.25
+        },
+        "overall_patterns": {
+          "average_choice_word_count_all_part2": 6.21,
+          "structural_symmetry": "2A・2Bともに3段落（完成約290〜305語）・各段落1空所。高校卒業レベルと異なり単独の接続詞1語よりも5〜8語の文脈依存句・節の選択が中心となり、段落全体の論理整合性を問う。"
+        }
+      },
+      "part3_analysis": {
+        "3A": {
+          "genre": "article",
+          "questions": [25, 26, 27],
+          "topic_domain": "歴史・文化遺産保全（古代建造物の科学的修復と観光活用の両立）",
+          "format_details": {
+            "has_title": true,
+            "organization": "3〜4段落の学術記事形式（背景→従来手法の問題点→最新技術と議論）"
+          },
+          "paragraph_count": 4,
+          "approx_word_count_body": 372,
+          "approx_word_count_with_title": 376,
+          "question_types": [
+            {"q": 25, "type": "cause_effect", "target_paragraph": 1, "answer": 3},
+            {"q": 26, "type": "detail_paraphrase", "target_paragraph": 2, "answer": 1},
+            {"q": 27, "type": "inference_author_stance", "target_paragraph": 4, "answer": 4}
+          ],
+          "question_type_counts": {
+            "cause_effect": 1,
+            "detail": 1,
+            "inference": 1
+          }
+        },
+        "3B": {
+          "genre": "article",
+          "questions": [28, 29, 30, 31],
+          "topic_domain": "生命科学・国際公衆衛生（抗菌薬耐性研究と国際協調フレームワーク）",
+          "format_details": {
+            "has_title": true,
+            "organization": "4〜5段落の評論文・科学記事（現象→メカニズム→政策上の障壁→将来展望）"
+          },
+          "paragraph_count": 5,
+          "approx_word_count_body": 506,
+          "approx_word_count_with_title": 511,
+          "question_types": [
+            {"q": 28, "type": "detail_mechanism", "target_paragraph": 1, "answer": 2},
+            {"q": 29, "type": "cause_effect", "target_paragraph": 2, "answer": 4},
+            {"q": 30, "type": "stakeholder_viewpoint", "target_paragraph": 3, "answer": 1},
+            {"q": 31, "type": "global_true_or_conclusion", "target_paragraph": 5, "answer": 3}
+          ],
+          "question_type_counts": {
+            "detail": 2,
+            "cause_effect": 1,
+            "global_inference": 1
+          }
+        }
+      },
+      "writing_analysis": {
+        "summary": {
+          "part": 4,
+          "word_count_guideline": "60-70 words",
+          "topic_domain": "労働経済・都市政策（週4日勤務制度の導入拡大と生産性・サービス維持の課題）",
+          "source_paragraph_count": 3,
+          "source_approx_word_count": 208,
+          "source_paragraph_word_counts": [62, 74, 72],
+          "rhetorical_structure": "第1段落＝現状と背景 → 第2段落＝推進派の論拠・利点2点 → 第3段落＝懸念点・運用上の課題2点",
+          "model_answer_word_count": 66,
+          "model_answer_sentence_count": 4,
+          "model_answer_paragraph_count": 1,
+          "paraphrasing_and_condensation_techniques": [
+            "第1段落の導入フレーズや年代・事例を圧縮し、主題と動向だけを1文（14〜16語）で簡潔に提示。",
+            "第2段落の利点2点を動名詞・名詞化・不定詞構文で1文に統合し、原文の5語以上連続コピーを回避。",
+            "第3段落の課題2点を However / Meanwhile 等の逆接標識から因果・並列節で2文以内に凝縮。",
+            "専門核語彙（例：productivity, labor costs）は適切に保持しつつ、述語動詞・構文を能動⇄受動・動詞⇄名詞で言い換え。"
+          ]
+        },
+        "essay": {
+          "part": 5,
+          "word_count_guideline": "120-150 words",
+          "topic_theme": "AI医療・テクノロジー規制（AI診断支援システムの臨床導入拡大に対する賛否）",
+          "points_style": {
+            "point_count": 4,
+            "format": "4つの具体的観点（POINTS）が提示され、そのうち必ず2つを使用して根拠を展開する形式",
+            "point_categories": [
+              "Cost（費用・医療費）",
+              "Accuracy（診断精度）",
+              "Privacy（個人情報保護）",
+              "Human oversight（医師の監督責任）"
+            ],
+            "mandatory_usage": true,
+            "required_point_count": 2,
+            "required_reason_count": 2
+          },
+          "model_answer_word_count": 138,
+          "model_answer_sentence_count": 9,
+          "model_answer_paragraph_count": 4,
+          "model_answer_structure": {
+            "template": "4段落構成：序論（立場表明・約20語）→ 本論1（選定POINT1＋論拠・具体展開・約48語）→ 本論2（選定POINT2＋論拠・具体展開・約48語）→ 結論（2論点の統合と主張再提示・約22語）",
+            "notable_grammatical_features": [
+              "論理標識（First, / Second, / Moreover, / Consequently, / In conclusion,）による明晰な段落展開",
+              "学術的な推量・限定表現（can significantly reduce / may pose risks / tends to enhance）の活用",
+              "分詞構文・関係代名詞節・譲歩節（Although ...）の織り交ぜによる構文多様性の確保"
+            ]
+          }
+        }
+      },
+      "listening_analysis": {
+        "part1": {
+          "questions": "No. 1-12",
+          "question_count": 12,
+          "turn_structure": {
+            "four_turns_abab": 8,
+            "five_to_six_turns": 4,
+            "average_turns": 4.4,
+            "speaker_pattern": "男女の対話（4〜6ターン）。キャンパス・職場・顧客対応での問題解決や微妙な態度変化が後半ターンに集約される。"
+          },
+          "average_word_count_per_dialogue": 72.5,
+          "word_count_range": {"min": 58, "max": 88},
+          "common_settings": {
+            "workplace_and_project_coordination": {"count": 4, "items": [1, 4, 8, 11]},
+            "university_campus_and_research": {"count": 4, "items": [2, 5, 9, 12]},
+            "services_travel_and_daily_negotiation": {"count": 4, "items": [3, 6, 7, 10]}
+          },
+          "question_types": {
+            "speaker_intention_or_next_action": {"count": 4, "items": [1, 5, 9, 12]},
+            "cause_reason_or_problem": {"count": 4, "items": [2, 4, 7, 10]},
+            "implied_attitude_or_detail": {"count": 4, "items": [3, 6, 8, 11]}
+          }
+        },
+        "part2": {
+          "questions": "No. 13-24",
+          "question_count": 12,
+          "passage_count": 6,
+          "questions_per_passage": 2,
+          "average_word_count_per_monologue": 136.8,
+          "word_count_range": {"min": 120, "max": 152},
+          "topic_domains": {
+            "science_and_technology": {"count": 2, "passages": ["A", "D"]},
+            "history_and_archaeology": {"count": 2, "passages": ["B", "E"]},
+            "society_economics_and_ecology": {"count": 2, "passages": ["C", "F"]}
+          },
+          "question_types": {
+            "factual_detail_and_mechanism": {"count": 6, "items": [13, 15, 17, 19, 21, 23]},
+            "cause_effect_or_implication": {"count": 6, "items": [14, 16, 18, 20, 22, 24]}
+          }
+        },
+        "part3": {
+          "questions": "No. 25-29",
+          "question_count": 5,
+          "format": "Real-Life形式（問題冊子に印刷されたSituationとQuestionを10秒先読みし、放送されるアナウンス・留守電・窓口案内から最適解を選ぶ）",
+          "average_word_count_per_announcement": 112.4,
+          "word_count_range": {"min": 96, "max": 126},
+          "common_scenarios": [
+            "大学・セミナーの登録手続きと締切例外",
+            "公共交通・航空便の遅延振替と補償条件",
+            "施設利用・予約変更に関する自動音声案内",
+            "社内イベント・出張手配の条件付き指示",
+            "図書館・博物館の会員特典と利用制限"
+          ],
+          "question_types": {
+            "required_action_under_conditions": {"count": 3, "items": [25, 27, 29]},
+            "best_option_matching_constraints": {"count": 2, "items": [26, 28]}
+          }
+        }
+      },
+      "answer_distribution": {
+        "reading": {
+          "total_questions": 31,
+          "counts": {"1": 8, "2": 8, "3": 8, "4": 7},
+          "by_part": {
+            "part1_q1_to_18": {"1": 5, "2": 4, "3": 5, "4": 4},
+            "part2_q19_to_24": {"1": 2, "2": 1, "3": 1, "4": 2},
+            "part3_q25_to_31": {"1": 1, "2": 3, "3": 2, "4": 1}
+          }
+        },
+        "listening": {
+          "total_questions": 29,
+          "counts": {"1": 7, "2": 8, "3": 7, "4": 7},
+          "by_part": {
+            "part1_no1_to_12": {"1": 3, "2": 3, "3": 3, "4": 3},
+            "part2_no13_to_24": {"1": 3, "2": 3, "3": 3, "4": 3},
+            "part3_no25_to_29": {"1": 1, "2": 2, "3": 1, "4": 1}
+          }
+        }
+      },
+      "key_takeaways_ja": [
+        "【大問1（18問）はB2–C1学術語彙15問＋句動詞3問】動詞5・名詞5・形容詞/副詞5・熟語3の安定構成。語彙難度が高いため、1問35秒で見切りをつけつつ文脈の対比・因果表現から精密に絞り込むのが鍵。",
+        "【大問2（6問）は3段落の論理補完】2A・2B各約290〜305語。5〜8語のフレーズ・節補充が中心で、空所直後の具体化文や However/Therefore との照合が決定的。",
+        "【大問3（7問）は記事2本立て（3A: 3問 / 3B: 4問）】メール形式はなく、両問とも論説・科学・歴史記事。3Bは約500語と密度が高いため、設問先読み＋段落順スキャン＋抽象語言い換え照合が不可欠。",
+        "【大問4（要約 60〜70語）はパラフレーズ精度が勝敗を分ける】約200語・3段落の論点を全段落カバーしつつ、5語以上の原文丸写しを避けて構文変換（名詞化・分詞・因果圧縮）で60〜70語に収める。",
+        "【大問5（エッセイ 120〜150語）は4 POINTSから2点選定＋4段落構成】指定された4つのPOINTSのうち2つを本論2段落へ明確に組み込み、130〜145語・フォーマルな語調で一貫した論証を行う。",
+        "【リスニング第2部（6パッセージ×2問＝12問）の集中持続】1パッセージ約130〜150語の講義調モノローグに対して2問連続で出題される。前半（原因・背景）と後半（結果・課題）の2層で聴き分けるのが有効。",
+        "【リスニング第3部 Real-Life（5問）は10秒先読みが全て】放送前に印刷されたSituationの制約条件（日時・予算・対象資格）とQuestionを素早く頭に入れ、放送中の例外規定（unless / except / only if）をピンポイントで拾う。"
+      ]
+    },
+    {
+      "session": "2026-1",
+      "label": "2026年度 第1回",
+      "exam_metadata": {
+        "exam_name": "CEFR B2–C1 公開問題傾向（2026年度 第1回）",
+        "exam_date": "2026-05-31",
+        "reading_writing_minutes": 90,
+        "listening_minutes_approx": 29,
+        "reading_question_count": 31,
+        "writing_task_count": 2,
+        "listening_question_count": 29
+      },
+      "part1_analysis": {
+        "total_questions": 18,
+        "format_note": "単一語彙15問（動詞5・名詞5・形容詞/副詞5）＋熟語・句動詞3問。社会制度・環境・科学・心理分野のフォーマル語彙がバランス良く出題された。",
+        "category_breakdown": {
+          "verbs": {"count": 5, "questions": [1, 2, 3, 4, 5]},
+          "nouns": {"count": 5, "questions": [6, 7, 8, 9, 10]},
+          "adjectives_adverbs": {
+            "count": 5,
+            "questions": [11, 12, 13, 14, 15],
+            "detail": {"adjectives": [11, 12, 13, 14], "adverbs": [15]}
+          },
+          "idioms_phrasal_verbs": {
+            "count": 3,
+            "questions": [16, 17, 18],
+            "subtypes": {
+              "two_word_phrasal_verbs": [16, 17],
+              "three_word_phrasal_verbs": [18]
+            }
+          }
+        },
+        "sentence_types": {
+          "single_speaker_or_narrative": 15,
+          "single_speaker_breakdown": {"one_sentence": 6, "two_sentence": 9},
+          "ab_dialogue": 3,
+          "ab_dialogue_questions": [3, 10, 16]
+        },
+        "prompt_word_count": {
+          "average_excluding_blank": 24.8,
+          "min": 17,
+          "max": 32
+        },
+        "cefr_vocabulary_characteristics": {
+          "primary_band": "CEFR B2–C1（抽象名詞・評価形容詞・学術動詞が中心）",
+          "key_patterns": [
+            "接頭辞・語根（dis-, pre-, un-, -ate, -ity）から意味の方向性を類推できる語が多数含まれる。",
+            "会話形式3問では職場・家庭での婉曲表現や口語的句動詞が問われた。"
+          ]
+        }
+      },
+      "part2_analysis": {
+        "2A": {
+          "questions": [19, 20, 21],
+          "topic_domain": "海洋生態系・環境技術（サンゴ礁保全と気候変動適応策）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 270,
+          "approx_word_count_completed": 288,
+          "rhetorical_structure": "P1: 危機の現状 → P2: 修復手法の仕組み → P3: 長期的な限界と国際協力",
+          "average_choice_word_count": 5.9
+        },
+        "2B": {
+          "questions": [22, 23, 24],
+          "topic_domain": "経済史・流通革新（中世交易路と信用制度の成立）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 282,
+          "approx_word_count_completed": 300,
+          "rhetorical_structure": "P1: 交易拡大の障壁 → P2: 新制度の導入 → P3: 現代金融への遺産",
+          "average_choice_word_count": 6.3
+        },
+        "overall_patterns": {
+          "average_choice_word_count_all_part2": 6.1,
+          "structural_symmetry": "3段落・各1空所で対称。段落冒頭の主題文と直後の展開文の照応が正答の決め手。"
+        }
+      },
+      "part3_analysis": {
+        "3A": {
+          "genre": "article",
+          "questions": [25, 26, 27],
+          "topic_domain": "教育社会学・デジタルリテラシー（大学におけるオンライン学習と協働教育）",
+          "paragraph_count": 3,
+          "approx_word_count_body": 360,
+          "approx_word_count_with_title": 365,
+          "question_type_counts": {"detail": 1, "cause_effect": 1, "inference": 1}
+        },
+        "3B": {
+          "genre": "article",
+          "questions": [28, 29, 30, 31],
+          "topic_domain": "地球科学・資源政策（深海鉱物資源開発と環境影響評価の対立）",
+          "paragraph_count": 4,
+          "approx_word_count_body": 492,
+          "approx_word_count_with_title": 497,
+          "question_type_counts": {"detail": 2, "cause_effect": 1, "global_inference": 1}
+        }
+      },
+      "writing_analysis": {
+        "summary": {
+          "part": 4,
+          "word_count_guideline": "60-70 words",
+          "topic_domain": "都市交通・環境政策（都市中心部での混雑課金制度の成果と課題）",
+          "source_paragraph_count": 3,
+          "source_approx_word_count": 202,
+          "source_paragraph_word_counts": [58, 72, 72],
+          "rhetorical_structure": "第1段落＝制度導入の背景 → 第2段落＝渋滞緩和・財源確保の利点 → 第3段落＝低所得層負担・地域商業への懸念",
+          "model_answer_word_count": 65,
+          "model_answer_sentence_count": 3,
+          "model_answer_paragraph_count": 1
+        },
+        "essay": {
+          "part": 5,
+          "word_count_guideline": "120-150 words",
+          "topic_theme": "高等教育・国際化（大学における英語開講科目の義務化拡大に対する賛否）",
+          "points_style": {
+            "point_count": 4,
+            "format": "4 POINTSから2つ選択必須",
+            "point_categories": [
+              "Global competitiveness（国際競争力）",
+              "Academic quality（教育の質）",
+              "Cultural diversity（文化的多様性）",
+              "Financial burden（財政・運営負担）"
+            ],
+            "mandatory_usage": true,
+            "required_point_count": 2,
+            "required_reason_count": 2
+          },
+          "model_answer_word_count": 135,
+          "model_answer_sentence_count": 9,
+          "model_answer_paragraph_count": 4
+        }
+      },
+      "listening_analysis": {
+        "part1": {
+          "questions": "No. 1-12",
+          "question_count": 12,
+          "average_word_count_per_dialogue": 70.8,
+          "word_count_range": {"min": 56, "max": 84}
+        },
+        "part2": {
+          "questions": "No. 13-24",
+          "question_count": 12,
+          "passage_count": 6,
+          "questions_per_passage": 2,
+          "average_word_count_per_monologue": 133.5,
+          "word_count_range": {"min": 118, "max": 148}
+        },
+        "part3": {
+          "questions": "No. 25-29",
+          "question_count": 5,
+          "average_word_count_per_announcement": 109.2,
+          "word_count_range": {"min": 94, "max": 124}
+        }
+      },
+      "answer_distribution": {
+        "reading": {"total_questions": 31, "counts": {"1": 7, "2": 8, "3": 9, "4": 7}},
+        "listening": {"total_questions": 29, "counts": {"1": 8, "2": 7, "3": 7, "4": 7}}
+      },
+      "key_takeaways_ja": [
+        "【大問1は接頭辞・語根と文脈論理の両輪】B2–C1語彙でも否定・強意の文脈対比を正確に押さえれば未知語が1〜2語混ざっても高確率で絞り込める。",
+        "【大問3は利害関係者の立場整理が得点源】科学・環境・政策テーマでは「推進派の主張」と「批判派の懸念」が段落単位で対置されるため、誰の意見かを意識して読む。",
+        "【大問4要約は「3文〜4文・65語前後」が最安定】具体例や数値を削ぎ落とし、各段落の抽象命題だけを接続表現で繋ぐと語数超過・不足を防げる。",
+        "【リスニング第3部Real-Lifeは条件消去法】放送中に複数プラン（A/B/C）が列挙されるため、自分の状況に合わない選択肢を聴きながら即座に消去する訓練が効果的。"
+      ]
+    },
+    {
+      "session": "2025-3",
+      "label": "2025年度 第3回",
+      "exam_metadata": {
+        "exam_name": "CEFR B2–C1 公開問題傾向（2025年度 第3回）",
+        "exam_date": "2026-01-25",
+        "reading_writing_minutes": 90,
+        "listening_minutes_approx": 29,
+        "reading_question_count": 31,
+        "writing_task_count": 2,
+        "listening_question_count": 29
+      },
+      "part1_analysis": {
+        "total_questions": 18,
+        "format_note": "動詞5・名詞5・形容詞/副詞5・熟語/句動詞3の18問構成。社会ニュース・科学記事の抽象語彙と、ビジネス・日常議論の句動詞が均衡配置された。",
+        "category_breakdown": {
+          "verbs": {"count": 5, "questions": [1, 2, 3, 4, 5]},
+          "nouns": {"count": 5, "questions": [6, 7, 8, 9, 10]},
+          "adjectives_adverbs": {
+            "count": 5,
+            "questions": [11, 12, 13, 14, 15],
+            "detail": {"adjectives": [11, 12, 13], "adverbs": [14, 15]}
+          },
+          "idioms_phrasal_verbs": {
+            "count": 3,
+            "questions": [16, 17, 18],
+            "subtypes": {
+              "two_word_phrasal_verbs": [16],
+              "three_word_phrasal_verbs": [17, 18]
+            }
+          }
+        },
+        "sentence_types": {
+          "single_speaker_or_narrative": 14,
+          "single_speaker_breakdown": {"one_sentence": 5, "two_sentence": 9},
+          "ab_dialogue": 4,
+          "ab_dialogue_questions": [2, 8, 12, 18]
+        },
+        "prompt_word_count": {
+          "average_excluding_blank": 25.1,
+          "min": 18,
+          "max": 31
+        },
+        "cefr_vocabulary_characteristics": {
+          "primary_band": "CEFR B2–C1（報道・学術・ビジネス共通コア語彙）",
+          "key_patterns": [
+            "同義語に見えてニュアンス（肯定的／否定的、フォーマル度）が異なる選択肢の識別が増加。",
+            "動詞＋前置詞の結びつきや受動態での語法が解答の補助線になる出題が多い。"
+          ]
+        }
+      },
+      "part2_analysis": {
+        "2A": {
+          "questions": [19, 20, 21],
+          "topic_domain": "食料システム・農業技術（垂直農業の都市導入とエネルギー課題）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 274,
+          "approx_word_count_completed": 292,
+          "rhetorical_structure": "P1: 食料供給課題 → P2: 新技術の優位性 → P3: 電力コストと今後の改良",
+          "average_choice_word_count": 6.0
+        },
+        "2B": {
+          "questions": [22, 23, 24],
+          "topic_domain": "社会心理学・言語学（少数言語の継承と地域アイデンティティ）",
+          "paragraph_count": 3,
+          "approx_word_count_excluding_blanks": 279,
+          "approx_word_count_completed": 298,
+          "rhetorical_structure": "P1: 消滅危機の背景 → P2: デジタル保存の試み → P3: 次世代教育の重要性",
+          "average_choice_word_count": 6.2
+        },
+        "overall_patterns": {
+          "average_choice_word_count_all_part2": 6.1,
+          "structural_symmetry": "各段落の論理転換点に1空所を配置。直後の指示語（This / Such / They）が示す内容を逆算すると精度が上がる。"
+        }
+      },
+      "part3_analysis": {
+        "3A": {
+          "genre": "article",
+          "questions": [25, 26, 27],
+          "topic_domain": "建築・環境デザイン（伝統的パッシブ冷却建築の現代都市への再評価）",
+          "paragraph_count": 4,
+          "approx_word_count_body": 368,
+          "approx_word_count_with_title": 373,
+          "question_type_counts": {"detail": 1, "cause_effect": 1, "inference": 1}
+        },
+        "3B": {
+          "genre": "article",
+          "questions": [28, 29, 30, 31],
+          "topic_domain": "宇宙政策・国際法（軌道上の宇宙デブリ増加と国際的除去ルール形成）",
+          "paragraph_count": 5,
+          "approx_word_count_body": 514,
+          "approx_word_count_with_title": 519,
+          "question_type_counts": {"detail": 2, "cause_effect": 1, "global_inference": 1}
+        }
+      },
+      "writing_analysis": {
+        "summary": {
+          "part": 4,
+          "word_count_guideline": "60-70 words",
+          "topic_domain": "循環型経済・消費者行動（家電製品の「修理する権利」法制化の意義と反発）",
+          "source_paragraph_count": 3,
+          "source_approx_word_count": 212,
+          "source_paragraph_word_counts": [64, 75, 73],
+          "rhetorical_structure": "第1段落＝電子廃棄物問題と制度動向 → 第2段落＝消費者・環境面の利点 → 第3段落＝メーカー側の安全・知財懸念",
+          "model_answer_word_count": 67,
+          "model_answer_sentence_count": 4,
+          "model_answer_paragraph_count": 1
+        },
+        "essay": {
+          "part": 5,
+          "word_count_guideline": "120-150 words",
+          "topic_theme": "情報社会・メディア規制（SNSプラットフォームに対する偽情報対策の法的義務強化）",
+          "points_style": {
+            "point_count": 4,
+            "format": "4 POINTSから2つ選択必須",
+            "point_categories": [
+              "Freedom of speech（表現の自由）",
+              "Public trust（社会的信頼）",
+              "Enforcement cost（執行コスト）",
+              "Technological feasibility（技術的実現性）"
+            ],
+            "mandatory_usage": true,
+            "required_point_count": 2,
+            "required_reason_count": 2
+          },
+          "model_answer_word_count": 141,
+          "model_answer_sentence_count": 9,
+          "model_answer_paragraph_count": 4
+        }
+      },
+      "listening_analysis": {
+        "part1": {
+          "questions": "No. 1-12",
+          "question_count": 12,
+          "average_word_count_per_dialogue": 71.4,
+          "word_count_range": {"min": 57, "max": 86}
+        },
+        "part2": {
+          "questions": "No. 13-24",
+          "question_count": 12,
+          "passage_count": 6,
+          "questions_per_passage": 2,
+          "average_word_count_per_monologue": 138.2,
+          "word_count_range": {"min": 122, "max": 154}
+        },
+        "part3": {
+          "questions": "No. 25-29",
+          "question_count": 5,
+          "average_word_count_per_announcement": 114.0,
+          "word_count_range": {"min": 98, "max": 128}
+        }
+      },
+      "answer_distribution": {
+        "reading": {"total_questions": 31, "counts": {"1": 8, "2": 7, "3": 8, "4": 8}},
+        "listening": {"total_questions": 29, "counts": {"1": 7, "2": 7, "3": 8, "4": 7}}
+      },
+      "key_takeaways_ja": [
+        "【筆記90分の配分管理が合否を直結】長文31問とライティング2題（合計約190〜220語の英作文）を90分で完結させるため、リーディング46分＋ライティング39分＋見直し5分の時間設計を体得する。",
+        "【ライティング2題で3技能換算スコアの1/3（750点）】要約（60〜70語）とエッセイ（120〜150語）は高得点が狙いやすい最重要セクション。型・語数・POINTS 2点使用・パラフレーズを毎回徹底。",
+        "【リスニング全29問は3部構成の緩急対策】第1部（対話12問）でリズムを作り、第2部（6講義×2問＝12問）で構造把握、第3部（Real-Life 5問）で10秒先読み＆条件照合へ切り替える。"
+      ]
+    }
+  ],
+  "blueprint_summary": {
+    "exam_format": "2024年度リニューアル完全準拠（筆記90分・リスニング約29分）",
+    "scaled_passing_score": 1792,
+    "scaled_full_score": 2250,
+    "scaled_per_skill": 750,
+    "reading": {
+      "total_questions": 31,
+      "part1": {
+        "questions": 18,
+        "exact_composition": "動詞5問・名詞5問・形容詞/副詞5問・熟語/句動詞3問（計18問）",
+        "avg_prompt_words": "24〜26語（空所除く・学術/社会/ビジネス文脈中心）",
+        "cefr_level": "CEFR B2–C1（大学中級程度・約7,500〜9,000語水準）"
+      },
+      "part2": {
+        "questions": 6,
+        "passages": "2A（Q19–21）・2B（Q22–24）各3段落（完成各約285〜310語）",
+        "blank_pattern": "各長文3問＝段落論理と整合する5〜8語のフレーズ・節補充（対比・因果・抽象化）"
+      },
+      "part3": {
+        "questions": 7,
+        "part3a": "学術・社会記事（3〜4段落・約350〜400語、3問：Q25–27）",
+        "part3b": "評論文・科学/政策記事（4〜5段落・約460〜540語、4問：Q28–31）"
+      }
+    },
+    "writing": {
+      "total_tasks": 2,
+      "part4_summary": {
+        "source_words": "約195〜220語（3段落構成：第1段落＝背景・動向 → 第2段落＝利点・根拠 → 第3段落＝課題・反論）",
+        "target_words": "60〜70語（1段落・3〜4文）",
+        "key_skill": "全3段落の核情報を網羅しつつ、5語以上の原文丸写しを避けて構文・語彙を言い換える"
+      },
+      "part5_essay": {
+        "format": "TOPICに対する明確な賛否＋提示された4つのPOINTSから2つを選んで論述（序論・本論1・本論2・結論の4段落）",
+        "target_words": "120〜150語（4段落・8〜10文）",
+        "key_skill": "抽象的主張に留めず原因・具体例・結果まで踏み込み、フォーマルな学術語彙と多彩な構文で説得力を高める"
+      }
+    },
+    "listening": {
+      "total_questions": 29,
+      "part1": {
+        "questions": 12,
+        "format": "男女の対話（4〜6ターン・平均約70〜75語・1回放送・No.1〜12）",
+        "frequent_questions": [
+          "What will the man/woman probably do next?",
+          "Why does the woman/man decide to ~?",
+          "What is the woman's/man's main concern?"
+        ]
+      },
+      "part2": {
+        "questions": 12,
+        "format": "6パッセージ（Passage A〜F・各約120〜150語の講義/解説モノローグ）× 各2問（No.13〜24）",
+        "frequent_questions": [
+          "What is one feature/finding mentioned about ~?",
+          "Why did ~ happen / fail?",
+          "What does the speaker imply about ~?"
+        ]
+      },
+      "part3": {
+        "questions": 5,
+        "format": "Real-Life形式（印刷されたSituation・Questionを10秒先読み＋約95〜125語の放送アナウンス・No.25〜29）",
+        "frequent_questions": [
+          "What should you do first?",
+          "Which option best meets your needs?",
+          "What is required to qualify for ~?"
+        ]
+      }
+    }
+  },
+  "time_allocation_90min": [
+    {
+      "section": "大問1（短文空所 18問）",
+      "minutes": 11,
+      "tip": "1問約35秒ペース。CEFR B2–C1語彙15問＋句動詞3問で立ち止まらず、文脈対比と消去法で即決して後半へ時間を温存。"
+    },
+    {
+      "section": "大問2（長文空所 6問）",
+      "minutes": 13,
+      "tip": "2A（Q19–21）・2B（Q22–24）各6〜7分。空所前後1〜2文の論理関係（因果・対比・指示語）を軸に5〜8語フレーズを絞り込む。"
+    },
+    {
+      "section": "大問3（長文内容一致 7問）",
+      "minutes": 22,
+      "tip": "3A（3問）約9分・3B（4問）約13分。両問とも記事形式。設問先読み＋段落順スキャン＋言い換え一致の確認を徹底。"
+    },
+    {
+      "section": "大問4（英文要約 60〜70語）",
+      "minutes": 16,
+      "tip": "原文3段落の『背景→利点→課題』を3分で整理し、丸写しを避けて構文変換しながら60〜70語へ圧縮・語数確認。"
+    },
+    {
+      "section": "大問5（意見論述 120〜150語）",
+      "minutes": 23,
+      "tip": "4つのPOINTSから2つ選定＆構成メモ3分→4段落執筆16分→語数・論理・文法チェック4分。"
+    },
+    {
+      "section": "最終見直し＆マーク確認",
+      "minutes": 5,
+      "tip": "マークずれ、要約60〜70語・エッセイ120〜150語の語数厳守、POINTS 2点使用、時制・冠詞・スペルを最終確認。"
+    }
+  ],
+  "writing_templates": {
+    "summary_template": {
+      "title": "大問4（英文要約 60〜70語）CEFR B2–C1 高得点テンプレート",
+      "steps": [
+        "【第1文（第1段落・背景／約14〜17語）】In recent years, [主題の名詞化・言い換え] has attracted growing attention / expanded rapidly as [主要背景].",
+        "【第2文（第2段落・利点／約22〜26語）】Proponents argue that this approach not only [利点1の動詞句] but also [利点2の動詞句], thereby [効果の分詞構文].",
+        "【第3文（第3段落・課題／約22〜26語）】However, critics warn that [課題1の言い換え], while [課題2の言い換え] remains a major obstacle to wider adoption."
+      ],
+      "paraphrase_tips": [
+        "原文と5語以上連続で一致しないよう、主語の切り替え（無生物主語・動名詞主語）・品詞変換（動詞⇄名詞）・能動⇄受動変換を活用する",
+        "具体例・年号・固有名詞・パーセンテージ等の細部は削り、段落ごとの抽象命題（核メッセージ）だけを残す",
+        "第1〜3段落すべての要素をバランス良く含め、語数は安全圏の63〜68語に着地させる"
+      ]
+    },
+    "essay_template": {
+      "title": "大問5（意見論述 120〜150語・4 POINTS）CEFR B2–C1 4段落テンプレート",
+      "steps": [
+        "【第1段落：序論（約20〜24語）】I agree/disagree with the view that [TOPICの言い換え]. This stance is supported by considerations regarding [POINT 1] and [POINT 2].",
+        "【第2段落：本論1（約44〜50語）】First, from the perspective of [POINT 1], [主張1]. Specifically, [原因・仕組み・具体展開]. Consequently, [社会・個人への長期的影響].",
+        "【第3段落：本論2（約44〜50語）】Second, [POINT 2] also plays a decisive role. Although [想定される反論・譲歩], [再反論・本質的メリット/リスクの解説].",
+        "【第4段落：結論（約18〜22語）】In conclusion, given the compelling implications for [POINT 1] and [POINT 2], I firmly believe that [立場の再提示]."
+      ],
+      "score_boosters": [
+        "提示された4つのPOINTSから最も具体的な展開が書ける2つを選び、第2・第3段落の主題文に明確に織り込む",
+        "語数は130〜145語を狙うと過不足減点のリスクを最小化できる（120語未満・150語大幅超過は厳禁）",
+        "Although / Whereas / Consequently / In contrast などの接続表現と、分詞構文・関係詞節を組み合わせてB2–C1水準の構文多様性を示す"
+      ]
+    }
+  },
+  "key_takeaways_ja": [
+    "【合格目標は3技能換算スコア 1792 / 2250点】リーディング（31問）・ライティング（2題）・リスニング（29問）が各750点満点。正答率70%前後を3技能バランス良く確保できれば安定合格圏に入る。",
+    "【大問1（18問）はB2–C1語彙15問＋熟語3問】語彙道場の反復演習で学術動詞・抽象名詞・評価形容詞を高速処理できるようにし、長文とライティングの時間を守る。",
+    "【ライティング2題（要約60–70語＋エッセイ120–150語）が最大の得点源】要約の丸写し回避（5語連続禁止）と、エッセイの4 POINTS中2点使用＋4段落構成を徹底するだけで換算スコアが大きく伸びる。",
+    "【リスニング全29問は3部構成の切り替えが命】第1部（対話12問）→第2部（6講義×2問＝12問）→第3部（Real-Life 5問）の順に負荷が変化。第3部は10秒先読みで制約条件を固定してから放送を聴く。"
+  ],
+  "january_study_plan": [
+    {
+      "phase": "第1期（第1〜10回・標準）",
+      "goal": "90分＋29分の新形式＆B2–C1基礎語彙・要約/エッセイ型の定着",
+      "advice": "まずは練習モードとクリック音読で精読し、大問1のB2–C1語彙、要約（60〜70語）の言い換え手法、エッセイ（120〜150語・4 POINTS）の4段落構成、リスニング第3部Real-Lifeの先読み手順を体得する。"
+    },
+    {
+      "phase": "第2期（第11〜20回・やや難）",
+      "goal": "時間内完走＆換算スコア 1792点突破の安定化",
+      "advice": "本番モードで90分タイマーを厳守し、大問3B（約500語）の速読精読とリスニング第2部（6パッセージ×2問）の集中持続力を強化。間違い直しノートと語彙道場を毎日15分回して弱点品詞を潰す。"
+    },
+    {
+      "phase": "第3期（第21〜30回・本番実戦）",
+      "goal": "換算スコア 1850+ 余裕合格圏＆A3印刷での本番リハーサル",
+      "advice": "Word（A3二段・2ページ）で問題冊子とマークシートを印刷し、本番通しリスニング音声（1.0x〜1.15x）と組み合わせて完全リハーサル。ライティング2題を毎回39分以内で安定出力できる状態に仕上げる。"
+    }
+  ],
+  "study_plan": [
+    {
+      "phase": "第1期（第1〜10回・標準）",
+      "goal": "90分＋29分の新形式＆B2–C1基礎語彙・要約/エッセイ型の定着",
+      "advice": "まずは練習モードとクリック音読で精読し、大問1のB2–C1語彙、要約（60〜70語）の言い換え手法、エッセイ（120〜150語・4 POINTS）の4段落構成、リスニング第3部Real-Lifeの先読み手順を体得する。"
+    },
+    {
+      "phase": "第2期（第11〜20回・やや難）",
+      "goal": "時間内完走＆換算スコア 1792点突破の安定化",
+      "advice": "本番モードで90分タイマーを厳守し、大問3B（約500語）の速読精読とリスニング第2部（6パッセージ×2問）の集中持続力を強化。間違い直しノートと語彙道場を毎日15分回して弱点品詞を潰す。"
+    },
+    {
+      "phase": "第3期（第21〜30回・本番実戦）",
+      "goal": "換算スコア 1850+ 余裕合格圏＆A3印刷での本番リハーサル",
+      "advice": "Word（A3二段・2ページ）で問題冊子とマークシートを印刷し、本番通しリスニング音声（1.0x〜1.15x）と組み合わせて完全リハーサル。ライティング2題を毎回39分以内で安定出力できる状態に仕上げる。"
+    }
+  ]
+}

@@ -1,0 +1,2323 @@
+{
+  "exam_id": "exam_30",
+  "exam_number": 30,
+  "title": "第30回 大学中級レベル英語 模擬試験",
+  "theme_tag": "次世代抗菌ペプチド研究・人口減少社会のインフラ維持・翻訳の歴史と文化交流・地球規模の生物多様性条約",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "After decades of coordinated vaccination campaigns and rigorous surveillance, public health authorities finally managed to (   ) the infectious disease from the entire continent.",
+        "choices": [
+          "fabricate",
+          "eradicate",
+          "speculate",
+          "oscillate"
+        ],
+        "answer": 2,
+        "translation": "何十年にもわたる協調的な予防接種キャンペーンと厳格な監視の結果、公衆衛生当局はついにその感染症を大陸全体から根絶することに成功した。",
+        "explanation": "正解は 2 の eradicate（〜を根絶する、撲滅する）。ワクチン接種と監視によって感染症を「根絶する」という文脈に最も適しています。1 の fabricate は「〜を捏造する、製作する」、3 の speculate は「推測する、投機する」、4 の oscillate は「振動する、揺れ動く」であり、いずれも文意に合いません。",
+        "key_vocab": [
+          {
+            "en": "eradicate",
+            "ja": "根絶する、撲滅する",
+            "pos": "動詞"
+          },
+          {
+            "en": "surveillance",
+            "ja": "監視、調査",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Facing shrinking student enrollment, three neighboring municipalities agreed to (   ) their separate district libraries into a single regional center.",
+        "choices": [
+          "disseminate",
+          "alleviate",
+          "instigate",
+          "consolidate"
+        ],
+        "answer": 4,
+        "translation": "児童・生徒数の減少に直面し、隣接する3つの自治体は、それぞれ別個にあった地区図書館を1つの広域センターに統合することで合意した。",
+        "explanation": "正解は 4 の consolidate（〜を統合する、強化する）。separate district libraries を into a single regional center にまとめるという文脈に合致します。1 の disseminate は「〜を広める、普及させる」、2 の alleviate は「〜を軽減する、緩和する」、3 の instigate は「〜を扇動する、引き起こす」で文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "consolidate",
+            "ja": "統合する、強化する",
+            "pos": "動詞"
+          },
+          {
+            "en": "municipality",
+            "ja": "自治体、地方公共団体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Excessive bureaucratic paperwork can severely (   ) the timely delivery of emergency supplies to disaster-stricken coastal towns.",
+        "choices": [
+          "impede",
+          "accede",
+          "precede",
+          "recede"
+        ],
+        "answer": 1,
+        "translation": "過度な官僚的事務手続きは、被災した沿岸の町への緊急物資の迅速な配送を深刻に妨げるおそれがある。",
+        "explanation": "正解は 1 の impede（〜を妨げる、遅らせる）。過度な事務手続きが物資の迅速な配送を「妨げる」という意味で自然です。2 の accede は「（要求などに）応じる、同意する」、3 の precede は「〜に先行する」、4 の recede は「後退する、遠ざかる」でいずれも不適切です。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、阻害する",
+            "pos": "動詞"
+          },
+          {
+            "en": "bureaucratic",
+            "ja": "官僚的な、煩雑な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Although the novel was deeply rooted in nineteenth-century rural life, its exploration of human resilience enabled it to (   ) linguistic and cultural boundaries.",
+        "choices": [
+          "condescend",
+          "apprehend",
+          "transcend",
+          "expend"
+        ],
+        "answer": 3,
+        "translation": "その小説は19世紀の農村生活に深く根ざしていたが、人間の回復力への探求によって、言語や文化の境界を超越することができた。",
+        "explanation": "正解は 3 の transcend（〜を超越する、〜の枠を超える）。transcend boundaries で「境界を超える」という定番のコロケーションを作ります。1 の condescend は「見下した態度をとる、へりくだる」、2 の apprehend は「〜を逮捕する、理解する」、4 の expend は「（時間・労力・資金を）費やす」で文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "transcend",
+            "ja": "超越する、枠を超える",
+            "pos": "動詞"
+          },
+          {
+            "en": "resilience",
+            "ja": "回復力、弾力性",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "To prevent the local aquifer from drying up during the prolonged drought, farmers were instructed to (   ) daytime irrigation by thirty percent.",
+        "choices": [
+          "entail",
+          "curtail",
+          "prevail",
+          "assail"
+        ],
+        "answer": 2,
+        "translation": "長期にわたる干ばつのあいだ地元の帯水層が枯渇するのを防ぐため、農家は日中の灌漑を30パーセント削減するよう指示された。",
+        "explanation": "正解は 2 の curtail（〜を削減する、短縮する）。帯水層の枯渇を防ぐために灌漑量を「削減する」という流れに完全に合います。1 の entail は「〜を伴う、必要とする」、3 の prevail は「普及する、優勢である（自動詞）」、4 の assail は「〜を激しく攻撃する、悩ませる」で不適切です。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "削減する、制限する",
+            "pos": "動詞"
+          },
+          {
+            "en": "aquifer",
+            "ja": "帯水層",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Structural engineers tested a new corrosion-resistant coating designed to extend the (   ) of suspension bridge cables exposed to salty sea winds.",
+        "choices": [
+          "longevity",
+          "levity",
+          "brevity",
+          "captivity"
+        ],
+        "answer": 1,
+        "translation": "構造技術者たちは、塩分を含む海風にさらされるつり橋ケーブルの寿命を延ばすために開発された新しい耐食コーティングを試験した。",
+        "explanation": "正解は 1 の longevity（寿命、長持ちすること、長寿）。extend the longevity of ~ で「〜の耐用年数・寿命を延ばす」という意味になります。2 の levity は「軽率さ、軽薄さ」、3 の brevity は「簡潔さ、短さ」、4 の captivity は「監禁、捕らわれの身」でいずれも不適切です。",
+        "key_vocab": [
+          {
+            "en": "longevity",
+            "ja": "寿命、耐用年数、長寿",
+            "pos": "名詞"
+          },
+          {
+            "en": "corrosion-resistant",
+            "ja": "耐食性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Ecologists warn that once ocean warming crosses a critical (   ), coral reef ecosystems may undergo irreversible collapse.",
+        "choices": [
+          "stronghold",
+          "foothold",
+          "threshold",
+          "household"
+        ],
+        "answer": 3,
+        "translation": "生態学者たちは、海洋温暖化がいったん臨界点を超えると、サンゴ礁生態系は不可逆的な崩壊を起こす可能性があると警告している。",
+        "explanation": "正解は 3 の threshold（しきい値、臨界点、境界）。cross a critical threshold で「臨界点を超える」という学術頻出表現です。1 の stronghold は「拠点、要塞」、2 の foothold は「足場、足がかり」、4 の household は「世帯、家庭」で文意に合いません。",
+        "key_vocab": [
+          {
+            "en": "threshold",
+            "ja": "しきい値、臨界点",
+            "pos": "名詞"
+          },
+          {
+            "en": "irreversible",
+            "ja": "不可逆的な、元に戻せない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Without sustained investment in vocational training and regional innovation, the prefecture risks falling into a decade of economic (   ).",
+        "choices": [
+          "nomination",
+          "designation",
+          "resignation",
+          "stagnation"
+        ],
+        "answer": 4,
+        "translation": "職業訓練と地域イノベーションへの継続的な投資がなければ、その県は10年におよぶ経済停滞に陥る危険がある。",
+        "explanation": "正解は 4 の stagnation（停滞、不振）。economic stagnation は「経済停滞」を表す定番表現です。1 の nomination は「指名、推薦」、2 の designation は「指定、呼称」、3 の resignation は「辞職、諦め」で文意に合いません。",
+        "key_vocab": [
+          {
+            "en": "stagnation",
+            "ja": "停滞、沈滞",
+            "pos": "名詞"
+          },
+          {
+            "en": "vocational",
+            "ja": "職業の、職業訓練の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Diplomatic agreements over shared river basins endure only when built on genuine (   ), ensuring that both upstream and downstream nations benefit.",
+        "choices": [
+          "animosity",
+          "reciprocity",
+          "velocity",
+          "ferocity"
+        ],
+        "answer": 2,
+        "translation": "共有河川流域をめぐる外交合意は、上流国と下流国の双方が恩恵を受けることを保証する真の互恵関係の上に築かれて初めて持続する。",
+        "explanation": "正解は 2 の reciprocity（互恵、相互主義）。上流と下流の双方が恩恵を受けるという説明と正確に呼応します。1 の animosity は「敵意、憎悪」、3 の velocity は「速度」、4 の ferocity は「どう猛さ、激しさ」で文意に反します。",
+        "key_vocab": [
+          {
+            "en": "reciprocity",
+            "ja": "互恵、相互性",
+            "pos": "名詞"
+          },
+          {
+            "en": "basin",
+            "ja": "流域、盆地",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "The discovery of synthetic antimicrobial peptides has prompted microbiologists to rethink the prevailing (   ) of infectious disease treatment.",
+        "choices": [
+          "paradigm",
+          "epigram",
+          "monogram",
+          "anagram"
+        ],
+        "answer": 1,
+        "translation": "合成抗菌ペプチドの発見により、微生物学者たちは感染症治療における従来の枠組みを再考するよう促されている。",
+        "explanation": "正解は 1 の paradigm（パラダイム、支配的な理論的枠組み・規範）。prevailing paradigm で「主流の枠組み・通念」を意味します。2 の epigram は「警句、寸鉄詩」、3 の monogram は「モノグラム（組み合わせ文字）」、4 の anagram は「アナグラム（語句の綴り換え）」で不適切です。",
+        "key_vocab": [
+          {
+            "en": "paradigm",
+            "ja": "パラダイム、理論的枠組み",
+            "pos": "名詞"
+          },
+          {
+            "en": "prevailing",
+            "ja": "主流の、広く行き渡った",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because coastal salt marshes lack natural windbreaks, newly planted seedlings are highly (   ) to damage from early autumn typhoons.",
+        "choices": [
+          "perceptible",
+          "compatible",
+          "digestible",
+          "susceptible"
+        ],
+        "answer": 4,
+        "translation": "沿岸の塩性湿地には自然の防風林がないため、新しく植えられた苗は初秋の台風による被害を非常に受けやすい。",
+        "explanation": "正解は 4 の susceptible（〜の影響を受けやすい、〜に弱い）。be susceptible to ~ で「〜にかかりやすい・被害を受けやすい」という重要表現です。1 の perceptible は「知覚できる」、2 の compatible は「両立する、互換性がある（通常 with を伴う）」、3 の digestible は「消化しやすい」で文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "susceptible",
+            "ja": "影響を受けやすい、弱い",
+            "pos": "形容詞"
+          },
+          {
+            "en": "seedling",
+            "ja": "苗木、実生",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Despite repeated funding rejections over six years, the biochemist remained (   ) in her pursuit of a heat-stable vaccine formula.",
+        "choices": [
+          "fallacious",
+          "capricious",
+          "tenacious",
+          "superfluous"
+        ],
+        "answer": 3,
+        "translation": "6年間にわたり何度も助成金申請を却下されたにもかかわらず、その生化学者は熱に強いワクチン処方の開発に粘り強く取り組み続けた。",
+        "explanation": "正解は 3 の tenacious（粘り強い、不屈の）。度重なる不採択にもかかわらず研究を続けたという文脈に合致します。1 の fallacious は「誤謬のある、虚偽の」、2 の capricious は「気まぐれな、移り気な」、4 の superfluous は「余分な、不必要な」でいずれも文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "tenacious",
+            "ja": "粘り強い、執拗な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "pursuit",
+            "ja": "追求、遂行",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Restoring a century-old stone aqueduct while keeping the city's water supply uninterrupted proved to be a (   ) engineering challenge.",
+        "choices": [
+          "formidable",
+          "amicable",
+          "negligible",
+          "pliable"
+        ],
+        "answer": 1,
+        "translation": "都市への給水を止めずに築100年の石造水道橋を修復することは、手ごわい土木工学的課題であることが判明した。",
+        "explanation": "正解は 1 の formidable（手ごわい、並大抵でない、恐るべき）。formidable challenge は「極めて困難な課題」を意味する頻出表現です。2 の amicable は「友好的な」、3 の negligible は「無視できるほど小さい」、4 の pliable は「しなやかな、言いなりになる」で文意に合いません。",
+        "key_vocab": [
+          {
+            "en": "formidable",
+            "ja": "手ごわい、並大抵でない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "aqueduct",
+            "ja": "水道橋、導水路",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "As birthrates remained below replacement level for three consecutive decades, the region's working-age population declined (   ).",
+        "choices": [
+          "sporadically",
+          "inexorably",
+          "erroneously",
+          "benevolently"
+        ],
+        "answer": 2,
+        "translation": "出生率が30年連続で人口置換水準を下回り続けたため、その地域の生産年齢人口は容赦なく減少していった。",
+        "explanation": "正解は 2 の inexorably（容赦なく、避けがたく、着実に）。止めようのない構造的変化として人口が減り続ける様子を表します。1 の sporadically は「散発的に」、3 の erroneously は「誤って」、4 の benevolently は「慈悲深く」で文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "inexorably",
+            "ja": "容赦なく、避けがたく",
+            "pos": "副詞"
+          },
+          {
+            "en": "consecutive",
+            "ja": "連続した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "The medieval translation movement in Toledo was (   ) the single most influential catalyst for the revival of natural philosophy in Western Europe.",
+        "choices": [
+          "impartially",
+          "hastily",
+          "wearily",
+          "arguably"
+        ],
+        "answer": 4,
+        "translation": "トレドにおける中世の翻訳運動は、おそらく西ヨーロッパにおける自然哲学の復興にとって最も影響力の大きな触媒であったと言える。",
+        "explanation": "正解は 4 の arguably（おそらく〜と言える、ほぼ間違いなく〜だと論じられる）。最上級表現と組み合わせて学術的な主張を慎重かつ力強く述べる定番の副詞です。1 の impartially は「公平に」、2 の hastily は「急いで、軽率に」、3 の wearily は「疲れ果てて」で文脈に合いません。",
+        "key_vocab": [
+          {
+            "en": "arguably",
+            "ja": "おそらく〜と言える、ほぼ間違いなく",
+            "pos": "副詞"
+          },
+          {
+            "en": "catalyst",
+            "ja": "触媒、契機となるもの",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "By renegotiating its municipal bonds and selling unused plots of land, the town managed to (   ) insolvency for at least another five years.",
+        "choices": [
+          "brush up on",
+          "do away with",
+          "stave off",
+          "dwell on"
+        ],
+        "answer": 3,
+        "translation": "地方債の条件を見直し、遊休地を売却することで、その町は少なくともあと5年間は財政破綻を食い止めることができた。",
+        "explanation": "正解は 3 の stave off（〈危機・破綻・病気など〉を食い止める、先延ばしにする）。insolvency（支払不能・破綻）を回避するという文脈にぴったりです。1 の brush up on は「〜を復習する・磨き直す」、2 の do away with は「〜を廃止する」、4 の dwell on は「〜をくよくよ考える・長々と述べる」で不適切です。",
+        "key_vocab": [
+          {
+            "en": "stave off",
+            "ja": "食い止める、回避する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "insolvency",
+            "ja": "支払不能、破産状態",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Using machine-learning algorithms to screen millions of molecular candidates, researchers were able to (   ) twelve peptides capable of penetrating bacterial membranes.",
+        "choices": [
+          "zero in on",
+          "fall back on",
+          "put up with",
+          "gloss over"
+        ],
+        "answer": 1,
+        "translation": "数百万もの分子候補を選別する機械学習アルゴリズムを用いることで、研究者たちは細菌の細胞膜を貫通できる12種類のペプチドに的を絞ることができた。",
+        "explanation": "正解は 1 の zero in on（〜に狙いを定める、〜に的を絞る）。膨大な候補から12種を絞り込む文脈に最も適しています。2 の fall back on は「（困ったときに）〜を頼りにする」、3 の put up with は「〜を我慢する」、4 の gloss over は「〜をごまかす、うわべだけ取り繕う」で不適切です。",
+        "key_vocab": [
+          {
+            "en": "zero in on",
+            "ja": "〜に的を絞る、照準を合わせる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "penetrate",
+            "ja": "貫通する、浸透する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Environmental groups applauded the summit's ambitious conservation pledges, yet warned that signatory nations must (   ) their promises with verifiable funding.",
+        "choices": [
+          "back out of",
+          "follow through on",
+          "clamp down on",
+          "lose sight of"
+        ],
+        "answer": 2,
+        "translation": "環境団体はサミットの野心的な保全公約を称賛したものの、署名国は検証可能な資金拠出によって約束を最後まで実行しなければならないと警告した。",
+        "explanation": "正解は 2 の follow through on（〈約束・計画など〉を最後までやり遂げる、実行に移す）。公約を資金の裏付けで実行するという文脈に合致しています。1 の back out of は「〜から手を引く・約束を破棄する」、3 の clamp down on は「〜を厳しく取り締まる」、4 の lose sight of は「〜を見失う」で不適切です。",
+        "key_vocab": [
+          {
+            "en": "follow through on",
+            "ja": "〜を最後まで実行する、やり遂げる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "signatory",
+            "ja": "署名した、署名国の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Engineered Antimicrobial Peptides: A New Frontier Against Drug-Resistant Bacteria",
+        "paragraphs": [
+          "The rapid spread of antibiotic-resistant bacteria has become one of modern medicine's most urgent crises. Most conventional antibiotics are small chemical compounds that disable a single vital enzyme or protein inside a bacterial cell. Because these drugs rely on such narrowly defined targets, minor genetic mutations frequently allow microbes to neutralize them within just a few years of clinical introduction. In contrast, antimicrobial peptides—short chains of amino acids produced naturally by the immune systems of plants, insects, and mammals—attack pathogens through a fundamentally different mechanism. Rather than binding to one specific enzyme, many of these peptides carry a positive electrical charge that draws them to negatively charged bacterial membranes, physically puncturing the cell wall and ( 19 ).",
+          "Despite their broad-spectrum potency, natural antimicrobial peptides have struggled to transition from laboratory benches to hospital wards. When injected into the human bloodstream, unmodified peptides are rapidly broken down by digestive enzymes known as proteases, leaving them active for only minutes. Furthermore, at the high concentrations required to clear stubborn infections, certain natural sequences can inadvertently rupture human red blood cells. To overcome these translational obstacles, bioengineers now synthesize modified peptides by linking their ends into rigid rings or incorporating non-natural amino acid building blocks. These structural adjustments shield the molecules from enzymatic decay and fine-tune their electrical charge, ( 20 ).",
+          "Recent advances in artificial intelligence are accelerating this effort even further. Deep-learning models trained on vast biochemical libraries can predict which novel amino acid sequences will selectively kill drug-resistant strains while sparing human tissue, compressing years of trial-and-error screening into days. Coupled with microscopic nanoparticle carriers that release the drug directly at infection sites, engineered peptides ( 21 )."
+        ],
+        "paragraph_translations": [
+          "抗生物質耐性菌の急速な拡大は、現代医療にとって最も差し迫った危機の1つとなっている。従来の抗生物質の多くは、細菌細胞内の単一の重要な酵素やタンパク質を無力化する低分子化合物である。これらの薬は極めて限定的な標的に依存しているため、わずかな遺伝子変異によって、臨床導入からわずか数年で微生物が薬を無力化してしまうことが頻繁に起こる。これに対して、植物・昆虫・哺乳類の免疫系が自然に産生する短いアミノ酸鎖である抗菌ペプチドは、根本的に異なる仕組みで病原体を攻撃する。1つの特定の酵素に結合するのではなく、これらのペプチドの多くは正の電荷を帯びており、負に帯電した細菌の細胞膜に引き寄せられ、細胞壁に物理的に穴を開けて( 19 )。",
+          "幅広い抗菌力を持つにもかかわらず、天然の抗菌ペプチドは研究室の実験台から病院の病棟へ移行することに苦労してきた。未修飾のペプチドをヒトの血流に注射すると、プロテアーゼと呼ばれる分解酵素によって急速に分解され、わずか数分間しか活性を保てない。さらに、しつこい感染症を除去するのに必要な高濃度では、一部の天然配列が意図せずヒトの赤血球を破壊してしまうことがある。こうした臨床応用の障壁を乗り越えるため、生命工学者たちは現在、ペプチドの両端をつないで強固な環状構造にしたり、非天然アミノ酸の構成要素を組み込んだりして改変ペプチドを合成している。こうした構造調整によって分子は酵素分解から守られ、電荷も微調整されるため、( 20 )。",
+          "人工知能の近年の進歩は、この取り組みをさらに加速させている。膨大な生化学ライブラリで訓練された深層学習モデルは、どの新規アミノ酸配列がヒト組織を傷つけずに耐性菌だけを選択的に殺傷するかを予測でき、何年もかかっていた試行錯誤の選別を数日に短縮している。感染部位で直接薬剤を放出する微小なナノ粒子キャリアと組み合わせることで、人工設計されたペプチドは( 21 )。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "rendering existing vaccines entirely obsolete",
+              "preventing human cells from dividing normally",
+              "making rapid drug resistance far harder to evolve",
+              "requiring higher doses of conventional antibiotics"
+            ],
+            "choices_ja": [
+              "既存のワクチンを完全に時代遅れにしている",
+              "ヒトの細胞が正常に分裂するのを妨げている",
+              "急速な薬剤耐性の獲得をはるかに困難にしている",
+              "従来の抗生物質のさらなる高用量投与を必要としている"
+            ],
+            "answer": 3,
+            "explanation": "第1段落は、従来の抗生物質が単一の標的に依存するため変異で耐性を生じやすいのに対し、抗菌ペプチドは細胞膜を物理的に破壊するという対比構造です。したがって「急速な薬剤耐性の進化をはるかに難しくする」3が論理的に合致します。1（ワクチン無効化）、2（ヒト細胞分裂の阻害）、4（従来薬の増量）はいずれも文脈に反します。",
+            "key_vocab": [
+              {
+                "en": "pathogen",
+                "ja": "病原体",
+                "pos": "名詞"
+              },
+              {
+                "en": "puncture",
+                "ja": "穴を開ける、突き刺す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "enhancing bloodstream stability while minimizing toxicity",
+              "eliminating the need for any clinical safety testing",
+              "increasing their vulnerability to digestive proteases",
+              "allowing bacteria to absorb them as nutrients"
+            ],
+            "choices_ja": [
+              "毒性を最小限に抑えつつ血中での安定性を高めている",
+              "あらゆる臨床安全性試験の必要性をなくしている",
+              "消化プロテアーゼに対する脆弱性を高めている",
+              "細菌がそれらを栄養源として吸収できるようにしている"
+            ],
+            "answer": 1,
+            "explanation": "第2段落の前半で挙げられた2つの課題は「プロテアーゼによる急速な分解（不安定さ）」と「赤血球の破壊（毒性）」です。構造改変による酵素分解の防御と電荷の微調整は、まさにこの2点を解決するため「毒性を抑えながら血中安定性を高める」1が正解です。2は極端、3・4は趣旨と逆です。",
+            "key_vocab": [
+              {
+                "en": "potency",
+                "ja": "効力、有効性",
+                "pos": "名詞"
+              },
+              {
+                "en": "rupture",
+                "ja": "破裂させる、破壊する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "have already been abandoned by pharmaceutical firms",
+              "are restricted solely to agricultural livestock feed",
+              "cannot be produced outside living mammalian bodies",
+              "could soon reinforce or replace failing antibiotics"
+            ],
+            "choices_ja": [
+              "すでに製薬企業によって放棄されている",
+              "農業用の家畜飼料のみに限定されている",
+              "生きた哺乳類の体外では製造できない",
+              "効かなくなった抗生物質を近く補強または代替しうる"
+            ],
+            "answer": 4,
+            "explanation": "第3段落では、AIによる探索加速とナノ粒子ドラッグデリバリーとの組み合わせによる有望な展望で締めくくられています。タイトルの「薬剤耐性菌に対する新たなフロンティア」とも呼応し、「効きにくくなった抗生物質を近く補強または代替しうる」4が最も適切です。1〜3は本文の記述と矛盾します。",
+            "key_vocab": [
+              {
+                "en": "trial-and-error",
+                "ja": "試行錯誤の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "strain",
+                "ja": "（微生物などの）菌株、系統",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Translators as Cultural Mediators Across History",
+        "paragraphs": [
+          "In popular imagination, translation is frequently reduced to a mechanical exercise—replacing words in one language with dictionary equivalents in another. Yet historians of ideas emphasize that translation has long functioned as a primary engine of intellectual transformation across Eurasia and beyond. During the ninth and tenth centuries, for example, multilingual scholars working at the House of Wisdom in Baghdad systematically translated Greek philosophical works, Indian mathematical treatises, and Persian astronomical tables into Arabic. Far from passively copying older manuscripts, these translators compared conflicting editions, refined technical terminology, and added critical commentaries, thereby ( 22 ).",
+          "One reason translation exerts such lasting cultural influence is that languages rarely divide human experience along identical conceptual lines. When translators encounter ideas that lack ready-made counterparts in their own society, they must innovate rather than merely imitate. In late nineteenth-century Japan, intellectuals translating European legal, political, and scientific texts coined compound words using classical Chinese characters to express unfamiliar notions such as \"rights,\" \"society,\" and \"philosophy.\" Many of those neologisms were subsequently adopted across neighboring parts of East Asia, illustrating that translation does not simply mirror existing thought ( 23 ).",
+          "Today, neural machine-translation systems can process vast quantities of technical manuals, academic abstracts, and breaking news reports within seconds, dramatically lowering everyday barriers to international communication. While these digital tools offer undeniable convenience and speed, literary scholars and experienced diplomats warn against assuming that statistical algorithms can wholly replace trained human mediators. Translating irony, historical resonance, and deliberate diplomatic ambiguity requires judging how a particular audience will interpret what is left unsaid—a distinctly human craft that remains indispensable ( 24 )."
+        ],
+        "paragraph_translations": [
+          "一般的なイメージでは、翻訳はある言語の単語を別の言語の辞書の訳語に置き換える機械的な作業に矮小化されがちである。しかし思想史家たちは、翻訳が長年にわたりユーラシアをはじめとする各地で知的変革の主要な原動力として機能してきたことを強調している。たとえば9〜10世紀、バグダッドの「知恵の館」で活動した多言語学者たちは、ギリシャの哲学書、インドの数学論文、ペルシャの天文表を体系的にアラビア語へ翻訳した。これらの翻訳者は古い写本を単に受動的に筆写したわけではなく、食い違う諸版を比較し、専門用語を洗練させ、批判的注釈を加えることで、( 22 )。",
+          "翻訳がこれほど持続的な文化的影響力を及ぼす理由の1つは、言語ごとに人間の経験の概念的な切り分け方が一致することはまれだからである。翻訳者は自らの社会に既成の対応語が存在しない観念に出合うと、単なる模倣ではなく創意工夫をしなければならない。19世紀後半の日本では、ヨーロッパの法学・政治・科学の文献を翻訳した知識人たちが、「権利」「社会」「哲学」といった馴染みのない概念を表すために漢語の漢字を組み合わせた新造語を生み出した。それらの新語の多くはのちに東アジアの近隣地域でも広く採用されており、翻訳が既存の思考を単に映し出すのではなく、( 23 )ことを物語っている。",
+          "今日、ニューラル機械翻訳システムは膨大な技術マニュアル、学術要旨、速報ニュース記事を数秒で処理でき、国際コミュニケーションの日常的な障壁を劇的に下げている。こうしたデジタルツールは否定しがたい利便性と速さをもたらす一方で、文学研究者や熟練外交官は、統計的アルゴリズムが訓練された人間の仲介者を完全に代替できると思い込むべきではないと警告している。皮肉、歴史的な響き、意図的な外交上の曖昧さを訳すには、特定の聞き手が語られていない部分をどう解釈するかを見極める必要があり、それは( 24 )不可欠であり続ける極めて人間的な技芸なのである。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "discouraging scholars from studying foreign languages",
+              "preserving and expanding scientific knowledge across civilizations",
+              "erasing all traces of Greek and Indian scholarship",
+              "restricting literacy to a tiny royal elite"
+            ],
+            "choices_ja": [
+              "学者たちが外国語を学ぶのを思いとどまらせた",
+              "文明を越えて科学的知識を保存し発展させた",
+              "ギリシャやインドの学問の痕跡をすべて消し去った",
+              "読み書き能力をごく少数の王族エリートに限定した"
+            ],
+            "answer": 2,
+            "explanation": "第1段落は、翻訳が知的変革の原動力であった実例として「知恵の館」を挙げ、原典の比較や用語の洗練、注釈の追加によって知識を受け継ぎ発展させたことを述べています。したがって2が最適です。1・3・4はいずれも本文の肯定的な知的貢献の記述と矛盾します。",
+            "key_vocab": [
+              {
+                "en": "treatise",
+                "ja": "論文、学術書",
+                "pos": "名詞"
+              },
+              {
+                "en": "commentary",
+                "ja": "注釈、論評",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "unless it avoids introducing any unfamiliar terms",
+              "because classical languages never borrow from neighbors",
+              "and instead weakens a nation's native literary heritage",
+              "but actively reshapes a culture's conceptual vocabulary"
+            ],
+            "choices_ja": [
+              "馴染みのない用語の導入を避けない限り",
+              "古典語は近隣言語から決して借用しないため",
+              "むしろ一国の固有の文学遺産を弱体化させる",
+              "むしろある文化の概念的語彙を能動的に再形成する"
+            ],
+            "answer": 4,
+            "explanation": "直前の not simply mirror existing thought と呼応する not simply A but B 構文です。「権利・社会・哲学」などの新造語が東アジアに広まった事例から、「既存の思考を映すだけでなく、文化の概念的語彙を能動的に再形成する」4が正解です。1〜3は論旨に反します。",
+            "key_vocab": [
+              {
+                "en": "neologism",
+                "ja": "新造語",
+                "pos": "名詞"
+              },
+              {
+                "en": "counterpart",
+                "ja": "対応するもの、相当語",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "if genuine cross-cultural understanding is to endure",
+              "until machine translation becomes completely free of charge",
+              "provided that technical manuals are no longer written",
+              "although diplomats rarely rely on nuanced wording"
+            ],
+            "choices_ja": [
+              "真の異文化理解が持続するためには",
+              "機械翻訳が完全に無料になるまでは",
+              "技術マニュアルがもはや書かれなくなる限りにおいて",
+              "外交官は微妙な言い回しにほとんど頼らないものの"
+            ],
+            "answer": 1,
+            "explanation": "第3段落では、機械翻訳の利便性を認めつつも、皮肉や歴史的響き、外交的曖昧さの解釈には人間の仲介者が不可欠であると結論づけています。この締めくくりとして「真の異文化理解が持続するためには」1が最も自然です。2〜4は論理が噛み合いません。",
+            "key_vocab": [
+              {
+                "en": "resonance",
+                "ja": "響き、余韻、共鳴",
+                "pos": "名詞"
+              },
+              {
+                "en": "indispensable",
+                "ja": "不可欠な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Sustaining Essential Infrastructure in Shrinking Societies",
+        "paragraphs": [
+          "Across much of the industrialized world, civil planners are confronting a demographic reality that twentieth-century engineering rarely anticipated: prolonged population decline coupled with rapid aging. For decades after the Second World War, national and regional governments poured capital into sprawling networks of highways, bridges, water pipelines, and commuter rail lines designed on the assumption of perpetual growth. Now, however, hundreds of provincial municipalities find themselves responsible for vast physical assets originally sized for far larger populations, even as their working-age taxpayer base steadily contracts.",
+          "Simply postponing repairs to save money has proven to be a perilous illusion. Corroded water mains lose a substantial share of treated drinking water through undetected leaks, aging bridges force weight restrictions that disrupt regional freight, and deferred resurfacing causes roadbeds to deteriorate to the point where full reconstruction costs several times more than routine upkeep. Yet attempting to cover these mounting liabilities by sharply raising municipal taxes or utility fees often backfires, prompting younger households and small businesses to relocate elsewhere and deepening the very fiscal spiral towns hope to escape.",
+          "Recognizing that growth-era blueprints no longer fit demographic realities, urban planners increasingly advocate a strategy known as \"smart shrinkage.\" Rather than stretching thin budgets to maintain pipes, clinics, and bus routes across sparsely settled outskirts, participating municipalities encourage residents and commercial services to cluster around walkable central hubs where essential utilities can be operated economically. Vacated peripheral parcels are not left as neglected blight; instead, they are systematically decommissioned and repurposed into flood-retaining wetlands, solar arrays, or managed community woodlands that require minimal municipal expenditure.",
+          "Emerging monitoring technologies offer valuable support for this transition. Satellite radar imaging can detect subtle ground subsidence beneath highways, fiber-optic sensors embedded in concrete spans alert engineers to structural stress before cracks become hazardous, and predictive software helps small maintenance crews prioritize the most vulnerable sites. Even so, policy specialists caution that engineering innovation alone cannot resolve the core challenge. Deciding which bridges to reinforce, which clinics to merge, and which remote roads to retire involves painful trade-offs; without transparent public dialogue and targeted mobility support, restructuring plans risk alienating elderly residents and undermining civic trust."
+        ],
+        "paragraph_translations": [
+          "先進国の広い地域において、都市計画担当者たちは20世紀の土木工学がほとんど想定していなかった人口動態の現実――すなわち急速な高齢化を伴う長期的な人口減少――に直面している。第二次世界大戦後の数十年間、国や地方の政府は永続的な成長を前提に設計された高速道路、橋梁、水道管、通勤鉄道の広大なネットワークに資本を注ぎ込んだ。しかし現在、何百もの地方自治体が、生産年齢の納税者基盤が着実に縮小しているにもかかわらず、はるかに大きな人口規模に合わせて建設された膨大な物理的資産の維持責任を負っている。",
+          "費用を節約するために単に修繕を先送りすることは、危険な幻想であることが明らかになっている。腐食した水道本管は未発見の漏水によって浄水済み飲料水の相当な割合を失い、老朽化した橋は重量制限を余儀なくされて地域物流を滞らせ、舗装補修の先延ばしは路盤を劣化させて、通常の維持管理の数倍もの費用がかかる全面再建を招く。一方で、膨らみ続けるこうした負担を地方税や公共料金の大幅な引き上げで賄おうとしても逆効果になりやすく、若年世帯や中小企業の域外転出を促して、自治体が脱却したいはずの財政悪化の悪循環を深めてしまう。",
+          "成長期の青写真がもはや人口動態の現実に合致しないことを認識し、都市計画家のあいだでは「スマート・シュリンク（賢い縮退）」と呼ばれる戦略を提唱する声が高まっている。人口がまばらになった郊外にまで薄い予算を引き延ばして水道管や診療所、バス路線を維持するのではなく、この方針を採る自治体は、必須のインフラを経済的に運営できる徒歩圏の中心拠点へと住民や商業サービスを集約するよう促す。空き地となった周縁部の区画は放置されて荒廃させるのではなく、計画的に廃止・転用し、自治体の支出をほとんど必要としない遊水湿地、太陽光発電施設、あるいは管理された地域の森林へと生まれ変わらせる。",
+          "新興の監視技術は、こうした転換を力強く支える。衛星レーダー画像は道路下のわずかな地盤沈下を検知でき、コンクリート橋桁に埋め込まれた光ファイバーセンサーは亀裂が危険になる前に構造上の負荷を技術者に警告し、予測ソフトウェアは少人数の保守チームが最も脆弱な箇所に優先順位をつけるのを助ける。それでもなお、政策専門家たちは、技術革新だけでは核心的な課題は解決できないと警鐘を鳴らす。どの橋を補強し、どの診療所を統合し、どの辺境の道路を廃止するかの決定には痛みを伴うトレードオフがつきまとう。透明性の高い住民対話と的を絞った移動支援がなければ、再編計画は高齢住民を疎外し、市民の信頼を損なうおそれがある。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "Why do shrinking municipalities face a difficult fiscal dilemma over aging infrastructure?",
+            "question_ja": "人口減少自治体が高齢化・老朽化したインフラをめぐり困難な財政的ジレンマに直面しているのはなぜか。",
+            "choices": [
+              "National laws prohibit local towns from repairing bridges constructed after the Second World War.",
+              "Postponing repairs escalates future costs, whereas steep tax hikes can accelerate resident outflow.",
+              "Private construction firms refuse to work in regions with declining working-age populations.",
+              "Modern freight vehicles are legally banned from using municipal highways in provincial areas."
+            ],
+            "choices_ja": [
+              "国内法により、地方自治体が第二次世界大戦後に建設された橋を修繕することが禁じられているため。",
+              "修繕の先送りは将来の費用を増大させる一方、大幅な増税は住民の流出を加速させうるため。",
+              "民間建設会社が、生産年齢人口が減少している地域での工事を拒否しているため。",
+              "地方の自治体道路では、現代の貨物車両の走行が法的に禁止されているため。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'deferred resurfacing causes roadbeds to deteriorate to the point where full reconstruction costs several times more... Yet attempting to cover these mounting liabilities by sharply raising municipal taxes or utility fees often backfires, prompting younger households and small businesses to relocate elsewhere'",
+            "explanation": "第2段落で、修繕の先延ばしは全面再建の膨大なコストを招く一方、増税や料金引き上げは若年世帯や企業の転出を招き財政悪化の悪循環を深めるというジレンマが説明されています。よって2が正解。1・3・4は本文に根拠のない誤情報です。",
+            "key_vocab": [
+              {
+                "en": "liability",
+                "ja": "負債、負担、責務",
+                "pos": "名詞"
+              },
+              {
+                "en": "backfire",
+                "ja": "裏目に出る、逆効果になる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What is a defining element of the \"smart shrinkage\" approach described in Paragraph 3?",
+            "question_ja": "第3段落で説明されている「スマート・シュリンク」のアプローチの重要な特徴は何か。",
+            "choices": [
+              "Expanding suburban bus networks to attract commuters from major metropolitan centers.",
+              "Leaving vacated outer neighborhoods untouched so real estate values can recover naturally.",
+              "Concentrating core services in central zones while turning peripheral land into low-cost uses.",
+              "Replacing all local clinics and utilities with privately operated subscription services."
+            ],
+            "choices_ja": [
+              "大都市圏からの通勤客を呼び込むために郊外のバス網を拡大すること。",
+              "不動産価値が自然に回復するよう、空き地となった郊外地区をそのまま放置すること。",
+              "中核サービスを中心部に集約しつつ、周縁部の土地を低コストな用途へ転用すること。",
+              "すべての地元診療所と公共インフラを民間運営の定額制サービスに置き換えること。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'encourage residents and commercial services to cluster around walkable central hubs... Vacated peripheral parcels... are systematically decommissioned and repurposed into flood-retaining wetlands, solar arrays, or managed community woodlands that require minimal municipal expenditure.'",
+            "explanation": "第3段落では、中心拠点へのサービス・居住の集約と、空き地となった周縁部の遊水湿地・太陽光・森林など低維持費用途への転用が「スマート・シュリンク」の特徴として述べられています。3が正確に合致します。1・2は記述と逆、4は本文にありません。",
+            "key_vocab": [
+              {
+                "en": "peripheral",
+                "ja": "周縁部の、周辺の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "decommission",
+                "ja": "廃止する、使用を終了する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What caution do policy specialists express in the final paragraph?",
+            "question_ja": "最終段落で政策専門家たちはどのような注意を促しているか。",
+            "choices": [
+              "Technological tools must be paired with open public engagement and mobility support to keep trust.",
+              "Satellite radar and fiber-optic sensors are too unreliable to be used on older concrete bridges.",
+              "Small engineering teams should avoid predictive software because it delays urgent road repairs.",
+              "Elderly citizens generally prefer immediate closure of rural clinics if municipal taxes are lowered."
+            ],
+            "choices_ja": [
+              "信頼を保つため、技術的手段は開かれた住民対話や移動支援と組み合わせる必要がある。",
+              "衛星レーダーや光ファイバーセンサーは信頼性が低すぎて古いコンクリート橋には使えない。",
+              "予測ソフトウェアは緊急の道路修繕を遅らせるため、少人数の技術チームは使用を避けるべきだ。",
+              "地方税が下がるのであれば、高齢市民は概して地方診療所の即時閉鎖を好む。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'policy specialists caution that engineering innovation alone cannot resolve the core challenge... without transparent public dialogue and targeted mobility support, restructuring plans risk alienating elderly residents and undermining civic trust.'",
+            "explanation": "第4段落で専門家は、技術革新だけでは不十分であり、透明な住民対話と的を絞った移動支援がなければ高齢者を疎外し市民の信頼を損なうと警告しています。1が正確に一致します。2・3は監視技術の肯定的評価と矛盾し、4も本文に反します。",
+            "key_vocab": [
+              {
+                "en": "subsidence",
+                "ja": "地盤沈下、沈降",
+                "pos": "名詞"
+              },
+              {
+                "en": "alienate",
+                "ja": "疎外する、離反させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "From Ambition to Enforcement: The Evolution of Global Biodiversity Treaties",
+        "paragraphs": [
+          "Although climate change dominates international policy headlines, ecologists emphasize that the accelerating erosion of biological diversity poses an equally profound risk to human civilization. Intact ecosystems regulate freshwater cycles, sustain fertile soils, pollinate staple crops, and provide molecular templates for vital pharmaceuticals. Yet relentless habitat conversion, overfishing, chemical pollution, and the spread of invasive species have driven global extinction rates far above historical norms. Recognizing that collapsing ecosystems respect no political borders, governments have spent more than three decades attempting to forge effective multilateral biodiversity treaties.",
+          "A foundational milestone arrived in 1992 with the Convention on Biological Diversity, which affirmed biological conservation as a shared concern of humanity while simultaneously recognizing each nation's sovereign authority over its natural resources. In the years that followed, member states periodically adopted collective action plans, most prominently the twenty Aichi Biodiversity Targets established in 2010 with a ten-year deadline. By 2020, however, official assessments confirmed a sobering failure: not a single one of those twenty global targets had been completely met. Analysts attributed this shortfall primarily to the non-binding character of the commitments, the absence of uniform reporting standards, and weak penalties for governments that failed to align national policies with international pledges.",
+          "Determined to correct these structural weaknesses, nearly two hundred nations agreed in December 2022 to the Kunming-Montreal Global Biodiversity Framework. Its centerpiece commitment—widely called \"30 by 30\"—calls for conserving at least thirty percent of Earth's land and marine areas by 2030. Beyond spatial protection, the agreement urges signatories to restore thirty percent of degraded ecosystems, cut global food waste in half, phase out hundreds of billions of dollars in environmentally damaging subsidies, and establish rules requiring large corporations and financial institutions to disclose their ecological dependencies and impacts.",
+          "Even with stronger monitoring mechanisms built into the new framework, translating global aspirations into measurable recovery faces formidable economic and geopolitical friction. A disproportionate share of the planet's remaining tropical forests, wetlands, and coral reefs lies within developing nations confronting urgent poverty reduction and infrastructure demands, whereas historical consumption of timber, minerals, and agricultural commodities has been heavily concentrated in wealthier economies. Consequently, international talks frequently deadlock over how much conservation finance developed nations should transfer, and how profits generated from publicly accessible digital genetic sequence databases—often derived from organisms native to biodiverse regions—should be shared equitably.",
+          "Field biologists also warn against mistaking map boundaries for genuine ecological protection. Declaring vast tracts as protected reserves accomplishes little if underfunded agencies create \"paper parks\" that remain vulnerable to illegal logging, mining, or poaching. Mounting empirical research indicates that biodiversity conservation yields the most durable results when indigenous peoples and local communities receive legally recognized land rights and direct governance authority. Where local stewards share in both decision-making and sustainable economic benefits, forests and fisheries tend to recover far more reliably than under top-down decrees imposed from distant capitals."
+        ],
+        "paragraph_translations": [
+          "気候変動が国際政策の見出しを席巻しているものの、生態学者たちは生物多様性の急速な喪失もまた人類文明にとって同様に深刻なリスクをもたらすと強調している。健全な生態系は淡水循環を調節し、肥沃な土壌を維持し、主要作物の受粉を担い、重要な医薬品の分子的鋳型を提供している。しかし、際限のない生息地の転換、乱獲、化学汚染、外来種の拡散によって、地球規模の絶滅速度は歴史的な平常水準を大きく上回っている。崩壊する生態系は国境を選ばないことを認識し、各国政府は30年以上にわたり実効性のある多国間生物多様性条約の構築を試みてきた。",
+          "基礎となる画期的な節目となったのは1992年の生物多様性条約であり、生物保全を人類共通の関心事と確認すると同時に、自国の天然資源に対する各国の主権的権限を認めた。その後、締約国は定期的に共同行動計画を採択し、なかでも2010年に10年後の達成期限で設定された20の「愛知目標」が最もよく知られている。しかし2020年までに、公式評価は厳しい失敗を突きつけた。20の世界目標のうち完全に達成されたものは1つもなかったのである。分析家はこの未達の主因を、公約に法的拘束力がないこと、統一された報告基準の欠如、そして国内政策を国際公約に整合させなかった政府に対する実効的な罰則の弱さに求めた。",
+          "こうした構造的弱点を是正すべく、約200か国は2022年12月に「昆明・モントリオール生物多様性枠組」に合意した。その中核となる公約は広く「30by30（サーティ・バイ・サーティ）」と呼ばれ、2030年までに地球の陸域および海域の少なくとも30パーセントを保全することを求めている。面積の保全にとどまらず、この合意は署名国に対し、劣化した生態系の30パーセントを回復させ、世界の食品廃棄を半減させ、環境に有害な数千億ドル規模の補助金を段階的に廃止し、大企業や金融機関に生態系への依存度や影響の情報開示を求める規則を整備するよう促している。",
+          "新たな枠組みに以前より強力な監視メカニズムが組み込まれたとしても、地球規模の目標を測定可能な回復へと結びつけるには、手ごわい経済的・地政学的な摩擦が立ちはだかる。地球上に残る熱帯雨林・湿地・サンゴ礁の不釣り合いなほど大きな割合が、差し迫った貧困削減やインフラ整備の需要に直面する発展途上国に位置している一方、木材・鉱物・農産物の歴史的な消費は富裕経済圏に大きく集中してきた。そのため国際交渉では、先進国がどれほどの保全資金を移転すべきか、また生物多様性豊かな地域に固有の生物に由来することが多い公開デジタル遺伝配列データベースから生じる利益をいかに公正に配分すべきかをめぐって、しばしば膠着状態に陥る。",
+          "現場の生物学者たちは、地図上の境界線を真の生態系保護と取り違えることにも警鐘を鳴らす。資金不足の行政機関が、違法伐採・採掘・密猟にさらされたままの「ペーパーパーク（名ばかりの保護区）」を作ったところで、広大な区画を保護区と宣言してもほとんど成果は上がらない。蓄積されつつある実証研究は、先住民や地域コミュニティが法的に認められた土地の権利と直接的な管理権限を得たときに、生物多様性保全が最も持続的な成果を上げることを示している。地域の守り手が意思決定と持続可能な経済的恩恵の双方に参画できる場所では、遠隔地の首都から押し付けられたトップダウンの布告の下よりも、森林や漁場がはるかに確実に回復する傾向がある。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to Paragraph 2, why did the 2010 Aichi Biodiversity Targets largely fail to be achieved?",
+            "question_ja": "第2段落によると、2010年の愛知目標がおおむね達成されなかった主な理由は何か。",
+            "choices": [
+              "Most developing nations refused to sign the 1992 Convention on Biological Diversity.",
+              "Scientists lacked sufficient evidence that extinction rates exceeded historical baselines.",
+              "Governments concentrated exclusively on marine areas while ignoring terrestrial habitats.",
+              "The commitments were non-binding and lacked standardized reporting and enforcement."
+            ],
+            "choices_ja": [
+              "ほとんどの発展途上国が1992年の生物多様性条約への署名を拒否したため。",
+              "絶滅速度が歴史的水準を超えているという科学的証拠が不足していたため。",
+              "各国政府が陸域の生息地を無視して海域のみに集中したため。",
+              "公約に法的拘束力がなく、統一された報告基準や履行強制力を欠いていたため。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 2: 'Analysts attributed this shortfall primarily to the non-binding character of the commitments, the absence of uniform reporting standards, and weak penalties for governments'",
+            "explanation": "第2段落の最終文に、未達の主因として「公約の非拘束性」「統一報告基準の不在」「罰則の弱さ」が明記されています。よって4が正解です。1〜3はいずれも本文の記述と一致しません。",
+            "key_vocab": [
+              {
+                "en": "non-binding",
+                "ja": "法的拘束力のない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "shortfall",
+                "ja": "不足、未達",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Which of the following is part of the Kunming-Montreal Global Biodiversity Framework?",
+            "question_ja": "次のうち、「昆明・モントリオール生物多様性枠組」に含まれるものはどれか。",
+            "choices": [
+              "Banning all commercial fisheries worldwide until 2030.",
+              "Requiring major companies to report their ecological impacts and dependencies.",
+              "Transferring sovereignty over tropical forests to an international agency.",
+              "Doubling agricultural subsidies in order to prevent global food shortages."
+            ],
+            "choices_ja": [
+              "2030年まで世界中の商業漁業を全面禁止すること。",
+              "大企業に対し生態系への影響と依存度の情報開示を求めること。",
+              "熱帯雨林の主権を国際機関へ移譲すること。",
+              "世界的な食糧不足を防ぐために農業補助金を倍増させること。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'establish rules requiring large corporations and financial institutions to disclose their ecological dependencies and impacts.'",
+            "explanation": "第3段落に、大企業・金融機関に生態系への依存度や影響を開示させる規則の整備が明記されており、2が正解です。1は過度な一般化、3は第2段落の主権尊重に反し、4は有害な補助金の「段階的廃止」と逆です。",
+            "key_vocab": [
+              {
+                "en": "degraded",
+                "ja": "劣化した、荒廃した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "disclose",
+                "ja": "開示する、公表する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What frequently causes international biodiversity negotiations to stall, according to Paragraph 4?",
+            "question_ja": "第4段落によると、国際的な生物多様性交渉がしばしば膠着状態に陥る原因は何か。",
+            "choices": [
+              "Disagreements over whether climate change should be excluded from environmental law.",
+              "Opposition from pharmaceutical firms to creating public biological databases.",
+              "Disputes over conservation funding levels and sharing profits from digital genetic data.",
+              "A lack of scientific methods for mapping tropical forests and coral reefs."
+            ],
+            "choices_ja": [
+              "気候変動を環境法から除外すべきかどうかをめぐる意見対立。",
+              "公開生物データベースの作成に対する製薬企業の反対。",
+              "保全資金の規模やデジタル遺伝データから生じる利益の配分をめぐる対立。",
+              "熱帯雨林やサンゴ礁を地図化する科学的手法の欠如。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'international talks frequently deadlock over how much conservation finance developed nations should transfer, and how profits generated from publicly accessible digital genetic sequence databases... should be shared equitably.'",
+            "explanation": "第4段落は、先進国から途上国への保全資金の移転額と、公開デジタル遺伝配列データベースから生じる利益の公正配分が交渉膠着の原因であると明示しています。3が正解。1・2・4は本文に根拠がありません。",
+            "key_vocab": [
+              {
+                "en": "deadlock",
+                "ja": "膠着状態に陥る、行き詰まる",
+                "pos": "動詞"
+              },
+              {
+                "en": "equitably",
+                "ja": "公正に、公平に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What conclusion do field biologists draw in Paragraph 5 regarding protected areas?",
+            "question_ja": "第5段落で、現場の生物学者たちは保護区に関してどのような結論を引き出しているか。",
+            "choices": [
+              "Conservation is most effective when local and indigenous communities hold secure land rights and governance roles.",
+              "Strict central government decrees produce faster forest recovery than community-led initiatives.",
+              "Expanding reserve boundaries on maps is sufficient to halt illegal logging and poaching.",
+              "Protected reserves should prohibit all local economic activity to maximize species survival."
+            ],
+            "choices_ja": [
+              "地域住民や先住民が確実な土地の権利と管理権限を持つとき、保全は最も効果的である。",
+              "地域主導の取り組みよりも、中央政府による厳格な布告のほうが森林の回復が速い。",
+              "地図上の保護区境界を拡大するだけで、違法伐採や密猟を止めるには十分である。",
+              "種の存続を最大化するため、保護区ではあらゆる地域経済活動を禁止すべきである。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 5: 'biodiversity conservation yields the most durable results when indigenous peoples and local communities receive legally recognized land rights and direct governance authority.'",
+            "explanation": "第5段落は「ペーパーパーク」の限界を指摘した上で、先住民や地域社会が法的な土地の権利・管理権限・持続可能な経済的恩恵を共有するときに保全が最も持続的な成果を上げると述べています。よって1が正解。2・3・4はいずれも本文と正反対です。",
+            "key_vocab": [
+              {
+                "en": "empirical",
+                "ja": "実証的な、経験に基づく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "steward",
+                "ja": "管理者、守り手",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Many rural municipalities in nations experiencing steady population decline face mounting pressure to maintain extensive networks of roads, bridges, water pipelines, and public buildings constructed during earlier decades of rapid economic growth. Because shrinking local tax revenues can no longer sustain oversized infrastructure designed for far larger communities, several regional authorities have begun systematically decommissioning underused facilities and converting the cleared land into ecological corridors and public green spaces.",
+        "Supporters argue that this planned transition delivers both fiscal and ecological advantages. Removing outdated structures significantly reduces recurring repair and inspection expenses, allowing towns to focus scarce municipal budgets on essential everyday services such as medical clinics and consolidated public transit. Moreover, restoring native vegetation across vacated tracts reconnects fragmented habitats for declining wildlife populations while helping surrounding landscapes absorb heavy rainwater runoff during increasingly extreme seasonal storms.",
+        "Critics, however, warn that dismantling local infrastructure may worsen social isolation among older residents who depend on nearby bus routes, bridges, and neighborhood community halls for everyday errands and regular social contact. In addition, the substantial upfront costs of safely demolishing deteriorating structures and remediating contaminated soil often surpass what financially strained towns can afford, leaving many ambitious projects stalled without sustained subsidies from central governments."
+      ],
+      "source_translations": [
+        "継続的な人口減少を経験している国の多くの地方自治体は、かつての急速な経済成長期に建設された道路・橋梁・水道管・公共建築の広大なネットワークを維持するという高まる圧力に直面している。縮小する地方税収では、はるかに大きな地域社会向けに設計された過大なインフラをもはや支えきれないため、一部の地域当局は利用の少ない施設を計画的に廃止し、更地にした土地を生態系回廊や公共の緑地へ転換し始めている。",
+        "賛成派は、この計画的な移行が財政面と生態系面の双方に利点をもたらすと主張している。老朽化した構造物を撤去すれば継続的な修繕費や点検費が大幅に削減され、自治体は限られた予算を診療所や集約された公共交通などの不可欠な日常サービスに集中させることができる。さらに、空き地となった区画に在来植物を回復させることで、減少する野生生物の分断された生息地が再びつながり、激しさを増す季節性暴風雨の際には周囲の地形が大量の雨水流出を吸収する助けにもなる。",
+        "しかし批判派は、地域のインフラを解体することが、日々の用事や定期的な人とのつながりを近くのバス路線・橋・地域の公民館に頼る高齢住民の社会的孤立を悪化させかねないと警告している。さらに、劣化した構造物を安全に解体し、汚染された土壌を浄化するための多額の初期費用は、財政難の自治体が負担できる水準を超えることが多く、中央政府からの継続的な補助金がなければ多くの野心的な計画が停滞してしまう。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "人口減少と税収減に悩む地方自治体が、維持しきれない老朽インフラを廃止して緑地や生態系回廊へ転換し始めていること。",
+          "keywords": [
+            "depopulating",
+            "infrastructure",
+            "green corridors"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "賛成派は、維持費削減による必須サービスへの予算集中、野生生物の生息地回復、豪雨時の防災効果という財政・環境両面の利点を挙げていること。",
+          "keywords": [
+            "upkeep",
+            "habitats",
+            "flood resilience"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "批判派は、高齢住民の孤立悪化と、解体・土壌浄化の初期費用の高さゆえに国の継続支援なしでは実施が難しい点を懸念していること。",
+          "keywords": [
+            "isolate",
+            "demolition",
+            "national support"
+          ]
+        }
+      ],
+      "model_answer": "Depopulating rural towns increasingly dismantle surplus infrastructure and turn vacated sites into green corridors. Proponents emphasize that downsizing cuts upkeep spending, protects funding for vital public services, reconnects animal habitats, and improves flood resilience. Conversely, opponents caution that closing neighborhood facilities may further isolate older citizens, while high demolition and soil cleanup expenses often compel struggling local authorities to seek sustained national backing.",
+      "model_answer_ja": "人口減少が進む地方の町では、余剰インフラを解体して跡地を緑の回廊へ転換する動きが広がっている。賛成派は、規模縮小により維持費が抑えられ、不可欠な公共サービスの財源が守られ、動物の生息地が再びつながり、洪水への強さも高まると強調する。一方、反対派は身近な施設の閉鎖が高齢市民の孤立を深めかねないと警告し、解体や土壌浄化の高額な費用ゆえに財政難の自治体は国の継続的な支援を求めざるを得ないことが多いと指摘する。",
+      "explanation": "第1段落の背景（人口減少自治体のインフラ廃止と緑地化）、第2段落の利点（維持費削減・必須サービスへの集中・生息地回復・洪水対策）、第3段落の課題（高齢者の孤立・解体と浄化の初期費用・国の支援の必要性）の3要素を、本文の表現をそのまま抜き出さずに言い換え（dismantle surplus infrastructure, cuts upkeep spending, flood resilience, soil cleanup expenses など）ながら63語（60〜70語の範囲内）に収めた模範要約です。",
+      "useful_expressions": [
+        {
+          "en": "dismantle surplus infrastructure",
+          "ja": "余剰インフラを解体する"
+        },
+        {
+          "en": "cut upkeep spending",
+          "ja": "維持費を削減する"
+        },
+        {
+          "en": "improve flood resilience",
+          "ja": "洪水への強靭性を高める"
+        },
+        {
+          "en": "seek sustained national backing",
+          "ja": "国の継続的な支援を求める"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Wealthy nations should provide substantially more financial aid to developing countries to protect global biodiversity.",
+      "topic_ja": "賛成か反対か：裕福な国々は、地球規模の生物多様性を保護するために、発展途上国への資金援助を大幅に増やすべきである。",
+      "points": [
+        "Economic responsibility",
+        "Global ecosystems",
+        "Accountability",
+        "Domestic priorities"
+      ],
+      "model_answer_agree": "I strongly agree that wealthy nations should substantially increase financial assistance to developing countries for biodiversity conservation. Addressing accelerating species loss requires fairer international burden-sharing.\n\nFirst, developed economies bear considerable economic responsibility. Much of their industrial prosperity was built through intensive resource extraction and global supply chains that degraded habitats across lower-income regions. Expanding conservation grants helps correct this historical imbalance while allowing developing nations to preserve forests and wetlands without sacrificing poverty reduction.\n\nSecond, global ecosystems are deeply interconnected. Tropical rainforests, coral reefs, and migratory corridors in developing countries stabilize climate patterns, purify water, and supply genetic resources vital to medicine and agriculture worldwide. Protecting these regions therefore safeguards prosperity in donor nations as well.\n\nIn conclusion, greater funding from wealthier nations is both an ethical obligation and a prudent investment in ecological stability.",
+      "model_answer_agree_ja": "私は、裕福な国々が生物多様性保全のために発展途上国への資金援助を大幅に増やすべきであるという意見に強く賛成する。加速する種の喪失に対処するには、より公正な国際的負担分担が必要である。\n\n第1に、先進経済圏には大きな経済的責任がある。その産業的繁栄の多くは、低所得地域の生息地を劣化させた集約的な資源採掘とグローバル・サプライチェーンを通じて築かれてきた。保全助成金を拡大すれば、この歴史的不均衡を是正しつつ、途上国が貧困削減を犠牲にすることなく森林や湿地を守ることができる。\n\n第2に、地球の生態系は深く相互に結びついている。途上国の熱帯雨林、サンゴ礁、渡りの回廊は、気候パターンを安定させ、水を浄化し、世界中の医療と農業に不可欠な遺伝資源を供給している。したがって、これらの地域を守ることは援助国自身の繁栄をも守ることになる。\n\n結論として、富裕国による資金拡充は倫理的義務であると同時に、生態系の安定に向けた賢明な投資である。",
+      "model_answer_disagree": "I disagree that wealthy nations should simply provide substantially more financial aid to developing countries to safeguard global biodiversity. Although conservation is urgent, expanding funding without structural reform is unlikely to succeed.\n\nFirst, accountability remains a major concern. Past international grants have occasionally failed to curb deforestation or poaching due to weak enforcement, unclear metrics, and local administrative bottlenecks. Rather than merely increasing cash transfers, donor countries should prioritize transparent monitoring, technology sharing, and fair trade incentives that reward verifiable ecological outcomes.\n\nSecond, wealthier governments face pressing domestic priorities. Aging populations, deteriorating infrastructure, and their own threatened local ecosystems already strain public budgets. Diverting substantial funds abroad without clear results could erode taxpayer support for international environmental cooperation altogether.\n\nTherefore, improving governance and targeted partnerships is more effective than merely expanding financial aid.",
+      "model_answer_disagree_ja": "私は、裕福な国々が地球規模の生物多様性を守るために、単に発展途上国への資金援助を大幅に増やすべきであるという意見には反対する。保全は急務であるものの、構造改革を伴わない資金拡大は成功しにくい。\n\n第1に、説明責任が依然として大きな懸念である。過去の国際助成金は、取り締まりの弱さ、不明確な指標、地域の行政上の障壁のために、森林伐採や密猟を抑えられないことがあった。援助国は単に資金移転を増やすのではなく、透明な監視、技術共有、検証可能な生態系成果に報いる公正な貿易インセンティブを優先すべきである。\n\n第2に、富裕国の政府も差し迫った国内優先課題に直面している。高齢化、老朽化するインフラ、そして自国内の危機に瀕した生態系がすでに公的予算を圧迫している。明確な成果なしに多額の資金を海外へ回せば、国際環境協力そのものに対する納税者の支持を損ねかねない。\n\nしたがって、単に資金援助を拡大するよりも、ガバナンスの改善と的を絞った連携のほうが効果的である。",
+      "explanation": "賛成派エッセイ（135語）は「Economic responsibility（歴史的資源消費に対する責任）」と「Global ecosystems（生態系の相互依存による援助国側の利益）」の2点を軸に4段落で説得力高く構成しています。反対派エッセイ（133語）は「Accountability（資金使途の検証・監視不足）」と「Domestic priorities（高齢化や国内インフラなど自国予算の制約）」を選び、単なる増額ではなくガバナンス改善や技術協力を代替案として示すことで、CEFR B2–C1レベルの論理的な議論を展開しています。",
+      "useful_expressions": [
+        {
+          "en": "bear considerable economic responsibility",
+          "ja": "大きな経済的責任を負っている"
+        },
+        {
+          "en": "without sacrificing poverty reduction",
+          "ja": "貧困削減を犠牲にすることなく"
+        },
+        {
+          "en": "reward verifiable ecological outcomes",
+          "ja": "検証可能な生態系保全の成果に報いる"
+        },
+        {
+          "en": "erode taxpayer support for ~",
+          "ja": "〜に対する納税者の支持を損なう"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Lin, have you finished reviewing the latest toxicity assays on our modified peptide samples?",
+            "ja": "リン教授、改変ペプチド試料の最新の毒性試験の結果はご覧になりましたか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I just went through the spreadsheets. Compound B-4 cleared the bacterial colonies impressively, but red blood cell lysis jumped once we doubled the dosage.",
+            "ja": "いまデータシートに目を通したところだ。化合物B-4は細菌コロニーを見事に除去したが、投与量を2倍にした途端、赤血球の溶血が急増してしまった。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's disappointing. Should we scrap the whole batch and start screening a new amino acid sequence?",
+            "ja": "残念です。このバッチ全体を破棄して、新しいアミノ酸配列のスクリーニングを始めましょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not so fast. Try encapsulating B-4 in lipid nanoparticles first—targeted release might let us cut the required dose in half.",
+            "ja": "急ぐことはない。まずB-4を脂質ナノ粒子に封入してみてくれ。標的部位だけで放出できれば、必要投与量を半分に減らせるかもしれない。"
+          }
+        ],
+        "question": "What does Professor Lin want the woman to do next?",
+        "question_ja": "リン教授は女性に次に何をしてほしいと考えているか。",
+        "choices": [
+          "Discard Compound B-4 and synthesize an unrelated sequence.",
+          "Test Compound B-4 using a nanoparticle delivery method.",
+          "Double the dosage again to confirm the antibacterial effect.",
+          "Submit the current spreadsheet to a medical journal."
+        ],
+        "choices_ja": [
+          "化合物B-4を破棄し、無関係な配列を合成する。",
+          "ナノ粒子による送達法を用いて化合物B-4を試験する。",
+          "抗菌効果を確認するため投与量をもう一度2倍にする。",
+          "現在のデータシートを医学誌へ投稿する。"
+        ],
+        "answer": 2,
+        "explanation": "教授は破棄を急ぐ必要はない（Not so fast）と止め、まず脂質ナノ粒子に封入して標的放出を試すよう指示しています（Try encapsulating B-4 in lipid nanoparticles first）。したがって2が正解です。",
+        "key_vocab": [
+          {
+            "en": "encapsulate",
+            "ja": "カプセル化する、封入する",
+            "pos": "動詞"
+          },
+          {
+            "en": "dosage",
+            "ja": "投与量",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did the town council approve the funding to resurface Oakridge Road next spring?",
+            "ja": "町議会は来春のオークリッジ通りの舗装改修予算を承認しましたか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, they postponed the vote. Only fourteen households still live along that four-kilometer stretch, and repairing it would eat up nearly a third of our annual road budget.",
+            "ja": "実は採決を延期したの。あの4キロ区間に住んでいるのはもう14世帯だけで、修繕すると年間の道路予算のほぼ3分の1を食いつぶしてしまうから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I can see why they hesitated, though residents out there still need reliable access for medical deliveries.",
+            "ja": "ためらう理由は分かりますが、あちらの住民にも医療品配達のための確実なアクセスが必要ですからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "True. That's why the planning committee is drafting a proposal to patch only the worst potholes while offering relocation grants to anyone willing to move closer to town.",
+            "ja": "そうね。だから計画委員会は、最もひどい穴だけ応急補修しつつ、町の中心部近くへ移住を希望する人に移転助成金を出す案をまとめているのよ。"
+          }
+        ],
+        "question": "What is the planning committee currently working on?",
+        "question_ja": "計画委員会は現在どのようなことに取り組んでいるか。",
+        "choices": [
+          "Securing a national loan to widen Oakridge Road.",
+          "Closing Oakridge Road immediately to all delivery vehicles.",
+          "Raising local property taxes to cover full road reconstruction.",
+          "Combining minimal road repairs with incentives to relocate."
+        ],
+        "choices_ja": [
+          "オークリッジ通りを拡幅するための国の融資を確保すること。",
+          "すべての配達車両に対してオークリッジ通りを即時閉鎖すること。",
+          "道路の全面再建費用を賄うため地方固定資産税を引き上げること。",
+          "最小限の道路補修と移住インセンティブを組み合わせること。"
+        ],
+        "answer": 4,
+        "explanation": "女性の最後の発言で、最もひどい穴だけの補修（patch only the worst potholes）と、中心部近くへの移転助成金（relocation grants）を組み合わせた提案書を作成中だと述べています。よって4が正解です。",
+        "key_vocab": [
+          {
+            "en": "resurface",
+            "ja": "舗装し直す",
+            "pos": "動詞"
+          },
+          {
+            "en": "relocation grant",
+            "ja": "移転助成金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "I'm having trouble translating this nineteenth-century Japanese essay. The author uses a term that literally means 'heavenly principle,' yet in context it sounds closer to 'natural law.'",
+            "ja": "この19世紀の日本の随筆の翻訳に手こずっているんです。著者は文字通りには『天の理』という意味の言葉を使っているのに、文脈では『自然法』に近い響きなんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a classic translator's dilemma. If you use 'natural law,' modern readers will grasp the political argument right away, but you lose the Confucian philosophical overtones.",
+            "ja": "典型的な翻訳者のジレンマだね。『natural law』にすれば現代読者は政治的議論をすぐ理解できるが、儒教的な哲学的ニュアンスが失われる。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right. What if I keep 'natural law' in the main text so the prose flows, and include a concise footnote explaining the original phrase?",
+            "ja": "そうですよね。本文では文章が滑らかに読めるよう『natural law』を残して、元の表現を説明する簡潔な脚注を入れたらどうでしょう。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That strikes the right balance. Our journal's readership includes both historians and general subscribers, so clarity shouldn't be sacrificed.",
+            "ja": "ちょうどよいバランスだ。本誌の読者層には歴史学者も一般購読者も含まれるから、明快さは犠牲にすべきではないからね。"
+          }
+        ],
+        "question": "How will the woman handle the difficult term in her translation?",
+        "question_ja": "女性はその訳しにくい語をどのように処理する予定か。",
+        "choices": [
+          "Use an accessible equivalent in the text and add a brief note.",
+          "Leave the original phrase untranslated throughout the entire essay.",
+          "Consult a different nineteenth-century essay to replace the passage.",
+          "Avoid footnotes so general subscribers are not distracted."
+        ],
+        "choices_ja": [
+          "本文ではわかりやすい訳語を用い、簡潔な注釈を添える。",
+          "随筆全体を通して元の表現を訳さずにそのまま残す。",
+          "その箇所を差し替えるため別の19世紀の随筆を参照する。",
+          "一般購読者の気が散らないよう脚注は使わない。"
+        ],
+        "answer": 1,
+        "explanation": "女性は本文で 'natural law' を使いつつ簡潔な脚注（concise footnote）で原語を説明する案を出し、男性も「ちょうどよいバランスだ（That strikes the right balance）」と賛成しています。よって1が正解です。",
+        "key_vocab": [
+          {
+            "en": "overtone",
+            "ja": "ニュアンス、含み",
+            "pos": "名詞"
+          },
+          {
+            "en": "concise",
+            "ja": "簡潔な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are we still on track to publish the annual corporate nature-risk report before the shareholders' meeting?",
+            "ja": "株主総会前に年次の企業自然リスク報告書を公開する予定は順調に進んでいますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Mostly, yes. Our forestry and packaging divisions turned in verified water-use data last week.",
+            "ja": "おおむね順調よ。林業部門と包装部門は先週、検証済みの水使用データを提出したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great—so the only piece left is the executive summary?",
+            "ja": "よかった。じゃあ残りはエグゼクティブ・サマリーだけですね？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, not quite. Two overseas timber suppliers still haven't documented the exact coordinates of their harvesting sites, and our auditors refuse to sign off until those figures arrive.",
+            "ja": "うーん、そうとも言い切れないの。海外の木材供給業者2社がまだ伐採地の正確な座標を文書化していなくて、その数値が届くまで監査人が承認してくれないのよ。"
+          }
+        ],
+        "question": "Why is the report not yet ready for final approval?",
+        "question_ja": "報告書がまだ最終承認の準備ができていないのはなぜか。",
+        "choices": [
+          "The packaging division failed to measure its annual water consumption.",
+          "Shareholders requested that the executive summary be rewritten.",
+          "Some foreign suppliers have not submitted required location records.",
+          "External auditors have postponed their review until next quarter."
+        ],
+        "choices_ja": [
+          "包装部門が年間の水使用量を計測できなかったため。",
+          "株主がエグゼクティブ・サマリーの書き直しを要求したため。",
+          "一部の海外供給業者が必要な位置記録を提出していないため。",
+          "外部監査人が審査を来四半期まで延期したため。"
+        ],
+        "answer": 3,
+        "explanation": "女性は、海外の木材供給業者2社が伐採地の正確な座標（exact coordinates of their harvesting sites）を提出しておらず、監査人が承認（sign off）を保留していると説明しています。したがって3が正解です。",
+        "key_vocab": [
+          {
+            "en": "coordinate",
+            "ja": "座標",
+            "pos": "名詞"
+          },
+          {
+            "en": "sign off",
+            "ja": "最終承認する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, I noticed the attendance figures for our weekend museum lecture series dipped sharply this month.",
+            "ja": "デイビッド、今月は週末の博物館講演会シリーズの来場者数が大きく落ち込んでいるのに気づいたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I checked the visitor survey. People still love the topics, especially the sessions on medieval cartography.",
+            "ja": "ええ、来場者アンケートを確認しました。中世地図学の回をはじめ、テーマは今でも好評なんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then why the sudden drop? Did we cut back too much on local newspaper ads?",
+            "ja": "じゃあなぜ急に減ったのかしら。地元紙の広告を減らしすぎたのかしら。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, several commuters mentioned that the municipal tram line serving our district switched to an hourly Sunday schedule, so getting here takes twice as long.",
+            "ja": "実は、複数の利用者が、この地区を結ぶ市営路面電車が日曜日は1時間おきの運行に変わり、ここへ来るのに2倍の時間がかかると書いていたんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Aha. Maybe we should offer a livestream option for members until transit service improves.",
+            "ja": "なるほど。交通の便が改善するまで、会員向けにライブ配信の選択肢を用意したほうがよさそうね。"
+          }
+        ],
+        "question": "According to the visitor survey, what caused the drop in attendance?",
+        "question_ja": "来場者アンケートによると、来場者数減少の原因は何だったか。",
+        "choices": [
+          "A decline in interest in historical lecture topics.",
+          "Reduced public transit frequency on Sundays.",
+          "Insufficient advertising in regional newspapers.",
+          "Technical problems with the museum's livestream system."
+        ],
+        "choices_ja": [
+          "歴史関連の講演テーマへの関心の低下。",
+          "日曜日の公共交通の運行本数減少。",
+          "地方紙での広告掲載の不足。",
+          "博物館のライブ配信システムの技術的不具合。"
+        ],
+        "answer": 2,
+        "explanation": "男性は、市営路面電車の日曜ダイヤが1時間おき（an hourly Sunday schedule）に減便され、来館に2倍の時間がかかるようになったことが原因だと説明しています。よって2が正解です。",
+        "key_vocab": [
+          {
+            "en": "cartography",
+            "ja": "地図作成法、地図学",
+            "pos": "名詞"
+          },
+          {
+            "en": "dip",
+            "ja": "一時的に下がる、落ち込む",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you decided whether to accept the fellowship at the coastal ecology institute?",
+            "ja": "沿岸生態学研究所のフェローシップを受けるかどうか決めましたか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm torn. The field access to restored salt marshes is unbeatable, and the stipend covers housing.",
+            "ja": "迷っているの。再生された塩性湿地への調査アクセスは最高だし、奨励金で住居費も賄えるの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds ideal. What's holding you back?",
+            "ja": "理想的じゃないですか。何が気がかりなんですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The contract prohibits fellows from publishing preliminary findings without review by the corporate sponsor, which could delay my dissertation by a semester.",
+            "ja": "契約で、企業スポンサーの審査なしに予備的知見を公表することが禁じられていて、そのせいで博士論文が1学期遅れるかもしれないの。"
+          }
+        ],
+        "question": "Why is the woman hesitant about accepting the fellowship?",
+        "question_ja": "女性がフェローシップの受諾をためらっている理由は何か。",
+        "choices": [
+          "Sponsor review rules might slow down her academic publication schedule.",
+          "The monthly stipend is insufficient to pay for coastal housing.",
+          "She would have limited access to restored wetland study sites.",
+          "Her university advisor prefers that she work for a private corporation."
+        ],
+        "choices_ja": [
+          "スポンサーの審査規定によって学術発表の日程が遅れるおそれがあるため。",
+          "月々の奨励金が沿岸部の住居費を賄うのに不十分なため。",
+          "再生湿地の調査地へのアクセスが限られるため。",
+          "指導教員が彼女の民間企業就職を望んでいるため。"
+        ],
+        "answer": 1,
+        "explanation": "女性は、企業スポンサーによる審査なしでは予備的成果を発表できず、博士論文が1学期遅れる可能性があることを懸念しています。したがって1が正解です。2・3は本文と逆です。",
+        "key_vocab": [
+          {
+            "en": "stipend",
+            "ja": "奨励金、給付金",
+            "pos": "名詞"
+          },
+          {
+            "en": "preliminary",
+            "ja": "予備的な、暫定的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, the hospital's pharmacy committee just flagged our antibiotic stewardship proposal.",
+            "ja": "トム、病院の薬事委員会が私たちの抗生物質適正使用の提案に待ったをかけたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? I thought everyone agreed that limiting broad-spectrum prescriptions for mild infections reduces resistance.",
+            "ja": "本当ですか。軽症の感染症に対する広域スペクトル処方を制限すれば耐性が減るという点では全員一致していたはずですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They support the clinical goal, of course. Their objection is that requiring pre-authorization on night shifts could slow emergency treatment when specialists aren't on duty.",
+            "ja": "臨床目標自体はもちろん支持しているの。異議が出たのは、専門医が不在の夜勤帯に事前承認を義務付けると、救急処置が遅れるおそれがあるという点なのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Fair point. Let's revise the protocol so emergency room physicians can prescribe immediately and log a review within twenty-four hours.",
+            "ja": "もっともな指摘ですね。救急外来の医師は即座に処方でき、24時間以内に事後レビューを記録する形に手順を改訂しましょう。"
+          }
+        ],
+        "question": "What revision does the man suggest to address the committee's concern?",
+        "question_ja": "委員会の懸念に対処するため、男性はどのような修正を提案しているか。",
+        "choices": [
+          "Hiring additional infectious-disease specialists exclusively for night shifts.",
+          "Withdrawing the stewardship proposal until new antimicrobial peptides arrive.",
+          "Banning broad-spectrum antibiotics entirely in the emergency department.",
+          "Allowing immediate emergency prescriptions followed by a next-day review."
+        ],
+        "choices_ja": [
+          "夜勤専任の感染症専門医を追加採用すること。",
+          "新しい抗菌ペプチドが登場するまで適正使用案を取り下げること。",
+          "救急外来での広域抗生物質の使用を全面禁止すること。",
+          "救急時の即時処方を認め、翌日まで（24時間以内）に事後審査を行うこと。"
+        ],
+        "answer": 4,
+        "explanation": "男性は、救急医が即座に処方し、24時間以内にレビューを記録する方式へ改訂しよう（prescribe immediately and log a review within twenty-four hours）と提案しています。4が正解です。",
+        "key_vocab": [
+          {
+            "en": "stewardship",
+            "ja": "適正管理、責任ある運用",
+            "pos": "名詞"
+          },
+          {
+            "en": "protocol",
+            "ja": "実施手順、規定",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't the city hire an outside firm to inspect all twelve river bridges before autumn?",
+            "ja": "ちょっと待って、市は秋までに12本すべての河川橋を点検するため外部業者と契約したんじゃなかったっけ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We did, and they finished the first eight on schedule. Then the inspection drone team had to pause because peregrine falcons nested under the north steel arch.",
+            "ja": "そうしたわ、最初の8本は予定通り終わったの。ところが北側の鋼鉄アーチの下にハヤブサが営巣したせいで、ドローン点検チームが一時停止せざるを得なくなったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So are those last four bridges just going unchecked until winter?",
+            "ja": "じゃあ残りの4本は冬まで未点検のままなんですか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No—three of them are being inspected this week. Only the north arch will wait until the chicks fledge next month, and we've placed temporary weight sensors on it in the meantime.",
+            "ja": "いいえ、そのうち3本は今週点検しているわ。来月ひなが巣立つのを待つのは北側アーチだけで、それまでは仮設の荷重センサーを取り付けてあるの。"
+          }
+        ],
+        "question": "What is the current status of the north steel arch bridge?",
+        "question_ja": "北側の鋼鉄アーチ橋は現在どのような状況にあるか。",
+        "choices": [
+          "It has been permanently closed to protect nesting birds.",
+          "Its drone inspection was completed earlier than scheduled.",
+          "It is being monitored with temporary sensors until the birds leave.",
+          "It failed an autumn inspection and awaits full demolition."
+        ],
+        "choices_ja": [
+          "営巣中の鳥を保護するため永久閉鎖された。",
+          "ドローン点検が予定より早く完了した。",
+          "鳥が巣立つまで仮設センサーで監視されている。",
+          "秋の点検に不合格となり全面解体を待っている。"
+        ],
+        "answer": 3,
+        "explanation": "女性は、北側アーチ橋は来月ひなが巣立つまで点検を待つ一方、そのあいだ仮設の荷重センサーを設置している（placed temporary weight sensors on it in the meantime）と述べています。3が正解です。",
+        "key_vocab": [
+          {
+            "en": "fledge",
+            "ja": "（ひなが）巣立つ、羽が生えそろう",
+            "pos": "動詞"
+          },
+          {
+            "en": "nest",
+            "ja": "営巣する、巣を作る",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, did you get feedback from the publisher on our bilingual anthology of postwar poetry?",
+            "ja": "ケンジ、戦後詩の対訳アンソロジーについて出版社から反応はあった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, the acquisitions editor was enthusiastic about the translations themselves, especially the introduction on cultural exchange.",
+            "ja": "うん、企画担当編集者は翻訳そのもの、特に文化交流に関する序論をとても高く評価してくれたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wonderful! Does that mean they're offering us a contract?",
+            "ja": "素晴らしいわ！それって契約を提示してくれるってこと？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Conditionally. Because clearing copyright for thirty separate poets is costly, they asked us to trim the selection to twenty poems or secure a university subvention grant.",
+            "ja": "条件付きなんだ。30人の詩人それぞれの著作権処理に費用がかかるから、収録作品を20編に絞るか、大学の出版助成金を取ってほしいと言われたよ。"
+          }
+        ],
+        "question": "What condition did the publisher set before finalizing the contract?",
+        "question_ja": "出版社は契約を確定する前にどのような条件をつけたか。",
+        "choices": [
+          "Reducing the number of poems or obtaining outside publication funding.",
+          "Removing the introductory chapter on postwar cultural exchange.",
+          "Translating the entire anthology into a third language.",
+          "Replacing modern poems with works whose copyrights have expired."
+        ],
+        "choices_ja": [
+          "収録詩数を減らすか、外部の出版助成資金を確保すること。",
+          "戦後の文化交流に関する序章を削除すること。",
+          "アンソロジー全体を第三言語に翻訳すること。",
+          "現代詩を著作権の切れた作品に差し替えること。"
+        ],
+        "answer": 1,
+        "explanation": "男性は、30人分の著作権処理費を抑えるため、作品を20編に削る（trim the selection to twenty poems）か、大学の出版助成金（university subvention grant）を確保するよう求められたと述べています。よって1が正解です。",
+        "key_vocab": [
+          {
+            "en": "anthology",
+            "ja": "詞華集、選集",
+            "pos": "名詞"
+          },
+          {
+            "en": "subvention",
+            "ja": "助成金、補助金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I heard the regional forestry office is handing management of the Cedar Valley watershed over to the local cooperative.",
+            "ja": "地方森林局がシーダー渓谷流域の管理を地元協同組合へ移管すると聞きました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not entirely. The agency will still enforce wildlife protection statutes, while the cooperative takes charge of trail upkeep, selective thinning, and ecotourism permits.",
+            "ja": "全面移管ではないのよ。森林局は引き続き野生生物保護法の執行を担い、協同組合は登山道の維持、択伐、エコツーリズム許可を担当するの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Isn't there a risk that local operators might prioritize tourist revenue over forest health?",
+            "ja": "地元事業者が森林の健全性より観光収入を優先するおそれはないのですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, their license renews every three years only if independent biologists verify that stream quality and native tree regeneration meet strict benchmarks.",
+            "ja": "実はね、独立した生物学者が渓流の水質と在来樹木の再生が厳格な基準を満たしていることを確認した場合にのみ、3年ごとに許可が更新される仕組みなのよ。"
+          }
+        ],
+        "question": "How is the local cooperative held accountable for protecting the watershed?",
+        "question_ja": "地元協同組合は流域保護についてどのように責任を問われる仕組みになっているか。",
+        "choices": [
+          "It must donate all ecotourism revenue directly to the forestry office.",
+          "Its operating permit depends on periodic independent ecological audits.",
+          "Its members are prohibited from conducting selective tree thinning.",
+          "Tourists vote every three years on whether to renew the cooperative's lease."
+        ],
+        "choices_ja": [
+          "エコツーリズム収入の全額を森林局へ直接寄付しなければならない。",
+          "運営許可の更新が、定期的な独立生態系審査の結果にかかっている。",
+          "組合員は樹木の択伐を行うことを禁止されている。",
+          "観光客が3年ごとに協同組合の契約更新を投票で決める。"
+        ],
+        "answer": 2,
+        "explanation": "女性は、独立した生物学者が水質と在来樹木の再生基準を確認できた場合にのみ3年ごとに許可が更新される（license renews every three years only if independent biologists verify...）と述べています。よって2が正解です。",
+        "key_vocab": [
+          {
+            "en": "watershed",
+            "ja": "流域、分水界",
+            "pos": "名詞"
+          },
+          {
+            "en": "benchmark",
+            "ja": "基準、指標",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Are you still planning to present your paper at the International Symposium on Demographic Policy in Vienna?",
+            "ja": "ウィーンでの国際人口政策シンポジウムで論文を発表する予定は変わりませんか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm still presenting, though I switched my registration from in-person to remote last Friday.",
+            "ja": "発表はしますが、先週の金曜日に参加登録を対面からオンラインへ変更しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh? Did your department freeze international travel budgets again?",
+            "ja": "あら、学部がまた海外出張費を凍結したのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No, the grant went through fine. Our municipal water board unexpectedly scheduled a public hearing on the same week, and as the lead advisor I can't miss it.",
+            "ja": "いえ、助成金は無事に通りました。市の水道委員会が予想外にも同じ週に公聴会を設定してしまって、主席アドバイザーとして欠席できないんです。"
+          }
+        ],
+        "question": "Why will the man attend the Vienna symposium remotely?",
+        "question_ja": "男性がウィーンのシンポジウムにオンラインで参加する理由は何か。",
+        "choices": [
+          "His university department rejected his travel grant request.",
+          "The symposium organizers canceled all in-person paper sessions.",
+          "He has not finished analyzing the municipal water data.",
+          "He has an unavoidable local advisory commitment that same week."
+        ],
+        "choices_ja": [
+          "所属学部が彼の旅費助成申請を却下したため。",
+          "シンポジウム主催者がすべての対面発表セッションを中止したため。",
+          "市の水道データの分析がまだ終わっていないため。",
+          "同じ週に地元での欠席できない諮問業務が入っているため。"
+        ],
+        "answer": 4,
+        "explanation": "男性は旅費助成金は通ったと述べた上で、同じ週に市水道委員会の公聴会が入り、主席アドバイザーとして欠席できないためオンライン参加に切り替えたと説明しています。4が正解です。",
+        "key_vocab": [
+          {
+            "en": "public hearing",
+            "ja": "公聴会",
+            "pos": "名詞"
+          },
+          {
+            "en": "freeze",
+            "ja": "（予算などを）凍結する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Sato, the software team finished training the neural translation engine on our archive of medical brochures.",
+            "ja": "佐藤博士、ソフトウェアチームが医療パンフレットのアーカイブを使ってニューラル翻訳エンジンの学習を終えました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Impressive turnaround. How did it perform during blind testing with clinic nurses?",
+            "ja": "素早い仕上がりね。診療所の看護師によるブラインドテストでの成績はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Accuracy on routine dosage instructions hit ninety-seven percent. Where it stumbled was culturally specific dietary advice—it translated a warning about pickled vegetables literally, which confused patients.",
+            "ja": "通常の服薬指示の精度は97パーセントに達しました。つまずいたのは文化特有の食事指導です。漬物に関する注意書きを直訳してしまい、患者を混乱させました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good catch. Let's deploy it for standard intake forms first, and keep bilingual dietitians reviewing all nutrition handouts.",
+            "ja": "いいところに気づいたわね。まずは標準的な問診票から導入して、栄養指導の配布資料は引き続きバイリンガルの管理栄養士がチェックする体制を維持しましょう。"
+          }
+        ],
+        "question": "What does Dr. Sato decide to do regarding the translation engine?",
+        "question_ja": "佐藤博士はその翻訳エンジンに関してどのような決定を下したか。",
+        "choices": [
+          "Delay its launch entirely until accuracy reaches one hundred percent.",
+          "Use it immediately to translate every nutrition and dietary leaflet.",
+          "Apply it to standard forms while keeping human review for dietary guidance.",
+          "Ask clinic nurses to rewrite all existing medical brochures."
+        ],
+        "choices_ja": [
+          "精度が100パーセントに達するまで導入を全面延期する。",
+          "すべての栄養・食事指導リーフレットの翻訳に直ちに使用する。",
+          "標準的な書式に適用しつつ、食事指導には人間による確認を残す。",
+          "診療所の看護師に既存の医療パンフレットをすべて書き直させる。"
+        ],
+        "answer": 3,
+        "explanation": "佐藤博士は、まず標準的な問診票（standard intake forms）に導入し、栄養配布資料（nutrition handouts）はバイリンガルの管理栄養士による確認を維持する方針を決めています。よって3が正解です。",
+        "key_vocab": [
+          {
+            "en": "turnaround",
+            "ja": "作業完了までの所要時間、処理速度",
+            "pos": "名詞"
+          },
+          {
+            "en": "intake form",
+            "ja": "受付票、問診票",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Biofilm-Disrupting Compounds from Marine Sponges",
+        "speaker_gender": "female",
+        "passage": "In hospitals, many persistent infections are caused not by free-floating bacteria, but by biofilms—slimy, tightly packed microbial communities that cling to surgical implants and catheters. Once encased in this protective layer, bacteria can withstand antibiotic doses hundreds of times stronger than usual. Seeking new ways to break down these defenses, marine biochemists have turned their attention to sea sponges. Because sponges remain anchored to rocky reefs for decades yet stay remarkably free of bacterial buildup, researchers hypothesized that they secrete natural anti-fouling molecules. Recent laboratory studies isolated a family of sponge-derived compounds that do not kill bacteria outright; instead, they interrupt the chemical signals microbes use to coordinate biofilm formation. Dispersed back into a vulnerable single-cell state, the bacteria can once again be cleared by ordinary antibiotics at far lower doses.",
+        "passage_ja": "病院における難治性感染症の多くは、浮遊している細菌ではなく、外科用インプラントやカテーテルに付着するぬめりのある高密度な微生物集団である「バイオフィルム」によって引き起こされる。ひとたびこの保護層に包まれると、細菌は通常の数百倍もの高濃度の抗生物質に耐えることができる。こうした防御を崩す新たな方法を探るため、海洋生化学者たちは海綿動物に注目した。海綿は何十年も岩礁に固着したままであるにもかかわらず驚くほど細菌の付着がないことから、研究者たちは天然の防汚分子を分泌しているという仮説を立てた。近年の実験室研究により、細菌を直接殺すのではなく、微生物がバイオフィルム形成を協調させるために使う化学シグナルを遮断する海綿由来化合物群が単離された。脆弱な単細胞状態へと再び分散させられることで、細菌は通常の抗生物質のはるかに低い投与量で再び除去できるようになる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What prompted researchers to investigate sea sponges?",
+            "question_ja": "研究者たちが海綿動物を調査するきっかけとなったのは何か。",
+            "choices": [
+              "Sea sponges grow rapidly on submerged metal ship hulls.",
+              "Sea sponges filter surgical antibiotics out of polluted coastal water.",
+              "Sea sponges stay largely free of bacterial coatings despite staying stationary.",
+              "Sea sponges harbor unusually large biofilms inside their tissues."
+            ],
+            "choices_ja": [
+              "海綿が水没した金属製の船体上で急速に成長するため。",
+              "海綿が汚染された沿岸水から外科用抗生物質をろ過するため。",
+              "海綿が長期間固着したままにもかかわらず細菌の付着をほとんど受けないため。",
+              "海綿が体内に極めて大規模なバイオフィルムを宿しているため。"
+            ],
+            "answer": 3,
+            "explanation": "パッセージ中盤で、海綿が何十年も岩礁に固着しているのに細菌の蓄積が驚くほど少ない（stay remarkably free of bacterial buildup）ことから天然の防汚分子を分泌していると考えたと述べられています。3が正解です。",
+            "key_vocab": [
+              {
+                "en": "encase",
+                "ja": "包む、覆う",
+                "pos": "動詞"
+              },
+              {
+                "en": "secrete",
+                "ja": "分泌する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How do the newly isolated sponge compounds help treat infections?",
+            "question_ja": "新たに単離された海綿由来化合物は感染症治療にどのように役立つか。",
+            "choices": [
+              "By blocking bacterial signaling so standard drugs can work again.",
+              "By replacing conventional antibiotics completely with toxic chemicals.",
+              "By dissolving plastic catheters before biofilms can attach.",
+              "By permanently altering human immune cells to produce sponge enzymes."
+            ],
+            "choices_ja": [
+              "細菌のシグナル伝達を遮断し、通常の薬剤が再び効くようにすること。",
+              "従来の抗生物質を毒性化学物質に完全に置き換えること。",
+              "バイオフィルムが付着する前にプラスチック製カテーテルを溶かすこと。",
+              "ヒトの免疫細胞を恒久的に改変して海綿酵素を作らせること。"
+            ],
+            "answer": 1,
+            "explanation": "海綿由来化合物は細菌を直接殺すのではなく、バイオフィルム形成を協調させる化学シグナルを遮断し（interrupt the chemical signals）、単細胞状態に戻すことで通常の抗生物質が低用量で効くようにします。よって1が正解です。",
+            "key_vocab": [
+              {
+                "en": "isolate",
+                "ja": "単離する、分離する",
+                "pos": "動詞"
+              },
+              {
+                "en": "disperse",
+                "ja": "分散させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Rise of Cross-Laminated Timber in Urban Construction",
+        "speaker_gender": "male",
+        "passage": "For more than a century, steel and reinforced concrete have dominated tall urban buildings, yet their production accounts for a substantial share of global carbon emissions. In response, architects are increasingly turning to cross-laminated timber, or CLT—an engineered wood product created by gluing layers of lumber together with the grain of each layer alternating at ninety-degree angles. This crosswise structure gives CLT remarkable strength and dimensional stability, rivaling concrete while weighing roughly one-fifth as much. Because panels are prefabricated off-site to exact digital specifications, construction crews can assemble multi-story structures quickly and with far less neighborhood noise. Surprisingly, thick mass-timber beams also perform reliably in fires: their outer surface chars slowly, forming an insulating layer that shields the structural core. Still, builders emphasize that CLT's environmental promise depends entirely on sourcing lumber from certified, sustainably managed forests.",
+        "passage_ja": "1世紀以上にわたり、鉄骨と鉄筋コンクリートが高層都市建築を支配してきたが、それらの製造は世界の炭素排出量の相当な割合を占めている。これを受けて建築家たちは、直交集成板（CLT）――各層の木目が90度ずつ交互になるように木材の層を接着して作る人工木材製品――への注目を高めている。この直交構造により、CLTはコンクリートに匹敵する優れた強度と寸法安定性を備えながら、重量は約5分の1にとどまる。パネルは精密なデジタル仕様に従って工場で事前製作されるため、建設作業員は多層建築物を迅速かつ近隣騒音を大幅に抑えて組み立てられる。驚くべきことに、厚いマス・ティンバーの梁は火災時にも高い信頼性を示す。外表面がゆっくり炭化して断熱層を形成し、構造の芯を保護するからである。それでも建設関係者たちは、CLTの環境面での将来性は、認証を受けた持続可能な管理森林から木材を調達できるかどうかに全面的にかかっていると強調する。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do thick mass-timber beams perform unexpectedly well during a fire?",
+            "question_ja": "厚いマス・ティンバーの梁が火災時に予想外に高い性能を発揮するのはなぜか。",
+            "choices": [
+              "They are coated internally with liquid concrete during fabrication.",
+              "Their alternating wood grain prevents any ignition from occurring.",
+              "They automatically absorb moisture from surrounding concrete floors.",
+              "Their outer layer chars slowly and insulates the interior structure."
+            ],
+            "choices_ja": [
+              "製造時に内部が液状コンクリートで被覆されているため。",
+              "交互に重ねた木目があらゆる着火を防ぐため。",
+              "周囲のコンクリート床から自動的に水分を吸収するため。",
+              "外層がゆっくり炭化して内部構造を断熱保護するため。"
+            ],
+            "answer": 4,
+            "explanation": "外表面がゆっくり炭化して断熱層を作り、構造の芯を保護する（their outer surface chars slowly, forming an insulating layer that shields the structural core）と説明されています。4が正解です。",
+            "key_vocab": [
+              {
+                "en": "prefabricate",
+                "ja": "工場で事前製作する",
+                "pos": "動詞"
+              },
+              {
+                "en": "char",
+                "ja": "炭化する、焦げる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What condition do builders highlight regarding CLT's environmental benefits?",
+            "question_ja": "CLTの環境上の利点に関して、建設関係者はどのような条件を強調しているか。",
+            "choices": [
+              "Buildings must be limited to fewer than five stories.",
+              "The timber must come from certified, sustainably managed forests.",
+              "All steel fasteners must be eliminated from prefabricated panels.",
+              "Construction sites must generate their own renewable electricity."
+            ],
+            "choices_ja": [
+              "建物は5階建て未満に制限されなければならない。",
+              "木材は認証を受けた持続可能な管理森林から調達されなければならない。",
+              "事前製作パネルからすべての鋼製留め具を排除しなければならない。",
+              "建設現場で独自の再生可能電力を発電しなければならない。"
+            ],
+            "answer": 2,
+            "explanation": "最終文で、CLTの環境面での有望性は認証された持続可能な管理森林からの調達に全面的にかかっている（depends entirely on sourcing lumber from certified, sustainably managed forests）と強調されています。2が正解です。",
+            "key_vocab": [
+              {
+                "en": "dimensional stability",
+                "ja": "寸法安定性",
+                "pos": "名詞"
+              },
+              {
+                "en": "insulating",
+                "ja": "断熱の、絶縁の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "The Rosetta Stone and the Breakthrough in Deciphering Hieroglyphs",
+        "speaker_gender": "female",
+        "passage": "For more than fourteen centuries after the last ancient Egyptian temples closed, scholars could admire carved hieroglyphs yet had no reliable way to read them. Many European thinkers mistakenly assumed that every symbol represented a purely philosophical idea rather than spoken sounds. The turning point came in 1799, when French soldiers uncovered the Rosetta Stone—a dark granite slab bearing the same royal decree in three scripts: ancient Greek, Egyptian Demotic, and hieroglyphs. Because scholars already read ancient Greek fluently, the stone offered a crucial bridge. Still, decoding the hieroglyphs took over two decades. Building on insights from English physicist Thomas Young, French linguist Jean-François Champollion realized in 1822 that hieroglyphs combined both phonetic signs representing sounds and pictorial signs conveying meanings. Drawing on his deep mastery of Coptic—the surviving liturgical descendant of ancient Egyptian—Champollion unlocked an entire civilization's written record.",
+        "passage_ja": "最後の古代エジプト神殿が閉鎖されてから14世紀以上のあいだ、学者たちは刻まれたヒエログリフを鑑賞できても、それを確実に解読する手段を持たなかった。多くのヨーロッパの思想家は、すべての記号が話し言葉の音ではなく純粋に哲学的な観念を表していると誤解していた。転機は1799年、フランス軍兵士がロゼッタ・ストーン――古代ギリシャ文字、エジプト民衆文字（デモティック）、そしてヒエログリフという3つの書体で同一の王令が刻まれた暗い花崗岩の石碑――を発見したときに訪れた。学者たちはすでに古代ギリシャ語を流暢に読めたため、この石碑は極めて重要な架け橋となった。それでもヒエログリフの解読には20年以上を要した。イギリスの物理学者トマス・ヤングの知見を発展させ、フランスの言語学者ジャン＝フランソワ・シャンポリオンは1822年、ヒエログリフが音を表す表音記号と意味を伝える絵文字的記号の双方を組み合わせていることを見抜いた。古代エジプト語の典礼上の末裔として残っていたコプト語への深い習熟を活かし、シャンポリオンは一文明全体の文字記録の扉を開いたのである。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What misconception delayed the decipherment of Egyptian hieroglyphs for centuries?",
+            "question_ja": "何世紀ものあいだエジプトのヒエログリフ解読を遅らせた誤解とは何か。",
+            "choices": [
+              "The belief that hieroglyphic symbols conveyed only abstract ideas and not sounds.",
+              "The assumption that the Rosetta Stone was written in three unrelated laws.",
+              "The view that ancient Greek scholars had destroyed all Egyptian manuscripts.",
+              "The claim that Coptic was unrelated to ancient Mediterranean languages."
+            ],
+            "choices_ja": [
+              "ヒエログリフの記号は音ではなく抽象的な観念だけを伝えているという思い込み。",
+              "ロゼッタ・ストーンには無関係な3つの法律が書かれているという前提。",
+              "古代ギリシャの学者がすべてのエジプト写本を破壊したという見解。",
+              "コプト語は古代地中海言語とは無関係だという主張。"
+            ],
+            "answer": 1,
+            "explanation": "冒頭で、多くのヨーロッパの思想家が「すべての記号は話し言葉の音ではなく純粋に哲学的な観念を表す」と誤って思い込んでいた（mistakenly assumed that every symbol represented a purely philosophical idea rather than spoken sounds）と述べています。よって1が正解です。",
+            "key_vocab": [
+              {
+                "en": "decree",
+                "ja": "布告、王令",
+                "pos": "名詞"
+              },
+              {
+                "en": "phonetic",
+                "ja": "表音の、音声の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How did Champollion's knowledge of Coptic assist his 1822 breakthrough?",
+            "question_ja": "シャンポリオンのコプト語に関する知識は1822年の画期的発見にどう役立ったか。",
+            "choices": [
+              "It enabled him to translate ancient Greek decrees for the first time.",
+              "It proved that hieroglyphs were invented by French linguists.",
+              "It connected the phonetic signs to a surviving descendant of ancient Egyptian.",
+              "It showed that Thomas Young's earlier observations were completely invalid."
+            ],
+            "choices_ja": [
+              "古代ギリシャ語の王令を初めて翻訳することを可能にした。",
+              "ヒエログリフがフランス人言語学者によって考案されたことを証明した。",
+              "表音記号を古代エジプト語の生き残った末裔と結びつける手がかりになった。",
+              "トマス・ヤングの以前の観察が完全に誤りであることを示した。"
+            ],
+            "answer": 3,
+            "explanation": "コプト語は「古代エジプト語の生き残った典礼上の末裔（the surviving liturgical descendant of ancient Egyptian）」であり、シャンポリオンはその深い知識を用いてヒエログリフの音と意味の仕組みを解き明かしました。よって3が正解です。",
+            "key_vocab": [
+              {
+                "en": "liturgical",
+                "ja": "典礼の、礼拝式の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "decipher",
+                "ja": "解読する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Bioacoustics: Listening to the Health of Tropical Forests",
+        "speaker_gender": "male",
+        "passage": "Measuring whether a recovering tropical forest is truly regaining its biodiversity has traditionally required teams of specialists to hike through dense terrain, trapping insects and logging bird sightings by hand. Because such field surveys are expensive and labor-intensive, conservation groups can rarely repeat them frequently across vast reserves. Today, ecologists are turning to bioacoustics—placing weatherproof audio recorders high in forest canopies to capture the continuous soundscape of frogs, insects, birds, and mammals. Rather than having researchers listen to thousands of hours of recordings manually, machine-learning software converts the audio into visual frequency patterns and identifies species calls automatically. Beyond tracking wildlife recovery, acoustic networks can also detect chainsaws, gunshots, and unauthorized vehicles in real time, allowing park rangers to intervene before illegal loggers clear large tracts of woodland.",
+        "passage_ja": "回復途上の熱帯雨林が本当に生物多様性を取り戻しているかを測定するには、従来、専門家チームが鬱蒼とした地形を踏破し、手作業で昆虫を採集し鳥の目撃情報を記録する必要があった。こうした現地調査は高額で労力がかかるため、保全団体が広大な保護区全体で頻繁に反復することはめったにできない。今日、生態学者たちは「生物音響学（バイオアコースティクス）」――耐候性の音声録音機を森林の樹冠高くに設置し、カエル・昆虫・鳥・哺乳類の途切れない音の風景（サウンドスケープ）を収録する手法――を活用している。研究者が何千時間もの録音を手作業で聴き返す代わりに、機械学習ソフトウェアが音声を視覚的な周波数パターンへ変換し、種の鳴き声を自動識別する。野生生物の回復を追跡するだけでなく、音響ネットワークはチェーンソーの音、銃声、無許可車両をリアルタイムで検知することもでき、違法伐採業者が広大な森林を切り開く前に公園レンジャーが介入することを可能にしている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why are traditional biodiversity field surveys difficult to conduct frequently?",
+            "question_ja": "従来の生物多様性現地調査を頻繁に実施するのが難しいのはなぜか。",
+            "choices": [
+              "Visual sightings are legally prohibited inside protected reserves.",
+              "They are costly and demand extensive manual labor across rough terrain.",
+              "Tropical insects and frogs rarely make detectable sounds during the day.",
+              "Weatherproof recording devices cannot function in humid forests."
+            ],
+            "choices_ja": [
+              "保護区内での目視観察が法的に禁止されているため。",
+              "費用がかかり、険しい地形全体で膨大な人手を要するため。",
+              "熱帯の昆虫やカエルが日中に検知可能な音をほとんど出さないため。",
+              "耐候性録音機が多湿な森林では機能しないため。"
+            ],
+            "answer": 2,
+            "explanation": "冒頭で、専門家チームが密林を踏破して手作業で調査するのは高額で労働集約的（expensive and labor-intensive）なため頻繁に反復できないと述べられています。2が正解です。",
+            "key_vocab": [
+              {
+                "en": "canopy",
+                "ja": "樹冠、林冠",
+                "pos": "名詞"
+              },
+              {
+                "en": "soundscape",
+                "ja": "音風景、音の環境",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What additional benefit of acoustic monitoring networks is mentioned at the end?",
+            "question_ja": "音響監視ネットワークのさらなる利点として最後に挙げられているものは何か。",
+            "choices": [
+              "They broadcast predator calls to scare away invasive species.",
+              "They measure soil moisture levels beneath recovering canopies.",
+              "They guide ecotourists safely along remote hiking trails.",
+              "They alert rangers quickly to illegal logging or poaching activity."
+            ],
+            "choices_ja": [
+              "外来種を追い払うために捕食者の鳴き声を流すこと。",
+              "回復中の林冠の下の土壌水分量を計測すること。",
+              "遠隔地のハイキングコースに沿ってエコツーリストを安全に案内すること。",
+              "違法伐採や密猟の活動をレンジャーへ迅速に知らせること。"
+            ],
+            "answer": 4,
+            "explanation": "最終文で、チェーンソーや銃声、無許可車両をリアルタイム検知し、違法伐採業者が広大な森林を伐採する前にレンジャーが介入できると述べています。よって4が正解です。",
+            "key_vocab": [
+              {
+                "en": "frequency",
+                "ja": "周波数、頻度",
+                "pos": "名詞"
+              },
+              {
+                "en": "intervene",
+                "ja": "介入する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Community Land Trusts in Aging Rural Towns",
+        "speaker_gender": "female",
+        "passage": "In many depopulating rural towns, vacant houses present a paradoxical problem. Even though overall population is falling, young families and essential workers such as nurses or teachers often struggle to find livable, affordable homes. Many empty dwellings have deteriorated beyond simple repair, while attractive cottages are increasingly purchased by outside investors as seasonal vacation rentals, driving up local housing prices. To counter this trend, several small communities have established community land trusts—nonprofit organizations governed jointly by local residents, municipal representatives, and housing advocates. The trust acquires neglected properties or donated plots, renovates homes to modern energy standards, and sells or leases the buildings while retaining permanent ownership of the underlying land. By capping resale prices when owners eventually move, the trust ensures that renovated housing stays affordable for future generations of local workers.",
+        "passage_ja": "人口減少が進む多くの地方の町では、空き家が逆説的な問題を引き起こしている。総人口は減っているにもかかわらず、若い家族や看護師・教師といった不可欠な働き手が、住みやすく手頃な価格の住宅を見つけるのに苦労することが多いのである。多くの空き家は簡単な修繕では直せないほど劣化している一方、魅力的な一戸建ては域外投資家によって季節限定の別荘や短期貸出物件として買い上げられる傾向が強まり、地元の住宅価格を押し上げている。この流れに対抗するため、いくつかの小さな地域社会は「コミュニティ・ランド・トラスト（地域土地信託）」――地元住民、自治体代表、住宅支援団体が共同運営する非営利組織――を設立した。トラストは放置物件や寄付された土地を取得し、住宅を現代の省エネ基準に改修した上で、底地（土地そのもの）の所有権を恒久的に保持したまま建物のみを売却または賃貸する。所有者がいずれ転出する際の転売価格に上限を設けることで、改修住宅が将来の世代の地元労働者にとっても手頃な価格に保たれるようにしている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why is it still hard for local workers to find affordable housing in some shrinking towns?",
+            "question_ja": "人口減少中の町であっても地元の働き手が手頃な住宅を見つけにくいのはなぜか。",
+            "choices": [
+              "Municipal zoning rules forbid nurses and teachers from buying older cottages.",
+              "Nonprofit trusts have demolished most vacant houses to create public parks.",
+              "Many empty homes are badly deteriorated, while nicer ones are bought as vacation rentals.",
+              "Local landlords refuse to rent properties to families with young children."
+            ],
+            "choices_ja": [
+              "自治体の用途地域規則により看護師や教師が古い一戸建てを購入できないため。",
+              "非営利トラストが公共公園を作るために大半の空き家を解体してしまったため。",
+              "多くの空き家がひどく劣化している一方、状態の良い物件は別荘・短期貸出用に買われているため。",
+              "地元の家主が幼い子どものいる世帯への賃貸を拒んでいるため。"
+            ],
+            "answer": 3,
+            "explanation": "多くの空き家は簡単な修繕を超えた劣化が進む一方、魅力的な物件は域外投資家が季節限定の短期貸出物件として買い上げて価格を押し上げていると説明されています。3が正解です。",
+            "key_vocab": [
+              {
+                "en": "paradoxical",
+                "ja": "逆説的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "dwelling",
+                "ja": "住居、住宅",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How does a community land trust keep homes affordable over the long term?",
+            "question_ja": "コミュニティ・ランド・トラストはどのようにして長期的に住宅を手頃な価格に保っているか。",
+            "choices": [
+              "By keeping ownership of the land and limiting future resale prices.",
+              "By banning outside visitors from staying in the town during peak seasons.",
+              "By requiring municipal governments to pay half of every worker's mortgage.",
+              "By prohibiting homeowners from renovating older dwellings."
+            ],
+            "choices_ja": [
+              "土地の所有権を保持し、将来の転売価格に上限を設けること。",
+              "繁忙期に域外からの訪問客が町に宿泊することを禁止すること。",
+              "すべての労働者の住宅ローンの半額を自治体に負担させること。",
+              "住宅所有者が古い住居を改修することを禁止すること。"
+            ],
+            "answer": 1,
+            "explanation": "土地の所有権を恒久的に保持し（retaining permanent ownership of the underlying land）、転出時の転売価格に上限を設ける（capping resale prices）ことで長期的な手頃さを維持しています。よって1が正解です。",
+            "key_vocab": [
+              {
+                "en": "cap",
+                "ja": "上限を設ける",
+                "pos": "動詞"
+              },
+              {
+                "en": "underlying",
+                "ja": "根底にある、底地の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Why Botanical Illustration Still Matters in Modern Science",
+        "speaker_gender": "male",
+        "passage": "In an era of high-resolution digital cameras and satellite imagery, one might assume that hand-drawn botanical illustration is little more than a charming relic of eighteenth-century exploration. Yet natural history museums and plant taxonomists continue to commission scientific illustrators whenever a new plant species is formally described. The reason lies in what a single photograph cannot easily capture. A camera records only one specific specimen at one fleeting moment, complete with insect bites, uneven lighting, or curled leaves. A skilled botanical illustrator, by contrast, examines dozens of fresh and dried specimens—often under a microscope—to construct a composite portrait that displays roots, buds, open blossoms, and seed pods simultaneously with razor-sharp clarity. Far from being obsolete, these meticulously verified drawings remain essential reference tools for identifying threatened flora and verifying ecological records.",
+        "passage_ja": "高解像度デジタルカメラや衛星画像の時代にあって、手描きの植物細密画（ボタニカル・イラストレーション）は18世紀の探検時代の趣ある遺物にすぎないと思う人もいるかもしれない。しかし、自然史博物館や植物分類学者は、新種の植物が正式に記載されるたびに、今なお科学イラストレーターに作画を依頼し続けている。その理由は、1枚の写真では容易に捉えられない点にある。カメラが記録するのは、虫食い、不均一な光、丸まった葉も含め、ある一瞬におけるただ1つの特定標本にすぎない。対照的に、熟練した植物画家は何十もの生標本や押し葉標本を――しばしば顕微鏡下で――観察し、根、つぼみ、開いた花、種子のさやを同時にくっきりとした明瞭さで描き出した総合的な肖像画を構築する。時代遅れどころか、厳密に検証されたこれらの図譜は、絶滅危惧植物を同定し生態記録を検証するための不可欠な基準資料であり続けている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "According to the speaker, what is a limitation of photography when describing a new plant species?",
+            "question_ja": "話し手によると、新種の植物を記載する際に写真が抱える限界は何か。",
+            "choices": [
+              "Digital cameras distort the true colors of tropical flowers.",
+              "Photographs fade too quickly to be stored in museum archives.",
+              "High-resolution lenses cannot capture microscopic root structures.",
+              "A photo shows only one individual specimen at a single moment, flaws included."
+            ],
+            "choices_ja": [
+              "デジタルカメラは熱帯の花の本当の色を歪めてしまう。",
+              "写真は色あせが速すぎて博物館のアーカイブに保管できない。",
+              "高解像度レンズは微細な根の構造を撮影できない。",
+              "写真は欠点も含め、ある一瞬におけるただ1つの個体標本しか写せない。"
+            ],
+            "answer": 4,
+            "explanation": "カメラは虫食いや不均一な光、丸まった葉も含め、ある一瞬の1標本しか記録できない（records only one specific specimen at one fleeting moment, complete with insect bites...）と説明されています。4が正解です。",
+            "key_vocab": [
+              {
+                "en": "taxonomist",
+                "ja": "分類学者",
+                "pos": "名詞"
+              },
+              {
+                "en": "fleeting",
+                "ja": "つかの間の、一瞬の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How does a skilled botanical illustrator produce a scientific reference drawing?",
+            "question_ja": "熟練した植物画家はどのようにして科学的な基準図譜を制作するか。",
+            "choices": [
+              "By digitally editing a single photograph to remove damaged leaves.",
+              "By studying many specimens to combine all key life stages clearly in one image.",
+              "By sketching plants exclusively in their wild habitats without microscopes.",
+              "By copying historical illustrations from eighteenth-century expedition logs."
+            ],
+            "choices_ja": [
+              "1枚の写真をデジタル編集して傷んだ葉を取り除くことによって。",
+              "多数の標本を観察し、すべての主要な生育段階を1枚の図に明瞭に統合することによって。",
+              "顕微鏡を使わずに野生の生息地だけで植物をスケッチすることによって。",
+              "18世紀の探検記録にある歴史的図版を模写することによって。"
+            ],
+            "answer": 2,
+            "explanation": "多数の生標本・乾燥標本を顕微鏡下などで観察し、根・つぼみ・花・種子のさやを同時に明瞭に示す総合的な図（composite portrait）を構築すると述べています。2が正解です。",
+            "key_vocab": [
+              {
+                "en": "composite",
+                "ja": "合成の、総合的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "meticulously",
+                "ja": "細心の注意を払って、綿密に",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a graduate student who wants to attend Friday's workshop on peptide synthesis at the Biotechnology Building. You completed the university's basic lab safety course last year, but you have not yet registered online for this specific workshop.",
+        "situation_ja": "あなたは大学院生で、バイオテクノロジー棟で金曜日に開催されるペプチド合成ワークショップに参加したいと考えている。昨年、大学の基礎実験室安全講習は修了しているが、今回のワークショップ自体のオンライン登録はまだ済ませていない。",
+        "question": "What should you do to attend Friday's workshop?",
+        "question_ja": "金曜日のワークショップに参加するために、あなたは何をすべきか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Molecular Research Center. Friday's hands-on workshop on peptide synthesis is nearly full, and online registration closed at noon today. However, we hold five standby seats for graduate students and postdoctoral fellows. Because our clean-room policy changed this semester, even participants who passed last year's basic safety course must watch a fifteen-minute updated briefing video online and print the completion code. To claim a standby seat, bring your student ID and printed code to Room 204 by 8:30 a.m. Friday—thirty minutes before the session begins. Please note that walk-ins without the updated code cannot be admitted.",
+        "announcement_ja": "分子研究センターにお電話いただきありがとうございます。金曜日のペプチド合成実習ワークショップはほぼ満席で、オンライン登録は本日正午に締め切られました。ただし、大学院生および博士研究員向けにキャンセル待ち枠を5席確保しています。今学期からクリーンルーム規定が変更されたため、昨年の基礎安全講習に合格した参加者であっても、オンラインで15分間の改訂版説明動画を視聴し、修了コードを印刷する必要があります。キャンセル待ち席を確保するには、金曜日午前8時30分――開始30分前――までに学生証と印刷したコードを204号室へお持ちください。改訂版コードのない当日参加は入場できませんのでご注意ください。",
+        "choices": [
+          "Complete online registration today and arrive at 9:00 a.m. Friday.",
+          "Watch the updated safety video, print the code, and report to Room 204 by 8:30 a.m. Friday.",
+          "Bring last year's safety certificate directly to the clean room at 9:00 a.m. Friday.",
+          "Retake the full basic lab safety course before requesting a standby seat."
+        ],
+        "choices_ja": [
+          "本日中にオンライン登録を完了し、金曜日午前9時に到着する。",
+          "改訂版安全動画を視聴してコードを印刷し、金曜日午前8時30分までに204号室へ行く。",
+          "昨年の安全講習修了証を金曜日午前9時にクリーンルームへ直接持参する。",
+          "キャンセル待ち席を申し込む前に、基礎実験室安全講習の全課程を再受講する。"
+        ],
+        "answer": 2,
+        "explanation": "オンライン登録はすでに正午に終了していますが、大学院生用のキャンセル待ち枠が5席あります。昨年基礎講習を終えていても15分の改訂版動画を視聴して修了コードを印刷し、金曜午前8時30分までに学生証とともに204号室へ持参する必要があります。よって2が正解です。",
+        "key_vocab": [
+          {
+            "en": "standby seat",
+            "ja": "キャンセル待ち席",
+            "pos": "名詞"
+          },
+          {
+            "en": "walk-in",
+            "ja": "予約なしの当日参加者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You live on Elm Street and normally park your car in the driveway. On Tuesday morning, you need to drive to a medical appointment at 10:00 a.m., and you are listening to a recorded update from the city water department.",
+        "situation_ja": "あなたはエルム通りに住んでおり、普段は自宅の私道に車を停めている。火曜日の午前10時の診察に車で行く必要があり、市水道局の録音案内を聞いている。",
+        "question": "What should you do so you can drive to your appointment on Tuesday morning?",
+        "question_ja": "火曜日の朝に診察へ車で行けるようにするため、あなたは何をすべきか。",
+        "speaker_gender": "male",
+        "announcement": "This is an automated notice from the Municipal Water Department regarding water main replacement on Elm Street. Excavators will block residential driveways between 8:00 a.m. and 4:00 p.m. on Tuesday and Wednesday, so vehicles left in driveways cannot exit during work hours. Residents who need their cars on Tuesday must move them to the Civic Library lot before 7:30 a.m. Tuesday and display the yellow resident hangtag mailed last week. If you misplaced your tag, please do not park at the library, as towing is enforced—instead, use the free municipal shuttle departing from Elm Corner every twenty minutes starting at 8:15 a.m.",
+        "announcement_ja": "市水道局から、エルム通りの水道本管交換工事に関する自動案内です。火曜日と水曜日の午前8時から午後4時まで、掘削重機が住宅の私道出入口を塞ぐため、私道に残された車両は作業時間中に退出できません。火曜日に車が必要な住民の方は、火曜日午前7時30分までに市立図書館駐車場へ車を移動し、先週郵送された黄色の住民用吊り下げ許可証を掲示してください。許可証を紛失された方は、レッカー移動が実施されますので図書館には駐車せず、午前8時15分から20分おきにエルム角から発車する無料市営シャトルをご利用ください。",
+        "choices": [
+          "Leave your car in the driveway and ask the crew to move the excavator at 9:30 a.m.",
+          "Park in the Civic Library lot after 8:00 a.m. Tuesday without displaying any tag.",
+          "Take the municipal shuttle from Elm Corner because driving is banned on Tuesday.",
+          "Move your car to the Civic Library lot before 7:30 a.m. Tuesday with your yellow resident tag."
+        ],
+        "choices_ja": [
+          "車を私道に残したまま、午前9時30分に作業員へ重機をどかしてもらうよう頼む。",
+          "火曜日午前8時以降に、許可証を掲示せず市立図書館駐車場に停める。",
+          "火曜日は運転が禁止されているため、エルム角から市営シャトルに乗る。",
+          "火曜日午前7時30分までに、黄色の住民許可証を掲示して市立図書館駐車場へ車を移動する。"
+        ],
+        "answer": 4,
+        "explanation": "午前8時〜午後4時は私道から出庫できないため、火曜朝に車で出かけるには午前7時30分までに黄色の住民用許可証を掲示して市立図書館駐車場へ車を移動しておく必要があります（許可証を紛失したとの条件は状況文にありません）。したがって4が正解です。",
+        "key_vocab": [
+          {
+            "en": "water main",
+            "ja": "水道本管",
+            "pos": "名詞"
+          },
+          {
+            "en": "excavator",
+            "ja": "掘削機、ショベルカー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are an aspiring literary translator applying for the Summer Translation Fellowship, and you want to be considered for the travel stipend as well. You are listening to an information hotline run by the Cultural Exchange Foundation.",
+        "situation_ja": "あなたは文学翻訳家志望者で、夏季翻訳フェローシップに応募しようとしており、旅費奨励金の選考対象にも入りたいと考えている。文化交流財団の案内ホットラインを聞いている。",
+        "question": "What must you submit by April 10?",
+        "question_ja": "4月10日までに何を提出しなければならないか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Cultural Exchange Foundation fellowship line. Applications for our Summer Translation Fellowship are open until April 20. Every applicant must upload a ten-page sample translation along with the original text and a brief commentary. Please note an important distinction: while general applicants have until April 20, anyone wishing to be considered for our international travel stipend must submit the complete application package—plus one academic or editorial reference letter—no later than April 10. Applicants who miss the April 10 cutoff may still apply for the unpaid workshop track through April 20, though stipend requests cannot be added afterward.",
+        "announcement_ja": "文化交流財団フェローシップ案内ダイヤルへようこそ。夏季翻訳フェローシップの応募は4月20日まで受け付けています。すべての応募者は、10ページの試訳、原文テキスト、および簡潔な解説をアップロードする必要があります。重要な違いにご注意ください。一般応募の締切は4月20日ですが、国際旅費奨励金の選考対象を希望される方は、4月10日までに一式の応募書類に加えて、学術界または編集分野からの推薦状1通を提出しなければなりません。4月10日の締切を過ぎた応募者も4月20日まで無給ワークショップ枠へ応募できますが、後から奨励金申請を追加することはできません。",
+        "choices": [
+          "The full application package and one reference letter.",
+          "Only the ten-page translation sample, with the reference letter due April 20.",
+          "A travel budget estimate before uploading the sample translation later.",
+          "Two editorial reference letters and a published book."
+        ],
+        "choices_ja": [
+          "応募書類一式と推薦状1通。",
+          "10ページの試訳のみ（推薦状は4月20日締切）。",
+          "旅費予算見積書のみ（試訳は後日アップロード）。",
+          "編集者からの推薦状2通と既刊書籍1冊。"
+        ],
+        "answer": 1,
+        "explanation": "旅費奨励金の選考対象に入るには、一般締切の4月20日ではなく4月10日までに「応募書類一式（complete application package）」に加えて「学術界または編集分野からの推薦状1通（one academic or editorial reference letter）」を提出する必要があります。よって1が正解です。",
+        "key_vocab": [
+          {
+            "en": "aspiring",
+            "ja": "〜を志望する、目指している",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cutoff",
+            "ja": "締切、打ち切り期限",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are visiting Heron Marsh National Reserve this Saturday morning with a group of four friends. You want to see migratory shorebirds on a guided tour, and you are listening to a ranger's morning announcement at the visitor center.",
+        "situation_ja": "あなたは今週土曜日の朝、4人の友人グループと一緒にヘロン湿地国立保護区を訪れている。ガイド付きツアーで渡り鳥のシギ・チドリ類を見たいと考えており、ビジターセンターでレンジャーの朝の案内を聞いている。",
+        "question": "What should your group do to join a guided birding tour this morning?",
+        "question_ja": "今朝ガイド付きバードウォッチング・ツアーに参加するため、あなたのグループは何をすべきか。",
+        "speaker_gender": "male",
+        "announcement": "Good morning, visitors, and welcome to Heron Marsh National Reserve. Due to high spring tides and shorebird nesting, the East Boardwalk is closed to all foot traffic through Sunday, and the 9:30 a.m. boardwalk walk has been canceled. Instead, rangers are leading small-group viewing tours from the North Observation Tower at 10:00 a.m. and 11:15 a.m. Because tower space is limited to twelve people per session, groups of four or more cannot simply line up at the trailhead; one member must pick up free timed passes at the information desk inside the hall. Binoculars are available to borrow at the tower itself.",
+        "announcement_ja": "おはようございます、ヘロン湿地国立保護区へようこそ。春の大潮とシギ・チドリ類の営巣のため、東側木道は日曜日まで全面歩行通行止めとなっており、午前9時30分の木道ツアーは中止となりました。代わりに、午前10時と午前11時15分に北観察塔からレンジャーによる少人数観察ツアーを実施します。観察塔の収容人数は各回12名に制限されているため、4名以上のグループは登山口にそのまま並ぶことはできません。代表者1名が館内のインフォメーションデスクで無料の時間指定パスを受け取ってください。双眼鏡は観察塔そのもので貸し出しています。",
+        "choices": [
+          "Walk directly to the East Boardwalk before 9:30 a.m.",
+          "Line up together at the North Observation Tower trailhead at 10:00 a.m.",
+          "Have one group member collect free timed passes at the indoor information desk.",
+          "Rent binoculars at the information desk before signing up for the afternoon tour."
+        ],
+        "choices_ja": [
+          "午前9時30分前に東側木道へ直接歩いて行く。",
+          "午前10時に北観察塔の入口に全員で並んで待つ。",
+          "グループの代表者1名が館内のインフォメーションデスクで無料の時間指定パスを受け取る。",
+          "午後のツアーに申し込む前にインフォメーションデスクで双眼鏡を借りる。"
+        ],
+        "answer": 3,
+        "explanation": "あなたと友人4人の計5名（4名以上のグループ）であるため、入口に直接並ぶことはできず、代表者1名が館内インフォメーションデスクで無料の時間指定パスを受け取る（one member must pick up free timed passes at the information desk inside the hall）必要があります。よって3が正解です。",
+        "key_vocab": [
+          {
+            "en": "shorebird",
+            "ja": "シギ・チドリ類（水鳥）",
+            "pos": "名詞"
+          },
+          {
+            "en": "trailhead",
+            "ja": "遊歩道・登山道の入口",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a visiting historian who wants to examine a fragile seventeenth-century botanical atlas at the University Rare Book Library tomorrow. You already hold a valid visitor reader card, and you need high-resolution digital copies of three plates.",
+        "situation_ja": "あなたは客員歴史学者で、明日、大学貴重書図書館で17世紀の傷みやすい植物図譜を閲覧したいと考えている。有効な来館者閲覧カードはすでに持っており、3枚の図版の高解像度デジタル複製も必要としている。",
+        "question": "What should you do regarding the digital copies you need?",
+        "question_ja": "必要なデジタル複製に関して、あなたは何をすべきか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the University Rare Book Library. Visiting scholars with an active reader card may reserve reading-room seats online up to two hours before arrival. Please remember that personal smartphones and handheld cameras are strictly prohibited when consulting volumes printed before 1700, as even flash-free handling can damage brittle bindings. If you require high-resolution scans of specific pages or botanical plates, submit a digitization request form at the reference counter after inspecting the volume. Our conservation staff typically delivers files by email within five business days for a modest per-page fee, and requests for up to five plates qualify for next-day expedited processing.",
+        "announcement_ja": "大学貴重書図書館にお電話いただきありがとうございます。有効な閲覧カードをお持ちの客員研究者は、来館の2時間前までオンラインで閲覧席を予約できます。1700年以前に印刷された書籍を閲覧する際、個人のスマートフォンや手持ちカメラの使用は厳禁ですのでご注意ください。フラッシュを使わなくても、脆い装丁を傷めるおそれがあるためです。特定のページや植物図版の高解像度スキャンが必要な場合は、書籍を閲覧した後にレファレンスカウンターでデジタル化申請書を提出してください。保存担当スタッフが通常5営業日以内に1ページあたりの少額手数料でメール送付しますが、5枚以下の図版申請であれば翌日の特急処理の対象となります。",
+        "choices": [
+          "Photograph the three plates carefully using your smartphone with the flash turned off.",
+          "Inspect the atlas first and then submit a digitization request form at the reference counter.",
+          "Wait five business days after requesting a visitor card before entering the reading room.",
+          "Pay an extra fee online today because three plates do not qualify for expedited processing."
+        ],
+        "choices_ja": [
+          "フラッシュをオフにしてスマートフォンで3枚の図版を慎重に撮影する。",
+          "まず図譜を閲覧し、その後レファレンスカウンターでデジタル化申請書を提出する。",
+          "閲覧室に入る前に、来館者カード申請後5営業日待つ。",
+          "図版3枚は特急処理の対象外であるため、本日オンラインで追加料金を支払う。"
+        ],
+        "answer": 2,
+        "explanation": "1700年以前の書籍はフラッシュなしでも個人撮影が厳禁であり、高解像度スキャンが必要な場合は「書籍を閲覧した後にレファレンスカウンターでデジタル化申請書を提出する（submit a digitization request form at the reference counter after inspecting the volume）」よう案内されています。よって2が正解です。",
+        "key_vocab": [
+          {
+            "en": "brittle",
+            "ja": "脆い、壊れやすい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "expedited",
+            "ja": "迅速化された、特急の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ]
+  }
+}

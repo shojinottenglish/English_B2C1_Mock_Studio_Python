@@ -1,0 +1,2318 @@
+{
+  "exam_id": "exam_15",
+  "exam_number": 15,
+  "title": "第15回 大学中級レベル英語 模擬試験",
+  "theme_tag": "核融合エネルギー研究・デジタルデトックスと集中力・中世のギルド制度と経済・希少金属リサイクル",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Rapid expansion of electric-vehicle fleets and wind turbines could swiftly (   ) accessible cobalt and neodymium reserves unless industrial recycling scales up.",
+        "choices": [
+          "deplete",
+          "replenish",
+          "fabricate",
+          "nurture"
+        ],
+        "answer": 1,
+        "translation": "産業規模のリサイクルが拡大しない限り、電気自動車群と風力タービンの急速な普及は採掘可能なコバルトおよびネオジムの埋蔵量をたちまち枯渇させかねない。",
+        "explanation": "deplete は「（資源・貯蔵・体力など）を枯渇させる、使い果たす」。希少金属の埋蔵量を枯渇させる文脈に最適。replenish（補充する）、fabricate（捏造・製造する）、nurture（育てる）は不適。",
+        "key_vocab": [
+          {
+            "en": "deplete",
+            "ja": "枯渇させる、激減させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "reserve",
+            "ja": "埋蔵量、備蓄",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "For over seventy years, plasma physicists have sought to (   ) the same hydrogen fusion reactions that power the sun for clean terrestrial electricity.",
+        "choices": [
+          "neglect",
+          "harness",
+          "forfeit",
+          "obstruct"
+        ],
+        "answer": 2,
+        "translation": "70年以上にわたり、プラズマ物理学者たちは太陽の動力源と同じ水素核融合反応をクリーンな地上発電のために制御・活用しようと探究してきた。",
+        "explanation": "harness は「（自然力・エネルギー・技術など）を制御して利用する、活用する」。エネルギー開発文脈の定番動詞。neglect（怠る）、forfeit（失う）、obstruct（妨げる）は不適。",
+        "key_vocab": [
+          {
+            "en": "harness",
+            "ja": "（エネルギーなどを）利用する、活用する",
+            "pos": "動詞"
+          },
+          {
+            "en": "terrestrial",
+            "ja": "地球の、地上の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Cognitive psychologists warn that frequent smartphone alert chimes significantly (   ) deep reading comprehension even when students ignore the screen.",
+        "choices": [
+          "accelerate",
+          "validate",
+          "impede",
+          "rectify"
+        ],
+        "answer": 3,
+        "translation": "認知心理学者は、学生が画面を無視していたとしても、頻繁なスマートフォンの通知音が深い読解力を著しく妨げると警告している。",
+        "explanation": "impede は「（進行・理解・成長など）を妨げる、阻害する」。通知音が深い読解を妨げる文脈にぴったり。accelerate（加速させる）、validate（妥当性を証明する）、rectify（是正する）は不適。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、阻害する",
+            "pos": "動詞"
+          },
+          {
+            "en": "alert chime",
+            "ja": "通知音",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "By the fourteenth century, wealthy wool merchants in Florence had managed to (   ) political influence across city councils, setting export tariffs and quality rules.",
+        "choices": [
+          "relinquish",
+          "scatter",
+          "disguise",
+          "consolidate"
+        ],
+        "answer": 4,
+        "translation": "14世紀までに、フィレンツェの富裕な羊毛商人は市議会全体にわたる政治的影響力を強固に統合し、輸出関税や品質規則を定めるまでになっていた。",
+        "explanation": "consolidate は「（権力・地位・事業など）を統合して強固にする、固める」。中世ギルドが政治権力を固めた歴史文脈に最適。relinquish（放棄する）、scatter（散らす）、disguise（偽装する）は不適。",
+        "key_vocab": [
+          {
+            "en": "consolidate",
+            "ja": "統合する、強固にする",
+            "pos": "動詞"
+          },
+          {
+            "en": "tariff",
+            "ja": "関税",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Specialized chemical recyclers can now (   ) over ninety-five percent of gold, palladium, and rare-earth magnets from discarded server circuit boards.",
+        "choices": [
+          "salvage",
+          "squander",
+          "contaminate",
+          "dismiss"
+        ],
+        "answer": 1,
+        "translation": "専門の化学リサイクル業者は現在、廃棄されたサーバー基板から金、パラジウム、希土類磁石の95％以上を回収・救出することができる。",
+        "explanation": "salvage は「（廃棄物・難破船・危機から）価値あるものを回収する、救い出す」。電子廃棄物から希少金属を回収する文脈に最適。squander（浪費する）、contaminate（汚染する）、dismiss（却下する）は不適。",
+        "key_vocab": [
+          {
+            "en": "salvage",
+            "ja": "回収する、救い出す",
+            "pos": "動詞"
+          },
+          {
+            "en": "circuit board",
+            "ja": "回路基板",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Growing geopolitical (   ) of refined gallium and germanium has prompted electronics manufacturers to redesign chips around alternative raw materials.",
+        "choices": [
+          "abundance",
+          "courtesy",
+          "serenity",
+          "scarcity"
+        ],
+        "answer": 4,
+        "translation": "精製ガリウムおよびゲルマニウムの地政学的な希少性・不足の高まりを受け、電子機器メーカーは代替原料を用いたチップ再設計を進めている。",
+        "explanation": "scarcity は「不足、希少性、欠乏」。資源不足により代替材料へ移行する文脈に一致。abundance（豊富）、serenity（静穏）、courtesy（礼儀）は不適。",
+        "key_vocab": [
+          {
+            "en": "scarcity",
+            "ja": "不足、希少性",
+            "pos": "名詞"
+          },
+          {
+            "en": "geopolitical",
+            "ja": "地政学的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Medieval craft guilds maintained a strict local (   ) over trades such as silversmithing and weaving, fining any unlicensed artisan who sold goods inside city walls.",
+        "choices": [
+          "altruism",
+          "chaos",
+          "monopoly",
+          "apology"
+        ],
+        "answer": 3,
+        "translation": "中世の同業組合（ギルド）は銀細工や織物などの職種に対して厳格な地域独占を維持し、城壁内で商品を売る無免許の職人に罰金を科していた。",
+        "explanation": "monopoly は「独占、専売」で monopoly over ... の形をとる。ギルドの市場独占を表す重要名詞。altruism（利他主義）、chaos（混沌）、apology（謝罪）は不適。",
+        "key_vocab": [
+          {
+            "en": "monopoly",
+            "ja": "独占、専売",
+            "pos": "名詞"
+          },
+          {
+            "en": "unlicensed",
+            "ja": "無免許の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Holding superheated plasma in stable magnetic (   ) for more than a few minutes remains one of the toughest engineering hurdles inside a tokamak reactor.",
+        "choices": [
+          "prejudice",
+          "fatigue",
+          "ornament",
+          "equilibrium"
+        ],
+        "answer": 4,
+        "translation": "超高温プラズマを数分以上にわたり安定した磁気平衡状態に保持することは、トカマク型炉において最も困難な工学的障壁の一つであり続けている。",
+        "explanation": "equilibrium は「平衡、均衡、釣り合い状態」。物理学・経済学の重要学術語。prejudice（偏見）、fatigue（疲労）、ornament（装飾）は不適。",
+        "key_vocab": [
+          {
+            "en": "equilibrium",
+            "ja": "平衡、均衡",
+            "pos": "名詞"
+          },
+          {
+            "en": "superheated",
+            "ja": "超高温に加熱された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "After several startups exaggerated timelines for commercial fusion power, independent peer review became vital to restore scientific (   ) among skeptical investors.",
+        "choices": [
+          "credibility",
+          "hostility",
+          "triviality",
+          "fragility"
+        ],
+        "answer": 1,
+        "translation": "複数のスタートアップが商用核融合発電の時期を誇張した後、懐疑的な投資家の間で科学的信頼性を回復するために独立査読が不可欠となった。",
+        "explanation": "credibility は「信頼性、信用」。restore scientific credibility（科学的信頼性を回復する）は学術・報道英語の定番。hostility（敵意）、triviality（些細さ）、fragility（脆さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "credibility",
+            "ja": "信頼性、信用",
+            "pos": "名詞"
+          },
+          {
+            "en": "exaggerate",
+            "ja": "誇張する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "When guild workshops generated an unexpected seasonal (   ) of dyed linen, town officials arranged overland trade convoys to sell the extra cloth at regional fairs.",
+        "choices": [
+          "deficit",
+          "remnant",
+          "handicap",
+          "surplus"
+        ],
+        "answer": 4,
+        "translation": "ギルドの工房が染色リネンの予想外の季節的余剰を生み出したとき、町の役人は余った布を地方の大市で売るため陸路交易隊を手配した。",
+        "explanation": "surplus は「余剰、黒字、過剰分」。直後の the extra cloth（余った布）と対応する。deficit（不足・赤字）、handicap（不利）、remnant（残りかす）は不適。",
+        "key_vocab": [
+          {
+            "en": "surplus",
+            "ja": "余剰、余り",
+            "pos": "名詞"
+          },
+          {
+            "en": "convoy",
+            "ja": "護送隊、交易隊",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because magnetic turbulence can make fusion plasma behave in an (   ) manner, engineers now use high-speed machine-learning controllers to adjust coil currents every millisecond.",
+        "choices": [
+          "orderly",
+          "serene",
+          "erratic",
+          "courteous"
+        ],
+        "answer": 3,
+        "translation": "磁気乱流によって核融合プラズマが不規則・不安定な振る舞いをし得るため、技術者たちは現在、毎ミリ秒コイル電流を調整する高速機械学習制御装置を用いている。",
+        "explanation": "erratic は「不規則な、気まぐれな、予測不能な」。プラズマの不安定な挙動を表すのに最適。orderly（秩序ある）、serene（穏やかな）、courteous（礼儀正しい）は不適。",
+        "key_vocab": [
+          {
+            "en": "erratic",
+            "ja": "不規則な、不安定な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "turbulence",
+            "ja": "乱流、混乱",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "While recovering rare metals from discarded wind-turbine blades is chemically possible, high energy costs mean the process is not yet economically (   ) at small local plants.",
+        "choices": [
+          "futile",
+          "trivial",
+          "hostile",
+          "feasible"
+        ],
+        "answer": 4,
+        "translation": "廃棄された風力タービンブレードから希少金属を回収することは化学的には可能だが、高いエネルギーコストのため小規模な地域工場ではまだ経済的に実現可能ではない。",
+        "explanation": "feasible は「実行可能な、実現可能な」。economically feasible（経済的に成り立つ・実現可能な）は頻出表現。futile（無益な）、trivial（些細な）、hostile（敵対的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "feasible",
+            "ja": "実現可能な、実行可能な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "discarded",
+            "ja": "廃棄された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Trace quantities of indium and tantalum have become (   ) to modern touchscreens and micro-capacitors, leaving manufacturers exposed whenever mines disrupt shipments.",
+        "choices": [
+          "indispensable",
+          "redundant",
+          "negligible",
+          "obsolete"
+        ],
+        "answer": 1,
+        "translation": "微量のインジウムとタンタルは現代のタッチスクリーンや小型コンデンサにとって不可欠となっており、鉱山が出荷を止めるたびにメーカーは脆弱な立場に置かれる。",
+        "explanation": "indispensable to ... は「〜にとって不可欠な、なくてはならない」。希少金属の重要性を述べる文脈に完璧。redundant（余分な）、negligible（無視できる）、obsolete（時代遅れの）は不適。",
+        "key_vocab": [
+          {
+            "en": "indispensable",
+            "ja": "不可欠な、なくてはならない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "trace quantity",
+            "ja": "微量",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Surveys of adolescent phone habits suggest that late-night social-media scrolling affects sleep quality (   ) among teens who keep devices beside their pillows.",
+        "choices": [
+          "harmoniously",
+          "disproportionately",
+          "courteously",
+          "scarcely"
+        ],
+        "answer": 2,
+        "translation": "青少年のスマホ習慣調査によると、深夜のSNS閲覧は枕元に端末を置く10代の睡眠の質に不釣り合いなほど大きく（特に強く）影響を与えている。",
+        "explanation": "disproportionately は「不釣り合いに、偏って、著しく」。特定層への影響の大きさを表す論文英語の定番副詞。harmoniously（調和して）、courteously（礼儀正しく）、scarcely（ほとんど〜ない）は不適。",
+        "key_vocab": [
+          {
+            "en": "disproportionately",
+            "ja": "不釣り合いに、著しく偏って",
+            "pos": "副詞"
+          },
+          {
+            "en": "adolescent",
+            "ja": "青少年の、思春期の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Because a ton of discarded mobile phones contains far more gold than a ton of mined ore, 'urban mining' has evolved into a surprisingly (   ) recycling sector.",
+        "choices": [
+          "destitute",
+          "precarious",
+          "lucrative",
+          "clumsy"
+        ],
+        "answer": 3,
+        "translation": "廃棄された携帯電話1トンには採掘された鉱石1トンよりはるかに多くの金が含まれているため、「都市鉱山」は驚くほど収益性の高いリサイクル分野へと発展した。",
+        "explanation": "lucrative は「儲かる、収益性の高い」。高濃度の金回収により採算性の高いビジネスになった文脈に最適。destitute（極貧の）、precarious（不安定な）、clumsy（不器用な）は不適。",
+        "key_vocab": [
+          {
+            "en": "lucrative",
+            "ja": "収益性の高い、儲かる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "ore",
+            "ja": "鉱石",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Historians note that strict guild quality seals helped (   ) long-distance trust among European merchants who rarely met their suppliers face to face.",
+        "choices": [
+          "put up with",
+          "fall back on",
+          "cut down on",
+          "give rise to"
+        ],
+        "answer": 4,
+        "translation": "歴史家たちは、厳格なギルドの品質保証印が、取引先と直接顔を合わせることのめったになかったヨーロッパ商人間の長距離信頼を生み出す助けになったと指摘している。",
+        "explanation": "give rise to は「〜を生み出す、引き起こす」。品質保証印が商業上の信頼を生み出した文脈に最適。put up with（我慢する）、fall back on（頼りにする）、cut down on（削減する）は不適。",
+        "key_vocab": [
+          {
+            "en": "give rise to",
+            "ja": "〜を生み出す、引き起こす",
+            "pos": "熟語"
+          },
+          {
+            "en": "quality seal",
+            "ja": "品質保証印",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Although several compact fusion prototypes show promising test data, energy analysts warn that not every private reactor design will (   ) commercially.",
+        "choices": [
+          "pan out",
+          "turn down",
+          "brush off",
+          "give away"
+        ],
+        "answer": 1,
+        "translation": "複数の小型核融合試作機が有望な試験データを示しているものの、エネルギーアナリストはすべての民間炉設計が商業的にうまくいくわけではないと警告している。",
+        "explanation": "pan out は「（計画・試みなどが）うまくいく、実を結ぶ、成功する」。not every design will pan out commercially（すべての設計が商業的に実を結ぶわけではない）は自然なイディオム。turn down（断る）、brush off（あしらう）、give away（漏らす・配る）は不適。",
+        "key_vocab": [
+          {
+            "en": "pan out",
+            "ja": "うまくいく、実を結ぶ",
+            "pos": "句動詞"
+          },
+          {
+            "en": "prototype",
+            "ja": "試作機、プロトタイプ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "To curb evening mental fatigue, several software teams now encourage engineers to (   ) ninety uninterrupted minutes each morning with chat notifications switched completely off.",
+        "choices": [
+          "run out of",
+          "catch up on",
+          "look down on",
+          "set aside"
+        ],
+        "answer": 4,
+        "translation": "夕方の精神的疲労を抑えるため、複数のソフトウェアチームは現在、毎朝チャット通知を完全に切って邪魔されない90分間を確保するようエンジニアに勧めている。",
+        "explanation": "set aside は「（時間・資金・場所など）を確保する、取り分けておく」。集中時間を確保する文脈にぴったり。run out of（切らす）、look down on（見下す）、catch up on（遅れを取り戻す）は不適。",
+        "key_vocab": [
+          {
+            "en": "set aside",
+            "ja": "（時間・金などを）確保する、取っておく",
+            "pos": "句動詞"
+          },
+          {
+            "en": "uninterrupted",
+            "ja": "中断されない、連続した",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Chasing Star Power: Progress and Hurdles in Nuclear Fusion",
+        "paragraphs": [
+          "Unlike conventional nuclear fission power plants—which split heavy uranium atoms and leave behind long-lived radioactive waste—nuclear fusion generates energy by forcing light hydrogen isotopes together at temperatures exceeding one hundred million degrees Celsius, hotter than the core of the sun. Because hydrogen fuel can be extracted from seawater and fusion reactions automatically fizzle out if anything goes wrong, physicists have pursued fusion for decades as a virtually limitless, meltdown-free, zero-carbon energy source. In December 2022, researchers at the U.S. National Ignition Facility achieved a historic physics milestone by focusing 192 powerful lasers onto a peppercorn-sized fuel capsule and producing more fusion energy from the target than the laser energy delivered to it. That breakthrough proved scientifically that controlled laboratory ignition is no longer ( 19 ) confined to theoretical equations.",
+          "Meanwhile, advances in high-temperature superconducting magnets have revitalized a competing magnetic-confinement approach known as the tokamak, which suspends superheated plasma inside a donut-shaped vacuum chamber. Stronger magnets allow engineers to build far smaller, less expensive reactors than earlier cathedral-sized designs, attracting billions of dollars in private investment alongside international collaborations such as ITER in southern France. ( 20 ), turning a split-second laboratory flash into a reliable commercial power plant requires solving formidable engineering puzzles. Future reactors must withstand relentless bombardment from high-energy neutrons that gradually weaken steel walls, breed their own supply of scarce tritium fuel inside lithium blankets, and capture intense heat continuously to spin steam turbines.",
+          "Consequently, most energy economists caution against treating fusion as a shortcut that excuses slower deployment of wind, solar, and grid storage over the next two decades. Even optimistic roadmaps project that commercial fusion plants will not contribute meaningfully to global electricity grids until the 2040s. Rather than replacing renewables today, fusion research represents a vital long-term insurance policy—one that could eventually ( 21 ) for heavy industry and dense megacities in the second half of the century."
+        ],
+        "paragraph_translations": [
+          "重いウラン原子を分裂させて長寿命の放射性廃棄物を残す従来の核分裂発電所とは異なり、核融合は太陽の中心部より高温な摂氏1億度超の温度で軽い水素同位体同士を融合させることでエネルギーを生み出す。水素燃料は海水から抽出でき、万一異常が生じても融合反応は自動的に停止するため、物理学者たちは事実上無尽蔵で炉心溶融の恐れがないゼロ炭素エネルギー源として何十年も核融合を追い求めてきた。2022年12月、米国立点火施設の研究者たちは192本の強力レーザーを胡椒粒ほどの燃料カプセルに集中させ、標的に照射したレーザーエネルギーを上回る核融合エネルギーを生み出す歴史的節目を達成した。この画期的成果は、制御された実験室での点火がもはや理論方程式の中だけの遠い夢ではないことを科学的に証明した。",
+          "一方、高温超伝導磁石の進歩は、ドーナツ型の真空容器内に超高温プラズマを浮かせる「トカマク」として知られる競合する磁場閉じ込め方式を活性化させた。より強力な磁石により、技術者は従来の大聖堂並みの巨大設計よりはるかに小型で安価な炉を建設できるようになり、南フランスのITERのような国際共同計画と並んで数十億ドル規模の民間投資を引き寄せている。しかし、一瞬の実験室での閃光を信頼できる商業発電所へ変えるには、手ごわい工学的難題を解く必要がある。将来の炉は鉄鋼壁を徐々に劣化させる高エネルギー中性子の絶え間ない照射に耐え、リチウムブランケット内で希少なトリチウム燃料を自ら増殖し、蒸気タービンを回すため強烈な熱を連続回収しなければならない。",
+          "したがって、大半のエネルギー経済学者は、今後20年間の風力・太陽光・蓄電設備の導入を遅らせる口実として核融合を近道扱いすることに警鐘を鳴らしている。楽観的な工程表であっても、商業核融合炉が世界の電力網に大きく貢献するのは2040年代以降と予測されるからだ。今日の再生可能エネルギーを置き換えるのではなく、核融合研究は重要な長期的保険――今世紀後半の重工業と過密大都市向けに安定した脱炭素電力を供給し得る技術――を意味している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "a distant dream",
+              "a reliable commercial grid",
+              "a source of uranium waste",
+              "a danger to seawater supplies"
+            ],
+            "choices_ja": [
+              "遠い夢（絵空事）",
+              "信頼できる商業電力網",
+              "ウラン廃棄物の発生源",
+              "海水資源への危険"
+            ],
+            "answer": 1,
+            "explanation": "2022年の歴史的点火達成を受け、'is no longer ( 19 ) confined to theoretical equations'（もはや理論方程式の中だけに閉じ込められた遠い夢ではない）につながる1「a distant dream」が最適。",
+            "key_vocab": [
+              {
+                "en": "fizzle out",
+                "ja": "立ち消えになる、自然に止まる",
+                "pos": "句動詞"
+              },
+              {
+                "en": "isotope",
+                "ja": "同位体",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "As a direct result of those smaller magnets",
+              "For similar reasons in conventional fission",
+              "Despite this surge in private funding",
+              "In addition to breeding scarce tritium"
+            ],
+            "choices_ja": [
+              "そうした小型磁石の直接的な結果として",
+              "従来の核分裂における同様の理由により",
+              "こうした民間投資の急増にもかかわらず",
+              "希少なトリチウムを増殖させることに加えて"
+            ],
+            "answer": 3,
+            "explanation": "直前で高温超伝導磁石による小型化と数十億ドル規模の民間投資流入を述べた後、空所後で「一瞬の閃光を商業発電所へ変えるには手ごわい工学的難題を解く必要がある」と逆接・課題を続けている。カンマ前に収まる逆接の前置詞句である3「Despite this surge in private funding（こうした民間投資の急増にもかかわらず）」が文法・文脈ともに最適。",
+            "key_vocab": [
+              {
+                "en": "formidable",
+                "ja": "手ごわい、並大抵でない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "bombardment",
+                "ja": "連続照射、砲撃",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "halt wind and solar construction today",
+              "supply steady, carbon-free baseload power",
+              "eliminate the need for superconducting magnets",
+              "increase global reliance on uranium fission"
+            ],
+            "choices_ja": [
+              "今日の風力・太陽光建設を停止させること",
+              "安定した脱炭素ベースロード電力を供給すること",
+              "超伝導磁石の必要性をなくすこと",
+              "ウラン核分裂への世界的依存を高めること"
+            ],
+            "answer": 2,
+            "explanation": "最終文の 'could eventually ( 21 ) for heavy industry and dense megacities in the second half of the century' に最も自然に続くのは2「supply steady, carbon-free baseload power」。",
+            "key_vocab": [
+              {
+                "en": "roadmap",
+                "ja": "工程表、ロードマップ",
+                "pos": "名詞"
+              },
+              {
+                "en": "insurance policy",
+                "ja": "保険（将来への備え）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Reclaiming Focus Through Intentional Digital Detox",
+        "paragraphs": [
+          "The average office worker now checks email, messaging channels, or smartphone notifications dozens of times a day, rarely spending more than fifteen uninterrupted minutes on a single demanding task. While connected devices have revolutionized remote collaboration, cognitive neuroscientists increasingly warn that constant digital switching carries a steep hidden tax. Psychologist Sophie Leroy termed this phenomenon 'attention residue': whenever you pause a complex report to glance briefly at an incoming text, a portion of your working memory remains stuck on that message long after you return to the document. Over an eight-hour workday, these micro-interruptions leave employees feeling mentally drained even when they have ( 22 ) on their highest-priority projects.",
+          "In response, 'digital detox' retreats, phone-free study zones, and screen-time tracking apps have surged in popularity. Yet behavioral studies show that extreme, all-or-nothing unplugging—such as locking away smartphones for a weekend spa getaway—seldom transforms weekday habits once participants return to cluttered inboxes on Monday morning. Sustainable focus appears to depend less on dramatic temporary escapes than on reshaping everyday environmental defaults. ( 23 ), keeping a smartphone in another room during deep writing sessions measurably outperforms simply turning it face-down on a desk, because the mere visual presence of a phone quietly consumes cognitive bandwidth needed to resist checking it.",
+          "Forward-thinking universities and employers are therefore shifting from blaming individual willpower to redesigning shared digital norms. Several European firms have adopted 'right-to-disconnect' policies banning non-urgent evening emails, while libraries and seminar courses increasingly designate device-free reading blocks. By aligning personal habits with collective workplace boundaries, knowledge workers can preserve the genuine conveniences of digital tools while ( 24 ) required for creative synthesis and calm reflection."
+        ],
+        "paragraph_translations": [
+          "平均的なオフィスワーカーは今や1日に何十回もメールやメッセージ、スマホ通知を確認しており、一つの高度な作業に中断なしで15分以上費やすことはめったにない。ネットワーク機器は遠隔協業に革命をもたらしたものの、認知神経科学者は絶え間ないデジタル切り替えが大きな隠れコストを伴うと警告を強めている。心理学者ソフィー・ルロワはこの現象を「注意残留（アテンション・レジデュー）」と名付けた。複雑な報告書を中断して新着メッセージをちらっと見るたび、文書に戻った後も作業記憶の一部がそのメッセージに張り付いたまま残るのだ。8時間勤務を通じてこうした微小中断が積み重なると、最優先プロジェクトではほとんど実質的な進展がないのに、従業員は精神的に消耗しきってしまう。",
+          "これに応じ、「デジタルデトックス」合宿、スマホ禁止の学習エリア、スクリーンタイム管理アプリの人気が急上昇している。しかし行動研究によると、週末の温泉旅行でスマホを鍵付き保管するような極端な全か無かの遮断は、参加者が月曜朝に溢れた受信箱へ戻った後の平日習慣をめったに変えない。持続可能な集中力は、劇的な一時逃避よりも日常環境のデフォルト設定を作り変えることに大きく依存しているようだ。例えば、深い執筆作業中にスマホを別の部屋へ置いておくだけで、机の上に伏せて置く場合を目に見えて上回る成果が出る。スマホが視界にあるだけで、確認衝動を抑えるための認知帯域を静かに消費するからだ。",
+          "そのため先進的な大学や企業は、個人の意志力を責める姿勢から共有のデジタル規範を再設計する方向へと転換している。欧州の複数企業は緊急以外の夜間メールを禁じる「つながらない権利」方針を導入し、図書館や演習授業でも端末禁止の読書時間帯を設ける例が増えている。個人の習慣を集団的な職場の境界線と歩調合わせることで、知識労働者はデジタルツールの真の利便性を保ちつつ、創造的な統合や落ち着いた省察に必要な深い集中の余白を守ることができる。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "completed every task ahead of schedule",
+              "made surprisingly little tangible progress",
+              "turned off all workplace messaging tools",
+              "taken several weekend digital detox retreats"
+            ],
+            "choices_ja": [
+              "すべての業務を予定より早く完了している",
+              "驚くほどわずかな実質的進展しか得ていない",
+              "職場のメッセージツールをすべてオフにしている",
+              "週末のデジタルデトックス合宿に何度か参加している"
+            ],
+            "answer": 2,
+            "explanation": "直前の 'leave employees feeling mentally drained even when they have ( 22 ) on their highest-priority projects' は「最優先課題でほとんど進んでいないのに精神的に疲れ果てる」という逆説を表すため2「made surprisingly little tangible progress」が最適。",
+            "key_vocab": [
+              {
+                "en": "attention residue",
+                "ja": "注意残留（前の作業に意識が残る現象）",
+                "pos": "名詞"
+              },
+              {
+                "en": "drained",
+                "ja": "消耗しきった、疲れ果てた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "On the contrary",
+              "Despite ignoring environmental cues",
+              "For instance",
+              "As a result of weekend retreats"
+            ],
+            "choices_ja": [
+              "それどころか反対に",
+              "環境の手がかりを無視したにもかかわらず",
+              "例えば",
+              "週末合宿の結果として"
+            ],
+            "answer": 3,
+            "explanation": "前文の「日常環境のデフォルト設定を作り変えること（reshaping everyday environmental defaults）」の具体例として、スマホを別室に置く実験結果が続いている。具体例を導く3「For instance」が正解。",
+            "key_vocab": [
+              {
+                "en": "bandwidth",
+                "ja": "（認知的・通信的な）帯域幅、処理余裕",
+                "pos": "名詞"
+              },
+              {
+                "en": "default",
+                "ja": "既定設定、デフォルト環境",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "eliminating remote collaboration software completely",
+              "relying solely on personal willpower after hours",
+              "increasing the speed of incoming text alerts",
+              "protecting the deep mental space"
+            ],
+            "choices_ja": [
+              "遠隔協業ソフトウェアを完全に排除すること",
+              "勤務時間外に個人の意志力のみに頼ること",
+              "着信テキスト通知の速度を上げること",
+              "深い精神的余白を守ること"
+            ],
+            "answer": 4,
+            "explanation": "空所直後の 'required for creative synthesis and calm reflection'（創造的統合と落ち着いた省察に必要な）を修飾する名詞句として4「protecting the deep mental space」が最も自然。",
+            "key_vocab": [
+              {
+                "en": "synthesis",
+                "ja": "統合、総合",
+                "pos": "名詞"
+              },
+              {
+                "en": "norm",
+                "ja": "規範、標準慣行",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Urban Mining: Recovering Rare Metals from Electronic Waste",
+        "paragraphs": [
+          "Every year, humanity discards more than sixty million metric tons of smartphones, laptops, solar inverters, and worn-out industrial motors—a mountain of electronic waste growing five times faster than formal recycling rates. Tucked inside those obsolete gadgets sits an astonishing concentration of critical elements: gold, silver, palladium, cobalt, and rare-earth metals such as neodymium and dysprosium that power electric-vehicle magnets and wind turbines. Whereas commercial gold mines routinely blast and chemically process a full ton of hard rock to yield just three to five grams of gold, a single ton of discarded smartphone circuit boards can contain over two hundred grams. Harvesting these concentrated materials from discarded cities' waste streams is increasingly known as 'urban mining.'",
+          "Beyond its raw economic value, urban mining addresses acute environmental and geopolitical vulnerabilities. Extracting virgin rare-earth ores requires massive open-pit excavations and acid-leaching ponds that often leave radioactive and heavy-metal tailings behind. Moreover, refining capacity for several critical battery and magnet metals is concentrated in just a handful of countries, exposing global clean-energy supply chains to abrupt export curbs or price spikes. Recovering metals domestically from retired electronics shrinks carbon footprints by up to eighty percent compared with primary mining while buffering industries against external supply shocks.",
+          "Yet less than a quarter of global e-waste is currently collected and recycled through formal channels, and recycling rates for rare-earth magnets hover below two percent. The obstacle is rarely chemistry alone; it is product design and collection logistics. Modern smartphones and wireless earbuds glue tiny magnets, copper coils, and lithium cells tightly into sealed plastic casings to achieve sleek water resistance, making manual disassembly prohibitively slow and hazardous. Meanwhile, millions of consumers store old phones indefinitely in desk drawers due to data-privacy fears or lack of convenient drop-off bins.",
+          "Closing this loop requires coordinated policy and engineering shifts. European Union regulations now mandate easily replaceable batteries and standardized charging ports, while robotic disassembly lines use X-ray imaging and solvent-free hydrometallurgy to separate rare-earth alloys cleanly without toxic smelting fumes. Paired with manufacturer take-back incentives and certified data-wiping kiosks, urban mining can transform a hazardous waste crisis into a resilient domestic resource base."
+        ],
+        "paragraph_translations": [
+          "毎年、人類は6,000万メトリックトン以上のスマートフォン、ノートパソコン、太陽光インバーター、老朽化した産業用モーターを廃棄しており、この電子廃棄物の山は正規のリサイクル率の5倍の速さで増え続けている。そうした時代遅れの機器の内部には、金、銀、パラジウム、コバルト、さらに電気自動車の磁石や風力タービンを動かすネオジムやジスプロシウムといった希土類金属などの重要元素が驚くほど高濃度で収まっている。商業金鉱山ではわずか3〜5グラムの金を得るために1トンもの硬岩を爆破・化学処理するのが常だが、廃棄スマホの回路基板1トンには200グラム超の金が含まれ得る。都市の廃棄物からこれら高濃度資源を回収する取り組みは「都市鉱山（アーバンマイニング）」として広く知られるようになった。",
+          "単なる経済的価値を超え、都市鉱山は深刻な環境上および地政学上の脆弱性に対処する。天然の希土類鉱石を採掘するには大規模な露天掘りと酸浸出池が必要であり、放射性物質や重金属を含む鉱滓（こうさい）が残されることが多い。さらに、重要な電池・磁石金属の精錬能力はごく少数の国に集中しており、世界のクリーンエネルギー供給網は突発的な輸出規制や価格高騰にさらされている。使用済み電子機器から国内で金属を回収すれば、一次採掘と比べて炭素排出量を最大80％削減しつつ、外部供給ショックから産業を守ることができる。",
+          "しかし現在、世界の電子廃棄物のうち正規ルートで回収・リサイクルされているのは4分の1未満であり、希土類磁石のリサイクル率は2％未満にとどまる。障壁は化学技術だけであることはめったになく、製品設計と回収物流にある。現代のスマートフォンやワイヤレスイヤホンは洗練された防水性を得るために微小磁石、銅コイル、リチウム電池を密閉プラスチック筐体に強固に接着しており、手作業分解は法外に時間がかかり危険である。一方、何百万人もの消費者がデータ漏洩への不安や便利な回収箱の不足から、古い携帯電話を机の引き出しに無期限にしまい込んでいる。",
+          "この循環を完結させるには政策と工学の協調転換が求められる。欧州連合の規制は現在、容易に交換可能なバッテリーと統一充電ポートを義務付けており、ロボット分解ラインはX線撮像と有害な精錬煙を出さない湿式冶金法を用いて希土類合金をきれいに分離している。メーカーの回収インセンティブや認証済みデータ消去キオスクと組み合わせれば、都市鉱山は有害な廃棄物危機を強靭な国内資源基盤へと転換できる。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "Why does the author compare discarded smartphone circuit boards to mined gold ore in the first paragraph?",
+            "question_ja": "第1段落で筆者が廃棄スマホの回路基板と採掘された金鉱石を比較しているのはなぜですか。",
+            "choices": [
+              "To show that electronic waste holds far higher concentrations of precious metals than raw ore",
+              "To argue that smartphone circuit boards are too small to contain usable gold",
+              "To explain why commercial gold mines have stopped using hard-rock blasting",
+              "To demonstrate that rare-earth magnets weigh more than industrial motors"
+            ],
+            "choices_ja": [
+              "電子廃棄物には天然鉱石よりはるかに高濃度の貴金属が含まれていることを示すため",
+              "スマホ回路基板は小さすぎて実用的な金を含まないと主張するため",
+              "商業金鉱山が硬岩爆破をやめた理由を説明するため",
+              "希土類磁石の方が産業用モーターより重いことを実証するため"
+            ],
+            "answer": 1,
+            "explanation": "第1段落で金鉱石1トンあたり3〜5グラムに対し、廃棄スマホ基板1トンには200グラム超の金が含まれる対比を示し、都市鉱山の高濃度ぶりを強調している。",
+            "evidence": "Paragraph 1: 'a full ton of hard rock to yield just three to five grams of gold, a single ton of discarded smartphone circuit boards can contain over two hundred grams.'",
+            "key_vocab": [
+              {
+                "en": "tailings",
+                "ja": "鉱滓（採掘・選鉱後の廃棄残渣）",
+                "pos": "名詞"
+              },
+              {
+                "en": "smelting",
+                "ja": "製錬、精錬",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the third paragraph, what makes recycling modern smartphones and earbuds especially difficult?",
+            "question_ja": "第3段落によると、現代のスマートフォンやイヤホンのリサイクルを特に難しくしている要因は何ですか。",
+            "choices": [
+              "Chemical methods cannot separate copper coils from plastic.",
+              "Tightly glued waterproof designs and consumers hoarding old devices at home.",
+              "European Union regulations prohibit manual disassembly of lithium cells.",
+              "Rare-earth magnets dissolve completely after two years of normal use."
+            ],
+            "choices_ja": [
+              "化学的手法では銅コイルをプラスチックから分離できないこと。",
+              "強固に接着された防水設計と、消費者が古い端末を自宅にしまい込むこと。",
+              "欧州連合規制がリチウム電池の手作業分解を禁じていること。",
+              "希土類磁石は2年間の通常使用で完全に溶けてしまうこと。"
+            ],
+            "answer": 2,
+            "explanation": "第3段落に、防水性のため強固に接着された設計（glue tiny magnets... tightly into sealed plastic casings）と消費者が引き出しにしまい込む行動（store old phones indefinitely in desk drawers）の2点が挙げられている。",
+            "evidence": "Paragraph 3: 'glue tiny magnets, copper coils, and lithium cells tightly into sealed plastic casings... millions of consumers store old phones indefinitely in desk drawers'",
+            "key_vocab": [
+              {
+                "en": "disassembly",
+                "ja": "分解",
+                "pos": "名詞"
+              },
+              {
+                "en": "casing",
+                "ja": "外装、筐体",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "Which measure is mentioned in the final paragraph to help build a circular urban-mining system?",
+            "question_ja": "循環型の都市鉱山システムを構築する助けとして最終段落で言及されている施策はどれですか。",
+            "choices": [
+              "Banning wireless earbuds across European Union member states",
+              "Shipping all retired laptops overseas for open-pit smelting",
+              "Mandating replaceable batteries and deploying certified data-wiping kiosks",
+              "Increasing tariffs on domestic hydrometallurgical recycling plants"
+            ],
+            "choices_ja": [
+              "EU加盟国全体でワイヤレスイヤホンを禁止すること",
+              "使用済みノートパソコンをすべて海外の露天製錬所へ送ること",
+              "交換可能バッテリーの義務化と認証済みデータ消去キオスクの配備",
+              "国内の湿式冶金リサイクル工場への関税を引き上げること"
+            ],
+            "answer": 3,
+            "explanation": "最終段落に 'European Union regulations now mandate easily replaceable batteries... Paired with manufacturer take-back incentives and certified data-wiping kiosks' とある。",
+            "evidence": "Paragraph 4: 'mandate easily replaceable batteries... Paired with manufacturer take-back incentives and certified data-wiping kiosks'",
+            "key_vocab": [
+              {
+                "en": "hydrometallurgy",
+                "ja": "湿式冶金法",
+                "pos": "名詞"
+              },
+              {
+                "en": "take-back",
+                "ja": "回収引き取りの",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Medieval Craft Guilds: Protectors of Quality or Barriers to Innovation?",
+        "paragraphs": [
+          "Between the eleventh and seventeenth centuries, craft guilds stood at the center of urban economic life across Europe. From Florence's silk weavers and Nuremberg's clockmakers to London's goldsmiths and Bruges's dyers, nearly every skilled trade organized itself into a chartered association holding exclusive authority to practice its craft within a city's walls. For over two centuries following Adam Smith's famous 1776 critique in *The Wealth of Nations*, economic historians largely dismissed guilds as self-serving cartels—monopolies that inflated consumer prices, excluded outsiders, and stifled technological progress to protect entrenched masters. Over the past three decades, however, archival research has sparked a lively reassessment of how these medieval institutions actually functioned.",
+          "Revisionist historians highlight the genuine market failures that guilds helped overcome in an era before national product-safety agencies or technical colleges existed. Long-distance buyers purchasing woolen cloth from Ghent or steel blades from Toledo had no easy way to verify hidden defects. Guild wardens routinely inspected workshops, confiscated substandard dyes or adulterated metals, and stamped approved wares with civic hallmarks that functioned like medieval quality-assurance brands. Equally important was the structured apprenticeship system. Teenagers lived and trained for five to seven years under a master artisan before traveling as paid journeymen to absorb techniques across different cities, finally submitting an intricate 'masterpiece' for peer evaluation to earn independent workshop status. This multi-stage training preserved complex tacit knowledge—from cathedral stonecutting to lens grinding—across generations.",
+          "Guilds also functioned as early urban welfare networks. Membership dues financed funeral expenses, modest pensions for widows and injured craftsmen, interest-free emergency loans during famine years, and communal banquet halls that reinforced civic solidarity. In cities where royal courts or feudal lords threatened municipal autonomy, federated guilds frequently negotiated collective charters, defended urban courts, and secured representation on town councils.",
+          "Yet critics such as economic historian Sheilagh Ogilvie caution against romanticizing guilds into benevolent cooperatives. Surviving court records from Germany, France, and England show that guild monopolies systematically excluded women, religious minorities, rural migrants, and impoverished youths who lacked family connections or steep entrance fees. Worse, many guilds actively petitioned city magistrates to ban labor-saving inventions—such as mechanized ribbon looms and water-powered fulling mills—whenever new equipment threatened masters' traditional income. Regions where guild enforcement weakened earliest, notably the Dutch Republic and seventeenth-century England, experienced notably faster commercial expansion and broader adoption of industrial machinery.",
+          "Taken together, modern scholarship portrays medieval guilds neither as pure villains nor as idealized models of fairness. They solved real medieval challenges of trust, skill transmission, and mutual insurance—yet they did so through exclusionary privileges that eventually clashed with open markets and rapid technological change. Understanding this dual legacy illuminates why modern debates over professional licensing—from medicine and law to software and architecture—still struggle to balance rigorous public standards against fair access and innovation."
+        ],
+        "paragraph_translations": [
+          "11世紀から17世紀にかけて、同業組合（ギルド）はヨーロッパ全域の都市経済生活の中心に立っていた。フィレンツェの絹織物職人やニュルンベルクの時計職人からロンドンの金細工師、ブルージュの染色工に至るまで、ほぼすべての熟練職種が都市の城壁内でその業を営む独占権限を持つ特許団体へと組織されていた。1776年のアダム・スミス『国富論』における有名な批判以降2世紀以上にわたり、経済史家は概してギルドを利己的なカルテル――既得権を持つ親方を守るために消費者価格をつり上げ、部外者を排除し、技術進歩を抑え込んだ独占体――として退けてきた。しかし過去30年間、古文書研究によってこれら中世の制度が実際にどう機能していたかの活発な再評価が起きている。",
+          "再評価派の歴史家は、国の製品安全機関や工業専門学校が存在しなかった時代にギルドが克服を助けた真の市場の失敗を強調する。ヘントの毛織物やトレドの鋼鉄刃物を買う遠距離商人には、隠れた欠陥を確かめる簡単な手段がなかった。ギルドの監視役は定期的に工房を査察し、粗悪な染料や混ぜ物のある金属を押収し、合格品に中世の品質保証ブランドとして機能する都市刻印を押した。同様に重要だったのが体系的な徒弟制度である。10代の若者は親方のもとで5〜7年間住み込み修業した後、有給の遍歴職人として複数都市を渡り歩いて技術を吸収し、最後に同業審査へ精巧な「傑作（マスターピース）」を提出して独立工房の資格を得た。この多段階訓練が大聖堂の石工技術からレンズ研磨に至る複雑な暗黙知を世代を超えて継承させたのである。",
+          "ギルドはまた初期の都市福祉ネットワークとしても機能した。組合費は葬儀費用、寡婦や負傷職人のためのささやかな年金、飢饉時の無利子緊急融資、そして市民連帯を強める共同宴会場の運営を賄った。王室や封建領主が都市自治を脅かす街では、連合ギルドがしばしば集団的特許状を交渉し、都市裁判所を守り、市議会での代表権を確保した。",
+          "しかし経済史家シーラ・オギルヴィーのような批判派は、ギルドを慈悲深い協同組合として美化することに警鐘を鳴らす。ドイツ、フランス、イングランドに残る裁判記録は、ギルドの独占が女性、宗教的少数派、農村移住者、そして家柄の縁故や高額な入会金を欠く貧しい若者を組織的に排除していたことを示している。さらに悪いことに、多くのギルドは機械式リボン織機や水力縮絨機のような省力化発明が親方の伝統的収入を脅かすたび、市の治安判事にそれらの禁止を積極的に請願した。ギルドの強制力が最も早く弱まった地域――とりわけオランダ共和国と17世紀イングランド――では、顕著に速い商業拡大と産業機械の幅広い普及が起きた。",
+          "総合すると、現代の学術研究は中世ギルドを純粋な悪役とも、理想化された公正の模範ともみなしていない。ギルドは信頼・技能継承・相互扶助という中世の現実的課題を解決したが、それを排他的特権によって実現したため、やがて開かれた市場や急速な技術変化と衝突した。この二面的な遺産を理解することは、医療・法曹からソフトウェア・建築に至る現代の専門資格制度をめぐる議論が、なぜ今も厳格な公的基準と公正な参入・革新との均衡に苦慮しているのかを照らし出している。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the second paragraph, how did medieval guilds help overcome problems in long-distance trade?",
+            "question_ja": "第2段落によると、中世ギルドは遠距離交易の問題を克服するのにどのように役立ちましたか。",
+            "choices": [
+              "By inspecting workshops and stamping approved goods with trusted quality hallmarks",
+              "By lowering guild entrance fees for visiting rural merchants",
+              "By establishing national government safety agencies across Europe",
+              "By replacing wool and steel production with cathedral stonecutting"
+            ],
+            "choices_ja": [
+              "工房を査察し合格品に信頼できる品質刻印を押すことによって",
+              "訪問する農村商人向けにギルド入会金を引き下げることによって",
+              "ヨーロッパ全域に国の安全監督機関を設立することによって",
+              "羊毛や鋼鉄の生産を大聖堂の石工仕事に置き換えることによって"
+            ],
+            "answer": 1,
+            "explanation": "第2段落に 'Guild wardens routinely inspected workshops, confiscated substandard dyes or adulterated metals, and stamped approved wares with civic hallmarks that functioned like medieval quality-assurance brands.' とある。",
+            "evidence": "Paragraph 2: 'inspected workshops, confiscated substandard dyes or adulterated metals, and stamped approved wares with civic hallmarks'",
+            "key_vocab": [
+              {
+                "en": "hallmark",
+                "ja": "品質保証刻印、特徴的印",
+                "pos": "名詞"
+              },
+              {
+                "en": "tacit knowledge",
+                "ja": "暗黙知",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What role did guilds play beyond training and commercial quality control in the third paragraph?",
+            "question_ja": "第3段落では、訓練や商業品質管理以外にギルドがどのような役割を果たしたと述べられていますか。",
+            "choices": [
+              "They collected national income taxes on behalf of royal courts.",
+              "They provided mutual welfare support and defended municipal political autonomy.",
+              "They funded overseas expeditions to import mechanized ribbon looms.",
+              "They prohibited members from serving on town councils."
+            ],
+            "choices_ja": [
+              "王室に代わって国税の所得税を徴収した。",
+              "相互扶助の福祉支援を提供し都市の政治的自治を守った。",
+              "機械式リボン織機を輸入する海外遠征に資金提供した。",
+              "組合員が市議会で議員を務めることを禁じた。"
+            ],
+            "answer": 2,
+            "explanation": "第3段落に葬儀費・年金・緊急融資などの福祉ネットワーク機能と、王室・封建領主に対して都市自治や市議会代表権を守った政治的役割が述べられている。",
+            "evidence": "Paragraph 3: 'early urban welfare networks... negotiated collective charters, defended urban courts, and secured representation on town councils.'",
+            "key_vocab": [
+              {
+                "en": "solidarity",
+                "ja": "連帯、結束",
+                "pos": "名詞"
+              },
+              {
+                "en": "charter",
+                "ja": "特許状、憲章",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What evidence does historian Sheilagh Ogilvie cite against viewing guilds positively?",
+            "question_ja": "歴史家シーラ・オギルヴィーはギルドを肯定的に見ることへの反証としてどのような証拠を挙げていますか。",
+            "choices": [
+              "Guilds refused to stamp woolen cloth produced in Ghent and Florence.",
+              "Apprenticeships lasted less than one year in England and Germany.",
+              "Records show systematic exclusion of disadvantaged groups and bans on labor-saving machines.",
+              "The Dutch Republic collapsed economically after weakening guild rules."
+            ],
+            "choices_ja": [
+              "ギルドがヘントやフィレンツェ産毛織物への刻印を拒んだこと。",
+              "イングランドとドイツでは徒弟修業が1年未満しか続かなかったこと。",
+              "記録が弱者層の組織的排除と省力化機械の禁止要請を示していること。",
+              "オランダ共和国がギルド規則を弱めた後に経済崩壊したこと。"
+            ],
+            "answer": 3,
+            "explanation": "第4段落に、女性・少数派・貧しい若者の組織的排除と、機械式リボン織機など省力化発明の禁止請願、さらにギルド強制力の弱いオランダやイングランドでの急速な商業拡大が挙げられている。",
+            "evidence": "Paragraph 4: 'systematically excluded women, religious minorities, rural migrants... petitioned city magistrates to ban labor-saving inventions'",
+            "key_vocab": [
+              {
+                "en": "romanticize",
+                "ja": "美化する、ロマンチックに描く",
+                "pos": "動詞"
+              },
+              {
+                "en": "magistrate",
+                "ja": "治安判事、都市行政官",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why does the author connect medieval guilds to modern professional licensing in the final paragraph?",
+            "question_ja": "最終段落で筆者が中世ギルドを現代の専門資格制度と結び付けているのはなぜですか。",
+            "choices": [
+              "Because modern doctors still submit physical masterpieces to city councils",
+              "Because modern licensing systems have eliminated all trade monopolies completely",
+              "Because software engineers are legally required to live with masters for seven years",
+              "Because both face the ongoing tension between maintaining standards and keeping entry open"
+            ],
+            "choices_ja": [
+              "現代の医師も依然として市議会へ実物の傑作を提出するから",
+              "現代の資格制度はあらゆる業種独占を完全に排除したから",
+              "ソフトウェア技術者は親方と7年間住み込むことが法的に義務付けられているから",
+              "どちらも厳格な基準維持と公正な参入・革新の開放との緊張関係に直面しているから"
+            ],
+            "answer": 4,
+            "explanation": "最終文の 'illuminates why modern debates over professional licensing—from medicine and law to software and architecture—still struggle to balance rigorous public standards against fair access and innovation' が根拠。",
+            "evidence": "Paragraph 5: 'modern debates over professional licensing... still struggle to balance rigorous public standards against fair access and innovation.'",
+            "key_vocab": [
+              {
+                "en": "transmission",
+                "ja": "継承、伝達",
+                "pos": "名詞"
+              },
+              {
+                "en": "illuminate",
+                "ja": "明らかにする、照らし出す",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Across North America and Europe, national and state lawmakers have increasingly passed 'right-to-repair' legislation aimed at everyday consumer electronics such as smartphones, laptops, and household appliances. These laws compel major technology manufacturers to make official replacement parts, diagnostic software, and detailed repair manuals openly available to independent repair shops and ordinary owners at reasonable prices.",
+        "Advocates argue that easier repair brings substantial environmental and financial gains. When consumers can quickly replace a worn lithium battery or cracked display for a modest fee instead of discarding an otherwise functional laptop, households save hundreds of dollars each year and far fewer toxic circuit boards end up in municipal landfills. Greater parts availability also sustains skilled local independent technicians who provide convenient neighborhood service and compete fairly with brand-authorized service centers.",
+        "Opponents from the electronics industry, however, raise serious safety and intellectual-property concerns. Manufacturers warn that inexperienced users or unregulated workshops opening sealed lithium batteries could risk severe electrical fires or compromise biometric security chips embedded inside modern phones. Companies further contend that disclosing detailed internal schematics and firmware diagnostics may expose proprietary design secrets to counterfeit competitors and discourage future research investment in sleek, durable hardware."
+      ],
+      "source_translations": [
+        "北米と欧州全域で、国や州の立法者はスマートフォン、ノートパソコン、家電製品といった身近な民生用電子機器を対象とした「修理する権利」法案を相次いで可決している。これらの法律は大手テクノロジーメーカーに対し、公式交換部品、診断ソフト、詳細な修理マニュアルを独立修理店や一般所有者へ妥当な価格で広く公開することを義務付けている。",
+        "推進派は、修理の容易化が大きな環境面・家計面の利益をもたらすと主張する。他の機能が正常なノートパソコンを捨てる代わりに手頃な費用で劣化したリチウム電池や割れた画面を素早く交換できれば、家計は毎年何百ドルも節約でき、自治体の埋立地へ運ばれる有害な回路基板も大幅に減る。部品入手性の向上はまた、身近な地域サービスを提供しメーカー認定センターと公正に競争する熟練した地元の独立修理技術者を支える。",
+        "しかし電子機器業界の反対派は、深刻な安全上および知的財産上の懸念を提起する。メーカー側は、未熟な利用者や規制外の工房が密閉リチウム電池を開封すれば重大な電気火災の危険が生じたり、現代のスマホ内蔵の生体認証セキュリティチップが損なわれたりしかねないと警告する。企業はさらに、詳細な内部回路図やファームウェア診断情報の開示は独自の設計機密を模倣競合他社にさらし、洗練された頑丈なハードウェアへの将来の研究投資を鈍らせると主張している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "欧米でメーカーに電子機器の交換部品や修理情報の公開を義務付ける「修理する権利」法が広がっている。",
+          "keywords": [
+            "right-to-repair",
+            "parts",
+            "manuals"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "家計負担と電子廃棄物を大幅に削減し、地域の独立修理業者の公正な競争を支える利点がある。",
+          "keywords": [
+            "save money",
+            "e-waste",
+            "independent shops"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "素人修理による電池発火やセキュリティ低下の危険、設計機密流出と開発意欲減退への懸念が指摘されている。",
+          "keywords": [
+            "safety",
+            "security",
+            "trade secrets"
+          ]
+        }
+      ],
+      "model_answer": "Right-to-repair laws in Western nations increasingly obligate electronics makers to sell spare components and share repair guides publicly. Proponents state this lowers household expenses, reduces hazardous electronic waste, and supports local repair businesses. Conversely, industry critics warn that non-certified repairs involving lithium batteries and security hardware pose fire and privacy hazards. They also fear releasing technical blueprints could leak trade secrets to imitators and weaken hardware innovation.",
+      "model_answer_ja": "欧米諸国の修理する権利法は、電子機器メーカーに対し交換部品の販売と修理ガイドの一般公開を義務付ける動きを強めている。推進派はこれにより家計支出が抑えられ、有害な電子廃棄物が減り、地元の修理業者が支えられると述べる。対照的に業界の批判派は、リチウム電池やセキュリティ部品を伴う非認定修理が火災やプライバシーの危険を招くと警告する。また技術設計図の公開が模倣業者への営業秘密流出を招き、ハードウェア革新を弱めることも懸念している。",
+      "explanation": "【要約の構成ポイント】第1段落（部品・修理ガイド公開義務付け法の広がり）→第2段落（家計節約・有害電子ごみ削減・地域修理店支援）→第3段落（電池火災・セキュリティ懸念＋設計機密流出・革新阻害）を68語で的確に要約。'make replacement parts... available'→'sell spare components'、'expose proprietary design secrets to counterfeit competitors'→'leak trade secrets to imitators' と鮮やかに言い換え、原文との5語連続一致をゼロにしている。",
+      "useful_expressions": [
+        {
+          "en": "obligate ... to sell ... and share ...",
+          "ja": "〜に…の販売と共有を義務付ける"
+        },
+        {
+          "en": "Conversely, industry critics warn that ...",
+          "ja": "対照的に、業界の批判派は〜と警告している"
+        },
+        {
+          "en": "pose fire and privacy hazards",
+          "ja": "火災やプライバシー上の危険をもたらす"
+        },
+        {
+          "en": "leak trade secrets to imitators",
+          "ja": "模倣業者に営業秘密を流出させる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments prioritize long-term investment in nuclear fusion over expanding existing renewable energy sources?",
+      "topic_ja": "政府は、既存の再生可能エネルギー源の拡大よりも、核融合エネルギーへの長期投資を優先すべきか。",
+      "points": [
+        "Energy security",
+        "Financial cost",
+        "Climate urgency",
+        "Technological risk"
+      ],
+      "model_answer_agree": "I believe governments should prioritize long-term investment in nuclear fusion alongside maintaining baseline renewable expansion. Bold public funding is necessary to unlock an energy breakthrough that private markets alone cannot sustain.\n\nFirst, nuclear fusion promises unmatched energy security. Unlike solar and wind installations, which depend heavily on weather conditions and imported rare-earth minerals, fusion reactors could deliver continuous baseload power using abundant hydrogen isotopes derived from seawater, shielding nations from geopolitical fuel shocks.\n\nSecond, prioritizing fusion addresses long-term financial cost for global grids. Scaling intermittent renewables alone requires massive spending on sprawling land, transmission upgrades, and giant battery farms. Developing compact, high-output fusion plants could eventually supply dense industrial cities far more efficiently.\n\nIn conclusion, committing substantial public investment to fusion today secures durable energy independence and cost-effective clean power for future generations.",
+      "model_answer_agree_ja": "私は、政府は基礎的な再生可能エネルギー拡大を維持しつつも、核融合への長期投資を優先すべきだと考えます。民間市場だけでは支えきれないエネルギーの画期的突破口を開くには、大胆な公的資金が不可欠です。\n\n第一に、核融合は比類ないエネルギー安全保障を約束します。天候条件や輸入希少金属に大きく依存する太陽光・風力設備とは異なり、核融合炉は海水由来の豊富な水素同位体を用いて連続的なベースロード電力を供給でき、地政学的な燃料ショックから国を守れます。\n\n第二に、核融合の優先は世界電力網の長期的な財政コストに対処します。間欠的な再エネだけの拡大は広大な用地、送電網改修、巨大蓄電池への莫大な支出を要します。小型高出力の核融合炉を開発すれば、将来的には過密な工業都市へはるかに効率よく電力供給できます。\n\n結論として、今日核融合へ大規模な公的投資を確約することは、将来世代のための揺るぎないエネルギー自立と費用対効果の高いクリーン電力を確保します。",
+      "model_answer_disagree": "I do not think governments should prioritize nuclear fusion over expanding existing renewable energy sources. While fusion research deserves steady support, diverting urgent funds away from proven technologies would be a dangerous mistake.\n\nFirst, climate urgency demands immediate emissions reductions. Scientists agree that global carbon output must fall sharply within the next decade to avoid irreversible ecological damage. Solar panels, wind turbines, and grid batteries are already affordable and deployable today, whereas commercial fusion power remains at least two decades away.\n\nSecond, nuclear fusion still carries significant technological risk. Engineering reactor walls able to endure intense neutron radiation and operate reliably around the clock has not yet been demonstrated commercially. Relying heavily on an unproven breakthrough risks missing critical climate targets.\n\nTherefore, governments must prioritize rapid renewable deployment now while treating fusion as a secondary long-term research effort.",
+      "model_answer_disagree_ja": "私は、政府は既存の再生可能エネルギー源の拡大よりも核融合を優先すべきだとは思いません。核融合研究は着実な支援に値するものの、実証済み技術から緊急資金を振り向けるのは危険な過ちです。\n\n第一に、気候変動の緊急性が即時の排出削減を求めています。科学者たちは不可逆的な生態系被害を避けるため、今後10年以内に世界の炭素排出量を大幅に減らす必要があることで一致しています。太陽光・風力・系統蓄電池はすでに手頃で今日導入可能ですが、商用核融合は少なくとも20年先です。\n\n第二に、核融合には依然として大きな技術的リスクがあります。強烈な中性子照射に耐え24時間安定稼働できる炉壁工学はまだ商業的に実証されていません。未実証の突破口に過度依存すれば重要な気候目標を逃しかねません。\n\nしたがって政府は今すぐ迅速な再エネ導入を最優先し、核融合は副次的な長期研究として扱うべきです。",
+      "explanation": "【構成と論点のコツ】賛成側では Energy security（天候・希少金属輸入に左右されない連続ベースロード電源）と Financial cost（再エネ単独拡大時の用地・送電網・蓄電池の巨額コスト回避）を採用。反対側では Climate urgency（今後10年での即時削減の必要性と商用化まで20年超の時間差）と Technological risk（中性子照射耐性など未実証工学リスク）を120〜150語の4段落で明確に論じている。",
+      "useful_expressions": [
+        {
+          "en": "promises unmatched ...",
+          "ja": "比類ない〜を約束する"
+        },
+        {
+          "en": "shielding nations from geopolitical shocks",
+          "ja": "地政学的ショックから国を守る"
+        },
+        {
+          "en": "diverting urgent funds away from proven technologies",
+          "ja": "実証済み技術から緊急資金を転用すること"
+        },
+        {
+          "en": "remains at least two decades away",
+          "ja": "依然として少なくとも20年先のことである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Osei, did your plasma team manage to hold the magnetic confinement test steady for a full thirty seconds yesterday?",
+            "ja": "オセイ博士、昨日プラズマチームは磁場閉じ込め試験を丸30秒間安定保持できましたか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We actually hit forty-two seconds before ramping down intentionally! The new machine-learning coil controller caught two magnetic wobbles before they touched the chamber wall.",
+            "ja": "実は意図的に出力を下げるまで42秒を達成したんだ！新しい機械学習コイル制御器が、磁気の揺らぎを2回とも容器壁に触れる前に捉えてくれたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's huge! Does that mean we're ready to run the high-heat deuterium shots next week?",
+            "ja": "すごいですね！では来週は高温の重水素ショットを実行する準備が整ったということですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost—first we have to swap out three diagnostic mirrors that got slightly coated with tungsten dust during yesterday's run, so we're pushing the hot shots to the following Monday.",
+            "ja": "もう少しだよ。まず昨日の運転中にタングステン粉塵がうっすら付着した診断用ミラー3枚を交換しなければならないから、高温ショットはその次の月曜日にずらすよ。"
+          }
+        ],
+        "question": "Why are the high-heat deuterium tests being moved to the following Monday?",
+        "question_ja": "高温の重水素試験がその次の月曜日へ延期されるのはなぜですか。",
+        "choices": [
+          "Several diagnostic mirrors need to be replaced after gathering dust.",
+          "The machine-learning coil controller failed to stop two plasma wobbles.",
+          "The chamber wall suffered severe cracks at forty-two seconds.",
+          "The research team ran short of deuterium fuel yesterday."
+        ],
+        "choices_ja": [
+          "粉塵が付着した複数の診断用ミラーを交換する必要があるから。",
+          "機械学習コイル制御器が2回のプラズマ揺らぎを止められなかったから。",
+          "42秒時点で真空容器の壁に深刻なひびが入ったから。",
+          "昨日、研究チームの重水素燃料が不足したから。"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'swap out three diagnostic mirrors that got slightly coated with tungsten dust during yesterday's run' を理由に挙げている。",
+        "key_vocab": [
+          {
+            "en": "ramp down",
+            "ja": "段階的に出力を下げる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "swap out",
+            "ja": "交換する、取り替える",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, how is your team's 'no-chat mornings' experiment going this month?",
+            "ja": "ハンナ、君のチームの『午前中チャット禁止』実験は今月どう進んでいる？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Way better than I expected. People used to dread falling behind on team messages, so they kept checking chat every ten minutes.",
+            "ja": "予想よりずっとうまくいっているわ。以前はみんなチーム連絡に遅れるのを怖がって10分おきにチャットを見ていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "What happens if an urgent client server crashes at 10:00 a.m.?",
+            "ja": "午前10時に緊急の顧客サーバー障害が起きたらどうするの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We set up a dedicated phone hotline strictly for true emergencies, which has only rung twice all month. Meanwhile, our engineers finish coding tickets nearly thirty percent faster.",
+            "ja": "本当の緊急事態専用の電話ホットラインを設けたんだけど、今月鳴ったのはたった2回だけ。一方でエンジニアはコーディング課題を約30％速く終えられるようになったわ。"
+          }
+        ],
+        "question": "How does the woman's team handle genuine emergencies during morning focus hours?",
+        "question_ja": "女性のチームは午前の集中時間帯に本当の緊急事態をどう処理していますか。",
+        "choices": [
+          "By asking engineers to check chat messages every ten minutes",
+          "By using a separate emergency telephone line reserved for urgent issues",
+          "By waiting until the afternoon to fix any client server problems",
+          "By assigning one engineer to answer non-urgent emails all morning"
+        ],
+        "choices_ja": [
+          "エンジニアに10分おきにチャットを確認してもらうことによって",
+          "緊急案件専用の別電話回線を使うことによって",
+          "顧客サーバー障害の修正を午後まで待つことによって",
+          "エンジニア1人に午前中ずっと緊急でないメール対応を任せることによって"
+        ],
+        "answer": 2,
+        "explanation": "女性が 'We set up a dedicated phone hotline strictly for true emergencies' と説明している。",
+        "key_vocab": [
+          {
+            "en": "dread",
+            "ja": "ひどく恐れる、嫌がる",
+            "pos": "動詞"
+          },
+          {
+            "en": "dedicated",
+            "ja": "専用の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, our municipal e-waste drop-off bin at the library has barely collected twenty old phones in three months. Why do you think turnout is so low?",
+            "ja": "ケン、図書館に置いた市の電子ごみ回収箱、3か月で古いスマホが20台しか集まっていないわ。なぜこんなに少ないんだと思う？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I asked a few patrons last Saturday, and almost everyone gave the same reason: they're nervous about tossing a phone with banking apps and family photos into an unattended metal bin.",
+            "ja": "先週の土曜日に来館者数人に聞いてみたんだけど、ほぼ全員が同じ理由だったよ。銀行アプリや家族写真が入ったスマホを無人の金属箱に放り込むのが不安なんだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, that makes total sense! Even if our recycler shreds the memory chips later, residents can't see that happening.",
+            "ja": "ああ、それは完全に納得だわ！後でリサイクル業者がメモリチップを破砕するとしても、住民にはそれが見えないものね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right—so let's hold a staffed Saturday 'Wipe and Recycle' booth where tech volunteers help residents factory-reset devices on the spot and hand out a printed certificate.",
+            "ja": "その通り。だから土曜日にスタッフ常駐の『消去＆リサイクル』ブースを開いて、ITボランティアがその場で初期化を手伝い、印刷した証明書を渡そうよ。"
+          }
+        ],
+        "question": "Why have residents hesitated to use the library's e-waste bin?",
+        "question_ja": "住民が図書館の電子ごみ回収箱の利用をためらっていたのはなぜですか。",
+        "choices": [
+          "The library charges a fee to dispose of old smartphones.",
+          "The metal bin is located too far from the main entrance.",
+          "They worry about personal data remaining on phones dropped in an unstaffed bin.",
+          "They prefer selling their broken devices to local repair shops."
+        ],
+        "choices_ja": [
+          "図書館が古いスマホの処分に手数料を請求しているから。",
+          "金属箱が正面玄関から遠すぎる場所にあるから。",
+          "無人の箱に投入したスマホに個人データが残ることを心配しているから。",
+          "壊れた端末を地元の修理店に売る方を好んでいるから。"
+        ],
+        "answer": 3,
+        "explanation": "男性が 'they're nervous about tossing a phone with banking apps and family photos into an unattended metal bin' と理由を述べている。",
+        "key_vocab": [
+          {
+            "en": "unattended",
+            "ja": "無人の、管理者のいない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "factory-reset",
+            "ja": "工場出荷状態へ初期化する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Meyer, in today's economic-history lecture, you mentioned medieval journeymen had to travel between cities before becoming master craftsmen. Wasn't that risky and expensive?",
+            "ja": "マイヤー教授、今日の経済史の講義で中世の遍歴職人は親方になる前に都市間を旅しなければならなかったとおっしゃいましたが、危険で費用もかかりませんでしたか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It could certainly be arduous, especially on muddy winter roads. Yet the guild network actually cushioned the journey.",
+            "ja": "確かに特にぬかるんだ冬の道は大変だったわね。それでもギルドのネットワークが旅の負担を和らげていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How so?",
+            "ja": "どのようにですか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Every participating town maintained a guild hostel where visiting journeymen carrying valid trade letters received a few nights of free lodging, a hot meal, and introductions to local masters who needed extra hands.",
+            "ja": "参加都市はどこもギルドの宿舎を維持していて、有効な職人紹介状を持つ遍歴職人は数泊の無料宿泊と温かい食事、そして人手を求める地元の親方への紹介を受けられたのよ。"
+          }
+        ],
+        "question": "How did guilds support traveling journeymen in medieval Europe?",
+        "question_ja": "中世ヨーロッパで、ギルドは旅をする遍歴職人をどのように支援していましたか。",
+        "choices": [
+          "By lending them armed horses to cross muddy winter roads",
+          "By waiving masterpiece tests for craftsmen who visited three towns",
+          "By paying for their lifelong pensions immediately upon arrival",
+          "By offering temporary free lodging, meals, and local job introductions"
+        ],
+        "choices_ja": [
+          "ぬかるんだ冬の道を渡るため武装した馬を貸すことによって",
+          "3つの町を訪れた職人に傑作試験を免除することによって",
+          "到着直後に生涯年金を支給することによって",
+          "一時的な無料宿泊・食事・地元での仕事紹介を提供することによって"
+        ],
+        "answer": 4,
+        "explanation": "教授が 'received a few nights of free lodging, a hot meal, and introductions to local masters who needed extra hands' と説明している。",
+        "key_vocab": [
+          {
+            "en": "arduous",
+            "ja": "骨の折れる、過酷な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cushion",
+            "ja": "（衝撃・負担を）和らげる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, did you end up buying a new laptop after your battery stopped holding a charge?",
+            "ja": "デビッド、バッテリーが充電できなくなった後、結局新しいノートパソコンを買ったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, no! Because our state's new right-to-repair law took effect in January, the manufacturer finally put official battery kits and step-by-step guides online.",
+            "ja": "実は買わなかったんだ！1月にうちの州の新しい修理する権利法が施行されたおかげで、メーカーがついに公式バッテリーキットと手順書をオンライン公開したんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did you swap it out yourself?",
+            "ja": "自分で交換したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I thought about it, but I didn't have the specialized star-shaped screwdrivers, so I brought the fifty-dollar official battery to the repair shop on Fourth Street—they installed it in twenty minutes for thirty bucks.",
+            "ja": "そうしようかと思ったんだけど特殊な星型ドライバーを持っていなくて、50ドルの公式バッテリーを4番街の修理店に持ち込んだら、30ドルで20分で取り付けてくれたよ。"
+          }
+        ],
+        "question": "How did the man get his laptop fixed?",
+        "question_ja": "男性はどのようにしてノートパソコンを修理してもらいましたか。",
+        "choices": [
+          "He bought an official battery online and paid a local shop to install it.",
+          "He borrowed star-shaped screwdrivers from the woman and replaced it himself.",
+          "He mailed the laptop back to the manufacturer's central service center.",
+          "He traded the broken laptop in for a discounted new model."
+        ],
+        "choices_ja": [
+          "公式バッテリーをオンライン購入し、地元の店に工賃を払って取り付けてもらった。",
+          "女性から星型ドライバーを借りて自分で交換した。",
+          "メーカーの中央サービスセンターへノートパソコンを郵送した。",
+          "故障したパソコンを下取りに出して割引の新品モデルを買った。"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'brought the fifty-dollar official battery to the repair shop on Fourth Street—they installed it in twenty minutes for thirty bucks' と述べている。",
+        "key_vocab": [
+          {
+            "en": "hold a charge",
+            "ja": "充電を保持する",
+            "pos": "熟語"
+          },
+          {
+            "en": "take effect",
+            "ja": "施行される、効力を発する",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, I read that our university library converted the entire fourth floor into a phone-free analog reading hall. Are students actually using it?",
+            "ja": "クレア、大学図書館が4階全体をスマホ禁止のアナログ読書ホールに改装したって読んだよ。学生たちは実際に使っているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It's packed every afternoon—even more crowded than the laptop lounge downstairs.",
+            "ja": "毎日午後はいっぱいよ。下の階のノートPCラウンジより混んでいるくらいだわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? I thought undergrads couldn't study without Wi-Fi.",
+            "ja": "本当？学部生はWi-Fiなしじゃ勉強できないと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Turns out a lot of them want a break from notifications during exam week, especially since the library added free charging lockers right outside the elevator so you don't worry about leaving your phone unattended.",
+            "ja": "実は試験週間中は通知から離れたい学生が多いみたいなの。特に図書館がエレベーターのすぐ外に無料の充電ロッカーを置いたから、スマホを放置する心配がないのが大きいわね。"
+          }
+        ],
+        "question": "What feature made students more comfortable using the phone-free reading floor?",
+        "question_ja": "学生がスマホ禁止の読書フロアを使いやすくなった設備は何ですか。",
+        "choices": [
+          "High-speed Wi-Fi hotspots installed for printed textbooks",
+          "Free secure charging lockers placed right outside the elevator",
+          "Extra laptop desks added beside the analog reading tables",
+          "Staff volunteers who answer incoming phone calls for students"
+        ],
+        "choices_ja": [
+          "印刷教科書用に設置された高速Wi-Fiスポット",
+          "エレベーターのすぐ外に置かれた無料の充電ロッカー",
+          "アナログ読書テーブルの横に増設されたノートPC用机",
+          "学生の代わりに電話着信へ応対するスタッフボランティア"
+        ],
+        "answer": 2,
+        "explanation": "女性が 'the library added free charging lockers right outside the elevator so you don't worry about leaving your phone unattended' と説明している。",
+        "key_vocab": [
+          {
+            "en": "packed",
+            "ja": "満員の、ぎっしり混んだ",
+            "pos": "形容詞"
+          },
+          {
+            "en": "turns out",
+            "ja": "〜だとわかる、判明する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, how did the tour of the rare-earth magnet recycling plant go?",
+            "ja": "サム、希土類磁石リサイクル工場の見学はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Fascinating—I expected huge smoky furnaces melting down whole wind-turbine motors, but the facility was surprisingly quiet and clean.",
+            "ja": "すごく興味深かったよ。風力タービンモーター丸ごとを溶かす煙だらけの巨大溶鉱炉を想像していたんだけど、施設は驚くほど静かで清潔だったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How do they extract the magnets without melting everything?",
+            "ja": "全部を溶かさずにどうやって磁石を取り出すの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They expose scrapped hard drives and motors to pressurized hydrogen gas at room temperature, which makes the brittle neodymium magnets crumble straight into fine powder that shakes loose from the steel housing.",
+            "ja": "廃棄ハードディスクやモーターを室温で加圧水素ガスにさらすんだよ。すると脆いネオジム磁石がそのまま細かい粉末状に崩れて、鉄製筐体から振り落とせるんだ。"
+          }
+        ],
+        "question": "How does the recycling plant separate rare-earth magnets from old steel motors?",
+        "question_ja": "そのリサイクル工場は古い鉄製モーターから希土類磁石をどのように分離していますか。",
+        "choices": [
+          "By melting entire motor assemblies inside high-temperature furnaces",
+          "By soaking scrap hard drives in open outdoor acid ponds",
+          "By using hydrogen gas to crumble magnets into powder that shakes free",
+          "By paying workers to chip each magnet out manually with chisels"
+        ],
+        "choices_ja": [
+          "高温炉の中でモーター部品全体を丸ごと溶かすことによって",
+          "廃棄ハードディスクを屋外の開放型酸池に浸すことによって",
+          "水素ガスで磁石を粉末状に崩して振り落とすことによって",
+          "作業員にノミで手作業で磁石を一つずつ削り出させることによって"
+        ],
+        "answer": 3,
+        "explanation": "男性が 'expose scrapped hard drives and motors to pressurized hydrogen gas at room temperature, which makes the brittle neodymium magnets crumble straight into fine powder that shakes loose' と説明している。",
+        "key_vocab": [
+          {
+            "en": "crumble",
+            "ja": "ぼろぼろに崩れる",
+            "pos": "動詞"
+          },
+          {
+            "en": "housing",
+            "ja": "筐体、外枠ケース",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sophia, our energy policy seminar is debating whether the ministry should shift part of its solar-subsidy budget toward a domestic fusion test reactor. Where do you stand?",
+            "ja": "ソフィア、エネルギー政策ゼミで、省が太陽光補助金予算の一部を国内核融合実験炉へ振り向けるべきか議論するよね。君はどう考える？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I think framing it as 'either solar or fusion' misses the point. Cutting near-term solar incentives now would stall emissions reductions we desperately need before 2035.",
+            "ja": "『太陽光か核融合か』の二者択一にする時点で論点がずれていると思うわ。今短期的な太陽光補助を削れば、2035年までに切実に必要な排出削減が停滞してしまうもの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So you're against public funding for fusion altogether?",
+            "ja": "じゃあ核融合への公的資金自体に反対なの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all! Fusion research is essential for 2050 and beyond, but its budget should come from phasing out lingering fossil-fuel tax breaks—not from cannibalizing renewables.",
+            "ja": "とんでもない！核融合研究は2050年以降に不可欠よ。でもその財源は再エネ予算を共食いするのではなく、残っている化石燃料向けの税優遇を段階廃止して捻出すべきだわ。"
+          }
+        ],
+        "question": "How does the woman believe nuclear fusion research should be funded?",
+        "question_ja": "女性は核融合研究の財源をどのように確保すべきだと考えていますか。",
+        "choices": [
+          "By shifting money away from near-term solar subsidies",
+          "By relying exclusively on private startup investors until 2050",
+          "By raising electricity rates on wind-powered households",
+          "By redirecting funds saved from ending fossil-fuel tax breaks"
+        ],
+        "choices_ja": [
+          "短期的な太陽光補助金から資金を振り向けることによって",
+          "2050年まで民間のスタートアップ投資家のみに依存することによって",
+          "風力発電を利用する世帯の電気料金を引き上げることによって",
+          "化石燃料向け税優遇の段階廃止で浮いた財源を充てることによって"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'its budget should come from phasing out lingering fossil-fuel tax breaks—not from cannibalizing renewables' と明確に述べている。",
+        "key_vocab": [
+          {
+            "en": "lingering",
+            "ja": "長引いている、残存する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cannibalize",
+            "ja": "（自陣の予算・市場を）共食いする",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I'm researching Florentine wool guilds for my history thesis, and I'm looking for English translations of the 1338 guild ordinance books.",
+            "ja": "すみません、歴史の卒業論文でフィレンツェの羊毛ギルドを調べていて、1338年のギルド条例集の英訳本を探しています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check our catalog—we have two copies of the original Italian transcription on the third floor, and one annotated English selection in the Reserve Room.",
+            "ja": "目録を確認しますね……3階に原語イタリア語の翻刻本が2冊、そして指定図書室に注釈付き英訳選集が1冊あります。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Can I check out the English selection overnight?",
+            "ja": "その英訳選集は一晩借り出せますか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Reserve Room volumes are restricted to three-hour in-library use during the day, though you can check them out at 8:00 p.m. as long as they're returned by 9:00 a.m. the next morning.",
+            "ja": "指定図書室の資料は日中は館内3時間利用に限られますが、午後8時に借り出して翌朝午前9時までに返却すれば一晩貸出できますよ。"
+          }
+        ],
+        "question": "When can the woman borrow the English translation to take home overnight?",
+        "question_ja": "女性はいつ英訳選集を一晩自宅へ持ち帰り貸出できますか。",
+        "choices": [
+          "Starting at 8:00 p.m., provided she brings it back by 9:00 a.m.",
+          "At any time of day for a three-day home loan",
+          "Only after reading the Italian transcription on the third floor",
+          "Never, because Reserve Room books cannot leave the building"
+        ],
+        "choices_ja": [
+          "翌朝午前9時までに返却することを条件に午後8時から",
+          "3日間の自宅貸出として日中いつでも",
+          "3階でイタリア語翻刻本を読んだ後のみ",
+          "指定図書室の本は館外持ち出し不可のため借りられない"
+        ],
+        "answer": 1,
+        "explanation": "司書が 'you can check them out at 8:00 p.m. as long as they're returned by 9:00 a.m. the next morning' と案内している。",
+        "key_vocab": [
+          {
+            "en": "transcription",
+            "ja": "翻刻、書き起こし文書",
+            "pos": "名詞"
+          },
+          {
+            "en": "reserve room",
+            "ja": "（図書館の）指定図書室",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, I switched to taking lecture notes by hand in a paper notebook this semester after reading that cognitive-focus study, and I'm honestly surprised how much better I remember things.",
+            "ja": "マイヤ、あの認知集中力の研究を読んでから今学期は紙のノートに手書きで講義メモを取るのに変えたんだけど、記憶の残り方がすごく良くて正直驚いているよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Same here! On a laptop I used to type verbatim like a court stenographer without actually thinking about what the professor meant.",
+            "ja": "私も同じ！ノートPCだと以前は教授の意味を本当に考えないまま法廷速記者みたいに一字一句タイピングしていたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly—since my hand can't write that fast, I'm forced to condense ideas into my own diagrams and short bullet points.",
+            "ja": "まさにそれ。手書きはそんなに速く書けないから、自分の図や短い箇条書きに要点を圧縮せざるを得ないんだよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The only catch is searching old notes before finals, so I snap quick photos of each week's notebook pages on Sunday nights and drop them into a dated folder.",
+            "ja": "唯一の難点は期末前に古いメモを検索しにくいことだから、私は日曜の夜にその週のノートをさっと写真に撮って日付付きフォルダに入れているわ。"
+          }
+        ],
+        "question": "Why do both speakers feel handwritten notes improve their learning?",
+        "question_ja": "話し手2人がともに手書きノートの方が学習効果を高めると感じているのはなぜですか。",
+        "choices": [
+          "Handwriting allows students to record every word faster than typing.",
+          "Slower writing forces them to summarize and process concepts actively.",
+          "Paper notebooks make searching old lectures easier before final exams.",
+          "Professors award higher grades to students without laptops in class."
+        ],
+        "choices_ja": [
+          "手書きの方がタイピングより速くすべての言葉を記録できるから。",
+          "書く速度が遅いため概念を能動的に要約・処理せざるを得なくなるから。",
+          "紙ノートの方が期末試験前に過去の講義を検索しやすいから。",
+          "教授が授業でノートPCを使わない学生により高い成績を付けるから。"
+        ],
+        "answer": 2,
+        "explanation": "ノートPCでは考えずに一字一句打っていたのに対し、手書きは遅いので 'forced to condense ideas into my own diagrams and short bullet points' と能動的に圧縮・処理する点が挙げられている。",
+        "key_vocab": [
+          {
+            "en": "verbatim",
+            "ja": "一字一句そのままに",
+            "pos": "副詞"
+          },
+          {
+            "en": "catch",
+            "ja": "（隠れた）難点、落とし穴",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Liam, did our electronics division pass the new European Union replaceable-battery compliance review?",
+            "ja": "リアム、うちの電子機器部門は新しいEUの交換可能バッテリー適合審査を通過した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The tablet line passed easily, but the flagship smartwatch missed one detail—it still uses a heat-cured adhesive that requires a specialized thermal gun to open.",
+            "ja": "タブレット製品群は楽々通過したんだけど、主力スマートウォッチが1点引っかかったんだ。開封するのに専用のヒートガンが必要な熱硬化性接着剤をまだ使っていてね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Can we switch to pull-tab adhesive strips before the fall launch?",
+            "ja": "秋の発売前に引っ張り剥がし式の粘着テープに切り替えられる？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, our mechanical team already tested waterproof pull-tabs that keep the fifty-meter swim rating intact, so we only need a two-week mold adjustment.",
+            "ja": "うん、機構チームが水深50メートル防水性能を保ったままの防水プルタブをすでに試験済みだから、金型調整に2週間かかるだけだよ。"
+          }
+        ],
+        "question": "Why did the flagship smartwatch fail the initial compliance review?",
+        "question_ja": "主力スマートウォッチが最初の適合審査に通らなかったのはなぜですか。",
+        "choices": [
+          "Its waterproof rating dropped below fifty meters during testing.",
+          "Its charging port did not match the standardized European connector.",
+          "Opening its battery required a specialized heat gun to melt adhesive.",
+          "The tablet division delayed the two-week mold adjustment."
+        ],
+        "choices_ja": [
+          "試験中に防水性能が水深50メートルを下回ったから。",
+          "充電ポートが欧州統一コネクタと一致していなかったから。",
+          "バッテリーを開封するのに接着剤を溶かす専用ヒートガンが必要だったから。",
+          "タブレット部門が2週間の金型調整を遅らせたから。"
+        ],
+        "answer": 3,
+        "explanation": "男性が 'still uses a heat-cured adhesive that requires a specialized thermal gun to open' と指摘している。",
+        "key_vocab": [
+          {
+            "en": "adhesive",
+            "ja": "接着剤",
+            "pos": "名詞"
+          },
+          {
+            "en": "intact",
+            "ja": "損なわれずに、そのままの状態で",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you checked out the city history museum's newly digitized archive of sixteenth-century guild masterpieces?",
+            "ja": "エレナ、市立歴史博物館が新しくデジタル化した16世紀ギルド傑作（マスターピース）のアーカイブを見た？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! I spent an hour rotating the 3D scan of that silver astronomical clock made by a Nuremberg apprentice in 1564—the tiny engraved gears are astonishing.",
+            "ja": "ええ！1564年にニュルンベルクの職人が作ったあの銀製天文時計の3Dスキャンを1時間も回転させて見入っちゃったわ。刻印された極小の歯車が圧巻ね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I want to show it in my freshman design seminar next Thursday. Is the museum's 3D viewer free for classroom projection?",
+            "ja": "来週木曜日の1年生デザインゼミで見せたいんだ。博物館の3Dビューワーは授業での投影に無料で使える？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The interactive viewer is totally free online, though our seminar room's Wi-Fi sometimes lags on large 3D files—so I'd download their offline presentation bundle from the Educators tab ahead of time.",
+            "ja": "双方向ビューワーはオンラインで完全無料だけど、うちのゼミ室のWi-Fiは大きな3Dファイルだとたまに重くなるから、『教育者向け』タブから事前にオフライン発表用パックをダウンロードしておくのがいいわよ。"
+          }
+        ],
+        "question": "What does the woman suggest the man do before next Thursday's seminar?",
+        "question_ja": "女性は来週木曜日のゼミの前に男性に何をするよう勧めていますか。",
+        "choices": [
+          "Pay an educational licensing fee to project the silver clock",
+          "Bring his students to visit the Nuremberg display room in person",
+          "Ask the IT office to upgrade the seminar room's Wi-Fi router",
+          "Download the museum's offline presentation package in advance"
+        ],
+        "choices_ja": [
+          "銀製時計を投影するための教育ライセンス料を支払うこと",
+          "学生を連れてニュルンベルク展示室を直接見学すること",
+          "IT室へゼミ室のWi-Fiルーター改修を依頼すること",
+          "博物館のオフライン発表用パックを事前にダウンロードしておくこと"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'download their offline presentation bundle from the Educators tab ahead of time' と助言している。",
+        "key_vocab": [
+          {
+            "en": "engrave",
+            "ja": "彫刻する、刻印する",
+            "pos": "動詞"
+          },
+          {
+            "en": "lag",
+            "ja": "動作が遅れる、遅延する",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "The Tritium Breeding Challenge in Fusion Reactors",
+        "speaker_gender": "female",
+        "passage": "Popular science articles often boast that nuclear fusion runs on limitless fuel drawn straight from ordinary seawater. That claim is only half true. The easiest fusion reaction to ignite combines two heavy isotopes of hydrogen: deuterium and tritium. Deuterium is indeed extraordinarily abundant in Earth's oceans, yet tritium is radioactive, decays with a half-life of just twelve years, and exists in nature only in microscopic traces. Today, the entire world's commercial inventory of tritium totals barely twenty-five kilograms—mostly produced as a byproduct of older Canadian heavy-water fission reactors that are gradually retiring. To keep future fusion power plants running continuously, engineers are designing lithium-lined inner walls called 'breeding blankets.' When high-energy neutrons escaping the fusion plasma strike lithium atoms inside the blanket, they split lithium into helium and fresh tritium, turning each power plant into its own self-sufficient fuel factory.",
+        "passage_ja": "一般向け科学記事はしばしば、核融合は普通の海水から直接得られる無尽蔵の燃料で動くと誇る。しかしその主張は半分しか正しくない。最も点火しやすい核融合反応は2種類の重い水素同位体、重水素（デューテリウム）と三重水素（トリチウム）を融合させるものだ。重水素は確かに地球の海に極めて豊富に存在するが、トリチウムは放射性で半減期がわずか12年と短く、自然界にはごく微量しか存在しない。現在、世界全体の商業トリチウム在庫は合計わずか25キログラムほどにすぎず、その大半は順次退役しつつあるカナダの旧式重水核分裂炉の副産物として作られている。将来の核融合発電所を連続運転するため、技術者は「増殖ブランケット」と呼ばれるリチウム内張りの炉壁を設計している。核融合プラズマから飛び出す高エネルギー中性子がブランケット内のリチウム原子に衝突すると、リチウムがヘリウムと新しいトリチウムに分裂し、各発電所が自給自足の燃料工場となるのだ。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why is the claim that fusion fuel is simply abundant in seawater only partially accurate?",
+            "question_ja": "核融合燃料は海水中に豊富に存在するだけだという主張が部分的にしか正確でないのはなぜですか。",
+            "choices": [
+              "While deuterium is plentiful in oceans, tritium is extremely scarce and decays rapidly.",
+              "Extracting deuterium from seawater requires Canadian heavy-water fission reactors.",
+              "Seawater contains too much helium to sustain high-temperature plasma.",
+              "Both hydrogen isotopes have half-lives shorter than twelve years."
+            ],
+            "choices_ja": [
+              "重水素は海に豊富だが、トリチウムは極めて希少で速く崩壊するから。",
+              "海水から重水素を抽出するにはカナダの重水核分裂炉が必要だから。",
+              "海水には高温プラズマを維持するには多すぎるヘリウムが含まれるから。",
+              "2つの水素同位体がいずれも12年未満の半減期を持つから。"
+            ],
+            "answer": 1,
+            "explanation": "'Deuterium is indeed extraordinarily abundant in Earth's oceans, yet tritium is radioactive, decays with a half-life of just twelve years, and exists in nature only in microscopic traces.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "half-life",
+                "ja": "半減期",
+                "pos": "名詞"
+              },
+              {
+                "en": "self-sufficient",
+                "ja": "自給自足の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What is the purpose of a lithium 'breeding blanket' inside a future fusion reactor?",
+            "question_ja": "将来の核融合炉内部にあるリチウム「増殖ブランケット」の目的は何ですか。",
+            "choices": [
+              "To cool heavy-water fission reactors as they retire",
+              "To generate fresh tritium fuel on site using escaping fusion neutrons",
+              "To filter deuterium directly out of coastal ocean water",
+              "To prevent helium gas from forming inside the vacuum chamber"
+            ],
+            "choices_ja": [
+              "退役する重水核分裂炉を冷却するため",
+              "放出される核融合中性子を使って炉内で新しいトリチウム燃料を生成するため",
+              "沿岸の海水から直接重水素を濾過するため",
+              "真空容器内部でヘリウムガスが発生するのを防ぐため"
+            ],
+            "answer": 2,
+            "explanation": "'When high-energy neutrons escaping the fusion plasma strike lithium atoms inside the blanket, they split lithium into helium and fresh tritium' が根拠。",
+            "key_vocab": [
+              {
+                "en": "byproduct",
+                "ja": "副産物",
+                "pos": "名詞"
+              },
+              {
+                "en": "inventory",
+                "ja": "在庫量、保有総量",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Origin of the Word 'Masterpiece'",
+        "speaker_gender": "male",
+        "passage": "Today, we use the word 'masterpiece' to praise an unforgettable symphony, novel, or oil painting. Yet in medieval and Renaissance Europe, a masterpiece was not an outburst of solitary artistic genius—it was a rigorous vocational licensing exam. Under European guild rules, a journeyman who wished to open an independent workshop and hire apprentices had to submit a single qualifying work—a *Meisterstück* in German or *chef-d'oeuvre* in French—to a panel of senior guild masters. A tailor might be required to cut an elaborate ceremonial cloak from an exact yardage of velvet with zero wasted scraps; a locksmith had to forge an intricate multi-bolt lock from raw iron without commercial blueprints. Passing the exam demonstrated complete command of the craft's technical standards, transforming a dependent wage laborer into a voting guild master.",
+        "passage_ja": "今日、私たちは忘れがたい交響曲や小説、油絵を称えるために「マスターピース（傑作）」という言葉を使う。しかし中世・ルネサンス期のヨーロッパにおいて、マスターピースとは孤高の芸術的天才の閃きではなく、厳格な職業資格試験であった。欧州のギルド規則のもと、独立工房を開いて徒弟を雇うことを望む遍歴職人は、ドイツ語でマイスターシュテュック、フランス語でシェドゥーヴルと呼ばれる1点の資格審査作品を上級親方の審査委員会へ提出せねばならなかった。仕立て屋なら決められた長さのビロードから端切れを一切出さずに精巧な儀式用マントを裁断することが求められ、錠前師なら市販の設計図なしに生鉄から複雑な多連かんぬき錠を鍛造しなければならなかった。試験合格は職種の技術基準を完全に習得した証となり、従属的な賃金労働者を議決権あるギルド親方へと昇格させたのである。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What was the original function of a 'masterpiece' in medieval European guilds?",
+            "question_ja": "中世ヨーロッパのギルドにおいて「マスターピース」の本来の役割は何でしたか。",
+            "choices": [
+              "A decorative oil painting hung inside the town's communal banquet hall",
+              "A royal gift offered by apprentices upon starting their first year",
+              "A demanding qualifying exam required to earn independent master status",
+              "An imported luxury garment displayed at regional trade fairs"
+            ],
+            "choices_ja": [
+              "町の共同宴会場に飾られた装飾用の油絵",
+              "徒弟が1年目を始める際に贈った王室への献上品",
+              "独立親方の資格を得るために求められた厳格な実技資格試験",
+              "地方の大市で展示された輸入高級衣料"
+            ],
+            "answer": 3,
+            "explanation": "'it was a rigorous vocational licensing exam... submit a single qualifying work... to earn independent workshop status' が根拠。",
+            "key_vocab": [
+              {
+                "en": "vocational",
+                "ja": "職業の、実業技能の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "forge",
+                "ja": "鍛造する、鍛え上げる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "Why does the speaker mention tailors and locksmiths?",
+            "question_ja": "話し手が仕立て屋と錠前師に言及しているのはなぜですか。",
+            "choices": [
+              "To show that only garment and iron guilds allowed apprentices",
+              "To argue that blueprints were more valuable than velvet cloth",
+              "To contrast French guild rules with German licensing fees",
+              "To give concrete examples of demanding technical standards tested in masterpiece exams"
+            ],
+            "choices_ja": [
+              "衣料と鉄器のギルドだけが徒弟を認めていたことを示すため",
+              "設計図の方がビロード布より価値が高かったと主張するため",
+              "フランスのギルド規則とドイツの資格料を対比するため",
+              "マスターピース試験で試された高度な技術基準の具体例を示すため"
+            ],
+            "answer": 4,
+            "explanation": "ビロードを無駄なく裁断する仕立て屋と設計図なしで多連錠を鍛造する錠前師は、資格審査で課された高度な技術要件の具体例である。",
+            "key_vocab": [
+              {
+                "en": "elaborate",
+                "ja": "精巧な、手の込んだ",
+                "pos": "形容詞"
+              },
+              {
+                "en": "command",
+                "ja": "完全な習得、熟達",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "The Hidden Cognitive Tax of Smartphone Presence",
+        "speaker_gender": "female",
+        "passage": "Many students and remote workers believe that switching a smartphone to silent mode and placing it face-down beside their keyboard is enough to prevent distraction. A landmark 2017 behavioral experiment led by Adrian Ward at the University of Texas challenged that comforting assumption. Researchers recruited more than five hundred undergraduates to complete demanding working-memory and fluid-intelligence tests under three conditions: with their silenced phones lying face-down on the desk, tucked inside a bag or pocket, or left completely outside in another room. Even though no phone rang or buzzed—and participants reported barely thinking about their devices—students whose phones stayed in another room scored significantly higher than those with phones sitting visibly on the desk. Ward called this effect 'brain drain': because our minds have been conditioned to treat smartphones as urgent social portals, merely suppressing the impulse to check a nearby screen silently consumes finite mental capacity.",
+        "passage_ja": "多くの学生やリモートワーカーは、スマートフォンをマナーモードにしてキーボードの横に伏せておけば気が散るのを十分に防げると信じている。テキサス大学のエイドリアン・ウォードらが2017年に行った画期的な行動実験は、その安心できる前提に疑問を投げかけた。研究者らは500人以上の学部生を集め、消音スマホを机の上に伏せて置く条件、かばんやポケットにしまう条件、完全に別室に置く条件の3つで高度な作業記憶および流動性知能テストを実施した。どのスマホも鳴らず振動もせず、参加者も端末のことをほとんど意識していなかったと答えたにもかかわらず、別室に置いた学生は机上に置いた学生より有意に高い得点を記録した。ウォードはこの効果を「ブレイン・ドレイン（認知資源の流出）」と名付けた。脳はスマホを緊急の社会的窓口として扱うよう条件付けられているため、近くにある画面を見たい衝動を抑えるだけで有限な認知容量を静かに消費してしまうのである。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Which group performed best on the cognitive tests in Adrian Ward's experiment?",
+            "question_ja": "エイドリアン・ウォードの実験で認知テストの成績が最も高かったのはどのグループですか。",
+            "choices": [
+              "Students whose silenced smartphones were left outside in another room",
+              "Students whose smartphones rested face-down beside the keyboard",
+              "Students who checked their text notifications once before starting",
+              "Students who kept phones vibrating silently inside their pockets"
+            ],
+            "choices_ja": [
+              "消音スマホを別室に置いていた学生",
+              "キーボードの横にスマホを伏せて置いていた学生",
+              "開始前に一度だけメッセージ通知を確認した学生",
+              "ポケットの中で静かにバイブ設定にしていた学生"
+            ],
+            "answer": 1,
+            "explanation": "'students whose phones stayed in another room scored significantly higher than those with phones sitting visibly on the desk.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "working memory",
+                "ja": "作業記憶（ワーキングメモリ）",
+                "pos": "名詞"
+              },
+              {
+                "en": "finite",
+                "ja": "有限の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "According to Ward, why did a silent phone on the desk lower test scores?",
+            "question_ja": "ウォードによると、机上の消音スマホがテストの得点を下げたのはなぜですか。",
+            "choices": [
+              "Faint radio signals from silent phones interfered with working memory.",
+              "Actively suppressing the urge to check a visible phone uses up mental capacity.",
+              "Participants kept flipping their devices over to check the time.",
+              "The researchers distracted desk-phone participants with loud buzzes."
+            ],
+            "choices_ja": [
+              "消音スマホからの微弱な電波が作業記憶を妨害したから。",
+              "目に見えるスマホを確認したい衝動を抑えること自体が認知容量を消費するから。",
+              "参加者が時間確認のために端末を何度もひっくり返したから。",
+              "研究者が机上スマホ群の参加者を大きな振動音で妨害したから。"
+            ],
+            "answer": 2,
+            "explanation": "'merely suppressing the impulse to check a nearby screen silently consumes finite mental capacity.' が直接の理由。",
+            "key_vocab": [
+              {
+                "en": "conditioned",
+                "ja": "条件付けられた",
+                "pos": "形容詞"
+              },
+              {
+                "en": "impulse",
+                "ja": "衝動",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Olympic Medals Forged from Urban Mining",
+        "speaker_gender": "male",
+        "passage": "Raising public awareness of electronic-waste recycling often proves harder than perfecting chemical recovery methods. Ahead of the Tokyo 2020 Olympic and Paralympic Games, organizers launched an ambitious nationwide campaign to make recycling tangible: crafting every single gold, silver, and bronze medal entirely from metals salvaged from discarded consumer electronics. Over two years, more than ninety percent of Japan's municipalities set up collection boxes at town halls, post offices, and mobile carrier shops, gathering nearly seventy-nine thousand tons of small appliances—including over six million retired mobile phones. Certified recyclers dismantled the devices, refined thirty-two kilograms of pure gold, three and a half tons of silver, and over two tons of bronze, and cast five thousand gleaming medals. While the project recovered only a tiny slice of national e-waste, it demonstrated vividly how visible civic goals can inspire millions of citizens to empty their drawers and enter the circular economy.",
+        "passage_ja": "電子廃棄物リサイクルに対する市民の意識を高めることは、しばしば化学的回収技術を完成させること以上に難しい。東京2020オリンピック・パラリンピック競技大会に先立ち、主催者はリサイクルを目に見えるものにする野心的な全国キャンペーンを立ち上げた。すべての金・銀・銅メダルを廃棄された民生用電子機器から回収した金属のみで作る計画である。2年間で日本の自治体の9割以上が役場、郵便局、携帯ショップに回収箱を設置し、600万台超の使用済み携帯電話を含む約7万9,000トンの小型家電を集めた。認定リサイクル業者が機器を分解し、純金32キログラム、銀3.5トン、銅2トン超を精錬して5,000個の輝くメダルを鋳造した。この計画が回収したのは国内の電子ごみのごく一部にすぎなかったが、目に見える市民目標が何百万人もの市民に引き出しを空にして循環経済へ参加する動機を与え得ることを鮮やかに実証した。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "How did Tokyo 2020 organizers obtain the metals needed for the five thousand medals?",
+            "question_ja": "東京2020の主催者は5,000個のメダルに必要な金属をどのように調達しましたか。",
+            "choices": [
+              "By purchasing newly mined ore from ninety percent of Japanese municipalities",
+              "By melting down surplus silver medals from previous international games",
+              "By collecting discarded phones and small electronics nationwide for certified recycling",
+              "By asking post offices to donate bronze statues and museum coins"
+            ],
+            "choices_ja": [
+              "日本の自治体の9割から新規採掘鉱石を購入することによって",
+              "過去の国際大会の余剰銀メダルを溶かすことによって",
+              "全国から廃棄携帯電話と小型家電を回収し認定リサイクル業者で精錬することによって",
+              "郵便局に銅像や博物館硬貨の寄付を求めることによって"
+            ],
+            "answer": 3,
+            "explanation": "自治体の9割以上が回収箱を設置し、600万台超の携帯電話を含む約7万9,000トンの小型家電から認定業者が金・銀・銅を精錬した。",
+            "key_vocab": [
+              {
+                "en": "dismantle",
+                "ja": "分解する、解体する",
+                "pos": "動詞"
+              },
+              {
+                "en": "cast",
+                "ja": "鋳造する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What broader lesson does the speaker draw from the Olympic medal campaign?",
+            "question_ja": "話し手はオリンピックメダル・キャンペーンからどのようなより広い教訓を引き出していますか。",
+            "choices": [
+              "Chemical refining is harder than convincing citizens to recycle.",
+              "The campaign eliminated most of Japan's electronic waste permanently.",
+              "Mobile carrier shops should replace municipal town halls as recyclers.",
+              "Tangible, inspiring public goals can motivate citizens to turn in hoarded electronics."
+            ],
+            "choices_ja": [
+              "化学精錬の方が市民にリサイクルを納得させるより難しい。",
+              "キャンペーンによって日本の電子ごみの大半が恒久的に解消された。",
+              "携帯ショップが市役所に代わってリサイクル業者となるべきだ。",
+              "目に見える魅力的な市民目標が、しまい込んだ電子機器を市民に提供させる動機になる。"
+            ],
+            "answer": 4,
+            "explanation": "'demonstrated vividly how visible civic goals can inspire millions of citizens to empty their drawers and enter the circular economy.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "circular economy",
+                "ja": "循環型経済",
+                "pos": "名詞"
+              },
+              {
+                "en": "gleaming",
+                "ja": "きらきら輝く",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Why Deep Reading Differs on Paper vs. Screens",
+        "speaker_gender": "female",
+        "passage": "As universities migrate textbooks and scholarly journals onto tablets and laptops, literacy researchers have investigated whether reading on paper differs cognitively from reading on screens. A sweeping meta-analysis by Pablo Delgado and colleagues examined fifty-four studies covering more than one hundred seventy thousand readers across multiple countries. While both media produced nearly identical results for light fiction and narrative stories, paper readers consistently outperformed screen readers on informational texts requiring careful synthesis under time pressure. Researchers link this 'screen inferiority effect' partly to everyday digital habits: because people mainly use screens to skim brief news feeds and rapid messages, they unconsciously bring a faster, shallower skimming mindset to complex academic PDFs, while simultaneously overestimating how well they understood what they read. Slowing down intentionally and annotating margins actively can help digital readers narrow that gap.",
+        "passage_ja": "大学が教科書や学術誌をタブレットやノートPCへ移行する中、リテラシー研究者たちは紙での読書と画面での読書に認知的な違いがあるかを調べてきた。パブロ・デルガドらによる大規模なメタ分析は、複数国にわたる17万人超の読者を対象とした54件の研究を精査した。軽い小説や物語では両媒体でほぼ同等の結果となった一方、時間制限下で慎重な統合を要する説明文・情報テキストにおいては、紙の読者が一貫して画面の読者を上回った。研究者はこの「画面劣位効果」を部分的に日常のデジタル習慣と結び付けている。人は主に短いニュースや迅速なメッセージを拾い読みするために画面を使うため、複雑な学術PDFに対しても無意識に速く浅い流し読み姿勢を持ち込み、同時に自分の理解度を過大評価しがちなのだ。意識的に速度を落とし余白へ能動的に注釈を書き込むことが、デジタル読者がその差を縮める助けになる。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "In Pablo Delgado's meta-analysis, on what type of reading material did paper readers consistently score higher?",
+            "question_ja": "パブロ・デルガドのメタ分析では、紙の読者が一貫して高い成績を収めたのはどのような文章でしたか。",
+            "choices": [
+              "Informational texts requiring careful comprehension under time limits",
+              "Light fiction and entertaining short narrative stories",
+              "Brief news feeds and rapid messaging exchanges",
+              "Digital PDFs containing interactive video clips"
+            ],
+            "choices_ja": [
+              "時間制限下で慎重な理解と統合を要する説明的・情報テキスト",
+              "軽い小説や娯楽的な短い物語",
+              "短いニュースフィードや迅速なメッセージのやり取り",
+              "双方向動画クリップを含むデジタルPDF"
+            ],
+            "answer": 1,
+            "explanation": "'paper readers consistently outperformed screen readers on informational texts requiring careful synthesis under time pressure.' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "sweeping",
+                "ja": "広範な、大規模な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "inferiority",
+                "ja": "劣位、劣っていること",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What do researchers say partly explains the 'screen inferiority effect'?",
+            "question_ja": "研究者たちは「画面劣位効果」の背景の一部をどのように説明していますか。",
+            "choices": [
+              "Tablet screens lack margin space for typing notes.",
+              "Everyday screen skimming habits carry over into academic reading alongside overconfidence.",
+              "University students spend fewer hours reading on screens than on paper.",
+              "Paper textbooks contain simpler vocabulary than scholarly journals."
+            ],
+            "choices_ja": [
+              "タブレット画面にはメモを入力する余白がないこと。",
+              "日常的な画面の流し読み習慣と理解度の過大評価が学術読書にも持ち込まれること。",
+              "大学生は紙より画面で読む時間の方が少ないこと。",
+              "紙の教科書の方が学術誌より平易な語彙を含んでいること。"
+            ],
+            "answer": 2,
+            "explanation": "'unconsciously bring a faster, shallower skimming mindset to complex academic PDFs, while simultaneously overestimating how well they understood' が根拠。",
+            "key_vocab": [
+              {
+                "en": "skim",
+                "ja": "ざっと拾い読み・流し読みする",
+                "pos": "動詞"
+              },
+              {
+                "en": "overestimate",
+                "ja": "過大評価する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Superconducting Tape and Compact Fusion Reactors",
+        "speaker_gender": "male",
+        "passage": "For decades, a frustrating rule of thumb governed magnetic-confinement fusion: to trap superheated plasma long enough to generate net electricity, a tokamak reactor had to be enormous—spanning tens of meters across and costing tens of billions of dollars. That assumption shifted dramatically with the maturation of rare-earth barium copper oxide, or REBCO, superconducting tape. Manufactured in thin flexible ribbons layered like microscopic sandwiches, REBCO conducts immense electrical currents with zero resistance at far higher temperatures and stronger magnetic fields than older niobium-based alloys. Because doubling magnetic field strength shrinks the required plasma volume by roughly a factor of sixteen, REBCO magnets let engineers design compact reactors that can be assembled in years rather than decades. Scaling manufacturing of defect-free superconducting tape cheaply now stands as a pivotal industrial bottleneck for the entire fusion sector.",
+        "passage_ja": "何十年もの間、磁場閉じ込め核融合にはもどかしい経験則が支配していた。正味の電力を生むのに十分な時間だけ超高温プラズマを閉じ込めるには、トカマク炉は直径数十メートル、建設費数百億ドルという巨大規模にならざるを得ないという法則だ。その前提は、希土類バリウム銅酸化物（REBCO）超伝導テープの成熟によって劇的に覆された。微細なサンドイッチ状に積層された薄く柔軟なリボンとして製造されるREBCOは、旧式のニオブ系合金よりはるかに高い温度と強い磁場のもとで電気抵抗ゼロのまま膨大な電流を流せる。磁場強度を2倍にすると必要なプラズマ体積はおよそ16分の1に縮小するため、REBCO磁石は数十年ではなく数年で組み立てられる小型炉の設計を可能にする。欠陥のない超伝導テープを安価に量産することが今や核融合業界全体の重要な産業ボトルネックとなっている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How does REBCO superconducting tape enable much smaller fusion reactors?",
+            "question_ja": "REBCO超伝導テープはどのようにしてはるかに小型の核融合炉を可能にしますか。",
+            "choices": [
+              "It eliminates the need to heat hydrogen plasma inside the reactor.",
+              "It replaces vacuum chambers with ordinary copper wiring.",
+              "Its stronger magnetic fields drastically reduce the plasma volume needed.",
+              "It produces tritium fuel directly without lithium blankets."
+            ],
+            "choices_ja": [
+              "炉内で水素プラズマを加熱する必要性をなくす。",
+              "真空容器を通常の銅配線に置き換える。",
+              "より強力な磁場によって必要なプラズマ体積を劇的に縮小できる。",
+              "リチウムブランケットなしで直接トリチウム燃料を生み出す。"
+            ],
+            "answer": 3,
+            "explanation": "'doubling magnetic field strength shrinks the required plasma volume by roughly a factor of sixteen, REBCO magnets let engineers design compact reactors' が根拠。",
+            "key_vocab": [
+              {
+                "en": "rule of thumb",
+                "ja": "経験則",
+                "pos": "名詞"
+              },
+              {
+                "en": "bottleneck",
+                "ja": "ボトルネック、制約要因",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What key industrial challenge currently faces the fusion sector regarding REBCO tape?",
+            "question_ja": "REBCOテープに関して核融合業界が現在直面している重要な産業課題は何ですか。",
+            "choices": [
+              "Finding enough niobium alloys to coat the flexible ribbons",
+              "Convincing older reactors to operate without electrical resistance",
+              "Preventing the tape from conducting electricity at higher temperatures",
+              "Mass-producing flaw-free superconducting tape at affordable costs"
+            ],
+            "choices_ja": [
+              "柔軟なリボンを被覆するのに十分なニオブ合金を見つけること",
+              "旧式炉に電気抵抗なしで運転するよう納得させること",
+              "高温でテープが電気を通さないようにすること",
+              "欠陥のない超伝導テープを手頃なコストで大量生産すること"
+            ],
+            "answer": 4,
+            "explanation": "'Scaling manufacturing of defect-free superconducting tape cheaply now stands as a pivotal industrial bottleneck' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "pivotal",
+                "ja": "極めて重要な、要となる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "defect-free",
+                "ja": "欠陥のない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a resident bringing two old smartphones and a broken microwave oven to the city's Saturday E-Waste & Data-Wipe Event at Civic Arena. You want to make sure your personal photos are erased from the phones before recycling. Listen to the municipal recycling hotline.",
+        "situation_ja": "あなたは土曜日、シビックアリーナで開催される市の電子ごみ＆データ消去イベントに古いスマホ2台と壊れた電子レンジを持ち込む住民です。リサイクル前にスマホから個人写真を確実に消去してもらいたいと考えています。市のリサイクル案内ダイヤルを聞きなさい。",
+        "question": "What should you do when you arrive at Civic Arena on Saturday?",
+        "question_ja": "土曜日にシビックアリーナへ到着したら何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Civic Arena Saturday E-Waste Event Line, open 9:00 a.m. to 3:00 p.m. Small electronics—including smartphones, tablets, and laptops—are accepted free of charge at the North Pedestrian Tent. If you need help wiping personal data from phones or laptops, please visit our Tech Volunteer Booth right inside the North Tent before dropping items in the certified crusher bin; volunteers can reset devices only if they still power on, so charge your phones to at least twenty percent before arriving. Please note that large kitchen appliances such as microwaves and refrigerators are NOT accepted at Civic Arena; those must be driven to the South Transfer Station on Maple Road, where a ten-dollar handling fee applies.",
+        "announcement_ja": "シビックアリーナ土曜電子ごみイベント案内（午前9時〜午後3時開催）にお電話いただきありがとうございます。スマホ、タブレット、ノートPCなどの小型電子機器は北側歩行者テントで無料引き取りいたします。スマホやノートPCの個人データ消去支援をご希望の方は、認証破砕箱へ投入する前に北側テント内すぐのITボランティアブースへお越しください。ボランティアが初期化できるのは電源が入る端末のみですので、ご来場前にスマホを20％以上充電しておいてください。なお電子レンジや冷蔵庫などの大型キッチン家電はシビックアリーナでは受け付けておりません。メープル通りの南積替施設へ車で持ち込む必要があり、手数料10ドルがかかります。",
+        "choices": [
+          "Charge both phones beforehand for the North Tent wipe booth, and take the microwave to South Transfer Station",
+          "Drop both phones and the microwave directly into the certified crusher bin at the North Tent",
+          "Pay ten dollars at Civic Arena to have volunteers recycle your microwave and erase your phones",
+          "Bring uncharged phones to the South Transfer Station before 9:00 a.m."
+        ],
+        "choices_ja": [
+          "両スマホを事前充電して北テントの消去ブースへ持ち込み、電子レンジは南積替施設へ運ぶ",
+          "スマホ2台と電子レンジをそのまま北テントの認証破砕箱に入れる",
+          "シビックアリーナで10ドル払って電子レンジのリサイクルとスマホ消去を頼む",
+          "充電していないスマホを午前9時前に南積替施設へ持ち込む"
+        ],
+        "answer": 1,
+        "explanation": "スマホは20％以上事前充電して北テント内のITボランティアブースで消去支援を受け、電子レンジはシビックアリーナ不可のため南積替施設へ運ぶ必要がある。",
+        "key_vocab": [
+          {
+            "en": "crusher bin",
+            "ja": "破砕回収箱",
+            "pos": "名詞"
+          },
+          {
+            "en": "handling fee",
+            "ja": "取扱手数料",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a university student enrolling in the campus library's three-week 'Deep Focus Analog Challenge.' You want to reserve a quiet carrel desk on the fourth floor and borrow a basic flip phone for the duration of the challenge. Listen to the student wellness coordinator's orientation recording.",
+        "situation_ja": "あなたは大学図書館の3週間『ディープフォーカス・アナログ挑戦』プログラムに参加する大学生です。4階の静かな個人学習ブースを予約し、挑戦期間中にシンプルな折り畳み携帯電話を借りたいと考えています。学生ウェルネス担当者のオリエンテーション録音を聞きなさい。",
+        "question": "What do you need to do to receive both the carrel reservation and a loaner flip phone?",
+        "question_ja": "個人学習ブースの予約と貸出用折り畳み携帯の両方を受け取るには何をする必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Deep Focus Analog Challenge! Participants receive priority access to fourth-floor phone-free study carrels between 9:00 a.m. and 9:00 p.m. Carrels do not need advance booking—just scan your student ID at the fourth-floor kiosk upon arrival, after locking your smartphone inside the hallway charging locker. If you also requested one of our forty loaner basic flip phones, please note they are NOT distributed at the fourth-floor desk. Instead, stop by the Student Wellness Office in Room 210 on Monday between 11:00 a.m. and 4:00 p.m. with your student ID and a refundable twenty-dollar cash deposit; card payments cannot be processed for device deposits.",
+        "announcement_ja": "ディープフォーカス・アナログ挑戦へようこそ！参加者は午前9時から午後9時まで4階のスマホ禁止個人学習ブースを優先利用できます。ブースは事前予約不要で、廊下の充電ロッカーにスマホを施錠したうえで到着時に4階キオスクで学生証をスキャンするだけです。40台ある貸出用の基本折り畳み携帯も希望された方は、4階デスクでは配布していない点にご注意ください。代わりに月曜日の午前11時から午後4時の間に210号室の学生ウェルネス室へ学生証と返金可能な現金20ドルの保証金をお持ちください。端末保証金にカード決済はご利用いただけません。",
+        "choices": [
+          "Reserve a carrel online Sunday night and pick up the flip phone at the fourth-floor desk",
+          "Scan your ID at the fourth floor for a carrel, and bring $20 cash to Room 210 on Monday for the phone",
+          "Pay a $20 deposit by credit card at the fourth-floor kiosk before locking your smartphone",
+          "Visit Room 210 before 9:00 a.m. Monday to reserve both a carrel and a charging locker"
+        ],
+        "choices_ja": [
+          "日曜夜にオンラインでブース予約し、4階デスクで折り畳み携帯を受け取る",
+          "ブースは4階で学生証スキャンで利用し、携帯は月曜に現金20ドルを持って210号室へ行く",
+          "スマホを施錠する前に4階キオスクでカード払い20ドルの保証金を納める",
+          "月曜午前9時前に210号室へ行きブースと充電ロッカーの両方を予約する"
+        ],
+        "answer": 2,
+        "explanation": "4階ブースは事前予約不要（スマホをロッカーに預け学生証スキャン）、貸出用折り畳み携帯は月曜11:00〜16:00に210号室へ学生証＋現金20ドル保証金を持参。",
+        "key_vocab": [
+          {
+            "en": "carrel",
+            "ja": "（図書館の）個人学習ブース",
+            "pos": "名詞"
+          },
+          {
+            "en": "refundable",
+            "ja": "返金可能な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are an independent physics journalist who wants to tour the National Compact Fusion Lab next Friday and record a short audio interview with the chief magnet engineer. Listen to the lab's media-relations voicemail.",
+        "situation_ja": "あなたは来週金曜日に国立小型核融合研究所を見学し、主任磁石技術者へ短い音声インタビューを録音したいフリーランス物理ジャーナリストです。研究所の広報担当からの留守番電話を聞きなさい。",
+        "question": "What must you complete by Wednesday afternoon?",
+        "question_ja": "水曜日の午後までに何を完了させる必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hi, this is Priya from Media Relations at the National Compact Fusion Lab confirming your press visit next Friday at 10:00 a.m. Standard public tours require only photo ID at the security gate, but because you requested access to the REBCO Magnet Assembly Bay and an audio interview with Dr. Lind, you need press clearance in advance. Please upload a copy of your passport or national ID plus an assignment letter from your commissioning editor to our Press Portal by 3:00 p.m. this Wednesday. Also note that wireless Bluetooth microphones are prohibited near the magnet bay due to sensitive test instruments—bring a wired recorder or borrow one of ours at reception.",
+        "announcement_ja": "こんにちは、国立小型核融合研究所広報部のプリヤです。来週金曜午前10時の取材訪問の確認でお電話しました。通常の一般見学は警備ゲートで写真付き身分証のみで済みますが、REBCO磁石組立室への立ち入りとリンド博士への音声インタビューをご希望のため、事前の報道セキュリティ審査が必要です。今週水曜日の午後3時までに、パスポートまたは公的身分証の写しと依頼元編集者からの取材委嘱状を報道ポータルへアップロードしてください。また精密試験機器があるため磁石組立室付近では無線Bluetoothマイクの使用が禁止されています。有線録音機をご持参いただくか、受付で当所の機器をお借りください。",
+        "choices": [
+          "Show up at the security gate Friday with only a photo ID and Bluetooth microphone",
+          "Mail a wired audio recorder to Dr. Lind before Wednesday morning",
+          "Upload your ID copy and editor's assignment letter to the Press Portal by Wednesday at 3:00 p.m.",
+          "Switch your visit to a standard public tour to interview Dr. Lind without clearance"
+        ],
+        "choices_ja": [
+          "金曜日に写真付き身分証とBluetoothマイクだけを持って警備ゲートへ行く",
+          "水曜朝までにリンド博士へ有線録音機を郵送する",
+          "水曜午後3時までに身分証の写しと編集者の取材委嘱状を報道ポータルへアップロードする",
+          "審査なしでリンド博士にインタビューするため通常一般見学へ切り替える"
+        ],
+        "answer": 3,
+        "explanation": "磁石組立室への立入とインタビューには事前報道審査が必要で、今週水曜午後3時までに身分証写しと編集者の取材委嘱状（assignment letter）を報道ポータルへアップロードする。",
+        "key_vocab": [
+          {
+            "en": "clearance",
+            "ja": "立入許可、セキュリティ審査通過",
+            "pos": "名詞"
+          },
+          {
+            "en": "commissioning editor",
+            "ja": "依頼元・担当編集者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a small-town appliance repair technician registering for a manufacturer's newly launched Right-to-Repair Parts Portal so you can order official diagnostic software and dishwasher control boards. Listen to the vendor's onboarding guidance.",
+        "situation_ja": "あなたは地元の家電修理技術者で、公式診断ソフトと食洗機制御基板を注文するため、メーカーが新設した『修理する権利・部品ポータル』へ登録しようとしています。メーカーの導入案内を聞きなさい。",
+        "question": "Which account tier should you register for, and what document must you provide?",
+        "question_ja": "どのアカウント区分へ登録すべきで、どの書類を提出する必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to NorthStar Appliances' Independent Repair Portal. We offer two account levels. Our 'Homeowner DIY Tier' requires only an email address and gives instant access to consumer parts like door gaskets, racks, and printed owner manuals—however, it does NOT include high-voltage control boards or proprietary diagnostic software. Independent repair shops wishing to order electronic control boards and download our diagnostic suite must register under the 'Certified Technician Tier' by uploading a valid local business license or state electrical repair certificate. Account verification takes two business days, and annual portal membership is completely free under state right-to-repair statutes.",
+        "announcement_ja": "ノーススター家電の独立修理ポータルへようこそ。当社では2種類のアカウント区分をご用意しています。『一般DIY区分』はメールアドレスのみで即時利用でき、ドアパッキンやラック、取扱説明書などの一般部品へアクセスできますが、高電圧制御基板および専用診断ソフトは含まれません。電子制御基板の注文や診断ソフト群のダウンロードを希望される独立修理店は、有効な地域営業許可証または州の電気修理資格証明書をアップロードして『認定技術者区分』へ登録する必要があります。アカウント認証には2営業日かかり、州の修理する権利法に基づき年間ポータル会員費は完全無料です。",
+        "choices": [
+          "The Homeowner DIY Tier using only your email address",
+          "The Certified Technician Tier along with an annual membership fee",
+          "Both tiers simultaneously so you can download diagnostic manuals immediately",
+          "The Certified Technician Tier by uploading a business license or electrical repair certificate"
+        ],
+        "choices_ja": [
+          "メールアドレスのみを用いた一般DIY区分",
+          "年間会員費の支払いを伴う認定技術者区分",
+          "診断マニュアルを即座にダウンロードするための両区分同時登録",
+          "営業許可証または電気修理資格証明書をアップロードする認定技術者区分"
+        ],
+        "answer": 4,
+        "explanation": "食洗機制御基板と公式診断ソフトを注文するには、有効な営業許可証または電気修理資格証明書をアップロードして無料の『Certified Technician Tier』へ登録する必要がある。",
+        "key_vocab": [
+          {
+            "en": "onboarding",
+            "ja": "初期導入案内、登録手続き",
+            "pos": "名詞"
+          },
+          {
+            "en": "gasket",
+            "ja": "パッキン、ガスケット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are visiting a European heritage museum that is hosting a live medieval guild weekend festival. You want to attend the afternoon silversmithing demonstration with your ten-year-old daughter and also try the hands-on woodblock seal workshop. Listen to the festival announcement.",
+        "situation_ja": "あなたは中世ギルド週末フェスティバルを開催中のヨーロッパ歴史博物館を訪れています。10歳の娘と一緒に午後の銀細工実演を見学し、さらに木版刻印の体験ワークショップにも参加したいと考えています。会場アナウンスを聞きなさい。",
+        "question": "Which plan works for you and your daughter?",
+        "question_ja": "あなたと娘さんに当てはまる計画はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Good morning, visitors, and welcome to the Medieval Craft Guild Festival! Here are two reminders for afternoon activities. First, our live silversmithing demonstration takes place at 2:00 p.m. in the Courtyard Forge; all ages are welcome to watch from behind the safety rope, and no tickets are required. Second, regarding our hands-on guild-seal carving workshops at 3:15 p.m.: because the adult woodblock session uses razor-sharp metal chisels, participants must be at least fourteen years old. Families with children aged eight to thirteen are warmly invited to join our parallel clay-stamp workshop in Studio C at 3:15, where kids carve authentic guild emblems safely using wooden styluses—free wristbands are available now at the Courtyard Desk.",
+        "announcement_ja": "来館者の皆様おはようございます、中世クラフトギルド祭へようこそ！午後の催しについて2点ご案内します。第1に、銀細工の公開実演は午後2時から中庭の鍛冶場で行います。安全ロープの外から全年齢ご覧いただけ、整理券は不要です。第2に、午後3時15分のギルド刻印体験ワークショップについてですが、大人向け木版彫刻回は鋭利な金属製ノミを使うため14歳以上が対象となります。8歳から13歳のお子様連れのご家族は、同じく3時15分からスタジオCで行う粘土スタンプ・ワークショップへぜひご参加ください。木製ヘラを使って安全に本格的なギルド紋章を彫ることができ、無料リストバンドを今すぐ中庭デスクで配布しています。",
+        "choices": [
+          "Watch the 2:00 p.m. silversmithing demo freely, then pick up Studio C clay-stamp wristbands for 3:15",
+          "Join the 3:15 p.m. adult woodblock carving workshop together after buying tickets at 2:00",
+          "Reserve Courtyard Forge wristbands now for the silversmithing demo since children need tickets",
+          "Skip the 2:00 p.m. silversmithing demo because children under fourteen cannot enter the Courtyard"
+        ],
+        "choices_ja": [
+          "午後2時の銀細工実演を整理券なしで見学し、3時15分のスタジオC粘土スタンプ用リストバンドを受け取る",
+          "午後2時にチケットを買った後、3時15分の大人向け木版彫刻ワークショップへ一緒に参加する",
+          "子どもには整理券が必要なため銀細工実演用に中庭鍛冶場リストバンドを今予約する",
+          "14歳未満は中庭に入れないため午後2時の銀細工実演を見送る"
+        ],
+        "answer": 1,
+        "explanation": "午後2時の銀細工実演は全年齢可・整理券不要。木版彫刻は14歳以上限定なので、10歳の娘とは3:15のスタジオC粘土スタンプ・ワークショップ（8〜13歳向け）に参加するため中庭デスクで無料リストバンドを受け取るのが正解。",
+        "key_vocab": [
+          {
+            "en": "chisel",
+            "ja": "ノミ（彫刻工具）",
+            "pos": "名詞"
+          },
+          {
+            "en": "emblem",
+            "ja": "紋章、記章",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

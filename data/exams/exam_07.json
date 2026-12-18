@@ -1,0 +1,2336 @@
+{
+  "exam_id": "exam_07",
+  "exam_number": 7,
+  "title": "第7回 大学中級レベル英語 模擬試験",
+  "theme_tag": "水素エネルギー輸送・博物館のデジタルアーカイブ・都市部の熱島現象緩和・多言語教育と認知機能",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Economists warned that raising import tariffs on raw materials would (   ) inflationary pressures already straining household budgets.",
+        "choices": [
+          "rectify",
+          "accommodate",
+          "compensate",
+          "exacerbate"
+        ],
+        "answer": 4,
+        "translation": "経済学者たちは、原材料への輸入関税を引き上げれば、すでに家計を圧迫しているインフレ圧力をさらに悪化させるだろうと警告した。",
+        "explanation": "exacerbate は「（問題・状況・症状などを）さらに悪化させる」。すでに家計を圧迫しているインフレ圧力を一層強める文脈に最適。rectify（是正する）、compensate（補償する）、accommodate（収容する・順応させる）は不適。",
+        "key_vocab": [
+          {
+            "en": "exacerbate",
+            "ja": "悪化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "tariff",
+            "ja": "関税",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "The investigative committee asked the pharmaceutical firm to provide raw laboratory measurements to (   ) its claims about the drug's shelf life.",
+        "choices": [
+          "interrogate",
+          "circumscribe",
+          "disorient",
+          "substantiate"
+        ],
+        "answer": 4,
+        "translation": "調査委員会はその製薬会社に対し、薬の使用期限に関する主張を立証するため、実験室の生データを提供するよう求めた。",
+        "explanation": "substantiate は「（主張・説などを証拠で）立証する、実証する」。生データで主張を裏付ける文脈に一致する。circumscribe（制限する）、disorient（方向感覚を失わせる）、interrogate（尋問する）は不適。",
+        "key_vocab": [
+          {
+            "en": "substantiate",
+            "ja": "立証する、裏付ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "shelf life",
+            "ja": "保存期間、使用期限",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Mediators spent three weeks trying to (   ) the conflicting demands of coastal fishermen and offshore wind-farm developers.",
+        "choices": [
+          "provoke",
+          "confiscate",
+          "deplete",
+          "reconcile"
+        ],
+        "answer": 4,
+        "translation": "調停者たちは、沿岸漁業者と洋上風力発電開発業者の対立する要求を調和させるため3週間を費やした。",
+        "explanation": "reconcile は「（対立する意見・要求などを）調和させる、折り合いをつける、和解させる」。conflicting demands と相性が非常に良い。provoke（挑発する）、confiscate（没収する）、deplete（枯渇させる）は不適。",
+        "key_vocab": [
+          {
+            "en": "reconcile",
+            "ja": "調和させる、和解させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "mediator",
+            "ja": "調停者、仲介者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Repeated delays in publishing public safety inspection reports can seriously (   ) citizens' confidence in municipal transit authorities.",
+        "choices": [
+          "cultivate",
+          "designate",
+          "undermine",
+          "endorse"
+        ],
+        "answer": 3,
+        "translation": "安全点検報告書の公表が繰り返し遅れることは、市の交通当局に対する市民の信頼を深刻に損ない得る。",
+        "explanation": "undermine は「（信頼・基盤・権威などを）徐々に損なう、弱体化させる」。undermine confidence はB2–C1の頻出コロケーション。cultivate（育む）、designate（指定する）、endorse（支持・承認する）は文意と逆または不適。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "損なう、弱体化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "municipal",
+            "ja": "自治体の、市の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "To (   ) regional tourism during the quiet winter months, the prefecture launched a discounted rail pass covering twelve hot-spring towns.",
+        "choices": [
+          "curb",
+          "deter",
+          "waive",
+          "bolster"
+        ],
+        "answer": 4,
+        "translation": "閑散期である冬場の地域観光をてこ入れするため、県は12の温泉地を網羅する割引鉄道パスを発売した。",
+        "explanation": "bolster は「（経済・士気・観光などを）強化する、支える、てこ入れする」。割引パスで冬の観光需要を押し上げる文脈に最適。deter（思いとどまらせる）、waive（放棄・免除する）、curb（抑制する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "強化する、てこ入れする",
+            "pos": "動詞"
+          },
+          {
+            "en": "prefecture",
+            "ja": "県、自治体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Before committing billions of dollars to the tidal power station, engineers conducted a comprehensive study to assess its long-term economic (   ).",
+        "choices": [
+          "nostalgia",
+          "leniency",
+          "viability",
+          "anonymity"
+        ],
+        "answer": 3,
+        "translation": "潮力発電所に数十億ドルを投じる前に、技術者たちは長期的な経済的実現可能性を評価する包括的な調査を実施した。",
+        "explanation": "viability は「実現可能性、存続可能性、採算性」。economic viability（経済的採算性・実現可能性）は政策・産業分野の頻出表現。nostalgia（郷愁）、leniency（寛大さ）、anonymity（匿名性）は不適。",
+        "key_vocab": [
+          {
+            "en": "viability",
+            "ja": "実現可能性、採算性",
+            "pos": "名詞"
+          },
+          {
+            "en": "tidal power",
+            "ja": "潮力発電",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Although the factory upgraded its assembly robots, a shortage of specialized microchips created a severe production (   ) that delayed shipments.",
+        "choices": [
+          "blueprint",
+          "bottleneck",
+          "benchmark",
+          "breakthrough"
+        ],
+        "answer": 2,
+        "translation": "工場は組み立てロボットを最新化したものの、特殊半導体の不足が深刻な生産上のボトルネックを生み、出荷を遅らせた。",
+        "explanation": "bottleneck は「ボトルネック、工程上の渋滞・障害」。全体の中で進行を妨げる隘路（あいろ）を指す。blueprint（設計図）、benchmark（基準）、breakthrough（画期的進展）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "bottleneck",
+            "ja": "ボトルネック、工程の障害",
+            "pos": "名詞"
+          },
+          {
+            "en": "shipment",
+            "ja": "出荷、発送貨物",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Under the updated curriculum policy, public high schools were granted greater (   ) to design elective courses tailored to local industries.",
+        "choices": [
+          "monotony",
+          "hostility",
+          "proximity",
+          "autonomy"
+        ],
+        "answer": 4,
+        "translation": "改訂された教育課程方針のもと、公立高校には地域産業に合わせた選択科目を設計するためのより大きな自律性（裁量）が与えられた。",
+        "explanation": "autonomy は「自律性、自治権、裁量権」。学校が独自に選択科目を編成できる裁量を表すのに最適。monotony（単調さ）、hostility（敵意）、proximity（近接）は不適。",
+        "key_vocab": [
+          {
+            "en": "autonomy",
+            "ja": "自律性、自治権",
+            "pos": "名詞"
+          },
+          {
+            "en": "tailored to",
+            "ja": "〜に合わせて調整された",
+            "pos": "形容詞句"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Meteorologists adjusted their evacuation advisories overnight after satellite radar showed the typhoon's projected (   ) shifting farther eastward.",
+        "choices": [
+          "trajectory",
+          "inventory",
+          "sanctuary",
+          "dormitory"
+        ],
+        "answer": 1,
+        "translation": "衛星レーダーで台風の予想進路がさらに東寄りに変化したことが示された後、気象学者たちは夜間に避難勧告を調整した。",
+        "explanation": "trajectory は「軌道、進路、推移」。台風やロケットの進路、さらにはキャリアや経済の推移にも用いられる重要語。inventory（在庫）、sanctuary（保護区・聖域）、dormitory（寮）は不適。",
+        "key_vocab": [
+          {
+            "en": "trajectory",
+            "ja": "軌道、進路、推移",
+            "pos": "名詞"
+          },
+          {
+            "en": "projected",
+            "ja": "予測された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "After six hours of intense negotiations, delegates from twenty-four countries finally reached a broad (   ) on marine conservation targets.",
+        "choices": [
+          "census",
+          "consensus",
+          "surplus",
+          "apparatus"
+        ],
+        "answer": 2,
+        "translation": "6時間に及ぶ白熱した交渉の末、24か国の代表団は海洋保全目標についてついに幅広い合意に達した。",
+        "explanation": "reach a consensus on ... は「〜について合意に達する」という国際会議・学術文の超頻出表現。census（国勢調査）、surplus（余剰）、apparatus（装置・機構）は不適。",
+        "key_vocab": [
+          {
+            "en": "consensus",
+            "ja": "合意、総意",
+            "pos": "名詞"
+          },
+          {
+            "en": "delegate",
+            "ja": "代表者、使節",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Contactless QR-code menus have become so (   ) in downtown restaurants that paper menus are now rarely handed out unless requested.",
+        "choices": [
+          "conspicuous",
+          "ambiguous",
+          "ubiquitous",
+          "superfluous"
+        ],
+        "answer": 3,
+        "translation": "非接触のQRコードメニューは都心のレストランで非常にありふれた存在になり、今や紙のメニューは頼まない限りめったに渡されない。",
+        "explanation": "ubiquitous は「至る所にある、遍在する」。都心の飲食店でどこにでも見られる状態を表すのに最適。conspicuous（目立つ）、ambiguous（曖昧な）、superfluous（余分な）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、遍在する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "contactless",
+            "ja": "非接触の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Following the chemical spill, the environmental ministry imposed far more (   ) wastewater testing rules on factories located upstream of drinking reservoirs.",
+        "choices": [
+          "lenient",
+          "erratic",
+          "dormant",
+          "stringent"
+        ],
+        "answer": 4,
+        "translation": "化学物質流出事故を受け、環境省は飲料水貯水池の上流に位置する工場に対し、はるかに厳格な排水検査規則を課した。",
+        "explanation": "stringent は「（規則・基準・審査などが）厳格な、厳しい」。stringent regulations / rules は頻出コロケーション。lenient（寛大な）は逆の意味で、erratic（不規則な）、dormant（休止状態の）も不適。",
+        "key_vocab": [
+          {
+            "en": "stringent",
+            "ja": "厳格な、厳しい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "reservoir",
+            "ja": "貯水池",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Rapid advances in cloud-based collaboration tools have rendered many older desktop file-transfer programs practically (   ).",
+        "choices": [
+          "obsolete",
+          "intricate",
+          "lucid",
+          "resolute"
+        ],
+        "answer": 1,
+        "translation": "クラウド型共同作業ツールの急速な進歩により、古いデスクトップ向けファイル転送プログラムの多くは事実上時代遅れとなった。",
+        "explanation": "render ... obsolete は「〜を時代遅れにする、廃れさせる」という非常に重要な構文。intricate（複雑な）、lucid（明快な）、resolute（断固とした）は不適。",
+        "key_vocab": [
+          {
+            "en": "obsolete",
+            "ja": "時代遅れの、廃れた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "render",
+            "ja": "〜を（ある状態に）する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Although the historic port town welcomes visitors from abroad, its local economy is still (   ) sustained by commercial fishing and shipbuilding.",
+        "choices": [
+          "scarcely",
+          "predominantly",
+          "arbitrarily",
+          "reluctantly"
+        ],
+        "answer": 2,
+        "translation": "その歴史ある港町は海外からの観光客も迎えているが、地域経済は依然として主に商業漁業と造船業によって支えられている。",
+        "explanation": "predominantly は「主に、大部分は、圧倒的に」。観光もあるが主力は漁業と造船であるという対比に最適。scarcely（ほとんど〜ない）、arbitrarily（恣意的に）、reluctantly（しぶしぶ）は不適。",
+        "key_vocab": [
+          {
+            "en": "predominantly",
+            "ja": "主に、大部分は",
+            "pos": "副詞"
+          },
+          {
+            "en": "sustain",
+            "ja": "支える、維持する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "The regional symphony orchestra has (   ) scheduled its autumn European tour for October, pending final visa approvals and venue contracts.",
+        "choices": [
+          "unanimously",
+          "perpetually",
+          "recklessly",
+          "tentatively"
+        ],
+        "answer": 4,
+        "translation": "地域の交響楽団は、最終的なビザ承認と会場契約を待ちつつ、秋の欧州ツアーを暫定的に10月に予定している。",
+        "explanation": "tentatively は「暫定的に、仮に」。pending final approvals（最終承認待ち）という条件付きの予定にぴったり。unanimously（満場一致で）、perpetually（永遠に）、recklessly（無謀に）は不適。",
+        "key_vocab": [
+          {
+            "en": "tentatively",
+            "ja": "暫定的に、仮に",
+            "pos": "副詞"
+          },
+          {
+            "en": "pending",
+            "ja": "〜を待って、〜まで保留で",
+            "pos": "前置詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "The breakthrough in solid-state battery electrolytes could (   ) safer, faster-charging electric buses across cold-climate regions.",
+        "choices": [
+          "pave the way for",
+          "turn a blind eye to",
+          "put an end to",
+          "get the better of"
+        ],
+        "answer": 1,
+        "translation": "全固体電池の電解質における画期的進展は、寒冷地域全体でより安全で急速充電可能な電動バスの普及への道を開くかもしれない。",
+        "explanation": "pave the way for ... は「〜への道を開く、〜の布石を打つ」。技術革新が新たな応用を可能にする文脈に最適。turn a blind eye to（〜を見て見ぬふりをする）、put an end to（〜を終わらせる）、get the better of（〜に打ち勝つ）は不適。",
+        "key_vocab": [
+          {
+            "en": "pave the way for",
+            "ja": "〜への道を開く",
+            "pos": "熟語"
+          },
+          {
+            "en": "electrolyte",
+            "ja": "電解質",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Despite an aggressive marketing campaign, ticket sales for the winter lantern festival continued to (   ) the organizers' initial revenue projections.",
+        "choices": [
+          "live up to",
+          "fall short of",
+          "catch on with",
+          "stand in for"
+        ],
+        "answer": 2,
+        "translation": "積極的な宣伝キャンペーンにもかかわらず、冬のランタン祭りのチケット売上は主催者の当初の収益予測を下回り続けた。",
+        "explanation": "fall short of ... は「（目標・期待・予測など）に達しない、下回る」。Despite（〜にもかかわらず）の逆接関係に合致する。live up to（期待に応える）は逆の意味、catch on with（〜の間で流行する）、stand in for（〜の代理を務める）も不適。",
+        "key_vocab": [
+          {
+            "en": "fall short of",
+            "ja": "〜に届かない、下回る",
+            "pos": "熟語"
+          },
+          {
+            "en": "projection",
+            "ja": "予測、見積もり",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "According to the national energy agency, industrial heating and heavy freight transport together (   ) nearly one-third of the country's carbon emissions.",
+        "choices": [
+          "dispose of",
+          "refrain from",
+          "account for",
+          "preside over"
+        ],
+        "answer": 3,
+        "translation": "国のエネルギー庁によると、産業用熱利用と大型貨物輸送を合わせると、同国の二酸化炭素排出量のほぼ3分の1を占めている。",
+        "explanation": "account for ... は「（割合・数量を）占める、（理由を）説明する」。統計データで割合を表す際の最重要句動詞。dispose of（〜を処分する）、refrain from（〜を控える）、preside over（〜の議長を務める）は不適。",
+        "key_vocab": [
+          {
+            "en": "account for",
+            "ja": "（割合を）占める、説明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "freight",
+            "ja": "貨物、貨物輸送",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Overcoming the Logistics of Global Hydrogen Transport",
+        "paragraphs": [
+          "Hydrogen has long been hailed as a clean energy carrier capable of decarbonizing heavy industries such as steelmaking, maritime shipping, and long-haul aviation. When generated using wind or solar electricity to split water molecules, so-called green hydrogen emits only water vapor upon combustion or inside a fuel cell. Yet an enormous geographical mismatch complicates its adoption: the sunniest and windiest regions ideal for cheap hydrogen production are often thousands of kilometers away from dense industrial hubs in Europe and East Asia. Bridging that distance requires ( 19 ) across oceans and continents.",
+          "Moving pure hydrogen efficiently is far trickier than transporting conventional crude oil or liquefied natural gas. Because hydrogen is the lightest element in the universe, its energy density by volume at normal atmospheric pressure is extremely low. Compressing the gas into reinforced tanks works for short trucking routes, but long-distance maritime export demands liquefying it at minus 253 degrees Celsius—a cryogenic process that consumes roughly thirty percent of the fuel's own energy content. ( 20 ), even minor leaks through microscopic metallic gaps can cause embrittlement in standard steel pipes and storage vessels.",
+          "To sidestep these cryogenic losses, energy consortia are piloting chemical carriers such as green ammonia and liquid organic hydrogen carriers, which remain stable at far milder temperatures and can leverage existing port tankers. At the same time, European pipeline operators are testing specialized interior polymer coatings that allow aging natural-gas conduits to carry pure hydrogen safely without full excavation. Although high conversion costs still limit commercial volumes today, engineers anticipate that standardized carrier terminals and international safety codes will ( 21 ) over the coming decade."
+        ],
+        "paragraph_translations": [
+          "水素は長らく、製鉄・海運・長距離航空といった重工業を脱炭素化できるクリーンエネルギー担体として称賛されてきた。風力や太陽光発電を用いて水分子を電気分解して生成されるいわゆるグリーン水素は、燃焼時や燃料電池内で水蒸気しか排出しない。しかし大きな地理的不一致がその普及を複雑にしている。安価な水素生産に理想的な日照・風況に恵まれた地域は、欧州や東アジアの密集した工業拠点から何千キロも離れていることが多いのだ。この距離を埋めるには、海や大陸を越えて大量の燃料を安全かつ経済的に輸送する方法を見つけることが必要となる。",
+          "純水素を効率的に運ぶことは、従来の原油や液化天然ガス（LNG）を輸送するよりはるかに難しい。水素は宇宙で最も軽い元素であるため、常圧での体積あたりエネルギー密度が極めて低い。ガスを強化タンクに圧縮する方法は短距離トラック輸送には機能するが、長距離海上輸出にはマイナス253度で液化する必要があり、この極低温処理だけで燃料自身のエネルギーの約30％を消費してしまう。さらに悪いことに、微細な金属の隙間からのわずかな漏れであっても、標準的な鋼管や貯蔵容器の脆化を引き起こし得る。",
+          "こうした極低温損失を回避するため、エネルギー連合はグリーンアンモニアや有機ハイドライド（LOHC）といった化学的キャリアの実証実験を進めている。これらはずっと穏やかな温度で安定しており、既存の港湾タンカーを活用できる。同時に欧州のパイプライン事業者は、老朽化した天然ガス導管を全面掘削せずに純水素を安全輸送できるよう特殊な内部ポリマー被膜を試験している。現在も高い変換コストが商業規模を制約しているものの、技術者たちは標準化された輸送基地と国際安全基準が今後10年間で国際水素貿易をより現実的なものにすると見込んでいる。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "restricting renewable farms to coastal industrial zones",
+              "finding economical ways to ship vast quantities safely",
+              "replacing every commercial airplane with electric ferries",
+              "abandoning fuel cells in favor of coal-fired power"
+            ],
+            "choices_ja": [
+              "再生可能エネルギー発電所を沿岸工業地帯に限定すること",
+              "大量の燃料を安全かつ経済的に輸送する方法を見つけること",
+              "すべての民間航空機を電動フェリーに置き換えること",
+              "燃料電池を放棄して石炭火力発電を採用すること"
+            ],
+            "answer": 2,
+            "explanation": "直前で「安価な水素生産地」と「消費地である工業拠点」が数千キロ離れているという地理的不一致（geographical mismatch）が述べられ、第2段落以降も水素の輸送方法・技術が主題となっているため、選択肢2が論理的にぴったり当てはまる。",
+            "key_vocab": [
+              {
+                "en": "decarbonize",
+                "ja": "脱炭素化する",
+                "pos": "動詞"
+              },
+              {
+                "en": "geographical mismatch",
+                "ja": "地理的な不一致",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "To compound the problem",
+              "Despite these safety gains",
+              "In sharp contrast to oil",
+              "As a welcome side effect"
+            ],
+            "choices_ja": [
+              "問題をさらに悪化させることに",
+              "こうした安全性の向上にもかかわらず",
+              "石油とは対照的に",
+              "歓迎すべき副次効果として"
+            ],
+            "answer": 1,
+            "explanation": "空所の前では「極低温液化に約30％のエネルギーを消費する」という輸送上の難点が述べられ、空所の後では「微小な漏れが鋼管の脆化を引き起こす」というさらなる難点が追加されている。悪い要素を重ねる To compound the problem（さらに困ったことに）が正解。",
+            "key_vocab": [
+              {
+                "en": "cryogenic",
+                "ja": "極低温の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "embrittlement",
+                "ja": "脆化（金属がもろくなる現象）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "halt construction of coastal wind turbines",
+              "eliminate the need for maritime safety inspections",
+              "prevent developing countries from exporting electricity",
+              "make intercontinental hydrogen trade commercially practical"
+            ],
+            "choices_ja": [
+              "沿岸の風力タービン建設を停止させる",
+              "海上安全検査の必要性をなくす",
+              "途上国が電力を輸出するのを妨げる",
+              "大陸間の水素貿易を商業的に実用化させる"
+            ],
+            "answer": 4,
+            "explanation": "Although high conversion costs still limit commercial volumes today, engineers anticipate that ...（現在は高コストが商業規模を制約しているが、技術者たちは〜と見込んでいる）と逆接で前向きな見通しが続くため、大陸間水素貿易の商業的実用化（選択肢4）が正解。",
+            "key_vocab": [
+              {
+                "en": "sidestep",
+                "ja": "回避する、うまく避ける",
+                "pos": "動詞"
+              },
+              {
+                "en": "conduit",
+                "ja": "導管、パイプライン",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Opening the Vaults: 3D Digitization in Museums",
+        "paragraphs": [
+          "Visitors strolling through major national museums rarely realize that the vast majority of an institution's holdings remain out of sight. Due to limited gallery space, fragile light-sensitive pigments, and strict climate requirements, most encyclopedic museums display fewer than five percent of their collections at any given time. Millions of ancient ceramics, botanical specimens, and historical textiles sit inside dark storage drawers accessible only to a handful of credentialed scholars. Over the past decade, however, high-resolution 3D scanning and photogrammetry have enabled curators to ( 22 ) on an unprecedented scale.",
+          "Digital archiving offers benefits that extend well beyond virtual sightseeing for armchair travelers. By capturing sub-millimeter surface geometry alongside multi-angle lighting data, laser scanners create permanent baseline records that help conservators track microscopic cracks, paint flaking, or salt corrosion over decades. Furthermore, when armed conflict or natural disasters destroy physical monuments, archived 3D meshes provide precise blueprints for physical restoration or educational 3D-printed replicas. ( 23 ), visually impaired visitors can handle durable resin reproductions of priceless sculptures that would otherwise remain sealed behind thick security glass.",
+          "Still, transitioning museum collections into the digital realm introduces delicate legal, financial, and ethical questions. Maintaining petabytes of open-access scan data requires continuous server migration so that files do not become unreadable as software formats evolve. Equally pressing are debates over cultural stewardship: indigenous communities and source nations increasingly insist that museums consult them before freely releasing 3D models of sacred or contested objects online. Consequently, leading institutions now treat digital archiving not merely as a technical scanning project, but as ( 24 ) with both global audiences and originating communities."
+        ],
+        "paragraph_translations": [
+          "主要な国立博物館を散策する来館者は、その機関の収蔵品の大半が人目に触れないまま保管されていることにめったに気づかない。限られた展示スペース、光に弱い繊細な顔料、厳格な温湿度管理要件のため、総合博物館の多くが常時展示できるのは収蔵品の5％未満である。何百万点もの古代陶器や植物標本、歴史的織物が暗い収蔵庫の引き出しに眠り、ごく一部の資格ある学者しかアクセスできない状態にある。しかし過去10年間、高解像度3Dスキャンやフォトグラメトリ（写真測量）の進歩により、学芸員はかつてない規模で一般の人々へこれらの隠れた収蔵品を公開できるようになった。",
+          "デジタルアーカイブがもたらす恩恵は、自宅にいながら楽しむ仮想観光にとどまらない。多角度の照明データとともにサブミリ単位の表面形状を記録することで、レーザースキャナーは恒久的な基準記録を作成し、保存修復士が数十年にわたり微細なひび割れや絵具の剥落、塩害による腐食を追跡するのを助ける。さらに、武力紛争や自然災害で実物の記念碑が破壊された際、保存された3Dメッシュは実物修復や教育用3Dプリント複製品の精密な設計図となる。同様に、視覚障害のある来館者は、通常なら分厚い防犯ガラスの向こうに閉じ込められている貴重な彫刻の丈夫な樹脂製複製品に手で触れることができる。",
+          "それでも、博物館収蔵品のデジタル化には繊細な法的・財政的・倫理的課題が伴う。ペタバイト級のオープンアクセス・スキャンデータを維持するには、ソフトウェア形式の進化によってファイルが読めなくならないよう継続的なサーバー移行が必要である。同様に切迫しているのが文化的管理責任をめぐる議論だ。先住民族コミュニティや由来国は、神聖な品や帰属に争いのある文化財の3Dモデルをオンラインで無料公開する前に、博物館側が事前協議を行うよう強く求めている。その結果、先進的な博物館は現在、デジタルアーカイブを単なる技術的なスキャン事業ではなく、世界の鑑賞者と由来コミュニティ双方に対する長期的な責任と捉えている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "sell duplicate artifacts to private collectors",
+              "replace physical conservation labs with video games",
+              "unlock these hidden collections for worldwide access",
+              "reduce the number of curators hired each year"
+            ],
+            "choices_ja": [
+              "重複する遺物を個人コレクターへ売却すること",
+              "実物の保存修復室をテレビゲームに置き換えること",
+              "これらの隠れた収蔵品を世界中からアクセスできるよう開放すること",
+              "毎年雇用する学芸員の人数を減らすこと"
+            ],
+            "answer": 3,
+            "explanation": "前半で「95％以上の収蔵品が暗い収蔵庫に眠り一部の学者しか見られない」という現状が述べられ、however で転換しているため、「隠れた収蔵品を世界中の人々がアクセスできるよう開放する」（選択肢3）が最適。",
+            "key_vocab": [
+              {
+                "en": "holdings",
+                "ja": "収蔵品、保有資産",
+                "pos": "名詞"
+              },
+              {
+                "en": "credentialed",
+                "ja": "資格認定を受けた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "In addition",
+              "On the contrary",
+              "Nevertheless",
+              "For this reason alone"
+            ],
+            "choices_ja": [
+              "さらに、加えて",
+              "それどころか、反対に",
+              "それにもかかわらず",
+              "この理由だけのために"
+            ],
+            "answer": 1,
+            "explanation": "第2段落ではデジタルアーカイブの多面的な利点を列挙している（保存状態の追跡 → 災害時の修復・教育用複製 → 視覚障害者の触覚鑑賞）。さらなる利点の追加を示す In addition（選択肢1）が正解。",
+            "key_vocab": [
+              {
+                "en": "flaking",
+                "ja": "剥落、はがれ落ち",
+                "pos": "名詞"
+              },
+              {
+                "en": "visually impaired",
+                "ja": "視覚障害のある",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "a temporary marketing campaign to boost ticket prices",
+              "a strict copyright barrier blocking academic research",
+              "a low-cost substitute for hiring museum guards",
+              "an ongoing ethical partnership built on shared stewardship"
+            ],
+            "choices_ja": [
+              "チケット価格を引き上げるための一時的な宣伝キャンペーン",
+              "学術研究を阻む厳格な著作権の障壁",
+              "博物館警備員を雇う代わりの低コスト代替策",
+              "共有された管理責任に基づく継続的な倫理的パートナーシップ"
+            ],
+            "answer": 4,
+            "explanation": "直前で継続的なデータ管理と、先住民族・由来国との事前協議や文化的管理責任（cultural stewardship）が論じられ、直後に with both global audiences and originating communities と続いているため、選択肢4が完璧に呼応する。",
+            "key_vocab": [
+              {
+                "en": "stewardship",
+                "ja": "管理責任、保護の責務",
+                "pos": "名詞"
+              },
+              {
+                "en": "contested",
+                "ja": "帰属や見解に争いのある",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Cooling the Concrete Jungle: Rethinking Urban Heat",
+        "paragraphs": [
+          "On summer afternoons, dense metropolitan neighborhoods regularly register air temperatures three to seven degrees Celsius warmer than surrounding rural farmlands—a phenomenon known as the urban heat island effect. Conventional asphalt roads, dark tar rooftops, and towering masonry facades absorb intense solar radiation throughout the day and release stored heat slowly after sunset, preventing night temperatures from dropping. Compounded by waste heat from vehicle exhaust and millions of air-conditioning compressors, urban heat stress has become one of the deadliest weather-related hazards in modern cities.",
+          "To counter rising temperatures without driving electricity grids to collapse during peak cooling hours, municipal planners are deploying a toolkit of passive cooling interventions. One widely tested tactic involves coating rooftops and residential streets with high-albedo, light-colored reflective surfaces that bounce a larger share of sunlight back into the atmosphere. Field trials in Phoenix and Athens recorded surface temperature reductions of up to ten degrees Celsius on treated streets. Yet urban climatologists note an unexpected nuance: highly reflective pavements can reflect glare and heat sideways onto nearby pedestrians at street level if applied indiscriminately without accompanying shade.",
+          "Consequently, architects increasingly pair reflective materials with biological and aerodynamic design. Expanding urban tree canopies cools streets simultaneously through shade and evapotranspiration—the natural release of moisture from leaves—while permeable paving stones allow rainwater to soak into underlying soil rather than rushing into storm drains. In cities such as Stuttgart, Germany, zoning laws protect vegetated hillside 'ventilation corridors' that channel cool nocturnal mountain air straight into downtown districts, demonstrating that city layout itself can serve as a powerful cooling mechanism.",
+          "Equally important is recognizing that urban heat is rarely distributed evenly across a city map. Satellite thermal imaging consistently reveals that lower-income neighborhoods—often situated near highways, industrial yards, and sparse parkland—suffer disproportionately higher daytime and nighttime temperatures than affluent leafy suburbs. Public health experts therefore argue that equitable heat mitigation must prioritize tree planting, shaded transit shelters, and subsidized home insulation in the hottest, most underserved districts first."
+        ],
+        "paragraph_translations": [
+          "夏の午後、人口密集都市の地区では周囲の農村地帯より気温が摂氏3〜7度も高くなることが珍しくない。これはヒートアイランド現象として知られる現象である。従来のアスファルト道路や暗いタール屋根、そびえ立つ石造・コンクリート壁面は日中を通じて強い太陽放射を吸収し、日没後に蓄えた熱をゆっくり放出するため夜間の気温低下を妨げる。車の排気熱や何百万台ものエアコン室外機からの排熱も相まって、都市の熱ストレスは現代都市において最も致死率の高い気象関連災害の1つとなっている。",
+          "冷房需要のピーク時に電力網を崩壊させることなく気温上昇を抑えるため、自治体の都市計画家はパッシブ冷却（受動的冷却）手法の組み合わせを導入している。広く試験されている手法の1つは、屋根や住宅街の道路に高アルベドの淡色反射塗料を施し、より多くの太陽光を大気中へ跳ね返す方法である。フェニックスやアテネの実地試験では、処理された道路の表面温度が最大10度低下した。しかし都市気候学者は意外な注意点も指摘している。日陰を伴わずに無差別に高反射舗装を施すと、路面レベルで近くの歩行者に向かってまぶしさや熱を横方向に反射してしまう場合があるのだ。",
+          "そのため建築家は、反射材を生物学的・空気力学的な設計と組み合わせる傾向を強めている。都市の樹冠を広げれば、日陰づくりと葉からの水分放出である蒸散作用の双方で街路を冷やせる一方、透水性舗装ブロックは雨水を下水管へ一気に流さず地中土壌へ浸透させる。ドイツのシュトゥットガルトなどの都市では、都市計画法によって緑化された丘陵地の「風の道（通風回廊）」を保護し、夜間の涼しい山の空気を都心部へ直接引き込んでおり、都市配置そのものが強力な冷却装置になり得ることを示している。",
+          "同様に重要なのは、都市の暑さが地図上に均等に分布することはめったにないという認識である。衛星熱画像は一貫して、高速道路や工業用地、公園の少ない区域の近くに位置しがちな低所得地域が、緑豊かな富裕層郊外よりも昼夜ともに不釣り合いに高い気温にさらされていることを明らかにしている。したがって公衆衛生専門家は、公平な暑熱対策では最も暑く支援の届いていない地区を最優先に、植樹や日陰付き公共交通待合所、住宅断熱への補助金投入を進めるべきだと主張している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What unexpected drawback of reflective street coatings is mentioned in Paragraph 2?",
+            "question_ja": "第2段落で言及されている反射性道路塗装の意外な欠点は何ですか。",
+            "choices": [
+              "They peel off rapidly during heavy summer rainstorms.",
+              "They can bounce glare and heat toward pedestrians if shade is lacking.",
+              "They prevent rainwater from reaching underground storm drains.",
+              "They raise nighttime air temperatures by trapping vehicle exhaust."
+            ],
+            "choices_ja": [
+              "夏の激しい豪雨の際に急速にはがれてしまうこと。",
+              "日陰がないと歩行者に向かってまぶしさや熱を反射してしまうことがあること。",
+              "雨水が地下の雨水排水管に届くのを妨げること。",
+              "車の排気熱を閉じ込めて夜間の気温を上げてしまうこと。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'highly reflective pavements can reflect glare and heat sideways onto nearby pedestrians at street level if applied indiscriminately without accompanying shade.'",
+            "explanation": "第2段落末尾に、日陰を伴わずに無差別に適用すると高反射舗装が路面レベルで歩行者へまぶしさや熱を反射してしまう（reflect glare and heat sideways onto nearby pedestrians）とある。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "indiscriminately",
+                "ja": "無差別に、見境なく",
+                "pos": "副詞"
+              },
+              {
+                "en": "glare",
+                "ja": "ぎらつき、強いまぶしさ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "How does Stuttgart use urban zoning to lower downtown temperatures?",
+            "question_ja": "シュトゥットガルト市は都心の気温を下げるために都市計画法をどのように活用していますか。",
+            "choices": [
+              "By banning all private air-conditioning units in residential buildings",
+              "By coating every downtown rooftop with dark thermal-absorbing tiles",
+              "By preserving vegetated hillside corridors that funnel cool night air inward",
+              "By replacing all downtown asphalt roads with artificial rivers"
+            ],
+            "choices_ja": [
+              "住宅のすべての個人用エアコンを禁止することによって",
+              "都心のすべての屋根を熱吸収性の暗いタイルで覆うことによって",
+              "夜間の涼しい空気を都心へ導く緑化された丘陵地の通風回廊を保全することによって",
+              "都心のすべてのアスファルト道路を人工河川に置き換えることによって"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'In cities such as Stuttgart, Germany, zoning laws protect vegetated hillside \"ventilation corridors\" that channel cool nocturnal mountain air straight into downtown districts'",
+            "explanation": "第3段落で、シュトゥットガルトでは緑化された丘陵地の「風の道（ventilation corridors）」を都市計画法で保護し、夜間の涼しい山の空気を都心へ引き込んでいると述べられている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "evapotranspiration",
+                "ja": "蒸発散（作用）",
+                "pos": "名詞"
+              },
+              {
+                "en": "nocturnal",
+                "ja": "夜間の、夜行性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What policy recommendation do public health experts make in the final paragraph?",
+            "question_ja": "最終段落で公衆衛生専門家たちはどのような政策提言をしていますか。",
+            "choices": [
+              "Direct cooling investments first to hotter, lower-income neighborhoods.",
+              "Relocate industrial facilities into affluent leafy suburbs.",
+              "Use satellite thermal imaging to fine homeowners who lack garden trees.",
+              "Focus municipal heat budgets exclusively on daytime public parks."
+            ],
+            "choices_ja": [
+              "より暑く低所得の地区を最優先に冷却投資を振り向けること。",
+              "工業施設を緑豊かな富裕層の郊外へ移転させること。",
+              "衛星熱画像を使って庭木のない住宅所有者に罰金を科すこと。",
+              "市の暑熱対策予算を日中の公共公園のみに集中させること。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'equitable heat mitigation must prioritize tree planting, shaded transit shelters, and subsidized home insulation in the hottest, most underserved districts first.'",
+            "explanation": "最終段落で、低所得地区が不釣り合いに高温にさらされている事実を受け、最も暑く支援の届いていない地区を最優先に植樹・日陰付き待合所・住宅断熱補助を進めるべきだと提言している。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "affluent",
+                "ja": "裕福な、富裕な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "underserved",
+                "ja": "十分なサービス・支援が届いていない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "The Multilingual Brain: Moving Beyond Simple Myths",
+        "paragraphs": [
+          "Throughout much of the early twentieth century, educators in many Western nations discouraged immigrant families from speaking heritage languages at home, fearing that juggling two linguistic systems would confuse young children and stall long-term academic achievement. That once-widespread assumption has since been thoroughly overturned. Decades of neuroimaging and developmental psychology research confirm that infants effortlessly acquire multiple sound inventories and grammatical structures simultaneously, reaching key communication milestones on essentially the same timeline as monolingual peers. Far from being a cognitive burden, managing more than one language has become a central focus of contemporary neuroscience.",
+          "One prominent line of investigation examines executive function—the interconnected suite of mental processes responsible for focusing attention, suppressing distractions, and switching flexibly between competing tasks. Brain imaging reveals that in a fluent bilingual's mind, both languages remain continuously active even when only one is being spoken in conversation. Selecting the right word therefore requires constant, split-second inhibition of the non-target language. Early behavioral studies conducted in the 2000s reported that bilingual children and adults consistently outperformed monolinguals on laboratory attention-switching tests, sparking popular headlines declaring that speaking two languages automatically sharpens general intelligence.",
+          "Over the past decade, however, the scientific picture has grown considerably more nuanced. Larger, tightly controlled replication studies—accounting for socioeconomic status, parental education, and cultural background—often found smaller or inconsistent differences between bilinguals and monolinguals on simple laboratory reaction-time tasks. Rather than dismissing the bilingual experience altogether, researchers realized that treating 'bilingualism' as a single yes-or-no label obscured crucial behavioral variations. A person who alternates fluidly between two languages throughout every workday exercises very different neural networks from someone who uses one language exclusively at school and another only on family holidays.",
+          "Where the neurological evidence remains especially compelling is in clinical research on healthy aging and 'cognitive reserve'—the brain's remarkable capacity to compensate for age-related tissue wear. Longitudinal records from memory clinics in Canada, India, and Belgium indicate that lifelong active bilinguals tend to experience the behavioral symptoms of dementia roughly four to five years later than comparable monolingual patients, even when brain scans show similar levels of physical pathology. Neuroscientists hypothesize that decades of coordinating multiple vocabularies and grammatical frameworks strengthen white-matter connections across frontal and parietal regions, creating alternative neural pathways when primary circuits degrade.",
+          "In educational policy, these findings have reinforced institutional support for structured dual-language immersion schools rather than hurried linguistic assimilation programs. Beyond any potential cognitive resilience later in life, multilingual classrooms cultivate metalinguistic awareness—the ability to reflect objectively on how language shapes meaning—and broaden students' cross-cultural empathy. Even adults who begin studying a second language in midlife appear to gain measurable benefits in working memory and mental agility, provided they engage actively in real communication rather than passive memorization alone."
+        ],
+        "paragraph_translations": [
+          "20世紀初頭の大部分において、欧米の多くの教育者は、2つの言語体系を使い分けることが幼い子どもを混乱させ長期的な学業達成を遅らせるのではないかと懸念し、移民家庭が自宅で継承語を話すことを思いとどまらせていた。しかしかつて広く信じられたその前提は現在では完全に覆されている。数十年にわたる神経画像研究および発達心理学研究は、乳児が複数の音韻体系と文法構造を難なく同時に習得し、単一言語話者の同年齢児と本質的に同じ時期に主要なコミュニケーション発達段階へ到達することを確認している。認知的負担どころか、複数言語の運用は現代神経科学の中心テーマとなっている。",
+          "有力な研究分野の1つは、注意の集中、妨害刺激の抑制、競合する課題間の柔軟な切り替えを担う一連の相互関連した精神プロセスである「実行機能」を調べるものである。脳画像研究によると、流暢なバイリンガルの脳内では、会話中に一方の言語しか話していないときでも両方の言語が常に活性化している。そのため適切な語を選ぶには、対象外の言語を一瞬で継続的に抑制する必要がある。2000年代に行われた初期の行動研究では、バイリンガルの子どもや大人が実験室の注意切り替えテストで単一言語話者を一貫して上回ったと報告され、2言語を話せば自動的に一般知能が高まるという一般向けの見出しが広まった。",
+          "しかし過去10年間で、科学的な見解ははるかに繊細なものになっている。社会経済的地位、保護者の学歴、文化的背景を統制したより大規模で厳密な追試研究では、単純な実験室の反応時間課題においてバイリンガルと単一言語話者の差が小さいか一貫しない結果が多く見られた。研究者たちはバイリンガル経験の効果を全面否定するのではなく、「バイリンガル」を単純なイエス・ノーのラベルとして扱うことが重要な行動上の個人差を覆い隠していたことに気づいた。毎日の職場で2言語を自在に行き来する人と、学校では1言語のみ、家族の休暇でのみもう1言語を使う人とでは、鍛えられる神経回路が大きく異なるのである。",
+          "神経学的証拠がとりわけ説得力を保っているのが、健康な加齢と「認知予備能」――加齢に伴う脳組織の劣化を補う脳の驚くべき能力――に関する臨床研究である。カナダ、インド、ベルギーの物忘れ外来の長期臨床記録は、生涯にわたり積極的に2言語を使ってきた人々は、脳スキャン上で同程度の身体的病変が見られる場合でも、同条件の単一言語患者より認知症の行動症状の発現がおよそ4〜5年遅い傾向にあることを示している。神経科学者たちは、何十年も複数の語彙と文法枠組みを調整し続けることで前頭葉と頭頂葉の白質結合が強化され、主要な回路が衰えた際の代替神経経路が形成されるという仮説を立てている。",
+          "教育政策において、これらの知見は性急な言語同化プログラムではなく体系的な二言語イマージョン校への制度的支持を強めてきた。将来の潜在的な認知的強靭さを超えて、多言語教室は「メタ言語意識」――言語がいかに意味を形作るかを客観的に省察する能力――を育み、生徒の異文化共感を広げる。中年期に第二言語の学習を始める大人であっても、受動的な暗記だけでなく実際のコミュニケーションに積極的に取り組む限り、ワーキングメモリや思考の柔軟性において目に見える恩恵を得られることが示唆されている。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to Paragraph 2, why does speaking one language require constant mental effort for a fluent bilingual?",
+            "question_ja": "第2段落によると、流暢なバイリンガルが1つの言語を話す際に絶え間ない精神的作業を要するのはなぜですか。",
+            "choices": [
+              "Both languages stay active in the brain, so the unused one must be suppressed.",
+              "Bilinguals must mentally translate every sentence word by word from their first language.",
+              "The brain stores each language's vocabulary in completely disconnected regions.",
+              "Switching languages permanently slows down basic auditory processing."
+            ],
+            "choices_ja": [
+              "脳内で両方の言語が活性化し続けているため、使わない方を抑制しなければならないから。",
+              "バイリンガルはすべての文を母語から一語ずつ頭の中で翻訳しなければならないから。",
+              "脳が各言語の語彙をまったく接続されていない領域に保存しているから。",
+              "言語の切り替えが基本的な聴覚処理を恒久的に遅くするから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'in a fluent bilingual's mind, both languages remain continuously active even when only one is being spoken. Selecting the right word therefore requires constant, split-second inhibition of the non-target language.'",
+            "explanation": "第2段落より、片方しか話していなくても両言語が脳内で常に活性化しているため、非対象言語を一瞬で抑制し続ける（inhibition）必要があると説明されている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "executive function",
+                "ja": "実行機能",
+                "pos": "名詞"
+              },
+              {
+                "en": "inhibition",
+                "ja": "抑制、抑止",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What flaw did researchers identify in earlier studies of bilingualism in Paragraph 3?",
+            "question_ja": "第3段落で、研究者たちは初期のバイリンガル研究にどのような問題点を見出しましたか。",
+            "choices": [
+              "They failed to include adult participants from European countries.",
+              "They relied exclusively on brain scans instead of behavioral experiments.",
+              "They ignored how differently individuals use and switch between languages.",
+              "They proved that bilingual children reach language milestones much later."
+            ],
+            "choices_ja": [
+              "欧州出身の成人参加者を対象に含めていなかったこと。",
+              "行動実験ではなく脳スキャンのみに依存していたこと。",
+              "個人の言語使用や切り替え方の違いを無視していたこと。",
+              "バイリンガルの子どもは言語発達段階への到達がずっと遅いと証明したこと。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'researchers realized that treating \"bilingualism\" as a single yes-or-no label obscured crucial behavioral variations. A person who alternates fluidly... exercises very different neural networks'",
+            "explanation": "第3段落では「バイリンガルか否か」という単純な二分ラベルで扱ったため、日常的に言語を切り替えるか否かといった重要な個人差（crucial behavioral variations）が覆い隠されていたと指摘している。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "replication study",
+                "ja": "追試研究、再現実験",
+                "pos": "名詞"
+              },
+              {
+                "en": "obscure",
+                "ja": "覆い隠す、曖昧にする",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What do clinical records from Canada, India, and Belgium suggest about lifelong active bilinguals?",
+            "question_ja": "カナダ、インド、ベルギーの臨床記録は、生涯にわたり積極的に2言語を使ってきた人々について何を示唆していますか。",
+            "choices": [
+              "They never develop physical brain changes associated with aging.",
+              "They tend to show dementia symptoms several years later than monolinguals.",
+              "They lose fluency in their second language earlier than in their first.",
+              "They perform worse on memory tests than people who learn languages in midlife."
+            ],
+            "choices_ja": [
+              "加齢に伴う物理的な脳変化をまったく起こさない。",
+              "単一言語話者より数年遅れて認知症の症状が現れる傾向がある。",
+              "第一言語よりも早く第二言語の流暢さを失う。",
+              "中年期に言語を学ぶ人より記憶テストの成績が低い。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'lifelong active bilinguals tend to experience the behavioral symptoms of dementia roughly four to five years later than comparable monolingual patients, even when brain scans show similar levels of physical pathology.'",
+            "explanation": "第4段落より、同程度の身体的病変があっても、生涯にわたり積極的に2言語を使う人は単一言語患者より約4〜5年遅れて認知症の行動症状が現れる傾向があると述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "pathology",
+                "ja": "病変、病理",
+                "pos": "名詞"
+              },
+              {
+                "en": "degrade",
+                "ja": "劣化する、機能が低下する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "According to the final paragraph, how can adults who start learning a second language in midlife gain cognitive benefits?",
+            "question_ja": "最終段落によると、中年期に第二言語を学び始める大人が認知的恩恵を得るにはどうすればよいですか。",
+            "choices": [
+              "By memorizing long vocabulary lists silently each morning",
+              "By enrolling exclusively in children's immersion elementary schools",
+              "By avoiding their first language completely for several years",
+              "By participating actively in real communicative use of the language"
+            ],
+            "choices_ja": [
+              "毎朝黙って長い単語リストを暗記することによって",
+              "子ども向けのイマージョン小学校のみに入学することによって",
+              "数年間、第一言語の使用を完全に避けることによって",
+              "その言語を使った実際のコミュニケーションに積極的に参加することによって"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'provided they engage actively in real communication rather than passive memorization alone.'",
+            "explanation": "最終文に「受動的な暗記だけでなく実際のコミュニケーションに積極的に関わる限り（provided they engage actively in real communication）」ワーキングメモリや思考の柔軟性の恩恵を得られるとある。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "metalinguistic",
+                "ja": "メタ言語的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "mental agility",
+                "ja": "思考の敏捷性・柔軟性",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As urban summers grow hotter each decade, several major municipalities have enacted strict building codes requiring newly constructed or extensively renovated structures to install reflective 'cool roofs.' Unlike traditional dark shingle or bitumen roofs that absorb most incoming sunlight, cool roofs use white elastomeric coatings or pale mineral tiles designed to bounce solar energy safely away from buildings.",
+        "Advocates highlight compelling environmental and financial benefits from these municipal mandates. First, by preventing excessive heat from penetrating top floors, reflective roofs substantially reduce indoor air-conditioning demand during summer heat waves, lowering both utility bills for residents and peak strain on regional power grids. In addition, installing pale surfaces across entire commercial districts helps diminish the overall urban heat island effect, creating slightly cooler air temperatures for surrounding neighborhoods.",
+        "Nonetheless, building engineers caution that reflective roof policies are not universally effective in every climate zone. In northern cities with long, freezing winters, reflecting sunlight away during colder months can increase indoor heating fuel consumption, potentially offsetting summer electricity savings. Furthermore, bright rooftop coatings gradually accumulate urban soot and airborne dust, meaning property owners must pay for routine cleaning or recoating to preserve their reflective performance over time."
+      ],
+      "source_translations": [
+        "都市部の夏が10年ごとに一層暑くなる中、複数の主要自治体が新築や大規模改修建物に対し反射型の「クールルーフ（遮熱屋根）」の設置を義務付ける厳格な建築基準法を制定している。降り注ぐ太陽光の大半を吸収する従来の暗い屋根板やアスファルト屋根と異なり、クールルーフは太陽エネルギーを建物から安全に跳ね返す白色の弾性塗料や淡色の鉱物タイルを用いる。",
+        "推進派はこれらの自治体による義務化から得られる魅力的な環境的・経済的利点を強調する。第一に、過度な熱の最上階への侵入を防ぐことで反射屋根は夏の猛暑時の冷房需要を大幅に減らし、住民の光熱費と地域電力網へのピーク負荷の双方を引き下げる。さらに商業地区全体に淡色屋根を導入すればヒートアイランド現象全体の緩和につながり、周辺地域の気温もわずかに下げられる。",
+        "とはいえ建築技術者たちは、反射屋根政策がすべての気候帯で一様に有効とは限らないと注意を促している。長く凍える冬のある北部都市では、寒冷期に太陽光を跳ね返すことで室内暖房の燃料消費が増え、夏の節電効果を相殺してしまう可能性がある。さらに明るい屋根塗装には都市のすすや浮遊ほこりが徐々に堆積するため、所有者は反射性能を長期維持するために定期清掃や再塗装の費用を負担しなければならない。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：夏の猛暑対策として、複数の主要都市が太陽光を反射する淡色素材を用いたクールルーフの設置を建築基準で義務付けている。",
+          "keywords": [
+            "cool roofs",
+            "reflective",
+            "building codes",
+            "sunlight"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、夏季の冷房需要・光熱費・電力網負荷の削減と、地区全体のヒートアイランド現象の緩和がある。",
+          "keywords": [
+            "cooling demand",
+            "utility bills",
+            "power grids",
+            "urban heat"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、寒冷地では冬の暖房費増加が夏の節電を相殺し得る点と、汚れの蓄積による定期清掃・再塗装の維持費がある。",
+          "keywords": [
+            "cold winters",
+            "heating costs",
+            "dirt",
+            "maintenance"
+          ]
+        }
+      ],
+      "model_answer": "Several large cities now mandate light-colored reflective roofs on new or remodeled buildings to combat rising summer heat. Such roofs cut summer cooling expenses, ease electrical grid pressure, and moderately reduce citywide temperatures. However, in colder climates, bouncing away winter sunlight may raise heating bills and cancel out summer energy gains. Additionally, dirt buildup forces owners to spend money on periodic washing or repainting.",
+      "model_answer_ja": "複数の大都市が夏の暑さ上昇に対抗するため、新築や改修建物に淡色の反射屋根を義務付けている。こうした屋根は夏の冷房費を抑え、電力網の負荷を和らげ、都市全体の気温を適度に下げる。しかし寒冷地では冬の太陽光を跳ね返すことで暖房費が上がり、夏の省エネ効果を打ち消す恐れがある。加えて汚れの蓄積により、所有者は定期的な洗浄や再塗装に費用をかけなければならない。",
+      "explanation": "【要約のポイント】第1段落の「都市の建築義務化＋クールルーフの仕組み」を1文に凝縮し、第2段落のメリット（冷房費削減・電力網負荷軽減・都市気温緩和）を2文目にまとめている。第3段落は However で転換し、寒冷地での冬期暖房費増による相殺と、汚れによる定期メンテナンス費用を簡潔に言い換えている（municipalities → large cities、renovated → remodeled、soot and airborne dust → dirt buildup、routine cleaning or recoating → periodic washing or repainting）（64語）。",
+      "useful_expressions": [
+        {
+          "en": "mandate ... to combat rising ...",
+          "ja": "上昇する〜に対抗するため…を義務付ける"
+        },
+        {
+          "en": "ease ... pressure and moderately reduce ...",
+          "ja": "〜の負荷を和らげ…を適度に減らす"
+        },
+        {
+          "en": "cancel out ... gains",
+          "ja": "〜による恩恵・効果を打ち消す"
+        },
+        {
+          "en": "force owners to spend money on periodic ...",
+          "ja": "所有者に定期的な〜へ費用を投じさせる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments invest heavily in hydrogen fuel infrastructure for public transportation?",
+      "topic_ja": "政府は公共交通機関向けの水素燃料インフラに多額の投資を行うべきでしょうか。",
+      "points": [
+        "Environmental impact",
+        "Infrastructure costs",
+        "Energy efficiency",
+        "Industrial competitiveness"
+      ],
+      "model_answer_agree": "I believe governments should invest heavily in hydrogen fuel infrastructure for public transportation, particularly because of its environmental impact and industrial competitiveness.\n\nFirst, expanding hydrogen transit offers a major positive environmental impact. Heavy buses and regional trains run long distances daily and struggle with the weight and long charging times of large batteries. Hydrogen fuel-cell vehicles refuel in minutes while emitting only water vapor, significantly lowering urban air pollution and carbon emissions.\n\nSecond, bold public investment strengthens national industrial competitiveness. By creating steady domestic demand for refueling stations, electrolyzers, and fuel-cell buses, governments encourage domestic manufacturers to innovate and capture growing international clean-energy export markets.\n\nIn conclusion, building hydrogen transit infrastructure is a forward-looking policy that simultaneously cuts transport emissions and positions domestic industries for future global growth.",
+      "model_answer_agree_ja": "私は、とりわけ環境への影響と産業競争力の観点から、政府は公共交通機関向けの水素燃料インフラに多額の投資を行うべきだと考える。\n\n第一に、水素公共交通の拡大は環境面で大きな好影響をもたらす。大型バスや地方鉄道は毎日長距離を運行するため、大型バッテリーの重量や長い充電時間が課題となる。水素燃料電池車は数分で充填でき水蒸気しか排出しないため、都市の大気汚染と炭素排出を大幅に削減できる。\n\n第二に、大胆な公的投資は国の産業競争力を強化する。水素ステーション、電解装置、燃料電池バスへの安定した国内需要を創出することで、政府は国内メーカーの革新を促し、成長する世界のクリーンエネルギー輸出市場を獲得できるよう後押しできる。\n\n結論として、水素交通インフラの整備は輸送排出量を減らすと同時に国内産業を将来の世界的成長へ導く先見的な政策である。",
+      "model_answer_disagree": "I do not think governments should invest heavily in hydrogen fuel infrastructure for public transportation. Concerns over energy efficiency and infrastructure costs outweigh the potential advantages.\n\nFirst, hydrogen performs poorly in terms of energy efficiency compared with direct electrification. Producing green hydrogen, compressing or chilling it, and converting it back into electricity inside a vehicle wastes well over half of the original renewable power. Using that same electricity directly in overhead-wire trains or battery buses delivers far more travel per kilowatt.\n\nSecond, hydrogen infrastructure costs place a heavy burden on public budgets. Building specialized high-pressure refueling depots and pipelines requires massive subsidies that could instead modernize existing rail tracks or expand affordable electric bus fleets immediately.\n\nIn conclusion, because direct electrification is both more energy-efficient and far less expensive to deploy, governments should prioritize electric transit over costly hydrogen networks.",
+      "model_answer_disagree_ja": "私は、政府が公共交通機関向けの水素燃料インフラに多額の投資を行うべきだとは思わない。エネルギー効率とインフラコストへの懸念が潜在的利点を上回るためである。\n\n第一に、水素は直接電化と比べてエネルギー効率の面で劣る。グリーン水素を生成し、圧縮または冷却し、車内で再び電気へ変換する過程で元の再生可能電力の半分以上が失われる。同じ電力を架線式鉄道やバッテリーバスに直接使えば、1キロワットあたりはるかに長い距離を走行できる。\n\n第二に、水素インフラの整備費は公的予算に重い負担をかける。専用の高圧充填基地やパイプラインの建設には巨額の補助金が必要であり、その資金は既存線路の近代化や手頃な電動バス車両の即時拡充に充てられるはずである。\n\n結論として、直接電化の方がエネルギー効率が高く導入コストもはるかに低いため、政府は高価な水素網より電動公共交通を優先すべきである。",
+      "explanation": "【構成のコツ】賛成・反対いずれも4つのPOINTSから2つを明確に選び、序論で明示したうえで本論2段落で具体根拠を展開している。賛成例では Environmental impact（大型バス・鉄道の長距離運行と短時間充填・ゼロ排気）と Industrial competitiveness（国内需要創出による輸出競争力強化）を使用（128語）。反対例では Energy efficiency（変換ロスと直接電化との比較）と Infrastructure costs（高圧基地・配管への巨額補助金と機会費用）を使用（140語）。",
+      "useful_expressions": [
+        {
+          "en": "outweigh the potential advantages",
+          "ja": "潜在的な利点を上回る"
+        },
+        {
+          "en": "perform poorly in terms of ...",
+          "ja": "〜の面で性能・効率が劣る"
+        },
+        {
+          "en": "place a heavy burden on public budgets",
+          "ja": "公的予算に重い負担をかける"
+        },
+        {
+          "en": "a forward-looking policy that simultaneously ...",
+          "ja": "同時に〜を実現する先見的な政策"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Nadia, did the curatorial board approve our budget to digitize the nineteenth-century map collection?",
+            "ja": "ナディア、学芸委員会は19世紀の地図コレクションをデジタル化する予算を承認してくれた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They approved the high-resolution overhead scanner, which was our biggest expense, so that's wonderful news.",
+            "ja": "一番高額だった高解像度オーバーヘッドスキャナーは承認されたから、素晴らしいニュースよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Fantastic! Does that mean we can hire two graduate interns for the summer as planned?",
+            "ja": "すごいね！じゃあ計画どおり夏に大学院生インターンを2人雇えるってこと？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, they asked us to postpone hiring interns until autumn. Instead, they want our permanent conservation staff to catalog the most fragile maps first.",
+            "ja": "実は、インターンの採用は秋まで延期するよう求められたの。代わりに常勤の保存修復スタッフが最も傷みやすい地図を先に目録化してほしいそうよ。"
+          }
+        ],
+        "question": "What did the curatorial board ask the speakers to delay?",
+        "question_ja": "学芸委員会は話し手たちに何を延期するよう求めましたか。",
+        "choices": [
+          "Hiring graduate student interns for the project",
+          "Purchasing the high-resolution overhead scanner",
+          "Cataloging the museum's most fragile maps",
+          "Presenting the budget request to the director"
+        ],
+        "choices_ja": [
+          "プロジェクト用の大学院生インターンの採用",
+          "高解像度オーバーヘッドスキャナーの購入",
+          "博物館の最も傷みやすい地図の目録化",
+          "館長への予算申請の提示"
+        ],
+        "answer": 1,
+        "explanation": "女性が「インターンの採用を秋まで延期するよう求められた（postpone hiring interns until autumn）」と述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "curatorial",
+            "ja": "学芸員の、展示企画の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "fragile",
+            "ja": "傷みやすい、壊れやすい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, is this the express shuttle to the North Science Campus?",
+            "ja": "すみません、これは北サイエンスキャンパス行きの急行シャトルですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Normally yes, ma'am, but today the main bridge on River Road is closed for resurfacing until four p.m.",
+            "ja": "通常はそうですが、本日は午後4時までリバー通りの主橋が舗装工事で通行止めになっております。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh no—I have a guest lecture to attend in the Chemistry Building at two thirty. Will this bus still get me there?",
+            "ja": "まあ大変、2時半に化学棟で特別講義を聴講する予定なんです。このバスでもそこへ着きますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "It will, because we're detouring across the East Highway Bridge. Just expect an extra fifteen minutes, so we should reach the campus right around two twenty.",
+            "ja": "はい、東ハイウェイ橋を迂回しますので到着します。ただ15分ほど余計にかかる見込みなので、キャンパス着はちょうど2時20分頃になります。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Cutting it close, but I'll still make it in time. Thanks for letting me know.",
+            "ja": "ギリギリですが間に合いそうですね。教えてくださりありがとうございます。"
+          }
+        ],
+        "question": "Why will the shuttle arrive later than usual?",
+        "question_ja": "シャトルバスがいつもより遅く到着するのはなぜですか。",
+        "choices": [
+          "A guest lecture caused heavy campus traffic.",
+          "It has to take a longer route due to bridge repairs.",
+          "The Chemistry Building stop was moved to the east gate.",
+          "The bus driver is waiting for delayed train passengers."
+        ],
+        "choices_ja": [
+          "特別講義によりキャンパス内がひどく渋滞しているから。",
+          "橋の補修工事のため遠回りしなければならないから。",
+          "化学棟の停留所が東門へ移設されたから。",
+          "運転手が遅れている電車の乗客を待っているから。"
+        ],
+        "answer": 2,
+        "explanation": "リバー通りの主橋が舗装工事で通行止めのために東ハイウェイ橋へ迂回（detouring）しており、15分余計にかかると説明されている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "resurfacing",
+            "ja": "再舗装工事",
+            "pos": "名詞"
+          },
+          {
+            "en": "cut it close",
+            "ja": "時間がギリギリになる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you noticed how much cooler the top-floor studio has felt since the building management painted the roof white last month?",
+            "ja": "エレナ、先月管理会社が屋上を白く塗装してから、最上階のスタジオがどれだけ涼しくなったか気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Definitely. Usually by two o'clock in July, the air conditioner struggles to keep it below twenty-eight degrees.",
+            "ja": "間違いなくね。例年なら7月の午後2時にはエアコンが28度以下に保つのも大変だったもの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "And I checked our monthly studio expenses yesterday—our electricity usage dropped nearly twenty percent.",
+            "ja": "それに昨日スタジオの月次経費を確認したら、電力使用量が20％近くも減っていたんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's impressive. I just wish they had also installed exterior blinds on the west-facing windows, because the late-afternoon glare on our monitors is still brutal.",
+            "ja": "素晴らしいわね。ただ西向き窓に外付けブラインドも付けてくれたらよかったのに。夕方のモニターへの西日のまぶしさはまだ強烈だから。"
+          }
+        ],
+        "question": "What problem still bothers the woman in the studio?",
+        "question_ja": "スタジオで女性を今も悩ませている問題は何ですか。",
+        "choices": [
+          "The air conditioner breaks down every afternoon in July.",
+          "Electricity costs have risen since the roof was painted.",
+          "Strong afternoon sunlight reflects off the computer screens.",
+          "The building management forgot to repaint the west wall."
+        ],
+        "choices_ja": [
+          "7月の午後になると毎日エアコンが故障すること。",
+          "屋上の塗装以来、電気代が上がっていること。",
+          "夕方の強い西日がパソコン画面に反射してまぶしいこと。",
+          "管理会社が西側の壁を塗り直すのを忘れたこと。"
+        ],
+        "answer": 3,
+        "explanation": "女性は「西向き窓に外付けブラインドを付けてほしかった。夕方のモニターへの西日のまぶしさ（late-afternoon glare on our monitors）がまだ強烈だから」と述べている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "brutal",
+            "ja": "容赦ない、強烈な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "exterior",
+            "ja": "外側の、外付けの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Klein, I'm struggling to decide whether to enroll in Intermediate Portuguese or Advanced Academic Writing next term.",
+            "ja": "クライン教授、来学期は中級ポルトガル語を取るか上級アカデミック・ライティングを取るかで迷っています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "You're planning to apply for the field research fellowship in Brazil next year, aren't you?",
+            "ja": "来年ブラジルでの現地調査フェローシップに応募する予定ですよね？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, that's why Portuguese feels urgent. On the other hand, my thesis advisor noted that my literature essays need tighter structure.",
+            "ja": "はい、だからこそポルトガル語が急務に感じられます。一方で指導教員からは、論文の構成をもっと引き締める必要があると言われました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Keep in mind that the university writing center offers free weekly one-on-one coaching all year, whereas Intermediate Portuguese is only offered in the spring semester.",
+            "ja": "大学のライティングセンターなら通年で週1回の無料個別指導を受けられますが、中級ポルトガル語は春学期しか開講されないことを覚えておいてください。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I hadn't checked the annual catalog—that settles it immediately.",
+            "ja": "年間履修要覧を確認していませんでした。それですぐ決まりました。"
+          }
+        ],
+        "question": "What will the woman most likely enroll in next term?",
+        "question_ja": "女性は来学期、どの授業を履修する可能性が最も高いですか。",
+        "choices": [
+          "Advanced Academic Writing",
+          "Brazilian History Seminar",
+          "Introductory Linguistics",
+          "Intermediate Portuguese"
+        ],
+        "choices_ja": [
+          "上級アカデミック・ライティング",
+          "ブラジル史ゼミ",
+          "言語学入門",
+          "中級ポルトガル語"
+        ],
+        "answer": 4,
+        "explanation": "ライティング支援は通年で無料指導を受けられる一方、中級ポルトガル語は春学期限定（only offered in the spring semester）と聞き、女性が「それですぐ決まった（that settles it immediately）」と言っているため、中級ポルトガル語を選ぶ。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "fellowship",
+            "ja": "研究奨励金、フェローシップ",
+            "pos": "名詞"
+          },
+          {
+            "en": "settle",
+            "ja": "決定する、解決する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good morning, Harbor Logistics. I'm calling to check on the delivery of two crates of lab glassware scheduled for today.",
+            "ja": "おはようございます、ハーバー物流ですか。本日配達予定の実験用ガラス器具2箱の配送状況を確認したくてお電話しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me pull up your tracking number. Ah, yes—both crates cleared port customs yesterday afternoon and were loaded onto a local van this morning.",
+            "ja": "追跡番号を確認しますね。はい、2箱とも昨日の午後に港の通関を通過し、今朝地元の配送バンに積み込まれました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great. Our receiving dock closes at four thirty, so will the driver arrive before then?",
+            "ja": "よかった。こちらの荷受け場は午後4時半に閉まるのですが、運転手はそれまでに到着しますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The route tracker shows delivery between two and three thirty. Just make sure someone with signing authority is present, since fragile freight cannot be left unattended.",
+            "ja": "ルート追跡では午後2時から3時半の間の到着予定です。壊れ物貨物は置き配できないため、受領サイン権限のある方が立ち会えるようにしてください。"
+          }
+        ],
+        "question": "What does the woman remind the man to arrange?",
+        "question_ja": "女性は男性に何を手配しておくよう念押ししていますか。",
+        "choices": [
+          "Having an authorized person ready to sign for the shipment",
+          "Paying an extra customs clearance fee before 2:00 p.m.",
+          "Keeping the receiving dock open past 4:30 p.m.",
+          "Sending a university van to pick up the crates at the port"
+        ],
+        "choices_ja": [
+          "貨物の受領サイン権限を持つ人が立ち会えるようにすること",
+          "午後2時前に追加の通関手数料を支払うこと",
+          "午後4時半以降も荷受け場を開けておくこと",
+          "港まで木箱を取りに大学のバンを出すこと"
+        ],
+        "answer": 1,
+        "explanation": "女性が「壊れ物貨物は置き配できないので、受領サイン権限のある方がいるように（someone with signing authority is present）」と念押ししている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "clear customs",
+            "ja": "通関手続きを通過する",
+            "pos": "熟語"
+          },
+          {
+            "en": "unattended",
+            "ja": "無人で、立ち会いなしで",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, why are we switching our neighborhood book swap from the library patio to the community gymnasium this Saturday?",
+            "ja": "トム、今週土曜日の地域の本交換会を、なぜ図書館のパティオからコミュニティ体育館へ移すことになったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The weather forecast initially looked dry, so we planned to keep it outdoors. Then we realized nearly ninety residents had RSVP'd with boxes of books.",
+            "ja": "最初は晴れ予報だったから屋外の予定だったんだ。でもその後、90人近い住民が箱詰めの本を持って参加申込をしていることに気づいたんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ninety people! That's triple last year's turnout. The patio only holds six folding tables.",
+            "ja": "90人！去年の3倍の参加数ね。パティオには折りたたみテーブルが6台しか置けないわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly. Plus, the gymnasium already has rolling carts, which will make sorting children's books and novels much easier.",
+            "ja": "その通り。しかも体育館にはすでに移動式カートがあるから、児童書や小説の仕分けもずっと楽になるよ。"
+          }
+        ],
+        "question": "Why was the book swap relocated to the community gymnasium?",
+        "question_ja": "本交換会がコミュニティ体育館へ移されたのはなぜですか。",
+        "choices": [
+          "Heavy rain was forecast for Saturday afternoon.",
+          "Far more residents signed up than the patio could fit.",
+          "The library patio is closed for floor renovations.",
+          "The library stopped lending out folding tables to clubs."
+        ],
+        "choices_ja": [
+          "土曜日の午後に大雨の予報が出たから。",
+          "パティオに収まりきらないほど多くの住民が申し込んだから。",
+          "図書館のパティオが床の改修工事で閉鎖されているから。",
+          "図書館がクラブへの折りたたみテーブル貸し出しをやめたから。"
+        ],
+        "answer": 2,
+        "explanation": "90人近い住民（去年の3倍）が参加申込をしており、テーブル6台しか置けないパティオには収まらないため体育館へ変更した。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "turnout",
+            "ja": "参加者数、来場者数",
+            "pos": "名詞"
+          },
+          {
+            "en": "RSVP",
+            "ja": "出欠の返事をする、参加申込をする",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sarah, did the city's transit board finalize the order for the new hydrogen buses?",
+            "ja": "サラ、市の交通委員会は新型水素バスの発注を最終決定した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They approved a pilot purchase of five buses for the airport express route, rather than the twenty originally proposed.",
+            "ja": "当初提案の20台ではなく、空港急行路線向けに5台の試験購入を承認したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Why did they scale it back so much? Were board members worried about passenger comfort?",
+            "ja": "どうしてそんなに規模を縮小したんだい？委員たちは乗客の乗り心地を心配したのかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No, test riders loved how quiet they were. The hold-up is that our regional hydrogen refueling depot won't expand its storage capacity until late next year.",
+            "ja": "いいえ、試乗客は静かさを絶賛していたわ。理由は、地域の水素充填基地が来年末まで貯蔵容量を拡張できないからなのよ。"
+          }
+        ],
+        "question": "Why did the transit board buy fewer hydrogen buses than first planned?",
+        "question_ja": "交通委員会が当初計画より少ない台数の水素バスしか購入しなかったのはなぜですか。",
+        "choices": [
+          "Test passengers complained about cabin noise.",
+          "The airport express route had declining ridership.",
+          "The local refueling station cannot store enough hydrogen yet.",
+          "The bus manufacturer raised prices after the trial run."
+        ],
+        "choices_ja": [
+          "試乗客が車内の騒音に不満を漏らしたから。",
+          "空港急行路線の乗車数が減少していたから。",
+          "地域の充填基地がまだ十分な水素を貯蔵できないから。",
+          "試験運行後にバス製造会社が値上げしたから。"
+        ],
+        "answer": 3,
+        "explanation": "女性が「地域の水素充填基地が来年末まで貯蔵容量を拡張できないことがネック（The hold-up is that our regional hydrogen refueling depot won't expand its storage capacity）」と説明している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "scale back",
+            "ja": "〜の規模を縮小する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "hold-up",
+            "ja": "遅れの原因、妨げ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I bought this ceramic teapot at your museum gift shop yesterday, and when I unpacked it at home, I noticed a hairline crack near the spout.",
+            "ja": "すみません、昨日こちらのミュージアムショップでこの陶器製ティーポットを買ったのですが、家で開封したら注ぎ口付近に細いひびがあることに気づいたんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm terribly sorry about that. Do you happen to have your receipt with you?",
+            "ja": "大変申し訳ございません。レシートはお持ちでしょうか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, right here. I'd really prefer to exchange it for an undamaged one rather than get a refund—it's a wedding gift.",
+            "ja": "はい、こちらです。結婚祝いなので返金より傷のないものと交換してもらいたいのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check our stockroom... Unfortunately, that glaze pattern was a limited exhibition run and we sold out this morning. However, I can order one directly from the potter's studio and have it couriered to your address by Friday at no cost.",
+            "ja": "在庫室を確認しますね……あいにくその釉薬柄は特別展限定品で今朝完売いたしました。ですが、陶芸家の工房から直接取り寄せて金曜までに送料無料でご自宅へ宅配手配できます。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The wedding isn't until next weekend, so Friday delivery works wonderfully!",
+            "ja": "結婚式は来週末なので、金曜配達ならバッチリです！"
+          }
+        ],
+        "question": "How will the store resolve the woman's issue?",
+        "question_ja": "店は女性のトラブルをどのように解決しますか。",
+        "choices": [
+          "By issuing an immediate full cash refund",
+          "By giving her a teapot in a different glaze pattern today",
+          "By repairing the crack at the museum's conservation desk",
+          "By having a replacement shipped from the potter by Friday"
+        ],
+        "choices_ja": [
+          "直ちに全額を現金で返金することによって",
+          "今日、別の釉薬柄のティーポットを渡すことによって",
+          "博物館の保存修復デスクでひびを補修することによって",
+          "金曜までに陶芸家の工房から交換品を配送手配することによって"
+        ],
+        "answer": 4,
+        "explanation": "店舗在庫は完売していたが、男性が「陶芸家の工房から直接取り寄せ、金曜までに無料で自宅へ宅配する」と提案し、女性も来週末の式に間に合うと喜んでいる。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "hairline crack",
+            "ja": "髪の毛のように細いひび",
+            "pos": "名詞"
+          },
+          {
+            "en": "limited run",
+            "ja": "限定生産品",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you tried the new language-exchange app our HR department subscribed to?",
+            "ja": "人事部が契約した新しい語学交換アプリ、もう試してみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, I paired up with a colleague in our Madrid office for two thirty-minute video chats last week. Practicing real workplace vocabulary was super helpful.",
+            "ja": "ええ、先週マドリード支社の同僚と組んで30分のビデオ会話を2回したわ。実際の職場の語彙を練習できてすごく役立ったわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Nice! I want to brush up on my French before the Montreal trade show, though my calendar is pretty chaotic.",
+            "ja": "いいね！モントリオールの展示会前にフランス語を磨き直したいんだけど、予定がかなり不規則なんだよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The nice thing is you don't need a fixed weekly slot. You just post your open half-hour windows on Monday morning, and the app matches you with someone available.",
+            "ja": "いいところは、毎週固定の時間枠が不要なことよ。月曜の朝に空いている30分枠を登録しておけば、都合の合う相手と自動でマッチングしてくれるの。"
+          }
+        ],
+        "question": "Why does the woman think the app will suit the man's schedule?",
+        "question_ja": "女性がこのアプリが男性のスケジュールに合うと考えるのはなぜですか。",
+        "choices": [
+          "It matches users flexibly based on weekly open time slots.",
+          "It provides prerecorded French trade-show audio lessons.",
+          "It only requires five minutes of vocabulary flashcards per day.",
+          "HR gives employees paid Friday afternoons off to use it."
+        ],
+        "choices_ja": [
+          "毎週の空き時間枠に応じて柔軟に相手をマッチングしてくれるから。",
+          "事前録音されたフランス語展示会音声レッスンを提供しているから。",
+          "1日5分の単語カード学習しか必要ないから。",
+          "人事部がアプリ利用のために金曜午後を有給休暇にしてくれるから。"
+        ],
+        "answer": 1,
+        "explanation": "予定が不規則（chaotic）な男性に対し、女性は「毎週固定枠は不要で、月曜朝に空き30分枠を登録すれば都合の合う相手とマッチングされる」と説明している。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "brush up on",
+            "ja": "（語学・技能を）磨き直す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "chaotic",
+            "ja": "混乱した、不規則な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hey Kevin, I noticed our apartment courtyard's water fountain has been dry all week. Did the pump fail?",
+            "ja": "ねえケビン、アパートの中庭の噴水が今週ずっと止まっているのに気づいたんだけど、ポンプが故障したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "No, the pump is fine. The homeowners association voted on Monday to turn it off temporarily because our county entered Stage Two drought restrictions.",
+            "ja": "いや、ポンプは無事だよ。郡が第2段階の渇水制限に入ったから、月曜日に管理組合が一時停止を決議したんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ah, that makes total sense. Are they cutting back on watering the courtyard flowerbeds too?",
+            "ja": "ああ、それは当然ね。中庭の花壇の水やりも減らすのかな？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They're replacing the overhead sprinklers with drip irrigation hoses next week, which uses less than half the water while keeping the shrubs alive.",
+            "ja": "来週、頭上スプリンクラーを点滴灌漑ホースに交換するんだよ。そうすれば低木を枯らさずに使用水量を半分以下に抑えられるんだって。"
+          }
+        ],
+        "question": "Why was the courtyard fountain turned off?",
+        "question_ja": "中庭の噴水が止められたのはなぜですか。",
+        "choices": [
+          "Its electric water pump broke down on Monday.",
+          "Local drought rules prompted the association to conserve water.",
+          "Workers are replacing the fountain tiles with new flowerbeds.",
+          "Residents complained about sprinkler noise at night."
+        ],
+        "choices_ja": [
+          "月曜日に電動給水ポンプが故障したから。",
+          "地域の渇水制限を受けて管理組合が節水を決めたから。",
+          "作業員が噴水のタイルを新しい花壇に作り変えているから。",
+          "住民が夜間のスプリンクラー騒音に苦情を言ったから。"
+        ],
+        "answer": 2,
+        "explanation": "男性が「郡が第2段階の渇水制限（Stage Two drought restrictions）に入ったため管理組合が一時停止を決議した」と説明している。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "homeowners association",
+            "ja": "住宅管理組合",
+            "pos": "名詞"
+          },
+          {
+            "en": "drip irrigation",
+            "ja": "点滴灌漑",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, how did the focus group respond to our draft audio guide for the classical pottery wing?",
+            "ja": "マヤ、古典陶器展示室の音声ガイド試作版に対するフォーカスグループの反応はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Mostly positive! Listeners praised the narrator's clear pacing and loved the short clips of historians explaining how amphorae were sealed with pine resin.",
+            "ja": "おおむね好評だったわ！聞き手はナレーターの明瞭なテンポを称賛し、歴史家がアンフォラ（壺）を松脂で密閉した方法を語る短い音声をすごく気に入っていたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great—so we're ready to record the final master tracks?",
+            "ja": "よかった、じゃあ最終マスター音源の録音に進めるね？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Almost. Several visitors felt the four-minute entries for the larger vases dragged on while they were standing in a crowded gallery, so let's trim every stop to under two minutes.",
+            "ja": "もう少しよ。混雑した展示室で立ちながら聴くには、大型の花瓶の4分間の解説は長すぎると感じた来館者が何人もいたから、全展示の解説を2分未満に短縮しましょう。"
+          }
+        ],
+        "question": "What revision does Maya recommend before recording the final audio guide?",
+        "question_ja": "マヤは最終版音声ガイドを録音する前にどのような修正を提案していますか。",
+        "choices": [
+          "Hiring a slower narrator for the pottery wing",
+          "Removing the historians' explanations about pine resin",
+          "Shortening each exhibit entry to less than two minutes",
+          "Adding background music to the crowded gallery tracks"
+        ],
+        "choices_ja": [
+          "陶器展示室用によりゆっくり話すナレーターを雇うこと",
+          "松脂に関する歴史家の解説を削除すること",
+          "各展示の解説を2分未満に短縮すること",
+          "混雑した展示室の音源にBGMを追加すること"
+        ],
+        "answer": 3,
+        "explanation": "マヤが「4分間の解説は混雑した展示室で立ち聞きするには長いという声があったので、全展示を2分未満に縮めよう（trim every stop to under two minutes）」と提案している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "drag on",
+            "ja": "ダラダラ長引く",
+            "pos": "句動詞"
+          },
+          {
+            "en": "trim",
+            "ja": "削る、短縮する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, I saw you carrying a stack of acoustic foam panels into your office earlier. Are you starting a podcast?",
+            "ja": "デビッド、さっき吸音フォームパネルの束をオフィスに運んでいるのを見かけたわ。ポッドキャストでも始めるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not quite—our team is recording online training videos for our new accounting software, and my office echoes terribly because of the glass walls.",
+            "ja": "ちょっと違うんだ。うちのチームで新しい会計ソフトのオンライン研修動画を収録するんだけど、僕のオフィスはガラス壁のせいでひどく反響するんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "You know the fourth-floor media studio is free for staff to book, right? It already has broadcast microphones and soundproofing.",
+            "ja": "4階のメディアスタジオが社員なら無料で予約できるのを知っているわよね？あそこには放送用マイクも防音設備もすでにあるのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I checked, and the marketing department reserved it solid for the next three weeks for their product launch videos. Our deadline is Friday, so this DIY setup is my best shot.",
+            "ja": "確認したんだけど、マーケティング部が新製品発表動画のために今後3週間びっしり予約していたんだ。締切は金曜だから、この自作セットが最善策なんだよ。"
+          }
+        ],
+        "question": "Why is David soundproofing his own office instead of using the media studio?",
+        "question_ja": "デビッドがメディアスタジオを使わずに自分のオフィスを防音しているのはなぜですか。",
+        "choices": [
+          "The media studio charges departments an hourly fee.",
+          "His team prefers filming against modern glass walls.",
+          "The microphones in the media studio are currently broken.",
+          "Another department has booked the studio for the next three weeks."
+        ],
+        "choices_ja": [
+          "メディアスタジオは部署ごとに時間料金を請求するから。",
+          "彼のチームは近代的なガラス壁を背景に撮影したいから。",
+          "メディアスタジオのマイクが現在故障しているから。",
+          "別の部署が今後3週間スタジオを予約し切っているから。"
+        ],
+        "answer": 4,
+        "explanation": "デビッドは「マーケティング部が今後3週間びっしり予約しており（reserved it solid for the next three weeks）、自分の締切は金曜だから」と説明している。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "acoustic",
+            "ja": "音響の、防音の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "best shot",
+            "ja": "最善の策、一番見込みのある手",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Ammonia as a Maritime Fuel Carrier",
+        "speaker_gender": "female",
+        "passage": "International ocean freight accounts for nearly three percent of global greenhouse gas emissions, making maritime decarbonization an urgent priority. While battery-electric propulsion works well for short coastal ferries, transoceanic container ships require energy-dense fuels capable of powering vessels for weeks without refueling. Pure liquid hydrogen demands extreme cryogenic cooling, which takes up valuable cargo volume. Consequently, naval architects are closely examining green ammonia—a compound made from renewable hydrogen and atmospheric nitrogen. Ammonia liquefies at a far more manageable minus thirty-three degrees Celsius, can be burned in modified ship engines without releasing carbon dioxide, and already has an established global network of fertilizer-port terminals. Nevertheless, engineers must incorporate strict leak sensors and specialized crew ventilation protocols, because ammonia gas is highly toxic even at low concentrations.",
+        "passage_ja": "国際海上貨物輸送は世界の温室効果ガス排出量のほぼ3％を占めており、海運の脱炭素化は喫緊の課題である。バッテリー電動推進は短距離の沿岸フェリーには適しているが、大洋横断コンテナ船には給油なしで何週間も航行できる高エネルギー密度燃料が必要となる。純液体水素は極低温冷却を要し貴重な貨物容積を圧迫する。そのため造船技術者は、再生可能水素と大気中の窒素から作られるグリーンアンモニアを精査している。アンモニアはずっと扱いやすいマイナス33度で液化し、改良型船舶エンジンで二酸化炭素を排出せずに燃焼でき、すでに肥料港湾ターミナルの世界的な供給網が存在する。とはいえアンモニアガスは低濃度でも強い毒性を持つため、技術者は厳格な漏洩センサーと乗組員向けの専用換気手順を組み込まなければならない。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why are naval architects interested in green ammonia for large ocean ships?",
+            "question_ja": "造船技術者が大型外航船向けにグリーンアンモニアに関心を寄せているのはなぜですか。",
+            "choices": [
+              "It can be stored as a liquid at a much milder temperature than hydrogen.",
+              "It is completely non-toxic and requires no special ventilation systems.",
+              "It allows transoceanic ships to run entirely on rechargeable batteries.",
+              "It releases nitrogen fertilizer directly into the ocean while sailing."
+            ],
+            "choices_ja": [
+              "水素よりはるかに穏やかな温度で液体貯蔵できるから。",
+              "完全に無毒で特別な換気装置を必要としないから。",
+              "大洋横断船を完全に充電式バッテリーで動かせるようにするから。",
+              "航行中に窒素肥料を直接海洋へ放出できるから。"
+            ],
+            "answer": 1,
+            "explanation": "Ammonia liquefies at a far more manageable minus thirty-three degrees Celsius（はるかに扱いやすいマイナス33度で液化する）が根拠。毒性があるため選択肢2は誤り。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "propulsion",
+                "ja": "推進力、推進方式",
+                "pos": "名詞"
+              },
+              {
+                "en": "concentration",
+                "ja": "濃度",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What safety challenge must engineers address before adopting ammonia-powered vessels?",
+            "question_ja": "アンモニア燃料船を導入する前に、技術者はどのような安全課題に対処しなければなりませんか。",
+            "choices": [
+              "Ammonia freezes solid inside pipelines near the equator.",
+              "Even small leaks pose severe toxicity hazards to ship crews.",
+              "No international ports currently have experience handling ammonia.",
+              "Burning ammonia emits more carbon dioxide than conventional diesel."
+            ],
+            "choices_ja": [
+              "赤道付近ではパイプライン内でアンモニアが固体に凍結すること。",
+              "わずかな漏れでも乗組員に深刻な毒性リスクをもたらすこと。",
+              "現在アンモニアの取り扱い経験がある国際港が存在しないこと。",
+              "アンモニアの燃焼は従来のディーゼルより多くのCO2を排出すること。"
+            ],
+            "answer": 2,
+            "explanation": "engineers must incorporate strict leak sensors and specialized crew ventilation protocols, because ammonia gas is highly toxic even at low concentrations（低濃度でも強い毒性があるため厳格な漏洩センサーと換気手順が必要）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "protocol",
+                "ja": "手順、規定",
+                "pos": "名詞"
+              },
+              {
+                "en": "ventilation",
+                "ja": "換気",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Multispectral Imaging of Damaged Ancient Manuscripts",
+        "speaker_gender": "male",
+        "passage": "For centuries, countless classical poems, legal treaties, and medical treatises survived only on fragile parchment scrolls that suffered fire damage, water stains, or deliberate erasure. In the Middle Ages, because animal-skin parchment was extraordinarily expensive, scribes routinely scraped off older ink and wrote fresh texts over the same sheets—creating recycled manuscripts called palimpsests. Until recently, trying to recover the erased underwriting required harsh chemical washes that permanently blackened the pages. Today, imaging scientists photograph ancient manuscripts under dozens of narrow wavelengths of light, from ultraviolet to infrared. Because iron-based ancient inks and organic parchment reflect different light bands subtly differently, computer algorithms can separate overlapping layers digitally, revealing lost mathematical proofs and historical chronicles without ever touching the fragile original leaves.",
+        "passage_ja": "何世紀もの間、無数の古典詩や法的条約、医学論文は火災被害や水染み、意図的な消去を受けた脆い羊皮紙の巻物上でのみ生き残ってきた。中世では動物革の羊皮紙が極めて高価だったため、書記官は古いインクを削り落として同じ紙面に新たな文章を上書きすることが日常的であり、こうした再利用写本はパリンプセストと呼ばれる。近年まで消された下層文字を復元するには過酷な化学薬品洗浄が必要で、ページを永久に黒変させてしまっていた。今日、画像科学者は紫外線から赤外線まで何十もの狭い波長帯の光のもとで古写本を撮影する。鉄分を含む古代インクと有機物の羊皮紙は異なる光波長をわずかに異なる仕方で反射するため、コンピュータのアルゴリズムが重なった層をデジタル分離でき、脆い原本に一切触れずに失われた数学証明や歴史年代記を浮かび上がらせている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why did medieval scribes frequently scrape off older writing from parchment?",
+            "question_ja": "中世の書記官が羊皮紙から古い文字を頻繁に削り落としたのはなぜですか。",
+            "choices": [
+              "To hide secret mathematical formulas from rival scholars",
+              "Because chemical washes made older ink unreadable after ten years",
+              "Because new animal-skin parchment was extremely costly to obtain",
+              "To protect legal treaties from fire and moisture damage"
+            ],
+            "choices_ja": [
+              "ライバル学者から秘密の数学公式を隠すため",
+              "化学洗浄により古いインクが10年で読めなくなったから",
+              "新しい動物革の羊皮紙を入手するのに極めて高額な費用がかかったから",
+              "法的条約を火災や湿気被害から守るため"
+            ],
+            "answer": 3,
+            "explanation": "because animal-skin parchment was extraordinarily expensive, scribes routinely scraped off older ink and wrote fresh texts over the same sheets（羊皮紙が非常に高価だったため再利用した）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "parchment",
+                "ja": "羊皮紙",
+                "pos": "名詞"
+              },
+              {
+                "en": "scribe",
+                "ja": "書記官、写本制作者",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What is the main advantage of modern multispectral imaging over older recovery methods?",
+            "question_ja": "従来の復元方法と比べた現代のマルチスペクトル撮影の主な利点は何ですか。",
+            "choices": [
+              "It physically removes water stains from medieval scrolls.",
+              "It works using only ordinary indoor room lighting.",
+              "It automatically translates ancient medical texts into modern languages.",
+              "It reveals erased text layers without chemically damaging the manuscript."
+            ],
+            "choices_ja": [
+              "中世の巻物から水染みを物理的に除去できること。",
+              "通常の室内照明だけを使って機能すること。",
+              "古代の医学書を現代語に自動翻訳できること。",
+              "写本を化学的に傷めることなく消去された文字層を浮かび上がらせられること。"
+            ],
+            "answer": 4,
+            "explanation": "従来の化学薬品洗浄はページを黒変させたが、マルチスペクトル撮影は原本に一切触れず傷めずに（without ever touching the fragile original leaves）消された層を分離・可視化できる。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "wavelength",
+                "ja": "波長",
+                "pos": "名詞"
+              },
+              {
+                "en": "chronicle",
+                "ja": "年代記、記録",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Pocket Parks and Urban Microclimates",
+        "speaker_gender": "female",
+        "passage": "When cities seek to combat summer heat, constructing vast central parks is rarely feasible in already built-up commercial districts where land is scarce and expensive. Increasingly, urban ecologists are championing 'pocket parks'—tiny green spaces often no larger than a single vacant building lot or converted street corner. Although an individual pocket park may hold only a dozen mature trees, native shrubs, and a small permeable gravel courtyard, field measurements show it can lower localized air temperatures by two to three degrees Celsius relative to adjacent paved intersections. Even more intriguing, recent climate modeling suggests that spacing dozens of pocket parks within a five-minute walk of one another creates a networked cooling effect across entire districts while offering seniors and commuters accessible places to rest safely during extreme heat alerts.",
+        "passage_ja": "都市が夏の暑さ対策を進めようとしても、土地が乏しく高価な既成商業地区に広大な中央公園を造ることはめったに現実的ではない。そこで都市生態学者がますます推奨しているのが「ポケットパーク」――空き地1区画や街角の転用スペースほどの小さな緑地である。個々のポケットパークにあるのは10本ほどの成木と在来低木、小さな透水性砂利の中庭程度に過ぎないが、実地計測では隣接する舗装交差点に比べて局地的な気温を摂氏2〜3度下げられることが示されている。さらに興味深いことに、最近の気候モデリングによれば、徒歩5分圏内ごとに何十ものポケットパークを点在させることで地区全体に連動した冷却効果が生まれ、猛暑警報時にも高齢者や通勤者が安全に休める身近な場所を提供できる。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why are pocket parks attractive to planners in dense commercial districts?",
+            "question_ja": "過密な商業地区の都市計画家にとってポケットパークが魅力的なのはなぜですか。",
+            "choices": [
+              "They fit into small unused lots where large parks cannot be built.",
+              "They generate commercial revenue by hosting large weekend concerts.",
+              "They require no watering or pruning once trees are planted.",
+              "They replace underground water pipes beneath busy intersections."
+            ],
+            "choices_ja": [
+              "大きな公園を造れない小さな空き区画に収まるから。",
+              "週末に大規模コンサートを開催して商業収益を生むから。",
+              "木を植えれば水やりも剪定も一切不要だから。",
+              "交通量の多い交差点の下にある水道管の代わりになるから。"
+            ],
+            "answer": 1,
+            "explanation": "既成商業地区では土地が乏しく高価なため大規模公園は非現実的だが、ポケットパークは空き地1区画や街角（a single vacant building lot or converted street corner）に収まる。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "built-up",
+                "ja": "建物が密集した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "microclimate",
+                "ja": "微気候、局地気象",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What did recent climate modeling indicate about placing many pocket parks within short walking distances?",
+            "question_ja": "最近の気候モデリングでは、短い徒歩圏内に多数のポケットパークを配置することについて何が示されましたか。",
+            "choices": [
+              "It increases humidity enough to damage nearby historic buildings.",
+              "It produces a connected cooling benefit across a whole neighborhood.",
+              "It cools indoor offices more effectively than street corners.",
+              "It has no measurable impact unless each park covers at least one hectare."
+            ],
+            "choices_ja": [
+              "近隣の歴史的建造物を傷めるほど湿度が上昇する。",
+              "地区全体にわたる連動した冷却効果を生み出す。",
+              "街角よりも屋内オフィスを効果的に冷却する。",
+              "各公園が少なくとも1ヘクタール以上ないと測定可能な効果がない。"
+            ],
+            "answer": 2,
+            "explanation": "spacing dozens of pocket parks within a five-minute walk of one another creates a networked cooling effect across entire districts（徒歩5分圏内ごとに多数配置すると地区全体に連動した冷却効果を生む）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "adjacent",
+                "ja": "隣接した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "shrub",
+                "ja": "低木、灌木",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Why Adults Perceive Foreign Speech Sounds Differently from Infants",
+        "speaker_gender": "male",
+        "passage": "Anyone who has tried learning a foreign language as an adult knows how challenging it can be to distinguish unfamiliar consonant or vowel contrasts—such as tonal pitch shifts in Mandarin or the 'r' and 'l' sounds in English. Developmental linguists describe newborns as 'universal listeners' capable of detecting virtually every speech sound contrast used across the world's seven thousand languages. By roughly ten to twelve months of age, however, an infant's auditory cortex undergoes a process called perceptual narrowing. As the brain maps the statistical frequencies of the native language spoken around it, it sharpens sensitivity to meaningful native contrasts while pruning away responsiveness to unused distinctions. Although perceptual narrowing makes processing one's first language remarkably fast, it explains why adult learners benefit greatly from targeted auditory training with varied speakers rather than silent reading alone.",
+        "passage_ja": "大人になって外国語を学んだことがある人なら誰でも、中国語の声調変化や英語のrとlの音など、馴染みのない子音・母音の区別を聞き分けることがいかに難しいかを知っている。発達言語学者は新生児を「普遍的聴き手」と呼び、世界の7,000言語で使われるほぼすべての音声対立を検知できるとしている。しかし生後およそ10〜12か月までに、乳児の聴覚野は「知覚の狭小化」と呼ばれる過程を経る。脳が周囲で話される母語の統計的頻度を地図化するにつれ、意味のある母語の対立への感度を高める一方、使われない区別への反応を刈り込んでいくのだ。知覚の狭小化は母語の処理を驚くほど高速化するが、同時に成人学習者が黙読だけでなく多様な話者による集中的な聴覚訓練から大きな恩恵を受ける理由を説明している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What happens during 'perceptual narrowing' before a baby turns one year old?",
+            "question_ja": "乳児が1歳になる前に起こる「知覚の狭小化」では何が起きますか。",
+            "choices": [
+              "The baby begins speaking complete grammatical sentences in one language.",
+              "The baby loses the ability to recognize voices of unfamiliar adults.",
+              "The brain tunes in to native sound contrasts while filtering out unused ones.",
+              "The auditory cortex stops responding to musical pitch differences."
+            ],
+            "choices_ja": [
+              "乳児が1つの言語で完全な文法文を話し始める。",
+              "乳児が見知らぬ大人の声を識別する能力を失う。",
+              "脳が母語の音声対立に感度を絞り、使われない区別への反応を削ぎ落とす。",
+              "聴覚野が音楽的な音高の違いに反応しなくなる。"
+            ],
+            "answer": 3,
+            "explanation": "it sharpens sensitivity to meaningful native contrasts while pruning away responsiveness to unused distinctions（母語の重要な音声対立への感度を高め、使われない区別への反応を刈り込む）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "perceptual narrowing",
+                "ja": "知覚の狭小化",
+                "pos": "名詞"
+              },
+              {
+                "en": "prune away",
+                "ja": "刈り込む、削ぎ落とす",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "According to the speaker, what helps adult learners overcome difficulty with unfamiliar foreign sounds?",
+            "question_ja": "話し手によると、成人学習者が馴染みのない外国語音声の難しさを克服するのに何が役立ちますか。",
+            "choices": [
+              "Focusing exclusively on silent reading before attempting conversation",
+              "Memorizing statistical tables of global language families",
+              "Listening only to a single textbook audio narrator repeatedly",
+              "Practicing focused listening exercises featuring multiple different speakers"
+            ],
+            "choices_ja": [
+              "会話を試みる前に黙読のみに集中すること",
+              "世界の語族の統計表を暗記すること",
+              "1人の教科書音声ナレーターだけを繰り返し聴くこと",
+              "複数の異なる話者による集中的な聴覚訓練を行うこと"
+            ],
+            "answer": 4,
+            "explanation": "adult learners benefit greatly from targeted auditory training with varied speakers rather than silent reading alone（黙読だけでなく多様な話者による集中的な聴覚訓練から大きな恩恵を受ける）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "auditory cortex",
+                "ja": "聴覚野",
+                "pos": "名詞"
+              },
+              {
+                "en": "targeted",
+                "ja": "狙いを定めた、集中的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Salt Caverns for Seasonal Clean Energy Storage",
+        "speaker_gender": "female",
+        "passage": "As countries add greater shares of wind and solar power to their electricity grids, storing surplus energy across entire seasons becomes critical. Lithium-ion battery banks are ideal for balancing hourly fluctuations, yet storing weeks of national winter demand in chemical batteries would be astronomically expensive. To solve this seasonal gap, energy engineers are turning to underground salt caverns formed hundreds of meters beneath the earth's surface. Operators drill into thick subterranean salt domes and inject fresh water to dissolve vast, teardrop-shaped chambers—a technique called solution mining. Because solid rock salt is naturally impermeable and self-sealing under high geological pressure, these caverns can safely hold massive volumes of compressed green hydrogen produced during sunny summer months, ready to power turbines whenever winter wind speeds drop.",
+        "passage_ja": "各国が電力網に占める風力・太陽光発電の割合を高めるにつれ、季節をまたいで余剰エネルギーを貯蔵することが死活的に重要になる。リチウムイオン蓄電池群は時間単位の変動調整には理想的だが、冬の何週間分もの国家需要を化学電池で蓄えるのは天文学的なコストがかかる。この季節ギャップを解決するため、エネルギー技術者は地下数百メートルに形成された岩塩空洞（ソルトキャバーン）に注目している。事業者は厚い地下岩塩ドームに掘削し、真水を注入して巨大な涙型の空洞を溶かし出す「水溶採鉱」という手法を用いる。固体の岩塩は高い地圧のもとで本来的に不透水性かつ自己密閉性を持つため、日照の多い夏場に生産した大量の圧縮グリーン水素を安全に貯蔵でき、冬に風速が落ちた際にいつでもタービン発電に使える。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why are lithium-ion batteries unsuitable for storing national energy supplies across entire seasons?",
+            "question_ja": "リチウムイオン電池が季節をまたいだ国家規模のエネルギー貯蔵に適さないのはなぜですか。",
+            "choices": [
+              "Their cost becomes far too high for storing weeks of demand.",
+              "They cannot respond quickly enough to hourly wind fluctuations.",
+              "They stop functioning completely in underground storage rooms.",
+              "They leak compressed hydrogen when exposed to winter cold."
+            ],
+            "choices_ja": [
+              "何週間分もの需要を蓄えるにはコストが高すぎることになるから。",
+              "時間単位の風力変動に十分素早く対応できないから。",
+              "地下貯蔵室では完全に機能しなくなるから。",
+              "冬の寒さにさらされると圧縮水素が漏れるから。"
+            ],
+            "answer": 1,
+            "explanation": "storing weeks of national winter demand in chemical batteries would be astronomically expensive（何週間分もの冬の国家需要を化学電池で蓄えるのは天文学的に高価になる）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "astronomically",
+                "ja": "天文学的に、桁違いに",
+                "pos": "副詞"
+              },
+              {
+                "en": "subterranean",
+                "ja": "地下の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What natural property makes underground rock salt caverns well suited for holding hydrogen?",
+            "question_ja": "地下の岩塩空洞が水素の貯蔵に適している自然な特性は何ですか。",
+            "choices": [
+              "Rock salt automatically converts hydrogen into liquid ammonia.",
+              "Rock salt is airtight and seals itself tightly under earth pressure.",
+              "Salt domes exist directly beneath every major coastal city.",
+              "Fresh water inside the cavern cools the gas to minus 250 degrees."
+            ],
+            "choices_ja": [
+              "岩塩が自動的に水素を液体アンモニアへ変換すること。",
+              "岩塩は気密性が高く、地圧のもとで自然に自己密閉すること。",
+              "岩塩ドームがすべての主要沿岸都市の真下に存在すること。",
+              "空洞内の真水がガスをマイナス250度まで冷却すること。"
+            ],
+            "answer": 2,
+            "explanation": "Because solid rock salt is naturally impermeable and self-sealing under high geological pressure（固体の岩塩は高い地圧下で本来的に不透水性・自己密閉性を持つ）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "impermeable",
+                "ja": "不透水性の、気体や液体を通さない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "self-sealing",
+                "ja": "自己密閉性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Reviving Modern Streetcars in Mid-Sized Cities",
+        "speaker_gender": "male",
+        "passage": "During the mid-twentieth century, dozens of North American and European cities tore up their historic streetcar tracks to widen lanes for private automobiles. In recent years, however, mid-sized cities grappling with congested downtown corridors and rising transit emissions have taken a fresh look at modern light-rail streetcars. Unlike heavy subways that require years of costly underground tunneling, surface streetcars can be constructed relatively quickly along existing boulevards. Modern low-floor designs allow parents with strollers and wheelchair users to board effortlessly at sidewalk level. Still, transportation analysts warn that streetcars underperform whenever they are forced to share lanes with turning cars and delivery vans. Cities that achieve the highest ridership pair new trams with dedicated transit-only lanes and traffic-signal priority, ensuring punctual service that convinces commuters to leave private cars at home.",
+        "passage_ja": "20世紀半ば、北米や欧州の数十もの都市が自家用車向けの車線を広げるため歴史的な路面電車の線路を撤去した。しかし近年、都心部の渋滞と交通由来の排出ガス増加に悩む中規模都市は、現代型ライトレール路面電車を見直している。高額で長年の地下掘削を要する本格的な地下鉄と異なり、地上を走る路面電車は既存の大通り沿いに比較的短期間で建設できる。現代の超低床設計により、ベビーカー連れの保護者や車椅子利用者も歩道と同じ高さから無理なく乗降できる。とはいえ交通アナリストは、右左折車や配達バンと車線を共有させられると路面電車の性能は十分に発揮されないと警告している。最高の乗車率を達成している都市は、新型トラムに専用レーンと信号優先制御を組み合わせ、通勤客が自家用車を家に置いて乗りたくなる定時運行を実現している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What advantage do modern streetcars have over heavy subway systems mentioned by the speaker?",
+            "question_ja": "話し手が挙げている、本格的地下鉄と比べた現代型路面電車の利点は何ですか。",
+            "choices": [
+              "They travel at twice the speed of underground express trains.",
+              "They require no electric power lines or road signals.",
+              "They can be built more rapidly along existing city streets.",
+              "They carry delivery vans alongside regular daily passengers."
+            ],
+            "choices_ja": [
+              "地下の急行電車の2倍の速度で走行できること。",
+              "架線や道路信号を一切必要としないこと。",
+              "既存の市街地の大通り沿いにより迅速に建設できること。",
+              "通常の通勤客と一緒に配達バンも運べること。"
+            ],
+            "answer": 3,
+            "explanation": "Unlike heavy subways that require years of costly underground tunneling, surface streetcars can be constructed relatively quickly along existing boulevards.（既存の通り沿いに比較的短期間で建設できる）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "boulevard",
+                "ja": "大通り、並木道",
+                "pos": "名詞"
+              },
+              {
+                "en": "punctual",
+                "ja": "時間を守る、定時の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What do analysts say is essential for streetcars to attract high commuter ridership?",
+            "question_ja": "アナリストによると、路面電車が多くの通勤客を惹きつけるために不可欠なことは何ですか。",
+            "choices": [
+              "Offering free downtown parking beside every tram stop",
+              "Allowing streetcars to share lanes freely with delivery trucks",
+              "Replacing low-floor trams with historic wooden cars",
+              "Providing dedicated transit lanes and priority at traffic lights"
+            ],
+            "choices_ja": [
+              "すべての電停の横に無料の都心駐車場を設けること",
+              "路面電車が配達トラックと自由に車線を共有できるようにすること",
+              "超低床トラムを歴史的な木造車両に置き換えること",
+              "専用レーンと信号での優先制御を設けること"
+            ],
+            "answer": 4,
+            "explanation": "Cities that achieve the highest ridership pair new trams with dedicated transit-only lanes and traffic-signal priority（専用レーンと信号優先制御を組み合わせている）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "underperform",
+                "ja": "期待ほど成果を出せない",
+                "pos": "動詞"
+              },
+              {
+                "en": "ridership",
+                "ja": "乗車数、利用者数",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a graduate history student who wants to examine 3D digital scans of fragile bronze coins at the National Heritage Museum's Research Room tomorrow afternoon. You already hold a valid museum reader card, and you plan to bring your own USB flash drive to save high-resolution images.",
+        "situation_ja": "あなたは歴史学の大学院生で、明日の午後、国立遺産博物館の研究閲覧室で傷みやすい青銅貨の3Dデジタルスキャンを調査したいと考えています。すでに有効な閲覧者カードを持っており、高解像度画像を保存するため自分のUSBメモリを持参する予定です。",
+        "question": "What should you know before visiting the Research Room tomorrow?",
+        "question_ja": "明日、研究閲覧室を訪れる前に何を知っておくべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the National Heritage Museum Digital Archive Desk. Visitors who do not yet have a reader card must apply in person at the West Lobby by eleven a.m. Existing cardholders may proceed directly to the third-floor Research Room during afternoon hours from one to five p.m. Please note that due to cybersecurity rules, personal USB flash drives cannot be plugged into museum workstations. Instead, after reviewing the 3D coin models on our terminals, submit an online export request form, and our archivist will email you a secure download link within two business days. Notebooks and pencils are permitted inside.",
+        "announcement_ja": "国立遺産博物館デジタルアーカイブ窓口にお電話ありがとうございます。まだ閲覧者カードをお持ちでない方は、午前11時までに西ロビーで対面申請が必要です。すでにカードをお持ちの方は、午後1時から5時の午後枠に直接3階の研究閲覧室へお越しいただけます。なおサイバーセキュリティ規定により、個人のUSBメモリを館内端末に接続することはできません。代わりに端末で3D青銅貨モデルを確認した後、オンラインの出力申請フォームを提出していただければ、2営業日以内に担当アーキビストから安全なダウンロードリンクをメールでお送りします。ノートと鉛筆の持ち込みは許可されています。",
+        "choices": [
+          "You must apply for a new reader card at the West Lobby before 11:00 a.m.",
+          "You cannot use your own USB drive and must request a download link online.",
+          "You can download high-resolution 3D scans immediately using a museum USB drive.",
+          "Notebooks and pencils are prohibited inside the third-floor Research Room."
+        ],
+        "choices_ja": [
+          "午前11時前に西ロビーで新しい閲覧者カードを申請しなければならない。",
+          "個人のUSBメモリは使えず、オンラインでダウンロードリンクを申請する必要がある。",
+          "館内支給のUSBメモリを使えば高解像度3Dスキャンをその場でダウンロードできる。",
+          "3階の研究閲覧室内ではノートと鉛筆の持ち込みが禁止されている。"
+        ],
+        "answer": 2,
+        "explanation": "閲覧者カードはすでに持っているため11時前の申請は不要。しかし個人USBメモリは接続不可で、オンラインの出力申請フォームを出して2営業日以内にダウンロードリンクをメール受領する仕組みである。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "archivist",
+            "ja": "記録保管人、アーキビスト",
+            "pos": "名詞"
+          },
+          {
+            "en": "workstation",
+            "ja": "業務用コンピュータ端末",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You own a small two-story house in a city offering rebates for installing reflective cool roofs. A licensed contractor finished coating your roof yesterday, and you want to receive your rebate check as soon as possible.",
+        "situation_ja": "あなたは遮熱クールルーフ設置への助成金制度がある市に小さな2階建て住宅を所有しています。昨日、認可を受けた施工業者が屋根の塗装を終えたところなので、できるだけ早く助成金の小切手を受け取りたいと考えています。",
+        "question": "What must you submit to qualify for the rebate?",
+        "question_ja": "助成金の支給を受けるには何を提出しなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "You have reached the City Cool-Roof Rebate Hotline. Commercial warehouses must schedule a pre-installation engineering audit before work begins. For residential homes under three stories, no pre-inspection is required, provided the work was completed by a city-licensed contractor. Once coating is finished, homeowners have thirty calendar days to upload three documents through the municipal housing portal: the itemized contractor invoice, the paint manufacturer's solar-reflectance certificate, and two dated photographs of the finished roof. Please do not mail paper receipts, as postal applications are no longer processed. Approved rebates are issued by direct deposit or check within four weeks.",
+        "announcement_ja": "市のクールルーフ助成金ホットラインにお電話ありがとうございます。商業倉庫の場合は着工前に事前技術監査の予約が必要です。3階未満の個人住宅については、市の認可業者が施工していれば事前検査は不要です。塗装完了後、住宅所有者は30暦日以内に市の住宅ポータルサイトから3種類の書類――明細付き施工請求書、塗料メーカーの日射反射率証明書、および塗装完了後の日付入り屋根写真2枚――をアップロードしてください。郵送申請は終了しているため紙の領収書は送らないでください。承認された助成金は4週間以内に口座振込または小切手で支給されます。",
+        "choices": [
+          "An itemized invoice, reflectance certificate, and two dated roof photos uploaded online",
+          "A paper receipt mailed to the housing office along with a pre-inspection form",
+          "An engineering audit report signed before the contractor started painting",
+          "Only the contractor's license number sent by email within four weeks"
+        ],
+        "choices_ja": [
+          "オンラインでアップロードする明細付き請求書、反射率証明書、日付入り屋根写真2枚",
+          "事前検査書と一緒に住宅課へ郵送する紙の領収書",
+          "業者が塗装を始める前に署名された技術監査報告書",
+          "4週間以内にメールで送る業者の認可番号のみ"
+        ],
+        "answer": 1,
+        "explanation": "3階未満の個人住宅は事前検査不要で、完了後30日以内にポータルサイトから「明細付き請求書」「日射反射率証明書」「日付入り屋根写真2枚」の3点をアップロードする必要がある。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "itemized",
+            "ja": "項目別に明細が記載された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "rebate",
+            "ja": "助成金、払い戻し金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a second-year university student who wants to join the Bilingual Peer-Tutoring Program for academic credit next semester. You already speak fluent Japanese and English, and you want to know how to complete your enrollment.",
+        "situation_ja": "あなたは大学2年生で、来学期に単位取得目的でバイリンガル・ピアチュータリング（学生間学習支援）プログラムに参加したいと考えています。すでに日本語と英語を流暢に話せるため、登録完了の手順を知りたいと思っています。",
+        "question": "What do you need to do to enroll for academic credit?",
+        "question_ja": "単位取得のために登録するには何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, students! This is the Global Languages Office with an update on next semester's Bilingual Peer-Tutoring Program. Volunteers joining solely for community service hours simply need to submit the online interest form by Friday. However, students seeking one academic credit must first pass a fifteen-minute oral placement interview with a language coordinator, even if they grew up speaking both languages at home. Interview slots can be reserved on the department calendar starting tomorrow morning at nine. Once you pass the interview, our office will automatically send you a permission code to add the course through the registrar's system.",
+        "announcement_ja": "学生の皆さんこんにちは。グローバル言語室より、来学期のバイリンガル・ピアチュータリング・プログラムのご案内です。社会貢献活動時間のみを目的とするボランティアは、金曜日までにオンライン希望フォームを提出するだけで結構です。しかし1単位の取得を希望する学生は、家庭で両言語を話して育った場合であっても、まず言語コーディネーターとの15分間の口頭プレースメント面接に合格しなければなりません。面接枠は明朝9時から学科カレンダーで予約できます。面接に合格すると、教務システムで科目追加するための許可コードを当室から自動送信します。",
+        "choices": [
+          "Submit only the online interest form before Friday.",
+          "Add the course directly in the registrar's system tomorrow at 9:00 a.m.",
+          "Book and pass a 15-minute oral interview to receive a registration code.",
+          "Skip the oral interview because you already speak both languages fluently."
+        ],
+        "choices_ja": [
+          "金曜日までにオンライン希望フォームだけを提出する。",
+          "明朝9時に教務システムで直接その科目を追加登録する。",
+          "登録用コードを受け取るため15分間の口頭面接を予約して合格する。",
+          "すでに両言語が流暢なので口頭面接を省略する。"
+        ],
+        "answer": 3,
+        "explanation": "単位取得希望者は両言語が流暢であっても15分間の口頭面接（oral placement interview）に合格する必要があり、合格後に登録用の許可コードが届く。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "placement interview",
+            "ja": "クラス分け・適性判定面接",
+            "pos": "名詞"
+          },
+          {
+            "en": "registrar",
+            "ja": "教務課、学籍登録担当",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are taking the 10:30 a.m. hydrogen-powered passenger ferry across the bay with your regular non-folding commuter bicycle. You have already purchased an e-ticket on your phone and want to board smoothly.",
+        "situation_ja": "あなたは通常の非折りたたみ通勤用自転車と一緒に、午前10時30分発の水素動力旅客フェリーで湾を横断します。すでにスマホで電子チケットを購入済みで、スムーズに乗船したいと考えています。",
+        "question": "What should you do when you arrive at the ferry terminal?",
+        "question_ja": "フェリーターミナルに到着したら、あなたは何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Attention, BayLink Hydrogen Ferry passengers departing at ten thirty a.m. Foot passengers and travelers carrying compact folding bikes inside travel bags may board through Gate A beginning at ten fifteen. Passengers bringing standard full-size bicycles must check in at the Cargo Ramp on the south side of the terminal no later than ten ten, so crew members can secure frames in the lower-deck racks. Please note that e-bike batteries exceeding five hundred watt-hours are not permitted aboard. Have your mobile QR code ready on your screen before reaching the ramp, as cell reception is weak near the water.",
+        "announcement_ja": "午前10時30分発のベイリンク水素フェリーご乗船の皆様にお知らせします。徒歩の乗客および収納袋に入れた小型折りたたみ自転車をお持ちの方は、午前10時15分からAゲートよりご乗船いただけます。通常のフルサイズ自転車を持ち込まれるお客様は、乗組員が下層デッキのラックに車体を固定できるよう、遅くとも午前10時10分までにターミナル南側の貨物スロープで受付を済ませてください。500ワット時を超える電動アシスト自転車のバッテリーは持ち込み禁止です。水辺付近は電波が弱いため、スロープ到着前にスマホ画面へQRコードを表示しておいてください。",
+        "choices": [
+          "Line up at Gate A at 10:15 a.m. with your bicycle.",
+          "Remove your bicycle wheels and place them inside a travel bag.",
+          "Wait until 10:20 a.m. so foot passengers can board the lower deck first.",
+          "Check in at the South Cargo Ramp by 10:10 a.m. with your QR code displayed."
+        ],
+        "choices_ja": [
+          "自転車と一緒に午前10時15分にAゲートへ並ぶ。",
+          "自転車の車輪を外して収納袋に入れる。",
+          "徒歩客が先に下層デッキへ乗船できるよう午前10時20分まで待つ。",
+          "QRコードを表示した状態で午前10時10分までに南側貨物スロープで受付する。"
+        ],
+        "answer": 4,
+        "explanation": "通常の非折りたたみ自転車（standard full-size bicycles）は、10時10分までに南側貨物スロープ（Cargo Ramp on the south side）で受付し、電波が弱いので事前にQRコードを表示しておくよう指示されている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "no later than",
+            "ja": "遅くとも〜までに",
+            "pos": "熟語"
+          },
+          {
+            "en": "cell reception",
+            "ja": "携帯電話の電波受信状況",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You signed up for today's 2:00 p.m. Sustainable Urban Architecture Walking Tour, which was scheduled to start outside City Hall. Because a sudden summer thunderstorm has begun, you call the organizer's hotline for an update.",
+        "situation_ja": "あなたは本日午後2時開始の「持続可能な都市建築ウォーキングツアー」に申し込んでおり、市庁舎前で集合予定でした。突然の夏の雷雨が始まったため、最新情報を確認しようと主催者ホットラインに電話しました。",
+        "question": "What does the recorded message instruct ticket holders to do?",
+        "question_ja": "自動音声メッセージはチケット保有者に何をするよう指示していますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is the Civic Design Center weather update for Saturday afternoon. Due to lightning advisories around downtown, our two o'clock Sustainable Urban Architecture Walking Tour will not gather on the City Hall plaza. Instead of canceling the program, our lead architect will host an illustrated indoor presentation with 3D neighborhood models inside the Civic Design Center Auditorium, located two blocks east of City Hall, starting at two fifteen. Doors open at one fifty, and complimentary hot tea will be served in the foyer. Guests who prefer a full refund instead of attending the indoor talk may reply to their confirmation email by six p.m. today.",
+        "announcement_ja": "こんにちは、シビック・デザイン・センターの土曜午後気象案内です。都心周辺の落雷注意報のため、午後2時からの持続可能な都市建築ウォーキングツアーは市庁舎前広場での集合を取りやめます。プログラムを中止する代わりに、主任建築家が市庁舎から2ブロック東にあるシビック・デザイン・センター講堂で、3D街区模型を用いた図解屋内プレゼンテーションを午後2時15分から開催します。開場は午後1時50分で、ロビーにて無料の温かい紅茶をご用意しています。屋内講演への参加ではなく全額返金を希望される方は、本日午後6時までに予約確認メールへご返信ください。",
+        "choices": [
+          "Attend the indoor talk at the Civic Design Center at 2:15 p.m. or email for a refund by 6:00 p.m.",
+          "Wait under the City Hall plaza shelter until the thunderstorm passes at 2:15 p.m.",
+          "Pick up umbrellas at the Civic Design Center foyer before walking to City Hall.",
+          "Rebook automatically for next Saturday because today's program has been canceled."
+        ],
+        "choices_ja": [
+          "午後2時15分からシビック・デザイン・センターの屋内講演に参加するか、午後6時までにメールで返金を求める。",
+          "午後2時15分に雷雨が過ぎ去るまで市庁舎前広場の屋根の下で待つ。",
+          "市庁舎へ歩いて向かう前にシビック・デザイン・センターのロビーで傘を受け取る。",
+          "本日のプログラムは中止となったため来週土曜へ自動振替予約する。"
+        ],
+        "answer": 1,
+        "explanation": "中止ではなく午後2時15分からシビック・デザイン・センター講堂で屋内プレゼンを開催し、希望しない場合は本日午後6時までに確認メールへ返信すれば全額返金される。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "advisory",
+            "ja": "注意報、勧告",
+            "pos": "名詞"
+          },
+          {
+            "en": "foyer",
+            "ja": "ロビー、ホワイエ",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

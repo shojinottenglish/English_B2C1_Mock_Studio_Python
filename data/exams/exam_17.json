@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_17",
+  "exam_number": 17,
+  "title": "第17回 大学中級レベル英語 模擬試験",
+  "theme_tag": "土壌微生物と炭素隔離・金融リテラシー教育・言語の進化と音声変化・極地氷床の融解と海流",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Economists hope that introducing practical budgeting workshops for young adults will help (   ) the stress caused by mounting credit-card debt.",
+        "choices": [
+          "amplify",
+          "provoke",
+          "alleviate",
+          "consolidate"
+        ],
+        "answer": 3,
+        "translation": "経済学者たちは、若年成人向けに実践的な家計管理ワークショップを導入することで、膨らむクレジットカード債務によるストレスを和らげられることを期待している。",
+        "explanation": "alleviate は「（苦痛・ストレス・負担などを）和らげる、軽減する」。債務ストレスを軽減する文脈に最適。amplify（増幅する）、provoke（引き起こす）、consolidate（統合する・強化する）は不適。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "和らげる、軽減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "mounting",
+            "ja": "増大する、膨らむ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Soil scientists warned that intensive plowing without cover crops causes organic carbon levels to (   ) rapidly over just a few harvest cycles.",
+        "choices": [
+          "deteriorate",
+          "flourish",
+          "reciprocate",
+          "stabilize"
+        ],
+        "answer": 1,
+        "translation": "土壌科学者たちは、被覆作物を用いずに集約的な耕起を行うと、わずか数回の収穫サイクルで有機炭素水準が急速に悪化すると警告した。",
+        "explanation": "deteriorate は「（状態・品質・水準が）悪化する、低下する」。集約的耕起による土壌炭素の劣化にぴったり。flourish（繁栄する）、reciprocate（報いる）、stabilize（安定する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "deteriorate",
+            "ja": "悪化する、低下する",
+            "pos": "動詞"
+          },
+          {
+            "en": "cover crop",
+            "ja": "被覆作物（土壌保護用の作物）",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "The oceanographic institute deployed forty new deep-sea buoys across the North Atlantic to (   ) its long-term salinity monitoring network.",
+        "choices": [
+          "erode",
+          "curtail",
+          "relinquish",
+          "bolster"
+        ],
+        "answer": 4,
+        "translation": "海洋学研究所は、長期的な塩分監視網を強化するため、北大西洋全域に40基の新しい深海ブイを設置した。",
+        "explanation": "bolster は「（体制・信頼・主張などを）強化する、補強する、下支えする」。新しい観測ブイを追加して監視網を強化する文脈に適合。erode（浸食する）、curtail（削減する）、relinquish（放棄する）は逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "強化する、補強する",
+            "pos": "動詞"
+          },
+          {
+            "en": "salinity",
+            "ja": "塩分濃度",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "To ensure rural farmers benefited from the latest microbial research, agricultural extension centers partnered with local radio stations to (   ) practical soil-care guidelines.",
+        "choices": [
+          "conceal",
+          "monopolize",
+          "confiscate",
+          "disseminate"
+        ],
+        "answer": 4,
+        "translation": "農村部の農家が最新の微生物研究の恩恵を受けられるよう、農業普及センターは地域のラジオ局と提携して実践的な土壌管理ガイドラインを広く普及させた。",
+        "explanation": "disseminate は「（情報・知識・理念などを）広く広める、普及させる」。ラジオ局を通じて農家へ指針を伝達する文脈に最適。conceal（隠す）、confiscate（没収する）、monopolize（独占する）は文意と矛盾する。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "広く伝える、普及させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "extension center",
+            "ja": "普及指導センター",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Consumer advocates argued that hidden brokerage fees and misleading promotional charts (   ) public trust in retail investment apps.",
+        "choices": [
+          "undermine",
+          "vindicate",
+          "cultivate",
+          "augment"
+        ],
+        "answer": 1,
+        "translation": "消費者擁護団体は、隠れた仲介手数料や誤解を招く販促チャートが個人向け投資アプリに対する市民の信頼を損なっていると主張した。",
+        "explanation": "undermine は「（信頼・基盤・権威などを）徐々に損なう、弱体化させる」。undermine public trust（市民の信頼を損なう）は極めて頻出。vindicate（正当性を立証する）、cultivate（育む）、augment（増強する）は不適。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "徐々に損なう、弱体化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "brokerage fee",
+            "ja": "仲介手数料",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Climate modelers caution that once polar meltwater crosses a critical salinity (   ), deep-water formation could weaken abruptly rather than gradually.",
+        "choices": [
+          "anecdote",
+          "surplus",
+          "commodity",
+          "threshold"
+        ],
+        "answer": 4,
+        "translation": "気候モデル研究者たちは、極地の融解水が臨界塩分閾値を超えると、深層水形成が徐々ではなく急激に弱まる可能性があると警告している。",
+        "explanation": "threshold は「閾値（いきち）、臨界点、境界水準」。cross a critical threshold（臨界点を超える）は科学・気候分野の定番表現。anecdote（逸話）、surplus（余剰）、commodity（日用品・一次産品）は不適。",
+        "key_vocab": [
+          {
+            "en": "threshold",
+            "ja": "閾値、臨界点",
+            "pos": "名詞"
+          },
+          {
+            "en": "abruptly",
+            "ja": "急激に、突然に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "After a decade of wage (   ) combined with rising housing costs, many recent graduates have postponed saving for retirement.",
+        "choices": [
+          "prosperity",
+          "buoyancy",
+          "momentum",
+          "stagnation"
+        ],
+        "answer": 4,
+        "translation": "10年にわたる賃金の停滞と住宅費の上昇が重なった結果、多くの新卒者が老後資金の貯蓄を先送りしている。",
+        "explanation": "stagnation は「停滞、不振」。wage stagnation（賃金停滞）は経済記事の重要コロケーション。prosperity（繁栄）、momentum（勢い）、buoyancy（活況・浮力）は逆意。",
+        "key_vocab": [
+          {
+            "en": "stagnation",
+            "ja": "停滞、不振",
+            "pos": "名詞"
+          },
+          {
+            "en": "postpone",
+            "ja": "先送りする、延期する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Despite heated debates over early dialect records, historical linguists have reached a broad (   ) that rapid urbanization accelerates vowel mergers.",
+        "choices": [
+          "dissent",
+          "paradox",
+          "consensus",
+          "friction"
+        ],
+        "answer": 3,
+        "translation": "初期の方言記録をめぐる白熱した議論にもかかわらず、歴史言語学者たちは急速な都市化が母音合流を加速させるという幅広い合意に達している。",
+        "explanation": "consensus は「合意、意見の一致」。reach a broad consensus（幅広い合意に達する）が定番。dissent（異議）、paradox（逆説）、friction（摩擦）は文意と逆になる。",
+        "key_vocab": [
+          {
+            "en": "consensus",
+            "ja": "合意、総意",
+            "pos": "名詞"
+          },
+          {
+            "en": "vowel merger",
+            "ja": "母音合流（異なる母音が同じ発音になる現象）",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "By analyzing trapped air bubbles in Antarctic ice cores, paleoclimatologists can reconstruct the long-term (   ) of atmospheric greenhouse gases.",
+        "choices": [
+          "trajectory",
+          "compliment",
+          "inventory",
+          "grievance"
+        ],
+        "answer": 1,
+        "translation": "南極の氷床コアに閉じ込められた気泡を分析することで、古気候学者は大気中の温室効果ガスの長期的な推移（軌道）を復元できる。",
+        "explanation": "trajectory は「軌道、推移、変遷の経路」。長期的な変動の軌跡を表す学術語。compliment（賛辞）、inventory（在庫目録）、grievance（不満・苦情）は不適。",
+        "key_vocab": [
+          {
+            "en": "trajectory",
+            "ja": "軌道、推移、経緯",
+            "pos": "名詞"
+          },
+          {
+            "en": "reconstruct",
+            "ja": "復元する、再構築する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "A: Why did the expedition team pack two separate satellite beacons?\nB: Built-in (   ) is essential on the Greenland ice sheet—if one unit freezes, the backup keeps transmitting our coordinates.",
+        "choices": [
+          "scarcity",
+          "negligence",
+          "deficiency",
+          "redundancy"
+        ],
+        "answer": 4,
+        "translation": "A: なぜ探検隊は別々の衛星ビーコンを2台も荷造りしたのですか。\nB: グリーンランド氷床上では組み込まれた冗長性（予備体制）が不可欠なんです。1台が凍結しても、予備機が座標を送信し続けますから。",
+        "explanation": "redundancy は工学・安全設計の文脈で「冗長性、多重化（故障に備えた予備系統）」。予備機を2台持つ理由に最適。scarcity（不足）、negligence（怠慢）、deficiency（欠乏）は不適。",
+        "key_vocab": [
+          {
+            "en": "redundancy",
+            "ja": "冗長性、予備設計（文脈により余剰）",
+            "pos": "名詞"
+          },
+          {
+            "en": "coordinates",
+            "ja": "座標",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Survey data indicate that many secondary teachers remain (   ) about mandatory personal-finance classes—supporting the goal in principle yet doubting they have enough training to teach them.",
+        "choices": [
+          "unanimous",
+          "complacent",
+          "indifferent",
+          "ambivalent"
+        ],
+        "answer": 4,
+        "translation": "調査データによれば、多くの中等教育教員は個人金融授業の必修化に対して依然として相反する感情を抱いている。原則としては目的に賛成しながらも、指導に十分な研修を受けているか疑問視しているのである。",
+        "explanation": "ambivalent は「相反する感情を抱いた、賛否両面で揺れる」。原則賛成しつつ指導準備に不安を抱く姿勢に完璧に一致。unanimous（満場一致の）、indifferent（無関心な）、complacent（自己満足の）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambivalent",
+            "ja": "相反する感情を抱いた、迷いのある",
+            "pos": "形容詞"
+          },
+          {
+            "en": "in principle",
+            "ja": "原則として",
+            "pos": "前置詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "To prevent exaggerated carbon-offset claims, the certification agency introduced (   ) soil-sampling protocols requiring third-party verification every three years.",
+        "choices": [
+          "lenient",
+          "superficial",
+          "stringent",
+          "erratic"
+        ],
+        "answer": 3,
+        "translation": "誇張されたカーボンオフセットの主張を防ぐため、認証機関は3年ごとに第三者検証を義務付ける厳格な土壌採取手順を導入した。",
+        "explanation": "stringent は「（規則・基準・要件が）厳格な、厳しい」。誇張を防ぐための厳格な基準を表す定番語。lenient（甘い、寛大な）、superficial（表面的な）、erratic（不規則な）は逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "stringent",
+            "ja": "厳格な、厳しい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "verification",
+            "ja": "検証、確認",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Although small pockets of coastal pine remain, the boreal basin is (   ) composed of waterlogged peatlands that lock away vast quantities of ancient organic carbon.",
+        "choices": [
+          "predominantly",
+          "scarcely",
+          "tentatively",
+          "marginally"
+        ],
+        "answer": 1,
+        "translation": "沿岸のマツ林がわずかに点在するものの、その亜寒帯盆地は主に浸水した泥炭地で構成されており、膨大な量の古代有機炭素を閉じ込めている。",
+        "explanation": "predominantly は「主に、大部分は、圧倒的に」。わずかな例外（Although small pockets...）と対比して大半を占める構成を述べるのに最適。scarcely（ほとんど〜ない）、tentatively（暫定的に）、marginally（わずかに）は不適。",
+        "key_vocab": [
+          {
+            "en": "predominantly",
+            "ja": "主に、大部分は",
+            "pos": "副詞"
+          },
+          {
+            "en": "peatland",
+            "ja": "泥炭地",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Without affordable long-term loans for no-till planting equipment, transitioning to regenerative farming is not economically (   ) for many indebted family farms.",
+        "choices": [
+          "detrimental",
+          "arbitrary",
+          "obsolete",
+          "viable"
+        ],
+        "answer": 4,
+        "translation": "不耕起播種機のための手頃な長期融資がなければ、環境再生型農業への移行は負債を抱える多くの家族経営農家にとって経済的に実行可能ではない。",
+        "explanation": "viable は「実行可能な、採算が取れる、存続可能な」。economically viable（経済的に成り立つ・実行可能な）は頻出コロケーション。detrimental（有害な）、arbitrary（恣意的な）、obsolete（時代遅れの）は不適。",
+        "key_vocab": [
+          {
+            "en": "viable",
+            "ja": "実行可能な、採算の取れる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "no-till",
+            "ja": "不耕起の（土を耕さない）",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Despite decades of comparative fieldwork, a single universal trigger explaining why certain consonant shifts begin at specific historical moments remains (   ).",
+        "choices": [
+          "mundane",
+          "elusive",
+          "explicit",
+          "tangible"
+        ],
+        "answer": 2,
+        "translation": "何十年もの比較野外調査にもかかわらず、なぜ特定の子音推移が特定の歴史的瞬間に始まるのかを説明する単一の普遍的引き金は、いまだ捉えどころがないままである。",
+        "explanation": "elusive は「捉えどころのない、解明しにくい、見つかりにくい」。長年の研究でも特定できていない原因を表す学術表現に最適。mundane（ありふれた）、explicit（明確な）、tangible（有形の・明白な）は不適。",
+        "key_vocab": [
+          {
+            "en": "elusive",
+            "ja": "捉えどころのない、解明しにくい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "consonant shift",
+            "ja": "子音推移",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Auditors concluded that the voluntary corporate carbon-farming pledge will (   ) its 2030 sequestration targets unless stricter measurement rules are enacted.",
+        "choices": [
+          "make up for",
+          "look down on",
+          "fall short of",
+          "catch up with"
+        ],
+        "answer": 3,
+        "translation": "監査団は、より厳格な測定規則が制定されない限り、企業の自主的な炭素農業誓約は2030年の隔離目標を下回るだろうと結論づけた。",
+        "explanation": "fall short of ... は「（目標・期待・基準など）に届かない、下回る」。目標未達の懸念を述べる頻出熟語。make up for（埋め合わせる）、look down on（見下す）、catch up with（追いつく）は不適。",
+        "key_vocab": [
+          {
+            "en": "fall short of",
+            "ja": "〜に届かない、下回る",
+            "pos": "熟語"
+          },
+          {
+            "en": "enact",
+            "ja": "（法律・規則を）制定する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Historical linguists observe that prolonged contact between trading communities can (   ) hybrid grammatical patterns that neither parent language originally possessed.",
+        "choices": [
+          "give rise to",
+          "do away with",
+          "break out of",
+          "put off by"
+        ],
+        "answer": 1,
+        "translation": "歴史言語学者たちは、交易共同体間の長期的な接触が、どちらの親言語も本来持っていなかった混成的な文法パターンを生み出し得ると観察している。",
+        "explanation": "give rise to ... は「〜を引き起こす、〜を生み出す」。言語接触によって新たな文法構造が生じる文脈に最適。do away with（廃止する）、break out of（抜け出す）、put off by（非文法的）は不適。",
+        "key_vocab": [
+          {
+            "en": "give rise to",
+            "ja": "〜を生み出す、引き起こす",
+            "pos": "熟語"
+          },
+          {
+            "en": "hybrid",
+            "ja": "混成の、異種混合の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Recent satellite altimetry shows that thermal expansion of warming seawater and melting polar ice sheets together (   ) the vast majority of observed global sea-level rise.",
+        "choices": [
+          "ward off",
+          "set aside",
+          "dwell on",
+          "account for"
+        ],
+        "answer": 4,
+        "translation": "最近の衛星高度計観測によれば、温暖化する海水の熱膨張と極地氷床の融解を合わせると、観測されている世界的な海面上昇の大部分を占めている。",
+        "explanation": "account for ... は「（割合・原因の）〜を占める、説明する」。海面上昇の大部分を占める原因を示す科学論文の定番表現。ward off（防ぐ）、set aside（取っておく）、dwell on（くよくよ考える）は不適。",
+        "key_vocab": [
+          {
+            "en": "account for",
+            "ja": "（割合を）占める、説明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "thermal expansion",
+            "ja": "熱膨張",
+            "pos": "名詞句"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Integrating Financial Literacy into Secondary Curricula",
+        "paragraphs": [
+          "Young adults today enter an economic environment markedly more intricate than the one their grandparents navigated. Within weeks of graduating from high school, teenagers routinely encounter student loan contracts, buy-now-pay-later smartphone apps, algorithmic investment platforms, and complex retirement savings plans. Yet national surveys across developed economies consistently reveal that a troubling share of eighteen-year-olds struggle to calculate compound interest or compare annual percentage rates accurately. Recognizing that costly borrowing errors can shadow individuals for decades, dozens of education ministries have begun requiring personal-finance coursework before graduation, aiming to equip students with ( 19 ).",
+          "Early longitudinal studies from regions that adopted structured financial education offer encouraging, if nuanced, results. Graduates who completed dedicated courses taught by trained instructors were measurably less likely to default on student debt or rely on high-interest payday loans during their early twenties. Crucially, however, researchers found that passive textbook lectures about abstract macroeconomic definitions rarely changed actual spending behavior. Programs produced lasting gains only when lessons incorporated realistic simulations—such as comparing apartment leases, decoding paycheck deductions, and drafting emergency budgets—so learners could ( 20 ).",
+          "Even among enthusiastic supporters, expanding financial literacy in public schools faces pragmatic constraints. High school timetables are already crowded with core humanities, sciences, and university entrance preparation, forcing administrators to decide which existing subjects must yield instructional hours. Moreover, social policy scholars caution against treating classroom education as a complete remedy for systemic economic hardship. While budgeting skills empower households to avoid predatory fees and plan ahead, education alone cannot overcome stagnant wages or unaffordable housing; thus, effective financial curricula must ( 21 )."
+        ],
+        "paragraph_translations": [
+          "今日の若年成人は、祖父母の世代が生きた環境よりもはるかに複雑な経済環境へと足を踏み入れている。高校卒業から数週間のうちに、10代の若者は奨学金契約、後払い決済のスマートフォンアプリ、アルゴリズム投資プラットフォーム、複雑な老後資金積立制度に日常的に直面する。しかし先進国全体の全国調査は一貫して、18歳の憂慮すべき割合が複利の計算や年利の正確な比較に苦労していることを明らかにしている。高くつく借入ミスが何十年も個人につきまとい得ることを認識し、数十の教育省が卒業前の個人金融科目の履修を義務付け始めており、生徒たちに（ 19 ）を身につけさせることを目指している。",
+          "体系的な金融教育を導入した地域からの初期の縦断研究は、繊細な留保はありつつも心強い結果を示している。訓練を受けた教員による専門科目を修了した卒業生は、20代前半に奨学金返済を滞納したり高金利の給料日ローンに依存したりする確率が測定可能な水準で低かった。しかし決定的に重要な点として、研究者たちは抽象的なマクロ経済の定義を扱う受動的な教科書講義だけでは実際の消費行動をめったに変えないことを発見した。プログラムが持続的な成果を生んだのは、アパート賃貸契約の比較、給与明細の控除項目の解読、緊急時予算の策定といった現実的なシミュレーションを授業に組み込み、学習者が（ 20 ）場合だけであった。",
+          "熱心な支持者の間でさえ、公立学校での金融リテラシー拡充は現実的な制約に直面している。高校の時間割はすでに主要人文科目、理科、大学入試対策で過密状態にあり、管理職はどの既存科目の授業時間を削るか決断を迫られる。さらに社会政策学者は、教室での教育を構造的な経済的困窮に対する完全な特効薬として扱うことに警鐘を鳴らしている。家計管理能力は世帯が略奪的手数料を避け将来設計する力を高めるが、教育だけでは停滞する賃金や手の届かない住宅価格を克服できない。したがって、実効性ある金融カリキュラムは（ 21 ）。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "practical analytical habits for sound household decisions",
+              "guaranteed profits from short-term stock speculation",
+              "specialized licenses to manage commercial banks",
+              "complete immunity from national tax obligations"
+            ],
+            "choices_ja": [
+              "健全な家計判断を下すための実践的な分析習慣",
+              "短期株式投機による確実な利益",
+              "商業銀行を経営するための専門免許",
+              "国の納税義務からの完全な免除"
+            ],
+            "answer": 1,
+            "explanation": "複雑な金融契約や複利計算に直面する若者が高額な借入ミスを避けられるようにする教育目的を述べる文脈。選択肢1（健全な家計判断のための実践的分析習慣）が最も的確。2〜4は非現実的または過大。",
+            "key_vocab": [
+              {
+                "en": "compound interest",
+                "ja": "複利",
+                "pos": "名詞句"
+              },
+              {
+                "en": "shadow",
+                "ja": "（悪い影響が）つきまとう",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "memorize historical banking laws without classroom discussion",
+              "apply financial concepts directly to everyday trade-offs",
+              "postpone opening bank accounts until after age thirty",
+              "replace mathematics classes with commercial advertising"
+            ],
+            "choices_ja": [
+              "教室での議論なしに歴史的な銀行法を暗記できる",
+              "金融の概念を日常の選択（トレードオフ）に直接応用できる",
+              "30歳過ぎまで銀行口座の開設を先送りできる",
+              "数学の授業を商業広告に置き換えられる"
+            ],
+            "answer": 2,
+            "explanation": "受動的な抽象定義の講義（passive textbook lectures）と対比し、賃貸契約比較や給与控除解読などの現実シミュレーションを組み込む理由を説明している。「金融概念を日常のトレードオフに直接応用できる」とする選択肢2が完璧。",
+            "key_vocab": [
+              {
+                "en": "longitudinal study",
+                "ja": "縦断研究（長期追跡調査）",
+                "pos": "名詞句"
+              },
+              {
+                "en": "default on",
+                "ja": "（債務の）返済を滞納する",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "eliminate all consumer protection agencies to save funds",
+              "shift full blame for economic downturns onto teenagers",
+              "be paired with fair consumer regulations and social safeguards",
+              "discourage students from pursuing higher education loans"
+            ],
+            "choices_ja": [
+              "資金節約のためすべての消費者保護機関を廃止する",
+              "景気後退の全責任を10代の若者に転嫁する",
+              "公正な消費者規制や社会的セーフティネットと併用される必要がある",
+              "生徒が高等教育ローンを利用するのを思いとどまらせる"
+            ],
+            "answer": 3,
+            "explanation": "教育だけでは賃金停滞や住宅高騰など構造的課題を解決できないという直前の議論を受け、「公正な消費者規制や社会的保護制度と併用されるべきだ」と結ぶ選択肢3が論理的に一貫している。",
+            "key_vocab": [
+              {
+                "en": "predatory",
+                "ja": "略奪的な、搾取的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "systemic",
+                "ja": "構造的な、制度全体の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "How Sound Shifts Reshape Spoken Languages",
+        "paragraphs": [
+          "Speakers frequently complain that younger generations are \"corrupting\" their native language by slurring consonants, blending distinct vowels, or dropping unstressed syllables. Historical linguists, however, view these shifts not as signs of cultural decay, but as the natural engine of linguistic evolution. Every living language changes continuously in pronunciation, vocabulary, and syntax, often in strikingly regular ways. One classic example is the Great Vowel Shift in English between roughly 1400 and 1700, when long vowels moved systematically upward in mouth position—explaining why modern English spelling often ( 22 ).",
+          "Why do whole communities unconsciously alter how they pronounce words over just a few generations? Two complementary forces drive most phonetic drift: articulatory efficiency and social signaling. In rapid conversation, the human vocal tract naturally favors smoother transitions between neighboring sounds, gradually softening hard stops or blending adjacent vowels to conserve muscular effort. Simultaneously, language serves as a powerful badge of group identity. When a slight pronunciation variant becomes associated with an influential urban neighborhood or youth subculture, speakers subtly adopt it to signal belonging—demonstrating that sound change is ( 23 ).",
+          "In the digital age, some commentators predicted that national television and global streaming platforms would flatten regional accents into a single uniform broadcast voice. Yet sociolinguistic fieldwork reveals a far more intricate reality. Although certain isolated rural dialects have indeed receded as populations migrate into metropolitan hubs, major cities themselves are actively generating brand-new regional vowel patterns. Far from homogenizing speech completely, modern mobility and online communities continue to mix diverse speaker populations, ensuring that ( 24 )."
+        ],
+        "paragraph_translations": [
+          "話し手たちはしばしば、若い世代が子音を曖昧に発音したり、異なる母音を混同したり、強勢のない音節を脱落させたりして母語を「堕落させている」と不満を漏らす。しかし歴史言語学者たちは、こうした変化を文化的衰退の兆候ではなく、言語進化の自然な原動力とみなしている。生きているすべての言語は、発音・語彙・統語において絶えず変化しており、しばしば驚くほど規則的なパターンを示す。その古典的な例が1400年から1700年頃に英語で起きた大母音推移であり、長母音の調音位置が体系的に上方へ移動したことで、現代英語の綴りがしばしば（ 22 ）理由が説明される。",
+          "なぜ共同体全体がわずか数世代のうちに無意識のうちに単語の発音を変えてしまうのだろうか。音声変化（音韻ドリフト）の大半を駆動するのは、調音効率と社会的シグナリングという2つの補完的な力である。早口の会話では人間の発声器官は隣接する音どうしの滑らかな移行を自然に好むため、筋力消費を抑えようとして硬い閉鎖音が徐々に弱まったり隣接母音が融合したりする。同時に、言語は集団帰属の強力な象徴として機能する。わずかな発音の変異が影響力のある都市地区や若者文化と結びつくと、話し手は仲間意識を示すためにそれを繊細に取り入れる。これは音声変化が（ 23 ）ことを示している。",
+          "デジタル時代に入り、一部の論者は全国放送テレビや世界的な動画配信プラットフォームが地域アクセントを単一の画一的なアナウンサー音声へと均質化すると予測した。しかし社会言語学の野外調査ははるかに複雑な現実を明らかにしている。人口の大都市圏移動に伴って孤立した一部農村方言が確かに後退している一方で、大都市それ自体がまったく新しい地域的母音パターンを活発に生み出している。話し言葉を完全に均質化するどころか、現代の移動性とオンライン共同体は多様な話し手集団を混ぜ合わせ続けており、（ 24 ）ことを確実にしている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "diverges sharply from how words are actually pronounced today",
+              "matches medieval Latin pronunciation in every detail",
+              "eliminated all silent letters before printing began",
+              "changes every decade to follow new acoustic software"
+            ],
+            "choices_ja": [
+              "今日実際に単語がどう発音されるかから大きく乖離している",
+              "細部に至るまで中世ラテン語の発音と一致している",
+              "印刷術が始まる前にすべての黙字を排除した",
+              "新しい音響ソフトに従って10年ごとに変化している"
+            ],
+            "answer": 1,
+            "explanation": "1400〜1700年頃の大母音推移（発音だけが大きく変化し、印刷術普及期に固定化されつつあった綴りとズレが生じた現象）を説明する文脈。「現代英語の綴りが実際の発音と大きく乖離している理由」を述べる選択肢1が的確。",
+            "key_vocab": [
+              {
+                "en": "diverge from",
+                "ja": "〜から分岐する、乖離する",
+                "pos": "句動詞"
+              },
+              {
+                "en": "slur",
+                "ja": "（音を）曖昧に続けて発音する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "caused strictly by faulty hearing among elderly speakers",
+              "shaped as much by social identity as by physical mechanics",
+              "impossible to track without ancient audio recordings",
+              "prevented whenever schools enforce grammar dictionaries"
+            ],
+            "choices_ja": [
+              "もっぱら高齢話者の聴力低下によって引き起こされる",
+              "身体的メカニズムと同様に社会的アイデンティティによっても形作られる",
+              "古代の音声録音なしには追跡不可能である",
+              "学校が文法辞典を徹底すれば必ず防げる"
+            ],
+            "answer": 2,
+            "explanation": "直前で articulatory efficiency（発声器官の身体的効率）と social signaling（集団帰属意識）の2つの補完的な力を述べたまとめとして、「身体的メカニズムと同様に社会的アイデンティティによっても形作られる」とする選択肢2が論理的に完璧。",
+            "key_vocab": [
+              {
+                "en": "articulatory",
+                "ja": "調音の、発声に関する",
+                "pos": "形容詞"
+              },
+              {
+                "en": "vocal tract",
+                "ja": "声道、発声器官",
+                "pos": "名詞句"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "all regional accents will vanish within one generation",
+              "written dictionaries will become obsolete in schools",
+              "broadcast media strictly dictate everyday slang usage",
+              "linguistic diversity keeps regenerating in unexpected forms"
+            ],
+            "choices_ja": [
+              "すべての地域アクセントが1世代以内に消滅する",
+              "学校で紙の辞典が時代遅れになる",
+              "放送メディアが日常の俗語使用を厳格に支配する",
+              "言語的多様性が予想外のかたちで再生され続ける"
+            ],
+            "answer": 4,
+            "explanation": "Far from homogenizing speech completely（話し言葉を完全に均質化するどころか）および大都市が新しい母音パターンを生み出している記述を受け、「言語的多様性が予想外のかたちで再生され続ける」と結ぶ選択肢4が最適。",
+            "key_vocab": [
+              {
+                "en": "homogenize",
+                "ja": "均質化する、画一化する",
+                "pos": "動詞"
+              },
+              {
+                "en": "recede",
+                "ja": "後退する、衰退する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Soil Microbiomes and Terrestrial Carbon Sequestration",
+        "paragraphs": [
+          "When policymakers discuss global carbon reservoirs, tropical rainforests and vast oceans usually dominate the conversation. Yet beneath our feet lies a far larger terrestrial carbon bank: the world's soils store roughly twice as much carbon as the entire atmosphere and all living vegetation combined. Until recently, soil scientists assumed that this underground carbon persisted mainly because tough, woody plant fibers resisted chemical decay. Over the past fifteen years, however, high-resolution microscopy and DNA sequencing have overturned that textbook model, revealing that microscopic fungi and bacteria are the true architects of durable soil carbon storage.",
+          "Plants routinely channel up to thirty percent of the sugars they create through photosynthesis downward through their roots, secreting them into the surrounding soil to nourish dense microbial communities. In exchange, beneficial fungi—particularly arbuscular mycorrhizal networks—extend hair-thin filaments far beyond plant roots to gather phosphorus, nitrogen, and water. As billions of microbes consume root sugars, reproduce, and eventually die, their sticky cellular remains, known as microbial necromass, bind tightly to microscopic clay and silt minerals. Shielded inside these mineral pockets, organic carbon can remain locked safely away from the atmosphere for decades or even centuries.",
+          "Understanding this biological engine has profound implications for modern agriculture. Conventional industrial farming—characterized by deep mechanical plowing, heavy synthetic fertilizer inputs, and bare fields between harvests—shatters fragile fungal webs and exposes buried organic matter to oxygen, triggering rapid microbial respiration that releases stored carbon back as carbon dioxide. By contrast, regenerative practices such as minimal tillage, multi-species cover cropping, and rotational grazing keep living roots in the ground year-round, feeding microbial communities and rebuilding depleted soil structure while simultaneously improving drought resistance.",
+          "Nevertheless, soil ecologists urge caution against overstating soil carbon as an effortless climate fix. Soil capacity is finite: degraded farmland can accumulate carbon briskly during the first decade of regenerative management, yet sequestration rates inevitably plateau as mineral binding sites saturate. Furthermore, rising global temperatures can accelerate microbial decomposition faster than plants supply fresh root sugars, potentially flipping warming soils from net sinks into carbon sources. Protecting soil microbiomes is therefore an indispensable complement to—never a substitute for—rapid reductions in fossil fuel emissions."
+        ],
+        "paragraph_translations": [
+          "政策立案者が地球の炭素貯蔵庫を論じるとき、通常は熱帯雨林と広大な海洋が議論の中心を占める。しかし私たちの足元にははるかに巨大な陸上炭素銀行が存在する。世界の土壌は、大気全体とすべての現存植物を合わせたものの約2倍の炭素を蓄えているのである。最近まで土壌科学者たちは、この地下の炭素が長く残存するのは主に硬い木質植物繊維が化学的分解に抵抗するためだと考えていた。しかし過去15年間にわたり、高解像度顕微鏡とDNA配列解析がその教科書的モデルを覆し、微細な菌類と細菌こそが持続的な土壌炭素貯蔵の真の設計者であることを明らかにした。",
+          "植物は光合成で作り出す糖の最大30％を日常的に根を通じて地下へ送り込み、周囲の土壌へ分泌して高密度の微生物群集を養っている。その見返りに、有益な菌類――とりわけアーバスキュラー菌根菌ネットワーク――は植物の根をはるかに超えて毛髪のように細い菌糸を伸ばし、リン、窒素、水分を収集する。何十億もの微生物が根の糖を消費し、増殖し、やがて死滅すると、微生物ネクロマス（死骸有機物）と呼ばれる粘着性の細胞残骸が微細な粘土鉱物やシルト鉱物に強固に結合する。こうした鉱物の隙間に保護されることで、有機炭素は数十年、さらには数世紀にわたり大気から安全に隔離され続けることができる。",
+          "この生物学的仕組みを理解することは現代農業に深い示唆を与える。深い機械耕起、大量の化学肥料投入、収穫間の裸地放置を特徴とする従来の工業的農業は、脆弱な菌類ネットワークを粉砕し、埋蔵有機物を酸素にさらして急速な微生物呼吸を引き起こし、蓄積された炭素を二酸化炭素として大気へ再放出してしまう。これに対し、最小限の耕起、多品種被覆作物、輪換放牧といった環境再生型農法は年間を通じて生きた根を土中に維持し、微生物群集を養って劣化した土壌構造を再生すると同時に耐干ばつ性も高める。",
+          "それでも土壌生態学者たちは、土壌炭素を手軽な気候対策として過大評価することに警鐘を鳴らしている。土壌の貯蔵容量は有限であり、劣化した農地は再生型管理の最初の10年間は活発に炭素を蓄積できるが、鉱物の結合部位が飽和するにつれて隔離速度は必然的に頭打ちになる。さらに地球温暖化による気温上昇は、植物が新たな根の糖を供給する速度以上に微生物による分解を加速させ、温暖化する土壌を純吸収源から排出源へと反転させかねない。したがって土壌微生物叢の保護は、化石燃料排出の急速な削減に代わるものでは決してなく、それを補完する不可欠な手段なのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "How has recent scientific research changed our understanding of long-term carbon storage in soil?",
+            "question_ja": "近年の科学研究は、土壌中の長期的な炭素貯蔵に関する理解をどのように変えましたか。",
+            "choices": [
+              "It proved that rainforests hold twice as much carbon as global soils.",
+              "It showed that microbial remains bound to minerals—not just tough plant fibers—stabilize carbon.",
+              "It revealed that plants stop sending sugars to roots during dry summers.",
+              "It demonstrated that synthetic fertilizers help mycorrhizal fungi grow faster."
+            ],
+            "choices_ja": [
+              "熱帯雨林が世界の土壌の2倍の炭素を保持していることを証明した。",
+              "硬い植物繊維だけでなく、鉱物に結合した微生物の残骸が炭素を安定させることを示した。",
+              "乾燥した夏には植物が根へ糖を送るのを止めることを明らかにした。",
+              "化学肥料が菌根菌の成長を速めることを実証した。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraphs 1–2: 'overturned that textbook model, revealing that microscopic fungi and bacteria are the true architects ... their sticky cellular remains, known as microbial necromass, bind tightly to microscopic clay and silt minerals.'",
+            "explanation": "第1〜2段落で、従来の「硬い植物繊維が分解に耐える」という説が覆され、鉱物に強固に結合した微生物の細胞残骸（microbial necromass）が長期炭素貯蔵の鍵であることが判明したと述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "overturn",
+                "ja": "（定説・判決などを）覆す",
+                "pos": "動詞"
+              },
+              {
+                "en": "secrete",
+                "ja": "分泌する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the third paragraph, why does conventional deep plowing increase carbon dioxide emissions?",
+            "question_ja": "第3段落によると、従来の深い耕起が二酸化炭素排出を増やすのはなぜですか。",
+            "choices": [
+              "It prevents cover crops from absorbing rainfall effectively.",
+              "It breaks up fungal networks and exposes organic matter to oxygen.",
+              "It eliminates all bacteria from farmland permanently.",
+              "It forces grazing animals to compact clay minerals underground."
+            ],
+            "choices_ja": [
+              "被覆作物が雨水を効率よく吸収するのを妨げるから。",
+              "菌類ネットワークを破壊し有機物を酸素にさらすから。",
+              "農地からすべての細菌を永久に死滅させるから。",
+              "放牧動物が地下の粘土鉱物を踏み固める原因になるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'deep mechanical plowing ... shatters fragile fungal webs and exposes buried organic matter to oxygen, triggering rapid microbial respiration that releases stored carbon back as carbon dioxide.'",
+            "explanation": "第3段落に「深い機械耕起が脆弱な菌類ネットワークを粉砕し、埋蔵有機物を酸素にさらして急速な微生物呼吸を引き起こしCO2として放出する」と明記されている。選択肢2が正確。",
+            "key_vocab": [
+              {
+                "en": "shatter",
+                "ja": "粉砕する、打ち砕く",
+                "pos": "動詞"
+              },
+              {
+                "en": "respiration",
+                "ja": "呼吸（作用）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "Why do soil ecologists warn against viewing soil sequestration as a complete climate solution?",
+            "question_ja": "土壌生態学者たちが土壌炭素隔離を完全な気候解決策とみなすことに警告を発するのはなぜですか。",
+            "choices": [
+              "Regenerative agriculture reduces crops' tolerance to seasonal droughts.",
+              "Farms cannot measure organic matter without expensive satellites.",
+              "Mineral binding sites eventually fill up, and higher temperatures can speed up carbon release.",
+              "Microbes stop consuming root sugars after ten years of no-till farming."
+            ],
+            "choices_ja": [
+              "環境再生型農業は作物の季節的干ばつへの耐性を低下させるから。",
+              "農場は高価な衛星なしに有機物を測定できないから。",
+              "鉱物の結合部位はやがて飽和し、気温上昇が炭素放出を速め得るから。",
+              "不耕起農業を10年続けると微生物が根の糖を消費しなくなるから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'sequestration rates inevitably plateau as mineral binding sites saturate. Furthermore, rising global temperatures can accelerate microbial decomposition ... flipping warming soils from net sinks into carbon sources.'",
+            "explanation": "最終段落で、①鉱物結合部位の飽和による隔離速度の頭打ち、②気温上昇による微生物分解加速で吸収源から排出源へ転じるリスク、の2点が挙げられている。選択肢3が的確。",
+            "key_vocab": [
+              {
+                "en": "plateau",
+                "ja": "横ばいになる、頭打ちになる",
+                "pos": "動詞"
+              },
+              {
+                "en": "saturate",
+                "ja": "飽和する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Polar Ice Sheet Melt and Atlantic Ocean Circulation",
+        "paragraphs": [
+          "Stretching from the tropics to the subpolar seas near Greenland, the Atlantic Meridional Overturning Circulation—often abbreviated as AMOC—acts as a colossal planetary conveyor belt of heat and salt. Warm, salty surface water flows northward along the western Atlantic, warming the prevailing winds that give Western Europe far milder winters than regions at comparable latitudes in eastern Canada. Upon reaching the frigid waters of the North Atlantic, this surface current loses heat to the polar atmosphere, grows markedly denser, and sinks thousands of meters toward the seabed before creeping southward again as a cold abyssal return flow.",
+          "Because this vertical sinking relies delicately on water density, oceanographers have long paid close attention to the Greenland Ice Sheet. Unlike seasonal sea ice, which forms from freezing ocean water and does not change overall salinity when it melts, Greenland's land-based glaciers hold vast reserves of freshwater accumulated over millennia. As Arctic air and ocean temperatures climb at roughly four times the global average, accelerating runoff from Greenland pours billions of tons of light freshwater into the subpolar North Atlantic each year. This buoyant freshwater forms a diluted surface cap that resists sinking—a phenomenon called stratification—potentially slowing the entire overturning engine.",
+          "Reconstructing how AMOC behaved during past climate transitions has sharpened scientists' concern. Sediment cores drilled from the North Atlantic floor preserve fossilized shells of tiny marine organisms whose chemical ratios record ancient water temperatures and current strength. These paleoclimate archives reveal that during the end of the last Ice Age, sudden discharges of meltwater from collapsing continental ice sheets repeatedly stalled Atlantic overturning within mere decades. Whenever circulation faltered, northern Europe cooled abruptly by several degrees, tropical monsoon belts shifted southward, and rainfall patterns across West Africa and the Amazon Basin suffered prolonged disruption.",
+          "Determining whether human-driven warming is pushing modern AMOC toward a comparable tipping point remains one of the fiercest debates in climate physics. Direct continuous measurements from trans-Atlantic mooring arrays date back only to 2004—far too brief a record to separate natural multi-decade ocean cycles from an irreversible long-term decline. To look further back, researchers rely on indirect \"fingerprints,\" such as a persistent patch of unusually cool surface water south of Greenland surrounded by warming seas. While several statistical studies argue that this cold blob signals a weakening trend of roughly fifteen percent since the mid-twentieth century, other oceanographers contend that short-term wind variability can mimic similar temperature patterns.",
+          "Even if a complete collapse proves unlikely before the end of this century, most climate scientists agree that substantial weakening alone carries severe global consequences. Slower northward transport causes water to pile up along the North American East Coast, amplifying regional sea-level rise beyond the global average, while altered heat distribution threatens European agriculture and intensifies North Atlantic winter storms. Given the asymmetric stakes—where uncertain timing intersects with potentially irreversible planetary impacts—researchers stress that expanding continuous deep-ocean monitoring and curbing greenhouse emissions remain the only prudent safeguards."
+        ],
+        "paragraph_translations": [
+          "熱帯からグリーンランド付近の亜寒帯海域まで広がる大西洋子午面循環（しばしばAMOCと略される）は、熱と塩分を運ぶ巨大な地球規模のコンベヤーベルトとして機能している。暖かく塩分の高い表層水が大西洋西部を北上し、偏西風を温めることで、西ヨーロッパにカナダ東部の同緯度地域よりはるかに温暖な冬をもたらす。北大西洋の極寒海域に達すると、この表層流は極地大気へ熱を奪われて著しく高密度になり、数千メートル下の海底へと沈み込んだ後、冷たい深層帰還流として再び南へ這うように戻っていく。",
+          "この鉛直方向の沈み込みは海水の密度に繊細に依存しているため、海洋学者たちは長年グリーンランド氷床に細心の注意を払ってきた。海水が凍って形成され融解しても全体塩分を変えない季節性海氷とは異なり、グリーンランドの陸氷は数千年かけて蓄積された膨大な淡水資源を保持している。北極圏の気温と水温が世界平均の約4倍の速さで上昇するなか、グリーンランドからの加速する融解流出水は毎年何十億トンもの軽い淡水を亜寒帯北大西洋へ注ぎ込んでいる。この浮力のある淡水は沈み込みに抵抗する希釈された表層蓋――成層化と呼ばれる現象――を形成し、循環エンジン全体を減速させかねない。",
+          "過去の気候移行期にAMOCがどう振る舞ったかを復元したことで、科学者たちの懸念は一段と鋭くなっている。北大西洋の海底から掘削された堆積物コアには、化学組成比によって古代の水温や海流強度を記録する微小海洋生物の化石殻が保存されている。こうした古気候記録は、最終氷期終盤に大陸氷床の崩壊による融解水の急激な流出が、わずか数十年のうちに大西洋の循環を繰り返し停滞させたことを明らかにしている。循環が揺らぐたびに北ヨーロッパは数度も急激に寒冷化し、熱帯モンスーン帯は南下し、西アフリカやアマゾン流域の降雨パターンは長期的な混乱に見舞われた。",
+          "人為的温暖化が現代のAMOCを同様の転換点（ティッピングポイント）へ押しやっているかを見極めることは、気候物理学で最も激しい論争の一つであり続けている。大西洋横断係留観測網による直接連続測定は2004年に始まったばかりで、数十年規模の自然海洋周期と不可逆的な長期衰退を切り分けるには記録期間が短すぎる。さらに過去を遡るため、研究者たちは温暖化する海域に囲まれながらグリーンランド南方に居座る異常な低温表層水域といった間接的「指紋」に頼っている。複数の統計研究はこの低温域が20世紀半ば以降約15％の弱体化傾向を示すと論じる一方、短期的な風況変動が似た水温パターンを模倣し得ると主張する海洋学者もいる。",
+          "今世紀末までの完全崩壊は起こりにくいとしても、大幅な弱体化だけでも深刻な地球規模の結果をもたらす点では大半の気候科学者が一致している。北向き輸送が減速すると北米東岸沿いに海水がせき止められて地域的な海面上昇が世界平均を超えて増幅される一方、熱分布の変化は欧州の農業を脅かし北大西洋の冬の嵐を激化させる。不確かな発生時期と潜在的に不可逆な地球規模の影響が交差する非対称なリスクを踏まえ、研究者たちは継続的な深海観測の拡充と温室効果ガス排出の抑制こそが唯一の賢明な安全策だと強調している。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why does melting land-based ice from Greenland pose a greater risk to AMOC than melting seasonal sea ice?",
+            "question_ja": "グリーンランドの陸氷の融解が季節性海氷の融解よりもAMOCにとって大きなリスクとなるのはなぜですか。",
+            "choices": [
+              "Land-based glaciers absorb less solar heat than floating sea ice.",
+              "Greenland meltwater adds large volumes of freshwater that dilute surface salinity and hinder sinking.",
+              "Seasonal sea ice melts only in the southern hemisphere far from Europe.",
+              "Land ice cools the polar atmosphere rapidly, preventing westward winds."
+            ],
+            "choices_ja": [
+              "陸氷は浮遊する海氷より太陽熱の吸収量が少ないから。",
+              "グリーンランドの融解水が大量の淡水を加えて表層塩分を薄め沈み込みを妨げるから。",
+              "季節性海氷はヨーロッパから遠く離れた南半球でのみ融解するから。",
+              "陸氷が極地大気を急速に冷やし偏西風を妨げるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Unlike seasonal sea ice ... Greenland's land-based glaciers hold vast reserves of freshwater ... This buoyant freshwater forms a diluted surface cap that resists sinking'",
+            "explanation": "第2段落で、海水からできる季節性海氷と異なり、グリーンランドの陸氷は膨大な淡水を注ぎ込んで表層塩分を薄め、沈み込みを妨げる（成層化）と説明されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "stratification",
+                "ja": "成層化（水や大気が層に分かれて混ざりにくくなること）",
+                "pos": "名詞"
+              },
+              {
+                "en": "diluted",
+                "ja": "希釈された、薄められた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What have scientists learned from North Atlantic seabed sediment cores?",
+            "question_ja": "科学者たちは北大西洋の海底堆積物コアから何を学びましたか。",
+            "choices": [
+              "AMOC remained completely stable throughout the end of the last Ice Age.",
+              "Past meltwater surges stalled circulation within decades and disrupted distant rainfall belts.",
+              "Fossilized marine shells cannot survive in cold abyssal return currents.",
+              "Ancient European winters warmed sharply whenever polar ice collapsed."
+            ],
+            "choices_ja": [
+              "最終氷期終盤を通じてAMOCは完全に安定していたこと。",
+              "過去の融解水急増が数十年以内に循環を停滞させ遠隔地の降雨帯を乱したこと。",
+              "海洋生物の化石殻は冷たい深層帰還流では保存されないこと。",
+              "極地氷床が崩壊するたびに古代ヨーロッパの冬が急激に温暖化したこと。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'sudden discharges of meltwater from collapsing continental ice sheets repeatedly stalled Atlantic overturning within mere decades ... tropical monsoon belts shifted southward, and rainfall patterns across West Africa and the Amazon Basin suffered prolonged disruption.'",
+            "explanation": "第3段落より、海底堆積物コアの化石殻分析から、過去の融解水急増がわずか数十年で循環を停滞させ、北欧州の寒冷化や西アフリカ・アマゾンなど遠隔地の降雨帯の長期混乱を引き起こしたことが判明している。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "sediment core",
+                "ja": "堆積物コア（柱状試料）",
+                "pos": "名詞句"
+              },
+              {
+                "en": "falter",
+                "ja": "揺らぐ、勢いが衰える",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why is there still scientific debate over whether modern AMOC is entering an irreversible decline?",
+            "question_ja": "現代のAMOCが不可逆的な衰退期に入っているかどうかについて、なぜ今なお科学的議論があるのですか。",
+            "choices": [
+              "Oceanographers have not yet installed any measuring instruments in the Atlantic.",
+              "Direct mooring records are too short, and indirect temperature patterns may partly reflect wind shifts.",
+              "Satellite sensors show that seawater south of Greenland has been warming faster than surrounding oceans.",
+              "Climate physicists disagree on whether salt increases the density of seawater."
+            ],
+            "choices_ja": [
+              "海洋学者たちが大西洋に測定機器をまだ一切設置していないから。",
+              "直接係留観測の記録期間が短すぎ、間接的水温パターンも一部は風況変動を反映している可能性があるから。",
+              "衛星センサーがグリーンランド南方の海水が周囲より速く温暖化していると示しているから。",
+              "気候物理学者の間で塩分が海水の密度を高めるか意見が分かれているから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Direct continuous measurements ... date back only to 2004—far too brief a record ... other oceanographers contend that short-term wind variability can mimic similar temperature patterns.'",
+            "explanation": "第4段落で、直接係留観測網は2004年開始で期間が短すぎ、間接指標であるグリーンランド南方の低温域についても短期的な風況変動が似たパターンを作り得るという反論があるため議論が続いていると説明されている。選択肢2が正確。",
+            "key_vocab": [
+              {
+                "en": "mooring array",
+                "ja": "係留観測網",
+                "pos": "名詞句"
+              },
+              {
+                "en": "mimic",
+                "ja": "模倣する、似た現象を示す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Which consequence of a significantly weakened AMOC is mentioned in the final paragraph?",
+            "question_ja": "最終段落では、AMOCの大幅な弱体化がもたらす結果として何が挙げられていますか。",
+            "choices": [
+              "Lower sea levels along the eastern coastline of North America",
+              "A permanent halt to winter storms across the North Atlantic",
+              "Faster-than-average regional sea-level rise along the North American East Coast",
+              "Increased agricultural yields across northern and western Europe"
+            ],
+            "choices_ja": [
+              "北米東海岸沿いの海面低下",
+              "北大西洋全域での冬の嵐の永久停止",
+              "北米東海岸沿いにおける世界平均を上回る地域的海面上昇",
+              "北欧・西欧全域での農作物収量の増加"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 5: 'Slower northward transport causes water to pile up along the North American East Coast, amplifying regional sea-level rise beyond the global average'",
+            "explanation": "最終段落で、北向き輸送の減速により北米東岸に海水がせき止められ、世界平均を超える地域的海面上昇が増幅されると述べられている。選択肢3が正解。1・2・4はいずれも本文と逆内容。",
+            "key_vocab": [
+              {
+                "en": "amplify",
+                "ja": "増幅する、拡大する",
+                "pos": "動詞"
+              },
+              {
+                "en": "prudent",
+                "ja": "賢明な、慎重な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As digital banking, student loans, buy-now-pay-later apps, and online investing grow increasingly complex, many young adults enter the workforce poorly prepared to manage everyday household finances. In response, an expanding number of school districts and national ministries have made personal financial literacy a mandatory graduation requirement for all public high school students.",
+        "Advocates emphasize that compulsory financial coursework yields lasting personal and social benefits across communities. When teenagers practice calculating compound interest, interpreting credit agreements, comparing loan terms, and drafting realistic monthly budgets before leaving school, they are far less likely to accumulate unmanageable debt in early adulthood. Furthermore, offering uniform instruction inside public classrooms ensures that students from low-income households gain the same practical financial guidance that wealthier peers often receive informally at home.",
+        "Nonetheless, educators and policy researchers highlight substantial implementation obstacles that cannot be overlooked. Many high schools lack teachers formally trained in economics or consumer finance, which can reduce lessons to dry textbook memorization rather than actionable daily habits. Critics also note that adding required finance classes squeezes already crowded academic schedules, potentially forcing schools to trim arts, civic education, or foreign language hours without addressing broader structural problems such as stagnant entry-level wages."
+      ],
+      "source_translations": [
+        "デジタル銀行、奨学金、後払いアプリ、オンライン投資がますます複雑になるなか、多くの若年成人が日々の家計を管理する備えが不十分なまま社会に出ている。これを受け、すべての公立高校生に個人金融リテラシーを卒業必修要件とする学区や国の省庁が増えている。",
+        "推進派は、必修の金融科目が地域社会全体で長期的な個人および社会的利益をもたらすと強調する。10代の若者が卒業前に複利計算、信用契約の解読、融資条件の比較、現実的な月次予算の作成を実践しておけば、成人初期に返済不能な負債を抱える可能性がはるかに低くなる。さらに、公立学校の教室で統一的な指導を提供することで、低所得世帯の生徒も裕福な同年代が家庭で非公式に得ることが多いのと同じ実践的な金融知識を得られる。",
+        "それでも、教育者や政策研究者は見過ごせない実施上の大きな障壁を指摘している。多くの高校には経済学や消費者金融の専門研修を受けた教員が不足しており、授業が実践的な日常習慣ではなく味気ない教科書の暗記に陥りかねない。批判派はまた、金融必修科目の追加がすでに過密な履修時間割を圧迫し、初任給の停滞といったより広範な構造問題に対処しないまま芸術や公民、外国語の授業時間を削らざるを得なくなる恐れがあると指摘している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：金融サービスの複雑化に伴い、高校卒業の必修要件として金融リテラシー教育を導入する地域が増えている。",
+          "keywords": [
+            "mandatory",
+            "financial education",
+            "high school",
+            "complex"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、実践的な予算・金利学習により若年期の過度な借金を防ぎ、家庭環境による金融知識の格差を縮小できる。",
+          "keywords": [
+            "debt",
+            "budgeting",
+            "low-income",
+            "equal"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、専門教員不足で授業が暗記偏重になる懸念や、過密な時間割で他科目が削られる点、低賃金などの構造問題が残る点がある。",
+          "keywords": [
+            "trained teachers",
+            "schedules",
+            "other subjects",
+            "wages"
+          ]
+        }
+      ],
+      "model_answer": "More education authorities now require high schoolers to study personal finance to navigate modern money decisions. Supporters say hands-on training in interest and budgeting curbs early adult debt while narrowing knowledge gaps for disadvantaged youths. However, skeptics point out that limited teacher expertise often weakens lesson quality, crowded timetables may displace other valuable subjects, and classroom instruction cannot resolve underlying low wages.",
+      "model_answer_ja": "現代の金銭判断に対応できるよう、高校生に個人金融の学習を義務付ける教育当局が増えている。支持派は、金利や予算の実践的訓練が成人初期の負債を抑え、恵まれない若者の知識格差も縮めると主張する。しかし懐疑派は、教員の専門性不足が授業の質を下げやすく、過密な時間割が他の重要な科目を圧迫しかねず、教室の指導では根本的な低賃金問題を解決できないと指摘している。",
+      "explanation": "【要約のポイント（62語）】①第1段落：school districts and national ministries → education authorities、mandatory graduation requirement → require high schoolers to study personal finance と言い換え。②第2段落：hands-on training in interest and budgeting curbs early adult debt と narrowing knowledge gaps for disadvantaged youths で2つの利点を圧縮。③第3段落：However, skeptics point out that ... で「教員の専門性不足」「時間割圧迫による他科目削減」「低賃金という根本課題」の3要素を簡潔に網羅し、本文からの5語以上の連続コピーはゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "More authorities now require ... to navigate ...",
+          "ja": "〜に対応できるよう、より多くの当局が…を義務付けている"
+        },
+        {
+          "en": "hands-on training curbs ... while narrowing knowledge gaps",
+          "ja": "実践的訓練は知識格差を縮めつつ〜を抑える"
+        },
+        {
+          "en": "However, skeptics point out that ... weakens lesson quality.",
+          "ja": "しかし懐疑派は〜が授業の質を弱めると指摘する"
+        },
+        {
+          "en": "cannot resolve underlying structural issues",
+          "ja": "根本的な構造問題を解決できない"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should financially incentivize farmers to adopt regenerative soil-carbon practices even if retail food prices rise slightly.",
+      "topic_ja": "賛成か反対か：小売食品価格がわずかに上昇するとしても、政府は農家が環境再生型の土壌炭素農法を導入するよう財政的インセンティブを与えるべきである。",
+      "points": [
+        "Climate mitigation",
+        "Consumer affordability",
+        "Agricultural productivity",
+        "Rural livelihoods"
+      ],
+      "model_answer_agree": "I agree that governments should provide financial incentives for farmers adopting regenerative soil-carbon practices, even if retail food prices increase modestly. Transitioning toward healthier soils is a vital long-term investment.\n\nFirst, regenerative agriculture contributes directly to climate mitigation. Techniques such as minimal tillage and year-round cover cropping nourish soil microbiomes that trap atmospheric carbon underground, reducing emissions while lowering dependence on fossil-fuel-based synthetic fertilizers.\n\nSecond, public incentives safeguard rural livelihoods. Switching away from conventional plowing involves upfront equipment costs and temporary yield uncertainty during the initial transition years. Government payments cushion these financial risks, enabling family farms to rebuild fertile, drought-resistant topsoil that stabilizes future harvests.\n\nTherefore, accepting a slight rise in grocery prices is a reasonable trade-off for stronger climate action and more resilient farming communities.",
+      "model_answer_agree_ja": "私は、小売食品価格がわずかに上昇するとしても、政府は環境再生型の土壌炭素農法を導入する農家に財政的インセンティブを与えるべきだという意見に賛成です。より健全な土壌への移行は不可欠な長期投資です。\n\n第一に、環境再生型農業は気候変動緩和に直接貢献します。最小限の耕起や通年の被覆作物といった手法は、大気中の炭素を地下に固定する土壌微生物叢を育み、化石燃料由来の化学肥料への依存を下げつつ排出量を減らします。\n\n第二に、公的インセンティブは農村の生計を守ります。従来の耕起からの転換には初期の機材費と移行初期の一時的な収量不確実性が伴います。政府の給付がこうした財務リスクを和らげることで、家族経営農家は将来の収穫を安定させる肥沃で干ばつに強い表土を再生できます。\n\nしたがって、食料品価格のわずかな上昇を受け入れることは、より強力な気候対策と強靭な農業共同体のための妥当なトレードオフです。",
+      "model_answer_disagree": "I disagree with using public funds to incentivize regenerative soil-carbon farming if doing so raises retail food prices. Although protecting farmland matters, this approach creates serious economic and practical drawbacks.\n\nFirst, higher grocery bills directly harm consumer affordability. Low-income households already spend a large proportion of their monthly earnings on basic staples. Even a modest price increase, combined with taxes needed to fund farm subsidies, places an unfair burden on vulnerable families during periods of inflation.\n\nSecond, prioritizing carbon storage can compromise agricultural productivity. Reduced tillage and lower chemical inputs often lead to smaller short-term harvests per hectare, which could tighten domestic food supplies and paradoxically force nations to import crops from regions with weaker environmental standards.\n\nIn conclusion, policymakers should avoid measures that inflate food costs and risk reducing crop output, focusing instead on low-cost agricultural research.",
+      "model_answer_disagree_ja": "私は、小売食品価格を引き上げることになるのであれば、環境再生型の土壌炭素農法を公的資金で奨励することには反対です。農地保護は重要ですが、この手法には深刻な経済的・実務的欠点があります。\n\n第一に、食料品費の上昇は消費者の購入しやすさ（家計負担能力）を直接損ないます。低所得世帯はすでに月収の大きな割合を基礎食料品に充てています。農業補助金の財源となる税負担と相まって、わずかな値上がりでもインフレ期の脆弱な家庭に不公平な負担を強います。\n\n第二に、炭素貯蔵を優先すると農業生産性が損なわれかねません。耕起の削減や資材投入の抑制はしばしば単位面積あたりの短期収量を減少させ、国内食料供給を逼迫させて、逆説的に環境基準の緩い地域からの作物輸入を招く恐れがあります。\n\n結論として、政策立案者は食料費を高騰させ収穫量低下を招く施策を避け、低コストの農業研究に注力すべきです。",
+      "explanation": "【構成のポイント】賛成モデル（127語）は POINTS から「Climate mitigation（土壌微生物による炭素隔離と化学肥料削減）」と「Rural livelihoods（移行初期の機材費・収量リスク緩和による農家支援）」を選択。反対モデル（138語）は「Consumer affordability（インフレ期の低所得世帯への逆進的負担）」と「Agricultural productivity（短期収量低下と環境基準の緩い地域からの輸入増加という逆説）」を展開。どちらも4段落・120〜150語で論理的説得力が高い。",
+      "useful_expressions": [
+        {
+          "en": "Transitioning toward ... is a vital long-term investment.",
+          "ja": "〜への移行は不可欠な長期投資である"
+        },
+        {
+          "en": "Public payments cushion these upfront financial risks.",
+          "ja": "公的給付はこうした初期の財務リスクを和らげる"
+        },
+        {
+          "en": "Even a modest price increase places an unfair burden on ...",
+          "ja": "わずかな値上がりでも〜に不公平な負担を強いる"
+        },
+        {
+          "en": "paradoxically force nations to import from regions with weaker standards",
+          "ja": "逆説的に基準の緩い地域からの輸入を余儀なくさせる"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Sato, did the sediment samples from our Greenland expedition clear customs yet?",
+            "ja": "佐藤博士、グリーンランド遠征の堆積物サンプルはもう通関を通りましたか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "They cleared inspection this morning, Maya, though the refrigerated truck broke down halfway from the port.",
+            "ja": "今朝検査は通過したよ、マヤ。ただ港からの途中で冷蔵トラックが故障してしまったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh no—will the cores thaw before we can analyze the microfossils?",
+            "ja": "うわあ、微化石を分析する前にコアが解凍されてしまいませんか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Thankfully no. The driver transferred the insulated crates to a backup van within twenty minutes, so they're arriving at our cold storage lab at three.",
+            "ja": "幸い大丈夫だ。運転手が20分以内に断熱木箱を予備バンへ移し替えてくれたから、3時にはうちの低温保管ラボに到着するよ。"
+          }
+        ],
+        "question": "What happened to the sediment samples?",
+        "question_ja": "堆積物サンプルに何が起きましたか。",
+        "choices": [
+          "They were moved to a backup vehicle and will reach the lab safely.",
+          "They were held at customs because of missing research permits.",
+          "They thawed completely while waiting at the shipping port.",
+          "They were sent to another university's cold storage by mistake."
+        ],
+        "choices_ja": [
+          "予備車両へ移され安全に研究室へ届く予定である。",
+          "研究許可証の不備により税関で留め置かれた。",
+          "出荷港で待機している間に完全に解凍してしまった。",
+          "誤って他大学の低温保管施設へ送られてしまった。"
+        ],
+        "answer": 1,
+        "explanation": "冷蔵トラックは故障したが、運転手が20分以内に断熱箱を予備バンへ移したため解凍せず、午後3時に研究室へ届く予定であると説明している。",
+        "key_vocab": [
+          {
+            "en": "clear customs",
+            "ja": "通関を通る",
+            "pos": "熟語"
+          },
+          {
+            "en": "insulated",
+            "ja": "断熱された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Rachel, how did the pilot financial-literacy workshop go with the eleventh graders?",
+            "ja": "レイチェル、高校2年生向けの金融リテラシー試験ワークショップはどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Honestly, they barely spoke during the first half when I explained inflation and bond yields on slides.",
+            "ja": "正直、前半にスライドでインフレや債券利回りを説明したときはほとんど発言してくれなかったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds tough. Did the group activity work any better?",
+            "ja": "それは大変だったね。グループ活動のほうはうまくいった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Night and day! As soon as I gave them sample paychecks and asked them to budget for an apartment and groceries, every table started debating furiously. Next term I'm scrapping most of the lecture slides.",
+            "ja": "雲泥の差よ！サンプルの給与明細を渡してアパート代と食費の予算を組ませた途端、どのテーブルも白熱して議論し始めたの。来学期は講義スライドの大半を廃止するつもりよ。"
+          }
+        ],
+        "question": "What does Rachel plan to change for next term's workshop?",
+        "question_ja": "レイチェルは来学期のワークショップで何を変える予定ですか。",
+        "choices": [
+          "Invite bank executives to explain bond yields",
+          "Move the workshop from eleventh grade to ninth grade",
+          "Eliminate most slide lectures in favor of practical exercises",
+          "Assign written essays on inflation instead of group tasks"
+        ],
+        "choices_ja": [
+          "銀行幹部を招いて債券利回りを説明してもらう",
+          "ワークショップの対象を高校2年から中学3年へ移す",
+          "実践演習を重視し講義スライドの大半を廃止する",
+          "グループ課題の代わりにインフレに関する小論文を課す"
+        ],
+        "answer": 3,
+        "explanation": "予算組みの実践活動で生徒が大きく盛り上がったため、「来学期は講義スライドの大半を廃止する（scrapping most of the lecture slides）」と決めている。",
+        "key_vocab": [
+          {
+            "en": "night and day",
+            "ja": "雲泥の差、まったく正反対",
+            "pos": "熟語"
+          },
+          {
+            "en": "scrap",
+            "ja": "廃棄する、取りやめる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you finished transcribing the regional dialect interviews from the northern coast, Liam?",
+            "ja": "リアム、北部沿岸の地域方言インタビューの文字起こしは終わった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I completed twelve of the fifteen recordings, but the last three have heavy wind interference in the background.",
+            "ja": "15本の録音のうち12本は終えたけど、最後の3本は背景に強い風の雑音が入っているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Can the linguistics lab's noise-filtering software clean them up?",
+            "ja": "言語学研究室のノイズ除去ソフトで綺麗にできるかな？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I ran one through the filter this morning and it made the consonants much clearer, though I'll still need an extra afternoon to double-check the vowel timestamps by ear.",
+            "ja": "今朝1本フィルターに通したら子音がずっと明瞭になったよ。ただ母音のタイムスタンプを耳で再確認するのにあと1日午後が必要かな。"
+          }
+        ],
+        "question": "Why does Liam need an extra afternoon to finish the transcriptions?",
+        "question_ja": "リアムが文字起こしを終えるのに追加で1日午後が必要なのはなぜですか。",
+        "choices": [
+          "The noise-filtering software crashed and erased twelve files.",
+          "He has to re-interview three speakers on the northern coast.",
+          "The linguistics lab is booked by another class until tomorrow.",
+          "He must carefully verify vowel timings on the windy recordings by ear."
+        ],
+        "choices_ja": [
+          "ノイズ除去ソフトがクラッシュして12個のファイルを消去したから。",
+          "北部沿岸で3人の話者を再インタビューしなければならないから。",
+          "言語学研究室が明日まで別クラスに予約されているから。",
+          "風雑音の入った録音で母音のタイミングを耳で慎重に再確認する必要があるから。"
+        ],
+        "answer": 4,
+        "explanation": "フィルター処理で子音は明瞭になったものの、風の雑音が入った残り録音について「母音のタイムスタンプを耳で再確認するのにあと1日午後が必要（double-check the vowel timestamps by ear）」と述べている。",
+        "key_vocab": [
+          {
+            "en": "transcribe",
+            "ja": "文字起こしする",
+            "pos": "動詞"
+          },
+          {
+            "en": "interference",
+            "ja": "雑音、干渉",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good morning. I'm thinking about switching my checking account to your online-only plan to avoid the monthly maintenance fee.",
+            "ja": "おはようございます。毎月の口座維持手数料を避けるため、普通預金口座をオンライン専用プランに切り替えようかと考えているのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Certainly. The online plan has zero monthly fees and higher interest, provided you receive electronic statements.",
+            "ja": "承知いたしました。オンラインプランは電子明細をお受け取りいただければ月額手数料無料で金利も高くなります。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great. Will I still be able to deposit paper checks at branch tellers whenever clients pay me by check?",
+            "ja": "いいですね。顧客から小切手で支払いを受けたとき、支店の窓口で紙の小切手を預け入れることは引き続きできますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Teller deposits carry a five-dollar fee under that plan, but depositing checks through our mobile app camera is completely free and clears within one business day.",
+            "ja": "そのプランでは窓口での預け入れには5ドルの手数料がかかりますが、モバイルアプリのカメラから小切手を預け入れれば完全に無料で1営業日以内に決済されます。"
+          }
+        ],
+        "question": "What does the bank employee explain about depositing paper checks under the online plan?",
+        "question_ja": "銀行員はオンラインプランでの紙の小切手の預け入れについて何と説明していますか。",
+        "choices": [
+          "Paper checks are no longer accepted through any channel.",
+          "Branch tellers charge a fee, whereas mobile app deposits are free.",
+          "Mobile app check deposits take five business days to clear.",
+          "Clients must switch to electronic transfers instead of writing checks."
+        ],
+        "choices_ja": [
+          "どの経路でも紙の小切手は受け付けられなくなる。",
+          "支店窓口では手数料がかかるが、モバイルアプリ経由の預入は無料である。",
+          "モバイルアプリでの小切手預入は決済に5営業日かかる。",
+          "顧客は小切手の代わりに電子送金へ切り替える必要がある。"
+        ],
+        "answer": 2,
+        "explanation": "窓口預入には5ドルの手数料がかかる一方、モバイルアプリのカメラ経由なら完全無料（completely free）で1営業日以内に決済されると説明している。",
+        "key_vocab": [
+          {
+            "en": "maintenance fee",
+            "ja": "口座維持手数料",
+            "pos": "名詞句"
+          },
+          {
+            "en": "clear",
+            "ja": "（小切手などが）決済される",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did our agricultural cooperative decide to buy the shared no-till seed drill this spring?",
+            "ja": "私たちの農協は、この春に共用の不耕起播種機を購入することに決めたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We voted to lease one for two planting seasons first rather than buying it outright.",
+            "ja": "一括購入するのではなく、まずは2回の作付けシーズン分リースする方針で可決したよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Smart move. Several neighbors were nervous about whether it would handle our heavy clay soil after spring rains.",
+            "ja": "賢い判断ね。春の雨の後の重い粘土質土壌に対応できるか、近所の農家も何人か心配していたもの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly—and the dealer agreed to credit eighty percent of our lease payments toward the purchase price if we decide to keep it next year.",
+            "ja": "まさにその通り。それに販売店は、来年そのまま購入すると決めた場合、リース料の80％を購入代金に充当することに同意してくれたんだ。"
+          }
+        ],
+        "question": "Why did the cooperative choose to lease the planting machine first?",
+        "question_ja": "農協がまず播種機をリースすることを選んだのはなぜですか。",
+        "choices": [
+          "Because the local dealer refused to sell the equipment outright",
+          "Because no bank would approve a loan for cooperative machinery",
+          "Because members wanted to test how it performs in their clay soil first",
+          "Because spring rains delayed planting until next autumn"
+        ],
+        "choices_ja": [
+          "地元販売店が機材の一括販売を拒否したから",
+          "どの銀行も協同組合向け機材の融資を承認しなかったから",
+          "組合員がまず粘土質土壌での性能を試したかったから",
+          "春雨で作付けが来秋まで延期されたから"
+        ],
+        "answer": 3,
+        "explanation": "近隣の農家が春雨後の重い粘土質土壌で使えるか懸念していたことに対し、男性が「まさにその通り（Exactly）」と応じ、まず2シーズン試すためにリースを選んだと確認している。",
+        "key_vocab": [
+          {
+            "en": "outright",
+            "ja": "一括で、完全に",
+            "pos": "副詞"
+          },
+          {
+            "en": "credit toward",
+            "ja": "（支払額を）〜に充当する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sophie, you looked exhausted after yesterday's faculty curriculum meeting. Did the committee approve your linguistics seminar?",
+            "ja": "ソフィー、昨日の学部カリキュラム会議の後ひどく疲れているように見えたよ。委員会は君の言語学ゼミを承認した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They liked the syllabus, actually, but the dean asked me to merge it with Dr. Chen's phonetics lab to avoid duplicating introductory material.",
+            "ja": "実はシラバス自体は好評だったんだけど、学部長から入門内容の重複を避けるためチェン博士の音声学演習と統合してほしいと頼まれたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How do you feel about co-teaching with him?",
+            "ja": "彼と共同担当することについてはどう思っているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "At first I hesitated because it means rewriting half my assignments, yet combining our acoustic equipment with my historical corpus could make the course twice as strong.",
+            "ja": "最初は課題の半分を書き直すことになるからためらったけど、彼の音響機材と私の歴史コーパスを組み合わせれば授業の質が倍ほど高まるかもしれないわ。"
+          }
+        ],
+        "question": "What is Sophie's attitude toward merging her seminar with Dr. Chen's lab?",
+        "question_ja": "自分のゼミをチェン博士の演習と統合することに対するソフィーの態度はどうですか。",
+        "choices": [
+          "Despite the extra preparation, she sees a real academic advantage in collaborating.",
+          "She strongly opposes it and plans to withdraw her proposal.",
+          "She believes Dr. Chen's acoustic equipment is outdated for historical research.",
+          "She is relieved that she will not have to write any new assignments."
+        ],
+        "choices_ja": [
+          "追加準備はあるものの、協働に確かな学術的利点を見出している。",
+          "強く反対しており提案を取り下げる予定である。",
+          "チェン博士の音響機材は歴史研究には時代遅れだと考えている。",
+          "新しい課題を書かなくて済むことに安心している。"
+        ],
+        "answer": 1,
+        "explanation": "課題の半分を書き直す負担に最初はためらったものの、「音響機材と歴史コーパスを組み合わせれば授業が倍ほど充実するかもしれない」と前向きな学術的利点を評価している。",
+        "key_vocab": [
+          {
+            "en": "duplicate",
+            "ja": "重複させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "corpus",
+            "ja": "コーパス（言語資料データベース）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, does the express ferry to Harbor Island stop at North Pier this afternoon?",
+            "ja": "すみません、ハーバー島行きの高速フェリーは今日の午後ノースピアに停まりますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Normally yes, ma'am, but strong northerly swells have made docking at North Pier unsafe since noon, so all vessels are diverting to South Cove.",
+            "ja": "通常は停まりますが、正午から強い北うねりのためノースピアへの接岸が危険になっており、全便サウスコーブへ迂回しております。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, my hotel is right beside North Pier. How far is South Cove from there?",
+            "ja": "あら、私のホテルはノースピアのすぐ隣なんです。サウスコーブからどれくらい離れていますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "About fifteen minutes by road. Don't worry—the ferry company is running complimentary shuttle buses straight from South Cove to North Pier after every arrival.",
+            "ja": "道路で15分ほどです。ご安心ください、フェリー会社が毎便の到着後にサウスコーブからノースピアまで直通の無料シャトルバスを運行しています。"
+          }
+        ],
+        "question": "How will the woman get to North Pier after the ferry arrives?",
+        "question_ja": "女性はフェリー到着後、どのようにしてノースピアへ行きますか。",
+        "choices": [
+          "By waiting on the ferry until the northerly swells calm down",
+          "By hiring a private water taxi at the harbor ticket booth",
+          "By walking fifteen minutes along the coastal trail from South Cove",
+          "By taking a free shuttle bus provided by the ferry operator"
+        ],
+        "choices_ja": [
+          "北うねりが収まるまでフェリー上で待機して",
+          "港のチケット売場で民間の水上タクシーを借りて",
+          "サウスコーブから海岸沿いの遊歩道を15分歩いて",
+          "フェリー運航会社が提供する無料シャトルバスに乗って"
+        ],
+        "answer": 4,
+        "explanation": "フェリーはサウスコーブへ迂回着岸するが、毎便到着後にフェリー会社がノースピア直通の無料シャトルバス（complimentary shuttle buses）を運行していると説明されている。",
+        "key_vocab": [
+          {
+            "en": "swell",
+            "ja": "（海の）うねり、大波",
+            "pos": "名詞"
+          },
+          {
+            "en": "complimentary",
+            "ja": "無料の、サービスの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, why is the quarterly accounting report still sitting in the draft folder? I thought you finalized the figures on Tuesday.",
+            "ja": "ハナ、なぜ四半期会計報告書がまだ下書きフォルダに入ったままなんだい？火曜日に数字を確定したと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I did, Victor, until the regional sales office emailed a revised invoice for March shipping rebates this morning.",
+            "ja": "確定していたわ、ビクター。今朝、地域営業所から3月の配送リベートの修正請求書がメールで届くまではね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Is the difference large enough to delay today's board briefing?",
+            "ja": "今日の取締役会ブリーフィングを遅らせるほど大きな差なの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Thankfully it only affects one footnote in table four. I'm updating the spreadsheet right now and will send you the locked PDF before lunch.",
+            "ja": "幸い表4の脚注1か所に影響するだけよ。今スプレッドシートを更新していて、昼食前には確定版PDFを送るわ。"
+          }
+        ],
+        "question": "Why has Hannah not sent the final accounting report yet?",
+        "question_ja": "ハナがまだ最終会計報告書を送っていないのはなぜですか。",
+        "choices": [
+          "She is waiting for board members to approve the March shipping budget.",
+          "She had to incorporate a late invoice revision into one table footnote.",
+          "The regional sales office lost all shipping invoices from Tuesday.",
+          "Her spreadsheet software failed to export a locked PDF file."
+        ],
+        "choices_ja": [
+          "取締役が3月の配送予算を承認するのを待っているから。",
+          "遅れて届いた修正請求書を表の脚注1か所に反映させる必要があったから。",
+          "地域営業所が火曜日の配送請求書をすべて紛失したから。",
+          "表計算ソフトが確定版PDFの出力に失敗したから。"
+        ],
+        "answer": 2,
+        "explanation": "今朝届いた3月配送リベートの修正請求書を表4の脚注に反映させるため更新中であり、昼食前には送れると説明している。",
+        "key_vocab": [
+          {
+            "en": "rebate",
+            "ja": "割り戻し、リベート",
+            "pos": "名詞"
+          },
+          {
+            "en": "footnote",
+            "ja": "脚注",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Are you joining the botanical garden's Saturday lecture on fungal networks, David?",
+            "ja": "デイビッド、土曜日に植物園である菌類ネットワークの講演会に参加する？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I really wanted to, since the guest speaker wrote that famous soil ecology book. Unfortunately, my sister is flying in from Toronto at noon.",
+            "ja": "ゲスト講師があの有名な土壌生態学の本を書いた人だから本当に行きたかったんだ。残念ながら正午に姉がトロントから飛行機で着くんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What a shame! Do you want me to take notes for you?",
+            "ja": "それは残念ね！代わりにメモを取っておこうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's kind of you, though the garden's website says ticket holders can stream a recorded video of the talk for two weeks afterward, so I just bought a virtual pass.",
+            "ja": "親切にありがとう、でも植物園のサイトによるとチケット購入者は講演後2週間、録画動画を視聴できるそうだから、オンライン視聴パスを買ったんだ。"
+          }
+        ],
+        "question": "How does David plan to follow the botanical garden lecture?",
+        "question_ja": "デイビッドは植物園の講演会の内容をどのように視聴する予定ですか。",
+        "choices": [
+          "By attending the first half before heading to the airport",
+          "By borrowing detailed notes taken by the woman",
+          "By reading a summary chapter in the speaker's latest book",
+          "By watching an online recording using a virtual pass"
+        ],
+        "choices_ja": [
+          "空港へ向かう前に前半だけ出席することによって",
+          "女性が取った詳しいメモを借りることによって",
+          "講師の最新著書の要約章を読むことによって",
+          "オンライン視聴パスを使って録画動画を観ることによって"
+        ],
+        "answer": 4,
+        "explanation": "空港迎えのため現地参加できないが、講演後2週間録画動画を視聴できるオンライン視聴パスを購入した（bought a virtual pass）と述べている。",
+        "key_vocab": [
+          {
+            "en": "stream",
+            "ja": "（動画を）ストリーミング視聴する",
+            "pos": "動詞"
+          },
+          {
+            "en": "virtual pass",
+            "ja": "オンライン視聴券",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, did the neighborhood association agree to install solar path lights along Elm Creek Trail?",
+            "ja": "クレア、町内会はエルムクリーク遊歩道沿いに太陽光フットライトを設置することに同意した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Most residents supported better evening visibility, but a local wildlife group raised concerns about bright white LEDs disturbing migrating bats and moths.",
+            "ja": "住民の大半は夜間の視認性向上に賛成だったんだけど、地元の野生生物団体が明るい白色LEDが渡りコウモリや蛾を攪乱する懸念を提起したの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So did they shelve the whole project?",
+            "ja": "じゃあ計画全体をお蔵入りにしたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No—an environmental lighting consultant recommended low-wattage amber fixtures shielded downward, and both sides signed off on testing twenty lamps next month.",
+            "ja": "いいえ、環境照明コンサルタントが下向きに遮光された低ワットの琥珀色照明を勧めてくれて、双方が来月20基を試験設置することで合意したわ。"
+          }
+        ],
+        "question": "What compromise did the neighborhood association and wildlife group reach?",
+        "question_ja": "町内会と野生生物団体はどのような妥協案で合意しましたか。",
+        "choices": [
+          "Trialing twenty downward-shielded amber lights next month",
+          "Turning off all trail lights completely after nine p.m.",
+          "Using standard bright white LEDs only near residential driveways",
+          "Canceling trail lighting and widening the sidewalks instead"
+        ],
+        "choices_ja": [
+          "来月、下向き遮光の琥珀色ライトを20基試験設置すること",
+          "午後9時以降は遊歩道の照明を完全に消灯すること",
+          "住宅の車道付近にのみ通常の白色LEDを使用すること",
+          "遊歩道照明を中止し代わりに歩道を拡幅すること"
+        ],
+        "answer": 1,
+        "explanation": "野生生物への配慮から下向き遮光の低ワット琥珀色ライトを来月20基試験設置することで双方が合意した（signed off on testing twenty lamps next month）。",
+        "key_vocab": [
+          {
+            "en": "shelve",
+            "ja": "（計画などを）棚上げにする",
+            "pos": "動詞"
+          },
+          {
+            "en": "fixture",
+            "ja": "照明器具、備え付け設備",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how noisy the third-floor study lounge has gotten since they moved the coffee kiosk out there?",
+            "ja": "コーヒーキオスクが移設されてから、3階の学習ラウンジがどれだけうるさくなったか気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Tell me about it—the espresso grinder runs nonstop right when I'm trying to read journal articles.",
+            "ja": "まったくその通りだよ。学術論文を読もうとしているまさにその時にエスプレッソグラインダーがひっきりなしに動くんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I asked the building manager if they could install a glass partition, but she said fire-code rules prohibit enclosing that corridor.",
+            "ja": "建物管理者にガラス仕切りを設置できないか頼んでみたんだけど、消防法の規定でその廊下を囲うことは禁止されているんですって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Well, at least the quiet reading wing on the fifth floor reopened after carpet replacement yesterday. Let's grab desks up there.",
+            "ja": "まあ、少なくとも5階の静音閲覧棟が昨日カーペット張り替えを終えて再開したよ。上の階で席を取ろう。"
+          }
+        ],
+        "question": "Why will the management not install a glass partition on the third floor?",
+        "question_ja": "管理側が3階にガラス仕切りを設置しないのはなぜですか。",
+        "choices": [
+          "The coffee kiosk is moving back to the first floor next week.",
+          "Fire-safety regulations forbid enclosing that hallway.",
+          "The university ran out of funds after replacing carpets on the fifth floor.",
+          "Students voted to keep the third-floor lounge as a social space."
+        ],
+        "choices_ja": [
+          "コーヒーキオスクが来週1階へ戻るから。",
+          "消防法の安全規定でその廊下を仕切ることが禁じられているから。",
+          "5階のカーペット張り替え後に大学の予算が尽きたから。",
+          "学生たちが3階ラウンジを交流スペースとして残す投票をしたから。"
+        ],
+        "answer": 2,
+        "explanation": "女性が「消防法の規定でその廊下を囲うことは禁止されている（fire-code rules prohibit enclosing that corridor）」と建物管理者の回答を伝えている。",
+        "key_vocab": [
+          {
+            "en": "partition",
+            "ja": "仕切り、間仕切り",
+            "pos": "名詞"
+          },
+          {
+            "en": "fire-code",
+            "ja": "消防法・防火規定の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Emma, did your startup end up selecting the cloud analytics vendor from Boston or the one from Seattle?",
+            "ja": "エマ、君のスタートアップは結局ボストンのクラウド分析業者とシアトルの業者、どちらを選んだの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We went with the Seattle firm, even though Boston's annual subscription was nearly twenty percent cheaper.",
+            "ja": "ボストンの年間利用料のほうが20％近く安かったんだけど、シアトルの会社にしたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Twenty percent is a lot for a young company—what tipped the scale?",
+            "ja": "若い会社にとって20％は大きいね。何が決め手になったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Boston stores customer logs on third-party overseas servers, which would have complicated our European privacy audits. Seattle lets us keep encrypted data strictly inside our chosen jurisdiction.",
+            "ja": "ボストンは顧客ログを海外の第三者サーバーに保管するから、ヨーロッパのプライバシー監査が煩雑になりそうだったの。シアトルは暗号化データを私たちが選んだ管轄区域内だけに厳格に保管できるのよ。"
+          }
+        ],
+        "question": "Why did Emma's company choose the Seattle vendor despite its higher price?",
+        "question_ja": "エマの会社は価格が高いにもかかわらず、なぜシアトルの業者を選びましたか。",
+        "choices": [
+          "It offered a twenty-percent discount for European startups.",
+          "It provided faster technical support for Seattle-based clients.",
+          "It allows stricter control over where customer data is stored for privacy compliance.",
+          "The Boston vendor refused to encrypt customer transaction records."
+        ],
+        "choices_ja": [
+          "ヨーロッパのスタートアップ向けに20％割引を提供したから。",
+          "シアトル拠点の顧客向けに迅速な技術支援を提供していたから。",
+          "プライバシー法令順守のため顧客データの保管場所を厳格に管理できるから。",
+          "ボストンの業者が顧客取引記録の暗号化を拒否したから。"
+        ],
+        "answer": 3,
+        "explanation": "欧州プライバシー監査への対応のため、暗号化データを選択した管轄区域内に厳格に保管できる（keep encrypted data strictly inside our chosen jurisdiction）点が決め手となった。",
+        "key_vocab": [
+          {
+            "en": "tip the scale",
+            "ja": "決定打となる、形勢を傾ける",
+            "pos": "熟語"
+          },
+          {
+            "en": "jurisdiction",
+            "ja": "管轄区域、司法権",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "The Great Vowel Shift and English Spelling",
+        "speaker_gender": "female",
+        "passage": "Anyone learning English quickly wonders why words like \"time,\" \"house,\" and \"goose\" are spelled nothing like they sound. The main culprit is the Great Vowel Shift, a sweeping phonetic transformation that reshaped English pronunciation between the fifteenth and seventeenth centuries. Prior to this shift, Middle English long vowels sounded much closer to those of modern Italian or German: \"bite\" rhymed roughly with modern \"beet,\" and \"name\" sounded similar to \"nahm.\" Over two centuries, English speakers systematically raised their tongue positions when pronouncing long vowels, forcing the highest vowels to break into gliding two-part sounds. Crucially, this transition coincided with the introduction of printing presses to London. Early printers standardized spelling around older pronunciations just as spoken English was shifting beneath their feet—permanently freezing centuries-old sound habits onto modern pages.",
+        "passage_ja": "英語を学ぶ人は誰でも、なぜ time、house、goose のような単語の綴りが発音とまったく一致しないのかすぐに疑問に思う。最大の要因は大母音推移であり、15世紀から17世紀にかけて英語の発音を一変させた大規模な音声変化である。この推移以前の中英語の長母音は現代のイタリア語やドイツ語にずっと近く、bite は現代の beet に近い響きで、name は「ナーム」に似ていた。2世紀にわたり、英語話者は長母音を発音する際の舌の位置を体系的に上方へ引き上げ、すでに最も高い位置にあった母音は滑らかに移行する二重母音へと変化した。決定的に重要なのは、この移行がロンドンへの印刷機の導入と時期が重なったことである。初期の印刷業者は、まさに話し言葉の英語が変化しつつあった時期に古い発音に基づいて綴りを標準化したため、何世紀も前の発音習慣が現代の紙面上に永久に固定されてしまったのである。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "According to the passage, how did Middle English long vowels differ from modern English ones?",
+            "question_ja": "この話によると、中英語の長母音は現代英語のものとどう異なっていましたか。",
+            "choices": [
+              "They were never written down before the seventeenth century.",
+              "They were pronounced much more like vowels in modern Italian or German.",
+              "They sounded identical to modern gliding two-part vowels.",
+              "They were used only by London printing press operators."
+            ],
+            "choices_ja": [
+              "17世紀以前には一度も文字で書き記されなかった。",
+              "現代のイタリア語やドイツ語の母音にずっと近い発音だった。",
+              "現代の滑らかな二重母音とまったく同じ音だった。",
+              "ロンドンの印刷機作業員によってのみ使われていた。"
+            ],
+            "answer": 2,
+            "explanation": "大母音推移以前の中英語の長母音は「現代のイタリア語やドイツ語のものにずっと近かった（sounded much closer to those of modern Italian or German）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "culprit",
+                "ja": "原因、元凶（本来は犯人）",
+                "pos": "名詞"
+              },
+              {
+                "en": "coincide with",
+                "ja": "〜と同時に起こる、時期が重なる",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "Why did early printing presses contribute to the mismatch between English spelling and pronunciation?",
+            "question_ja": "初期の印刷機はなぜ英語の綴りと発音の不一致を招いたのですか。",
+            "choices": [
+              "Printers deliberately invented silent letters to fill extra space on pages.",
+              "Printers refused to update dictionaries after the eighteenth century.",
+              "Printing presses could not reproduce Italian or German accent marks.",
+              "Printers fixed spelling based on older pronunciations while speech continued changing."
+            ],
+            "choices_ja": [
+              "印刷業者がページの余白を埋めるため意図的に黙字を作ったから。",
+              "印刷業者が18世紀以降に辞典を更新するのを拒否したから。",
+              "印刷機がイタリア語やドイツ語のアクセント記号を再現できなかったから。",
+              "話し言葉が変化し続けるなか、印刷業者が古い発音に基づき綴りを固定化したから。"
+            ],
+            "answer": 4,
+            "explanation": "印刷業者が「話し言葉の英語が変化しつつあった時期に古い発音に基づいて綴りを標準化した（standardized spelling around older pronunciations just as spoken English was shifting）」ことが原因。",
+            "key_vocab": [
+              {
+                "en": "standardize",
+                "ja": "標準化する",
+                "pos": "動詞"
+              },
+              {
+                "en": "freeze",
+                "ja": "固定化する、凍結する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Post-Glacial Rebound in Scandinavia",
+        "speaker_gender": "male",
+        "passage": "While coastal cities across the globe race to build seawalls against rising oceans, harbors along the northern Gulf of Bothnia between Sweden and Finland face the exact opposite geological puzzle: their shorelines are steadily climbing out of the sea. This striking phenomenon, known as post-glacial isostatic rebound, is a slow-motion echo of the last Ice Age. Twenty thousand years ago, an ice sheet more than three kilometers thick weighed heavily upon northern Europe, depressing Earth's rigid crust into the pliable mantle rock beneath it. Although the ice vanished roughly ten thousand years ago, the viscous mantle flows back extraordinarily slowly. Today, parts of the Swedish coast still rise nearly one centimeter every year, forcing local towns to dredge boat channels repeatedly and periodically relocate piers farther toward the receding waterline.",
+        "passage_ja": "世界中の沿岸都市が海面上昇に対抗して防潮堤建設を急ぐなか、スウェーデンとフィンランドに挟まれたボスニア湾北部の港町はまったく正反対の地質学的難題に直面している。海岸線が着実に海から隆起し続けているのである。氷河性地殻均衡回復（ポスト氷河リバウンド）と呼ばれるこの顕著な現象は、最終氷期のスローモーションの残響である。2万年前、厚さ3キロを超える氷床が北欧に重くのしかかり、地球の硬い地殻をその下にある柔軟なマントル岩石へと押し沈めた。氷は約1万年前に消失したものの、粘性の高いマントルの戻り流動は途方もなく緩やかである。現在もスウェーデン沿岸の一部は毎年約1センチ隆起し続けており、地元の町は航路の浚渫を繰り返し、後退する水際へ向かって桟橋を定期的に移設せざるを得なくなっている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What causes the northern Gulf of Bothnia coastline to rise out of the sea?",
+            "question_ja": "ボスニア湾北部の海岸線が海から隆起している原因は何ですか。",
+            "choices": [
+              "Earth's crust slowly springing back after ancient ice sheets melted away",
+              "Underwater volcanic eruptions pushing new lava upward",
+              "Rapid evaporation lowering sea levels across northern Europe",
+              "Heavy sediment carried into the gulf by Swedish rivers"
+            ],
+            "choices_ja": [
+              "古代の氷床が融解した後、地球の地殻がゆっくりと跳ね返っていること",
+              "海底火山の噴火が新たな溶岩を押し上げていること",
+              "急速な蒸発により北欧全体の海面が低下していること",
+              "スウェーデンの河川が大量の堆積物を湾内へ運んでいること"
+            ],
+            "answer": 1,
+            "explanation": "2万年前に厚さ3km超の氷床に押し沈められた地殻が、氷の消失後、粘性の高いマントルの緩やかな戻り流動によって今なおゆっくり隆起している（post-glacial isostatic rebound）。",
+            "key_vocab": [
+              {
+                "en": "pliable",
+                "ja": "柔軟な、曲がりやすい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "viscous",
+                "ja": "粘性の高い、どろどろした",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What practical challenge does this land rise create for local coastal towns?",
+            "question_ja": "この地盤隆起は地元の沿岸の町にどのような実務的課題をもたらしていますか。",
+            "choices": [
+              "They must build taller seawalls to hold back winter storms.",
+              "They cannot construct concrete foundations on soft mantle rock.",
+              "They frequently need to deepen boat channels and move piers outward.",
+              "They have lost access to freshwater fisheries along the gulf."
+            ],
+            "choices_ja": [
+              "冬の嵐を防ぐためより高い防潮堤を建設しなければならない。",
+              "柔らかいマントル岩の上にコンクリート基礎を建てられない。",
+              "航路を頻繁に浚渫して深くし、桟橋を外側へ移設する必要がある。",
+              "湾沿いの淡水漁場へのアクセスを失った。"
+            ],
+            "answer": 3,
+            "explanation": "毎年約1cm隆起するため、「地元の町は航路の浚渫（dredge boat channels）を繰り返し、後退する水際へ桟橋を定期的に移設する（relocate piers）」必要に迫られている。",
+            "key_vocab": [
+              {
+                "en": "dredge",
+                "ja": "（航路や川底を）浚渫する、さらって深くする",
+                "pos": "動詞"
+              },
+              {
+                "en": "receding",
+                "ja": "後退していく",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Underground Fungal Networks and Crop Resilience",
+        "speaker_gender": "female",
+        "passage": "For much of the twentieth century, commercial agriculture treated farm soil mainly as an inert sponge meant to hold synthetic fertilizers and irrigation water around plant roots. Recent discoveries in rhizosphere ecology have overturned that mechanical view. Beneath healthy cropland thrives an intricate web of symbiotic fungi that wrap around—and even penetrate—crop roots. Because these fungal threads are far thinner than plant root hairs, they can squeeze into microscopic soil pores to extract locked-up phosphorus and trace minerals inaccessible to crops alone. Even more remarkably, laboratory experiments demonstrate that when aphids attack one tomato plant linked to a shared fungal network, chemical warning signals travel through the underground threads to neighboring plants, prompting them to boost their own defensive enzymes before the insects even arrive.",
+        "passage_ja": "20世紀の大半を通じて、商業農業は農地の土壌を主に化学肥料や灌漑用水を植物の根の周りに保持するための不活性なスポンジのように扱ってきた。近年の根圏生態学の発見はその機械的見方を覆している。健全な農地の下には、作物の根を包み込み、さらには内部へ入り込む精巧な共生菌ネットワークが繁栄している。これらの菌糸は植物の根毛よりはるかに細いため、微細な土壌孔隙に入り込み、作物単独では到達できない固定化されたリンや微量ミネラルを抽出できる。さらに驚くべきことに、共有の菌類ネットワークでつながったトマト株の1つがアブラムシに襲われると、化学的な警告信号が地下の菌糸を通って隣接株へ伝わり、昆虫が到達する前から防御酵素の産生を高めることが実験で実証されている。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why are symbiotic fungi able to gather minerals that crop roots cannot reach on their own?",
+            "question_ja": "共生菌はなぜ作物の根単独では届かないミネラルを収集できるのですか。",
+            "choices": [
+              "They convert aphids into organic phosphorus near tomato stems.",
+              "They dissolve synthetic fertilizers using acidic rainfall.",
+              "They grow directly above ground to absorb atmospheric nitrogen.",
+              "Their threads are thin enough to enter tiny soil pores."
+            ],
+            "choices_ja": [
+              "トマトの茎付近でアブラムシを有機リンに変換するから。",
+              "酸性雨を利用して化学肥料を溶解するから。",
+              "地上に直接伸びて大気中の窒素を吸収するから。",
+              "菌糸が極めて細く微細な土壌の隙間に入り込めるから。"
+            ],
+            "answer": 4,
+            "explanation": "「菌糸が植物の根毛よりはるかに細いため微細な土壌孔隙に入り込める（far thinner than plant root hairs, they can squeeze into microscopic soil pores）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "inert",
+                "ja": "不活性な、反応しない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "symbiotic",
+                "ja": "共生の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What did laboratory experiments with tomato plants reveal about shared fungal networks?",
+            "question_ja": "トマト株を用いた実験は、共有された菌類ネットワークについて何を明らかにしましたか。",
+            "choices": [
+              "Fungal threads physically block aphids from climbing plant stems.",
+              "Connected plants can receive chemical warnings and activate defenses early.",
+              "Tomatoes grown without fungi produce sweeter fruit during droughts.",
+              "Fungi sever connections with any plant damaged by insects."
+            ],
+            "choices_ja": [
+              "菌糸がアブラムシが茎を登るのを物理的に阻止すること。",
+              "つながった植物が化学的警告を受け取り早期に防御を活性化できること。",
+              "菌類なしで育てたトマトは干ばつ時により甘い果実をつけること。",
+              "菌類は昆虫に傷つけられた植物との接続を切断すること。"
+            ],
+            "answer": 2,
+            "explanation": "アブラムシに襲われた株から地下の菌糸を通じて隣接株へ化学的警告信号が伝わり、虫が到達する前に防御酵素を増強させることが判明している。",
+            "key_vocab": [
+              {
+                "en": "defensive enzyme",
+                "ja": "防御酵素",
+                "pos": "名詞句"
+              },
+              {
+                "en": "pore",
+                "ja": "孔、微細な隙間",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Behavioral Traps in Modern Consumer Credit",
+        "speaker_gender": "male",
+        "passage": "Standard economic theory assumes that borrowers carefully compare interest rates and repay debts whenever they have the cash to do so. Behavioral economists, however, have documented how subtle design features on billing statements routinely steer consumers into expensive mistakes. A prominent example is the \"minimum payment anchor\" printed prominently on monthly credit-card bills. Controlled experiments show that when statements highlight a small minimum due—say, thirty dollars on a thousand-dollar balance—borrowers unconsciously treat that number as a reasonable benchmark, paying significantly less each month than identical cardholders whose statements display no minimum figure at all. Although regulators in several countries now require issuers to print warnings showing how many years minimum payments will take, researchers find that automatic partial-payment defaults still quietly drain billions of dollars in avoidable interest every year.",
+        "passage_ja": "標準的な経済理論は、借り手が金利を慎重に比較し、現金があれば常に債務を返済すると仮定している。しかし行動経済学者たちは、請求書上の繊細な設計要素がいかに消費者を日常的に高くつく過ちへ誘導するかを実証してきた。代表的な例が、毎月のクレジットカード請求書に目立つように記載される「最低支払額アンカー」である。対照実験によれば、1000ドルの残高に対して30ドルといった少額の最低支払額が強調表示されると、借り手は無意識のうちにその金額を妥当な基準とみなし、最低額の表示がない同条件のカード保有者より毎月の返済額が大幅に少なくなる。複数の国で規制当局が現在、最低返済では完済に何年かかるかを示す警告文の記載を義務付けているものの、自動部分返済の初期設定が今なお毎年何十億ドルもの回避可能な利息を静かに吸い上げていると研究者たちは指摘している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What did controlled experiments reveal about printing a small minimum payment on credit-card bills?",
+            "question_ja": "クレジットカード請求書に少額の最低支払額を記載することについて、対照実験は何を明らかにしましたか。",
+            "choices": [
+              "It encourages cardholders to pay off their entire balance immediately.",
+              "It confuses older borrowers into missing their payment deadlines.",
+              "It acts as a mental benchmark that leads borrowers to pay less each month.",
+              "It has no measurable impact once interest rates are printed nearby."
+            ],
+            "choices_ja": [
+              "カード保有者に残高全額を即座に完済するよう促すこと。",
+              "高齢の借り手を混乱させ支払期限を逃させること。",
+              "心理的基準（アンカー）として働き借り手の毎月の返済額を減らすこと。",
+              "近くに金利が記載されていれば測定可能な影響はないこと。"
+            ],
+            "answer": 3,
+            "explanation": "少額の最低支払額が目立つように記載されると、借り手は無意識にそれを妥当な基準（benchmark）とみなし、表示がない場合より毎月の返済額が大幅に少なくなる。",
+            "key_vocab": [
+              {
+                "en": "benchmark",
+                "ja": "基準、目安",
+                "pos": "名詞"
+              },
+              {
+                "en": "issuer",
+                "ja": "（カード・債券などの）発行会社",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "Why do borrowers still pay billions in avoidable interest despite new regulatory warnings?",
+            "question_ja": "新たな規制上の警告表示があるにもかかわらず、借り手が依然として何十億ドルもの回避可能な利息を払っているのはなぜですか。",
+            "choices": [
+              "Automatic partial-payment default settings continue to encourage slow repayment.",
+              "Card issuers stopped sending monthly billing statements entirely.",
+              "Regulators exempted online shopping apps from displaying interest rates.",
+              "Consumers rarely receive enough cash to make minimum monthly payments."
+            ],
+            "choices_ja": [
+              "自動部分返済の初期設定が緩やかな返済を促し続けているから。",
+              "カード会社が月次請求書の送付を完全にやめたから。",
+              "規制当局がオンラインショッピングアプリへの金利表示を免除したから。",
+              "消費者が毎月の最低支払額を払うのに十分な現金をめったに得ないから。"
+            ],
+            "answer": 1,
+            "explanation": "末尾で「自動部分返済の初期設定（automatic partial-payment defaults）が今なお毎年何十億ドルもの回避可能な利息を静かに吸い上げている」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "default",
+                "ja": "初期設定（文脈により債務不履行）",
+                "pos": "名詞"
+              },
+              {
+                "en": "drain",
+                "ja": "（資金・資源を）吸い上げる、枯渇させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Drilling Ancient Ice Cores in East Antarctica",
+        "speaker_gender": "female",
+        "passage": "High on the East Antarctic plateau, where winter temperatures plunge below minus seventy degrees Celsius, international teams are drilling nearly three kilometers down to bedrock to retrieve the oldest continuous ice record ever recovered. Each annual layer of compressed snowfall traps minuscule bubbles of ancient air alongside windblown volcanic ash and dust. Analyzing those air pockets provides direct samples of Earth's past atmosphere—something tree rings and ocean sediments can only estimate indirectly. Scientists are especially eager to reach ice dating back one and a half million years. Around one million years ago, Earth's glacial cycles mysteriously shifted from occurring every forty-one thousand years to every one hundred thousand years. Researchers hope trapped greenhouse gas levels inside these ultra-old basal ice layers will finally solve that enduring climate riddle.",
+        "passage_ja": "冬の気温が氷点下70度を下回る東南極氷床の高原で、国際チームがこれまで採取された中で最古の連続氷床記録を取り出すため、岩盤まで約3キロメートルの掘削を行っている。圧縮された毎年の積雪層には、風で運ばれた火山灰や塵とともに古代の空気の極小気泡が閉じ込められている。これらの気泡を分析すれば過去の地球大気の直接標本が得られる――これは年輪や海洋堆積物では間接的にしか推定できないものである。科学者たちが特に到達を熱望しているのは150万年前の氷だ。約100万年前、地球の氷期サイクルは謎めいたことに4万1000年周期から10万年周期へと変化した。研究者たちは、この極めて古い基底部氷層に閉じ込められた温室効果ガス濃度が、この長年の気候の謎をついに解き明かしてくれると期待している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What unique advantage do Antarctic ice cores have over tree rings and ocean sediments?",
+            "question_ja": "南極の氷床コアは、年輪や海洋堆積物と比べてどのような独自の利点がありますか。",
+            "choices": [
+              "They contain direct physical samples of ancient atmospheric air.",
+              "They are far cheaper and faster to collect during winter months.",
+              "They record local earthquake activity beneath Antarctic bedrock.",
+              "They preserve intact fossils of ancient Antarctic rainforest plants."
+            ],
+            "choices_ja": [
+              "古代の大気そのものの直接的な物理標本を含んでいること。",
+              "冬期にずっと安価かつ迅速に採取できること。",
+              "南極岩盤下の局地的な地震活動を記録していること。",
+              "古代南極の熱帯雨林植物の完全な化石を保存していること。"
+            ],
+            "answer": 1,
+            "explanation": "気泡の分析により「過去の地球大気の直接標本が得られる（provides direct samples of Earth's past atmosphere）」点が、間接推定しかできない年輪や海洋堆積物に対する独自利点である。",
+            "key_vocab": [
+              {
+                "en": "minuscule",
+                "ja": "極めて小さい、極微の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "bedrock",
+                "ja": "岩盤、基盤岩",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What long-standing mystery do scientists hope the 1.5-million-year-old ice will clarify?",
+            "question_ja": "科学者たちは150万年前の氷によってどのような長年の謎を解明したいと考えていますか。",
+            "choices": [
+              "Why Antarctic winters dropped below minus seventy degrees",
+              "How volcanic ash travels from the northern hemisphere to Antarctica",
+              "Why Earth's ice-age cycles changed from 41,000-year to 100,000-year intervals",
+              "When the East Antarctic plateau first rose above sea level"
+            ],
+            "choices_ja": [
+              "なぜ南極の冬が氷点下70度を下回るようになったのか",
+              "火山灰がどのように北半球から南極へ運ばれるのか",
+              "なぜ地球の氷期サイクルが4万1000年周期から10万年周期へ変わったのか",
+              "東南極高原がいつ初めて海面上に隆起したのか"
+            ],
+            "answer": 3,
+            "explanation": "約100万年前に氷期サイクルが4万1000年周期から10万年周期へ変化した謎（enduring climate riddle）の解明を目指している。",
+            "key_vocab": [
+              {
+                "en": "glacial cycle",
+                "ja": "氷期サイクル",
+                "pos": "名詞句"
+              },
+              {
+                "en": "enduring",
+                "ja": "長年続く、永続的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Whistled Languages Across Mountain Valleys",
+        "speaker_gender": "male",
+        "passage": "Long before mobile towers reached steep mountain ravines, shepherds and villagers in places such as the Canary Islands, northern Turkey, and southern Mexico developed an ingenious acoustic adaptation: whistled speech. Rather than using a limited set of fixed codes, whistled languages translate the actual syllables, pitch contours, and rhythm of a local spoken tongue into piercing whistle frequencies. Because narrow whistle tones cut cleanly through background wind and rustling foliage, messages can remain intelligible across valleys more than three kilometers wide—roughly ten times farther than shouted speech. Neuroimaging studies of fluent whistlers on La Gomera Island have revealed something extraordinary: while listening to whistled sentences, their brains activate the exact same left-hemisphere language regions used for ordinary spoken conversation, proving that human speech processing adapts flexibly to remarkably different acoustic signals.",
+        "passage_ja": "携帯電話基地局が険しい山間の渓谷に届くずっと以前、カナリア諸島、トルコ北部、メキシコ南部などの羊飼いや村人たちは巧妙な音響的適応――口笛言語――を発展させた。限られた固定コードを使うのではなく、口笛言語は地元の話し言葉の実際の音節、音高曲線、リズムを鋭く通る口笛の周波数へと変換する。狭い帯域の口笛音は背景の風や木々のざわめきを鮮やかに突き抜けるため、メッセージは幅3キロ以上の渓谷を越えても理解可能であり、大声の叫びの約10倍の距離に届く。ラ・ゴメラ島の熟練した口笛話者に対する脳画像研究は驚くべき事実を明らかにした。口笛の文を聞いているとき、彼らの脳は通常の話し言葉の会話に使われるのとまったく同じ左半球の言語野を活性化させており、人間の言語処理が極めて異なる音響信号にも柔軟に適応できることを証明している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How do whistled languages differ from simple signaling codes?",
+            "question_ja": "口笛言語は単純な合図コードとどのように異なりますか。",
+            "choices": [
+              "They are understood only by shepherds raising mountain sheep.",
+              "They can only be heard over short distances inside quiet villages.",
+              "They rely on wooden flutes rather than human lips.",
+              "They encode the actual syllables and rhythm of a spoken language."
+            ],
+            "choices_ja": [
+              "山の羊を飼う羊飼いだけにしか理解されない。",
+              "静かな村の中の短距離でしか聞こえない。",
+              "人間の唇ではなく木製の笛に依存している。",
+              "話し言葉の実際の音節やリズムをそのまま変換して伝える。"
+            ],
+            "answer": 4,
+            "explanation": "限られた固定コードではなく「地元の話し言葉の実際の音節、音高曲線、リズムを口笛周波数に変換する（translate the actual syllables, pitch contours, and rhythm of a local spoken tongue）」点が特徴。",
+            "key_vocab": [
+              {
+                "en": "pitch contour",
+                "ja": "音高曲線、イントネーションの抑揚",
+                "pos": "名詞句"
+              },
+              {
+                "en": "intelligible",
+                "ja": "理解できる、聞き取れる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What did brain-imaging studies on La Gomera Island demonstrate?",
+            "question_ja": "ラ・ゴメラ島での脳画像研究は何を実証しましたか。",
+            "choices": [
+              "Whistled speech is processed solely in the brain's musical memory centers.",
+              "Listening to whistled sentences activates the same language regions as ordinary speech.",
+              "Adults cannot learn to recognize whistled vowels after childhood.",
+              "Wind noise prevents the left hemisphere from decoding whistled rhythm."
+            ],
+            "choices_ja": [
+              "口笛言語は脳の音楽記憶中枢のみで処理されること。",
+              "口笛の文を聞くと通常の話し言葉と同じ言語野が活性化すること。",
+              "大人は子ども時代を過ぎると口笛の母音を聞き分けられないこと。",
+              "風雑音が左半球による口笛リズムの解読を妨げること。"
+            ],
+            "answer": 2,
+            "explanation": "口笛の文を聞いているとき「通常の話し言葉の会話に使われるのとまったく同じ左半球言語野を活性化させる（activate the exact same left-hemisphere language regions used for ordinary spoken conversation）」ことが実証された。",
+            "key_vocab": [
+              {
+                "en": "hemisphere",
+                "ja": "（大脳・地球の）半球",
+                "pos": "名詞"
+              },
+              {
+                "en": "rustling",
+                "ja": "ざわめく、かさかさ鳴る",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a high school mathematics teacher who wants to attend a weekend professional workshop on teaching personal finance. Your school district has already agreed to reimburse your registration fee, and you need a certificate of completion afterward.",
+        "situation_ja": "あなたは高校の数学教師で、週末に開催される個人金融指導の専門研修ワークショップに参加したいと考えています。学区はすでに参加登録費を事後精算することに同意しており、修了後に修了証明書が必要です。",
+        "question": "What must you do when registering?",
+        "question_ja": "登録する際に何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Regional Educators Financial Literacy Workshop registration line. Standard weekend attendance is free for public-school teachers, though it does not include graded assessment or official continuing-education certificates. Educators seeking a verified certificate for district credit must select the Accredited Track, which carries a forty-five-dollar processing fee payable at checkout. Please note that while school districts frequently reimburse participants afterward, we cannot invoice school offices directly—you must pay upfront with a personal card and download the itemized receipt from your account dashboard. Accredited Track spaces close this Friday at five p.m.",
+        "announcement_ja": "地域教育者向け金融リテラシーワークショップ登録案内へようこそ。公立学校教員向けの通常週末参加は無料ですが、採点付き評価や公式の継続教育修了証明書は含まれません。学区単位用の公式証明書を必要とする教員の方は「認定トラック（Accredited Track）」を選択する必要があり、会計時に45ドルの手続き費用がかかります。多くの学区が事後精算を行っていますが、当方から学校事務所へ直接請求書を発行することはできませんので、個人カードで先に決済し、アカウント画面から明細付き領収書をダウンロードしてください。認定トラックの申込締切は今週金曜午後5時です。",
+        "choices": [
+          "Register for the free standard attendance track and request a certificate later.",
+          "Ask the workshop organizers to send an invoice directly to your school district.",
+          "Enroll in the Accredited Track by Friday and pay upfront with a personal card.",
+          "Submit your district reimbursement form before downloading the syllabus."
+        ],
+        "choices_ja": [
+          "無料の通常参加トラックに登録し後から証明書を請求する。",
+          "ワークショップ主催者へ学区宛ての直接請求書送付を依頼する。",
+          "金曜までに認定トラックへ申し込み個人カードで事前決済する。",
+          "シラバスをダウンロードする前に学区の精算申請書を提出する。"
+        ],
+        "answer": 3,
+        "explanation": "修了証明書が必要なので45ドルの認定トラック（Accredited Track）を金曜午後5時までに選ぶ必要があり、学区への直接請求は不可のため個人カードで事前決済して明細領収書をダウンロードする必要がある。",
+        "key_vocab": [
+          {
+            "en": "reimburse",
+            "ja": "（立替金を）払い戻す、精算する",
+            "pos": "動詞"
+          },
+          {
+            "en": "itemized receipt",
+            "ja": "明細付き領収書",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You run a mid-sized organic vegetable farm and want to apply for the prefecture's new soil-carbon testing grant. You switched to minimal tillage three years ago and already have last year's standard nutrient soil report.",
+        "situation_ja": "あなたは中規模の有機野菜農場を経営しており、県の新しい土壌炭素検査助成金に応募したいと考えています。3年前に最小限耕起へ移行しており、昨年の通常栄養素土壌分析報告書はすでに持っています。",
+        "question": "What should you arrange before submitting your grant application?",
+        "question_ja": "助成金申請書を提出する前に何を手配すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for contacting the Prefectural Regenerative Soil Grant Program. Farms of at least two hectares that have practiced minimal tillage or cover cropping for a minimum of two seasons are eligible to receive up to seventy percent cost coverage for deep soil-carbon verification. Please note that routine agricultural nutrient tests—which measure surface nitrogen and pH only—do not qualify as baseline documentation for this grant. Applicants must first schedule a certified technician from our approved laboratory list to collect thirty-centimeter core samples before uploading their application forms. To view certified sampling dates in your district, press two or visit our agricultural portal.",
+        "announcement_ja": "県・環境再生土壌助成金プログラムにお問い合わせいただきありがとうございます。最小限耕起または被覆作物を2シーズン以上実践している2ヘクタール以上の農場は、深層土壌炭素検証費用の最大70％の助成対象となります。なお、表層の窒素とpHのみを測定する通常の農業用栄養素検査は、本助成金の基準資料としては認められませんのでご注意ください。申請者は申請書をアップロードする前に、まず当県の認定検査機関リストから認定技術者を手配し、深さ30センチのコア試料を採取してもらう必要があります。お住まいの地区の認定採取日程を確認するには2番を押すか、農業ポータルをご覧ください。",
+        "choices": [
+          "Upload last year's nutrient soil report as your baseline document.",
+          "Book a certified technician to take thirty-centimeter soil core samples first.",
+          "Wait one more planting season so you meet the minimum tillage requirement.",
+          "Submit the online form now and mail surface soil bags afterward."
+        ],
+        "choices_ja": [
+          "昨年の栄養素土壌報告書を基準資料としてアップロードする。",
+          "まず認定技術者を予約して深さ30センチの土壌コア試料を採取してもらう。",
+          "最小限耕起の要件を満たすためもう1作付けシーズン待つ。",
+          "今オンライン申請書を提出し後から表層土の袋を郵送する。"
+        ],
+        "answer": 2,
+        "explanation": "通常の栄養素報告書は基準資料として認められず、申請書アップロード前に認定検査機関の技術者を手配して30cmのコア試料を採取してもらう必要がある。",
+        "key_vocab": [
+          {
+            "en": "baseline documentation",
+            "ja": "基準資料、ベースライン文書",
+            "pos": "名詞句"
+          },
+          {
+            "en": "eligible",
+            "ja": "資格がある、対象となる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are an undergraduate linguistics student participating in a paid speech-recording experiment at the campus phonetics lab tomorrow afternoon. You have a mild cold today, though you do not have a fever.",
+        "situation_ja": "あなたは言語学専攻の学部生で、明日の午後キャンパス音声学研究室で行われる有償の音声録音実験に参加する予定です。今日軽い風邪を引いていますが、発熱はありません。",
+        "question": "What should you do right now?",
+        "question_ja": "あなたは今すぐ何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is a reminder message from the University Phonetics Laboratory regarding tomorrow's vowel-acoustics study. Please arrive ten minutes early at Room 408 and avoid drinking iced beverages right before your session. Because our microphones measure subtle nasal resonance and vocal-cord vibration, participants experiencing even mild congestion, a sore throat, or a common cold cannot be recorded—even without a fever—as altered airflow skews the acoustic data. If you have any cold symptoms today, please do not cancel your slot entirely; instead, email our lab coordinator before six p.m. today so we can reschedule you into next week's reserve sessions without forfeiting your participation stipend.",
+        "announcement_ja": "こんにちは、大学音声学研究室より明日の母音音響研究に関するリマインド連絡です。開始10分前に408号室へお越しいただき、セッション直前の冷たい飲み物は控えてください。当研究室のマイクは繊細な鼻腔共鳴や声帯振動を測定するため、発熱がなくても軽い鼻づまり、喉の痛み、普通の風邪症状がある参加者は、気流の変化が音響データを歪めるため録音できません。本日何らかの風邪症状がある場合は、予約枠を完全にキャンセルするのではなく、参加謝礼を失わずに来週の予備セッションへ振り替えられるよう、本日午後6時までに研究室コーディネーターへメールでご連絡ください。",
+        "choices": [
+          "Attend tomorrow's session as planned since you do not have a fever.",
+          "Cancel your participation completely and give up the stipend.",
+          "Arrive ten minutes early tomorrow and drink warm tea before entering Room 408.",
+          "Email the lab coordinator before six p.m. today to move to next week's session."
+        ],
+        "choices_ja": [
+          "発熱はないので予定通り明日のセッションに出席する。",
+          "参加を完全にキャンセルして謝礼を辞退する。",
+          "明日10分前に到着し408号室に入る前に温かいお茶を飲む。",
+          "来週のセッションへ振り替えるため本日午後6時までにコーディネーターへメールする。"
+        ],
+        "answer": 4,
+        "explanation": "発熱がなくても軽い風邪症状があれば録音不可。完全キャンセルせず、謝礼を維持したまま来週の予備枠へ振り替えるため本日午後6時までにコーディネーターへメールする必要がある。",
+        "key_vocab": [
+          {
+            "en": "forfeit",
+            "ja": "（権利・報酬などを）失う、没収される",
+            "pos": "動詞"
+          },
+          {
+            "en": "stipend",
+            "ja": "謝礼、手当",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You booked a guided glacier-view boat tour in a northern fjord for tomorrow at ten a.m. You brought a regular rain jacket and sneakers, and you want to bring your large camera tripod onboard.",
+        "situation_ja": "あなたは明朝10時の北部フィヨルド氷河観覧ガイド付きボートツアーを予約しています。通常のレインジャケットとスニーカーを持参しており、大型カメラ用三脚も船内に持ち込みたいと考えています。",
+        "question": "What should you keep in mind before boarding tomorrow?",
+        "question_ja": "明日乗船する前に何を念頭に置いておくべきですか。",
+        "speaker_gender": "male",
+        "announcement": "This is an automated pre-departure update from Fjord Marine Expeditions for tomorrow's ten a.m. glacier research cruise. Although town forecasts predict mild temperatures, air currents coming off the ice face make the open deck feel near freezing, so windproof thermal layers and water-resistant boots are strongly advised; insulated flotation suits are available to borrow free of charge at Pier Three starting at nine fifteen. Please also note that for passenger safety on wet decks, full-sized camera tripods are prohibited aboard the vessel, though handheld stabilizers and compact monopods are permitted. Free storage lockers for restricted gear are located inside the pier check-in lounge.",
+        "announcement_ja": "フィヨルド海洋探検社より、明朝10時発の氷河調査クルーズの出発前自動案内です。町の予報は穏やかな気温ですが、氷壁から吹き下ろす気流により屋外デッキは氷点下近くの体感温度になるため、防風保温着と防水ブーツを強くお勧めします。防寒浮力スーツは午前9時15分から第3桟橋にて無料で貸し出しております。また濡れたデッキでの乗客安全のため、大型カメラ三脚の船内持ち込みは禁止されていますが、手持ちスタビライザーや小型一脚は許可されています。持ち込み制限機材の無料ロッカーは桟橋のチェックインラウンジ内にございます。",
+        "choices": [
+          "Leave your large tripod in a free pier locker and consider borrowing a thermal suit.",
+          "Bring your tripod onboard as long as you keep it folded on the open deck.",
+          "Purchase an insulated flotation suit at Pier Three before nine fifteen.",
+          "Wear only a light rain jacket because town temperatures are forecast to be mild."
+        ],
+        "choices_ja": [
+          "大型三脚は桟橋の無料ロッカーに預け、防寒スーツの無料貸出利用を検討する。",
+          "屋外デッキで折りたたんでおけば大型三脚を船内へ持ち込む。",
+          "午前9時15分前に第3桟橋で防寒浮力スーツを購入する。",
+          "町の気温は穏やか予報なので軽いレインジャケットだけで参加する。"
+        ],
+        "answer": 1,
+        "explanation": "大型三脚は船内持込禁止のためチェックインラウンジの無料ロッカーに預ける必要があり、また氷壁からの気流で非常に寒いため第3桟橋で無料の防寒浮力スーツを借りるのが適切。",
+        "key_vocab": [
+          {
+            "en": "flotation suit",
+            "ja": "防寒浮力スーツ",
+            "pos": "名詞句"
+          },
+          {
+            "en": "prohibited",
+            "ja": "禁止されている",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a university student opening your first investment savings account at a local brokerage. You want to attend an in-person beginner orientation session this Thursday evening, and you already have your passport with you.",
+        "situation_ja": "あなたは大学生で、地元の証券会社で初めて投資積立口座を開設しようとしています。今週木曜夕方の対面初心者オリエンテーションに参加したいと考えており、パスポートはすでに手元にあります。",
+        "question": "What else must you bring or prepare for Thursday evening?",
+        "question_ja": "木曜夕方のために他に何を持参または準備する必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for registering with Horizon Community Brokerage. Our in-person New Investor Orientation takes place every Thursday from six thirty to eight p.m. in our downtown seminar room. Walk-in guests may listen to the general talk on index funds and fee structures, but anyone wishing to complete account activation on the spot must complete two steps beforehand. First, bring two forms of identification: a government photo ID such as a passport, plus a separate proof of current residential address—such as a utility bill or university dormitory contract dated within ninety days. Second, submit our digital risk-profile questionnaire online at least two hours prior to arrival, as paper forms are no longer processed at evening sessions.",
+        "announcement_ja": "ホライズン・コミュニティ証券へのご登録ありがとうございます。対面式「新規投資家オリエンテーション」は毎週木曜日の午後6時30分から8時まで、中心街のセミナールームで開催しています。予約なしでもインデックスファンドや手数料体系の一般講話は聴講できますが、その場で口座有効化まで完了したい方は事前に2つの準備が必要です。第一に、パスポートなどの公的顔写真付き身分証に加え、90日以内に発行された公共料金請求書や大学寮契約書など現住所証明書類の計2点をご持参ください。第二に、夕方の回では紙の申込書を扱わなくなったため、到着の少なくとも2時間前までにオンラインでリスク許容度アンケートを送信してください。",
+        "choices": [
+          "Bring only your passport and fill out a paper questionnaire at the seminar room.",
+          "Submit a utility bill online two hours early and leave your passport at home.",
+          "Bring proof of current address dated within 90 days and complete the online questionnaire beforehand.",
+          "Attend as a walk-in guest and activate your account by phone on Friday."
+        ],
+        "choices_ja": [
+          "パスポートだけ持参しセミナールームで紙のアンケートに記入する。",
+          "公共料金請求書を2時間前にオンライン送信しパスポートは家に置いていく。",
+          "90日以内発行の現住所証明書類を持参し事前にオンラインアンケートを完了する。",
+          "予約なし客として聴講し金曜日に電話で口座を有効化する。"
+        ],
+        "answer": 3,
+        "explanation": "その場で口座有効化するには、パスポートに加えて「90日以内発行の現住所証明書類（公共料金請求書や大学寮契約書など）」を持参し、さらに到着の2時間前までにオンラインでリスク許容度アンケートを提出する必要がある。",
+        "key_vocab": [
+          {
+            "en": "on the spot",
+            "ja": "その場で即座に",
+            "pos": "熟語"
+          },
+          {
+            "en": "utility bill",
+            "ja": "公共料金の請求書",
+            "pos": "名詞句"
+          }
+        ]
+      }
+    ]
+  }
+}

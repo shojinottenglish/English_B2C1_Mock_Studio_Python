@@ -1,0 +1,2326 @@
+{
+  "exam_id": "exam_26",
+  "exam_number": 26,
+  "title": "第26回 大学中級レベル英語 模擬試験",
+  "theme_tag": "予防医療とウェアラブル技術・国際宇宙法の課題・ルネサンス期の科学と芸術・熱帯雨林の林冠生態系",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Coastal municipalities have invested heavily in restoring mangrove wetlands to (   ) the destructive impact of seasonal storm surges.",
+        "choices": [
+          "mitigate",
+          "instigate",
+          "replicate",
+          "allocate"
+        ],
+        "answer": 1,
+        "translation": "沿岸部の自治体は、季節性の高潮による破壊的な影響を緩和するため、マングローブ湿地の再生に多額の投資を行ってきた。",
+        "explanation": "mitigate は「（被害・影響・苦痛などを）緩和する、和らげる」。高潮の破壊的影響を和らげる文脈に最適。instigate（扇動する、引き起こす）、replicate（複製する、再現する）、allocate（割り当てる、配分する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "緩和する、軽減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "storm surge",
+            "ja": "高潮",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Before approving the pharmaceutical merger, antitrust regulators spent six months carefully (   ) the pricing histories of both corporations.",
+        "choices": [
+          "flattering",
+          "scrutinizing",
+          "abandoning",
+          "improvising"
+        ],
+        "answer": 2,
+        "translation": "製薬会社の合併を承認する前に、独占禁止当局は6か月をかけて両社の価格設定履歴を綿密に精査した。",
+        "explanation": "scrutinize は「〜を綿密に調べる、精査する」。独占禁止当局が価格履歴を慎重に検証する文脈に完全に合致する。flatter（おだてる）、abandon（放棄する）、improvise（即興で作る）は不適。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "精査する、綿密に調べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "antitrust regulator",
+            "ja": "独占禁止当局",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Ice-core samples drilled from Antarctica (   ) earlier satellite findings that atmospheric methane levels rose sharply during the late twentieth century.",
+        "choices": [
+          "contradict",
+          "jeopardize",
+          "corroborate",
+          "speculate"
+        ],
+        "answer": 3,
+        "translation": "南極大陸で掘削された氷床コアのサンプルは、20世紀後半に大気中のメタン濃度が急上昇したという以前の衛星観測結果を裏付けている。",
+        "explanation": "corroborate は「（証拠やデータによって主張・発見を）裏付ける、確証する」。氷床コアが衛星データと一致して根拠を強める文脈に適切。contradict（矛盾する）、jeopardize（危険にさらす）、speculate（推測する・自動詞が基本）は文意・語法に合わない。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏付ける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "ice-core sample",
+            "ja": "氷床コアの試料",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Expanding subsidized childcare facilities was introduced as a central policy to (   ) the financial burden placed on young working parents.",
+        "choices": [
+          "aggravate",
+          "implicate",
+          "evacuate",
+          "alleviate"
+        ],
+        "answer": 4,
+        "translation": "助成金付きの保育施設を拡充することは、働く若い親たちに課せられた経済的負担を軽減するための中核政策として導入された。",
+        "explanation": "alleviate は「（苦痛・負担・問題などを）軽減する、和らげる」。financial burden（経済的負担）と頻出のコロケーションを作る。aggravate（悪化させる）は逆意、implicate（巻き込む、関与を示す）、evacuate（避難させる）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "軽減する、和らげる",
+            "pos": "動詞"
+          },
+          {
+            "en": "subsidized",
+            "ja": "助成金付きの、補助を受けた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Without routine structural maintenance, steel suspension bridges exposed to salty ocean winds will inevitably (   ) far faster than originally projected.",
+        "choices": [
+          "deteriorate",
+          "prosecute",
+          "rejuvenate",
+          "deliberate"
+        ],
+        "answer": 1,
+        "translation": "定期的な構造点検・補修を行わなければ、塩分を含んだ海風にさらされる鋼鉄製の吊り橋は、当初の予測よりはるかに速く必然的に劣化するだろう。",
+        "explanation": "deteriorate は「劣化する、悪化する」（自動詞）。メンテナンスなしで塩害を受けた橋の状態が悪化する文脈に最適。prosecute（起訴する）、rejuvenate（若返らせる、活性化する）、deliberate（熟考する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "deteriorate",
+            "ja": "劣化する、悪化する",
+            "pos": "動詞"
+          },
+          {
+            "en": "inevitably",
+            "ja": "必然的に、避けられず",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "During the annual audit, accountants discovered a glaring (   ) between the warehouse inventory logs and the quarterly shipping invoices.",
+        "choices": [
+          "hospitality",
+          "discrepancy",
+          "solidarity",
+          "tranquility"
+        ],
+        "answer": 2,
+        "translation": "年次監査の際、会計士たちは倉庫の在庫記録と四半期の出荷請求書との間に明白な食い違いがあることを発見した。",
+        "explanation": "discrepancy は「（記録・数字・証言などの）食い違い、不一致」。between A and B と結びつき監査の文脈に非常に自然。hospitality（もてなし）、solidarity（連帯）、tranquility（静けさ）は不適。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "glaring",
+            "ja": "明白な、目立つ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Cybersecurity analysts warned that years without a major data breach had bred a dangerous sense of (   ) among senior executives.",
+        "choices": [
+          "adversity",
+          "empathy",
+          "complacency",
+          "eloquence"
+        ],
+        "answer": 3,
+        "translation": "サイバーセキュリティの専門家たちは、何年も大規模な情報漏洩が起きなかったことで、経営陣の間に危険な慢心が生まれていると警告した。",
+        "explanation": "complacency は「（現状に満足しきった）慢心、油断」。大きな事故がないことによる危機意識の低下を表す。adversity（逆境）、empathy（共感）、eloquence（雄弁さ）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "慢心、自己満足、油断",
+            "pos": "名詞"
+          },
+          {
+            "en": "data breach",
+            "ja": "データ漏洩、情報流出",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Legal scholars emphasized that the Supreme Court's ruling on digital copyright would set a binding (   ) for decades of future litigation.",
+        "choices": [
+          "commodity",
+          "rehearsal",
+          "monologue",
+          "precedent"
+        ],
+        "answer": 4,
+        "translation": "法学者たちは、デジタル著作権に関する最高裁判所の判決は、今後何十年もの訴訟に対して拘束力のある前例（判例）を打ち立てることになると強調した。",
+        "explanation": "precedent は「前例、判例」。set a precedent（前例を作る）は法律・政策分野で頻出のコロケーション。commodity（商品、日用品）、rehearsal（リハーサル）、monologue（独白）は不適。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "前例、判例",
+            "pos": "名詞"
+          },
+          {
+            "en": "litigation",
+            "ja": "訴訟",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Economists cautioned that abruptly raising import tariffs could carry far-reaching (   ) for domestic manufacturers reliant on foreign semiconductors.",
+        "choices": [
+          "ramifications",
+          "ornaments",
+          "compliments",
+          "itineraries"
+        ],
+        "answer": 1,
+        "translation": "経済学者たちは、輸入関税を急激に引き上げれば、外国製半導体に依存する国内製造業者に広範な波及的影響をもたらす可能性があると警鐘を鳴らした。",
+        "explanation": "ramification は通例複数形で「（行動・決定に伴う複雑で予期せぬ）波及的影響、結果」。far-reaching ramifications（広範な影響）が定番表現。ornaments（装飾品）、compliments（褒め言葉）、itineraries（旅程表）は不適。",
+        "key_vocab": [
+          {
+            "en": "ramification",
+            "ja": "波及的影響、派生的な結果",
+            "pos": "名詞"
+          },
+          {
+            "en": "far-reaching",
+            "ja": "広範囲に及ぶ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Venture capitalists conducted an independent feasibility study to assess the long-term commercial (   ) of the start-up's hydrogen-powered aircraft.",
+        "choices": [
+          "nostalgia",
+          "viability",
+          "courtesy",
+          "folklore"
+        ],
+        "answer": 2,
+        "translation": "ベンチャーキャピタリストたちは、そのスタートアップ企業の水素動力航空機の長期的な商業的実現可能性を評価するため、独立した事業化調査を実施した。",
+        "explanation": "viability は「（事業・計画などの）実現可能性、存続能力」。commercial viability（商業的実現可能性）はビジネス・技術記事の定番表現。nostalgia（郷愁）、courtesy（礼儀）、folklore（民間伝承）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "viability",
+            "ja": "実現可能性、存続能力",
+            "pos": "名詞"
+          },
+          {
+            "en": "feasibility study",
+            "ja": "実現可能性調査",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Once considered a luxury reserved for corporate executives, high-speed wireless connectivity has become virtually (   ) across modern urban cafés and transit hubs.",
+        "choices": [
+          "obsolete",
+          "clandestine",
+          "ubiquitous",
+          "trivial"
+        ],
+        "answer": 3,
+        "translation": "かつては企業幹部だけの贅沢品とみなされていた高速無線接続は、現代の都市部のカフェや交通拠点の至る所に偏在する当たり前の存在となっている。",
+        "explanation": "ubiquitous は「至る所にある、偏在する」。かつての贅沢品が今やどこにでもあるという対比に最適。obsolete（時代遅れの）、clandestine（秘密の、内密の）、trivial（些細な）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、偏在する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "transit hub",
+            "ja": "交通の要衝、乗換拠点",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Dependent on a single seasonal cash crop and lacking irrigation, the rural village remained in a (   ) economic position whenever rainfall fell below average.",
+        "choices": [
+          "lenient",
+          "jovial",
+          "lucid",
+          "precarious"
+        ],
+        "answer": 4,
+        "translation": "単一の季節性換金作物に依存し灌漑設備も欠いていたため、その農村は降水量が平年を下回るたびに不安定な経済状況に置かれていた。",
+        "explanation": "precarious は「不安定な、危うい、心もとない」。単一作物依存で干ばつに脆弱な経済状況を表すのに最適。lenient（寛大な）、jovial（陽気な）、lucid（明晰な、わかりやすい）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cash crop",
+            "ja": "換金作物",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than waiting for an idealistic global treaty, the mayor adopted a (   ) strategy focused on immediate, measurable reductions in local transit emissions.",
+        "choices": [
+          "pragmatic",
+          "whimsical",
+          "arrogant",
+          "dormant"
+        ],
+        "answer": 1,
+        "translation": "理想主義的な国際条約を待つのではなく、市長は地域の交通排出量を即座かつ測定可能な形で削減することに焦点を当てた現実的な戦略を採用した。",
+        "explanation": "pragmatic は「実用的な、現実主義的な」。idealistic（理想主義的な）との明確な対比になっている。whimsical（気まぐれな）、arrogant（傲慢な）、dormant（休眠状態の）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "現実的な、実用的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "measurable",
+            "ja": "測定可能な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While uploading the public research dataset, a junior technician (   ) included a spreadsheet containing unredacted participant addresses.",
+        "choices": [
+          "defiantly",
+          "inadvertently",
+          "eloquently",
+          "lavishly"
+        ],
+        "answer": 2,
+        "translation": "公開研究データセットをアップロードする際、若手技術者は黒塗り処理されていない参加者の住所を含む表計算ファイルをうっかり含めてしまった。",
+        "explanation": "inadvertently は「うっかり、不注意で、意図せず」。個人情報を誤って公開に含めてしまった文脈に一致。defiantly（反抗的に）、eloquently（雄弁に）、lavishly（気前よく、豪華に）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "うっかり、意図せず",
+            "pos": "副詞"
+          },
+          {
+            "en": "unredacted",
+            "ja": "黒塗り・編集されていない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "In her keynote address, the university president (   ) rejected allegations that external donors had influenced faculty hiring decisions.",
+        "choices": [
+          "vaguely",
+          "hesitantly",
+          "unequivocally",
+          "marginally"
+        ],
+        "answer": 3,
+        "translation": "基調講演の中で、学長は外部の寄付者が教員採用の決定に影響を与えたという疑惑を明確に否定した。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。疑惑を断固として否定する公的発言の文脈に最適。vaguely（漠然と）、hesitantly（ためらいがちに）、marginally（わずかに）は不自然。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "allegation",
+            "ja": "疑惑、申し立て",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Historians argue that many contemporary border disputes (   ) arbitrary colonial maps drawn with little regard for local ethnic communities.",
+        "choices": [
+          "drop off",
+          "catch on",
+          "fall through",
+          "stem from"
+        ],
+        "answer": 4,
+        "translation": "歴史家たちは、現代の国境紛争の多くは、地域の民族共同体をほとんど考慮せずに引かれた恣意的な植民地時代の地図に由来すると主張している。",
+        "explanation": "stem from ... は「〜に由来する、〜から生じる」。現代の紛争の根本原因を示す文脈に最適。drop off（減少する・車で降ろす）、catch on（流行する・理解する）、fall through（計画などが頓挫する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に由来する、〜から生じる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "arbitrary",
+            "ja": "恣意的な、独断的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Under the updated environmental directive, European utilities must gradually (   ) coal-fired power stations over the next decade.",
+        "choices": [
+          "phase out",
+          "brush up",
+          "give in",
+          "settle down"
+        ],
+        "answer": 1,
+        "translation": "改定された環境指令の下で、欧州の電力会社は今後10年間かけて石炭火力発電所を段階的に廃止しなければならない。",
+        "explanation": "phase out ... は「〜を段階的に廃止する」。gradually（徐々に）と合わせて石炭火力の計画的廃止を表す頻出句動詞。brush up（磨き直す）、give in（屈服する）、settle down（落ち着く）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "〜を段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "directive",
+            "ja": "指令、指針",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Following a surge in counterfeit medical supplies sold online, customs agencies launched a joint campaign to (   ) unlicensed distributors.",
+        "choices": [
+          "gloss over",
+          "crack down on",
+          "make up for",
+          "run away with"
+        ],
+        "answer": 2,
+        "translation": "オンラインで販売される偽造医療品の急増を受け、税関当局は無許可の販売業者を厳しく取り締まるための合同作戦を開始した。",
+        "explanation": "crack down on ... は「〜を厳しく取り締まる」。偽造品業者の摘発文脈に最適。gloss over（〜をごまかす、軽く言い流す）、make up for（〜を埋め合わせる）、run away with（〜を持ち逃げする）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "counterfeit",
+            "ja": "偽造の、偽物の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Wearable Biometrics and Preventive Healthcare",
+        "paragraphs": [
+          "Over the past decade, wrist-worn sensors and smart rings have evolved from simple step counters into sophisticated biometric monitors capable of tracking heart-rate variability, skin temperature shifts, blood oxygen saturation, and irregular cardiac rhythms. Traditionally, clinical medicine operated reactively: patients visited a physician only after noticeable symptoms had already disrupted their daily lives or prompted an urgent clinic appointment. Continuous passive monitoring, however, enables clinicians to observe subtle physiological baselines over months rather than relying on a single brief checkup. Consequently, healthcare systems are increasingly viewing consumer wearables as ( 19 ) before minor anomalies escalate into life-threatening emergencies.",
+          "Clinical pilot programs have already demonstrated encouraging outcomes when wearable alerts are integrated with primary care. In several large-scale cardiac studies, optical pulse sensors flagged previously undiagnosed episodes of atrial fibrillation, prompting timely anticoagulation therapy that substantially lowered stroke incidence. Yet translating raw sensor streams into reliable medical action is far from straightforward. Consumer devices can generate false alarms triggered by vigorous exercise or loose straps, and ( 20 ). Without clear filtering protocols, emergency departments risk becoming congested with worried healthy individuals seeking unnecessary diagnostic tests.",
+          "Equally troubling are questions surrounding data governance and equitable access. Because high-precision devices remain relatively expensive, low-income and elderly populations—who often face the highest chronic disease burden—are least likely to benefit unless public insurers subsidize the hardware. Moreover, biometric records collected by private technology firms are not always covered by the strict confidentiality statutes governing hospital charts. Health policy experts therefore stress that realizing the promise of digital preventive medicine will require ( 21 ) alongside technical refinement of the sensors themselves."
+        ],
+        "paragraph_translations": [
+          "過去10年間で、手首装着型センサーやスマートリングは、単純な歩数計から、心拍変動・血中酸素飽和度・不整脈を追跡できる高度な生体モニターへと進化した。従来、臨床医療は事後対応型で機能してきた。つまり、患者は日常生活に支障をきたす顕著な症状が現れて初めて医師を受診していたのである。しかし、継続的な受動的モニタリングにより、臨床医は1回の短時間検診に頼るのではなく、数か月にわたる微細な生理的基準値を観察できるようになった。その結果、医療制度は一般向けウェアラブル端末を、軽微な異常が命に関わる緊急事態へ悪化する前に早期警告をもたらす実用的な手段としてますます重視するようになっている。",
+          "臨床試験プログラムでは、ウェアラブル端末のアラートをプライマリケアと連携させることで有望な成果がすでに示されている。複数の大規模な心臓研究において、光学式脈拍センサーが未診断の心房細動の兆候を検知し、適時の抗凝固療法を促すことで脳卒中の発症率を大幅に低下させた。しかし、生のセンサーデータを信頼性の高い医療行為へ変換することは決して単純ではない。一般向け端末は激しい運動やベルトの緩みによって誤警報を発することがあり、医師が膨大なデータ量に圧倒されかねない。明確な選別手順がなければ、救急外来は不要な精密検査を求める健康な不安者で混雑する恐れがある。",
+          "同様に懸念されるのが、データ管理と公平なアクセスをめぐる課題である。高精度な端末は依然として比較的高価であるため、慢性疾患の負担が最も大きいことが多い低所得層や高齢者は、公的保険が機器を補助しない限り恩恵を最も受けにくい。さらに、民間IT企業が収集した生体記録は、病院のカルテを律する厳格な守秘義務法の対象外となる場合がある。したがって医療政策の専門家は、デジタル予防医療の可能性を実現するには、センサー自体の技術改良と並行して、堅牢なプライバシー規制と包括的な医療連携体制が必要になると強調している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "a practical way to detect health risks early",
+              "an expensive substitute for all hospital surgery",
+              "a guaranteed cure for inherited genetic conditions",
+              "a temporary trend limited to professional athletes"
+            ],
+            "choices_ja": [
+              "健康リスクを早期に検知する実用的な方法",
+              "すべての病院手術に代わる高価な代替手段",
+              "遺伝性疾患を確実に治癒させる治療法",
+              "プロスポーツ選手だけに限られた一時的流行"
+            ],
+            "answer": 1,
+            "explanation": "直前に「事後対応型から継続的モニタリングへの転換」が述べられ、空所の直後に「before minor anomalies escalate into life-threatening emergencies（軽微な異常が命に関わる緊急事態に悪化する前に）」とあるため、早期検知の実用的手段を表す選択肢1が論理的に完全に一致する。2（手術の代替）、3（遺伝病の確実な治癒）、4（プロ選手限定の一時的流行）はいずれも本文と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "reactively",
+                "ja": "事後対応的に、受動的に",
+                "pos": "副詞"
+              },
+              {
+                "en": "escalate",
+                "ja": "悪化する、段階的に拡大する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "patients rarely check notifications on their phones",
+              "physicians can easily feel overwhelmed by data volume",
+              "hospitals have completely abolished routine blood tests",
+              "batteries usually fail during any medical consultation"
+            ],
+            "choices_ja": [
+              "患者はスマートフォンの通知をめったに確認しない",
+              "医師はデータ量の膨大さに容易に圧倒されかねない",
+              "病院は通常の血液検査を完全に廃止してしまった",
+              "診療中には必ずバッテリーが切れてしまう"
+            ],
+            "answer": 2,
+            "explanation": "空所前は「生のデータを医療行動に移すのは単純ではなく、誤警報も起きる」という課題提起であり、空所後には「明確な選別手順（filtering protocols）がなければ救急外来が混雑する」と続く。データ過多による医療側の負担を示す選択肢2が流れに最も自然につながる。",
+            "key_vocab": [
+              {
+                "en": "atrial fibrillation",
+                "ja": "心房細動",
+                "pos": "名詞"
+              },
+              {
+                "en": "filtering protocol",
+                "ja": "選別手順、フィルタリング規約",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "banning all private firms from designing medical software",
+              "requiring patients to interpret every chart without assistance",
+              "strong privacy safeguards and broader equitable coverage",
+              "eliminating government subsidies for elderly health care"
+            ],
+            "choices_ja": [
+              "すべての民間企業による医療ソフトウェア設計の禁止",
+              "患者が支援なしですべての記録を解釈することの義務化",
+              "強力なプライバシー保護策とより広く公平な適用範囲",
+              "高齢者医療に対する政府補助金の撤廃"
+            ],
+            "answer": 3,
+            "explanation": "第3段落では「低所得層・高齢者のアクセス格差（equitable access）」と「民間企業による生体データの守秘義務の欠如（data governance）」の2点が論じられている。therefore に続く結論として、両方の課題を解決する「強力なプライバシー保護と公平な普及」を挙げた選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "equitable",
+                "ja": "公平な、公正な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "confidentiality statute",
+                "ja": "守秘義務法",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Governing the Final Frontier: Challenges in International Space Law",
+        "paragraphs": [
+          "When the Outer Space Treaty entered into force in 1967, space exploration was exclusively the domain of two rival superpowers, and commercial orbital ventures belonged to science fiction. The treaty established noble foundational principles, declaring outer space the province of all humankind and forbidding any nation from claiming sovereignty over the Moon or other celestial bodies. Half a century later, however, rapid reductions in launch costs have enabled private corporations to deploy tens of thousands of broadband satellites and design lunar extraction missions. Because the 1967 accord was drafted for state-led expeditions, legal scholars argue that its provisions are ( 22 ) in an era dominated by commercial actors.",
+          "One of the most contentious disputes centers on space resource utilization. While the treaty prohibits national appropriation of celestial territory, it remains silent on whether private firms may mine water ice or rare metals from asteroids and sell them for profit. Several spacefaring nations have enacted domestic legislation granting their companies ownership rights over extracted materials, yet other countries contend that such unilateral laws violate the spirit of common heritage. Without binding multilateral consensus, ( 23 ), potentially deterring long-term investment or sparking diplomatic friction over prime lunar landing zones near permanently shadowed polar craters.",
+          "Orbital congestion presents an equally urgent regulatory gap. Low Earth orbit is now crowded with mega-constellations of communications satellites alongside millions of fragments of fast-moving debris from retired rockets. Although voluntary international guidelines urge operators to deorbit defunct craft within five years, compliance remains inconsistent because no global agency holds enforcement authority. Diplomats warn that unless states establish enforceable traffic management and liability rules, ( 24 ) essential for weather forecasting, navigation, and global communications."
+        ],
+        "paragraph_translations": [
+          "1967年に宇宙条約が発効した当時、宇宙探査は対立する二つの超大国だけの領域であり、商業的な軌道事業はSFの世界の話であった。同条約は、宇宙空間を全人類の活動領域と宣言し、いかなる国家も月その他の天体に対する主権を主張してはならないという崇高な基本原則を定めた。しかし半世紀後、打ち上げコストの急激な低下により、民間企業は何万機ものブロードバンド衛星を配備し、月面資源採掘ミッションを設計できるようになった。1967年の合意は国家主導の探検を前提に起草されたため、法学者たちはその規定が商業主体が優勢な時代にはもはや十分に明確ではないと論じている。",
+          "最も激しい論争の一つは宇宙資源の利用をめぐるものである。条約は国家による天体領有を禁じているが、民間企業が小惑星から水の氷や希少金属を採掘して営利目的で販売してよいかについては沈黙している。複数の宇宙先進国は自国企業に採掘物の所有権を認める国内法を制定したが、他国はそのような一方的立法は人類共通の遺産の精神に反すると主張している。拘束力のある多国間合意がなければ、法的先行き不透明さが強まり、長期投資を阻んだり、極域の永久影クレーター付近にある優良な月面着陸地点をめぐる外交摩擦を引き起こしたりする恐れがある。",
+          "軌道上の過密化も同様に差し迫った規制の空白を示している。地球低軌道は現在、通信衛星の巨大コンステレーションに加え、退役ロケットから生じた高速移動する何百万個ものデブリ片で混雑している。国際的な自主ガイドラインは運用者に対し機能停止した機体を5年以内に軌道離脱させるよう促しているが、強制力を持つ国際機関が存在しないため遵守状況にはばらつきがある。外交官たちは、各国が実効性のある交通管理と賠償責任の規則を確立しなければ、繰り返される衝突によって気象予報・航法・国際通信に不可欠な重要軌道が危険にさらされかねないと警告している。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "strictly enforced by a permanent lunar court",
+              "increasingly outdated and ambiguous for private enterprises",
+              "universally praised for regulating commercial mining well",
+              "designed primarily to fund private satellite networks"
+            ],
+            "choices_ja": [
+              "常設の月面裁判所によって厳格に執行されている",
+              "民間企業に対してますます時代遅れで曖昧になっている",
+              "商業採掘を適切に規制していると広く称賛されている",
+              "主に民間衛星ネットワークに資金提供するため設計された"
+            ],
+            "answer": 2,
+            "explanation": "1967年の条約が「国家主導の探検のために起草された（drafted for state-led expeditions）」ことと、現在の「商業主体が優勢な時代（an era dominated by commercial actors）」とのギャップを指摘する文脈。条約の規定が民間企業に対して時代遅れかつ曖昧になっているとする選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "sovereignty",
+                "ja": "主権、領有権",
+                "pos": "名詞"
+              },
+              {
+                "en": "celestial body",
+                "ja": "天体",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "all private companies have halted rocket development entirely",
+              "every nation has agreed to share mining profits equally",
+              "commercial operators face growing legal uncertainty",
+              "asteroids will naturally drift away from lunar orbit"
+            ],
+            "choices_ja": [
+              "すべての民間企業がロケット開発を完全に停止した",
+              "すべての国が採掘利益を平等に分配することに合意した",
+              "商業事業者は高まる法的不確実性に直面している",
+              "小惑星は自然に月軌道から離れていく"
+            ],
+            "answer": 3,
+            "explanation": "直前で各国の国内法と他国の反発の対立を説明し、空所後に「長期投資を阻んだり外交摩擦を引き起こしたりする可能性がある（potentially deterring long-term investment or sparking diplomatic friction）」とあるため、原因となる「法的不確実性の増大」を示す選択肢3が最適。",
+            "key_vocab": [
+              {
+                "en": "contentious",
+                "ja": "論争を呼ぶ、議論の余地がある",
+                "pos": "形容詞"
+              },
+              {
+                "en": "unilateral",
+                "ja": "一方的な、単独の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "broadband internet will become free in every rural region",
+              "voluntary guidelines will automatically turn into binding treaties",
+              "engineers will no longer need weather forecasting satellites",
+              "cascading collisions could jeopardize vital orbital zones"
+            ],
+            "choices_ja": [
+              "すべての農村地域でブロードバンド通信が無料になる",
+              "自主ガイドラインが自動的に拘束力のある条約へ変わる",
+              "技術者は気象予報衛星を二度と必要としなくなる",
+              "連鎖的な衝突が重要な軌道領域を危険にさらしかねない"
+            ],
+            "answer": 4,
+            "explanation": "第3段落は衛星群と宇宙デブリによる軌道過密化と規制の欠如を論じており、空所直後に「essential for weather forecasting, navigation, and global communications（気象予報・航法・国際通信に不可欠な）」が続く。修飾先として「重要な軌道領域（vital orbital zones）」を含み警告の内容に合致する選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "defunct",
+                "ja": "機能停止した、廃止された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "liability",
+                "ja": "法的責任、賠償責任",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Where Optics Met the Brush: Science and Art in the Renaissance",
+        "paragraphs": [
+          "Modern education routinely separates the visual arts from the natural sciences, housing painters in humanities faculties and physicists in laboratories. During the European Renaissance, however, no such institutional boundary existed. Artists' workshops in fifteenth-century Florence and Venice functioned simultaneously as studios, engineering firms, and experimental laboratories. Mastering tempera pigments required knowledge of chemistry; casting monumental bronze statues demanded metallurgy; and rendering convincing architectural depth depended on geometry. In this intellectual climate, artistic innovation and scientific inquiry mutually reinforced one another.",
+          "Nowhere was this convergence more evident than in the development of linear perspective. Around 1415, the Florentine architect Filippo Brunelleschi conducted a famous optical experiment outside the city's baptistery using a painted wooden panel, a small peephole, and a handheld mirror. By aligning the reflected image with the actual building, he demonstrated mathematically how parallel lines appear to converge at a single vanishing point on the horizon. Painters rapidly adopted these geometric rules, transforming flat medieval compositions into unified three-dimensional spaces. Crucially, the same mathematical projection techniques soon migrated into cartography, military fortification design, and mechanical illustration, enabling engineers to depict complex machines with unprecedented precision.",
+          "Empirical observation of the human body followed a similarly intertwined trajectory. Seeking lifelike proportion and natural motion in sculpture and painting, Renaissance masters such as Leonardo da Vinci and Michelangelo performed detailed anatomical dissections—an undertaking that often carried legal and religious risks. Leonardo's notebooks reveal hundreds of drawings depicting muscle fibers, heart valves, and skeletal joints examined from multiple angles. Although his manuscripts remained unpublished for centuries, his visual method established a standard for scientific illustration: showing structures in cross-section and exploded views so that function could be understood directly from form.",
+          "Recent art-historical research has also highlighted the practical role of optical instruments in Renaissance painting. Using high-resolution infrared imaging, conservators have found subtle underdrawings suggesting that certain workshops experimented with curved mirrors and camera obscura projections to study light, shadow, and foreshortening. Rather than diminishing artistic skill, these optical tools reflect an era when painters regarded nature as an orderly system governed by measurable laws—one that could be understood only through disciplined observation, experimentation, and craft."
+        ],
+        "paragraph_translations": [
+          "現代の教育では視覚芸術と自然科学が日常的に分離されており、画家は人文学部に、物理学者は研究室に所属している。しかし、ヨーロッパのルネサンス期にはそのような制度上の境界は存在しなかった。15世紀のフィレンツェやヴェネツィアの芸術家の工房は、アトリエであり、技術事務所であり、実験室としても同時に機能していた。テンペラ絵具を使いこなすには化学の知識が必要であり、巨大なブロンズ像を鋳造するには冶金学が求められ、説得力のある建築的奥行きを描くには幾何学に依存していた。こうした知的風土の中で、芸術的革新と科学的探究は互いに補強し合っていたのである。",
+          "この融合が最も顕著に表れたのが線遠近法の発展であった。1415年頃、フィレンツェの建築家フィリッポ・ブルネレスキは、描かれた木製パネル、小さなのぞき穴、手鏡を用いて市の洗礼堂の外で有名な光学実験を行った。鏡に映った像と実際の建物を重ね合わせることで、平行線が地平線上の単一の消失点に向かって収束して見える仕組みを数学的に実証したのだ。画家たちはこの幾何学的規則を急速に取り入れ、平面的な中世の構図を統一された三次元空間へと変貌させた。重要なことに、同じ数学的投影技法はほどなく地図製作、軍事要塞設計、機械図解へと広がり、技術者が複雑な機械をかつてない精度で描写することを可能にした。",
+          "人体の経験的観察も同様に絡み合った軌跡をたどった。彫刻や絵画で生き生きとした均整と自然な動きを追求する中で、レオナルド・ダ・ヴィンチやミケランジェロといったルネサンスの巨匠たちは詳細な解剖を行ったが、それはしばしば法的・宗教的リスクを伴う試みであった。レオナルドの手稿には、筋繊維、心臓弁、骨格の関節を多角的に検証した何百もの素描が残されている。彼の手稿は何世紀も未公刊のままであったが、その視覚的手法は科学図解の基準を確立した。すなわち、形態から機能を直接理解できるように断面図や分解図で構造を示す手法である。",
+          "近年の美術史研究は、ルネサンス絵画における光学機器の実践的役割にも光を当てている。高解像度赤外線画像を用いた調査で、修復家たちは特定の工房が光や影、短縮法を研究するために曲面鏡やカメラ・オブスクラの投影を試していたことを示唆する微細な下絵を発見した。こうした光学道具は芸術的技量を損なうものではなく、画家たちが自然を測定可能な法則に支配された秩序ある体系とみなし、規律ある観察・実験・熟練の技によってのみそれを理解できると考えていた時代精神を反映しているのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to the passage, how did Filippo Brunelleschi's work influence fields beyond painting?",
+            "question_ja": "本文によると、フィリッポ・ブルネレスキの業績は絵画以外の分野にどのような影響を与えましたか。",
+            "choices": [
+              "It prompted universities to merge their humanities and physics departments.",
+              "It supplied geometric projection methods later used in maps and engineering drawings.",
+              "It convinced medieval guilds to abandon traditional bronze-casting techniques.",
+              "It allowed physicians to publish the first printed anatomy textbooks in Florence."
+            ],
+            "choices_ja": [
+              "大学が人文学部と物理学部を統合するきっかけとなった。",
+              "のちに地図や工学図面で使われる幾何学的投影法を提供した。",
+              "中世のギルドに伝統的なブロンズ鋳造技法を放棄させた。",
+              "医師がフィレンツェで最初の印刷版解剖学教科書を出版するのを可能にした。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Crucially, the same mathematical projection techniques soon migrated into cartography, military fortification design, and mechanical illustration, enabling engineers to depict complex machines with unprecedented precision.'",
+            "explanation": "第2段落の最終文に、ブルネレスキの数学的投影技法が地図製作（cartography）、要塞設計、機械図解（mechanical illustration）へと波及したと明記されている。よって選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "linear perspective",
+                "ja": "線遠近法",
+                "pos": "名詞"
+              },
+              {
+                "en": "cartography",
+                "ja": "地図製作法",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What does the author note about Leonardo da Vinci's anatomical notebooks?",
+            "question_ja": "筆者はレオナルド・ダ・ヴィンチの解剖手稿について何に言及していますか。",
+            "choices": [
+              "They were immediately distributed to medical colleges across Venice.",
+              "They relied mainly on second-hand descriptions rather than direct dissection.",
+              "They pioneered visual conventions for illustrating structure and function despite delayed publication.",
+              "They focused exclusively on surface skin tone rather than internal organs."
+            ],
+            "choices_ja": [
+              "ヴェネツィア中の医科大学に即座に配布された。",
+              "直接の解剖ではなく主に伝聞の記述に依存していた。",
+              "出版が遅れたにもかかわらず、構造と機能を図解する視覚的基準を切り開いた。",
+              "内臓ではなく表面の肌の色調のみに焦点を当てていた。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'Although his manuscripts remained unpublished for centuries, his visual method established a standard for scientific illustration: showing structures in cross-section and exploded views so that function could be understood directly from form.'",
+            "explanation": "第3段落に「何世紀も未公刊であった（remained unpublished for centuries）が、断面図や分解図で形態から機能を理解させる科学図解の基準を確立した」とある。1（即座に配布）、2（直接解剖せず）、4（肌の色のみ）はいずれも本文と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "empirical",
+                "ja": "経験的な、実証に基づく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "cross-section",
+                "ja": "断面図",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "How does the author characterize the use of curved mirrors and camera obscura projections by Renaissance workshops?",
+            "question_ja": "筆者は、ルネサンス期の工房による曲面鏡やカメラ・オブスクラ投影の使用をどのように位置づけていますか。",
+            "choices": [
+              "As a secret shortcut that proves Renaissance painters lacked genuine talent",
+              "As a modern myth recently disproven by infrared imaging technology",
+              "As an experimental practice restricted solely to architectural blueprints",
+              "As evidence of a worldview uniting artistic craft with systematic inquiry"
+            ],
+            "choices_ja": [
+              "ルネサンスの画家に真の才能が欠けていたことを証明する秘密の近道として",
+              "赤外線画像技術によって最近否定された現代の神話として",
+              "建築設計図のみに限定された実験的慣行として",
+              "芸術的熟練と体系的探究を結びつけた世界観の証拠として"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'Rather than diminishing artistic skill, these optical tools reflect an era when painters regarded nature as an orderly system governed by measurable laws—one that could be understood only through disciplined observation, experimentation, and craft.'",
+            "explanation": "第4段落は「芸術的技量を損なうどころか（Rather than diminishing artistic skill）、規律ある観察・実験・熟練の技によって自然の法則を理解しようとした時代精神の反映である」と評価している。よって選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "underdrawing",
+                "ja": "下絵",
+                "pos": "名詞"
+              },
+              {
+                "en": "foreshortening",
+                "ja": "短縮法（遠近による縮み描写）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Life Above the Forest Floor: Exploring Tropical Rainforest Canopies",
+        "paragraphs": [
+          "For much of the nineteenth and twentieth centuries, tropical biologists worked almost exclusively at ground level, collecting insects and botanical specimens from the dim understory of rainforests. Above their heads, however, lay a sunlit biological continent thirty to fifty meters in the air: the forest canopy. Because towering emergent trees possess smooth, branchless trunks for much of their height, reaching these upper crowns long proved logistically daunting. It was not until the late 1970s, when ecologists adapted mountain-climbing ropes, construction cranes, and inflatable canopy rafts, that scientists realized the treetops harbor an astonishing share of Earth's terrestrial biodiversity—by some estimates, over half of all land-dwelling species.",
+          "Living high above the soil forces canopy organisms to solve severe environmental challenges. Unlike the humid, wind-sheltered forest floor, the upper canopy experiences intense ultraviolet radiation, strong gusts, and rapid fluctuations in temperature and moisture. Epiphytes—plants such as bromeliads and orchids that anchor themselves to tree limbs without rooting in the ground—have evolved ingenious adaptations to survive without soil. Many bromeliads form tightly overlapping rosettes of leaves that trap rainwater, fallen blossoms, and decaying insects, creating miniature aerial ponds. These suspended pools in turn serve as breeding habitats for tree frogs, dragonfly larvae, and microscopic crustaceans, effectively building self-contained aquatic ecosystems dozens of meters above dry land.",
+          "Animals inhabiting the canopy display equally specialized traits. Because jumping across gaps between neighboring crowns carries the constant peril of a fatal fall, gliding locomotion has evolved independently across remarkably diverse lineages, including flying squirrels, gliding geckos, tree snakes, and specialized frogs with expansive webbed feet. Primates and arboreal mammals rely on prehensile tails, elongated limbs, and keen stereoscopic vision to judge distances while navigating swaying branches. Meanwhile, countless canopy beetles and pollinators exhibit strict host specificity, feeding exclusively on the nectar or foliage of a single tree species—a relationship that helps explain why clearing even a modest patch of old-growth forest can trigger localized extinctions.",
+          "Beyond harboring extraordinary biological variety, tropical canopies play a pivotal role in regulating global climate and hydrological cycles. The dense mosaic of sun-drenched leaves acts as a massive engine of photosynthesis, absorbing billions of metric tons of atmospheric carbon dioxide each year. Simultaneously, through transpiration, canopy foliage releases colossal volumes of water vapor back into the atmosphere, seeding regional rainfall hundreds of kilometers downwind. In the Amazon Basin, climatologists refer to these moisture currents as 'flying rivers' because they sustain agriculture and freshwater supplies across distant South American cities.",
+          "Today, however, canopy ecosystems face compounding pressures from selective logging, habitat fragmentation, and rising global temperatures. Even when selective timber harvesting leaves much of a forest seemingly intact from satellite imagery, removing tall emergent trees opens wide gaps in the upper ceiling. Increased sunlight and dry winds penetrate the interior, desiccating delicate epiphytes and disrupting the travel corridors of strictly arboreal mammals that refuse to descend to the ground. Recent microclimate studies further warn that extreme heatwaves are pushing some canopy leaves dangerously close to their photosynthetic thermal limits. Protecting these elevated worlds therefore demands not only halting outright deforestation, but also preserving unbroken vertical connectivity across intact landscapes."
+        ],
+        "paragraph_translations": [
+          "19世紀から20世紀の大部分において、熱帯生物学者たちはほぼ地上レベルでのみ活動し、熱帯雨林の薄暗い下層植生から昆虫や植物標本を採取していた。しかし彼らの頭上30〜50メートルの空中には、太陽の光が降り注ぐ生物学的大陸、すなわち森林の林冠が広がっていた。そびえ立つ超高木はその高さの大部分にわたって枝のない滑らかな幹を持つため、上部の樹冠に到達することは長らく実務的に極めて困難であった。生態学者たちが登山用ロープ、建設用クレーン、空気膨張式の林冠ラフトを応用するようになった1970年代後半になって初めて、科学者たちは樹冠部が地球の陸生生物多様性の驚くべき割合――一説には陸生生物種の半数以上――を擁していることに気づいた。",
+          "土壌から遠く離れた高所で暮らすことは、林冠生物に厳しい環境課題の解決を強いる。湿潤で風から守られた林床とは異なり、林冠上部は強烈な紫外線、強風、そして気温と湿度の急激な変動にさらされる。地面に根を下ろさず樹木の枝に固着するパイナップル科植物やランなどの着生植物は、土壌なしで生き抜くための巧みな適応を進化させてきた。多くのパイナップル科植物は葉が密に重なり合うロゼット構造を形成し、雨水や落ちた花弁、腐敗した昆虫を溜め込んで空中のミニチュア池を作り出す。この宙に浮いた水たまりはさらにアマガエル、トンボの幼虫、微小甲殻類の繁殖地となり、乾いた陸地から何十メートルも上空に自己完結型の水生生態系を実質的に構築している。",
+          "林冠に生息する動物も同様に高度に特化した形質を示す。隣接する樹冠間の隙間を跳び越えることは常に致命的な転落の危険を伴うため、滑空移動はムササビ、トビヤモリ、トビヘビ、大きな水かきのある足を持つ特殊なカエルなど、驚くほど多様な系統で独立に進化してきた。霊長類や樹上性哺乳類は、揺れる枝を移動する際に距離を見極めるため、物に巻きつく尾、長い四肢、鋭い立体視に頼っている。一方で、無数の林冠性甲虫や送粉者は厳格な宿主特異性を示し、単一の樹種の蜜や葉のみを餌とする。この関係性は、原生林のわずかな一区画を伐採しただけでも局地的な絶滅を引き起こし得る理由を説明している。",
+          "並外れた生物多様性を育むだけでなく、熱帯の林冠は地球規模の気候および水循環の調節においても中心的な役割を果たす。日光を浴びた葉の密集したモザイクは巨大な光合成エンジンとして機能し、毎年何十億トンもの大気中二酸化炭素を吸収している。同時に蒸散を通じて、林冠の葉は膨大な量の水蒸気を大気中に放出し、風下数百キロメートル先の地域降雨を生み出している。アマゾン盆地では、気候学者たちはこの水蒸気の流れを、遠く離れた南米諸都市の農業と淡水供給を支えていることから「空飛ぶ川」と呼んでいる。",
+          "しかし今日、林冠生態系は択伐、生息地の分断化、地球気温の上昇という複合的な圧力に直面している。衛星画像から見ると森林の大部分が手つかずに見える択伐であっても、背の高い超高木を伐り出すと上部の天井に大きな隙間が生じる。増大した日光と乾燥した風が内部に入り込み、繊細な着生植物を乾燥させるとともに、地上に降りることを拒む完全樹上性哺乳類の移動回廊を断ち切ってしまう。さらに近年の微気候研究は、極端な熱波が一部の林冠の葉を光合成の耐熱限界に危険なほど近づけていると警告している。したがって、この高所の生態系を守るには、全面的な森林破壊を止めるだけでなく、健全な景観全体にわたる途切れのない垂直的連続性を保全することが求められる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why did tropical rainforest canopies remain largely unexplored until the late twentieth century?",
+            "question_ja": "熱帯雨林の林冠が20世紀後半までほとんど未踏のままであったのはなぜですか。",
+            "choices": [
+              "Biologists believed that few species could survive without direct contact with soil.",
+              "The towering, branchless trunks of tall trees made physical access extremely difficult.",
+              "National governments banned scientists from climbing trees in protected reserves.",
+              "Ground-level insects were considered more economically valuable than treetop flora."
+            ],
+            "choices_ja": [
+              "生物学者たちは土壌と直接接触せずに生きられる種はほとんどないと信じていたから。",
+              "背が高く枝のない大木の幹のため、物理的な到達が極めて困難だったから。",
+              "各国政府が保護区内で科学者が木に登ることを禁止していたから。",
+              "地上の昆虫の方が樹冠の植物相より経済的価値が高いと考えられていたから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'Because towering emergent trees possess smooth, branchless trunks for much of their height, reaching these upper crowns long proved logistically daunting.'",
+            "explanation": "第1段落に「そびえ立つ超高木はその高さの大部分にわたって滑らかで枝のない幹を持つため、上部の樹冠への到達が長らく実務的に極めて困難（logistically daunting）だった」と明記されている。よって選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "emergent tree",
+                "ja": "超高木（林冠から突き出た木）",
+                "pos": "名詞"
+              },
+              {
+                "en": "daunting",
+                "ja": "気後れさせるほど困難な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What ecological function do bromeliad leaf rosettes serve in the upper canopy?",
+            "question_ja": "パイナップル科植物の葉のロゼット構造は、林冠上部でどのような生態学的機能を果たしていますか。",
+            "choices": [
+              "They anchor tall emergent trees against violent tropical wind gusts.",
+              "They release toxic chemicals that repel gliding reptiles and tree frogs.",
+              "They collect rainwater and debris to form tiny habitats for aquatic animals.",
+              "They store underground moisture and pump it down to the shaded understory."
+            ],
+            "choices_ja": [
+              "激しい熱帯の強風に対して超高木を固定する。",
+              "滑空する爬虫類やアマガエルを追い払う有毒化学物質を放出する。",
+              "雨水や落ち葉・虫を集め、水生動物のための小さな生息地を形成する。",
+              "地下の水分を蓄え、日陰の下層植生へ送り下ろす。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'Many bromeliads form tightly overlapping rosettes of leaves that trap rainwater, fallen blossoms, and decaying insects, creating miniature aerial ponds. These suspended pools in turn serve as breeding habitats for tree frogs, dragonfly larvae, and microscopic crustaceans...'",
+            "explanation": "第2段落に、パイナップル科植物のロゼット状の葉が雨水や有機物を溜めて空中の小さな池を作り、アマガエルやトンボの幼虫・微小甲殻類の繁殖地になると記されている。選択肢3が完全に一致する。",
+            "key_vocab": [
+              {
+                "en": "epiphyte",
+                "ja": "着生植物",
+                "pos": "名詞"
+              },
+              {
+                "en": "crustacean",
+                "ja": "甲殻類",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why does the author mention 'flying rivers' in paragraph 4?",
+            "question_ja": "筆者が第4段落で「空飛ぶ川」に言及しているのはなぜですか。",
+            "choices": [
+              "To illustrate how canopy moisture vapor sustains rainfall in distant populated regions",
+              "To explain why high-altitude storms frequently uproot emergent rainforest trees",
+              "To describe seasonal floods that carry canopy seeds across the Amazon Basin",
+              "To highlight how urban pollution alters transpiration rates in South American forests"
+            ],
+            "choices_ja": [
+              "林冠から放出される水蒸気が遠隔地の人口密集地域の降雨を支えていることを示すため",
+              "高高度の嵐がなぜ熱帯雨林の超高木を頻繁に根こそぎにするかを説明するため",
+              "林冠の種子をアマゾン盆地全域へ運ぶ季節性の洪水を説明するため",
+              "都市汚染が南米の森林の蒸散速度をどのように変えるかを強調するため"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'Simultaneously, through transpiration, canopy foliage releases colossal volumes of water vapor back into the atmosphere, seeding regional rainfall hundreds of kilometers downwind. In the Amazon Basin, climatologists refer to these moisture currents as \"flying rivers\" because they sustain agriculture and freshwater supplies across distant South American cities.'",
+            "explanation": "第4段落は、林冠の蒸散によって大気中に放出される膨大な水蒸気が数百キロ先の降雨を生み出し、遠隔都市の農業・淡水供給を支えている具体例として「flying rivers」を挙げている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "transpiration",
+                "ja": "（植物の）蒸散",
+                "pos": "名詞"
+              },
+              {
+                "en": "downwind",
+                "ja": "風下に、風下の",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "According to paragraph 5, why can selective logging still severely harm canopy ecosystems?",
+            "question_ja": "第5段落によると、択伐であっても林冠生態系に深刻な悪影響を及ぼし得るのはなぜですか。",
+            "choices": [
+              "It prevents satellite sensors from accurately measuring regional carbon levels.",
+              "It encourages ground-dwelling predators to climb rapidly into remaining treetops.",
+              "It immediately destroys all underground root networks across the entire watershed.",
+              "It creates ceiling openings that dry out plants and sever arboreal travel routes."
+            ],
+            "choices_ja": [
+              "衛星センサーが地域の炭素量を正確に測定できなくなるから。",
+              "地上性の捕食者が残った樹冠へ急速に登るのを促すから。",
+              "流域全体の地下根系を即座にすべて破壊するから。",
+              "天井部に隙間を作り、植物を乾燥させ樹上動物の移動経路を分断するから。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: '...removing tall emergent trees opens wide gaps in the upper ceiling. Increased sunlight and dry winds penetrate the interior, desiccating delicate epiphytes and disrupting the travel corridors of strictly arboreal mammals that refuse to descend to the ground.'",
+            "explanation": "第5段落に、超高木のみを伐採する択伐であっても林冠天井に隙間ができ、日光と乾燥風の侵入により着生植物が乾燥し、地上に降りない樹上性哺乳類の移動回廊が断たれると述べられている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "desiccate",
+                "ja": "乾燥させる、干上がらせる",
+                "pos": "動詞"
+              },
+              {
+                "en": "arboreal",
+                "ja": "樹上性の、樹木に住む",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In recent years, some public health authorities and insurance providers have discussed encouraging citizens to share continuous biometric data from personal wearable devices with regional medical networks. As modern smartwatches and sensor rings become steadily more accurate at recording sleep patterns, heart rhythms, skin temperature, and daily physical activity, policymakers are carefully weighing whether broad data sharing could substantially strengthen national preventive medicine.",
+        "Advocates argue that linking wearable metrics directly to healthcare systems yields major clinical and economic advantages. Doctors could detect subtle warning signs of cardiovascular or metabolic illness months earlier, enabling timely medical intervention before costly emergency hospitalizations become necessary. On a wider scale, anonymized datasets gathered from millions of everyday users could help epidemiologists track seasonal outbreaks and identify emerging community health trends much faster than traditional clinic surveys.",
+        "Nevertheless, critics highlight substantial ethical and practical obstacles to such programs. Storing intimate physiological profiles in centralized digital databases increases the danger of sophisticated cyberattacks and unauthorized commercial exploitation by private insurers who might penalize individuals showing risky lifestyle habits. Furthermore, because low-income and older residents are considerably less likely to own high-end wearables, overreliance on digital health tracking could inadvertently widen existing disparities in medical care."
+      ],
+      "source_translations": [
+        "近年、一部の公衆衛生当局や保険事業者は、個人のウェアラブル端末から得られる継続的な生体データを地域医療ネットワークと共有するよう市民に促すことを議論している。現代のスマートウォッチやセンサーリングが睡眠パターン・心拍リズム・皮膚温度・日々の身体活動を着実に高精度で記録できるようになるにつれ、政策立案者は広範なデータ共有が国の予防医療を大幅に強化できるかどうかを慎重に検討している。",
+        "賛成派は、ウェアラブル指標を医療制度へ直接結びつけることで臨床面・経済面の大きな利点が生じると主張する。医師は心血管疾患や代謝性疾患の微細な兆候を数か月早く検知でき、高額な緊急入院が必要になる前に適時の医療介入が可能になる。より広い規模では、何百万人もの一般利用者から収集された匿名データセットにより、疫学者は従来の診療所調査よりはるかに速く季節性の流行を追跡し、新たな地域の健康傾向を把握できる。",
+        "しかしながら、批判派はそのような制度に対する重大な倫理的・実務的障壁を指摘する。私的な生理データを中央デジタルデータベースに保管すれば、巧妙なサイバー攻撃や、リスクの高い生活習慣を示す個人に不利益を課しかねない民間保険会社による不正な商業利用の危険が高まる。さらに、低所得層や高齢者は高性能端末を所有している可能性が大幅に低いため、デジタル健康管理への過度な依存は既存の医療格差を意図せず拡大させかねない。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "背景：予防医療の強化を目指し、ウェアラブル端末の生体データを医療ネットワークと共有する構想が議論されている。",
+          "keywords": [
+            "biometric data",
+            "wearable",
+            "preventive medicine",
+            "healthcare"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "利点：疾患の早期発見・早期介入による入院コスト削減と、大規模データによる感染症流行や地域健康動向の迅速な把握が可能になる。",
+          "keywords": [
+            "early detection",
+            "intervention",
+            "outbreaks",
+            "health trends"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "課題：個人情報流出や保険会社による不利益な利用のリスクに加え、端末所有率の差が医療格差を広げる懸念がある。",
+          "keywords": [
+            "privacy",
+            "cyberattacks",
+            "insurers",
+            "disparities"
+          ]
+        }
+      ],
+      "model_answer": "Health officials are considering integrating fitness-tracker readings into medical systems to boost disease prevention. Proponents note that continuous monitoring allows earlier treatment, lowers hospital expenses, and lets researchers spot public illness patterns rapidly. Conversely, opponents warn that pooling sensitive records invites security breaches and unfair insurance penalties. Additionally, since poorer and elderly citizens rarely possess advanced gadgets, depending heavily on such data may deepen healthcare inequality.",
+      "model_answer_ja": "保健当局は疾病予防を高めるため、活動量計の測定値を医療システムへ統合することを検討している。賛成派は、継続的監視により早期治療が可能になり、入院費を抑え、研究者が公衆の疾病傾向を迅速に把握できると指摘する。反対派は、機微な記録の集積が情報漏洩や不当な保険上の不利益を招くと警告する。さらに、低所得層や高齢者は高度な機器をほとんど所有しないため、こうしたデータへの過度な依存は医療不平等を深める恐れがある。",
+      "explanation": "【要約のコツ（66語）】第1段落の主題（ウェアラブルの生体データを医療システムに統合し予防医療を強化する議論）を1文目で簡潔に提示。2文目で第2段落の2つのメリット（早期治療・入院費削減／疾病傾向の迅速な把握）を Proponents note that ... で統合。3・4文目で第3段落の2つの懸念（情報漏洩・保険上の不利益／低所得・高齢層との医療不平等）を Conversely, opponents warn ... と Additionally, ... で言い換えている。wearable devices → fitness-tracker readings / advanced gadgets、cyberattacks → security breaches、widen existing disparities → deepen healthcare inequality のように原文の連続表現を避けて言い換えるのが高得点の鍵。",
+      "useful_expressions": [
+        {
+          "en": "Proponents note that ... allows earlier treatment and ...",
+          "ja": "賛成派は、〜によって早期治療と…が可能になると指摘する"
+        },
+        {
+          "en": "Conversely, opponents warn that ... invites ...",
+          "ja": "逆に、反対派は〜が…を招くと警告する"
+        },
+        {
+          "en": "Depending heavily on ... may deepen inequality.",
+          "ja": "〜に過度に依存することは不平等を深めかねない"
+        },
+        {
+          "en": "boost disease prevention",
+          "ja": "疾病予防を高める"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Commercial mining of asteroids and lunar resources should be strictly regulated by an international governing body.",
+      "topic_ja": "小惑星や月の資源の商業採掘は、国際統治機関によって厳格に規制されるべきである。賛成か反対か。",
+      "points": [
+        "Environmental protection",
+        "Economic innovation",
+        "Global equity",
+        "International security"
+      ],
+      "model_answer_agree": "I agree that commercial mining of asteroids and lunar resources should be strictly regulated by an international governing body.\n\nFirst, strong oversight is vital for global equity. Only a handful of wealthy nations and private corporations currently possess the spacecraft needed to extract off-world minerals. Without binding international rules, those actors could monopolize scarce lunar ice and rare metals, widening economic disparities between spacefaring powers and developing nations.\n\nSecond, multilateral regulation is essential to preserve international security. Unchecked competition over resource-rich lunar craters could quickly escalate into territorial disputes and militarized zones in orbit. A transparent global authority could assign extraction licenses fairly and mediate conflicts peacefully.\n\nIn conclusion, establishing strict international governance over space mining is necessary to ensure fair resource sharing and prevent geopolitical instability beyond Earth.",
+      "model_answer_agree_ja": "私は、小惑星や月の資源の商業採掘は国際統治機関によって厳格に規制されるべきであることに賛成する。\n\n第一に、強力な監視体制は地球規模の公平性にとって不可欠である。現在、地球外鉱物を採掘するのに必要な宇宙船を保有しているのは、一握りの富裕国と民間企業だけである。拘束力のある国際規則がなければ、それらの主体が希少な月面の氷やレアメタルを独占し、宇宙先進国と途上国の経済格差を拡大させかねない。\n\n第二に、多国間規制は国際安全保障を維持するために不可欠である。資源豊富な月面クレーターをめぐる無秩序な競争は、たちまち領有権紛争や軌道上の軍事化へと発展する恐れがある。透明性のある国際機関であれば、採掘許可を公正に配分し、紛争を平和的に調停できる。\n\n結論として、宇宙採掘に対する厳格な国際統治の確立は、公正な資源共有を保証し、地球外での地政学的不安定を防ぐために必要である。",
+      "model_answer_disagree": "I disagree that commercial mining of asteroids and lunar resources should be strictly regulated by an international governing body.\n\nFirst, rigid international controls could severely hinder economic innovation. Developing deep-space extraction technology requires enormous private investment and decades of risky engineering trials. If companies face slow diplomatic negotiations and restrictive quotas before recovering their costs, investors may abandon space ventures altogether, delaying breakthroughs in clean energy and orbital manufacturing.\n\nSecond, flexible national frameworks can already promote environmental protection effectively. Rather than waiting years for unanimous global treaties that rarely keep pace with technological change, spacefaring nations can adopt clear technical standards to minimize lunar dust disruption and manage orbital debris responsibly.\n\nIn conclusion, imposing strict global bureaucracy on space mining would stifle technological progress when adaptable national oversight offers a more practical path forward.",
+      "model_answer_disagree_ja": "私は、小惑星や月の資源の商業採掘を国際統治機関によって厳格に規制すべきだという意見に反対する。\n\n第一に、硬直的な国際管理は経済的革新を著しく阻害しかねない。深宇宙採掘技術の開発には巨額の民間投資と何十年ものリスクを伴う技術実証が必要である。コストを回収する前に企業が時間のかかる外交交渉や厳しい割当制限に直面すれば、投資家は宇宙事業から完全に撤退し、クリーンエネルギーや軌道上製造の突破口が遅れる可能性がある。\n\n第二に、柔軟な国内枠組みでも環境保護はすでに効果的に推進できる。技術変化にほとんど追いつかない全会一致の国際条約を何年も待つのではなく、宇宙先進国は月面粉塵の拡散を最小限に抑え、軌道デブリを責任をもって管理するための明確な技術基準を採択できる。\n\n結論として、柔軟な国内監視の方が現実的な道筋を示す中、宇宙採掘に厳格な国際官僚機構を課すことは技術進歩を阻害するだろう。",
+      "explanation": "【エッセイ攻略（賛成129語／反対134語）】4段落構成（序論・本論1・本論2・結論）を守り、4つのPOINTSから2つを明確に展開している。賛成側では Global equity（宇宙先進国による資源独占の防止）と International security（領有紛争・軍事化の回避）を論じ、反対側では Economic innovation（過剰規制による民間投資・技術革新の停滞）と Environmental protection（迅速な国内技術基準による環境・デブリ対策）を組み合わせた。抽象名詞（oversight, disparities, multilateral, bureaucracy）を適切に使うと大学中級（CEFR B2–C1）にふさわしい論述になる。",
+      "useful_expressions": [
+        {
+          "en": "Without binding international rules, ... could monopolize ...",
+          "ja": "拘束力のある国際規則がなければ、〜は…を独占しかねない"
+        },
+        {
+          "en": "Unchecked competition over ... could quickly escalate into ...",
+          "ja": "〜をめぐる無秩序な競争はたちまち…へ発展しかねない"
+        },
+        {
+          "en": "rigid controls could severely hinder economic innovation",
+          "ja": "硬直的な規制は経済的革新を著しく阻害しかねない"
+        },
+        {
+          "en": "keep pace with technological change",
+          "ja": "技術変化のペースに追いつく"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did the ethics committee approve our wearable sleep study protocol yet?",
+            "ja": "倫理委員会は私たちのウェアラブル睡眠研究の計画書をもう承認した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not quite. They liked the sample size and sensor calibration, so the methodology itself isn't holding things up.",
+            "ja": "まだなんだ。サンプル規模とセンサーの較正は高評価だったから、手法自体が引っかかっているわけじゃないよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then what's causing the delay? We're supposed to start recruiting volunteers next Monday.",
+            "ja": "じゃあ何が遅れの原因なの？来週月曜には被験者の募集を始める予定なのに。"
+          },
+          {
+            "speaker": "Man",
+            "text": "They asked us to spell out exactly how encrypted heart-rate logs will be purged once the grant ends. I'm revising that clause tonight.",
+            "ja": "助成期間終了後に暗号化された心拍ログをどうやって完全に消去するかを明記してほしいと言われたんだ。今夜その条項を修正しているよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good. Send me the updated draft before noon tomorrow so I can countersign and resubmit it.",
+            "ja": "よかった。明日の正午前に修正案を送って。私が副署して再提出するわ。"
+          }
+        ],
+        "question": "Why has the research protocol not been approved yet?",
+        "question_ja": "研究計画書がまだ承認されていないのはなぜですか。",
+        "choices": [
+          "The participant sample size was judged too small.",
+          "The sensor calibration failed a reliability check.",
+          "The data deletion procedure needs clearer explanation.",
+          "The grant deadline has already expired."
+        ],
+        "choices_ja": [
+          "参加者のサンプル規模が小さすぎると判断されたから。",
+          "センサーの較正が信頼性チェックに落ちたから。",
+          "データの消去手順についてより明確な説明が必要だから。",
+          "助成金の申請期限がすでに過ぎてしまったから。"
+        ],
+        "answer": 3,
+        "explanation": "男性は「サンプル規模やセンサー較正は評価された（methodology isn't holding things up）」が、「助成終了後に暗号化された心拍ログをどう消去するか明記するよう求められた（spell out how encrypted heart-rate logs will be purged）」と述べている。よって選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "hold up",
+            "ja": "〜を遅らせる、滞らせる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "purge",
+            "ja": "（データを）完全消去する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you noticed how many subscribers have been canceling the print edition of our quarterly journal?",
+            "ja": "うちの季刊誌の紙版を解約する購読者がどれだけ増えているか気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, print renewals dropped eighteen percent this year, although digital institutional licenses actually grew.",
+            "ja": "ええ、紙版の更新は今年18％減ったわ。もっとも、機関向けのデジタルライセンスは実は増えているけれど。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Should we recommend shutting down the print run completely at Friday's editorial board meeting?",
+            "ja": "金曜日の編集委員会で、紙版の発行を完全に終了するよう提案すべきかな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I wouldn't go that far yet. Several university libraries still archive physical copies, so switching to print-on-demand would slash warehouse overhead without alienating them.",
+            "ja": "まだそこまで踏み切らない方がいいわ。いくつかの大学図書館はまだ紙の冊子を保存しているから、オンデマンド印刷に切り替えれば、彼らを離反させずに倉庫維持費を大幅に削減できるわよ。"
+          }
+        ],
+        "question": "What does the woman suggest proposing at the meeting?",
+        "question_ja": "女性は会議で何を提案すべきだと述べていますか。",
+        "choices": [
+          "Printing physical copies only when requested",
+          "Raising subscription prices for university libraries",
+          "Discontinuing the print edition immediately",
+          "Offering free digital access to individual readers"
+        ],
+        "choices_ja": [
+          "注文があったときだけ紙の冊子を印刷すること",
+          "大学図書館向けの購読料を引き上げること",
+          "紙版の発行を直ちに終了すること",
+          "個人読者へ無料のデジタルアクセスを提供すること"
+        ],
+        "answer": 1,
+        "explanation": "女性は紙版の完全廃止には慎重で（I wouldn't go that far yet）、「オンデマンド印刷に切り替えれば（switching to print-on-demand）」大学図書館を失わず倉庫コストを減らせると提案している。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "overhead",
+            "ja": "間接費、維持費",
+            "pos": "名詞"
+          },
+          {
+            "en": "alienate",
+            "ja": "〜を疎遠にする、離反させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Sato, I read your comments on my Renaissance architecture paper. You mentioned the argument in section two felt thin.",
+            "ja": "佐藤先生、ルネサンス建築のレポートへのコメントを拝見しました。第2節の論拠が薄いとのことでしたが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right. You summarize modern historians nicely, Elena, but you don't cite any fifteenth-century workshop contracts or treatises to back up your claims.",
+            "ja": "そうだね。現代の歴史家の説はうまく要約できているよ、エレナ。でも、君の主張を裏付ける15世紀の工房契約書や論文を一つも引用していないんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I wasn't sure if I could access primary sources without reading archaic Italian.",
+            "ja": "古語イタリア語が読めなくても一次資料にアクセスできるかわからなくて。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The library holds a curated bilingual anthology of Florentine guild records. Start there—it will give your thesis real weight.",
+            "ja": "図書館にフィレンツェのギルド記録の対訳選集があるよ。そこから始めなさい。論文に本当の重みが出るから。"
+          }
+        ],
+        "question": "What does the professor advise the student to do?",
+        "question_ja": "教授は学生に何をするよう助言していますか。",
+        "choices": [
+          "Enroll in an intensive Italian translation course",
+          "Consult translated historical documents at the library",
+          "Shorten her summaries of contemporary historians",
+          "Change her paper topic to modern urban architecture"
+        ],
+        "choices_ja": [
+          "イタリア語翻訳の集中講座を受講すること",
+          "図書館で翻訳された歴史資料を参照すること",
+          "現代の歴史家の要約部分を短縮すること",
+          "レポートのテーマを現代都市建築に変更すること"
+        ],
+        "answer": 2,
+        "explanation": "教授は一次資料（primary sources）が不足していると指摘し、古語イタリア語が読めないという学生に対し「図書館にあるフィレンツェのギルド記録の対訳選集（bilingual anthology of Florentine guild records）から始めなさい」と助言している。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "primary source",
+            "ja": "一次資料",
+            "pos": "名詞"
+          },
+          {
+            "en": "treatise",
+            "ja": "専門論文、論考",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are we still on track to launch the new regional freight route on May first?",
+            "ja": "新しい地域貨物路線は予定通り5月1日に開設できそうかな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The electric delivery vans arrived yesterday, and all twelve drivers passed their certification.",
+            "ja": "電動配送バンは昨日届いたし、12人の運転手全員が認定試験に合格したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a relief. So we're ready to notify our retail clients?",
+            "ja": "それは安心した。じゃあ小売りの取引先に通知する準備は万端だね？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hold off until Friday. The municipal utility still hasn't inspected the high-voltage charging bay at the depot, and without their sign-off we can't plug the fleet in.",
+            "ja": "金曜日まで待って。市の電力局がまだ車庫の高圧充電設備を検査していなくて、彼らの承認なしには車両を充電できないの。"
+          }
+        ],
+        "question": "Why does the woman want to wait before notifying retail clients?",
+        "question_ja": "女性が小売取引先への通知を待ちたいと思っているのはなぜですか。",
+        "choices": [
+          "Several electric vans have not yet been delivered.",
+          "Some drivers need to retake their safety certification.",
+          "The retail clients requested a later starting date.",
+          "The depot's charging equipment still awaits official inspection."
+        ],
+        "choices_ja": [
+          "数台の電動バンがまだ納車されていないから。",
+          "一部の運転手が安全認定試験を再受験する必要があるから。",
+          "小売取引先がより遅い開始日を要望したから。",
+          "車庫の充電設備がまだ公的検査待ちだから。"
+        ],
+        "answer": 4,
+        "explanation": "車両の到着と運転手の認定は完了しているが、市の電力局による車庫の高圧充電設備の検査・承認（inspected the high-voltage charging bay / sign-off）がまだ済んでいないため待つよう伝えている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "hold off",
+            "ja": "見合わせる、延期する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "sign-off",
+            "ja": "最終承認、認可",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "I can't believe how crowded the coastal trail was this morning. Three years ago, you could walk for an hour without seeing anyone.",
+            "ja": "今朝の海岸遊歩道があんなに混んでいたなんて信じられないわ。3年前なら誰にも会わずに1時間歩けたのに。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ever since that travel documentary featured the lighthouse cliffs, weekend foot traffic has tripled.",
+            "ja": "あの旅行ドキュメンタリーが灯台の断崖を取り上げて以来、週末の歩行者数が3倍になったからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm glad local cafes are thriving, though I noticed serious soil erosion along the narrow cliffside bends.",
+            "ja": "地元のカフェが繁盛しているのは嬉しいけれど、狭い崖沿いのカーブでひどい土壌浸食が進んでいるのに気づいたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The park service is actually proposing timed-entry permits on Saturdays and Sundays to give the vegetation a chance to recover.",
+            "ja": "公園管理局は実は、植生が回復する機会を作るために土日限定の時間指定入場許可制を提案しているんだよ。"
+          }
+        ],
+        "question": "What measure is the park service considering to address the issue?",
+        "question_ja": "公園管理局はその問題に対処するため、どのような対策を検討していますか。",
+        "choices": [
+          "Limiting weekend visitor numbers through scheduled permits",
+          "Closing the lighthouse cliffs permanently to all hikers",
+          "Relocating local cafes further inland from the coast",
+          "Paving the entire coastal trail with concrete"
+        ],
+        "choices_ja": [
+          "時間指定許可制によって週末の訪問者数を制限すること",
+          "すべてのハイカーに対して灯台の断崖を永久閉鎖すること",
+          "地元のカフェを海岸からさらに内陸へ移転させること",
+          "海岸遊歩道全体をコンクリートで舗装すること"
+        ],
+        "answer": 1,
+        "explanation": "男性は最後に「植生を回復させるため、土日に時間指定の入場許可制を提案している（proposing timed-entry permits on Saturdays and Sundays）」と述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "foot traffic",
+            "ja": "歩行者数、人通り",
+            "pos": "名詞"
+          },
+          {
+            "en": "soil erosion",
+            "ja": "土壌浸食",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you hear back from the catering company about next week's international summit dinner?",
+            "ja": "来週の国際サミット夕食会について、ケータリング会社から返事は来た？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, they confirmed the main banquet menu, including the vegetarian and allergy-free courses.",
+            "ja": "ええ、ベジタリアンとアレルギー対応コースを含め、メインの宴会メニューは確定したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't the delegation from Montreal just add six extra guests yesterday afternoon?",
+            "ja": "待って、モントリオール代表団が昨日の午後に6人追加したんじゃなかったっけ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, that slipped my mind completely! Let me call the banquet manager right now before they finalize the ingredient order at three.",
+            "ja": "あ、それ完全にうっかり忘れていたわ！3時に食材発注が確定する前に、今すぐ宴会担当マネージャーに電話するわね。"
+          }
+        ],
+        "question": "What will the woman probably do next?",
+        "question_ja": "女性は次に何をすると思われますか。",
+        "choices": [
+          "Cancel the vegetarian courses for the dinner",
+          "Contact the caterer to update the guest count",
+          "Email the Montreal delegation to decline extra seats",
+          "Visit the venue to inspect the dining tables"
+        ],
+        "choices_ja": [
+          "夕食会のベジタリアンコースをキャンセルする",
+          "ケータリング業者に連絡して参加人数を更新する",
+          "モントリオール代表団に増員を断るメールを送る",
+          "会場を訪れてダイニングテーブルを確認する"
+        ],
+        "answer": 2,
+        "explanation": "6人の追加ゲストを忘れていたことに気づいた女性は「3時に食材発注が確定する前に今すぐ宴会マネージャーに電話する（call the banquet manager right now）」と言っている。よって選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "slip one's mind",
+            "ja": "うっかり忘れる",
+            "pos": "熟語"
+          },
+          {
+            "en": "delegation",
+            "ja": "代表団",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "I'm debating whether to take the senior analyst position in our Singapore office or stay with the product team here.",
+            "ja": "シンガポール支社のシニアアナリスト職を受けるか、ここの製品チームに残るか迷っているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a huge opportunity. Wouldn't relocating give you direct exposure to the Southeast Asian market?",
+            "ja": "すごいチャンスじゃないか。赴任すれば東南アジア市場を直接経験できるんだろう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Definitely, and the promotion is appealing. My hesitation is that the role is mostly forecasting and reporting, whereas I love building prototypes alongside engineers.",
+            "ja": "確かにそうだし、昇進も魅力的よ。迷っているのは、その職種が主に予測とレポート作成で、私はエンジニアと一緒に試作品を作るのが大好きなのよね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ah, that's worth weighing carefully. A higher title doesn't compensate for losing the part of your job you genuinely enjoy.",
+            "ja": "ああ、それは慎重に天秤にかける価値があるね。肩書きが上がっても、心から楽しめる仕事の領域を失う埋め合わせにはならないから。"
+          }
+        ],
+        "question": "Why is the woman hesitant about accepting the Singapore position?",
+        "question_ja": "女性がシンガポールの職位を引き受けるのをためらっているのはなぜですか。",
+        "choices": [
+          "The salary offer is lower than her current compensation.",
+          "She prefers not to relocate away from her family.",
+          "The job duties involve less hands-on product creation.",
+          "The Singapore office has not yet launched any products."
+        ],
+        "choices_ja": [
+          "提示された給与が現在の報酬より低いから。",
+          "家族から離れて転居したくないから。",
+          "職務内容に実践的な製品開発の要素が少ないから。",
+          "シンガポール支社がまだ製品を発売していないから。"
+        ],
+        "answer": 3,
+        "explanation": "女性は「その役割は主に予測とレポート作成（mostly forecasting and reporting）である一方、エンジニアと試作品を作るのが大好き（love building prototypes）」だと迷いの理由を語っている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "exposure to",
+            "ja": "〜への接触、経験",
+            "pos": "名詞"
+          },
+          {
+            "en": "compensate for",
+            "ja": "〜の埋め合わせをする",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I reserved a private acoustic practice room for four o'clock, but someone is currently playing cello inside Room 3B.",
+            "ja": "すみません、4時から防音練習室を予約していたのですが、今3B室で誰かがチェロを弾いているんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check the conservatory schedule. Oh, I see—your booking was shifted to Room 4A because the air-conditioning unit in 3B was leaking earlier today.",
+            "ja": "音楽院のスケジュールを確認しますね。ああ、なるほど。本日早くに3B室の空調機が水漏れしていたため、ご予約は4A室へ振り替えられています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait, if 3B was leaking, why is a cellist practicing in there right now?",
+            "ja": "ちょっと待ってください、3Bが水漏れしていたのなら、なぜ今チェロ奏者が中で練習しているんですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Maintenance finished patching the pipe twenty minutes ago, and she booked the walk-in slot. Your grand piano in 4A is already unlocked and ready for you.",
+            "ja": "20分前に保守班が配管の補修を終えたので、彼女が当日飛び込み枠を予約されたのです。4A室のグランドピアノはすでに解錠して準備ができております。"
+          }
+        ],
+        "question": "Why was the man's reservation moved to Room 4A?",
+        "question_ja": "男性の予約が4A室へ移されたのはなぜですか。",
+        "choices": [
+          "Room 3B did not contain a grand piano.",
+          "The cellist had reserved Room 3B weeks in advance.",
+          "The man mistakenly selected the wrong time slot.",
+          "Room 3B had required an air-conditioning repair earlier."
+        ],
+        "choices_ja": [
+          "3B室にはグランドピアノがなかったから。",
+          "チェロ奏者が数週間前に3B室を予約していたから。",
+          "男性が誤って別の時間帯を選択したから。",
+          "3B室が当日早くに空調の修理を必要としていたから。"
+        ],
+        "answer": 4,
+        "explanation": "係の女性は「本日早くに3B室の空調機が水漏れしていたため（the air-conditioning unit in 3B was leaking earlier today）、4A室に振り替えられた」と説明している。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "conservatory",
+            "ja": "音楽院、音楽学校",
+            "pos": "名詞"
+          },
+          {
+            "en": "walk-in slot",
+            "ja": "当日飛び込み枠",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "How did the city's public hearing on the proposed pedestrian plaza go last night?",
+            "ja": "昨夜の歩行者広場計画に関する市の公聴会はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Surprisingly constructive. I expected shopkeepers on Maple Avenue to oppose losing curbside parking.",
+            "ja": "驚くほど建設的だったよ。メープル通りの商店主たちは路上駐車がなくなることに反対すると思っていたんだけど。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Didn't they raise concerns about delivery trucks and older shoppers?",
+            "ja": "配送トラックや高齢の買い物客について懸念を上げなかったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They did at first, until planners agreed to allow morning loading access and add a free electric shuttle loop from the municipal garage.",
+            "ja": "最初はそうだったよ。でも計画担当者が午前中の搬入車両の進入を認め、市営駐車場から無料の電動シャトル循環バスを追加することに同意したんだ。"
+          }
+        ],
+        "question": "What helped ease the shopkeepers' opposition at the hearing?",
+        "question_ja": "公聴会で商店主たちの反対を和らげるのに役立ったのは何ですか。",
+        "choices": [
+          "Compromises covering delivery access and shuttle transport",
+          "A promise to keep curbside parking spaces open all day",
+          "Direct financial compensation paid to Maple Avenue stores",
+          "Postponing the pedestrian plaza project for five years"
+        ],
+        "choices_ja": [
+          "搬入経路とシャトル輸送に関する妥協案",
+          "路上駐車スペースを終日開放し続けるという約束",
+          "メープル通りの店舗へ支払われる直接的な金銭補償",
+          "歩行者広場計画の5年間の延期"
+        ],
+        "answer": 1,
+        "explanation": "商店主たちの懸念に対し、計画担当者が「午前中の搬入車両進入の許可（morning loading access）」と「市営駐車場からの無料電動シャトル追加（free electric shuttle loop）」に同意したことで建設的になったと述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "public hearing",
+            "ja": "公聴会",
+            "pos": "名詞"
+          },
+          {
+            "en": "curbside parking",
+            "ja": "路上駐車",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "You've been staring at that canopy temperature dataset for hours, Maya. Find anything unusual?",
+            "ja": "マヤ、もう何時間もその林冠温度のデータセットを見つめているね。何か異常なことでも見つかった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Look at Station Four in the western reserve—its midday readings spiked six degrees higher than the surrounding sensors all July.",
+            "ja": "西側保護区の第4観測所を見て。7月中ずっと、正午の測定値が周囲のセンサーより6度も跳ね上がっているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Could a localized drought or treefall gap have exposed the sensor to direct sunlight?",
+            "ja": "局地的な干ばつか倒木による隙間ができて、センサーが直射日光にさらされたんじゃないか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I thought so too, until I checked the maintenance log. The radiation shield came loose during a June storm and was never reattached.",
+            "ja": "私もそう思ったの、保守記録を確認するまではね。6月の嵐で日射遮蔽カバーが外れて、そのまま取り付け直されていなかったのよ。"
+          }
+        ],
+        "question": "What caused the unusually high temperature readings at Station Four?",
+        "question_ja": "第4観測所で異常に高い温度測定値が出た原因は何ですか。",
+        "choices": [
+          "A severe regional drought throughout July",
+          "A missing protective cover on the sensor",
+          "Fallen canopy trees opening a gap above the site",
+          "A software error when exporting the dataset"
+        ],
+        "choices_ja": [
+          "7月全体にわたる深刻な地域的干ばつ",
+          "センサーの保護カバーが外れていたこと",
+          "倒木により観測所の上部に隙間ができたこと",
+          "データセット出力時のソフトウェアエラー"
+        ],
+        "answer": 2,
+        "explanation": "女性は干ばつや倒木の可能性を否定し、「6月の嵐で日射遮蔽カバーが外れて取り付け直されていなかった（The radiation shield came loose ... and was never reattached）」と原因を突き止めている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "spike",
+            "ja": "急上昇する、跳ね上がる",
+            "pos": "動詞"
+          },
+          {
+            "en": "radiation shield",
+            "ja": "日射遮蔽カバー、防熱シールド",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Thanks for covering my Thursday seminar while I was at the space law symposium in Vienna, Daniel.",
+            "ja": "ウィーンの宇宙法シンポジウムに行っている間、木曜のゼミを代講してくれてありがとう、ダニエル。"
+          },
+          {
+            "speaker": "Man",
+            "text": "My pleasure. Your graduate students had a lively debate about satellite liability—though we ran out of time before getting to the lunar mining readings.",
+            "ja": "どういたしまして。君の大学院生たちは衛星の賠償責任について活発に議論していたよ。もっとも、月面採掘の課題文献に入る前に時間切れになってしまったけどね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No problem at all. I'll fold that chapter into next week's session instead of rushing through it.",
+            "ja": "全然問題ないわ。急いで済ませる代わりに、その章は来週の授業に組み込むことにする。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good call. Two students also dropped off printed outlines for their term papers; I left them in your departmental mailbox.",
+            "ja": "いい判断だね。それと2人の学生が期末レポートの構成案を紙で提出していったから、学科のメールボックスに入れておいたよ。"
+          }
+        ],
+        "question": "What happened during Thursday's seminar?",
+        "question_ja": "木曜日のゼミで何が起きましたか。",
+        "choices": [
+          "The seminar had to be canceled due to low attendance.",
+          "The students completed their final term papers in class.",
+          "The discussion did not reach the lunar mining material.",
+          "Daniel delivered a lecture on the Vienna symposium."
+        ],
+        "choices_ja": [
+          "出席者不足のためゼミが中止になった。",
+          "学生たちが授業中に期末レポートを完成させた。",
+          "議論が月面採掘の教材まで進まなかった。",
+          "ダニエルがウィーンのシンポジウムについて講義した。"
+        ],
+        "answer": 3,
+        "explanation": "ダニエルは「衛星の賠償責任について活発に議論したが、月面採掘の課題文献に入る前に時間切れになった（ran out of time before getting to the lunar mining readings）」と報告している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "cover for / cover",
+            "ja": "代役を務める、代講する",
+            "pos": "動詞"
+          },
+          {
+            "en": "fold into",
+            "ja": "〜に組み込む、織り込む",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you decided whether to renew your lease at Riverside Apartments or move closer to the medical center?",
+            "ja": "リバーサイド・アパートの契約を更新するか、医療センターの近くに引っ越すか決めた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I toured two studios near the hospital yesterday, and the ten-minute walk to work was tempting.",
+            "ja": "昨日病院の近くのワンルームを2軒内見して、職場まで徒歩10分というのは魅力的だったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds ideal, especially with your early clinic shifts.",
+            "ja": "特に早番のシフトがあるなら理想的に聞こえるけど。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Except the walls were paper-thin and both units faced an ambulance entrance. Since my current landlord agreed to freeze my rent for another year, I'm staying put.",
+            "ja": "ただ壁が紙のように薄くて、どちらの部屋も救急車の搬入口に面していたの。今の大家さんがあと1年家賃を据え置くことに同意してくれたから、今の部屋に留まることにしたわ。"
+          }
+        ],
+        "question": "What has the woman decided to do?",
+        "question_ja": "女性は何をすることに決めましたか。",
+        "choices": [
+          "Rent a studio ten minutes from the medical center",
+          "Ask her hospital to assign her later clinic shifts",
+          "Search for a larger two-bedroom apartment next month",
+          "Remain in her current apartment for another year"
+        ],
+        "choices_ja": [
+          "医療センターから徒歩10分のワンルームを借りる",
+          "病院に遅番のシフトへ変更してもらうよう頼む",
+          "来月もっと広い2ベッドルームのアパートを探す",
+          "現在のアパートにもう1年留まる"
+        ],
+        "answer": 4,
+        "explanation": "病院近くは騒音面がネックであり、「今の大家さんがあと1年家賃を据え置くことに同意してくれたから留まる（staying put）」と結論づけている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "freeze rent",
+            "ja": "家賃を据え置く",
+            "pos": "熟語"
+          },
+          {
+            "en": "stay put",
+            "ja": "今の場所にとどまる、動かない",
+            "pos": "熟語"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "The Invention of Marine Chronometers",
+        "speaker_gender": "female",
+        "passage": "For centuries, open-ocean navigators could easily determine their latitude by measuring the angle of the sun or stars above the horizon, yet calculating longitude—a ship's east-west position—remained perilously inaccurate. Without an accurate reference clock, vessels frequently drifted hundreds of kilometers off course, resulting in catastrophic shipwrecks. In 1714, the British Parliament offered a substantial prize to anyone who could solve the longitude problem. Most astronomers assumed the answer lay in complex celestial charts tracking lunar motion. Instead, an English carpenter and self-taught clockmaker named John Harrison spent decades engineering a rugged marine chronometer capable of keeping precise time despite rolling seas, humidity, and shifting temperatures. Although skeptical officials initially hesitated to award him the full prize, his fourth timepiece, H4, proved remarkably accurate during a transatlantic trial in 1761, transforming global navigation forever.",
+        "passage_ja": "何世紀もの間、外洋航海士は地平線上の太陽や星の角度を測ることで緯度を容易に特定できたが、船の東西位置である経度の計算は危険なほど不正確なままであった。正確な基準時計がなければ船はしばしば何百キロも進路から逸れ、壊滅的な難破事故を引き起こした。1714年、英国議会は経度問題を解決できる者に多額の賞金を懸けた。ほとんどの天文学者は、月の動きを追跡する複雑な天体表に答えがあると思い込んでいた。それに対し、ジョン・ハリソンという英国人木工職人兼独学の時計職人は、揺れる海や湿気、温度変化にもかかわらず正確な時刻を刻める頑丈なマリン・クロノメーターの開発に何十年も費やした。懐疑的な役人たちは当初、彼に賞金全額を授与することをためらったが、彼の4号機H4は1761年の大西洋横断試験で驚異的な精度を証明し、世界の航海術を永久に変革した。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How did John Harrison's approach differ from that of most astronomers at the time?",
+            "question_ja": "ジョン・ハリソンの手法は当時のほとんどの天文学者とどのように異なっていましたか。",
+            "choices": [
+              "He relied on an accurate mechanical timepiece rather than lunar charts.",
+              "He focused on measuring latitude more precisely than longitude.",
+              "He used magnetic compasses redesigned for tropical climates.",
+              "He partnered with the British Parliament to fund naval observatories."
+            ],
+            "choices_ja": [
+              "月暦の天体表ではなく正確な機械式時計に頼った。",
+              "経度よりも緯度をより精密に測定することに注力した。",
+              "熱帯気候向けに再設計された磁気コンパスを用いた。",
+              "英国議会と提携して海軍天文台に資金提供した。"
+            ],
+            "answer": 1,
+            "explanation": "ほとんどの天文学者が月の動きを追う複雑な天体表（celestial charts tracking lunar motion）に答えがあると考えたのに対し、ハリソンは頑丈なマリン・クロノメーター（rugged marine chronometer）を開発した。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "longitude",
+                "ja": "経度",
+                "pos": "名詞"
+              },
+              {
+                "en": "skeptical",
+                "ja": "懐疑的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What is stated about Harrison's fourth timepiece, H4?",
+            "question_ja": "ハリソンの4号機H4について述べられていることは何ですか。",
+            "choices": [
+              "It failed to function properly during humid weather.",
+              "It demonstrated high accuracy on an ocean voyage in 1761.",
+              "It immediately persuaded officials to double his prize money.",
+              "It was abandoned in favor of simpler pocket watches."
+            ],
+            "choices_ja": [
+              "湿度の高い天候では正常に作動しなかった。",
+              "1761年の航海試験で高い精度を実証した。",
+              "直ちに役人たちを説得し、賞金を倍額にさせた。",
+              "より単純な懐中時計が優先されて放棄された。"
+            ],
+            "answer": 2,
+            "explanation": "最終文に「彼の4号機H4は1761年の大西洋横断試験で驚異的な精度を証明した（proved remarkably accurate during a transatlantic trial in 1761）」と述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "transatlantic",
+                "ja": "大西洋横断の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "perilously",
+                "ja": "危険なほど",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Urban Birdsong Adaptation",
+        "speaker_gender": "male",
+        "passage": "In busy metropolitan districts, the constant low-frequency rumble of highway traffic and construction machinery creates an acoustic barrier for songbirds trying to attract mates or defend territory. To study how wildlife copes with this noise pollution, bioacoustics researchers compared recordings of European great tits living in dense city centers with those inhabiting quiet rural woodlands. They discovered that urban birds consistently sang at higher minimum pitches and used shorter, faster phrases to cut through background engine noise. Interestingly, when city traffic dropped dramatically during temporary public-health lockdowns, urban sparrows quickly lowered their vocal frequencies and produced more complex melodies within weeks. These observations suggest that birdsong shifts are not purely slow genetic evolution, but also reflect remarkable behavioral flexibility—though scientists caution that singing louder still drains valuable energy reserves.",
+        "passage_ja": "賑やかな大都市圏では、高速道路の交通や建設機械が発する絶え間ない低周波の轟音が、つがいを引き寄せたり縄張りを守ったりしようとする鳴禽類にとって音響障壁となる。野生生物がこの騒音公害にどう対処しているかを調べるため、生物音響学の研究者たちは、密集した都心部に住むヨーロッパシジュウカラと静かな農村の森林に生息する個体の録音データを比較した。その結果、都市部の鳥は背景のエンジン音を突き抜けるため、一貫してより高い最低音高で、より短く速いフレーズを用いてさえずっていることが判明した。興味深いことに、公衆衛生上の都市封鎖によって都心の交通量が一時的に激減した際、都市のスズメたちは数週間以内に速やかに声の周波数を下げ、より複雑な旋律を奏でた。これらの観察は、さえずりの変化が単なる緩やかな遺伝的進化ではなく、驚くべき行動の柔軟性も反映していることを示唆している。ただし科学者たちは、大声でさえずることが依然として貴重なエネルギー蓄えを消耗させると警告している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "How did urban great tits adjust their songs compared to rural ones?",
+            "question_ja": "都市部のシジュウカラは農村部の個体と比べて、さえずりをどのように調整しましたか。",
+            "choices": [
+              "They sang only after midnight when traffic stopped.",
+              "They relied on visual displays instead of vocal calls.",
+              "They used higher pitches and brisker, shorter phrases.",
+              "They mimicked the low rumble of passing vehicles."
+            ],
+            "choices_ja": [
+              "交通が止まる深夜以降にのみさえずった。",
+              "鳴き声の代わりに視覚的な誇示行動に頼った。",
+              "より高い音高と、より速く短いフレーズを用いた。",
+              "通り過ぎる車両の低い轟音を模倣した。"
+            ],
+            "answer": 3,
+            "explanation": "本文に「都市部の鳥は一貫してより高い最低音高で、より短く速いフレーズを用いてさえずっていた（sang at higher minimum pitches and used shorter, faster phrases）」とある。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "acoustic barrier",
+                "ja": "音響障壁",
+                "pos": "名詞"
+              },
+              {
+                "en": "minimum pitch",
+                "ja": "最低音高",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What did researchers conclude from bird behavior during temporary lockdowns?",
+            "question_ja": "一時的な都市封鎖中の鳥の行動から、研究者たちはどのような結論を導き出しましたか。",
+            "choices": [
+              "Urban birds permanently lost the ability to sing complex melodies.",
+              "Birds migrated away from city parks as soon as noise decreased.",
+              "Traffic noise has no measurable effect on avian energy reserves.",
+              "Song adjustments involve rapid behavioral flexibility as well as evolution."
+            ],
+            "choices_ja": [
+              "都市の鳥は複雑な旋律を歌う能力を永久に失っていた。",
+              "騒音が減るとすぐに鳥たちは都市公園から移動した。",
+              "交通騒音は鳥類のエネルギー蓄えに測定可能な影響を与えない。",
+              "さえずりの調整には進化だけでなく迅速な行動の柔軟性も関与している。"
+            ],
+            "answer": 4,
+            "explanation": "交通量激減から数週間で周波数と旋律を変化させた観察から「単なる緩やかな遺伝的進化ではなく、驚くべき行動の柔軟性も反映している（not purely slow genetic evolution, but also reflect remarkable behavioral flexibility）」と結論づけている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "behavioral flexibility",
+                "ja": "行動の柔軟性",
+                "pos": "名詞"
+              },
+              {
+                "en": "drain",
+                "ja": "消耗させる、枯渇させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Restoring Acoustic Heritage in Historic Theaters",
+        "speaker_gender": "female",
+        "passage": "When architects renovate centuries-old opera houses and concert halls, preserving visual grandeur is only half the task; equally delicate is protecting the building's distinctive acoustic character. Historic theaters owe their warm reverberation to specific combinations of aged timber paneling, plaster reliefs, and horseshoe-shaped balconies that scatter sound evenly without electronic amplification. However, modern fire codes, air-conditioning ducts, and cushioned seating can inadvertently dampen resonance and alter how musicians hear one another on stage. Today, acoustic engineers employ three-dimensional laser scanning and miniature scale models filled with ultrasonic speakers to map sound reflections before a single wall is touched. By simulating every material swap digitally, restoration teams can upgrade audience comfort and safety while keeping the original sonic signature intact for future generations.",
+        "passage_ja": "建築家が何世紀も前のオペラハウスやコンサートホールを改修する際、視覚的な壮麗さを保つことは仕事の半分にすぎず、建物特有の音響特性を守ることも同様に繊細である。歴史的劇場が持つ温かみのある残響は、電子増幅なしに音を均一に拡散させる経年木材のパネル、漆喰のレリーフ、馬蹄形のバルコニーという特定の組み合わせに負っている。しかし、現代の防火基準、空調ダクト、クッション性の高い座席は、うっかり共鳴を減衰させ、舞台上の演奏者が互いの音を聴く感覚を変えてしまいかねない。今日、音響技術者は壁に一切手をつける前に、3次元レーザースキャンと超音波スピーカーを備えた縮小模型を用いて音の反射を詳細に測定する。素材の置き換えをすべてデジタルで事前検証することで、修復チームは本来の音の個性を次世代へ残しつつ、観客の快適性と安全性を向上させることができる。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why can modern safety and comfort upgrades negatively affect historic theaters?",
+            "question_ja": "現代の安全性や快適性の改修が歴史的劇場に悪影響を与え得るのはなぜですか。",
+            "choices": [
+              "New materials and equipment can absorb sound and weaken natural resonance.",
+              "Electronic amplifiers routinely damage aged timber wall panels.",
+              "Horseshoe-shaped balconies are prohibited under current fire codes.",
+              "Restoration projects force orchestras to perform outdoors for years."
+            ],
+            "choices_ja": [
+              "新しい素材や設備が音を吸収し、自然な共鳴を弱めてしまうことがあるから。",
+              "電子増幅器が経年木材の壁パネルを日常的に損傷させるから。",
+              "馬蹄形のバルコニーが現行の防火基準で禁止されているから。",
+              "修復工事によりオーケストラが何年も屋外演奏を強いられるから。"
+            ],
+            "answer": 1,
+            "explanation": "本文に「現代の防火基準、空調ダクト、クッション性の高い座席はうっかり共鳴を減衰させ、演奏者が互いの音を聴く感覚を変えかねない（inadvertently dampen resonance and alter how musicians hear one another）」と述べられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "reverberation",
+                "ja": "残響",
+                "pos": "名詞"
+              },
+              {
+                "en": "dampen",
+                "ja": "（音・勢いを）減衰させる、弱める",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How do engineers test renovation plans without harming a theater's acoustics?",
+            "question_ja": "技術者は劇場の音響を損なわずに改修計画をどのように検証していますか。",
+            "choices": [
+              "By recording live orchestras inside temporary wooden tents",
+              "By using laser scans, scale models, and digital simulations beforehand",
+              "By replacing plaster reliefs with synthetic acoustic foam",
+              "By banning cushioned seating in all heritage concert halls"
+            ],
+            "choices_ja": [
+              "仮設の木造テント内でオーケストラの生演奏を録音することによって",
+              "事前にレーザースキャン・縮小模型・デジタルシミュレーションを用いることによって",
+              "漆喰のレリーフを合成吸音フォームに置き換えることによって",
+              "すべての歴史的コンサートホールでクッション座席を禁止することによって"
+            ],
+            "answer": 2,
+            "explanation": "本文に「壁に手をつける前に3次元レーザースキャンと超音波スピーカー付き縮小模型を使い、素材変更をすべてデジタルシミュレーションする」とある。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "sonic signature",
+                "ja": "特有の音の個性・音響特性",
+                "pos": "名詞"
+              },
+              {
+                "en": "intact",
+                "ja": "損なわれずに、無傷のままで",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Cold-Water Coral Ecosystems",
+        "speaker_gender": "male",
+        "passage": "Most people picture coral reefs flourishing in shallow, sunlit tropical lagoons. Yet marine expeditions using remotely operated submersibles have revealed vast coral structures thriving in pitch-black waters hundreds of meters below the surface, from the North Atlantic to the coast of Antarctica. Unlike tropical corals, which rely on photosynthetic algae for energy, cold-water corals capture microscopic plankton swept past them by deep ocean currents. Because these deep reefs grow at an extraordinarily slow rate—sometimes just a few millimeters per year—a single mound can represent thousands of years of accumulation. They provide essential nurseries and shelter for commercially valuable fish species. Unfortunately, heavy bottom-trawling nets dragged across the seafloor can pulverize centuries-old reef frameworks in minutes, prompting marine scientists to advocate for expanded deep-sea protected zones.",
+        "passage_ja": "たいていの人は、浅く太陽光の差し込む熱帯の礁湖で繁栄するサンゴ礁を思い浮かべる。しかし、遠隔操作の潜水艇を用いた海洋探査により、北大西洋から南極沿岸に至るまで、水深数百メートルの漆黒の海で繁茂する広大なサンゴ構造が明らかになった。エネルギーを光合成藻類に依存する熱帯サンゴとは異なり、冷水サンゴは深海流によって運ばれてくる微小なプランクトンを捕獲する。こうした深海サンゴ礁は極めて遅い速度――時に年間わずか数ミリメートル――で成長するため、単一の礁丘が何千年もの蓄積を表していることがある。それらは商業的に価値の高い魚種にとって不可欠な育成場・隠れ家を提供する。残念なことに、海底を引きずる重い底引き網は数百年かけて形成されたサンゴ骨格を数分で粉砕してしまうため、海洋科学者たちは深海保護区の拡大を提唱している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "How do cold-water corals obtain energy in the dark depths of the ocean?",
+            "question_ja": "冷水サンゴは暗い深海でどのようにエネルギーを得ていますか。",
+            "choices": [
+              "By absorbing heat emitted from underwater volcanic vents",
+              "By hosting specialized algae that thrive without sunlight",
+              "By catching tiny plankton carried by deep ocean currents",
+              "By feeding on minerals dissolved from sunken coral skeletons"
+            ],
+            "choices_ja": [
+              "海底火山噴出孔から放出される熱を吸収することによって",
+              "太陽光なしで繁栄する特殊な藻類を共生させることによって",
+              "深海流によって運ばれてくる微小なプランクトンを捕獲することによって",
+              "沈んだサンゴ骨格から溶け出した鉱物を摂取することによって"
+            ],
+            "answer": 3,
+            "explanation": "本文に「熱帯サンゴと異なり、冷水サンゴは深海流によって運ばれてくる微小なプランクトンを捕獲する（capture microscopic plankton swept past them by deep ocean currents）」と明記されている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "submersible",
+                "ja": "潜水艇",
+                "pos": "名詞"
+              },
+              {
+                "en": "nursery",
+                "ja": "（魚などの）育成場、繁殖地",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "Why are cold-water coral reefs particularly vulnerable to bottom trawling?",
+            "question_ja": "冷水サンゴ礁が底引き網漁に対して特に脆弱なのはなぜですか。",
+            "choices": [
+              "They float near the surface during seasonal storms.",
+              "They lose their color as soon as fishing boats pass overhead.",
+              "They depend heavily on tropical fish to clear away sediment.",
+              "They grow so slowly that damaged structures take centuries to recover."
+            ],
+            "choices_ja": [
+              "季節性の嵐の間、海面近くに浮上するから。",
+              "漁船が頭上を通過するとすぐに色を失うから。",
+              "堆積物を除去するのに熱帯魚に強く依存しているから。",
+              "成長が非常に遅いため、破壊された構造の回復に何世紀もかかるから。"
+            ],
+            "answer": 4,
+            "explanation": "年間数ミリという極めて遅い成長速度（extraordinarily slow rate）で何百年・何千年もかけて形成された骨格を、底引き網が数分で粉砕してしまう（pulverize centuries-old reef frameworks in minutes）と述べられている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "bottom trawling",
+                "ja": "底引き網漁",
+                "pos": "名詞"
+              },
+              {
+                "en": "pulverize",
+                "ja": "粉砕する、砕く",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "The Economics of Night-Time Cities",
+        "speaker_gender": "female",
+        "passage": "Urban economists increasingly recognize that a major city's vitality does not switch off at sunset. From hospital staff and logistics hubs to live music venues and late-evening eateries, the so-called night-time economy generates billions in revenue and employs a substantial share of municipal workforces. Historically, however, city halls treated after-hours districts primarily as policing problems associated with noise complaints and street litter. Over the past decade, metropolitan leaders from Amsterdam to Sydney have appointed dedicated 'night mayors'—independent liaisons who mediate between venue owners, local residents, transit agencies, and police. By introducing soundproofing grants, staggered closing times, and reliable overnight bus networks, these initiatives aim to cultivate safer, more diverse cultural spaces after dark rather than relying solely on blanket curfews.",
+        "passage_ja": "都市経済学者たちは、大都市の活力が日没とともに止まるわけではないことをますます認識している。病院スタッフや物流拠点からライブハウスや深夜営業の飲食店に至るまで、いわゆるナイトタイムエコノミーは何十億もの収益を生み、都市労働力の相当な割合を雇用している。しかし歴史的に、市役所は夜間地区を主として騒音苦情や街頭のごみに関わる警察の取締対象として扱ってきた。過去10年間で、アムステルダムからシドニーに至る大都市の指導者たちは、専門の「ナイトメイヤー（夜の市長）」を任命してきた。これは店舗経営者、地域住民、交通機関、警察の間を取り持つ独立した調整役である。防音補助金、段階的な閉店時間、信頼性の高い深夜バス網を導入することで、これらの取り組みは一律の営業制限のみに頼るのではなく、日没後により安全で多様な文化空間を育むことを目指している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What is the primary role of a 'night mayor' described in the passage?",
+            "question_ja": "本文で説明されている「ナイトメイヤー」の主な役割は何ですか。",
+            "choices": [
+              "Coordinating among businesses, residents, transit planners, and police",
+              "Enforcing strict midnight curfews across all entertainment districts",
+              "Issuing personal fines to noisy tourists in metropolitan centers",
+              "Replacing municipal transit directors during overnight shifts"
+            ],
+            "choices_ja": [
+              "事業者・住民・交通担当者・警察の間を調整すること",
+              "すべての繁華街で厳格な深夜外出禁止令を執行すること",
+              "大都市中心部で騒がしい観光客に個人罰金を科すこと",
+              "深夜シフト中に市の交通局長に代わって指揮を執ること"
+            ],
+            "answer": 1,
+            "explanation": "本文に「店舗経営者、地域住民、交通機関、警察の間を取り持つ独立した調整役（independent liaisons who mediate between venue owners, local residents, transit agencies, and police）」と定義されている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "liaison",
+                "ja": "連絡役、調整役",
+                "pos": "名詞"
+              },
+              {
+                "en": "blanket curfew",
+                "ja": "一律の夜間制限・外出禁止令",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Which policy is mentioned as a way cities support safer after-hours spaces?",
+            "question_ja": "都市がより安全な夜間空間を支える方法として挙げられている施策はどれですか。",
+            "choices": [
+              "Converting downtown music venues into logistics warehouses",
+              "Funding soundproofing and providing dependable overnight buses",
+              "Requiring all restaurants to close simultaneously at ten o'clock",
+              "Eliminating police patrols in historic residential neighborhoods"
+            ],
+            "choices_ja": [
+              "都心のライブハウスを物流倉庫へ転用すること",
+              "防音対策への助成と信頼性の高い深夜バスの運行",
+              "すべての飲食店に10時の同時閉店を義務づけること",
+              "歴史的住宅街から警察の巡回を廃止すること"
+            ],
+            "answer": 2,
+            "explanation": "最終文に「防音補助金（soundproofing grants）、段階的な閉店時間、信頼性の高い深夜バス網（reliable overnight bus networks）」の導入が挙げられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "staggered",
+                "ja": "時差をつけた、段階的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "soundproofing",
+                "ja": "防音、遮音",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Plant Chemical Signaling Against Herbivores",
+        "speaker_gender": "male",
+        "passage": "Rooted in place and unable to flee from hungry caterpillars or beetles, plants might appear defenseless against insect attacks. In reality, botanists have uncovered an intricate chemical defense system known as indirect signaling. When a leaf is chewed by a specific herbivore, compounds in the insect's saliva trigger the plant to release a tailored blend of volatile organic gases into the surrounding air. Remarkably, these airborne scents serve as distress beacons that attract natural enemies of the pest, such as parasitic wasps and predatory mites, guiding them straight to the damaged foliage. Neighboring undamaged plants can even detect these airborne cues and begin producing bitter defensive toxins before pests arrive. Agricultural scientists are now investigating whether breeding crops with stronger signaling traits could help farmers curb pest outbreaks while reducing reliance on synthetic insecticides.",
+        "passage_ja": "地面に根を張り、空腹の毛虫や甲虫から逃げることができない植物は、昆虫の攻撃に対して無防備に見えるかもしれない。しかし実際には、植物学者たちは「間接シグナル伝達」として知られる精巧な化学防衛システムを解明している。葉が特定の草食昆虫にかじられると、昆虫の唾液に含まれる化合物が引き金となり、植物は周囲の空気中へ特別に配合された揮発性有機ガスを放出する。驚くべきことに、これらの空中を漂う香りは遭難信号として機能し、寄生バチや捕食性ダニといった害虫の天敵を引き寄せ、傷ついた葉へと直接誘導する。隣接する無傷の植物でさえこの空気中の合図を感知し、害虫が到達する前に苦味のある防御毒素の生成を始めることができる。農業科学者たちは現在、より強いシグナル特性を持つ作物を育種することで、合成殺虫剤への依存を減らしつつ害虫の大発生を抑えられるかどうかを研究している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How do volatile gases released by damaged plants help protect them?",
+            "question_ja": "傷ついた植物が放出する揮発性ガスは、どのように植物を守るのに役立ちますか。",
+            "choices": [
+              "They immediately poison caterpillars upon contact with the leaf.",
+              "They harden the outer skin of the stem to block chewing insects.",
+              "They summon predatory insects that attack the plant-eating pests.",
+              "They mask the scent of crops so beetles cannot locate the field."
+            ],
+            "choices_ja": [
+              "葉に接触した瞬間に毛虫を直ちに中毒死させる。",
+              "茎の外皮を硬化させて咀嚼昆虫の侵入を防ぐ。",
+              "植物を食害する害虫を攻撃する捕食性昆虫を呼び寄せる。",
+              "甲虫が畑を見つけられないよう作物の匂いを覆い隠す。"
+            ],
+            "answer": 3,
+            "explanation": "本文に「空気中を漂う香りは遭難信号として機能し、寄生バチや捕食性ダニといった害虫の天敵を引き寄せ、傷ついた葉へ誘導する（attract natural enemies of the pest ... guiding them straight to the damaged foliage）」とある。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "volatile",
+                "ja": "揮発性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "distress beacon",
+                "ja": "遭難信号、救難ビーコン",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What potential agricultural application are scientists currently exploring?",
+            "question_ja": "科学者たちは現在、どのような農業上の応用可能性を探っていますか。",
+            "choices": [
+              "Spraying synthetic insect saliva over orchards to speed up pollination",
+              "Replacing natural predators with stronger chemical pesticides",
+              "Preventing neighboring plants from absorbing airborne gases",
+              "Developing crop varieties with enhanced natural pest-signaling abilities"
+            ],
+            "choices_ja": [
+              "受粉を早めるため果樹園に合成昆虫唾液を散布すること",
+              "自然の天敵をより強力な化学殺虫剤に置き換えること",
+              "隣接植物が空気中のガスを吸収するのを防ぐこと",
+              "自然な害虫警告能力を高めた作物品種を開発すること"
+            ],
+            "answer": 4,
+            "explanation": "最終文に「より強いシグナル特性を持つ作物を育種する（breeding crops with stronger signaling traits）ことで、合成殺虫剤への依存を減らしつつ害虫大発生を抑えられるか研究している」とある。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "curb",
+                "ja": "抑える、抑制する",
+                "pos": "動詞"
+              },
+              {
+                "en": "synthetic insecticide",
+                "ja": "合成殺虫剤",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a graduate student interested in borrowing a biometric sleep ring through your university's preventive wellness pilot. You do not own a compatible smartphone and can only visit the campus health center after 5:00 p.m. on weekdays.",
+        "situation_ja": "あなたは大学の予防健康パイロット事業を通じて生体計測スリープリングを借りたい大学院生です。対応するスマートフォンを持っておらず、平日の午後5時以降にしか学内保健センターへ行けません。",
+        "question": "What should you do to participate in the program?",
+        "question_ja": "プログラムに参加するために何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Campus Preventive Wellness Office regarding our biometric sleep ring loan program. Standard device pickups take place at the main health desk Monday through Friday between nine a.m. and four thirty p.m. However, graduate students and evening commuters may collect devices at the Library West Service Counter until eight p.m. on Wednesdays and Thursdays. Please note that while participants normally synchronize data using our mobile app, anyone without a compatible smartphone must submit an online loan request for a pre-configured tablet at least forty-eight hours before pickup. Walk-in tablet requests cannot be accommodated at either desk.",
+        "announcement_ja": "生体計測スリープリング貸出プログラムに関する学内予防健康室へのお電話ありがとうございます。通常の端末受け取りは月曜から金曜の午前9時から午後4時30分まで保健センター本館受付で行っています。ただし、大学院生および夜間通学者は、水曜と木曜の午後8時まで西図書館サービスカウンターで機器を受け取ることができます。通常は参加者がモバイルアプリでデータを同期しますが、対応スマートフォンをお持ちでない方は、受け取りの少なくとも48時間前までに設定済みタブレットのオンライン貸出申請を提出する必要があります。いずれの窓口でも当日のタブレット貸出依頼には対応できません。",
+        "choices": [
+          "Request a pre-configured tablet online and collect it at Library West on Wednesday or Thursday evening.",
+          "Visit the main health desk after 5:00 p.m. and ask for a walk-in tablet loan.",
+          "Borrow a sleep ring from the Library West counter tonight and request a tablet next week.",
+          "Wait until a friend lends you a compatible smartphone before applying."
+        ],
+        "choices_ja": [
+          "事前にオンラインで設定済みタブレットを申請し、水曜または木曜の夕方に西図書館で受け取る。",
+          "午後5時以降に保健センター本館受付へ行き、当日タブレット貸出を依頼する。",
+          "今夜西図書館カウンターでリングを借り、来週タブレットを申請する。",
+          "友人が対応スマートフォンを貸してくれるまで申請を待つ。"
+        ],
+        "answer": 1,
+        "explanation": "状況条件は①対応スマホ非所持、②平日午後5時以降しか来訪不可。音声案内より、①対応スマホがない場合は受け取り48時間前までにオンラインで設定済みタブレットを申請する必要があり（当日不可）、②午後5時以降は水・木曜の午後8時まで西図書館サービスカウンターで受け取れる。両条件を満たす選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "pre-configured",
+            "ja": "事前設定済みの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "accommodate",
+            "ja": "（要望などに）対応する、応じる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a museum member who wants to attend Saturday's hands-on workshop on Renaissance pigment chemistry. You have already completed the introductory art-conservation lecture last semester and hope to keep your total cost as low as possible.",
+        "situation_ja": "あなたは土曜日のルネサンス絵具化学の実践ワークショップに参加したい美術館会員です。前学期に入門の美術保存講義をすでに修了しており、総費用をできるだけ低く抑えたいと考えています。",
+        "question": "How much will you pay, and when must you arrive?",
+        "question_ja": "いくら支払い、何時に到着する必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the City Art Museum events hotline. Registration is open for Saturday's Renaissance Pigment Workshop, limited to twenty participants. The standard workshop fee is sixty dollars, including all mineral powders and brushes, with a fifteen-dollar discount for current museum members. First-time attendees are required to arrive at nine a.m. for a mandatory forty-five-minute safety and conservation briefing, which carries an extra ten-dollar workbook fee. However, participants who completed our introductory conservation lecture within the past twelve months are exempt from both the morning briefing and the workbook charge, and should check in directly at Studio C at ten a.m.",
+        "announcement_ja": "市立美術館イベント案内ダイヤルへようこそ。定員20名の土曜日「ルネサンス絵具ワークショップ」の受付を開始しています。通常参加費は鉱物顔料と筆一式を含め60ドルですが、現在の美術館会員には15ドルの割引があります。初回参加者は午前9時に到着し、45分間の必須の安全・保存説明会を受ける必要があり、別途10ドルのワークブック代がかかります。ただし、過去12か月以内に入門保存講義を修了された参加者は、午前の説明会とワークブック代の両方が免除され、午前10時に直接スタジオCで受付を済ませてください。",
+        "choices": [
+          "Pay $55 and arrive at 9:00 a.m.",
+          "Pay $45 and arrive at 10:00 a.m.",
+          "Pay $60 and arrive at 10:00 a.m.",
+          "Pay $35 and arrive at 9:00 a.m."
+        ],
+        "choices_ja": [
+          "55ドルを支払い、午前9時に到着する。",
+          "45ドルを支払い、午前10時に到着する。",
+          "60ドルを支払い、午前10時に到着する。",
+          "35ドルを支払い、午前9時に到着する。"
+        ],
+        "answer": 2,
+        "explanation": "通常60ドルから美術館会員割引15ドルを引くと45ドル。さらに前学期（過去12か月以内）に入門保存講義を修了しているため、午前9時の説明会と10ドルのワークブック代が免除（exempt）され、午前10時に直接スタジオCで受付すればよい。よって「45ドル・午前10時」の選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "exempt from",
+            "ja": "〜を免除された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "mineral powder",
+            "ja": "鉱物顔料、鉱物粉末",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are flying into the International Space Law Conference on Thursday evening, arriving at the airport at 7:40 p.m. You have already registered online and will present a paper at 9:00 a.m. on Friday.",
+        "situation_ja": "あなたは木曜日の夜に国際宇宙法会議へ飛行機で向かい、午後7時40分に空港に到着します。オンライン登録はすでに完了しており、金曜日の午前9時に論文発表を行う予定です。",
+        "question": "How should you get to the conference hotel and pick up your presenter badge?",
+        "question_ja": "会議場ホテルへどのように移動し、発表者バッジをどのように受け取るべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Attention delegates attending the International Space Law Conference. Complimentary airport shuttles to the Harborview Convention Hotel depart from Terminal Two every thirty minutes until seven thirty p.m. on Thursday. Arrivals after seven thirty should take the Airport Express rail line directly to Harborview Station, just one block from the hotel; save your train receipt for reimbursement at the registration desk. Please note that the main registration lobby closes at eight p.m. Thursday. Early Friday presenters who missed Thursday badge pickup may collect their credentials starting at seven thirty a.m. at the Express Presenter Counter in the East Atrium, rather than waiting in the general check-in line.",
+        "announcement_ja": "国際宇宙法会議にご参加の皆様へご案内いたします。ハーバービュー・コンベンションホテル行きの無料空港シャトルは、木曜日の午後7時30分まで第2ターミナルから30分おきに出発します。午後7時30分以降の到着便の方は、ホテルからわずか1ブロックのハーバービュー駅直結の空港特急列車をご利用ください。受付デスクでの精算のため乗車領収書を保管してください。なお、メイン登録ロビーは木曜午後8時に閉鎖します。木曜のバッジ受け取りに間に合わなかった金曜早朝の発表者は、一般受付列に並ぶのではなく、午前7時30分から東アトリウムの発表者専用エクスプレスカウンターで参加証を受け取れます。",
+        "choices": [
+          "Take the free shuttle from Terminal Two and pick up your badge Thursday night.",
+          "Take a taxi to the hotel and join the general check-in line on Friday morning.",
+          "Take the Airport Express train and collect your badge at the East Atrium counter Friday morning.",
+          "Wait at Terminal Two for the 8:00 p.m. shuttle and register online again."
+        ],
+        "choices_ja": [
+          "第2ターミナルから無料シャトルに乗り、木曜夜にバッジを受け取る。",
+          "ホテルまでタクシーに乗り、金曜朝に一般受付列に並ぶ。",
+          "空港特急列車に乗り、金曜朝に東アトリウムの専用カウンターでバッジを受け取る。",
+          "第2ターミナルで午後8時のシャトルを待ち、再度オンライン登録する。"
+        ],
+        "answer": 3,
+        "explanation": "木曜午後7時40分着なので7時30分終了の無料シャトルには乗れず、空港特急列車（Airport Express rail line）を利用する。さらに午後8時閉鎖のメインロビーにも間に合わないため、金曜朝9時発表の発表者として午前7時30分から東アトリウムの発表者専用エクスプレスカウンター（Express Presenter Counter in the East Atrium）でバッジを受け取る。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "reimbursement",
+            "ja": "払い戻し、実費精算",
+            "pos": "名詞"
+          },
+          {
+            "en": "credentials",
+            "ja": "参加証、資格証明",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You booked four tickets for Sunday's guided Rainforest Canopy Walkway tour with your parents, who cannot climb steep stairs. You just received a voice message from the botanical reserve regarding weather maintenance.",
+        "situation_ja": "あなたは急な階段を登れない両親と一緒に、日曜日のガイド付き熱帯雨林林冠ウォークツアーのチケットを4枚予約しました。植物保護区から天候に伴う保守作業についての留守番電話を受け取ったところです。",
+        "question": "Which option best suits your group?",
+        "question_ja": "あなたのグループに最も適した選択肢はどれですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello, this is Marcus calling from the Emerald Botanical Reserve about your Sunday canopy walkway reservation. Following heavy winds overnight, our safety crew must inspect the main passenger elevator serving the upper walkway, so the elevator will remain closed until noon Sunday. Morning tours at nine and ten thirty will still operate via the emergency spiral staircase only. If anyone in your party requires step-free access, you have two choices: you may transfer your booking at no extra charge to the two p.m. afternoon canopy tour once the elevator reopens, or request a full refund through our website by five p.m. Saturday. Ground-level orchid tours are also available, though they do not include canopy views.",
+        "announcement_ja": "こんにちは、エメラルド植物保護区のマーカスです。日曜日の林冠ウォーク予約の件でお電話しました。昨夜の強風を受け、上部通路へ向かう旅客用メインエレベーターの安全点検を行う必要があり、エレベーターは日曜正午まで休止となります。午前9時と10時30分のツアーは非常用らせん階段のみを使用して実施します。お連れ様の中に段差のないアクセスが必要な方がいらっしゃる場合、選択肢は2つあります。エレベーター再開後の午後2時の午後林冠ツアーへ追加料金なしで振り替えるか、土曜午後5時までにウェブサイトから全額返金を申請するかです。地上のラン観賞ツアーもありますが、林冠からの眺めは含まれません。",
+        "choices": [
+          "Keep a 10:30 a.m. tour slot and use the emergency spiral staircase.",
+          "Switch to the ground-level orchid tour to see the upper canopy.",
+          "Wait until Sunday afternoon to request a full refund at the entrance.",
+          "Move the reservation to the 2:00 p.m. canopy tour at no additional cost."
+        ],
+        "choices_ja": [
+          "午前10時30分のツアー枠を維持し、非常用らせん階段を使う。",
+          "林冠上部を見るために地上のラン観賞ツアーへ変更する。",
+          "日曜午後まで待って入口で全額返金を申し込む。",
+          "追加料金なしで午後2時の林冠ツアーへ予約を振り替える。"
+        ],
+        "answer": 4,
+        "explanation": "急な階段を登れない両親と林冠ウォークに参加したいため、エレベーター休止中の午前ツアー（階段のみ）は不適。また地上ツアーには林冠の眺めがなく、返金期限は土曜午後5時まで。したがって、エレベーター再開後の午後2時のツアーへ無料振替する選択肢4が最適。",
+        "key_vocab": [
+          {
+            "en": "step-free access",
+            "ja": "段差のないバリアフリー経路",
+            "pos": "名詞"
+          },
+          {
+            "en": "spiral staircase",
+            "ja": "らせん階段",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are an independent researcher submitting a manuscript to an open-access science journal. Your university grant does not cover publication fees, and your paper has already passed peer review.",
+        "situation_ja": "あなたはオープンアクセス科学誌に論文を投稿している独立研究者です。大学の助成金は出版手数料をカバーしておらず、論文はすでに査読を通過しています。",
+        "question": "What should you do next to avoid paying the standard publication fee?",
+        "question_ja": "通常の出版手数料の支払いを避けるために、次に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for contacting the Editorial Billing Office of the Journal of Interdisciplinary Science. Open-access articles normally incur an eighteen-hundred-dollar publication charge upon acceptance. Authors who lack institutional funding may apply for a full fee waiver, provided they submit our financial-hardship form within seven days of receiving their acceptance notice. Please remember that waiver requests submitted before peer review is completed are automatically discarded, and requests sent after final typesetting cannot be considered. Simply log into the author portal, upload a signed statement confirming the absence of grant support, and pause typesetting approval until our committee responds within three business days.",
+        "announcement_ja": "『学際科学ジャーナル』編集会計室へお問い合わせいただきありがとうございます。オープンアクセス論文は通常、採択時に1,800ドルの出版手数料が発生します。機関からの資金援助がない著者は、採択通知を受け取ってから7日以内に経済的困難申請書を提出すれば、手数料全額免除を申請できます。なお、査読完了前に提出された免除申請は自動的に却下され、最終組版後の申請は審査対象外となりますのでご注意ください。著者ポータルにログインし、助成支援がないことを証明する署名入り宣誓書をアップロードのうえ、3営業日以内に委員会から回答があるまで組版承認を一時保留してください。",
+        "choices": [
+          "Upload a signed no-funding statement on the portal within seven days and pause typesetting approval.",
+          "Approve final typesetting immediately so the billing office can cancel the invoice.",
+          "Wait until the article is published online before submitting the financial-hardship form.",
+          "Resubmit the manuscript for a second peer review alongside a waiver letter."
+        ],
+        "choices_ja": [
+          "7日以内にポータルへ署名入りの無助成証明書をアップロードし、組版承認を保留する。",
+          "会計室が請求書を取り消せるよう、直ちに最終組版を承認する。",
+          "論文がオンライン公開されるまで待ってから経済的困難申請書を提出する。",
+          "免除申請書を添えて論文を再査読のために再投稿する。"
+        ],
+        "answer": 1,
+        "explanation": "論文はすでに査読を通過（passed peer review）しており、助成金がないため全額免除の対象。案内では「採択通知から7日以内に著者ポータルへ助成支援がないことの署名入り宣誓書をアップロードし、委員会回答まで組版承認を保留する（pause typesetting approval）」よう指示されている。最終組版後は審査不可なので選択肢2・3は誤り。よって選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "fee waiver",
+            "ja": "手数料免除",
+            "pos": "名詞"
+          },
+          {
+            "en": "typesetting",
+            "ja": "組版（印刷・公開用の版面組み）",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

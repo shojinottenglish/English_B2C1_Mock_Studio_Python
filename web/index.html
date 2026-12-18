@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" data-font-size="std">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1）— English B2-C1 Mock Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand-block" id="brand-home-btn" role="button" tabindex="0" aria-label="ダッシュボードへ戻る">
+          <div class="brand-emblem" aria-hidden="true">B2-C1</div>
+          <div class="brand-copy">
+            <h1 class="brand-title">大学中級レベル英語 一次模擬試験スタジオ <span class="level-badge">CEFR B2–C1</span></h1>
+            <p class="brand-sub">English B2-C1 Mock Studio ・ 全30回オリジナル模試 ・ ネイティブ音声<span class="redistribution-only"> ・ A3二段2P Word印刷対応</span></p>
+          </div>
+        </div>
+
+        <div class="header-utilities header-actions">
+          <button type="button" class="pill-btn countdown-pill" id="header-countdown-pill" title="目標受験日を編集">
+            <span class="pill-icon">📅</span>
+            <span id="header-countdown-text">目標日まであと --日</span>
+          </button>
+
+          <button type="button" class="pill-btn audio-playing-pill hidden" id="header-audio-stop-btn" title="再生中の音声を停止">
+            <span class="audio-wave" aria-hidden="true">🔊</span>
+            <span id="header-audio-label">音声再生中</span>
+            <span class="stop-tag">■ 停止</span>
+          </button>
+
+          <div class="segmented-mini" role="group" aria-label="文字サイズ">
+            <button type="button" class="seg-btn active" data-fontsize="std" title="標準サイズ">小</button>
+            <button type="button" class="seg-btn" data-fontsize="lg" title="大きめサイズ">中</button>
+            <button type="button" class="seg-btn" data-fontsize="xl" title="特大サイズ">大</button>
+          </div>
+
+          <button type="button" class="icon-btn" id="theme-cycle-btn" title="表示テーマを切替（ライト／ダーク／ハイコントラスト）">
+            <span id="theme-icon">☀️</span>
+            <span class="btn-label" id="theme-label">ライト</span>
+          </button>
+
+          <button type="button" class="icon-btn btn-ghost license-header-btn" id="btn-open-license" title="ライセンス管理・認証状態">🔐 ライセンス</button>
+        </div>
+      </div>
+
+      <!-- Primary 6-Tab Navigation -->
+      <nav class="app-nav" aria-label="メインナビゲーション">
+        <div class="nav-inner">
+          <button type="button" class="nav-tab active" data-view="dashboard">
+            <span class="nav-icon">📊</span>
+            <span class="nav-text">ダッシュボード・全30回</span>
+          </button>
+          <button type="button" class="nav-tab" data-view="exam">
+            <span class="nav-icon">📝</span>
+            <span class="nav-text">模試受験</span>
+            <span class="nav-dot hidden" id="nav-exam-active-dot" title="受験中の模試あり"></span>
+          </button>
+          <button type="button" class="nav-tab" data-view="review">
+            <span class="nav-icon">🎯</span>
+            <span class="nav-text">採点・解答解説</span>
+          </button>
+          <button type="button" class="nav-tab" data-view="analysis">
+            <span class="nav-icon">📈</span>
+            <span class="nav-text">出題傾向分析・合格戦略</span>
+          </button>
+          <button type="button" class="nav-tab" data-view="mistakes">
+            <span class="nav-icon">🔁</span>
+            <span class="nav-text">間違い直しノート</span>
+            <span class="nav-badge hidden" id="nav-mistakes-badge">0</span>
+          </button>
+          <button type="button" class="nav-tab" data-view="dojo">
+            <span class="nav-icon">🔤</span>
+            <span class="nav-text">語彙道場・音声設定</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main View Container -->
+    <main class="app-main" id="app-main">
+      <!-- ==================== VIEW 1: DASHBOARD ==================== -->
+      <section id="view-dashboard" class="view active" aria-label="ダッシュボードと模試一覧">
+        <div class="hero-banner" id="dashboard-hero">
+          <div class="hero-left">
+            <div class="hero-eyebrow">最新リニューアル形式（英文要約 60–70語 ＋ 意見論述 120–150語 ・ リスニング3部29問）完全対応 ・ 3技能換算スコア合格目安 1792 / 2250</div>
+            <h2 class="hero-heading">一次試験本番に向けて、全30回の実戦演習で大学中級レベル（CEFR B2–C1）合格力を完成させよう</h2>
+            <div class="countdown-card-inline">
+              <div class="countdown-big">
+                <span class="countdown-prefix">目標受験日まであと</span>
+                <span class="countdown-days" id="hero-days-left">--</span>
+                <span class="countdown-unit">日</span>
+              </div>
+              <div class="countdown-meta">
+                <label class="inline-date-editor">
+                  <span>受験予定日：</span>
+                  <input type="date" id="target-exam-date-input" value="2027-01-24">
+                </label>
+                <span class="pace-badge" id="hero-pace-text">推奨ペースを計算中...</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="hero-quick-actions" id="hero-quick-actions">
+              <button type="button" class="btn btn-accent btn-lg" id="hero-primary-cta">
+                🚀 第1回 模試を始める
+              </button>
+              <button type="button" class="btn btn-outline-light" id="hero-strategy-cta">
+                📈 過去3回出題傾向分析と合格戦略を見る
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Summary Cards -->
+        <div class="kpi-grid" id="dashboard-kpis">
+          <article class="kpi-card">
+            <div class="kpi-label">完了した模試</div>
+            <div class="kpi-value-row">
+              <span class="kpi-value" id="kpi-completed">0</span>
+              <span class="kpi-total" id="kpi-total">/ 30 回</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill primary" id="kpi-completed-bar" style="width: 0%"></div>
+            </div>
+            <div class="kpi-foot" id="kpi-in-progress-note">途中保存: 0回</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-label">平均 3技能換算スコア（合格目安 1792）</div>
+            <div class="kpi-value-row">
+              <span class="kpi-value" id="kpi-avg-scaled">---</span>
+              <span class="kpi-total">/ 2250</span>
+            </div>
+            <div class="scaled-threshold-track">
+              <div class="progress-fill emerald" id="kpi-scaled-bar" style="width: 0%"></div>
+              <div class="threshold-marker" style="left: 79.64%" title="合格目安 1792点"></div>
+            </div>
+            <div class="kpi-foot" id="kpi-scaled-status">模試を採点すると推定換算スコアが表示されます</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-label">3技能換算スコアバランス（各750点満点）</div>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <span class="skill-tag r">R</span>
+                <div class="progress-track sm"><div class="progress-fill primary" id="kpi-r-bar" style="width:0%"></div></div>
+                <span class="skill-num" id="kpi-r-val">---</span>
+              </div>
+              <div class="skill-bar-row">
+                <span class="skill-tag w">W</span>
+                <div class="progress-track sm"><div class="progress-fill amber" id="kpi-w-bar" style="width:0%"></div></div>
+                <span class="skill-num" id="kpi-w-val">---</span>
+              </div>
+              <div class="skill-bar-row">
+                <span class="skill-tag l">L</span>
+                <div class="progress-track sm"><div class="progress-fill teal" id="kpi-l-bar" style="width:0%"></div></div>
+                <span class="skill-num" id="kpi-l-val">---</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-label">連続学習 ＆ 弱点・語彙</div>
+            <div class="kpi-value-row">
+              <span class="kpi-value" id="kpi-streak">0</span>
+              <span class="kpi-total">日連続 🔥</span>
+            </div>
+            <div class="kpi-mini-stats">
+              <span class="mini-stat" id="kpi-mistakes-stat">未克服ミス: 0問</span>
+              <span class="mini-stat" id="kpi-vocab-stat">習得語彙: 0語</span>
+            </div>
+            <div class="kpi-foot" id="kpi-tts-badge">音声エンジン確認中...</div>
+          </article>
+        </div>
+
+        <!-- Exam Catalog Controls & Bulk Export -->
+        <div class="section-toolbar">
+          <div class="toolbar-left">
+            <h3 class="section-title">模試一覧（全30回）</h3>
+            <div class="filter-pills" id="exam-filter-pills">
+              <button type="button" class="filter-pill active" data-filter="all">すべて</button>
+              <button type="button" class="filter-pill" data-filter="unstarted">未受験</button>
+              <button type="button" class="filter-pill" data-filter="in_progress">途中保存</button>
+              <button type="button" class="filter-pill" data-filter="completed">採点済</button>
+            </div>
+            <input type="search" class="search-input" id="exam-search-input" placeholder="回番号・テーマで検索...">
+          </div>
+
+          <div class="toolbar-right bulk-export-box redistribution-only">
+            <select id="bulk-export-type" class="select-sm" aria-label="一括出力の種類">
+              <option value="question">問題冊子（A3二段・2P）</option>
+              <option value="answer">解答・解説・原稿</option>
+              <option value="sheet">マークシート＆解答用紙</option>
+            </select>
+            <button type="button" class="btn btn-secondary redistribution-only" id="bulk-export-zip-btn">
+              📦 全30回一括Word出力 (ZIP)
+            </button>
+          </div>
+        </div>
+
+        <!-- 30 Mock Exam Cards Grid -->
+        <div class="exam-grid" id="exam-grid">
+          <div class="loading-placeholder">模試データを読み込んでいます...</div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: EXAM ROOM ==================== -->
+      <section id="view-exam" class="view" aria-label="模試受験画面">
+        <div id="exam-empty-state" class="empty-state-card">
+          <div class="empty-icon">📝</div>
+          <h3>受験する模擬試験を選択してください</h3>
+          <p>ダッシュボードから模試を選ぶか、下のボタンからすぐに取り組めます。本番モード（筆記90分＋リスニング29分）と練習モード（スクリプト確認・リアルタイム解説）をいつでも切り替えられます。</p>
+          <div class="empty-actions">
+            <select id="quick-exam-select" class="select-md"></select>
+            <button type="button" class="btn btn-primary" id="quick-start-exam-btn">本番モードで開始</button>
+            <button type="button" class="btn btn-secondary" id="quick-start-practice-btn">練習モードで開始</button>
+          </div>
+        </div>
+
+        <div id="exam-workspace" class="hidden">
+          <!-- Sticky Control Bar -->
+          <div class="exam-control-bar" id="exam-control-bar">
+            <div class="ecb-row top">
+              <div class="ecb-title-group">
+                <span class="exam-num-badge" id="ecb-exam-badge">第1回</span>
+                <strong class="ecb-title" id="ecb-exam-title">大学中級レベル英語 模擬試験</strong>
+                <div class="mode-switch" role="group" aria-label="受験モード">
+                  <button type="button" class="mode-btn active" data-mode="exam">本番モード</button>
+                  <button type="button" class="mode-btn" data-mode="practice">練習モード</button>
+                </div>
+              </div>
+
+              <div class="ecb-timer-group">
+                <div class="phase-pills">
+                  <button type="button" class="phase-pill active" data-phase="written">筆記 90分</button>
+                  <button type="button" class="phase-pill" data-phase="listening">リスニング 29分</button>
+                  <button type="button" class="phase-pill" data-phase="free">フリー</button>
+                </div>
+                <div class="timer-display" id="exam-timer-display">90:00</div>
+                <button type="button" class="btn btn-xs btn-secondary" id="timer-toggle-btn">▶ 開始</button>
+                <button type="button" class="btn btn-xs btn-ghost" id="timer-reset-btn" title="タイマーをリセット">↺</button>
+              </div>
+
+              <div class="ecb-actions">
+                <span class="autosave-status" id="autosave-status">未保存</span>
+                <button type="button" class="btn btn-sm btn-secondary" id="manual-save-btn">💾 途中保存</button>
+                <button type="button" class="btn btn-sm btn-outline" id="jump-nav-toggle-btn">🗺 問題ナビ</button>
+                <button type="button" class="btn btn-sm btn-accent" id="submit-exam-btn">✅ 採点して終了</button>
+              </div>
+            </div>
+
+            <!-- Collapsible Question Jump Navigator -->
+            <div class="jump-drawer hidden" id="question-jump-drawer">
+              <div class="jump-drawer-header">
+                <strong>問題ジャンプナビ（クリックで即移動・🚩は見直しフラグ）</strong>
+                <div class="jump-legend">
+                  <span><i class="dot answered"></i>回答済</span>
+                  <span><i class="dot unanswered"></i>未回答</span>
+                  <span><i class="dot flagged"></i>見直し🚩</span>
+                </div>
+                <button type="button" class="btn btn-xs btn-ghost" id="jump-nav-close-btn">✕ 閉じる</button>
+              </div>
+              <div class="jump-grid-wrap" id="question-jump-grid"></div>
+            </div>
+
+            <!-- 8 Section Tabs -->
+            <div class="exam-section-tabs" id="exam-section-tabs">
+              <button type="button" class="sec-tab active" data-section="part1">大問1 <small>(1–18)</small></button>
+              <button type="button" class="sec-tab" data-section="part2">大問2 <small>(19–24)</small></button>
+              <button type="button" class="sec-tab" data-section="part3">大問3 <small>(25–31)</small></button>
+              <button type="button" class="sec-tab" data-section="writing_summary">大問4 要約</button>
+              <button type="button" class="sec-tab" data-section="writing_essay">大問5 意見論述</button>
+              <button type="button" class="sec-tab" data-section="listening_part1">リスニング第1部 <small>(1–12)</small></button>
+              <button type="button" class="sec-tab" data-section="listening_part2">リスニング第2部 <small>(13–24)</small></button>
+              <button type="button" class="sec-tab" data-section="listening_part3">リスニング第3部 <small>(25–29)</small></button>
+            </div>
+          </div>
+
+          <!-- Active Section Content -->
+          <div id="exam-section-body" class="exam-section-body"></div>
+
+          <!-- Bottom Section Pager -->
+          <div class="exam-bottom-pager">
+            <button type="button" class="btn btn-secondary" id="exam-prev-section-btn">← 前の大問へ</button>
+            <div class="pager-summary" id="exam-progress-summary">進捗: R 0/31 ・ W 0/2 ・ L 0/29</div>
+            <button type="button" class="btn btn-primary" id="exam-next-section-btn">次の大問へ →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: RESULTS & REVIEW ==================== -->
+      <section id="view-review" class="view" aria-label="採点結果と詳細解答・解説">
+        <div class="section-toolbar">
+          <div class="toolbar-left">
+            <h2 class="section-title">採点結果 ＆ 詳細解答・解説</h2>
+            <select id="review-exam-select" class="select-md" aria-label="表示する模試を選択"></select>
+          </div>
+          <div class="toolbar-right">
+            <label class="toggle-chip" title="英文や日本語解説をクリックするとネイティブ音声で読み上げます">
+              <input type="checkbox" id="review-click-read-toggle" checked>
+              <span>🔊 クリック日英音読 ON</span>
+            </label>
+            <button type="button" class="btn btn-secondary btn-sm" id="review-retake-btn">🔄 この回を再受験</button>
+          </div>
+        </div>
+
+        <div id="review-score-panel"></div>
+        <div id="review-docx-panel"></div>
+        <div id="review-detail-panel"></div>
+      </section>
+
+      <!-- ==================== VIEW 4: PAST EXAM ANALYSIS & STRATEGY ==================== -->
+      <section id="view-analysis" class="view" aria-label="出題傾向分析と合格戦略">
+        <div id="analysis-container">
+          <div class="loading-placeholder">出題傾向分析データを読み込んでいます...</div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 5: MISTAKE NOTEBOOK ==================== -->
+      <section id="view-mistakes" class="view" aria-label="間違い直しノートと弱点特訓">
+        <div id="mistakes-container">
+          <div class="loading-placeholder">間違い直しノートを読み込んでいます...</div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 6: VOCAB DOJO & VOICE SETTINGS ==================== -->
+      <section id="view-dojo" class="view" aria-label="頻出語彙道場と音声設定">
+        <div class="subtab-bar" id="dojo-subtabs">
+          <button type="button" class="subtab-btn active" data-subtab="flashcards">📚 頻出語彙・熟語フラッシュカード</button>
+          <button type="button" class="subtab-btn" data-subtab="quiz">⚡ 4択スピードクイズ</button>
+          <button type="button" class="subtab-btn" data-subtab="settings">🔊 音声<span class="redistribution-only">・Word印刷</span>・環境設定</button>
+        </div>
+        <div id="dojo-container"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Quick Word (.docx) Export Modal -->
+  <div class="modal-backdrop hidden redistribution-only" id="docx-modal" role="dialog" aria-modal="true" aria-labelledby="docx-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="docx-modal-title">🖨️ Word (.docx) A3二段・2ページ印刷出力</h3>
+        <button type="button" class="btn btn-xs btn-ghost" id="docx-modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc" id="docx-modal-exam-label">対象模試：</p>
+        <div class="form-grid">
+          <label class="form-field">
+            <span>出力するファイルの種類</span>
+            <select id="modal-docx-type" class="select-md">
+              <option value="question">問題冊子（R＋W＋L選択肢・A3二段・2P自動収容）</option>
+              <option value="answer">解答・詳細解説・全訳・模範解答・リスニング原稿</option>
+              <option value="sheet">マークシート＆ライティング解答用紙</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>UDフォント（見やすさ重視）</span>
+            <select id="modal-docx-font" class="select-md">
+              <option value="biz_udpgothic">BIZ UDPゴシック（標準推奨・読みやすさ◎）</option>
+              <option value="ud_kyokasho">UDデジタル教科書体 NK-R（学習用）</option>
+              <option value="biz_udgothic">BIZ UDゴシック（等幅・整列重視）</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>A3用紙の向き（2段組）</span>
+            <select id="modal-docx-orientation" class="select-md">
+              <option value="portrait">A3縦・2段組（推奨：両面1枚で完結）</option>
+              <option value="landscape">A3横・2段組（横長ワイド）</option>
+            </select>
+          </label>
+        </div>
+        <div class="info-callout">
+          💡 <strong>印刷のコツ：</strong> Wordで開いて「A3・両面印刷（長辺とじ）」に設定すると、模試1回分の問題冊子が<strong>A3用紙ちょうど1枚（表裏2ページ）</strong>にすっきり収まります。
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="docx-modal-cancel">キャンセル</button>
+        <button type="button" class="btn btn-primary" id="docx-modal-download">⬇ Word (.docx) をダウンロード</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- In-App License Manager Modal -->
+  <div class="modal-backdrop hidden" id="license-modal" role="dialog" aria-modal="true" aria-labelledby="license-modal-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3 id="license-modal-title">🔐 ライセンス管理・認証状態</h3>
+        <button type="button" class="btn btn-xs btn-ghost" id="license-modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div class="modal-body license-modal-body" id="license-modal-body">
+        <div class="loading-placeholder">ライセンス状態を読み込んでいます...</div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="license-modal-footer-close">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen License Lock Overlay (Non-Dismissible in Protected Locked Mode) -->
+  <div class="license-lock-overlay hidden" id="license-lock-overlay" role="dialog" aria-modal="true" aria-labelledby="license-lock-title">
+    <div class="license-lock-card">
+      <div class="license-lock-head">
+        <div class="license-lock-icon" aria-hidden="true">🔒</div>
+        <span class="license-status-badge danger" id="license-lock-badge">🔑 初回ライセンス認証が必要です</span>
+        <h2 class="license-lock-title" id="license-lock-title">ライセンス認証が必要です</h2>
+        <p class="license-lock-subtitle">大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1）</p>
+      </div>
+
+      <div class="license-lock-reason" id="license-lock-message">
+        発行されたライセンスキー（EB21.〜）を入力してアクティベーションしてください。
+      </div>
+
+      <div class="license-machine-box">
+        <div class="license-machine-label">このPCの端末ID（PC専用キー発行時に管理者へお伝えください）</div>
+        <div class="license-machine-row">
+          <code class="license-machine-code" id="license-lock-machine-id">PC-XXXX-XXXX-XXXX</code>
+          <button type="button" class="btn btn-sm btn-secondary" id="license-lock-copy-mid">📋 端末IDをコピー</button>
+        </div>
+      </div>
+
+      <div class="license-lock-form">
+        <label class="form-field" for="license-lock-key-input">
+          <span>ライセンスキー（<code>EB21.〜</code>）を貼り付けてください</span>
+          <textarea id="license-lock-key-input" class="license-key-textarea" rows="3" spellcheck="false" autocomplete="off" placeholder="EB21.xxxxxxxxxxxxxxxxxxxx.yyyyyyyyyyyyyyyyyyyy"></textarea>
+        </label>
+        <div class="license-inline-error hidden" id="license-lock-error" role="alert"></div>
+        <button type="button" class="btn btn-primary btn-lg license-lock-submit" id="license-lock-activate-btn">
+          🔓 ライセンスキーを認証して起動する
+        </button>
+      </div>
+
+      <div class="license-lock-notes">
+        ・本教材は端末固有暗号化・利用期限管理・時計改ざん検知により保護されています。<br>
+        ・他PCへのコピーや改ざんでは起動できません。新しいキーは配布元の管理者へご依頼ください。
+      </div>
+    </div>
+  </div>
+
+  <!-- Diagonal Screen Watermark Overlay -->
+  <div id="license-watermark-layer" class="hidden" aria-hidden="true"></div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title">確認</h3>
+        <button type="button" class="btn btn-xs btn-ghost" id="confirm-modal-close">✕</button>
+      </div>
+      <div class="modal-body" id="confirm-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="confirm-modal-cancel">キャンセル</button>
+        <button type="button" class="btn btn-accent" id="confirm-modal-ok">実行する</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Protected Mode Compact License Footer Strip -->
+  <div id="license-footer-strip" class="license-footer-strip hidden" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+  <footer class="app-footer" style="text-align:center;font-size:0.75rem;color:var(--text-subtle);padding:16px 20px 28px;border-top:1px solid var(--border);margin-top:24px;">
+    大学中級レベル英語 一次模擬試験スタジオ（CEFR B2–C1対応・完全オリジナル30回分）<br>
+    ※本教材は学習支援を目的とした独自作成のオリジナル模擬問題集であり、特定の検定実施団体の公認・提携教材ではありません。
+  </footer>
+</body>
+</html>

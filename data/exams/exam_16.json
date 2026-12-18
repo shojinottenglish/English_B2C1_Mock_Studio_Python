@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_16",
+  "exam_number": 16,
+  "title": "第16回 大学中級レベル英語 模擬試験",
+  "theme_tag": "合成生物学と医薬品開発・観光公害（オーバーツーリズム）対策・古代エジプトの医療記録・スマートグリッドと防災",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Independent laboratory trials were conducted across three universities to (   ) the pharmaceutical firm's claims regarding the stability of its new synthetic vaccine.",
+        "choices": [
+          "fabricate",
+          "instigate",
+          "relinquish",
+          "corroborate"
+        ],
+        "answer": 4,
+        "translation": "その製薬会社の新規合成ワクチンの安定性に関する主張を裏付けるため、3つの大学で独立した実験室試験が実施された。",
+        "explanation": "corroborate は「（証拠・証言・主張などを）裏付ける、確証する」。独立試験で企業の主張の正当性を確認する文脈に最適。fabricate（捏造する）、relinquish（放棄する）、instigate（扇動する、引き起こす）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏付ける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "stability",
+            "ja": "安定性",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "By installing automated battery hubs in coastal substations, utility engineers hope to (   ) the economic damage caused by prolonged typhoon blackouts.",
+        "choices": [
+          "aggravate",
+          "perpetuate",
+          "provoke",
+          "mitigate"
+        ],
+        "answer": 4,
+        "translation": "沿岸部の変電所に自動バッテリー拠点を設置することで、電力会社の技術者たちは台風による長期停電がもたらす経済的損害を軽減したいと考えている。",
+        "explanation": "mitigate は「（被害・苦痛・リスクなどを）軽減する、和らげる」。防災設備で停電の損害を抑える文脈に合致する。aggravate（悪化させる）、perpetuate（永続させる）、provoke（引き起こす、挑発する）は逆の意味または不適。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "軽減する、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "prolonged",
+            "ja": "長期にわたる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Urban planners warned that lifting restrictions on short-term vacation rentals would (   ) the housing shortage already pushing longtime residents out of historic districts.",
+        "choices": [
+          "exacerbate",
+          "alleviate",
+          "reconcile",
+          "emulate"
+        ],
+        "answer": 1,
+        "translation": "都市計画家たちは、短期民泊に対する規制を撤廃すれば、長年の住民を歴史地区から押し出している住宅不足をさらに悪化させるだろうと警告した。",
+        "explanation": "exacerbate は「（問題・悪条件・症状を）さらに悪化させる」。すでに深刻な住宅不足が規制撤廃で一層ひどくなる文脈に最適。alleviate（緩和する）は逆意、reconcile（和解させる・調和させる）、emulate（見習う・競う）は不適。",
+        "key_vocab": [
+          {
+            "en": "exacerbate",
+            "ja": "さらに悪化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "restriction",
+            "ja": "規制、制限",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Before approving the clinical protocol, the bioethics board spent two months working to (   ) every clause in the consent form for potential ambiguities.",
+        "choices": [
+          "overlook",
+          "condone",
+          "scrutinize",
+          "disperse"
+        ],
+        "answer": 3,
+        "translation": "臨床実施計画を承認する前に、生命倫理委員会は同意書のすべての条項に曖昧な点がないか精査するために2か月を費やした。",
+        "explanation": "scrutinize は「（文書・データなどを）綿密に調べる、精査する」。倫理委員会が同意書の全条項を厳格に点検する文脈にぴったり。overlook（見落とす）、condone（大目に見る）、disperse（散らす）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "精査する、綿密に調べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "ambiguity",
+            "ja": "曖昧さ、多義性",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Although the municipality capped daily tour buses entering the old quarter, several agencies attempted to (   ) the rule by dropping passengers just outside the perimeter.",
+        "choices": [
+          "endorse",
+          "substantiate",
+          "comply",
+          "circumvent"
+        ],
+        "answer": 4,
+        "translation": "自治体は旧市街に入る1日あたりの観光バス台数に上限を設けたが、いくつかの旅行会社は区域のすぐ外で乗客を降ろすことでその規則をすり抜けようとした。",
+        "explanation": "circumvent は「（規則・制限・障害などを）巧妙に回避する、すり抜ける」。区域外で降車させて台数制限を免れようとする行為に適合。endorse（支持する）、comply（従う：自動詞で with を要する）、substantiate（実証する）は不適。",
+        "key_vocab": [
+          {
+            "en": "circumvent",
+            "ja": "巧妙に回避する、すり抜ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "perimeter",
+            "ja": "外周、境界線",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Auditors launched an internal review after discovering a glaring (   ) between the hospital's inventory logs and the actual number of antibiotic vials in storage.",
+        "choices": [
+          "discrepancy",
+          "harmony",
+          "affinity",
+          "proximity"
+        ],
+        "answer": 1,
+        "translation": "監査員たちは、病院の在庫記録と実際に保管されていた抗生物質バイアルの数との間に明白な食い違いがあるのを発見し、内部調査を開始した。",
+        "explanation": "discrepancy は「（数値・記録・証言などの）食い違い、不一致」。在庫記録と実数の差を表す定番語。harmony（調和）、affinity（親近感・親和性）、proximity（近接）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "glaring",
+            "ja": "明白な、ひどく目立つ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Archaeologists noted that the rapid (   ) of inexpensive desktop DNA synthesizers has raised urgent questions about laboratory oversight worldwide.",
+        "choices": [
+          "depletion",
+          "restraint",
+          "proliferation",
+          "obsolescence"
+        ],
+        "answer": 3,
+        "translation": "研究者たちは、安価な卓上DNA合成装置の急速な普及が、世界中で実験室監視に関する緊急の課題を提起していると指摘した。",
+        "explanation": "proliferation は「急増、急速な拡散・普及」。技術や機器が急速に広がる文脈で頻出。depletion（枯渇）、restraint（抑制）、obsolescence（陳腐化・廃れること）は不適。",
+        "key_vocab": [
+          {
+            "en": "proliferation",
+            "ja": "急増、急速な普及",
+            "pos": "名詞"
+          },
+          {
+            "en": "oversight",
+            "ja": "監督、監視（見落としの意味もある）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "A: Why did the regional grid fail so badly when the winter storm hit?\nB: Years of mild weather bred dangerous (   ), so officials delayed upgrading the aging transformers.",
+        "choices": [
+          "vigilance",
+          "integrity",
+          "resilience",
+          "complacency"
+        ],
+        "answer": 4,
+        "translation": "A: 冬の嵐が来たとき、なぜ地域の電力網はあんなに深刻な障害を起こしたのですか。\nB: 穏やかな天候が何年も続いたことで危険な油断が生まれ、当局が老朽化した変圧器の更新を遅らせたのです。",
+        "explanation": "complacency は「自己満足、慢心、油断」。穏やかな年が続いて備えを怠った結果という文脈に最適。vigilance（警戒）、integrity（誠実さ・完全性）、resilience（回復力）は真逆の概念。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "慢心、油断、自己満足",
+            "pos": "名詞"
+          },
+          {
+            "en": "breed",
+            "ja": "（感情・問題などを）生み出す",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "The supreme court's ruling on visitor congestion fees established a legal (   ) that dozens of coastal municipalities are now studying closely.",
+        "choices": [
+          "remnant",
+          "hypothesis",
+          "substitute",
+          "precedent"
+        ],
+        "answer": 4,
+        "translation": "観光客の混雑課金に関する最高裁判所の判決は法的先例を確立し、現在数十の沿岸自治体がそれを綿密に研究している。",
+        "explanation": "precedent は「先例、前例」。establish a legal precedent（法的先例を確立する）は頻出の学術・報道コロケーション。remnant（残り物・遺物）、substitute（代替品）、hypothesis（仮説）は不適。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "先例、前例",
+            "pos": "名詞"
+          },
+          {
+            "en": "municipality",
+            "ja": "自治体、市町村",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Policy analysts emphasized that privatizing emergency power reserves could have far-reaching (   ) for low-income households during extreme heat waves.",
+        "choices": [
+          "amenities",
+          "credentials",
+          "ramifications",
+          "preliminaries"
+        ],
+        "answer": 3,
+        "translation": "政策アナリストたちは、緊急用予備電力を民営化することは、猛暑の際に低所得世帯に対して広範な影響（波及効果）をもたらし得ると強調した。",
+        "explanation": "ramification（通常複数形 ramifications）は「（決定・行動がもたらす複雑・重大な）影響、波及結果」。have far-reaching ramifications for ...（〜に広範な影響を及ぼす）が定番。amenities（生活利便施設）、credentials（資格・経歴）、preliminaries（準備手続き）は不適。",
+        "key_vocab": [
+          {
+            "en": "ramification",
+            "ja": "（重大な）影響、波及結果",
+            "pos": "名詞"
+          },
+          {
+            "en": "far-reaching",
+            "ja": "広範に及ぶ、影響の大きい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because the ancient limestone quay has eroded over centuries, structural engineers described its current condition as (   ) under the weight of constant foot traffic.",
+        "choices": [
+          "lucrative",
+          "meticulous",
+          "benign",
+          "precarious"
+        ],
+        "answer": 4,
+        "translation": "古代の石灰岩の埠頭は何世紀にもわたって浸食されてきたため、構造技術者たちは絶え間ない歩行者の重みのもとで現在の状態が不安定で危険であると評した。",
+        "explanation": "precarious は「不安定な、危うい、今にも崩れそうな」。浸食された石造埠頭が人の重みに耐えかねている文脈に最適。lucrative（儲かる）、meticulous（細心の注意を払う）、benign（穏やかな、良性の）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "erode",
+            "ja": "浸食される、徐々に崩れる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Once confined to specialized research hospitals, wireless smart meters have become (   ) across modern apartment complexes over the past decade.",
+        "choices": [
+          "ubiquitous",
+          "clandestine",
+          "obsolete",
+          "erratic"
+        ],
+        "answer": 1,
+        "translation": "かつては専門の研究病院に限られていた無線スマートメーターは、過去10年間で現代の集合住宅の至る所に普及した。",
+        "explanation": "ubiquitous は「至る所にある、遍在する」。限定的だった技術が広く普及した対比にぴったり。clandestine（秘密の）、obsolete（時代遅れの）、erratic（不規則な）は不適。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、広く普及した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "be confined to",
+            "ja": "〜に限定されている",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "A: Did the ethics committee leave any room for interpretation in its final statement?\nB: None at all. The chair (   ) rejected the proposal to release modified bacteria outdoors.",
+        "choices": [
+          "marginally",
+          "ambiguously",
+          "unequivocally",
+          "intermittently"
+        ],
+        "answer": 3,
+        "translation": "A: 倫理委員会の最終声明には解釈の余地が残っていましたか。\nB: まったくありません。委員長は改変細菌を屋外放出する提案を明確に却下しました。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。「解釈の余地がまったくない（None at all）」という前文と完璧に呼応する。marginally（わずかに）、ambiguously（曖昧に）、intermittently（断続的に）は不適。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "room for interpretation",
+            "ja": "解釈の余地",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than banning cruise ships altogether, the island council adopted a (   ) compromise that limits daily disembarkations while preserving harbor employment.",
+        "choices": [
+          "frivolous",
+          "pragmatic",
+          "redundant",
+          "arbitrary"
+        ],
+        "answer": 2,
+        "translation": "クルーズ船を全面禁止するのではなく、島の議会は港湾の雇用を守りつつ1日の下船人数を制限するという現実的な妥協案を採用した。",
+        "explanation": "pragmatic は「現実的な、実用主義的な」。全面禁止という極端な策を避け、雇用と混雑対策のバランスを取る姿勢に合う。frivolous（軽薄な）、redundant（余分な）、arbitrary（恣意的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "現実的な、実務的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "disembarkation",
+            "ja": "下船、上陸",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "While calibrating the fermentation tank, a junior technician (   ) altered the temperature threshold, ruining an entire batch of experimental enzymes.",
+        "choices": [
+          "inadvertently",
+          "deliberately",
+          "reluctantly",
+          "exclusively"
+        ],
+        "answer": 1,
+        "translation": "発酵タンクを較正している最中、若手技術者がうっかり温度の閾値を変更してしまい、実験用酵素のバッチ全体を台無しにした。",
+        "explanation": "inadvertently は「うっかり、不注意にも、意図せず」。作業中のミスで実験材料を台無しにした文脈に最も自然。deliberately（故意に）、reluctantly（しぶしぶ）、exclusively（もっぱら・排他的に）は不適。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "うっかり、意図せず",
+            "pos": "副詞"
+          },
+          {
+            "en": "calibrate",
+            "ja": "較正する、目盛りを調整する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Under the new municipal energy plan, district hospitals will gradually (   ) diesel backup generators in favor of solar-charged lithium storage units.",
+        "choices": [
+          "settle for",
+          "hold back",
+          "look into",
+          "phase out"
+        ],
+        "answer": 4,
+        "translation": "新しい自治体のエネルギー計画のもとで、地域病院は太陽光充電式リチウム蓄電装置を導入するため、ディーゼル非常用発電機を段階的に廃止する予定だ。",
+        "explanation": "phase out は「〜を段階的に廃止する」。gradually と共起し、旧技術から新技術へ置き換える文脈に最適。settle for（〜で妥協する）、hold back（抑える・引き止める）、look into（調査する）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "in favor of",
+            "ja": "〜を支持して、〜のために（旧案を捨てて）",
+            "pos": "前置詞句"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Medical historians argue that many surgical practices recorded in classical Greek texts actually (   ) earlier observations compiled by Egyptian scribes.",
+        "choices": [
+          "dispense with",
+          "stem from",
+          "fall back on",
+          "put up with"
+        ],
+        "answer": 2,
+        "translation": "医学史家たちは、古典ギリシャの文献に記された多くの外科処置が、実際にはエジプトの書記官によって編纂されたそれ以前の観察記録に由来すると主張している。",
+        "explanation": "stem from ... は「〜に由来する、〜から生じる」。ギリシャ医学が古代エジプトの知見に起源を持つ文脈に合致する。dispense with（〜なしで済ます）、fall back on（〜を頼みの綱にする）、put up with（〜を我慢する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に由来する、〜から生じる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "scribe",
+            "ja": "書記官、写字生",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Following repeated complaints from local shopkeepers, the city inspectorate vowed to (   ) unlicensed tour operators who block narrow pedestrian alleys.",
+        "choices": [
+          "crack down on",
+          "come down with",
+          "get away with",
+          "run out of"
+        ],
+        "answer": 1,
+        "translation": "地元商店主たちからの度重なる苦情を受け、市の監察局は狭い歩行者用路地を塞ぐ無許可のツアー業者に対する取り締まりを強化すると誓った。",
+        "explanation": "crack down on ... は「（違法行為・違反者など）を厳しく取り締まる」。無許可業者への当局の対応に最適。come down with（病気にかかる）、get away with（罰を受けずに済ます）、run out of（使い果たす）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "unlicensed",
+            "ja": "無許可の、無免許の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Smart Grids and Urban Disaster Resilience",
+        "paragraphs": [
+          "Conventional electric grids were designed in the twentieth century to transmit power in a single direction, from large centralized power plants to distant homes, schools, and factories. While this architecture delivered affordable electricity for decades, it contains a glaring vulnerability: when an earthquake, severe ice storm, or typhoon severs a major transmission line, entire regions can lose power simultaneously for days. In response, energy planners have increasingly turned to smart grids equipped with real-time sensors, automated switches, and neighborhood battery reserves. Unlike legacy systems, these digital networks ( 19 ) before a localized fault cascades into a citywide blackout.",
+          "A crucial feature of disaster-ready smart grids is a capability known as \"islanding.\" During normal weather, a neighborhood microgrid connected to a community hospital, a water treatment facility, and several apartment blocks trades surplus solar electricity with the wider municipal grid. When a severe storm damages external power lines or floods coastal substations, however, automated controllers immediately detach the microgrid from the compromised trunk network. Powered by rooftop panels, backup fuel cells, and stored battery capacity, the local cluster ( 20 ) while utility crews repair damaged towers miles away.",
+          "Despite their clear protective value, deploying smart grids across aging metropolitan areas remains financially and politically complex. Upgrading old substations, installing two-way meters, and securing digital controllers against sophisticated cyberattacks demand substantial upfront investment. Because electricity rates are tightly regulated by public commissions, utilities often hesitate to absorb these expenses without direct public subsidies. Furthermore, policymakers warn that if only affluent districts can afford private microgrids, ( 21 ). Ensuring equitable disaster resilience will therefore require targeted government funding alongside rigorous technical standardization."
+        ],
+        "paragraph_translations": [
+          "従来の電力網は20世紀に、大規模な集中型発電所から遠方の家庭や学校、工場へ一方向に電力を送るよう設計された。この構造は何十年にもわたり手頃な電力を供給してきたが、明白な脆弱性を抱えている。地震や激しい氷嵐、台風で主要送電線が切断されると、地域全体が何日間も同時に停電しかねないのである。これに対応し、エネルギー計画担当者はリアルタイムセンサーや自動開閉器、地域バッテリー貯蔵設備を備えたスマートグリッドへと目を向けるようになっている。旧来のシステムとは異なり、こうしたデジタル電力網は、局所的な障害が都市全体の停電へと連鎖する前に（ 19 ）。",
+          "防災対応スマートグリッドの重要な特徴は「アイランディング（自立運転）」と呼ばれる機能である。通常天候時、地域病院、浄水場、複数の集合住宅に接続された地域マイクログリッドは、余剰の太陽光電力をより広い自治体電力網とやり取りしている。しかし激しい嵐が外部の送電線を損傷したり沿岸の変電所を浸水させたりすると、自動制御装置がそのマイクログリッドを障害の生じた幹線網から直ちに切り離す。屋根上のパネルや予備の燃料電池、蓄電池の容量によって電力を賄うことで、遠方で電力会社の作業員が損傷した鉄塔を修復している間も、地域の区画は（ 20 ）。",
+          "明確な防護価値があるにもかかわらず、老朽化した大都市圏全体にスマートグリッドを展開することは、財政的にも政治的にも複雑なままである。古い変電所の更新、双方向メーターの設置、さらに巧妙なサイバー攻撃からデジタル制御装置を守ることには、多額の初期投資が必要となる。電気料金は公的委員会によって厳しく規制されているため、電力会社は直接的な公的補助金なしにこれらの費用を負担することをしばしばためらう。さらに政策立案者は、富裕地区だけが独自のマイクログリッドを導入できる状況になれば、（ 21 ）と警告している。したがって、公平な防災強靭性を確保するには、厳格な技術標準化と並行した的を絞った政府資金の投入が必要になる。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "detect disruptions and reroute electricity automatically",
+              "rely entirely on manual repairs at central plants",
+              "increase dependence on long-distance fossil fuel cables",
+              "shut down all residential solar panels during storms"
+            ],
+            "choices_ja": [
+              "障害を検知し自動的に電力を迂回供給する",
+              "中央発電所での手動修理に完全に依存する",
+              "長距離の化石燃料用ケーブルへの依存を高める",
+              "嵐の間すべての住宅用太陽光パネルを停止する"
+            ],
+            "answer": 1,
+            "explanation": "直前の Unlike legacy systems（旧来のシステムとは異なり）と直後の before a localized fault cascades into a citywide blackout（局所的な障害が都市全体の停電へ連鎖する前に）をつなぐ文脈。センサーと自動開閉器を用いて「障害を検知し自動的に電力を迂回させる」とする選択肢1が論理的に完全に一致する。2〜4はスマートグリッドの特徴と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "cascade into",
+                "ja": "連鎖的に〜へ発展する",
+                "pos": "句動詞"
+              },
+              {
+                "en": "reroute",
+                "ja": "経路を変更する、迂回させる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "suspends water purification until external lines reconnect",
+              "continues supplying essential services without interruption",
+              "exports excess energy to neighboring provinces immediately",
+              "abandons renewable storage in favor of diesel trucks"
+            ],
+            "choices_ja": [
+              "外部送電線が再接続されるまで浄水を停止する",
+              "途切れることなく重要サービスへ電力供給を続ける",
+              "直ちに近隣の県へ余剰エネルギーを輸出する",
+              "再生可能蓄電をやめてディーゼル電源車に切り替える"
+            ],
+            "answer": 2,
+            "explanation": "「アイランディング（自立運転）」の説明段落。外部の幹線網から切り離した後、屋根上パネルと蓄電池によって「病院や浄水場など重要サービスへの電力供給を途切れることなく継続できる」という選択肢2が的確。1は逆内容、3は切り離し中なので不可能、4は本文に根拠がない。",
+            "key_vocab": [
+              {
+                "en": "compromised",
+                "ja": "損なわれた、障害を受けた",
+                "pos": "形容詞"
+              },
+              {
+                "en": "uninterrupted",
+                "ja": "途切れない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "cybersecurity risks will disappear across the entire city",
+              "utilities will lower electricity tariffs for every household",
+              "disaster vulnerability could widen existing socioeconomic gaps",
+              "municipal governments will cease regulating power networks"
+            ],
+            "choices_ja": [
+              "都市全体でサイバーセキュリティのリスクが消滅するだろう",
+              "電力会社はすべての世帯の電気料金を引き下げるだろう",
+              "災害脆弱性が既存の社会経済的格差を拡大させかねない",
+              "自治体は電力網の規制をやめるだろう"
+            ],
+            "answer": 3,
+            "explanation": "直前の if only affluent districts can afford private microgrids（富裕地区だけが独自のマイクログリッドを導入できるなら）と、直後の Ensuring equitable disaster resilience（公平な防災強靭性の確保）をつなぐ内容。災害時の脆弱性によって「既存の社会経済的格差が拡大しかねない」とする選択肢3が唯一論理的につながる。",
+            "key_vocab": [
+              {
+                "en": "affluent",
+                "ja": "富裕な、裕福な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "equitable",
+                "ja": "公平な、公正な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Confronting Overtourism in Historic Districts",
+        "paragraphs": [
+          "For much of the late twentieth century, municipal leaders viewed international tourism as an almost unqualified economic blessing. Budget airlines, digital booking platforms, and social media itineraries subsequently brought record visitor numbers to medieval European towns, ancient temple districts in East Asia, and fragile coastal villages. Yet in the most photographed neighborhoods, the sheer volume of day-trippers has begun to overwhelm narrow streets, waste systems, and public transit. Rather than enriching community life, unchecked visitor growth has frequently ( 22 ), eroding the very authenticity travelers hope to experience.",
+          "To restore balance, several heritage cities have moved beyond polite awareness campaigns toward enforceable crowd-management policies. Some municipalities now require day visitors to reserve timed entry passes online and pay modest peak-season access fees, with revenue earmarked for street maintenance and heritage conservation. Others have capped the number of licensed short-term rental apartments in residential zones so that local bakeries, pharmacies, and schools are not replaced entirely by souvenir outlets. Early evidence suggests that these measures work best when authorities ( 23 ) rather than waiting until congestion becomes unmanageable.",
+          "Still, curbing overtourism involves delicate trade-offs that frequently divide local stakeholders. Small hoteliers, museum directors, and restaurant owners depend heavily on seasonal tourist spending to survive lean winter months. When officials impose strict entry caps or raise accommodation taxes, business associations often worry that visitors will simply redirect their holidays to rival destinations with fewer restrictions. Consequently, urban researchers increasingly advocate dispersing tourist flows across lesser-known regional sites and off-peak calendars, arguing that sustainable hospitality requires ( 24 )."
+        ],
+        "paragraph_translations": [
+          "20世紀後半の大部分において、自治体の指導者たちは国際観光をほぼ無条件の経済的恩恵とみなしていた。その後、格安航空会社、デジタル予約プラットフォーム、SNS上の旅行ルート紹介により、ヨーロッパの中世の町並み、東アジアの古刹地区、脆弱な沿岸の村々に過去最高の観光客が訪れるようになった。しかし最も写真に撮られる地域では、日帰り客の圧倒的な数が狭い道路や廃棄物処理設備、公共交通機関を圧迫し始めている。地域社会の生活を豊かにするどころか、無制限な来訪者の増加はしばしば（ 22 ）、旅行者自身が体験したいと望む本来の魅力そのものを損ねている。",
+          "均衡を取り戻すため、複数の歴史都市は穏やかな啓発キャンペーンを超え、強制力のある混雑管理政策へと踏み出している。一部の自治体では現在、日帰り客にオンラインでの時間指定入場券の予約と繁忙期の小額な入域料の支払いを義務付け、その収益を道路維持や文化財保全に充てている。また、地元のパン屋や薬局、学校が土産物店に完全に取って代わられないよう、住宅地区における認可民泊の上限数を設けた自治体もある。初期の検証では、当局が混雑が制御不能になるまで待つのではなく、（ 23 ）場合にこれらの施策が最も効果を発揮することが示唆されている。",
+          "それでも、オーバーツーリズムの抑制には地域の利害関係者を分断しがちな微妙なトレードオフが伴う。小規模ホテル経営者や博物館長、飲食店主は、閑散期の冬を乗り切るために季節ごとの観光消費に大きく依存している。当局が厳しい入場上限を課したり宿泊税を引き上げたりすると、業界団体は観光客が単に規制の少ない競合地へ休暇先を振り替えてしまうのではないかと懸念することが多い。そのため、都市研究者は知名度の低い地域スポットや閑散期へ観光流動を分散させることをますます提唱しており、持続可能な観光には（ 24 ）が必要だと論じている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "lowered commercial rents for independent artisans",
+              "displaced longtime residents and inflated living costs",
+              "expanded quiet public parks for retired citizens",
+              "eliminated seasonal demand for hotel hospitality"
+            ],
+            "choices_ja": [
+              "独立系職人の商業家賃を引き下げた",
+              "長年の住民を追い出し生活費を高騰させた",
+              "退職した市民のための静かな公園を拡張した",
+              "ホテル宿泊の季節需要をなくした"
+            ],
+            "answer": 2,
+            "explanation": "Rather than enriching community life（地域生活を豊かにするどころか）および eroding the very authenticity（本来の魅力そのものを損ねている）から、地域住民への負の影響が入る。「長年の住民を追い出し、生活費を高騰させた」とする選択肢2が文脈に完璧に適合する。1・3は良い結果、4は事実に反する。",
+            "key_vocab": [
+              {
+                "en": "displace",
+                "ja": "追い出す、立ち退かせる",
+                "pos": "動詞"
+              },
+              {
+                "en": "authenticity",
+                "ja": "真正性、本来の魅力",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "combine real-time visitor data with clear neighborhood limits",
+              "remove all reservation requirements during summer festivals",
+              "delegate municipal transit planning solely to cruise lines",
+              "close historic museums permanently to foreign nationals"
+            ],
+            "choices_ja": [
+              "リアルタイムの来訪者データと明確な地域上限を組み合わせる",
+              "夏の祭りの間すべての予約要件を撤廃する",
+              "自治体の交通計画をクルーズ船社のみに委任する",
+              "歴史博物館を外国籍客に対して永久閉鎖する"
+            ],
+            "answer": 1,
+            "explanation": "第2段落の事前予約・入域料・民泊上限といったデータとルールに基づく管理策を受け、「混雑が制御不能になるまで待つのではなく」と対比される能動的な施策として「リアルタイムの来訪者データと明確な地域上限を組み合わせる」の選択肢1が最適。2〜4は極端または政策趣旨に反する。",
+            "key_vocab": [
+              {
+                "en": "earmark",
+                "ja": "（資金などを特定目的に）割り当てる",
+                "pos": "動詞"
+              },
+              {
+                "en": "enforceable",
+                "ja": "強制力のある、実効的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "prioritizing sheer headcount over resident well-being",
+              "abandoning regional heritage sites to private developers",
+              "prohibiting photography inside all public squares",
+              "measuring success by quality of experience rather than volume"
+            ],
+            "choices_ja": [
+              "住民の幸福より単なる来訪者数を優先すること",
+              "地域の遺産を民間開発業者に委ねること",
+              "すべての公共広場での写真撮影を禁止すること",
+              "量ではなく体験の質によって成功を測ること"
+            ],
+            "answer": 4,
+            "explanation": "観光流動の分散や閑散期活用を提唱する締めくくりとして、従来の「人数至上主義」からの転換を示す「量ではなく体験の質によって成功を測ること」の選択肢4が最も自然。1は真逆、2・3は本文に言及がない。",
+            "key_vocab": [
+              {
+                "en": "stakeholder",
+                "ja": "利害関係者",
+                "pos": "名詞"
+              },
+              {
+                "en": "disperse",
+                "ja": "分散させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Empirical Medicine in Ancient Egyptian Papyri",
+        "paragraphs": [
+          "For centuries, modern readers tended to assume that ancient healing practices consisted almost exclusively of religious rituals, amulets, and superstitious incantations. While spiritual beliefs certainly shaped how ancient societies understood illness, surviving medical papyri from Egypt reveal a far more methodical tradition than early European scholars anticipated. Among the most remarkable surviving manuscripts are the Edwin Smith Papyrus, dating to around 1600 BCE, and the slightly later Ebers Papyrus, both of which appear to copy knowledge compiled centuries earlier during the Old Kingdom.",
+          "The Edwin Smith Papyrus stands out for its remarkably clinical structure. Rather than listing magical spells, the scroll systematically catalogs forty-eight traumatic injuries—such as skull fractures, dislocated jaws, and spinal wounds—arranged logically from the top of the head down to the torso. Each case follows a disciplined four-part sequence: an examination of physical symptoms, a diagnosis, a verdict on whether the injury can be treated, and a specific therapeutic procedure. Remarkably, the author openly classified fourteen severe cases as \"an ailment not to be treated,\" demonstrating an empirical honesty about the limits of intervention rather than promising miraculous cures.",
+          "Equally striking is the manuscript's awareness of anatomy and wound care. The scribe correctly observed that damage to specific regions of the brain produced paralysis on the opposite side of the body, centuries before classical Greek physicians popularized similar claims. To treat open lacerations, Egyptian practitioners applied fresh meat on the first day to staunch bleeding, followed by dressings of honey and lint. Modern microbiology has confirmed that raw honey possesses natural antibacterial properties due to its high sugar concentration and acidity, helping prevent deadly infections long before germ theory existed.",
+          "By contrast, the Ebers Papyrus blends herbal pharmacology with ritual prayers, reflecting a broader medical landscape in which internal diseases—whose causes were invisible—prompted spiritual explanations alongside plant-based remedies. Historians emphasize that viewing these two traditions as strictly opposing forces misreads ancient Egyptian thought. To physicians along the Nile, physical suturing and protective chants served complementary roles: observable trauma demanded skilled surgical technique, while mysterious fevers called upon every practical and spiritual resource available."
+        ],
+        "paragraph_translations": [
+          "何世紀もの間、現代の読者は古代の治療行為がほぼ全面的に宗教儀式、お守り、迷信的な呪文から成っていたと決めつけがちであった。精神的信仰が古代社会における病気の理解を形作っていたのは確かだが、エジプトに現存する医学パピルスは、初期のヨーロッパ人学者が予想していたよりもはるかに体系的な伝統を明らかにしている。現存する最も注目すべき写本の中には、紀元前1600年頃のエドウィン・スミス・パピルスと、それよりやや後のエーベルス・パピルスがあり、どちらも数世紀前の古王国時代に編纂された知識を書き写したものとみられている。",
+          "エドウィン・スミス・パピルスは、その驚くほど臨床的な構成で際立っている。魔術的な呪文を並べるのではなく、この巻物は頭蓋骨骨折、顎の脱臼、脊椎損傷といった48件の外傷を、頭頂部から胴体へと論理的な順序で体系的に分類している。各症例は、身体的症状の診察、診断、治療可能かどうかの判定、そして具体的な治療処置という厳格な4段階の手順に従っている。注目すべきことに、著者は14件の重症例を「治療すべからざる病」と率直に分類しており、奇跡的な治癒を約束するのではなく、医療介入の限界に対する実証的な誠実さを示している。",
+          "同様に注目されるのは、この写本が示す解剖学と創傷治療に関する知見である。書記官は、古典ギリシャの医師たちが同様の主張を広める何世紀も前に、脳の特定部位の損傷が体の反対側に麻痺を引き起こすことを正確に観察していた。開放創の治療では、エジプトの医療従事者は初日に止血のため生肉を当て、その後に蜂蜜とリント布の包帯を用いた。現代の微生物学により、生の蜂蜜は高い糖度と酸性度によって天然の抗菌作用を持ち、細菌説が存在するずっと以前から致死的な感染症の予防に役立っていたことが確認されている。",
+          "これに対し、エーベルス・パピルスは薬草学と祈祷を組み合わせており、原因が目に見えない内科的疾患に対しては植物由来の治療薬と並んで霊的な説明が求められた、より広範な医療環境を反映している。歴史家たちは、これら二つの伝統を厳格に対立する勢力とみなすことは古代エジプトの思想を誤読することになると強調する。ナイル川流域の医師にとって、物理的な縫合と魔除けの詠唱は補完的な役割を果たしていた。目に見える外傷には熟練した外科手技が必要であり、原因不明の発熱には利用可能なあらゆる実用的・精神的手段が動員されたのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What does the author highlight as particularly notable about the Edwin Smith Papyrus's classification of severe injuries?",
+            "question_ja": "エドウィン・スミス・パピルスにおける重症外傷の分類について、筆者は何が特に注目に値すると強調していますか。",
+            "choices": [
+              "It relied on royal priests to approve every surgical verdict.",
+              "It candidly acknowledged cases that exceeded physicians' abilities to cure.",
+              "It recorded only minor wounds that healed within a single day.",
+              "It copied its four-part diagnostic sequence directly from Greek texts."
+            ],
+            "choices_ja": [
+              "すべての外科的判定の承認を王室の神官に委ねていた点。",
+              "医師の治癒能力を超える症例を率直に認めていた点。",
+              "1日以内に治癒する軽傷のみを記録していた点。",
+              "4段階の診断手順をギリシャ文献から直接複写していた点。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'the author openly classified fourteen severe cases as \"an ailment not to be treated,\" demonstrating an empirical honesty about the limits of intervention'",
+            "explanation": "第2段落で、14件の重症例を「治療すべきでない病（an ailment not to be treated）」と率直に分類し、介入の限界に対する実証的誠実さ（empirical honesty）を示したことが強調されている。選択肢2（candidly acknowledged cases that exceeded physicians' abilities）が正確に言い換えている。4は時代順が逆（エジプトの方が数世紀先）。",
+            "key_vocab": [
+              {
+                "en": "empirical",
+                "ja": "実証的な、経験に基づく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "candidly",
+                "ja": "率直に、包み隠さず",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why does the passage mention raw honey in the third paragraph?",
+            "question_ja": "第3段落で生の蜂蜜について言及しているのはなぜですか。",
+            "choices": [
+              "To illustrate an ancient wound remedy later validated by modern science",
+              "To explain why Egyptian scribes favored sweet diets for surgical patients",
+              "To show that ancient physicians understood microscopic bacteria",
+              "To contrast Egyptian trade goods with Greek herbal ointments"
+            ],
+            "choices_ja": [
+              "後に現代科学によって有効性が裏付けられた古代の創傷治療法を例示するため",
+              "エジプトの書記官が外科患者に甘い食事を好んだ理由を説明するため",
+              "古代の医師たちが顕微鏡レベルの細菌を理解していたことを示すため",
+              "エジプトの交易品とギリシャの薬草軟膏を対比するため"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'Modern microbiology has confirmed that raw honey possesses natural antibacterial properties ... helping prevent deadly infections long before germ theory existed.'",
+            "explanation": "第3段落では、エジプト人が傷の手当てに用いた生の蜂蜜に天然の抗菌作用があることを現代の微生物学が確認した（confirmed）と述べている。選択肢1が的確。3は「細菌説が存在するずっと以前（long before germ theory existed）」とあるため誤り。",
+            "key_vocab": [
+              {
+                "en": "laceration",
+                "ja": "裂傷、深い切り傷",
+                "pos": "名詞"
+              },
+              {
+                "en": "staunch",
+                "ja": "（出血などを）止める",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to the final paragraph, how do historians interpret the coexistence of surgical techniques and ritual prayers in Egyptian medicine?",
+            "question_ja": "最終段落によると、歴史家たちはエジプト医学における外科技術と祈祷の共存をどのように解釈していますか。",
+            "choices": [
+              "As evidence of a bitter rivalry between temple priests and battlefield surgeons",
+              "As proof that internal medicine declined after the Old Kingdom ended",
+              "As complementary approaches applied to different kinds of medical uncertainty",
+              "As a mistake introduced by later scribes who merged unrelated scrolls"
+            ],
+            "choices_ja": [
+              "神殿の神官と戦場外科医との激しい対立の証拠として",
+              "古王国終焉後に内科学が衰退した証明として",
+              "異なる種類の医学的不確実性に対して適用された補完的アプローチとして",
+              "無関係な巻物を統合した後世の書記官による誤りとして"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'physical suturing and protective chants served complementary roles: observable trauma demanded skilled surgical technique, while mysterious fevers called upon every practical and spiritual resource available.'",
+            "explanation": "最終段落では、外科技術と祈祷を対立関係とみるのは誤読であり、目に見える外傷には外科手技、原因不明の内科的疾患には実用的・精神的手段の双方を用いる「補完的な役割（complementary roles）」を果たしていたと説明している。選択肢3が合致する。",
+            "key_vocab": [
+              {
+                "en": "complementary",
+                "ja": "補完的な、相互に補い合う",
+                "pos": "形容詞"
+              },
+              {
+                "en": "suturing",
+                "ja": "（傷の）縫合",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Synthetic Biology and the Transformation of Drug Manufacturing",
+        "paragraphs": [
+          "For over a century, producing complex medicines depended on one of two demanding pathways: harvesting scarce compounds from wild plants and animals, or synthesizing molecules through multi-step industrial chemistry using petroleum-derived solvents. Both approaches suffer from serious bottlenecks. Plant-extracted pharmaceuticals fluctuate wildly in price whenever droughts or crop blights disrupt regional harvests, whereas conventional chemical synthesis often generates hazardous waste and struggles to assemble intricate three-dimensional molecules accurately. Over the past two decades, however, synthetic biology has opened a third manufacturing route by reprogramming living microorganisms—such as baker's yeast and benign strains of bacteria—to act as microscopic pharmaceutical factories.",
+          "A landmark achievement illustrating this shift is the semi-synthetic production of artemisinin, the cornerstone drug used to treat malaria worldwide. Historically, artemisinin was extracted exclusively from sweet wormwood, a shrub grown primarily by smallholder farmers in parts of Asia and East Africa. Because cultivation took over a year and yields varied dramatically with rainfall, global health agencies faced recurring cycles of acute shortages and sudden oversupply. By inserting engineered metabolic pathways into yeast cells, bioengineers enabled fermentation vats to convert ordinary plant sugars into artemisinic acid in a matter of days, stabilizing emergency supply chains during peak outbreak seasons.",
+          "Encouraged by such successes, researchers are now designing microbial platforms to manufacture far more complex compounds, ranging from cancer-fighting alkaloids to customized protein therapeutics. Rather than relying on slow trial-and-error breeding, contemporary laboratories pair automated DNA assembly with machine-learning models that predict how genetic edits will alter a cell's metabolic output. These design-build-test cycles allow teams to fine-tune enzyme efficiency rapidly. Moreover, because fermentation operates at mild temperatures in water-based tanks, bio-manufacturing can dramatically shrink the carbon footprint and toxic solvent runoff associated with legacy petrochemical plants.",
+          "Nevertheless, scaling laboratory breakthroughs to commercial pharmaceutical production has proven more arduous than early enthusiasts predicted. Engineered microbes frequently experience \"metabolic burden\"—when forced to divert too much cellular energy toward producing a foreign drug, the organisms grow sluggishly or mutate to discard the inserted genes altogether. In addition, purifying trace medicinal compounds from dense fermentation broths requires costly filtration infrastructure that can erase initial production savings. Ironically, even semi-synthetic artemisinin struggled to undercut agricultural artemisinin during years of abundant wormwood harvests, illustrating that biological elegance does not automatically guarantee market dominance.",
+          "Beyond technical and economic hurdles, synthetic biology introduces thorny governance challenges. As DNA synthesis services become cheaper and design software grows more accessible, security experts warn that malicious actors could theoretically reconstruct regulated toxins or pathogens without needing physical access to natural samples. In response, leading biofoundries have begun implementing automated sequence-screening protocols and advocating international certification standards. Ultimately, realizing synthetic biology's promise in global medicine will depend not only on clever genetic engineering, but also on resilient economic models and rigorous biosecurity oversight."
+        ],
+        "paragraph_translations": [
+          "1世紀以上にわたり、複雑な医薬品の製造は2つの困難な経路のいずれかに依存してきた。野生の動植物から希少な化合物を採取するか、石油由来の溶媒を用いた多段階の工業化学で分子を合成するかである。どちらの手法も深刻なボトルネックを抱えている。植物抽出の医薬品は干ばつや作物病害が地域の収穫を乱すたびに価格が激しく変動する一方、従来の化学合成は有害廃棄物を生みやすく、複雑な三次元分子を精密に組み立てるのに苦労する。しかし過去20年間で、合成生物学はパン酵母や無害な細菌株などの生きた微生物を再プログラムし、微細な医薬品工場として機能させる第3の製造ルートを切り開いた。",
+          "この転換を示す画期的な成果が、世界中でマラリア治療の要となっている薬剤アルテミシニンの半合成生産である。歴史的にアルテミシニンは、主にアジアや東アフリカの一部で小規模農家が栽培する低木クソニンジンからのみ抽出されていた。栽培には1年以上かかり、収量も降雨量によって大きく変動するため、国際保健機関は深刻な供給不足と急激な供給過剰の悪循環に繰り返し直面していた。生物工学者が設計された代謝経路を酵母細胞に組み込んだことで、発酵タンクがわずか数日で一般的な植物糖をアルテミシン酸へ変換できるようになり、流行ピーク時の緊急供給網の安定化につながった。",
+          "こうした成功に後押しされ、研究者たちは現在、抗がん性アルカロイドから個別化タンパク質治療薬に至るまで、はるかに複雑な化合物を製造するための微生物プラットフォームを設計している。時間のかかる試行錯誤の育種に頼るのではなく、現代の研究室は自動化されたDNA組み立て技術と、遺伝子改変が細胞の代謝出力をどう変えるか予測する機械学習モデルを組み合わせている。この設計・構築・検証のサイクルにより、チームは酵素効率を迅速に微調整できる。さらに、発酵は水ベースのタンク内で穏やかな温度のもと進行するため、バイオ製造は従来の石油化学工場に伴う二酸化炭素排出量や有害溶媒の流出を大幅に削減できる。",
+          "しかしながら、研究室の画期的成果を商業規模の医薬品生産へ拡大することは、初期の推進派が予想していた以上に困難であることが判明している。改変微生物はしばしば「代謝負荷」を経験する。外来の薬剤を作るために細胞エネルギーを過度に割かされると、微生物の増殖が鈍化したり、変異して組み込まれた遺伝子そのものを排除したりしてしまうのである。加えて、濃厚な発酵培養液から微量の薬効成分を精製するには高価なろ過設備が必要であり、初期の製造コスト削減効果を帳消しにしかねない。皮肉なことに、半合成アルテミシニンでさえクソニンジンが豊作の年には農業由来の価格を下回るのに苦戦しており、生物学的な洗練さが自動的に市場支配を保証するわけではないことを示している。",
+          "技術的・経済的な障壁に加え、合成生物学は厄介な統治上の課題ももたらす。DNA合成サービスが安価になり、設計ソフトウェアがより身近になるにつれ、安全保障の専門家は、悪意ある行為者が自然界の検体に物理的に接触することなく、規制対象の毒素や病原体を理論上再構築できてしまうと警告している。これに対し、主要なバイオファウンドリーは自動配列スクリーニング手順の導入を進め、国際的な認証基準の策定を提唱し始めている。結局のところ、世界の医療における合成生物学の可能性を実現するには、巧みな遺伝子工学だけでなく、強靭な経済モデルと厳格なバイオセキュリティ監督が不可欠となる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the first paragraph, what is one limitation of conventional industrial chemical synthesis?",
+            "question_ja": "第1段落によると、従来の工業化学合成の限界の1つは何ですか。",
+            "choices": [
+              "It relies too heavily on seasonal rainfall in East Africa.",
+              "It often produces toxic waste and has difficulty building complex 3D molecules.",
+              "It cannot operate without living strains of baker's yeast.",
+              "It takes over a full year to refine a single batch of petroleum solvents."
+            ],
+            "choices_ja": [
+              "東アフリカの季節的な降雨量に過度に依存していること。",
+              "有害廃棄物を生みやすく、複雑な三次元分子の構築が難しいこと。",
+              "生きたパン酵母の株なしでは稼働できないこと。",
+              "石油溶媒の単一バッチを精製するのに丸1年以上かかること。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'conventional chemical synthesis often generates hazardous waste and struggles to assemble intricate three-dimensional molecules accurately.'",
+            "explanation": "第1段落で、従来の化学合成の欠点として「有害廃棄物を生みやすく（generates hazardous waste）、複雑な三次元分子を精密に組み立てるのに苦労する（struggles to assemble intricate three-dimensional molecules）」と明記されている。選択肢2が正確に対応。",
+            "key_vocab": [
+              {
+                "en": "intricate",
+                "ja": "複雑な、入り組んだ",
+                "pos": "形容詞"
+              },
+              {
+                "en": "solvent",
+                "ja": "溶媒",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "How did engineered yeast help address problems in the artemisinin supply chain?",
+            "question_ja": "改変された酵母は、アルテミシニンの供給網の問題を解決するうえでどのように役立ちましたか。",
+            "choices": [
+              "By eliminating the need for smallholder farmers to irrigate sweet wormwood",
+              "By allowing fermentation tanks to produce a key precursor in days rather than a year",
+              "By lowering the cost of malaria treatments to zero during abundant harvests",
+              "By replacing all agricultural cultivation of wormwood across Asia permanently"
+            ],
+            "choices_ja": [
+              "小規模農家がクソニンジンに灌漑する必要をなくしたことで",
+              "発酵タンクが1年以上ではなく数日で重要な前駆物質を生産できるようにしたことで",
+              "豊作の年にマラリア治療薬のコストをゼロまで引き下げたことで",
+              "アジア全域のクソニンジンの農業栽培を永久に置き換えたことで"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'cultivation took over a year ... enabled fermentation vats to convert ordinary plant sugars into artemisinic acid in a matter of days, stabilizing emergency supply chains'",
+            "explanation": "第2段落より、植物栽培には1年以上かかったのに対し、酵母の発酵タンクはわずか数日で植物糖をアルテミシン酸（重要前駆体）に変換でき、流行時の緊急供給を安定させた。選択肢2が正解。4は第4段落で農業由来と競合して共存している記述と矛盾。",
+            "key_vocab": [
+              {
+                "en": "precursor",
+                "ja": "前駆物質、先駆け",
+                "pos": "名詞"
+              },
+              {
+                "en": "recurring",
+                "ja": "繰り返し起こる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What does the author imply by citing semi-synthetic artemisinin again in the fourth paragraph?",
+            "question_ja": "第4段落で再び半合成アルテミシニンを引き合いに出すことで、筆者は何を示唆していますか。",
+            "choices": [
+              "Engineered yeast strains were banned by international health agencies.",
+              "Scientific sophistication alone does not ensure commercial cost competitiveness.",
+              "Filtering fermentation broths is cheaper than harvesting wild shrubs.",
+              "Sweet wormwood plants have mutated to resist traditional extraction."
+            ],
+            "choices_ja": [
+              "改変酵母株が国際保健機関によって禁止されたこと。",
+              "科学的洗練さだけでは商業的な価格競争力は保証されないこと。",
+              "発酵培養液のろ過は野生低木の採取より安価であること。",
+              "クソニンジンが従来の抽出法に耐性を持つよう変異したこと。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'semi-synthetic artemisinin struggled to undercut agricultural artemisinin during years of abundant wormwood harvests, illustrating that biological elegance does not automatically guarantee market dominance.'",
+            "explanation": "第4段落の末尾で、豊作の年には半合成品が農業由来品の価格を下回れなかったことを挙げ、「生物学的な洗練さ（biological elegance）が自動的に市場支配を保証するわけではない」と論じている。選択肢2がその趣旨を的確に言い換えている。",
+            "key_vocab": [
+              {
+                "en": "undercut",
+                "ja": "（競合より）安く売る、価格を切り崩す",
+                "pos": "動詞"
+              },
+              {
+                "en": "arduous",
+                "ja": "骨の折れる、困難な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Which concern is discussed in the final paragraph?",
+            "question_ja": "最終段落ではどのような懸念が論じられていますか。",
+            "choices": [
+              "Cheaper DNA synthesis could be misused to recreate dangerous biological agents.",
+              "Machine-learning software has failed to predict enzyme mutations accurately.",
+              "Biofoundries are refusing to share fermentation patents with developing nations.",
+              "Water-based fermentation tanks consume excessive amounts of municipal drinking water."
+            ],
+            "choices_ja": [
+              "安価なDNA合成が危険な生物学的物質の再構築に悪用され得ること。",
+              "機械学習ソフトが酵素変異の予測に正確さを欠いていること。",
+              "バイオファウンドリーが途上国との発酵特許の共有を拒んでいること。",
+              "水ベースの発酵タンクが自治体の飲料水を過剰に消費すること。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 5: 'As DNA synthesis services become cheaper ... malicious actors could theoretically reconstruct regulated toxins or pathogens without needing physical access to natural samples.'",
+            "explanation": "最終段落では、DNA合成の低価格化と設計ソフトの普及により、悪意ある行為者が規制対象の毒素や病原体を再構築し得るというバイオセキュリティ上の懸念が述べられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "pathogen",
+                "ja": "病原体",
+                "pos": "名詞"
+              },
+              {
+                "en": "protocol",
+                "ja": "手順、規定、プロトコル",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As international travel has surged back to historic levels, famous heritage towns, historic temple quarters, and national parks are grappling with severe seasonal overcrowding. To protect fragile landmarks, safeguard local infrastructure, and ease daily pressure on residents, a growing number of municipal governments have begun charging variable entry fees and capping daily visitor numbers during peak holiday seasons.",
+        "Supporters argue that regulated access offers substantial long-term benefits for both communities and travelers. First, entry charges generate dedicated revenue that local authorities can reinvest in waste management, public transit, and structural restoration without raising property or municipal taxes on citizens. Furthermore, requiring advance online reservations spreads foot traffic more evenly throughout the week, reducing congestion in narrow historic streets and allowing travelers to appreciate cultural sites in a calmer, more rewarding atmosphere.",
+        "Critics, however, raise serious social and economic objections to these restrictive policies. Some warn that peak-season fees risk turning shared cultural heritage into an exclusive luxury reserved primarily for affluent tourists, thereby undermining fair public access. In addition, small retail shops, craft studios, and family-run cafes located outside main ticketing zones complain that stricter visitor limits reduce spontaneous foot traffic, threatening their seasonal earnings and year-round local jobs."
+      ],
+      "source_translations": [
+        "国際旅行が過去最高水準へと急回復するなか、著名な歴史地区や古刹街、国立公園は深刻な季節性過密に苦しんでいる。脆弱な歴史建造物を守り、地域インフラを保護し、住民への日々の負担を和らげるため、繁忙期に変動入域料を課し1日の来訪者数に上限を設ける自治体が増えている。",
+        "賛成派は、管理された入場制度には地域社会と旅行者の双方にとって長期的に大きな利点があると主張する。第一に、入域料は特定財源を生み出し、自治体は市民への固定資産税や住民税を引き上げることなく廃棄物管理、公共交通、建造物修復へ再投資できる。さらに、オンラインでの事前予約を義務付けることで週を通じて来訪者がより均等に分散され、狭い歴史的通りの混雑が減り、旅行者もより落ち着いた充実した雰囲気で文化遺産を楽しめる。",
+        "しかし批判派は、こうした制限的な政策に対して深刻な社会的・経済的異議を唱えている。繁忙期の課金は、共有の文化遺産を主に裕福な旅行者だけの排他的な贅沢品に変えてしまい、公平な公共アクセスを損なう恐れがあると警告する声がある。加えて、主要チケット区域の外に位置する小規模小売店や工芸工房、家族経営のカフェからは、厳しい来訪者制限が偶発的な立ち寄り客を減らし、季節収入や通年の地域雇用を脅かしているとの不満が上がっている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：歴史都市や公園では深刻な観光客過密に対処するため、繁忙期の変動入域料や1日の来訪者上限を導入する自治体が増えている。",
+          "keywords": [
+            "overcrowding",
+            "entry fees",
+            "visitor caps",
+            "heritage"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、住民への増税なしに保全やインフラ財源を確保でき、事前予約で混雑を分散して観光体験の質も高められる。",
+          "keywords": [
+            "funding",
+            "conservation",
+            "reservations",
+            "congestion"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、課金により富裕層以外のアクセスが制限される恐れがあり、周辺の小規模事業者の売上や雇用が打撃を受ける懸念がある。",
+          "keywords": [
+            "wealthy",
+            "access",
+            "small businesses",
+            "income"
+          ]
+        }
+      ],
+      "model_answer": "Many popular destinations are introducing seasonal admission charges and daily tourist quotas to curb overcrowding. Proponents maintain that these rules fund preservation and local infrastructure without taxing residents, while advance bookings distribute crowds evenly and enhance visitor comfort. Conversely, opponents fear that higher charges could exclude less wealthy travelers from cultural sites and hurt neighboring small businesses that rely on casual shoppers.",
+      "model_answer_ja": "多くの人気観光地は過密を抑えるため、季節別の入場課金や1日の観光客数制限を導入している。賛成派は、こうした規則により住民へ課税せず保全や地域インフラの資金を確保でき、事前予約によって混雑を均等に分散し旅行者の快適さも高まると主張する。一方、反対派は料金上昇が裕福でない旅行者を文化施設から排除しかねず、ふらりと立ち寄る客に頼る周辺の小規模事業者に打撃を与えると懸念している。",
+      "explanation": "【要約のポイント（62語）】①第1段落：famous heritage towns → popular destinations、variable entry fees and capping daily visitor numbers → seasonal admission charges and daily tourist quotas と言い換えて背景を1文で提示。②第2段落：Proponents maintain that ... で「増税なしでの保全・インフラ財源確保」と「事前予約による混雑分散・快適性向上」の2点を統合。③第3段落：Conversely, opponents fear that ... で「非富裕層の排除」と「周辺小規模事業者への打撃」を対比。本文からの5語以上の連続コピーはゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "To curb ..., many municipalities are introducing ...",
+          "ja": "〜を抑えるため、多くの自治体が…を導入している"
+        },
+        {
+          "en": "Proponents maintain that ... without taxing residents.",
+          "ja": "賛成派は住民に課税せずに…できると主張する"
+        },
+        {
+          "en": "Conversely, opponents fear that ... could exclude ...",
+          "ja": "反対に、批判派は…が〜を排除しかねないと懸念する"
+        },
+        {
+          "en": "small businesses that rely on casual shoppers",
+          "ja": "ふらりと立ち寄る客に依存する小規模事業者"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments heavily subsidize decentralized smart-grid micro-networks in disaster-prone regions?",
+      "topic_ja": "政府は災害の多い地域において、分散型スマートグリッドのマイクロネットワークに多額の補助金を出すべきですか。",
+      "points": [
+        "Infrastructure costs",
+        "Disaster preparedness",
+        "Energy security",
+        "Regional equity"
+      ],
+      "model_answer_agree": "I strongly believe that governments should heavily subsidize decentralized smart-grid micro-networks in disaster-prone regions. Such public investment protects vulnerable communities and strengthens national resilience.\n\nFirst, micro-networks dramatically enhance disaster preparedness. When earthquakes or typhoons destroy centralized transmission lines, self-contained local grids powered by solar panels and batteries can keep hospitals, evacuation shelters, and water facilities operating without interruption, directly saving lives.\n\nSecond, public subsidies promote regional equity. Without government financial support, only wealthy urban districts can afford advanced backup power systems, leaving rural and coastal towns exposed to prolonged blackouts. Targeted funding ensures that essential safety infrastructure is distributed fairly rather than determined by local tax revenues.\n\nIn conclusion, because decentralized smart grids bolster emergency readiness and safeguard equal protection across regions, substantial government subsidies are thoroughly justified.",
+      "model_answer_agree_ja": "私は、政府は災害の多い地域において分散型スマートグリッドのマイクロネットワークに多額の補助金を出すべきだと強く考えます。こうした公的投資は脆弱な地域社会を守り、国全体の強靭性を高めます。\n\n第一に、マイクロネットワークは防災対策を飛躍的に強化します。地震や台風で集中送電線が破壊されても、太陽光パネルと蓄電池で動く自立型地域グリッドがあれば、病院や避難所、水道施設を途切れなく稼働させられ、直接人命を救えます。\n\n第二に、公的補助金は地域の公平性を促進します。政府の財政支援がなければ裕福な都市部しか高度な非常用電源を導入できず、農村や沿岸の町が長期停電にさらされます。的を絞った資金投入により、重要な安全インフラが自治体の税収規模ではなく公平に配備されます。\n\n結論として、分散型スマートグリッドは緊急対応力を高め地域間の平等な保護を担保するため、多額の政府補助金は十分に正当化されます。",
+      "model_answer_disagree": "I do not think governments should heavily subsidize decentralized smart-grid micro-networks in disaster-prone regions. While disaster resilience is vital, massive subsidies present serious fiscal and operational drawbacks.\n\nFirst, infrastructure costs remain prohibitively high. Building, maintaining, and replacing neighborhood battery banks and digital controllers across thousands of districts would place a heavy burden on national budgets. Rather than funding expensive local hardware everywhere, authorities could achieve greater impact by reinforcing existing trunk lines and emergency roads.\n\nSecond, decentralized systems do not automatically guarantee energy security. Heavily digitized grids introduce new cybersecurity vulnerabilities, and weather-dependent solar arrays may fail to recharge adequately during extended winter storms, still requiring conventional backup generators.\n\nTherefore, given the steep financial expenses and unresolved reliability concerns, governments should prioritize cost-effective reinforcement of core infrastructure over heavy micro-network subsidies.",
+      "model_answer_disagree_ja": "私は、政府が災害の多い地域で分散型スマートグリッドのマイクロネットワークに多額の補助金を出すべきだとは思いません。防災強靭性は重要ですが、巨額の補助金には深刻な財政上・運用上の欠点があります。\n\n第一に、インフラコストが依然として極めて高額です。何千もの地区で地域蓄電池やデジタル制御装置を建設・維持・交換すれば、国家予算に重い負担がかかります。各地に高価な地域設備を補助するより、既存の幹線送電網や緊急輸送道路を補強する方が大きな効果を得られます。\n\n第二に、分散型システムはエネルギー安全保障を自動的に保証するわけではありません。高度にデジタル化された送電網は新たなサイバー攻撃の脆弱性を生み、天候に左右される太陽光設備は長期の冬の嵐では十分に再充電できず、結局従来の非常用発電機が必要になります。\n\nしたがって、高額な財政負担と未解決の信頼性への懸念を踏まえ、政府はマイクロネットワークへの多額の補助金よりも中核インフラの費用対効果の高い補強を優先すべきです。",
+      "explanation": "【構成のポイント】賛成モデル（128語）は POINTS から「Disaster preparedness（病院・避難所の稼働維持による人命保護）」と「Regional equity（富裕都市部と地方の格差是正）」の2点を軸に4段落で展開。反対モデル（131語）は「Infrastructure costs（巨額の建設・更新費と幹線補強の優先）」と「Energy security（サイバーリスク・悪天候時の充電不足）」を選択。いずれも 120〜150語の範囲内に収め、序論・本論2段落・結論の論理的一貫性を保っている。",
+      "useful_expressions": [
+        {
+          "en": "Such public investment strengthens national resilience.",
+          "ja": "そのような公的投資は国全体の強靭性を高める"
+        },
+        {
+          "en": "Targeted funding ensures that ... is distributed fairly.",
+          "ja": "的を絞った資金投入により〜が公平に配分される"
+        },
+        {
+          "en": "Infrastructure costs remain prohibitively high.",
+          "ja": "インフラコストは依然として法外に高い"
+        },
+        {
+          "en": "Given the steep financial expenses, authorities should prioritize ...",
+          "ja": "高額な財政負担を踏まえ、当局は〜を優先すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Grant, did you have a chance to review my draft on ancient Egyptian wound treatments?",
+            "ja": "グラント教授、古代エジプトの創傷治療に関する私の草稿をご覧いただけましたか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, Nora. Your analysis of the Edwin Smith Papyrus is thorough, though the transition into Greek medical texts feels abrupt.",
+            "ja": "ええ、ノラ。エドウィン・スミス・パピルスの分析は綿密だが、ギリシャ医学文献へのつなぎが少し唐突に感じるね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I was worried about that. Should I cut the Greek comparison entirely to stay under the word limit?",
+            "ja": "そこは気になっていました。語数制限に収めるためにギリシャとの比較は丸ごと削るべきでしょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not necessarily. Keep the comparison, but trim the long historical background in section one so you have space for a proper bridge paragraph.",
+            "ja": "必ずしもそうしなくていい。比較は残して、第1節の長い歴史的背景を削り、きちんとしたつなぎの段落を入れる余地を作りなさい。"
+          }
+        ],
+        "question": "What does Professor Grant advise Nora to do?",
+        "question_ja": "グラント教授はノラに何をするよう助言していますか。",
+        "choices": [
+          "Remove the section comparing Egyptian and Greek medicine",
+          "Shorten the opening background to add a smoother transition",
+          "Ask the department for an extension on the word limit",
+          "Focus exclusively on the Ebers Papyrus instead"
+        ],
+        "choices_ja": [
+          "エジプトとギリシャの医学を比較する節を削除する",
+          "より滑らかなつなぎを加えるため冒頭の背景説明を短くする",
+          "学科に語数制限の緩和を申請する",
+          "代わりにエーベルス・パピルスのみに焦点を絞る"
+        ],
+        "answer": 2,
+        "explanation": "教授はギリシャとの比較は残し（Keep the comparison）、第1節の長い歴史的背景を削ってつなぎの段落を作るよう指示している（trim the long historical background in section one so you have space for a proper bridge paragraph）。",
+        "key_vocab": [
+          {
+            "en": "abrupt",
+            "ja": "唐突な、急な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "trim",
+            "ja": "（文章などを）刈り込む、削る",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did the city council approve the new reservation fee for weekend visitors to the old harbor?",
+            "ja": "市議会は旧港の週末来訪者に対する新しい予約料を承認したのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They postponed the final vote after local cafe owners packed the hearing and argued it would hurt weekday business too.",
+            "ja": "地元のカフェ経営者たちが公聴会に詰めかけて平日の営業にも悪影響が出ると主張した後、最終採決を延期したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—wasn't the fee supposed to apply only on Saturdays and Sundays?",
+            "ja": "待って、その料金は土曜日と日曜日だけに適用される予定じゃなかったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It was, but merchants fear negative publicity will make tourists avoid the district altogether. The council wants a revised impact study before voting next month.",
+            "ja": "そうだったんだけど、商店主たちは否定的な報道で観光客がこの地区全体を避けるようになるのを恐れているの。議会は来月採決する前に改訂版の影響調査を求めているわ。"
+          }
+        ],
+        "question": "Why did the city council delay the final vote?",
+        "question_ja": "なぜ市議会は最終採決を延期しましたか。",
+        "choices": [
+          "Because residents complained that weekday parking was too expensive",
+          "Because tourism numbers at the old harbor dropped sharply this year",
+          "Because the online ticketing platform suffered a technical breakdown",
+          "Because merchants voiced concerns and the council requested further analysis"
+        ],
+        "choices_ja": [
+          "住民が平日の駐車料金が高すぎると苦情を言ったから",
+          "旧港の観光客数が今年急減したから",
+          "オンライン発券システムに技術的障害が起きたから",
+          "商店主が懸念を表明し議会がさらなる分析を求めたから"
+        ],
+        "answer": 4,
+        "explanation": "地元カフェ経営者たちが公聴会で懸念を訴えたことを受け、議会が来月の採決前に改訂版の影響調査（a revised impact study）を求めたため延期された。",
+        "key_vocab": [
+          {
+            "en": "hearing",
+            "ja": "公聴会",
+            "pos": "名詞"
+          },
+          {
+            "en": "negative publicity",
+            "ja": "否定的な報道・評判",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, the fermentation yield on batch twelve dropped by nearly thirty percent overnight. Any idea what went wrong?",
+            "ja": "ケンジ、バッチ12の発酵収量が一晩で30％近く落ちたの。何が問題だったか見当はつく？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I checked the nutrient sensor first, and the sugar levels looked completely normal. Then I pulled the cooling log.",
+            "ja": "最初に栄養センサーを確認したけど、糖濃度はまったく正常だった。それで冷却ログを取り出したんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Don't tell me the thermostat drifted again.",
+            "ja": "まさかサーモスタットがまたずれたんじゃないでしょうね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Worse—a valve stuck open around two a.m., chilling the tank four degrees below optimal range. I've already called maintenance to replace the actuator before we start batch thirteen.",
+            "ja": "もっと悪いよ。午前2時ごろに弁が開いたまま固着して、タンクが最適温度より4度も冷えてしまったんだ。バッチ13を始める前に作動装置を交換してもらうよう保守担当をもう呼んだよ。"
+          }
+        ],
+        "question": "What caused the drop in fermentation yield?",
+        "question_ja": "発酵収量が低下した原因は何ですか。",
+        "choices": [
+          "A malfunctioning valve that overcooled the tank",
+          "An insufficient supply of sugar in the nutrient tank",
+          "Contamination from an older batch of yeast",
+          "A power outage at two in the morning"
+        ],
+        "choices_ja": [
+          "タンクを冷やしすぎた弁の故障",
+          "栄養タンク内の糖分の供給不足",
+          "古いバッチの酵母からの汚染",
+          "午前2時の停電"
+        ],
+        "answer": 1,
+        "explanation": "男性は糖濃度は正常だったと否定し、「午前2時ごろに弁が開いたまま固着し、タンクが最適範囲より4度冷えた（a valve stuck open ... chilling the tank four degrees below optimal range）」と原因を説明している。",
+        "key_vocab": [
+          {
+            "en": "yield",
+            "ja": "収量、産出高",
+            "pos": "名詞"
+          },
+          {
+            "en": "optimal",
+            "ja": "最適な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are we still migrating the clinic's patient scheduling software to the cloud server this Friday?",
+            "ja": "今週金曜日にクリニックの患者予約ソフトをクラウドサーバーへ移行する予定はまだそのまま？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, IT recommended pushing it to Sunday night. Friday afternoon is when our reception desk handles the highest volume of follow-up calls.",
+            "ja": "実は、IT部門から日曜の夜にずらすよう勧められたの。金曜の午後は受付で再診予約の電話が一番集中する時間帯だから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That makes sense, though won't we have to pay overtime to have someone monitor the switchover on a weekend?",
+            "ja": "それはもっともだね。でも週末に切り替え作業を監視する人に残業代を払わなきゃいけなくなるんじゃない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The vendor agreed to cover remote monitoring under our annual support contract, so there's no extra charge.",
+            "ja": "業者が年間サポート契約の範囲内で遠隔監視を負担することに同意してくれたから、追加費用はかからないわ。"
+          }
+        ],
+        "question": "What is true about the software migration?",
+        "question_ja": "ソフトウェア移行について正しいことはどれですか。",
+        "choices": [
+          "It will happen on Friday afternoon while phone volume is low.",
+          "It has been canceled because receptionists refused to work overtime.",
+          "It will take place on Sunday night at no additional monitoring cost.",
+          "It requires hiring an outside security contractor for the weekend."
+        ],
+        "choices_ja": [
+          "電話件数が少ない金曜の午後に実施される。",
+          "受付担当が残業を断ったため中止された。",
+          "追加の監視費用なしで日曜の夜に実施される。",
+          "週末のために外部セキュリティ業者を雇う必要がある。"
+        ],
+        "answer": 3,
+        "explanation": "金曜午後は電話が集中するため日曜夜に延期され、監視費用については業者が年間契約内で対応するため追加料金はない（no extra charge）と女性が述べている。",
+        "key_vocab": [
+          {
+            "en": "migrate",
+            "ja": "（データやシステムを）移行する",
+            "pos": "動詞"
+          },
+          {
+            "en": "switchover",
+            "ja": "切り替え、移行作業",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Thanks for covering the afternoon shift at the museum desk, Marcus. Did the architectural tour group arrive on time?",
+            "ja": "博物館受付の午後シフトを代わってくれてありがとう、マーカス。建築ツアーの団体は時間通りに着いた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They were twenty minutes late because of roadwork near the bridge, so we had to shorten their Q&A in the courtyard.",
+            "ja": "橋の近くの道路工事で20分遅れたから、中庭での質疑応答を短縮しなきゃならなかったよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh no—were they disappointed?",
+            "ja": "まあ、がっかりしていた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not at all. The curator offered to email them our high-resolution blueprints afterward, and they seemed thrilled with that.",
+            "ja": "全然。学芸員が後で高解像度の設計図をメールで送ると申し出てくれて、みんな大喜びだったよ。"
+          }
+        ],
+        "question": "How did the museum staff make up for the shortened Q&A session?",
+        "question_ja": "博物館スタッフは短縮された質疑応答の埋め合わせをどうしましたか。",
+        "choices": [
+          "By refunding twenty percent of the group's admission tickets",
+          "By keeping the courtyard exhibition open past closing time",
+          "By arranging a private shuttle bus around the roadwork",
+          "By promising to send digital architectural drawings by email"
+        ],
+        "choices_ja": [
+          "団体の入館料の20％を返金した",
+          "閉館時間を過ぎて中庭展示を開放し続けた",
+          "道路工事を迂回する専用シャトルバスを手配した",
+          "デジタルの建築図面をメールで送ると約束した"
+        ],
+        "answer": 4,
+        "explanation": "学芸員が後で高解像度の設計図をメールで送ると申し出た（offered to email them our high-resolution blueprints afterward）ため、団体客は満足した。",
+        "key_vocab": [
+          {
+            "en": "blueprint",
+            "ja": "設計図、青写真",
+            "pos": "名詞"
+          },
+          {
+            "en": "curator",
+            "ja": "学芸員",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, I noticed you're stepping down as coordinator of the neighborhood disaster drill committee.",
+            "ja": "クレア、地域の防災訓練委員会のコーディネーターを退任すると聞いたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only from the coordinator role, Tom. I'm staying on as an advisor for the battery-station subteam.",
+            "ja": "コーディネーター役だけよ、トム。蓄電ステーション担当の副チームの顧問としては残るの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a relief. Everyone thought you were moving out of the district.",
+            "ja": "それは安心した。みんな君がこの地区から引っ越すんだと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not going anywhere—my hospital just assigned me to lead a new research unit, so I can't handle full committee administration anymore.",
+            "ja": "どこにも行かないわ。勤務先の病院で新しい研究部門の責任者に任命されたばかりで、委員会全体の運営まではもう手が回らないの。"
+          }
+        ],
+        "question": "Why is Claire leaving her role as committee coordinator?",
+        "question_ja": "クレアはなぜ委員会コーディネーターの役職を退くのですか。",
+        "choices": [
+          "She is relocating to another city for family reasons.",
+          "She has taken on heavier leadership duties at her workplace.",
+          "She disagrees with the committee's battery-station plan.",
+          "She plans to retire from her hospital position next month."
+        ],
+        "choices_ja": [
+          "家庭の事情で他都市へ転居するから。",
+          "職場でより重い指導的業務を引き受けたから。",
+          "委員会の蓄電ステーション計画に反対しているから。",
+          "来月病院の職を退職する予定だから。"
+        ],
+        "answer": 2,
+        "explanation": "女性は「病院で新しい研究部門の責任者に任命されたばかりで委員会全体の運営までは対応できない（assigned me to lead a new research unit）」と理由を述べている。",
+        "key_vocab": [
+          {
+            "en": "step down",
+            "ja": "退任する、辞任する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "administration",
+            "ja": "運営、管理業務",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I ordered a refurbished laptop from your online outlet last week, and the battery drains in less than an hour.",
+            "ja": "すみません、先週オンラインアウトレットで整備済みノートパソコンを注文したのですが、バッテリーが1時間未満で切れてしまうんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm sorry about that. Let me check your serial number—yes, this unit is still covered under our ninety-day hardware warranty.",
+            "ja": "申し訳ございません。シリアル番号を確認しますね――はい、こちらの機種はまだ90日間のハードウェア保証の対象内です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Great. Can you swap the battery here today? I need it for a conference on Thursday.",
+            "ja": "よかったです。今日ここでバッテリーを交換してもらえますか。木曜日の学会で必要なんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "We don't stock that cell in-store, so a repair would take five business days. However, I can give you an identical replacement unit off the shelf right now if you've backed up your files.",
+            "ja": "店頭にそのバッテリーの在庫がないため修理には5営業日かかります。ただ、ファイルのバックアップがお済みでしたら、今すぐ店頭の同一機種と交換できますよ。"
+          }
+        ],
+        "question": "What solution does the clerk offer for Thursday's conference?",
+        "question_ja": "店員は木曜日の学会に間に合わせるためどのような解決策を提案していますか。",
+        "choices": [
+          "Exchanging the laptop immediately for an identical in-stock model",
+          "Installing a brand-new battery while the woman waits",
+          "Lending her a tablet until the five-day repair is completed",
+          "Issuing a partial refund so she can buy a charger elsewhere"
+        ],
+        "choices_ja": [
+          "在庫にある同一モデルと即座にノートパソコンを交換すること",
+          "女性が待っている間に新品バッテリーを取り付けること",
+          "5日間の修理が終わるまでタブレットを貸し出すこと",
+          "他店で充電器を買えるよう一部返金を行うこと"
+        ],
+        "answer": 1,
+        "explanation": "バッテリー在庫がないため修理には5営業日かかるが、代わりに「今すぐ店頭の同一機種と交換できる（give you an identical replacement unit off the shelf right now）」と提案している。",
+        "key_vocab": [
+          {
+            "en": "refurbished",
+            "ja": "整備済みの、再生品の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "warranty",
+            "ja": "保証（書）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "How did your interview with the bioethics policy institute go yesterday?",
+            "ja": "昨日の生命倫理政策研究所の面接はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Honestly, I felt pretty shaky during the first ten minutes when the panel grilled me on patent law.",
+            "ja": "正直、最初の10分間で面接官から特許法について厳しく質問されたときはかなり動揺したわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Did you manage to recover?",
+            "ja": "うまく立て直せたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I think so. Once the discussion moved to international screening standards for DNA labs—which was my master's thesis topic—they started taking notes and even asked if I could share my published paper.",
+            "ja": "たぶんね。話題が私の修士論文のテーマだったDNA研究所の国際スクリーニング基準に移った途端、面接官がメモを取り始めて、発表した論文を共有してもらえるかまで聞いてくれたの。"
+          }
+        ],
+        "question": "What does the woman imply about the later part of her interview?",
+        "question_ja": "女性は面接の後半部分について何を示唆していますか。",
+        "choices": [
+          "The panel lost interest after seeing her master's thesis.",
+          "She was asked to retake an exam on patent regulations.",
+          "She felt much more confident because the topic matched her expertise.",
+          "The interview ended earlier than scheduled due to a disagreement."
+        ],
+        "choices_ja": [
+          "面接官は彼女の修士論文を見て関心を失った。",
+          "特許規制に関する試験を再受験するよう求められた。",
+          "自分の専門分野と一致する話題になりずっと自信を持って答えられた。",
+          "意見の相違により面接が予定より早く打ち切られた。"
+        ],
+        "answer": 3,
+        "explanation": "前半は特許法で動揺したが、後半に修士論文のテーマであるDNA研究所のスクリーニング基準に話題が移ると面接官が熱心にメモを取り論文共有まで求めたことから、専門分野に一致して手応えを得たことが示唆されている。",
+        "key_vocab": [
+          {
+            "en": "grill",
+            "ja": "厳しく質問攻めにする",
+            "pos": "動詞"
+          },
+          {
+            "en": "expertise",
+            "ja": "専門知識、熟練",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Should we book the direct morning flight to Lisbon, or the afternoon one with a short layover in Madrid?",
+            "ja": "リスボン行きの朝の直行便を予約すべきかな、それともマドリードでの短い乗り継ぎがある午後便がいいかな。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The afternoon ticket is ninety dollars cheaper, and the layover is only seventy minutes.",
+            "ja": "午後便のほうが90ドル安いし、乗り継ぎも70分だけだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "True, but remember we're carrying fragile sensor equipment in checked luggage, and our workshop briefing starts at nine the next morning.",
+            "ja": "たしかにね。でも受託手荷物に壊れやすいセンサー機材を入れているし、翌朝9時からワークショップの説明会が始まるのを覚えておいて。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good point—if a tight connection delays our bags, we'll be stuck without our gear. Let's pay the extra for the direct flight.",
+            "ja": "なるほど、タイトな乗り継ぎで荷物が遅れたら機材なしで立ち往生してしまうね。追加料金を払って直行便にしよう。"
+          }
+        ],
+        "question": "Why do the speakers decide to take the direct flight?",
+        "question_ja": "話し手たちはなぜ直行便を利用することに決めましたか。",
+        "choices": [
+          "It is ninety dollars less expensive than the connecting flight.",
+          "They want to avoid risking delayed equipment before their morning session.",
+          "The afternoon flight to Madrid is already fully booked.",
+          "Their workshop organizer requires all speakers to arrive before noon."
+        ],
+        "choices_ja": [
+          "乗り継ぎ便より90ドル安いから。",
+          "翌朝のセッション前に機材が遅延するリスクを避けたいから。",
+          "マドリード行きの午後便がすでに満席だから。",
+          "ワークショップ主催者が全登壇者に正午前の到着を求めているから。"
+        ],
+        "answer": 2,
+        "explanation": "壊れやすいセンサー機材を預け荷物に入れており翌朝9時から説明会があるため、乗り継ぎで荷物が遅れるリスクを避けて追加料金を払ってでも直行便にする決断をしている。",
+        "key_vocab": [
+          {
+            "en": "layover",
+            "ja": "（航空機の）乗り継ぎ待ち時間",
+            "pos": "名詞"
+          },
+          {
+            "en": "tight connection",
+            "ja": "余裕のない乗り継ぎ",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you tried the new community bike-share docks outside the commuter station?",
+            "ja": "エレナ、通勤駅の外にできた新しい地域シェアサイクルの駐輪ポート、もう使ってみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I tried twice this week, actually. The electric-assist bikes ride smoothly, especially up Cedar Hill.",
+            "ja": "実は今週2回使ってみたの。電動アシスト自転車は乗り心地が滑らかよ、特にシダーヒルの上り坂でね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds ideal! Maybe I'll cancel my monthly bus pass.",
+            "ja": "理想的だね！僕もバスの定期券を解約しようかな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hold off on that for now—by eight fifteen every morning, every single dock near the station is completely empty, so you can't count on finding one during rush hour.",
+            "ja": "それは今のところ待ったほうがいいわ。毎朝8時15分までには駅近くのポートが1台残らず空っぽになるから、ラッシュ時に借りられる当てにはできないの。"
+          }
+        ],
+        "question": "Why does Elena caution the man against canceling his bus pass?",
+        "question_ja": "エレナはなぜ男性にバス定期券を解約しないよう注意していますか。",
+        "choices": [
+          "The electric bikes struggle to climb steep hills.",
+          "The docks near the commuter station are closed for repairs.",
+          "The bike-share membership costs more than a monthly bus pass.",
+          "Bikes are rarely available at the station during peak morning hours."
+        ],
+        "choices_ja": [
+          "電動自転車は急な坂道を上るのが難しいから。",
+          "通勤駅近くの駐輪ポートが修理のため閉鎖されているから。",
+          "シェアサイクルの会費がバス定期券より高いから。",
+          "朝のピーク時間帯には駅で自転車がほとんど空いていないから。"
+        ],
+        "answer": 4,
+        "explanation": "女性は「毎朝8時15分までに駅近くのポートが完全に空になり、ラッシュ時には当てにできない（completely empty, so you can't count on finding one during rush hour）」と警告している。",
+        "key_vocab": [
+          {
+            "en": "hold off on",
+            "ja": "〜をしばらく見合わせる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "count on",
+            "ja": "〜を当てにする",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you hear that the municipal library is cutting its Sunday evening hours starting next month?",
+            "ja": "来月から市立図書館が日曜夕方の開館時間を短縮するって聞いた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? That's strange—the reading room is always packed with university students on Sunday nights.",
+            "ja": "本当？変だなあ、日曜の夜の閲覧室はいつも大学生でいっぱいなのに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Apparently the city cut the library's staffing budget, so they're closing at five on Sundays to avoid reducing weekday research desk services.",
+            "ja": "どうやら市が図書館の人件費予算を削減したみたいで、平日のレファレンス業務を減らさないように日曜を午後5時閉館にするんだって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Well, I suppose keeping full weekday services matters more for job seekers and seniors, even if students have to study elsewhere on Sunday nights.",
+            "ja": "まあ、学生は日曜夜に別の場所で勉強しなきゃならなくなるとしても、求職者や高齢者のために平日のサービスを完全維持するほうが大事なんだろうね。"
+          }
+        ],
+        "question": "Why is the library shortening its Sunday hours?",
+        "question_ja": "図書館はなぜ日曜日の開館時間を短縮するのですか。",
+        "choices": [
+          "Staffing budget reductions forced it to prioritize weekday services.",
+          "The building requires weekly electrical maintenance after five.",
+          "Very few visitors use the reading room on Sunday evenings.",
+          "Local universities opened a competing twenty-four-hour study center."
+        ],
+        "choices_ja": [
+          "人件費予算の削減により平日サービスを優先せざるを得なくなったから。",
+          "建物が午後5時以降に毎週電気設備の点検を必要とするから。",
+          "日曜夕方に閲覧室を利用する来館者がほとんどいないから。",
+          "地元の大学が競合する24時間学習センターを開設したから。"
+        ],
+        "answer": 1,
+        "explanation": "女性が「市が図書館の人件費予算を削減したため、平日の調査相談業務を減らさないよう日曜を5時閉館にする」と理由を説明している。",
+        "key_vocab": [
+          {
+            "en": "staffing budget",
+            "ja": "人件費・人員予算",
+            "pos": "名詞句"
+          },
+          {
+            "en": "research desk",
+            "ja": "調査相談（レファレンス）窓口",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, are you submitting your proposal for the coastal heritage grant before Friday's deadline?",
+            "ja": "ハナ、金曜日の締め切り前に沿岸遺産助成金の申請書を提出する予定？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I finished the budget narrative last night, and the town archivist signed off on our preservation plan this morning.",
+            "ja": "昨夜予算説明書を書き終えて、今朝町の公文書専門員から保全計画の承認をもらったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Then you're all set to upload it today!",
+            "ja": "それなら今日アップロードする準備万端だね！"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Almost—I'm still waiting on a letter of endorsement from the local fishermen's cooperative. Their chairperson promised to scan and send it by tomorrow noon.",
+            "ja": "もう少しなの。地元の漁業協同組合からの推薦状をまだ待っているところで。組合長が明日の正午までにスキャンして送ると約束してくれたわ。"
+          }
+        ],
+        "question": "What does Hannah still need before submitting her grant application?",
+        "question_ja": "ハナは助成金申請書を提出する前にまだ何を必要としていますか。",
+        "choices": [
+          "Final approval from the town archivist",
+          "A revised version of the budget narrative",
+          "A supporting letter from a local fishermen's group",
+          "An extension of Friday's application deadline"
+        ],
+        "choices_ja": [
+          "町の公文書専門員からの最終承認",
+          "予算説明書の改訂版",
+          "地元の漁業団体からの推薦状",
+          "金曜日の申請締め切りの延長"
+        ],
+        "answer": 3,
+        "explanation": "予算説明書と公文書専門員の承認はすでに完了しており、残っているのは「地元漁業協同組合からの推薦状（a letter of endorsement from the local fishermen's cooperative）」である。",
+        "key_vocab": [
+          {
+            "en": "endorsement",
+            "ja": "推薦、支持、裏書き",
+            "pos": "名詞"
+          },
+          {
+            "en": "sign off on",
+            "ja": "〜を正式に承認する",
+            "pos": "句動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Bioluminescent Fungi and Forest Ecology",
+        "speaker_gender": "female",
+        "passage": "In humid subtropical forests from Brazil to southern Japan, more than one hundred species of mushrooms emit a soft green glow after dark. For decades, biologists wondered whether this bioluminescence served any evolutionary purpose or was merely an accidental byproduct of chemical breakdown inside decaying wood. A landmark field study in Brazil finally offered compelling evidence. Researchers placed plastic replicas of glowing mushrooms—some fitted with faint green LED lights and others left completely dark—across the forest floor at night. The illuminated models attracted significantly more beetles, flies, and ants than the unlit controls. Because fungi living beneath dense forest canopies cannot rely on brisk winds to carry their spores far away, luring nocturnal insects that brush against the mushrooms and disperse spores across the forest provides a decisive reproductive advantage.",
+        "passage_ja": "ブラジルから日本南部に至る湿潤な亜熱帯林では、100種以上のキノコが日没後に柔らかな緑色の光を放つ。何十年もの間、生物学者たちはこの生物発光に何らかの進化上の目的があるのか、それとも朽ち木内部での化学分解による単なる偶然の副産物なのか疑問に思っていた。ブラジルで行われた画期的な野外研究がついに説得力のある証拠を示した。研究者たちは光るキノコのプラスチック模型――一部には淡い緑色のLEDを取り付け、残りは完全に暗いままにしたもの――を夜間の林床に配置した。すると光る模型は、光らない対照模型よりもはるかに多くの甲虫、ハエ、アリを引き寄せた。鬱蒼とした林冠の下に暮らす菌類は胞子を遠くへ運ぶ強い風に頼れないため、夜行性昆虫を誘引して体に胞子を付着させ森へ拡散させることは、決定的な繁殖上の利点となるのである。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How did researchers in Brazil test the function of glowing mushrooms?",
+            "question_ja": "ブラジルの研究者たちは光るキノコの機能をどのように検証しましたか。",
+            "choices": [
+              "By measuring wind speed above dense forest canopies",
+              "By breeding glow-in-the-dark beetles inside a dark laboratory",
+              "By comparing insect visits to illuminated and unlit mushroom models",
+              "By analyzing how quickly decaying wood absorbed green light"
+            ],
+            "choices_ja": [
+              "鬱蒼とした林冠の上の風速を測定することによって",
+              "暗い実験室内で暗闇で光る甲虫を飼育することによって",
+              "光るキノコ模型と光らない模型への昆虫の訪問数を比較することによって",
+              "朽ち木が緑色光をどれだけ速く吸収するか分析することによって"
+            ],
+            "answer": 3,
+            "explanation": "研究者たちはLEDで光るプラスチック模型と暗い対照模型を林床に置き、引き寄せられる昆虫の数を比較した（comparing insect visits to illuminated and unlit mushroom models）。",
+            "key_vocab": [
+              {
+                "en": "bioluminescence",
+                "ja": "生物発光",
+                "pos": "名詞"
+              },
+              {
+                "en": "replica",
+                "ja": "模型、複製",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "Why is attracting nocturnal insects especially useful for these fungi?",
+            "question_ja": "夜行性昆虫を引き寄せることは、なぜこれらの菌類にとって特に有益なのですか。",
+            "choices": [
+              "Wind is too weak beneath thick forest cover to spread their spores.",
+              "The insects supply extra nutrients to decaying forest soil.",
+              "The insects protect the mushrooms from daytime predators.",
+              "Nocturnal insects remove harmful bacteria from the mushroom caps."
+            ],
+            "choices_ja": [
+              "厚い林冠の下では風が弱すぎて胞子を広げられないから。",
+              "昆虫が腐敗する森林土壌に余分な栄養を供給するから。",
+              "昆虫が昼間の捕食者からキノコを守るから。",
+              "夜行性昆虫がキノコの傘から有害な細菌を取り除くから。"
+            ],
+            "answer": 1,
+            "explanation": "「鬱蒼とした林冠の下では強い風に頼って胞子を遠くへ運べない（cannot rely on brisk winds to carry their spores far away）」ため、夜行性昆虫に運ばせる利点がある。",
+            "key_vocab": [
+              {
+                "en": "spore",
+                "ja": "胞子",
+                "pos": "名詞"
+              },
+              {
+                "en": "nocturnal",
+                "ja": "夜行性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Venice's Mobile Flood Barriers",
+        "speaker_gender": "male",
+        "passage": "For centuries, Venice's lagoon shielded the historic island city from invaders, yet rising sea levels and seasonal storms have turned those same waters into a recurring threat. To curb destructive high tides without permanently walling off the lagoon from Adriatic shipping and marine circulation, engineers constructed a system of seventy-eight hinged steel barriers anchored to the seabed across three tidal inlets. Normally, the hollow gates remain filled with water and lie unseen on the ocean floor. Whenever meteorologists forecast an exceptionally high surge, compressed air is pumped into the barriers, forcing water out so the buoyant panels rise to block incoming waves. Although the gates have successfully shielded St. Mark's Square from dozens of severe floods since entering operation, critics point out that salt corrosion demands steep annual maintenance and that frequent closures could gradually degrade water quality inside the lagoon.",
+        "passage_ja": "何世紀もの間、ヴェネツィアの干潟は歴史的な島都市を外敵から守ってきたが、海面上昇と季節性の嵐がその同じ水域を繰り返される脅威へと変えてしまった。アドリア海の海運や海水の循環から干潟を永久に遮断することなく破壊的な高潮を抑えるため、技術者たちは3つの潮汐入口の海底に固定された78基の可動式鋼鉄ゲートからなるシステムを建設した。通常、中空のゲートは水で満たされ海底に見えない状態で横たわっている。気象学者が異常な高潮を予報すると、圧縮空気がゲートに送り込まれて水を押し出し、浮力を得たパネルが浮上して押し寄せる波を遮断する。稼働開始以来、ゲートは数十回の深刻な浸水からサン・マルコ広場を首尾よく守ってきたものの、批判派は塩害による腐食が毎年高額な維持費を必要とし、頻繁な閉鎖が干潟内部の水質を徐々に悪化させかねないと指摘している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "How are the flood barriers raised when a severe storm approaches?",
+            "question_ja": "激しい嵐が近づいたとき、防潮ゲートはどのように上昇しますか。",
+            "choices": [
+              "Giant cranes lift them into place from nearby barges.",
+              "Electric motors slide the walls sideways across the three inlets.",
+              "Tidal currents automatically rotate the panels upward during winter.",
+              "Compressed air pushes water out of the hollow gates so they float upward."
+            ],
+            "choices_ja": [
+              "巨大なクレーンが近くの艀から所定の位置へ吊り上げる。",
+              "電動モーターが3つの入口を横切るように壁をスライドさせる。",
+              "冬の間、潮流が自動的にパネルを上向きに回転させる。",
+              "圧縮空気が中空ゲートから水を押し出し浮力で上昇させる。"
+            ],
+            "answer": 4,
+            "explanation": "「圧縮空気がゲートに送り込まれ水を押し出すことで浮力のあるパネルが浮上する（compressed air is pumped into the barriers, forcing water out so the buoyant panels rise）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "buoyant",
+                "ja": "浮力のある、浮く",
+                "pos": "形容詞"
+              },
+              {
+                "en": "inlet",
+                "ja": "入り江、水路の入口",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What ongoing concern do critics raise about the barrier system?",
+            "question_ja": "批判派はこの防潮ゲートシステムについてどのような継続的懸念を提起していますか。",
+            "choices": [
+              "It has failed to stop flooding in St. Mark's Square so far.",
+              "Salt corrosion requires costly upkeep and frequent closures may harm lagoon water quality.",
+              "It permanently blocks all commercial ships from entering the lagoon.",
+              "Compressed air pumps generate excessive noise for island residents."
+            ],
+            "choices_ja": [
+              "これまでのところサン・マルコ広場の浸水を防げていないこと。",
+              "塩害腐食に高額な維持費がかかり頻繁な閉鎖が干潟の水質を損ねかねないこと。",
+              "すべての商船の干潟への進入を永久に遮断していること。",
+              "圧縮空気ポンプが島民に過度な騒音をもたらしていること。"
+            ],
+            "answer": 2,
+            "explanation": "末尾で「塩害腐食が毎年高額な維持費を要し、頻繁な閉鎖が干潟の水質を徐々に悪化させかねない（salt corrosion demands steep annual maintenance and frequent closures could gradually degrade water quality）」と指摘されている。",
+            "key_vocab": [
+              {
+                "en": "corrosion",
+                "ja": "腐食、さび",
+                "pos": "名詞"
+              },
+              {
+                "en": "degrade",
+                "ja": "質を低下させる、悪化させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Bronze Surgical Instruments of the Nile Valley",
+        "speaker_gender": "female",
+        "passage": "At the temple of Kom Ombo in southern Egypt, a remarkable stone relief carved over two thousand years ago displays nearly forty distinct medical instruments arranged neatly in rows. Archaeologists have identified forceps, scalpels, bone saws, hooks, and precision scales used to measure herbal dosages accurately. While early copper blades dulled quickly, Egyptian metalworkers eventually alloyed copper with tin to forge tougher bronze instruments capable of holding a sharp edge during delicate procedures. Excavations of physicians' tombs have confirmed that these depictions were not merely symbolic decorations; actual bronze knives and tweezers matching the temple carvings have been unearthed beside medical jars. Intriguingly, some blades show traces of being heated in fire prior to use, suggesting that ancient practitioners empirically discovered that thermal treatment reduced post-operative complications, even without knowing why.",
+        "passage_ja": "エジプト南部のコム・オンボ神殿には、2000年以上前に彫られた注目すべき石の浮き彫りがあり、約40種類もの医療器具が整然と並べて描かれている。考古学者たちは、鉗子、メス、骨鋸、鉤、さらに薬草の投与量を正確に量る精密天秤を特定している。初期の銅製刃物はすぐに切れ味が落ちたが、エジプトの金属職人たちはやがて銅に錫を混ぜてより強靭な青銅製器具を鍛造し、繊細な処置の間も鋭い刃先を保てるようにした。医師の墓の発掘により、これらの彫刻が単なる象徴的装飾ではなかったことが裏付けられており、神殿の浮き彫りに一致する実物の青銅製ナイフやピンセットが薬壺のそばから出土している。興味深いことに、一部の刃には使用前に火で加熱された痕跡があり、古代の医療者が理由を知らぬまま熱処理が術後合併症を減らすことを経験的に発見していた可能性を示唆している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why did Egyptian metalworkers switch from pure copper to bronze for surgical tools?",
+            "question_ja": "エジプトの金属職人たちはなぜ外科用器具の素材を純銅から青銅へ切り替えたのですか。",
+            "choices": [
+              "Bronze was harder and maintained a sharper cutting edge.",
+              "Copper ore became unavailable along the Nile trade routes.",
+              "Pure copper reacted dangerously with herbal ointments.",
+              "Bronze tools were lighter and easier to carve onto stone reliefs."
+            ],
+            "choices_ja": [
+              "青銅のほうが硬くより鋭い刃先を保てたから。",
+              "ナイル交易路沿いで銅鉱石が入手できなくなったから。",
+              "純銅が薬草軟膏と危険な反応を起こしたから。",
+              "青銅の道具のほうが軽く石の浮き彫りに彫りやすかったから。"
+            ],
+            "answer": 1,
+            "explanation": "初期の銅製刃物はすぐに鈍ったが、銅と錫の合金である青銅なら「より強靭で繊細な処置中も鋭い刃先を保てる（tougher bronze instruments capable of holding a sharp edge）」ため切り替えられた。",
+            "key_vocab": [
+              {
+                "en": "alloy",
+                "ja": "合金にする",
+                "pos": "動詞"
+              },
+              {
+                "en": "unearth",
+                "ja": "発掘する、掘り出す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What do burn marks on some excavated blades suggest to archaeologists?",
+            "question_ja": "出土した一部の刃に残る加熱痕は、考古学者に何を示唆していますか。",
+            "choices": [
+              "The instruments were damaged during accidental temple fires.",
+              "Physicians melted old tools down to make decorative jewelry.",
+              "Practitioners may have heated blades because experience showed it lowered complications.",
+              "Metalworkers lacked proper cooling techniques when forging bronze."
+            ],
+            "choices_ja": [
+              "器具が偶発的な神殿火災で損傷したということ。",
+              "医師が古い道具を溶かして装飾品を作っていたということ。",
+              "経験上合併症が減ることがわかり刃を加熱していた可能性があること。",
+              "金属職人が青銅鍛造時の適切な冷却技術を持っていなかったこと。"
+            ],
+            "answer": 3,
+            "explanation": "最後の文で「理由を知らぬまま、熱処理が術後合併症を減らすことを経験的に発見していた可能性を示唆する（empirically discovered that thermal treatment reduced post-operative complications）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "post-operative",
+                "ja": "術後の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "complication",
+                "ja": "合併症",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Overcoming the Cold-Chain Bottleneck in Vaccine Delivery",
+        "speaker_gender": "male",
+        "passage": "Developing an effective vaccine in a modern laboratory is only half the battle; delivering it intact to remote clinics poses an equally formidable logistical challenge. Most biological vaccines lose their potency rapidly if exposed to heat or freezing temperatures, requiring an unbroken \"cold chain\" of refrigerated planes, trucks, and clinic freezers from factory to patient. In rural regions with unreliable electrical grids, a single afternoon power outage can spoil thousands of lifesaving doses before nurses even notice. To break this dependence on constant refrigeration, biochemists are experimenting with sugar-glass stabilization—a technique inspired by desert organisms that survive extreme drought. By drying vaccines inside a microscopic, non-crystalline sugar matrix, researchers have kept certain experimental formulas stable at tropical room temperatures for several weeks, potentially transforming immunization campaigns in off-grid communities.",
+        "passage_ja": "現代の研究室で有効なワクチンを開発することは戦いの半分に過ぎず、それを損なわれない状態で遠隔地の診療所へ届けることも同様に手強い物流上の課題である。大半の生物学的ワクチンは高温や凍結温度にさらされると急速に効力を失うため、工場から患者に至るまで冷蔵飛行機、冷蔵トラック、診療所の冷凍庫による途切れない「コールドチェーン」が必要となる。電力網が不安定な農村地域では、わずか1日の午後の停電で看護師が気づく前に何千回分もの命を救うワクチンが傷んでしまいかねない。この常時冷蔵への依存を断ち切るため、生化学者たちは極度の干ばつを生き延びる砂漠生物から着想を得た「シュガーガラス安定化」技術を実験している。微細な非結晶性の糖マトリックス内部でワクチンを乾燥させることで、研究者たちは特定の実験製剤を熱帯の室温で数週間安定維持することに成功しており、電力網のない地域での予防接種活動を一変させる可能性を秘めている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why is vaccine delivery especially difficult in rural regions with unstable power grids?",
+            "question_ja": "電力網が不安定な農村地域では、なぜワクチンの配送が特に困難なのですか。",
+            "choices": [
+              "Refrigerated airplanes cannot land near rural clinics.",
+              "Freezing winter weather cracks glass vaccine vials.",
+              "Local nurses lack training to administer dried vaccines.",
+              "Brief power outages can ruin temperature-sensitive doses quickly."
+            ],
+            "choices_ja": [
+              "冷蔵飛行機が農村の診療所近くに着陸できないから。",
+              "凍てつく冬の寒さでガラス製ワクチン容器が割れるから。",
+              "地元の看護師が乾燥ワクチンを接種する訓練を受けていないから。",
+              "短時間の停電でも温度に敏感なワクチンが急速に傷んでしまうから。"
+            ],
+            "answer": 4,
+            "explanation": "「電力網が不安定な農村地域では、1日の午後の停電だけで何千回分ものワクチンが傷み得る（a single afternoon power outage can spoil thousands of lifesaving doses）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "potency",
+                "ja": "効力、有効性",
+                "pos": "名詞"
+              },
+              {
+                "en": "formidable",
+                "ja": "手強い、極めて困難な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What inspired the sugar-glass stabilization method described in the talk?",
+            "question_ja": "話の中で紹介されたシュガーガラス安定化手法は何から着想を得ていますか。",
+            "choices": [
+              "Ancient Egyptian methods of preserving food with honey",
+              "Desert organisms capable of enduring severe drought",
+              "Solar-powered batteries designed for tropical hospitals",
+              "Industrial candy-making equipment adapted for laboratories"
+            ],
+            "choices_ja": [
+              "蜂蜜で食品を保存する古代エジプトの方法",
+              "極度の干ばつに耐えられる砂漠生物",
+              "熱帯の病院向けに設計された太陽光発電バッテリー",
+              "実験室向けに転用された工業用製菓機器"
+            ],
+            "answer": 2,
+            "explanation": "「極度の干ばつを生き延びる砂漠生物から着想を得た技術（a technique inspired by desert organisms that survive extreme drought）」と明言されている。",
+            "key_vocab": [
+              {
+                "en": "drought",
+                "ja": "干ばつ、日照り",
+                "pos": "名詞"
+              },
+              {
+                "en": "off-grid",
+                "ja": "送電網に接続されていない、電力網外の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Acoustic Architecture in Contemporary Public Libraries",
+        "speaker_gender": "female",
+        "passage": "Modern public libraries no longer function solely as hushed vaults for printed books; today they host children's storytelling sessions, coworking tables, and community workshops all under one roof. This lively evolution creates an unexpected architectural dilemma: open glass atriums and polished concrete floors look inviting, yet they bounce sound waves relentlessly across rooms, frustrating patrons who need deep concentration. Rather than erecting solid walls that block daylight, acoustic architects now rely on zoning and sound-absorbing materials. Perforated timber ceilings backed with mineral wool trap mid-frequency speech echoes, while curved felt baffles suspended above study tables scatter lingering noise. Interestingly, several newly renovated libraries also introduce subtle \"sound masking\"—a gentle, barely noticeable airflow hum—so that whispered conversations ten feet away blend seamlessly into the background instead of distracting nearby readers.",
+        "passage_ja": "現代の公共図書館はもはや印刷本を収める静まり返った書庫としてのみ機能しているわけではない。今日では子どもの読み聞かせ会、コワーキングテーブル、地域ワークショップをすべて一つの屋根の下で開催している。この活気ある進化は思いがけない建築上のジレンマを生む。開放的なガラス張りの吹き抜けや磨かれたコンクリート床は魅力的に見えるが、室内で音波を容赦なく反響させ、深い集中を求める利用者を苛立たせるのである。自然光を遮る頑丈な壁を建てる代わりに、音響建築家たちは現在ゾーニングと吸音材を活用している。鉱物綿を裏打ちした有孔木材天井が中音域の話し声の反響を吸収し、閲覧机の上に吊るされた曲面フェルト製吸音板が残響ノイズを拡散する。興味深いことに、最近改装された複数の図書館では微細な「サウンドマスキング」――ほとんど気づかない穏やかな空調音のような背景音――も導入されており、数メートル先のひそひそ話が周囲の読書家の気を散らす代わりに背景へ自然に溶け込むよう工夫されている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What acoustic problem is associated with modern open-plan libraries?",
+            "question_ja": "現代のオープンフロア型図書館にはどのような音響上の問題が伴いますか。",
+            "choices": [
+              "Heavy timber walls prevent sunlight from reaching study desks.",
+              "Hard surfaces like glass and concrete reflect sound and disturb quiet study.",
+              "Air-conditioning units are too noisy for children's storytelling sessions.",
+              "Printed books absorb too much sound, making announcements hard to hear."
+            ],
+            "choices_ja": [
+              "厚い木製の壁が閲覧机への日光を遮ってしまうこと。",
+              "ガラスやコンクリートなどの硬い面が音を反響させ静かな学習を妨げること。",
+              "空調機器が子どもの読み聞かせ会にはうるさすぎること。",
+              "印刷本が音を吸収しすぎて館内放送が聞き取りにくいこと。"
+            ],
+            "answer": 2,
+            "explanation": "ガラスの吹き抜けやコンクリート床が音波を容赦なく反響させ（bounce sound waves relentlessly）、集中したい利用者を困らせる点が問題として挙げられている。",
+            "key_vocab": [
+              {
+                "en": "relentlessly",
+                "ja": "容赦なく、絶え間なく",
+                "pos": "副詞"
+              },
+              {
+                "en": "perforated",
+                "ja": "多数の小穴を開けた、有孔の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What is the purpose of introducing 'sound masking' in renovated libraries?",
+            "question_ja": "改装された図書館で「サウンドマスキング」を導入する目的は何ですか。",
+            "choices": [
+              "To alert librarians when patrons speak above permitted decibel limits",
+              "To replace mineral wool insulation in older brick buildings",
+              "To amplify speakers' voices during crowded community workshops",
+              "To cover up distant whispers so they are less distracting to readers"
+            ],
+            "choices_ja": [
+              "利用者が許容騒音値を超えて話したときに司書へ知らせること",
+              "古いレンガ造りの建物で鉱物綿断熱材を置き換えること",
+              "混雑した地域ワークショップ中に発表者の声を増幅すること",
+              "離れた場所のひそひそ話を紛らわせ読書家の気を散らしにくくすること"
+            ],
+            "answer": 4,
+            "explanation": "穏やかな背景音を導入することで「少し離れたひそひそ話が近くの読書家の気を散らす代わりに背景に自然に溶け込む（blend seamlessly into the background instead of distracting nearby readers）」ようにする目的。",
+            "key_vocab": [
+              {
+                "en": "seamlessly",
+                "ja": "途切れなく、自然に溶け込んで",
+                "pos": "副詞"
+              },
+              {
+                "en": "patron",
+                "ja": "（図書館・施設などの）利用者",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Community-Owned Microgrids in Rural Japan",
+        "speaker_gender": "male",
+        "passage": "Following several devastating typhoons that left mountainous towns without electricity for days, a small forestry cooperative in western Japan decided to build its own neighborhood microgrid. Rather than relying solely on solar panels, which generate little energy during cloudy winter weeks, the community paired rooftop solar arrays with a compact wood-chip biomass generator fueled by thinned timber from local cedar plantations. Under this arrangement, revenue from municipal power sales stays inside the town instead of flowing to distant utility corporations. Equally important, the cooperative partnered with local high schools to train students in monitoring grid sensors and forecasting seasonal demand. Energy economists view the town's model as a promising blueprint for rural revitalization—demonstrating that disaster preparedness, forest management, and youth employment can reinforce one another when infrastructure is locally managed.",
+        "passage_ja": "山間部の町が何日も停電する甚大な台風が相次いだことを受け、西日本の小さな森林組合が独自の地域マイクログリッドを構築することを決断した。曇天の多い冬の週にはほとんど発電できない太陽光パネルだけに頼るのではなく、地域社会は屋根上太陽光設備と、地元のスギ人工林の間伐材を燃料とする小型木質チップ・バイオマス発電機を組み合わせた。この仕組みにより、自治体への売電収益は遠方の大手電力会社へ流出せず町内に留まる。同様に重要なのは、組合が地元高校と連携し、生徒たちに電力網センサーの監視や季節需要の予測を指導している点だ。エネルギー経済学者たちはこの町のモデルを地方創生の有望な青写真とみなしており、インフラが地域主導で管理されれば防災、森林整備、若年層雇用が互いに高め合えることを実証していると評価している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why did the forestry cooperative add a wood-chip biomass generator to its solar system?",
+            "question_ja": "森林組合はなぜ太陽光発電システムに木質チップ・バイオマス発電機を加えたのですか。",
+            "choices": [
+              "Solar output drops significantly during cloudy winter weather.",
+              "Solar panels were prohibited on historic wooden rooftops.",
+              "Distant utility companies refused to buy solar electricity.",
+              "Biomass generators required less maintenance than solar arrays."
+            ],
+            "choices_ja": [
+              "曇天の冬期には太陽光の発電量が大きく低下するから。",
+              "歴史的な木造建築の屋根では太陽光パネルが禁止されていたから。",
+              "遠方の電力会社が太陽光電力の買い取りを拒否したから。",
+              "バイオマス発電機のほうが太陽光設備より保守が少なくて済むから。"
+            ],
+            "answer": 1,
+            "explanation": "「曇天の多い冬の週には太陽光パネルがほとんど発電しない（generate little energy during cloudy winter weeks）」ため、間伐材を使った木質チップ・バイオマス発電機と組み合わせた。",
+            "key_vocab": [
+              {
+                "en": "thinned timber",
+                "ja": "間伐材",
+                "pos": "名詞句"
+              },
+              {
+                "en": "revitalization",
+                "ja": "活性化、創生",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "According to energy economists, what makes the town's model notable?",
+            "question_ja": "エネルギー経済学者によると、この町のモデルの注目すべき点は何ですか。",
+            "choices": [
+              "It completely eliminated the town's connection to national highways.",
+              "It proved that large corporations operate rural grids more cheaply.",
+              "It links disaster resilience with local forest care and youth job skills.",
+              "It exported surplus cedar wood chips to overseas power plants."
+            ],
+            "choices_ja": [
+              "町の国道との接続を完全に不要にしたこと。",
+              "大企業のほうが地方電力網を安く運営できると証明したこと。",
+              "防災強靭性を地域の森林管理や若者の職業技能と結びつけていること。",
+              "余剰のスギ木質チップを海外の発電所へ輸出したこと。"
+            ],
+            "answer": 3,
+            "explanation": "最終文で「インフラが地域管理されることで、防災、森林管理、若年層雇用が相互に補強し合える（disaster preparedness, forest management, and youth employment can reinforce one another）」点が評価されている。",
+            "key_vocab": [
+              {
+                "en": "reinforce",
+                "ja": "補強する、強め合う",
+                "pos": "動詞"
+              },
+              {
+                "en": "cooperative",
+                "ja": "協同組合",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a visiting graduate researcher who wants to view an original ancient papyrus fragment at the City Antiquities Museum this Saturday morning. You have already registered online for a general gallery ticket.",
+        "situation_ja": "あなたは客員大学院研究者で、今週土曜日の午前に市立古代遺物博物館で古代パピルスの実物断片を閲覧したいと考えています。一般展示室のチケットはすでにオンラインで予約済みです。",
+        "question": "What must you do to view the papyrus fragment?",
+        "question_ja": "パピルスの断片を閲覧するために何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the City Antiquities Museum Archive Desk. Please note that our permanent galleries are open Tuesday through Sunday, but the Rare Manuscripts Room operates on a separate schedule. General admission tickets do not grant entry to the archive vault. Visiting researchers wishing to inspect original papyri must submit a signed institutional verification letter by four p.m. on Thursday. Additionally, the archive room is closed on Saturdays for humidity calibration, so approved appointments are scheduled exclusively on weekday afternoons between one and four thirty. To request a weekday slot, please visit our website and select Archive Access.",
+        "announcement_ja": "市立古代遺物博物館アーカイブ窓口へのお電話ありがとうございます。常設展示室は火曜から日曜まで開館しておりますが、貴重写本室は別スケジュールで運営しております。一般入館券ではアーカイブ収蔵室へは入場できません。原本パピルスの閲覧を希望する客員研究者は、木曜日の午後4時までに署名入りの所属機関証明書を提出する必要があります。さらに、アーカイブ室は湿度較正のため土曜日は休室しており、承認済み予約は平日の午後1時から4時30分のみに限定されます。平日の枠を申請するには、当館ウェブサイトから「Archive Access」をお選びください。",
+        "choices": [
+          "Present your online gallery ticket at the archive desk on Saturday morning.",
+          "Call the archive desk on Friday to upgrade your general ticket.",
+          "Wait until Saturday afternoon after humidity calibration is finished.",
+          "Submit an institutional letter by Thursday and book a weekday afternoon appointment."
+        ],
+        "choices_ja": [
+          "土曜午前にオンライン展示チケットをアーカイブ窓口で提示する。",
+          "金曜日にアーカイブ窓口へ電話して一般チケットをアップグレードする。",
+          "湿度較正が終わる土曜午後まで待つ。",
+          "木曜までに所属機関証明書を提出し平日午後の予約を取る。"
+        ],
+        "answer": 4,
+        "explanation": "一般チケットでは入室できず、土曜日は湿度較正のため休室。原本閲覧には木曜午後4時までに所属機関証明書を提出し、平日午後の予約枠を取る必要がある。",
+        "key_vocab": [
+          {
+            "en": "verification letter",
+            "ja": "（所属・身分）証明書",
+            "pos": "名詞句"
+          },
+          {
+            "en": "grant entry",
+            "ja": "入場を許可する",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are staying in a historic coastal town that charges a peak-season visitor fee. You booked two nights at a licensed guesthouse inside the old quarter and plan to take the harbor ferry tomorrow morning.",
+        "situation_ja": "あなたは繁忙期入域料を課している歴史的な沿岸の町に滞在しています。旧市街にある認可ゲストハウスに2泊予約しており、明朝港のフェリーに乗る予定です。",
+        "question": "What should you do before boarding the ferry tomorrow?",
+        "question_ja": "明日フェリーに乗る前に何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Attention visitors to Old Harbor Town. Between April and October, all day-trippers entering the historic quarter must purchase a ten-euro digital access pass before boarding the harbor ferry. Overnight guests staying at registered hotels or licensed guesthouses inside the district are exempt from the ten-euro fee because municipal accommodation taxes already cover access. However, exempt guests must still display a free QR exemption voucher at the ferry terminal checkpoint. Your host can generate this voucher from your booking confirmation, or you can print one at the Tourist Information Kiosk after eight a.m. Guests without a voucher will be charged the full day-tripper rate at the gate.",
+        "announcement_ja": "オールド・ハーバー・タウンへの訪問者の皆様にお知らせいたします。4月から10月の間、歴史地区に入るすべての日帰り客は港のフェリーに乗船する前に10ユーロのデジタル入域パスを購入する必要があります。地区内の登録ホテルまたは認可ゲストハウスに宿泊するお客様は、自治体の宿泊税に入域料が含まれているため10ユーロの料金が免除されます。ただし、免除対象のお客様もフェリーターミナルの検札所で無料のQR免除バウチャーを提示する必要があります。宿泊先のホストが予約確認書からこのバウチャーを発行できるほか、午前8時以降に観光案内キオスクで印刷することもできます。バウチャーのない方はゲートで日帰り通常料金全額が請求されます。",
+        "choices": [
+          "Obtain a free QR exemption voucher to show at the ferry checkpoint.",
+          "Pay the ten-euro digital access pass fee online tonight.",
+          "Ask the ferry captain to verify your municipal accommodation tax receipt.",
+          "Board the ferry before eight a.m. to skip the terminal checkpoint."
+        ],
+        "choices_ja": [
+          "フェリー検札所で提示するための無料QR免除バウチャーを入手する。",
+          "今夜オンラインで10ユーロのデジタル入域パス料金を支払う。",
+          "フェリー船長に自治体宿泊税の領収書を確認してもらう。",
+          "ターミナル検札所を避けるため午前8時前にフェリーに乗船する。"
+        ],
+        "answer": 1,
+        "explanation": "旧市街内の認可ゲストハウス宿泊客は10ユーロの入域料は免除されるが、フェリー検札所で無料のQR免除バウチャーを提示しなければ全額請求されるため、事前にバウチャーを入手する必要がある。",
+        "key_vocab": [
+          {
+            "en": "exempt from",
+            "ja": "〜を免除されている",
+            "pos": "熟語"
+          },
+          {
+            "en": "voucher",
+            "ja": "引換券、証明書、バウチャー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You work in a biotechnology laboratory and need to send refrigerated enzyme samples to a partner university overseas. Today is Wednesday, and you want the package to arrive before the weekend.",
+        "situation_ja": "あなたはバイオテクノロジー研究室に勤務しており、海外の提携大学へ冷蔵酵素サンプルを送る必要があります。今日は水曜日で、週末前に荷物が到着するようにしたいと考えています。",
+        "question": "What should you do next?",
+        "question_ja": "次に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "This is a courier update from BioExpress Logistics. For international temperature-controlled shipments, standard two-day air service requires customs paperwork to be uploaded by noon on the day of pickup. Because our Thursday international hub flight is suspended this week for runway resurfacing, any chilled parcels handed over after three p.m. today will not depart until Friday night, arriving Monday morning. To guarantee Friday delivery this week, please label your cooler as Priority Cold Chain and bring it directly to our East Wing dispatch counter before two thirty p.m. today—curbside pickup vans will not reach the airport in time for tonight's flight.",
+        "announcement_ja": "バイオエクスプレス物流からの配送案内です。国際温度管理輸送では、通常の2日間航空便は集荷当日の正午までに通関書類をアップロードする必要があります。今週は滑走路再舗装のため木曜日の国際ハブ便が運休となるため、本日午後3時以降に引き渡された冷蔵荷物は金曜夜まで出発せず、月曜朝の到着となります。今週中に金曜到着を確実にするには、保冷箱に「Priority Cold Chain」と表示し、本日午後2時30分までに直接東棟発送カウンターへお持ちください。巡回集荷バンでは今夜の便に空港到着が間に合いません。",
+        "choices": [
+          "Schedule a curbside pickup van for Thursday morning.",
+          "Use standard two-day air service and drop it off at 3:30 p.m. today.",
+          "Deliver the labeled cooler to the East Wing counter before 2:30 p.m. today.",
+          "Wait until Friday night so the samples avoid runway delays."
+        ],
+        "choices_ja": [
+          "木曜朝の巡回集荷バンを予約する。",
+          "通常の2日間航空便を使い本日午後3時30分に預ける。",
+          "ラベルを貼った保冷箱を本日午後2時30分までに東棟カウンターへ持ち込む。",
+          "滑走路遅延を避けるため金曜夜まで待つ。"
+        ],
+        "answer": 3,
+        "explanation": "木曜便が運休のため、本日（水曜）午後3時以降だと月曜着になってしまう。金曜到着を保証するには、保冷箱に「Priority Cold Chain」と表示し、巡回バンではなく本日午後2時30分までに直接東棟カウンターへ持ち込む必要がある。",
+        "key_vocab": [
+          {
+            "en": "resurfacing",
+            "ja": "再舗装",
+            "pos": "名詞"
+          },
+          {
+            "en": "dispatch counter",
+            "ja": "発送受付カウンター",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You live in an apartment building participating in a city smart-grid pilot program. Your household uses a home medical oxygen concentrator, and a typhoon warning has just been issued for tonight.",
+        "situation_ja": "あなたは市のスマートグリッド実証事業に参加している集合住宅に住んでいます。あなたの世帯では家庭用医療酸素濃縮器を使用しており、今夜に向けて台風警報が発令されたばかりです。",
+        "question": "What should you do right away?",
+        "question_ja": "あなたは直ちに何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Attention residents of Riverside Smart District. Due to tonight's severe typhoon warning, our neighborhood microgrid will automatically switch into emergency islanding mode if regional lines fail. During islanding mode, non-essential loads—including electric vehicle chargers and clothes dryers—will be remotely paused to conserve neighborhood battery reserves. Standard residential apartments receive limited lighting and refrigeration power for up to twenty-four hours. However, households relying on life-sustaining medical equipment qualify for uninterrupted priority circuits. If you have not registered your medical device with our management office within the past six months, you must call the Priority Power Hotline immediately so engineers can assign your unit before eight p.m.",
+        "announcement_ja": "リバーサイド・スマート地区の住民の皆様にお知らせいたします。今夜の激しい台風警報に伴い、地域送電線に障害が発生した場合、当地区のマイクログリッドは自動的に非常用自立運転モードへ切り替わります。自立運転中、電気自動車充電器や衣類乾燥機などの不要不急の電力負荷は、地域蓄電池の残量を温存するため遠隔停止されます。一般住戸では最大24時間、限定的な照明と冷蔵用電力が供給されます。ただし、生命維持に関わる医療機器に依存する世帯は途切れのない優先回路の対象となります。過去6か月以内に管理事務所へ医療機器を登録していない場合は、技術者が午後8時前に回線を割り当てられるよう、直ちに優先電力ホットラインへお電話ください。",
+        "choices": [
+          "Unplug your refrigerator to save neighborhood battery capacity.",
+          "Call the Priority Power Hotline to ensure your apartment gets a priority circuit.",
+          "Move your medical equipment to the lobby charging station before eight p.m.",
+          "Switch off your apartment's main breaker until the regional lines fail."
+        ],
+        "choices_ja": [
+          "地域蓄電池の容量を節約するため冷蔵庫のプラグを抜く。",
+          "自宅が優先回路の割り当てを受けられるよう優先電力ホットラインに電話する。",
+          "午後8時前に医療機器をロビーの充電ステーションへ運ぶ。",
+          "地域送電線が途絶えるまで自宅のメインブレーカーを切る。"
+        ],
+        "answer": 2,
+        "explanation": "生命維持医療機器（家庭用酸素濃縮器）を使う世帯は途切れない優先回路の対象となるため、午後8時前に割り当ててもらうよう直ちに優先電力ホットラインへ連絡する必要がある。",
+        "key_vocab": [
+          {
+            "en": "life-sustaining",
+            "ja": "生命維持に関わる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "priority circuit",
+            "ja": "優先電力回路",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are an undergraduate biology student who wants to attend an international synthetic biology symposium next month. You are not presenting a poster, and you want to pay the lowest possible registration fee.",
+        "situation_ja": "あなたは生物学部の学部生で、来月開かれる国際合成生物学シンポジウムに参加したいと考えています。ポスター発表は行わず、できる限り安い参加登録費で参加したいと思っています。",
+        "question": "How can you qualify for the lowest registration rate?",
+        "question_ja": "最も安い参加登録料金の適用を受けるにはどうすればよいですか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the registration helpline for the Global Synthetic Biology Symposium. Standard early-bird registration for university students is one hundred twenty dollars if completed by October fifteenth, rising to one hundred eighty dollars afterward. Students who have an accepted poster abstract receive a forty-dollar discount automatically. For non-presenting undergraduate students seeking further financial relief, we offer a limited number of fifty-dollar Volunteer Pass slots. Volunteers assist with badge check-in and microphone handling for one half-day shift and gain full access to all keynote lectures. To apply for a Volunteer Pass, email a scanned student ID and your preferred shift day to our Student Desk before October tenth.",
+        "announcement_ja": "国際合成生物学シンポジウム参加登録ヘルプラインへようこそ。大学生向けの通常早期割引登録は10月15日までに完了すれば120ドル、それ以降は180ドルに上がります。ポスター要旨が採択された学生には自動的に40ドルの割引が適用されます。発表を行わない学部生でさらなる経済的支援を希望する方には、50ドルの「ボランティアパス」枠を限定数ご用意しています。ボランティアは半日シフト1回分、名札受付とマイク係を担当し、すべての基調講演に参加できます。ボランティアパスを申請するには、10月10日までに学生証のスキャン画像と希望シフト日を学生窓口へメールでお送りください。",
+        "choices": [
+          "Register for the standard student early-bird rate by October 15.",
+          "Submit a late poster abstract to receive the forty-dollar discount.",
+          "Attend only the afternoon keynote lectures without registering in advance.",
+          "Email your student ID and preferred shift before October 10 for a Volunteer Pass."
+        ],
+        "choices_ja": [
+          "10月15日までに通常学生早期割引で登録する。",
+          "40ドル割引を受けるため遅れてポスター要旨を提出する。",
+          "事前登録せずに午後の基調講演だけ聴講する。",
+          "10月10日までに学生証と希望シフトをメールしボランティアパスに申し込む。"
+        ],
+        "answer": 4,
+        "explanation": "ポスター発表なしの学部生が最安（50ドル）で参加できるのは「ボランティアパス」。10月10日までに学生証のスキャンと希望シフト日を学生窓口へメールする必要がある。",
+        "key_vocab": [
+          {
+            "en": "abstract",
+            "ja": "（論文・発表の）要旨、抄録",
+            "pos": "名詞"
+          },
+          {
+            "en": "keynote lecture",
+            "ja": "基調講演",
+            "pos": "名詞句"
+          }
+        ]
+      }
+    ]
+  }
+}

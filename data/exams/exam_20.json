@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_20",
+  "exam_number": 20,
+  "title": "第20回 大学中級レベル英語 模擬試験",
+  "theme_tag": "ペロブスカイト太陽電池・労働市場の自動化とリスキリング・動物行動学における道具使用・都市の騒音公害と健康",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Exposure to coastal humidity and ultraviolet light can rapidly (   ) the chemical breakdown of unsealed perovskite solar layers unless protective glass barriers are applied.",
+        "choices": [
+          "curb",
+          "stabilize",
+          "accelerate",
+          "alleviate"
+        ],
+        "answer": 3,
+        "translation": "保護用のガラス障壁を施さない限り、沿岸部の湿気や紫外線への曝露は未封止のペロブスカイト太陽電池層の化学分解を急速に加速させ得る。",
+        "explanation": "accelerate は「（進行・変化・劣化などを）加速させる、早める」。湿気と紫外線が太陽電池層の分解を早める科学文脈に最適。curb（抑える）、stabilize（安定させる）、alleviate（和らげる）は逆意。",
+        "key_vocab": [
+          {
+            "en": "accelerate",
+            "ja": "加速させる、促進する",
+            "pos": "動詞"
+          },
+          {
+            "en": "unsealed",
+            "ja": "封止されていない、密閉されていない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "After acoustic maps showed highway noise exceeding World Health Organization limits near three elementary schools, municipal engineers pledged to (   ) the problem with porous asphalt and sound walls.",
+        "choices": [
+          "aggravate",
+          "disregard",
+          "perpetuate",
+          "rectify"
+        ],
+        "answer": 4,
+        "translation": "音響地図により3つの小学校付近で高速道路騒音が世界保健機関の基準を超えていることが示された後、市の技術者たちは多孔質アスファルトと防音壁でその問題を是正すると誓った。",
+        "explanation": "rectify は「（誤り・不備・問題などを）是正する、正す、改善する」。基準超過の騒音問題を対策で是正する文脈にぴったり。aggravate（悪化させる）、disregard（無視する）、perpetuate（永続させる）は不適。",
+        "key_vocab": [
+          {
+            "en": "rectify",
+            "ja": "是正する、正す",
+            "pos": "動詞"
+          },
+          {
+            "en": "porous",
+            "ja": "多孔質の、小さな穴が多い",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Modern definitions of animal tool use now (   ) not only grasping sticks to extract insects, but also carrying coconut shells to assemble portable underwater shelters.",
+        "choices": [
+          "encompass",
+          "exclude",
+          "forfeit",
+          "relinquish"
+        ],
+        "answer": 1,
+        "translation": "動物の道具使用に関する現代の定義は、昆虫を採るために枝を握る行為だけでなく、携帯用の水中隠れ家を組み立てるためにココナッツの殻を運ぶ行動まで包含するようになっている。",
+        "explanation": "encompass は「（広い範囲・要素などを）包含する、網羅する」。定義の対象範囲が広がった文脈に最適。exclude（除外する）、forfeit（失う）、relinquish（手放す）は逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "encompass",
+            "ja": "包含する、網羅する",
+            "pos": "動詞"
+          },
+          {
+            "en": "portable",
+            "ja": "携帯用の、持ち運べる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "City officials hope that automated acoustic cameras issuing instant fines will (   ) drivers of illegally modified motorcycles from racing down residential boulevards after midnight.",
+        "choices": [
+          "entice",
+          "instigate",
+          "deter",
+          "compel"
+        ],
+        "answer": 3,
+        "translation": "市当局は、即時罰金を科す自動音響カメラによって、違法改造バイクの運転手が深夜に住宅街の大通りを暴走するのを抑止できると期待している。",
+        "explanation": "deter A from -ing は「Aが〜するのを思いとどまらせる、抑止する」。騒音カメラと罰金による暴走抑止の構文に完璧に一致する。entice（誘惑する）、instigate（扇動する）、compel（強制する）は不適。",
+        "key_vocab": [
+          {
+            "en": "deter",
+            "ja": "抑止する、思いとどまらせる",
+            "pos": "動詞"
+          },
+          {
+            "en": "boulevard",
+            "ja": "大通り、並木通り",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Six years of joint materials research between Tokyo and Zurich laboratories will (   ) next spring in the commercial launch of ultra-light solar films for curved factory roofs.",
+        "choices": [
+          "culminate",
+          "stagnate",
+          "deteriorate",
+          "waver"
+        ],
+        "answer": 1,
+        "translation": "東京とチューリッヒの研究室による6年間の共同材料研究は、来春、曲面工場屋根向けの超軽量太陽光フィルムの商業発売というかたちで結実する予定だ。",
+        "explanation": "culminate in ... は「（長年の努力・過程が）〜というかたちで頂点に達する、結実する」。6年間の共同研究が商業発売へ実を結ぶ定番表現。stagnate（停滞する）、deteriorate（悪化する）、waver（揺らぐ）は不適。",
+        "key_vocab": [
+          {
+            "en": "culminate in",
+            "ja": "〜で頂点に達する、〜として結実する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "commercial launch",
+            "ja": "商業発売、市場投入",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Rather than conducting abrupt layoffs as warehouse robotics expanded, the logistics firm managed staffing reductions through voluntary retirement and natural (   ).",
+        "choices": [
+          "proliferation",
+          "consensus",
+          "attrition",
+          "surplus"
+        ],
+        "answer": 3,
+        "translation": "倉庫ロボットの導入拡大に伴い急な解雇を行うのではなく、その物流企業は希望退職と自然減によって人員削減を管理した。",
+        "explanation": "attrition（特に natural attrition）は人事・経済文脈で「自然減（定年退職や自己都合退職により補充せず人員が減ること）」。急な解雇を避ける手法として定番。proliferation（急増）、consensus（合意）、surplus（余剰）は不適。",
+        "key_vocab": [
+          {
+            "en": "natural attrition",
+            "ja": "（人員の）自然減",
+            "pos": "名詞句"
+          },
+          {
+            "en": "layoff",
+            "ja": "一時解雇、人員整理",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Field observations revealed that juvenile sea otters require months of watching their mothers before acquiring true (   ) in cracking hard-shelled clams on chest-held stones.",
+        "choices": [
+          "complacency",
+          "ambiguity",
+          "proficiency",
+          "adversity"
+        ],
+        "answer": 3,
+        "translation": "野外観察により、幼いラッコは胸に載せた石の上で硬い殻の二枚貝を割る確かな熟達（技能）を習得するまでに、母親を何か月も観察する必要があることが明らかになった。",
+        "explanation": "proficiency は「熟達、習熟、高い技能」。acquire proficiency in -ing（〜の技能を習得する）は頻出コロケーション。complacency（自己満足）、ambiguity（曖昧さ）、adversity（逆境）は不適。",
+        "key_vocab": [
+          {
+            "en": "proficiency",
+            "ja": "熟達、習熟度",
+            "pos": "名詞"
+          },
+          {
+            "en": "juvenile",
+            "ja": "幼体の、若い",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Although automated grading algorithms can check routine calculations rapidly, human educators remain indispensable for interpreting the subtle ethical (   ) of student essays.",
+        "choices": [
+          "deficits",
+          "penalties",
+          "remnants",
+          "nuances"
+        ],
+        "answer": 4,
+        "translation": "自動採点アルゴリズムは定型的な計算を迅速に確認できるものの、学生のエッセイに込められた繊細な倫理的ニュアンス（微妙な含み）を読み解くうえで人間の教育者は依然不可欠である。",
+        "explanation": "nuance は「ニュアンス、微妙な意味合い・差異」。AIが苦手とする人間的な繊細な含みを表す定番語。deficit（不足）、penalty（罰則）、remnant（残り物）は不適。",
+        "key_vocab": [
+          {
+            "en": "nuance",
+            "ja": "ニュアンス、微妙な差異・含み",
+            "pos": "名詞"
+          },
+          {
+            "en": "indispensable",
+            "ja": "不可欠な、なくてはならない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Once two major Japanese glassmakers announced pilot lines for building-integrated perovskite windows, investor (   ) behind flexible solar startups surged across Asia.",
+        "choices": [
+          "momentum",
+          "stagnation",
+          "skepticism",
+          "friction"
+        ],
+        "answer": 1,
+        "translation": "日本の大手ガラスメーカー2社が建材一体型ペロブスカイト窓の試験製造ラインを発表すると、柔軟太陽電池スタートアップに対する投資家の勢い（機運）がアジア全域で急上昇した。",
+        "explanation": "momentum は「勢い、推進力、機運」。大手発表を機に投資熱が高まった（surged）文脈に完璧に一致する。stagnation（停滞）、skepticism（懐疑）、friction（摩擦）は不適。",
+        "key_vocab": [
+          {
+            "en": "momentum",
+            "ja": "勢い、推進力、機運",
+            "pos": "名詞"
+          },
+          {
+            "en": "building-integrated",
+            "ja": "建材一体型の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "A: Did the city council expect nighttime freight noise to affect heart health so significantly?\nB: Not at all—until the ten-year hospital study was published, few officials grasped the full (   ) of chronic sleep disturbance.",
+        "choices": [
+          "courtesy",
+          "triviality",
+          "magnitude",
+          "lenience"
+        ],
+        "answer": 3,
+        "translation": "A: 市議会は夜間の貨物騒音が心臓の健康にそれほど大きく影響すると予想していましたか。\nB: まったく予想していませんでした。10年間の病院調査が公表されるまで、慢性的な睡眠妨害の本当の重大さ（規模）を把握している当局者はほとんどいなかったのです。",
+        "explanation": "magnitude は「（問題・影響・規模などの）重大さ、大きさ」。grasp the full magnitude of ...（〜の重大さを十分に把握する）は頻出表現。courtesy（礼儀）、triviality（些細さ）、lenience（寛大さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "magnitude",
+            "ja": "重大さ、規模、大きさ",
+            "pos": "名詞"
+          },
+          {
+            "en": "chronic",
+            "ja": "慢性的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Labor economists emphasize that paid study leave and modular evening courses create an environment far more (   ) to mid-career reskilling than unpaid weekend lectures.",
+        "choices": [
+          "hostile",
+          "oblivious",
+          "conducive",
+          "averse"
+        ],
+        "answer": 3,
+        "translation": "労働経済学者たちは、有給学習休暇やモジュール式の夜間講座のほうが無給の週末講義よりも、中堅社員のリスキリングにずっと適した（資する）環境を生み出すと強調している。",
+        "explanation": "be conducive to ... は「〜に適している、〜の助けになる、〜を促進する」。学習環境を評価する学術文脈の超頻出表現。hostile to（敵対的な）、oblivious to（気づかない）、averse to（嫌う）はすべて逆意または不適。",
+        "key_vocab": [
+          {
+            "en": "conducive to",
+            "ja": "〜に適した、〜に資する",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "mid-career",
+            "ja": "中堅の、キャリア中期の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Long-term pediatric studies confirm that constant classroom exposure to low-flying aircraft noise has a measurably (   ) effect on children's reading comprehension and memory.",
+        "choices": [
+          "beneficial",
+          "negligible",
+          "plausible",
+          "detrimental"
+        ],
+        "answer": 4,
+        "translation": "長期の小児医学研究は、低空飛行する航空機騒音への教室での恒常的な曝露が子どもの読解力と記憶力に測定可能なほど有害な影響を与えることを裏付けている。",
+        "explanation": "detrimental は「有害な、悪影響を及ぼす」。have a detrimental effect on ...（〜に悪影響を及ぼす）は定番表現。beneficial（有益な）、negligible（無視できるほどの）、plausible（もっともらしい）は不適。",
+        "key_vocab": [
+          {
+            "en": "detrimental",
+            "ja": "有害な、悪影響を与える",
+            "pos": "形容詞"
+          },
+          {
+            "en": "pediatric",
+            "ja": "小児科の、児童医学の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Urban epidemiologists found that low-income neighborhoods located beside expressways and cargo yards suffer (   ) from nighttime traffic noise compared with quieter suburban districts.",
+        "choices": [
+          "disproportionately",
+          "marginally",
+          "uniformly",
+          "rarely"
+        ],
+        "answer": 1,
+        "translation": "都市疫学者たちは、高速道路や貨物ヤードのそばに位置する低所得地区は、静かな郊外地区と比べて夜間交通騒音の被害を不均衡に大きく受けていることを発見した。",
+        "explanation": "disproportionately は「不均衡に、不相応に、偏って大きく」。環境負荷が特定層に偏る社会課題を述べる最重要副詞。marginally（わずかに）、uniformly（均等に）、rarely（めったに〜ない）は不適。",
+        "key_vocab": [
+          {
+            "en": "disproportionately",
+            "ja": "不均衡に、偏って大きく",
+            "pos": "副詞"
+          },
+          {
+            "en": "epidemiologist",
+            "ja": "疫学者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "After completing a six-month certification in industrial heat-pump maintenance, several former assembly-line workers transitioned into far more stable and (   ) technical careers.",
+        "choices": [
+          "precarious",
+          "mundane",
+          "lucrative",
+          "obsolete"
+        ],
+        "answer": 3,
+        "translation": "産業用ヒートポンプ保守の6か月認定講座を修了した後、数名の元組立ライン労働者がはるかに安定して収入の高い技術職へと転職した。",
+        "explanation": "lucrative は「儲かる、収入の良い、採算性の高い」。リスキリング後に安定した高収入職へ移った文脈に最適。precarious（不安定な）、mundane（平凡な）、obsolete（時代遅れの）は不適。",
+        "key_vocab": [
+          {
+            "en": "lucrative",
+            "ja": "収入の良い、利益の大きい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "heat-pump",
+            "ja": "ヒートポンプ（熱交換省エネ機器）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "While a single loud siren rarely causes lasting physical harm, cardiologists warn that the (   ) strain of nightly stress-hormone spikes steadily elevates blood pressure over years.",
+        "choices": [
+          "transient",
+          "cumulative",
+          "arbitrary",
+          "nominal"
+        ],
+        "answer": 2,
+        "translation": "1回の大きなサイレン音が永続的な身体的害を引き起こすことはめったにないが、心臓専門医たちは毎晩のストレスホルモン急上昇による累積的な負荷が何年もかけて血圧を着実に押し上げると警告している。",
+        "explanation": "cumulative は「累積的な、積み重なった」。単発（a single loud siren）と対比し、何年もかけて積み重なる負荷を表すのに完璧。transient（一時的な）、arbitrary（恣意的な）、nominal（名目上の）は不適。",
+        "key_vocab": [
+          {
+            "en": "cumulative",
+            "ja": "累積的な、積み重なった",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cardiologist",
+            "ja": "心臓専門医",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Vocational colleges are overhauling their electrical and software syllabi every eighteen months so graduates can (   ) rapidly evolving factory automation tools.",
+        "choices": [
+          "fall back on",
+          "cut down on",
+          "look down on",
+          "keep pace with"
+        ],
+        "answer": 4,
+        "translation": "専門学校は、卒業生が急速に進化する工場自動化ツールに遅れずについていけるよう、18か月ごとに電気・ソフトウェア分野のシラバスを全面改訂している。",
+        "explanation": "keep pace with ... は「〜の進歩に遅れずについていく、歩調を合わせる」。急速に進化する自動化技術への適応文脈にぴったり。fall back on（頼みの綱にする）、cut down on（削減する）、look down on（見下す）は不適。",
+        "key_vocab": [
+          {
+            "en": "keep pace with",
+            "ja": "〜に遅れずについていく",
+            "pos": "熟語"
+          },
+          {
+            "en": "overhaul",
+            "ja": "全面的に見直す、刷新する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Because perovskite cells can be printed onto featherweight flexible sheets, architects may eventually (   ) the heavy steel rooftop mounts required by traditional glass solar panels.",
+        "choices": [
+          "put up with",
+          "do away with",
+          "come up against",
+          "zero in on"
+        ],
+        "answer": 2,
+        "translation": "ペロブスカイト太陽電池は羽毛のように軽い柔軟シートに印刷できるため、建築家は将来的に従来のガラス製太陽光パネルが必要とした重い鋼鉄製屋根架台を廃止できるかもしれない。",
+        "explanation": "do away with ... は「〜を廃止する、不要にする」。軽量フィルムの登場で重い架台が不要になる文脈に最適。put up with（我慢する）、come up against（直面する）、zero in on（焦点を絞る）は不適。",
+        "key_vocab": [
+          {
+            "en": "do away with",
+            "ja": "〜を廃止する、不要にする",
+            "pos": "熟語"
+          },
+          {
+            "en": "featherweight",
+            "ja": "極めて軽量な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Economists caution that clerical workers performing routine data entry—rather than manual tradespeople—may (   ) the next wave of generative AI automation.",
+        "choices": [
+          "get the hang of",
+          "steer clear of",
+          "bear the brunt of",
+          "take stock of"
+        ],
+        "answer": 3,
+        "translation": "経済学者たちは、技能工ではなく定型データ入力を行う事務労働者が、次世代の生成AI自動化による最大の打撃（矢面）を受けるかもしれないと警告している。",
+        "explanation": "bear the brunt of ... は「（衝撃・負担・悪影響の）最大の打撃を受ける、矢面に立つ」。自動化の悪影響を最も強く受ける層を指すC1レベルの重要イディオム。get the hang of（コツをつかむ）、steer clear of（避ける）、take stock of（現状を点検する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bear the brunt of",
+            "ja": "〜の最大の打撃を受ける、矢面に立つ",
+            "pos": "熟語"
+          },
+          {
+            "en": "clerical",
+            "ja": "事務の、事務職の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Urban Noise Pollution and Cardiovascular Health",
+        "paragraphs": [
+          "When residents of bustling megacities think about environmental health hazards, fine particulate air pollution and summer heat waves typically come to mind first. Far fewer citizens recognize chronic environmental noise—the relentless rumble of expressways, freight trains, delivery trucks, and overhead flight corridors—as a serious medical threat rather than a mere daily annoyance. Yet according to the World Health Organization, urban noise ranks second only to air pollution among environmental drivers of premature illness across Europe. Even when city dwellers believe they have \"gotten used to\" sleeping beside a busy highway, their bodies tell a different story: the human auditory system ( 19 ).",
+          "Physiological studies clarify how nighttime sound translates into long-term cardiovascular disease. Sudden traffic peaks—such as a heavy diesel truck accelerating at three a.m.—activate the brain's ancient threat-detection centers, flooding the bloodstream with stress hormones like cortisol and adrenaline. Although the sleeper may never wake up consciously, heart rate and blood pressure surge repeatedly while restorative deep-sleep cycles fragment. Over decades, this nightly biochemical wear and tear stiffens arterial walls and fuels systemic inflammation, measurably raising risks of hypertension, stroke, and heart attack. Crucially, these health burdens are not shared evenly across metropolitan maps, because ( 20 ).",
+          "In response, progressive municipalities have begun treating acoustic design as a core public-health intervention rather than an aesthetic luxury. Cities from Zurich to Tokyo are repaving arterial roads with noise-absorbing porous asphalt, lowering nighttime urban speed limits, electrifying municipal bus fleets, and enforcing automated decibel monitoring along residential corridors. Urban planners also emphasize planting multi-layered roadside vegetation and orienting bedroom windows toward quiet interior courtyards during new housing construction. Collectively, these measures demonstrate that quieter cities do not require halting economic life—instead, they rely on ( 21 )."
+        ],
+        "paragraph_translations": [
+          "賑やかな巨大都市の住民が環境衛生上の危険を思い浮かべるとき、通常は微小粒子状大気汚染や夏の熱波が最初に頭に浮かぶ。高速道路、貨物列車、配送トラック、頭上の航空路が放つ絶え間ない轟音――慢性的な環境騒音――を単なる日常の不快事ではなく深刻な医学的脅威と認識している市民はずっと少ない。しかし世界保健機関によれば、ヨーロッパ全域において都市騒音は早期疾病の環境要因として大気汚染に次ぐ第2位を占めている。都市住民が交通量の多い高速道路のそばで眠ることに「慣れた」と思い込んでいても、身体は異なる物語を語っている。人間の聴覚系は（ 19 ）。",
+          "生理学的研究は、夜間の音がいかにして長期的な心血管疾患へとつながるかを明らかにしている。午前3時に大型ディーゼルトラックが加速するような突発的な交通騒音ピークは、脳の原始的な脅威検知中枢を活性化させ、コルチゾールやアドレナリンといったストレスホルモンを血中へ放出させる。眠っている本人は意識的に目覚めることがなくても、心拍数と血圧が繰り返し急上昇し、回復を促す深い睡眠サイクルが分断される。何十年もの間にこの毎晩の生化学的摩耗が動脈壁を硬化させ全身性炎症を促進し、高血圧・脳卒中・心臓発作のリスクを測定可能なほど高める。重要なことに、こうした健康負担は都市圏全体で均等に負われているわけではない。なぜなら（ 20 ）からである。",
+          "これに対応し、先進的な自治体は音響設計を美観上の贅沢ではなく中核的な公衆衛生介入として扱い始めている。チューリッヒから東京に至る都市が幹線道路を吸音性の多孔質アスファルトで再舗装し、夜間の都市制限速度を引き下げ、市営バス車両を電動化し、住宅回廊沿いで自動デシベル監視を施行している。都市計画家はまた、新築住宅建設時に多層的な沿道植栽を配置し、寝室の窓を静かな中庭側へ向けることも重視している。総じてこれらの施策は、静かな都市づくりが経済活動の停止を必要とするのではなく、（ 21 ）にかかっていることを示している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "shuts down completely once deep sleep begins after midnight",
+              "continues monitoring sound waves and triggering stress responses during sleep",
+              "adapts permanently within two weeks of moving near a highway",
+              "blocks low-frequency truck rumbles while amplifying bird songs"
+            ],
+            "choices_ja": [
+              "深夜に深い睡眠が始まると完全に停止する",
+              "睡眠中も音波を監視し続けストレス反応を引き起こす",
+              "高速道路近くへ引っ越してから2週間以内に永久適応する",
+              "鳥のさえずりを増幅しつつ低周波のトラック轟音を遮断する"
+            ],
+            "answer": 2,
+            "explanation": "住民が「慣れた」と思っていても身体は異なる反応を示すという直前の記述と、第2段落の「意識的に目覚めなくてもストレスホルモンが放出される」という展開をつなぐ文。「睡眠中も音波を監視し続けストレス反応を引き起こす」とする選択肢2が完璧。",
+            "key_vocab": [
+              {
+                "en": "auditory",
+                "ja": "聴覚の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "premature",
+                "ja": "時期尚早な、早発の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "wealthy coastal districts experience the loudest freight train corridors",
+              "electric buses generate louder low-frequency noise than diesel trucks",
+              "affordable housing clusters disproportionately beside major highways and railways",
+              "suburban residents rarely keep bedroom windows closed during winter"
+            ],
+            "choices_ja": [
+              "富裕な沿岸地区が最も騒がしい貨物列車回廊に直面している",
+              "電動バスがディーゼルトラックより大きな低周波騒音を発する",
+              "手頃な価格の住宅が主要高速道路や鉄道路線のそばに偏って集中している",
+              "郊外住民は冬場に寝室の窓をめったに閉めない"
+            ],
+            "answer": 3,
+            "explanation": "健康負担が都市圏全体で均等ではない（not shared evenly across metropolitan maps）理由を述べる箇所。「手頃な価格の住宅が主要高速道路や鉄道路線沿いに偏って集中している」とする選択肢3が論理的に最も適切。",
+            "key_vocab": [
+              {
+                "en": "hypertension",
+                "ja": "高血圧",
+                "pos": "名詞"
+              },
+              {
+                "en": "arterial",
+                "ja": "動脈の（また幹線道路の）",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "thoughtful urban engineering and cleaner mobility technologies",
+              "relocating all residential apartment blocks into rural farmland",
+              "banning emergency ambulances from using sirens throughout the city",
+              "requiring every citizen to wear noise-canceling headphones outdoors"
+            ],
+            "choices_ja": [
+              "思慮深い都市工学とより静かでクリーンな移動技術",
+              "すべての集合住宅を農村部の農地へ移転させること",
+              "市全域で救急車のサイレン使用を禁止すること",
+              "すべての市民に屋外でのノイズキャンセリングヘッドホン着用を義務付けること"
+            ],
+            "answer": 1,
+            "explanation": "多孔質アスファルト・バス電動化・中庭向き設計など第3段落の具体策を総括する結論。「思慮深い都市工学とよりクリーンな移動技術」とする選択肢1が的確。",
+            "key_vocab": [
+              {
+                "en": "intervention",
+                "ja": "（公衆衛生上の）介入施策",
+                "pos": "名詞"
+              },
+              {
+                "en": "courtyard",
+                "ja": "中庭",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Workforce Automation and Mid-Career Reskilling",
+        "paragraphs": [
+          "Previous waves of industrial automation mainly displaced repetitive physical labor on factory floors, leaving white-collar analytical and administrative roles relatively insulated. Rapid breakthroughs in generative artificial intelligence and autonomous robotics, however, are altering tasks across nearly every sector simultaneously—from drafting routine legal contracts and processing insurance claims to managing warehouse logistics. Labor economists generally agree that rather than eliminating entire professions overnight, automation primarily reshapes job descriptions by absorbing predictable subtasks. Yet without proactive training, millions of mid-career employees whose daily workflows disappear face steep wage losses or prolonged unemployment, making adult reskilling ( 22 ).",
+          "Despite broad agreement on the urgency of lifelong learning, many early corporate and government retraining initiatives have delivered underwhelming results. A frequent flaw is offering generic, self-paced online video courses that employees are expected to finish unpaid after long workdays. Completion rates for such programs routinely sink below fifteen percent, and workers rarely know which emerging technical credentials local employers genuinely value. By contrast, evaluations of high-performing regional models—such as Germany's dual apprenticeship extensions and Singapore's subsidized skills-credit accounts—reveal that reskilling succeeds best when programs combine paid training hours with ( 23 ).",
+          "Equally important is recognizing that technical coding boot camps are not the sole pathway for displaced workers. As software handles routine calculations and document formatting, labor demand is rising steadily in fields requiring human judgment, physical dexterity, and empathy—including eldercare coordination, renewable-energy installation, and complex customer mediation. Ultimately, smoothing the transition to an automated economy requires shifting away from viewing education as a one-time youth milestone toward building portable career-support networks so workers can ( 24 )."
+        ],
+        "paragraph_translations": [
+          "過去の産業自動化の波は主に工場現場の反復的な肉体労働を置き換え、ホワイトカラーの分析・事務職は比較的守られていた。しかし生成AIと自律ロボットの急速な進歩は、定型的な法律契約書の起草や保険金請求処理から倉庫物流管理に至るまで、ほぼすべての産業で同時に業務内容を変化させている。労働経済学者たちは一般に、自動化は職業全体を一夜で消滅させるのではなく、予測可能な部分業務を吸収することで主に職務内容を再編する点で見解が一致している。それでも先見的な訓練がなければ、日々の業務手順が消失する何百万人もの中堅社員が大幅な賃金低下や長期失業に直面するため、成人のリスキリングは（ 22 ）。",
+          "生涯学習の緊急性については幅広い合意があるにもかかわらず、初期の企業・政府主導の再訓練事業の多くは期待外れの結果に終わっている。よくある欠陥は、長い労働時間の後に無給で各自受講することを前提とした汎用的なオンライン動画講座の提供である。こうした講座の修了率は日常的に15％未満に沈み、労働者自身も地元企業が本当に評価する新興技術資格がどれなのか滅多に把握できない。これに対し、ドイツのデュアル職業訓練拡張制度やシンガポールの補助付きスキルクレジット口座といった高成果地域モデルの評価は、リスキリングが最も成功するのは有給の訓練時間と（ 23 ）を組み合わせた場合であることを明らかにしている。",
+          "同様に重要なのは、技術的なプログラミング短期集中講座だけが職を失った労働者の唯一の道ではないと認識することである。ソフトウェアが定型計算や文書整形を担うようになるにつれ、高齢者介護調整、再生可能エネルギー設備設置、複雑な顧客調停など、人間の判断力・身体的器用さ・共感力を要する分野で労働需要が着実に高まっている。結局のところ、自動化経済への移行を円滑にするには、教育を若年期の一回限りの節目とみなす発想から脱却し、労働者が（ 24 ）ように持ち運び可能なキャリア支援網を構築する必要がある。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "an urgent economic priority rather than an optional employee perk",
+              "unnecessary for workers who already hold university diplomas",
+              "relevant exclusively to manual assembly-line factories",
+              "impossible to organize until every administrative role disappears"
+            ],
+            "choices_ja": [
+              "任意の福利厚生ではなく緊急の経済的優先課題",
+              "すでに大学卒業資格を持つ労働者には不要なもの",
+              "手作業の組立工場にのみ関係するもの",
+              "すべての事務職が消滅するまで組織できないもの"
+            ],
+            "answer": 1,
+            "explanation": "大幅な賃金低下や長期失業の危機に直面する中堅社員への対応として、リスキリングが「任意の福利厚生ではなく緊急の経済的優先課題（an urgent economic priority rather than an optional employee perk）」になっているという選択肢1が文脈に完全に合致する。",
+            "key_vocab": [
+              {
+                "en": "perk",
+                "ja": "福利厚生、役得",
+                "pos": "名詞"
+              },
+              {
+                "en": "underwhelming",
+                "ja": "期待外れの、ぱっとしない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "unpaid weekend exams graded strictly by automated software",
+              "employer-recognized credentials and hands-on workplace placements",
+              "mandatory early retirement for employees over forty-five",
+              "shorter high-school curricula focused purely on clerical typing"
+            ],
+            "choices_ja": [
+              "自動ソフトのみで採点される無給の週末試験",
+              "雇用主が認める資格と実践的な職場実習",
+              "45歳以上の従業員に対する強制的な早期退職",
+              "事務タイピングのみに絞った短い高校カリキュラム"
+            ],
+            "answer": 2,
+            "explanation": "無給の汎用動画講座でどの資格が評価されるかわからないという失敗要因と対比される成功条件。「雇用主が認める資格と実践的な職場実習（employer-recognized credentials and hands-on workplace placements）」とする選択肢2が的確。",
+            "key_vocab": [
+              {
+                "en": "apprenticeship",
+                "ja": "見習い制度、実地職業訓練",
+                "pos": "名詞"
+              },
+              {
+                "en": "credential",
+                "ja": "資格、修了証明",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "avoid interacting with artificial intelligence tools altogether",
+              "remain inside a single unchanging job description for forty years",
+              "adapt repeatedly across evolving industries without losing income security",
+              "replace all software engineers with eldercare coordinators"
+            ],
+            "choices_ja": [
+              "AIツールとの関わりを完全に避けられる",
+              "40年間変わらない単一の職務内容に留まり続けられる",
+              "所得保障を失うことなく変化する産業間を繰り返し適応移動できる",
+              "すべてのソフトウェア技術者を高齢者介護調整員に置き換えられる"
+            ],
+            "answer": 3,
+            "explanation": "若年期一回限りの教育観から脱却し持ち運び可能なキャリア支援網を構築する目的として、「所得保障を失うことなく変化する産業間を繰り返し適応移動できる」とする選択肢3が論理的に完璧。",
+            "key_vocab": [
+              {
+                "en": "dexterity",
+                "ja": "（手先の）器用さ、巧みさ",
+                "pos": "名詞"
+              },
+              {
+                "en": "mediation",
+                "ja": "調停、仲介",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Tool Use and Cognitive Flexibility Across Non-Human Species",
+        "paragraphs": [
+          "For much of the twentieth century, anthropologists defined humanity largely as \"Man the Toolmaker,\" assuming that crafting external objects to solve physical problems separated Homo sapiens cleanly from the rest of the animal kingdom. That boundary began crumbling in 1960 when primatologist Jane Goodall observed wild chimpanzees in Tanzania stripping leaves from twigs to fish termites out of underground mounds. Since then, ethologists have documented astonishing tool use across wildly divergent branches of the evolutionary tree—including birds, marine mammals, and even invertebrates—forcing scientists to reconsider how flexible intelligence evolves.",
+          "Among the most accomplished non-human toolmakers are New Caledonian crows, island birds whose brains are smaller than a walnut. In the wild, these crows do not merely pick up convenient sticks; they carefully whittle thorny pandanus leaves into stepped probes and bend twig tips into precision hooks to extract beetle larvae hidden deep inside rotting timber. Controlled aviary experiments have demonstrated even more startling abilities: when presented with food sealed inside a transparent tube and only a straight piece of wire, a captive crow spontaneously bent the wire into a hook to lift the bucket out, while other individuals assembled multi-part compound tools by slotting two short rods together to bridge a wider gap.",
+          "Equally unexpected discoveries have emerged beneath the ocean surface. Off the coast of Indonesia, veined octopuses have been filmed collecting discarded coconut shell halves from the seafloor, tucking them awkwardly beneath their bodies while \"stilt-walking\" across open sand, and later reassembling the two halves into a spherical defensive shelter. Ethologists classify this behavior as especially sophisticated because the octopus endures short-term vulnerability—carrying heavy shells slows its escape—solely to gain a future benefit at another location, challenging older assumptions that foresight belongs exclusively to large-brained vertebrates.",
+          "Researchers caution, however, against assuming that every instance of animal tool use reflects identical mental mechanisms. Some behaviors, such as sea otters balancing flat stones on their chests to smash urchins or capuchin monkeys cracking palm nuts on stone anvils, are passed down through years of patient social learning and regional \"cultures,\" whereas other species show strong genetic predispositions for basic probing. Rather than ranking species along a single ladder with humans at the summit, contemporary ethology reveals a rich mosaic of specialized cognitive adaptations shaped by distinct ecological pressures."
+        ],
+        "paragraph_translations": [
+          "20世紀の大半を通じて、人類学者たちは人類を主に「道具を作る人（ホモ・ファーベル）」と定義し、物理的課題を解決するために外部物体を加工する能力がホモ・サピエンスを他の動物界から明確に隔てていると考えていた。その境界は1960年、霊長類学者ジェーン・グドールがタンザニアの野生チンパンジーが小枝から葉をむしり取って地中塚からシロアリを釣り出す様子を観察したことで崩れ始めた。以来、動物行動学者たちは鳥類、海洋哺乳類、さらには無脊椎動物にまで及ぶ進化系統樹の大きく異なる枝全体で驚くべき道具使用を記録しており、科学者に柔軟な知性がどう進化するか再考を迫っている。",
+          "ヒト以外の最も熟達した道具製作者の一つが、クルミより小さな脳を持つ島の鳥、ニューカレドニアカラスである。野生下でこれらのカラスは単に都合の良い枝を拾うだけでなく、トゲのあるパンダナスの葉を段階状の探り棒に丁寧に削り出し、小枝の先端を精密な鉤状に曲げて朽ち木の奥深くに潜む甲虫の幼虫を引き出す。管理された鳥舎での実験ではさらに驚くべき能力が実証された。透明な筒の中に封じられた餌と真っすぐな針金1本だけを提示されると、飼育下のカラスは自発的に針金を鉤状に曲げてバケツを引き上げ、別の個体は2本の短い棒をはめ合わせて複合道具を組み立て、より遠い距離を橋渡ししたのである。",
+          "同様に予想外の発見が海面下からも現れている。インドネシア沖では、メジロダコが海底から捨てられたココナッツの殻半分を集め、開けた砂地を「竹馬歩き」しながら体の下に不格好に抱えて運び、後で2つの殻を組み合わせて球状の防御用隠れ家にする姿が撮影されている。動物行動学者がこの行動を特に高度と分類するのは、重い殻を運ぶと逃走が遅くなるという短期的な脆弱性に耐えてまで、別の場所での将来の利益を得るために行動しているためであり、先見性は大きな脳を持つ脊椎動物だけのものという旧来の前提に異議を突きつけている。",
+          "しかし研究者たちは、動物の道具使用のあらゆる事例が同一の心的メカニズムを反映していると決めつけないよう注意を促している。胸の上で平たい石を使ってウニを割るラッコや、石の金床でヤシの実を割るオマキザルのように何年もの粘り強い社会学習と地域「文化」を通じて受け継がれる行動がある一方、基本的な探り行動に強い遺伝的素因を示す種もある。人間を頂点とする単一の梯子に沿って種を序列化する代わりに、現代動物行動学は異なる生態学的圧力によって形作られた専門的認知適応の豊かなモザイク模様を明らかにしている。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What did controlled aviary experiments show about New Caledonian crows?",
+            "question_ja": "管理された鳥舎での実験は、ニューカレドニアカラスについて何を示しましたか。",
+            "choices": [
+              "They can only use tools made from familiar pandanus leaves found in the wild.",
+              "They can spontaneously bend unfamiliar wire into hooks and assemble multi-part tools.",
+              "They rely solely on watching adult chimpanzees to learn how to lift buckets.",
+              "Their walnut-sized brains prevent them from solving transparent tube puzzles."
+            ],
+            "choices_ja": [
+              "野生にある見慣れたパンダナスの葉で作った道具しか使えないこと。",
+              "見慣れない針金を自発的に鉤状に曲げたり複数部品の複合道具を組み立てたりできること。",
+              "バケツの引き上げ方を学ぶのに成体チンパンジーの観察だけに頼ること。",
+              "クルミ大の脳のため透明な筒のパズルを解けないこと。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'a captive crow spontaneously bent the wire into a hook to lift the bucket out, while other individuals assembled multi-part compound tools by slotting two short rods together'",
+            "explanation": "第2段落で、見慣れない真っすぐな針金を自発的に鉤状に曲げたり、2本の短い棒をはめ合わせて複合道具（multi-part compound tools）を組み立てたりする能力が実証されたと述べている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "whittle",
+                "ja": "（木・葉などを）少しずつ削って形作る",
+                "pos": "動詞"
+              },
+              {
+                "en": "compound tool",
+                "ja": "複合道具（複数部品を組み合わせた道具）",
+                "pos": "名詞句"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why do ethologists regard the veined octopus's coconut-shell behavior as especially sophisticated?",
+            "question_ja": "動物行動学者たちがメジロダコのココナッツ殻の行動を特に高度とみなすのはなぜですか。",
+            "choices": [
+              "The octopus uses stones to crack open fresh coconuts for food.",
+              "It accepts short-term risk while carrying shells in order to build a shelter for future use.",
+              "It teaches younger octopuses to weave shells together into large communal nests.",
+              "It uses the shells to swim faster across open ocean sand."
+            ],
+            "choices_ja": [
+              "タコが餌を得るため石を使って新鮮なココナッツを割るから。",
+              "将来使う隠れ家を作るため、殻を運ぶ間の短期的な危険を受け入れているから。",
+              "若いタコに殻を編み合わせて大きな共同の巣を作るよう教えるから。",
+              "開けた海底砂地をより速く泳ぐために殻を利用するから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'the octopus endures short-term vulnerability—carrying heavy shells slows its escape—solely to gain a future benefit at another location, challenging older assumptions that foresight belongs exclusively to large-brained vertebrates.'",
+            "explanation": "第3段落で、殻を運ぶ間は逃走が遅くなる短期的な脆弱性に耐えてまで、別地点での将来の利益（隠れ家）のために行動する「先見性（foresight）」が高度と評価されている。選択肢2が的確。",
+            "key_vocab": [
+              {
+                "en": "foresight",
+                "ja": "先見の明、将来を見越す力",
+                "pos": "名詞"
+              },
+              {
+                "en": "vertebrate",
+                "ja": "脊椎動物",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What main perspective does contemporary ethology endorse in the final paragraph?",
+            "question_ja": "最終段落で、現代の動物行動学はどのような主要な見方を支持していますか。",
+            "choices": [
+              "All animal tool use is driven purely by inherited genetic instincts.",
+              "Species should be ranked along a single intelligence ladder below humans.",
+              "Tool-using behaviors reflect diverse cognitive adaptations shaped by different environments.",
+              "Social learning occurs only among primates and marine mammals, never birds."
+            ],
+            "choices_ja": [
+              "動物の道具使用はすべて純粋に遺伝的本能によって駆動されている。",
+              "種は人間の下に連なる単一の知性梯子に沿って序列付けられるべきだ。",
+              "道具使用行動は異なる環境によって形作られた多様な認知適応を反映している。",
+              "社会学習は霊長類と海洋哺乳類のみに起こり鳥類には決して起こらない。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'Rather than ranking species along a single ladder with humans at the summit, contemporary ethology reveals a rich mosaic of specialized cognitive adaptations shaped by distinct ecological pressures.'",
+            "explanation": "最終段落で、人間を頂点とする単一序列ではなく「異なる生態学的圧力によって形作られた専門的認知適応の豊かなモザイク（a rich mosaic of specialized cognitive adaptations shaped by distinct ecological pressures）」として捉える視点が述べられている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "predisposition",
+                "ja": "素因、先天的傾向",
+                "pos": "名詞"
+              },
+              {
+                "en": "anvil",
+                "ja": "金床（かなとこ：物を割る台石）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Perovskite Solar Cells: Reshaping Next-Generation Photovoltaics",
+        "paragraphs": [
+          "For half a century, global solar power has been virtually synonymous with crystalline silicon—the rigid, dark-blue glass panels lining desert farms and suburban rooftops. Through massive industrial scaling, silicon modules have plunged in price by more than ninety percent since 2010, transforming solar into one of the cheapest electricity sources in history. Yet conventional silicon faces inherent physical constraints: wafers are heavy, brittle, energy-intensive to refine in thousand-degree furnaces, and approach a theoretical efficiency ceiling near twenty-nine percent. Over the past decade, however, a synthetic family of crystalline materials called halide perovskites has surged from an obscure laboratory curiosity into the most promising solar breakthrough in generations.",
+          "Named after a nineteenth-century Russian mineralogist whose crystal lattice structure they mimic, modern solar perovskites are engineered from inexpensive, abundant chemical salts that can be dissolved into liquid ink. Rather than slicing thick silicon ingots at scorching temperatures, factories can coat ultra-thin perovskite films—barely one-hundredth the width of a human hair—onto flexible plastic foils or curved architectural glass using low-energy roll-to-roll printers. Remarkably, in barely fifteen years of development, laboratory perovskite cells soared from under four percent power conversion efficiency to over twenty-six percent, matching top silicon cells that took six decades to refine.",
+          "Even more exciting to energy engineers is pairing the two materials into \"tandem\" solar cells. Standard silicon panels absorb infrared and red light well, yet waste much of the energy carried by high-energy blue sunlight as excess heat. By stacking a semi-transparent perovskite layer tuned to capture blue wavelengths directly atop a silicon base layer, tandem modules harvest a dramatically wider slice of the solar spectrum. Recent commercial prototypes have already surpassed thirty-three percent efficiency—meaning far more electricity can be generated from cramped urban roofs, electric-vehicle hoods, and lightweight factory walls that cannot bear the weight of heavy glass arrays.",
+          "Despite these dazzling metrics, bringing perovskite modules out of climate-controlled labs onto sun-baked roofs for twenty-five-year warranties remains a formidable engineering hurdle. Perovskite crystals are notoriously sensitive to moisture, oxygen, and rapid thermal cycling: microscopic pinholes in protective sealant can cause power output to collapse within months rather than decades. Moreover, the highest-performing formulations currently contain tiny traces of water-soluble lead. Although a single panel holds less lead than a conventional car battery, environmental regulators demand bulletproof glass encapsulation and certified end-of-life recycling protocols to ensure damaged panels never leach heavy metals during hailstorms or typhoons.",
+          "Still, rapid progress in barrier films, moisture-resistant crystal additives, and domestic manufacturing pilots—especially in land-constrained nations like Japan and European urban centers—suggests these obstacles are steadily yielding. If durability reaches twenty-year commercial benchmarks, perovskite technology will not merely undercut silicon on cost; it will redefine where solar power can live, turning office windows, warehouse awnings, and curved transit stations into active clean-energy generators."
+        ],
+        "paragraph_translations": [
+          "半世紀にわたり、世界の太陽光発電は砂漠の発電所や郊外の屋根に並ぶ硬質で濃紺のガラスパネル――結晶シリコン――と事実上同義であった。大規模な産業量産化を通じて、シリコンモジュールの価格は2010年以降90％以上急落し、太陽光を史上最も安価な電力源の一つへと変貌させた。しかし従来のシリコンには固有の物理的制約がある。ウエハーは重く脆く、1000度もの高温炉で精製するため多大なエネルギーを要し、さらに約29％という理論効率の上限に近づいている。ところが過去10年間で、ハロゲン化ペロブスカイトと呼ばれる合成結晶材料群が、無名な研究室の珍奇な素材から数世代に一度の最も有望な太陽電池革新へと急浮上した。",
+          "模倣した結晶格子構造にちなみ19世紀のロシア鉱物学者から名付けられた現代の太陽電池用ペロブスカイトは、液体インクに溶かせる安価で豊富な化学塩から設計される。灼熱の温度で厚いシリコン塊を薄切りにする代わりに、工場は低エネルギーのロール・ツー・ロール印刷機を使い、人間の髪の毛の約100分の1の薄さしかない超薄型ペロブスカイト膜を柔軟なプラスチックフィルムや曲面建築ガラスへ塗布できる。驚くべきことに、わずか15年間の開発期間で実験室ペロブスカイトセルの電力変換効率は4％未満から26％超へと急上昇し、洗練に60年を要した最高水準シリコンセルに並んだ。",
+          "エネルギー技術者にとってさらに胸躍るのが、2つの材料を組み合わせた「タンデム型」太陽電池である。標準的なシリコンパネルは赤外線と赤色光をよく吸収する一方、高エネルギーの青色太陽光が持つエネルギーの大半を余剰熱として無駄にしている。青色波長を捉えるよう調整された半透明ペロブスカイト層をシリコン基板層の上に直接重ねることで、タンデムモジュールは太陽スペクトルの劇的に広い帯域を収穫できる。最近の商業試作品はすでに変換効率33％を突破しており、重いガラスパネルを支えられない狭い都市の屋根、電気自動車のボンネット、軽量な工場壁面からずっと多くの電力を生み出せることを意味している。",
+          "こうした目覚ましい数値にもかかわらず、空調管理された研究室から太陽の照りつける屋根上へペロブスカイトモジュールを出し、25年保証を実現することは依然として手強い工学的障壁である。ペロブスカイト結晶は湿気、酸素、急激な温度変化に極めて弱いことで知られ、保護封止材の極微なピンホールだけで発電出力が数十年ではなく数か月で崩壊しかねない。さらに最高性能の組成には現時点で水溶性の鉛が微量含まれている。パネル1枚に含まれる鉛は通常の自動車用バッテリーより少ないものの、環境規制当局は雹嵐や台風で破損したパネルから重金属が絶対に溶出しないよう、盤石なガラス封止と認証済み廃棄リサイクル手順を義務付けている。",
+          "それでも、バリアフィルム、耐湿結晶添加剤、そして特に日本のような土地制約のある国や欧州都市部での国内試験量産における急速な進展は、これらの障壁が着実に克服されつつあることを示している。耐久性が20年の商業基準に到達すれば、ペロブスカイト技術は単にコストでシリコンを下回るだけでなく、太陽光発電が存在できる場所そのものを再定義し、オフィス窓、倉庫の庇、曲面駅舎を能動的なクリーンエネルギー発電装置へと変えるだろう。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "What manufacturing advantage of perovskite solar cells over silicon panels is described in the second paragraph?",
+            "question_ja": "第2段落では、シリコンパネルと比較したペロブスカイト太陽電池のどのような製造上の利点が述べられていますか。",
+            "choices": [
+              "Perovskite requires higher furnace temperatures to strengthen thick crystal ingots.",
+              "It can be printed as liquid ink onto thin flexible sheets or curved glass using less energy.",
+              "It relies on rare deep-sea minerals that resist ultraviolet radiation naturally.",
+              "It took sixty years of industrial refinement before reaching four percent efficiency."
+            ],
+            "choices_ja": [
+              "厚い結晶塊を強化するためにペロブスカイトのほうが高い炉温を必要とする点。",
+              "液体インクとして少ないエネルギーで薄い柔軟シートや曲面ガラスへ印刷できる点。",
+              "自然に紫外線に耐える希少な深海鉱物に依存している点。",
+              "効率4％に到達するまでに60年の産業改良を要した点。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'can be dissolved into liquid ink. Rather than slicing thick silicon ingots at scorching temperatures, factories can coat ultra-thin perovskite films ... onto flexible plastic foils or curved architectural glass using low-energy roll-to-roll printers.'",
+            "explanation": "第2段落より、高温炉で厚いシリコンを切る代わりに、液体インクとして低エネルギー印刷で超薄型の柔軟シートや曲面ガラスへ塗布できる点が製造上の利点である。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "ingot",
+                "ja": "インゴット、金属・シリコンの鋳塊",
+                "pos": "名詞"
+              },
+              {
+                "en": "scorching",
+                "ja": "灼熱の、焼けつくような",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "How do perovskite-silicon tandem cells achieve efficiencies exceeding thirty-three percent?",
+            "question_ja": "ペロブスカイト・シリコンのタンデム型太陽電池はどのようにして33％を超える変換効率を達成していますか。",
+            "choices": [
+              "By reflecting blue sunlight away so the silicon layer stays cooler",
+              "By layering a blue-absorbing perovskite film atop a red-absorbing silicon base to capture more of the solar spectrum",
+              "By replacing all glass covers with heavy steel mirrors inside desert solar farms",
+              "By heating the silicon layer to convert waste infrared energy into steam"
+            ],
+            "choices_ja": [
+              "シリコン層が熱くならないよう青色太陽光を反射して逃がすことで",
+              "赤色光を吸収するシリコン基盤の上に青色光を吸収するペロブスカイト膜を重ねてより広いスペクトルを捉えることで",
+              "砂漠の太陽光発電所でガラスカバーをすべて重い鋼鉄鏡に置き換えることで",
+              "シリコン層を加熱して余剰赤外線エネルギーを蒸気へ変換することで"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'stacking a semi-transparent perovskite layer tuned to capture blue wavelengths directly atop a silicon base layer, tandem modules harvest a dramatically wider slice of the solar spectrum.'",
+            "explanation": "第3段落で、赤・赤外線を吸収するシリコンの上に青色波長を捉える半透明ペロブスカイト層を重ね、太陽スペクトルの劇的に広い範囲を収穫することで33％超の効率を実現していると説明されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "tandem",
+                "ja": "タンデム型の、直列・積層型の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "wavelength",
+                "ja": "波長",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What two commercial challenges for perovskite panels are discussed in the fourth paragraph?",
+            "question_ja": "第4段落では、ペロブスカイトパネルの商業化におけるどの2つの課題が論じられていますか。",
+            "choices": [
+              "Rapid degradation from moisture and temperature swings, plus safely containing trace lead",
+              "Excessive module weight on factory roofs and high costs of raw chemical salts",
+              "Lack of blue sunlight in European cities and inability to coat curved glass",
+              "Opposition from car battery makers and shortages of silicon furnaces"
+            ],
+            "choices_ja": [
+              "湿気や温度変化による急速な劣化と、微量に含まれる鉛の安全な封じ込め",
+              "工場屋根への過度な重量負荷と原料化学塩の高価格",
+              "欧州都市における青色光不足と曲面ガラスへの塗布不能性",
+              "自動車バッテリーメーカーからの反対とシリコン炉の不足"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'notoriously sensitive to moisture, oxygen, and rapid thermal cycling ... highest-performing formulations currently contain tiny traces of water-soluble lead ... regulators demand bulletproof glass encapsulation and certified end-of-life recycling'",
+            "explanation": "第4段落では、①湿気・酸素・温度変化による急速な劣化、②最高性能組成に含まれる微量の水溶性鉛の溶出防止と廃棄リサイクル、の2大課題が詳述されている。選択肢1が正確。",
+            "key_vocab": [
+              {
+                "en": "encapsulation",
+                "ja": "封止、カプセル化",
+                "pos": "名詞"
+              },
+              {
+                "en": "leach",
+                "ja": "（有害物質などが）溶出する、しみ出す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why is perovskite solar technology described as especially attractive to land-constrained countries like Japan?",
+            "question_ja": "ペロブスカイト太陽電池技術が日本のような土地制約のある国にとって特に魅力的とされているのはなぜですか。",
+            "choices": [
+              "It can operate underground without any exposure to natural daylight.",
+              "Its lightweight, flexible form allows clean power generation on windows, walls, and curved stations.",
+              "It requires zero protective sealing in humid coastal typhoon zones.",
+              "It generates electricity exclusively during nighttime cooling cycles."
+            ],
+            "choices_ja": [
+              "自然光に一切さらされず地下で稼働できるから。",
+              "軽量・柔軟な形状により窓・壁面・曲面駅舎などでクリーン発電ができるから。",
+              "湿潤な沿岸台風地帯でも保護封止を一切必要としないから。",
+              "夜間の冷却サイクル中にのみ発電するから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraphs 3 & 5: 'cramped urban roofs ... lightweight factory walls ... especially in land-constrained nations like Japan ... turning office windows, warehouse awnings, and curved transit stations into active clean-energy generators.'",
+            "explanation": "第3・第5段落より、広い平地がなくても軽量・柔軟な特性によって狭い都市屋根、オフィス窓、工場壁面、倉庫の庇、曲面駅舎などを発電場所へ変えられる点が土地制約国にとって大きな魅力となっている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "awning",
+                "ja": "庇（ひさし）、日よけ",
+                "pos": "名詞"
+              },
+              {
+                "en": "yield",
+                "ja": "（障壁などが）屈する、克服される",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As artificial intelligence, cloud software, and autonomous robotics rapidly transform everyday office workflows and factory lines, many large corporations are expanding internal reskilling academies to retrain existing employees for emerging technical roles. Rather than dismissing veteran staff and recruiting entirely new specialists from outside, forward-looking employers increasingly promote lifelong workplace learning as a central business priority.",
+        "Supporters highlight compelling advantages for both firms and workers across automated industries. Retraining current employees allows companies to retain invaluable institutional knowledge, trusted customer relationships, and long-term workplace loyalty while avoiding the steep recruitment fees and slow onboarding delays of external hiring. For mid-career staff, employer-funded technical training during paid work hours provides a financially secure pathway into higher-skilled, better-compensated positions without sacrificing household income.",
+        "Critics, however, point to notable structural weaknesses in employer-led reskilling models across the wider labor market. Small and medium-sized enterprises often lack the spare budget, specialized trainers, and daily staffing flexibility required to release workers for extended courses, widening disparities between corporate giants and local businesses. Furthermore, some companies hesitate to invest heavily in portable, transferable digital certifications out of fear that newly trained employees will swiftly depart for higher-paying competitors."
+      ],
+      "source_translations": [
+        "人工知能、クラウドソフトウェア、自律ロボティクスが日々の事務手順や工場ラインを急速に変革するなか、多くの大企業が既存社員を新興技術職へ再教育するための社内リスキリング講座を拡大している。ベテラン社員を解雇して外部からまったく新しい専門家を採用するのではなく、先見的な雇用主は生涯にわたる職場学習を中心的な経営優先事項として推進する動きを強めている。",
+        "支持派は、自動化が進む産業全体で企業と労働者の双方に説得力のある利点があると強調する。既存社員を再訓練すれば、企業は外部採用に伴う高額な採用費や時間のかかる立ち上げの遅れを避けつつ、かけがえのない組織知識、信頼された顧客関係、長期的な職場への忠誠心を維持できる。中堅社員にとっても、有給の勤務時間内に企業負担で受けられる技術訓練は、世帯収入を犠牲にすることなく高度な技能と高待遇の職位へ進む経済的に安定した道筋となる。",
+        "しかし批判派は、労働市場全体における企業主導のリスキリングモデルの顕著な構造的弱点を指摘している。中小企業は従業員を長期講座へ送り出すための余剰予算、専門講師、日々の人員の余裕を欠いていることが多く、大企業と地域企業との格差を広げる。さらに一部の企業は、新たに訓練した社員がより高給の競合他社へすぐ転職してしまうのではないかという恐れから、持ち運び可能で汎用性の高いデジタル資格への多額投資をためらっている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：AIや自動化による業務変化を受け、外部採用ではなく社内リスキリングで既存社員を再教育する大企業が増えている。",
+          "keywords": [
+            "automation",
+            "reskilling",
+            "retrain",
+            "existing employees"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、企業は採用コストを抑えつつ組織知識や忠誠心を維持でき、社員も収入を保ったまま高待遇職へ移行できる。",
+          "keywords": [
+            "institutional knowledge",
+            "hiring costs",
+            "paid",
+            "higher-skilled"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、資金や人員余裕に乏しい中小企業との格差が拡大し、育成後の人材が競合他社へ流出する懸念から投資を渋る企業もある。",
+          "keywords": [
+            "small businesses",
+            "disparities",
+            "competitors",
+            "leave"
+          ]
+        }
+      ],
+      "model_answer": "Facing rapid workplace automation, major firms are expanding in-house reskilling programs to retrain current staff instead of hiring externally. Proponents argue this approach cuts recruitment costs, preserves organizational knowledge, and lets mid-career workers advance during paid hours without losing wages. However, critics caution that smaller businesses lack resources to offer similar training, widening corporate gaps, while employers worry that newly certified staff may quit for rival companies.",
+      "model_answer_ja": "急速な職場の自動化に直面し、大手企業は外部採用の代わりに既存社員を再教育する社内リスキリング制度を拡大している。推進派は、この手法により採用費を削減し組織知識を保持でき、中堅社員も賃金を失わず有給時間内に昇進できると主張する。しかし批判派は、中小企業は同様の訓練を行う資源を欠いて企業間格差が広がるうえ、新たに資格を得た社員が競合他社へ退職してしまうのではないかと雇用主が懸念していると警告している。",
+      "explanation": "【要約のポイント（67語）】①第1段落：artificial intelligence and robotics → rapid workplace automation、internal reskilling academies → in-house reskilling programs と言い換えて背景を圧縮。②第2段落：Proponents argue ... で「採用費削減」「組織知識の保持」「中堅社員の賃金維持と昇進」を1文に統合。③第3段落：However, critics caution that ... で「中小企業の資源不足による格差拡大」と「資格取得後の競合他社への流出懸念」を的確に対比。本文からの5語以上の連続コピーはゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "Facing rapid ..., major firms are expanding ... instead of ...",
+          "ja": "急速な〜に直面し、大手企業は…の代わりに〜を拡大している"
+        },
+        {
+          "en": "Proponents argue this approach cuts costs and preserves ...",
+          "ja": "推進派はこの手法がコストを削減し〜を保持すると主張する"
+        },
+        {
+          "en": "However, critics caution that smaller firms lack resources, widening gaps.",
+          "ja": "しかし批判派は中小企業は資源を欠き格差が広がると警告する"
+        },
+        {
+          "en": "employers worry that newly trained staff may leave for rivals",
+          "ja": "新たに訓練された社員が競合他社へ移ることを雇用主は懸念する"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should municipal governments enforce stricter nighttime noise regulations on commercial and transportation sectors?",
+      "topic_ja": "自治体は商業および運輸分野に対して、より厳格な夜間騒音規制を施行すべきですか。",
+      "points": [
+        "Public health",
+        "Economic vitality",
+        "Urban livability",
+        "Enforcement feasibility"
+      ],
+      "model_answer_agree": "I strongly believe municipal governments should enforce stricter nighttime noise regulations on commercial and transportation sectors. Protecting quiet overnight hours is essential for healthy, sustainable cities.\n\nFirst, reducing nighttime noise directly safeguards public health. Medical research demonstrates that repeated exposure to loud freight trucks, delivery vehicles, and late-night commercial equipment triggers stress hormones during sleep, steadily raising risks of high blood pressure and cardiovascular illness among residents living beside major roads.\n\nSecond, stricter noise limits improve overall urban livability. Quieter neighborhoods encourage families, seniors, and remote workers to remain inside central districts rather than relocating to distant suburbs, strengthening community stability while accelerating the adoption of quieter electric delivery fleets.\n\nIn conclusion, because curbing overnight noise protects cardiovascular health and makes cities far more livable, tighter municipal standards are thoroughly justified.",
+      "model_answer_agree_ja": "私は、自治体が商業および運輸分野に対してより厳格な夜間騒音規制を施行すべきだと強く考えます。静かな夜間の時間帯を守ることは、健康的で持続可能な都市に不可欠です。\n\n第一に、夜間騒音の削減は公衆衛生を直接守ります。医学研究によれば、大型貨物トラックや配送車両、深夜商業設備の騒音への反復曝露は睡眠中にストレスホルモンを誘発し、幹線道路沿いに暮らす住民の高血圧や心血管疾患のリスクを着実に高めます。\n\n第二に、より厳しい騒音制限は都市の住みやすさ全体を高めます。静かな環境は子育て世帯や高齢者、リモートワーカーが遠い郊外へ転出せず中心地区に留まることを促し、地域の安定を強めると同時に静かな電動配送車両の普及も加速します。\n\n結論として、夜間騒音の抑制は心臓の健康を守り都市をはるかに住みやすくするため、より厳しい自治体基準は十分に正当化されます。",
+      "model_answer_disagree": "I do not think municipal governments should impose stricter nighttime noise regulations on commercial and transportation sectors. Although quiet sleep is desirable, rigid overnight bans could cause serious economic and practical disruptions.\n\nFirst, tighter restrictions could damage urban economic vitality. Supermarkets, bakeries, and hospitals depend on overnight freight deliveries precisely because daytime streets are gridlocked. Forcing trucks into peak daylight hours would worsen traffic congestion, raise distribution expenses, and hurt late-night hospitality businesses.\n\nSecond, enforcement feasibility remains questionable for cash-strapped cities. Monitoring thousands of scattered loading docks, air-conditioning units, and moving vehicles requires expensive acoustic cameras and round-the-clock inspectors, straining municipal budgets that could instead fund quieter road resurfacing.\n\nTherefore, rather than imposing heavy nighttime penalties, cities should invest in practical soundproofing and incentives for electric delivery vehicles.",
+      "model_answer_disagree_ja": "私は、自治体が商業および運輸分野へより厳格な夜間騒音規制を課すべきだとは思いません。静かな睡眠は望ましいものの、硬直的な夜間制限は深刻な経済的・実務的混乱を招きかねません。\n\n第一に、規制強化は都市の経済活力を損ない得ます。スーパーマーケットやパン屋、病院は日中の道路が渋滞しているからこそ夜間貨物配送に依存しています。トラックを日中のピーク時間帯へ押し戻せば交通渋滞が悪化し、物流費が上がり、深夜営業の飲食・サービス業にも打撃を与えます。\n\n第二に、財政の厳しい自治体にとって取り締まりの実効性にも疑問が残ります。点在する何千もの搬入口、空調機器、走行車両を監視するには高価な音響カメラや24時間体制の監察官が必要となり、静かな道路再舗装などに充てられるべき市予算を圧迫します。\n\nしたがって、重い夜間罰則を科すよりも、実用的な防音対策や電動配送車への支援に投資すべきです。",
+      "explanation": "【構成のポイント】賛成モデル（131語）は POINTS から「Public health（睡眠中のストレスホルモン誘発による高血圧・心血管疾患予防）」と「Urban livability（中心部への定住促進と電動配送車の普及加速）」を選択。反対モデル（128語）は「Economic vitality（日中渋滞回避のための夜間物流の必要性と深夜商業への打撃）」と「Enforcement feasibility（音響カメラや24時間監視員の予算負担）」を展開。いずれも4段落・120〜150語の基準を満たしている。",
+      "useful_expressions": [
+        {
+          "en": "Protecting quiet overnight hours is essential for sustainable cities.",
+          "ja": "静かな夜間時間帯を守ることは持続可能な都市に不可欠である"
+        },
+        {
+          "en": "Stricter limits improve overall urban livability.",
+          "ja": "より厳しい制限は都市全体の住みやすさを高める"
+        },
+        {
+          "en": "Forcing trucks into peak daylight hours would worsen congestion.",
+          "ja": "トラックを日中のピーク時間帯へ移せば渋滞が悪化する"
+        },
+        {
+          "en": "Enforcement feasibility remains questionable for cash-strapped cities.",
+          "ja": "財政難の自治体にとって取り締まりの実現可能性には疑問が残る"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, how did the rooftop weathering trial go for our new encapsulated perovskite test panels?",
+            "ja": "ケン、新しく封止加工したペロブスカイト試験パネルの屋上耐候試験はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Honestly, much better than last autumn's batch. After three months of heavy rain and ninety-degree heat, they retained ninety-six percent of their initial power output.",
+            "ja": "正直、昨秋のバッチよりずっと良かったよ。3か月間の大雨と華氏90度の暑さの後も、初期発電出力の96％を維持したんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ninety-six percent? Does that mean we're ready to submit them for twenty-year commercial certification?",
+            "ja": "96％？じゃあ20年商業認証の申請に出せる準備が整ったってこと？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not quite yet—our outdoor test hasn't experienced freezing winter nights yet, so we're running an accelerated freeze-thaw chamber test next week to verify the edge seals won't crack.",
+            "ja": "まだ完全じゃないんだ。屋外試験ではまだ氷点下の冬の夜を経験していないから、来週加速凍結融解チャンバー試験を行って端面シールがひび割れないか検証するよ。"
+          }
+        ],
+        "question": "Why are the panels not yet ready for commercial certification?",
+        "question_ja": "パネルがまだ商業認証の申請段階にないのはなぜですか。",
+        "choices": [
+          "Their output dropped sharply after three months of heavy rain.",
+          "They still need freeze-thaw testing to verify their seals resist winter cold.",
+          "The glass encapsulant turned opaque under intense summer heat.",
+          "The certification board suspended testing until next autumn."
+        ],
+        "choices_ja": [
+          "3か月間の大雨の後に出力が急落したから。",
+          "冬の寒さに端面シールが耐えるか確認する凍結融解試験がまだ必要だから。",
+          "激しい夏の暑さでガラス封止材が不透明になったから。",
+          "認証委員会が来秋まで審査を停止したから。"
+        ],
+        "answer": 2,
+        "explanation": "雨と暑さでは96％を維持したが、まだ氷点下の冬を経験していないため「来週、加速凍結融解チャンバー試験で端面シールが割れないか確認する（running an accelerated freeze-thaw chamber test ... to verify the edge seals won't crack）」必要がある。",
+        "key_vocab": [
+          {
+            "en": "weathering trial",
+            "ja": "耐候試験",
+            "pos": "名詞句"
+          },
+          {
+            "en": "freeze-thaw",
+            "ja": "凍結・融解（サイクル）の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Rachel, did you end up signing up for the company's new Python data-analytics reskilling track?",
+            "ja": "レイチェル、結局会社の新しいPythonデータ分析リスキリング講座に申し込んだの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I looked closely at it, though I actually enrolled in the solar-grid maintenance certification instead.",
+            "ja": "じっくり検討したんだけど、実は代わりに太陽光グリッド保守の認定コースに申し込んだの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh! I thought you were hoping to stay inside the finance office.",
+            "ja": "おや！財務オフィスに留まりたいのかと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Half the entry-level coding tasks are already being automated, whereas our energy division is desperate for certified field coordinators—and the company covers four paid study hours every Tuesday afternoon.",
+            "ja": "初級レベルのコーディング業務の半分はすでに自動化されているけど、うちのエネルギー事業部は認定現場コーディネーターが喉から手が出るほど不足しているの。それに会社が毎週火曜午後に4時間の有給学習時間を認めてくれるのよ。"
+          }
+        ],
+        "question": "Why did Rachel choose the solar-grid maintenance course over the Python course?",
+        "question_ja": "レイチェルがPython講座ではなく太陽光グリッド保守コースを選んだのはなぜですか。",
+        "choices": [
+          "She sees stronger demand for certified energy coordinators than entry-level coders.",
+          "The Python course was not eligible for paid study hours.",
+          "She was already transferred out of the finance office last month.",
+          "The solar-grid course takes half as long to finish."
+        ],
+        "choices_ja": [
+          "初級プログラマーより認定エネルギーコーディネーターの需要が強いと見ているから。",
+          "Python講座が有給学習時間の対象外だったから。",
+          "先月すでに財務オフィスから異動になっていたから。",
+          "太陽光グリッドコースのほうが半分の期間で修了するから。"
+        ],
+        "answer": 1,
+        "explanation": "初級コーディングの半分はすでに自動化されている一方、「エネルギー事業部は認定現場コーディネーターを切実に求めている（desperate for certified field coordinators）」点が選択理由。",
+        "key_vocab": [
+          {
+            "en": "desperate for",
+            "ja": "〜を切実に必要としている",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "certification",
+            "ja": "認定資格、認定講座",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did the municipal transport office approve our request to repave Maple Avenue with quiet porous asphalt?",
+            "ja": "市の運輸局は、メープル通りを静音の多孔質アスファルトで再舗装してほしいという私たちの要望を承認したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They approved the four blocks directly in front of the hospital and elementary school for this summer.",
+            "ja": "病院と小学校の正面にあたる4区画分はこの夏に施工することで承認されたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only four blocks? What about the steep uphill stretch near the western highway ramp?",
+            "ja": "4区画だけ？西側高速道路ランプ近くの急な上り坂区間はどうなったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Engineers explained that heavy turning trucks tear up porous pavement quickly on steep inclines, so they're installing acoustic barriers and lowering the nighttime speed limit on that stretch instead.",
+            "ja": "技術者によると急勾配で大型トラックが旋回すると多孔質舗装がすぐ傷んでしまうそうで、その区間は代わりに防音壁の設置と夜間制限速度の引き下げを行うんだって。"
+          }
+        ],
+        "question": "Why will the city not use porous asphalt on the steep uphill stretch?",
+        "question_ja": "市が急な上り坂区間に多孔質アスファルトを使わないのはなぜですか。",
+        "choices": [
+          "The city's repaving budget ran out after covering the four blocks.",
+          "Local shopkeepers objected to closing the highway ramp this summer.",
+          "Porous asphalt traps rainwater and freezes near the hospital.",
+          "Heavy trucks on steep slopes wear down porous pavement rapidly."
+        ],
+        "choices_ja": [
+          "4区画分を賄った後に市の再舗装予算が尽きたから。",
+          "地元商店主がこの夏の高速ランプ閉鎖に反対したから。",
+          "多孔質アスファルトが病院付近で雨水を溜めて凍結するから。",
+          "急勾配を走る大型トラックが多孔質舗装を急速に傷めてしまうから。"
+        ],
+        "answer": 4,
+        "explanation": "「急勾配で大型トラックが旋回すると多孔質舗装が急速に傷む（heavy turning trucks tear up porous pavement quickly on steep inclines）」ため、代わりに防音壁と夜間速度制限引き下げを採用する。",
+        "key_vocab": [
+          {
+            "en": "incline",
+            "ja": "傾斜、坂道",
+            "pos": "名詞"
+          },
+          {
+            "en": "tear up",
+            "ja": "（路面などを）傷める、ぼろぼろにする",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Patel, I noticed the captive sea otter in Tank Three keeps carrying the exact same flat river stone tucked under her left armpit even when she isn't eating.",
+            "ja": "パテル教授、第3水槽の飼育ラッコが食事していないときまで左脇の下にまったく同じ平たい川石を挟んで持ち歩いているのに気づきました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good eye, Leo! Wild sea otters actually have loose skin pouches under their forearms specifically for storing a favorite anvil rock between dives.",
+            "ja": "よく気づいたわね、レオ！野生のラッコは潜水の合間にお気に入りの台石をしまっておくためのたるんだ皮膚のポケットを前腕の下に持っているのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Do all otters pick stones of the same size?",
+            "ja": "すべてのラッコが同じ大きさの石を選ぶのですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all—some individuals hold onto one well-balanced rock for years, and our behavioral log shows female otters often pass their rock-cracking style down to their pups.",
+            "ja": "いいえ、バランスの良い1個の石を何年も持ち続ける個体もいるし、私たちの行動記録ではメスのラッコが石割りの流儀を子どもへ受け継ぐことが多いの。"
+          }
+        ],
+        "question": "What does Professor Patel say about sea otters' stones?",
+        "question_ja": "パテル教授はラッコの石について何と言っていますか。",
+        "choices": [
+          "Otters discard each stone immediately after cracking a single clam.",
+          "Only captive aquarium otters learn to carry stones under their forearms.",
+          "Otters store a favorite rock in an underarm skin pouch and may keep it for years.",
+          "Male otters choose larger river stones than female otters do."
+        ],
+        "choices_ja": [
+          "ラッコは貝を1個割るたびにすぐ石を捨ててしまう。",
+          "水族館の飼育ラッコだけが前腕の下に石を運ぶことを学ぶ。",
+          "ラッコは脇の下の皮膚ポケットにお気に入りの石をしまい何年も持ち続けることがある。",
+          "オスのラッコはメスより大きな川石を選ぶ。"
+        ],
+        "answer": 3,
+        "explanation": "教授は「野生のラッコは前腕の下に皮膚ポケットを持ち、お気に入りのバランスの良い石を何年も持ち続ける個体がいる（hold onto one well-balanced rock for years）」と説明している。",
+        "key_vocab": [
+          {
+            "en": "pouch",
+            "ja": "袋、ポケット状の器官",
+            "pos": "名詞"
+          },
+          {
+            "en": "good eye",
+            "ja": "よく気づいたね、観察眼が鋭い",
+            "pos": "慣用句"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, my apartment overlooks the municipal supermarket's loading dock, and delivery trucks have been idling there at four a.m. all week.",
+            "ja": "すみません、私のアパートは市営スーパーの搬入口を見下ろす位置にあり、今週ずっと午前4時に配送トラックがアイドリングしているんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check the zoning map—yes, that loading bay sits inside Quiet Residential Zone B, where diesel engine idling before six a.m. violates city ordinance.",
+            "ja": "用途地域地図を確認いたします――はい、その搬入口は静穏住宅B地区にあり、午前6時前のディーゼル車アイドリングは市条例違反です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Should I call the police the next time a truck wakes me up?",
+            "ja": "次にトラックに起こされたら警察へ電話すべきでしょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No need to call emergency lines. Just log the date, time, and company logo through our City Noise Portal app—after two documented reports, an environmental inspector visits the store manager directly to issue a warning.",
+            "ja": "緊急通報の必要はありません。市の騒音ポータルアプリから日付、時刻、会社ロゴを記録してください。2件の記録報告があると、環境監察官が直接店長を訪問して警告を発します。"
+          }
+        ],
+        "question": "What does the city officer advise the woman to do next?",
+        "question_ja": "市職員は女性に次に何をするよう助言していますか。",
+        "choices": [
+          "Call the emergency police line at four in the morning",
+          "Wait until six a.m. to record the truck's decibel level herself",
+          "Ask the supermarket manager to move the loading dock to another street",
+          "Report the delivery times and truck company logo via the City Noise Portal app"
+        ],
+        "choices_ja": [
+          "午前4時に警察の緊急通報へ電話する",
+          "午前6時まで待って自分でトラックの騒音値を測る",
+          "スーパー店長に搬入口を別の通りへ移すよう頼む",
+          "市の騒音ポータルアプリで配送時刻とトラック会社ロゴを報告する"
+        ],
+        "answer": 4,
+        "explanation": "緊急通報は不要で、「市の騒音ポータルアプリから日付・時刻・会社ロゴを記録報告すれば2件で環境監察官が直接警告する（log the date, time, and company logo through our City Noise Portal app）」と案内している。",
+        "key_vocab": [
+          {
+            "en": "idle",
+            "ja": "（車のエンジンを）アイドリング状態にする",
+            "pos": "動詞"
+          },
+          {
+            "en": "ordinance",
+            "ja": "条例、自治体法令",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, how did the regional chamber of commerce react to our proposal for a shared adult-reskilling hub?",
+            "ja": "ハナ、地域の商工会議所は私たちの共同成人リスキリング拠点の提案にどう反応した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Small manufacturing owners loved the idea immediately, because pooling tuition lets them train CNC technicians they could never afford individually.",
+            "ja": "中小製造業の経営者たちはすぐ気に入ってくれたわ。受講料を共同出資すれば単独では到底賄えないCNC技術者を育成できるから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't a few owners worry that larger factories would poach their graduates?",
+            "ja": "待って、何人かの経営者は大工場が修了生を引き抜くんじゃないかと心配していなかった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That did come up, so we added a reciprocity rule: participating employers contribute a small training levy proportional to headcount, and any member firm that hires a recent graduate from another member reimburses half the tuition.",
+            "ja": "その話は出たわ。だから相互負担ルールを加えたの。参加企業は従業員数に応じた少額の訓練拠出金を払い、別の加盟社から修了直後の社員を引き抜いた加盟企業は受講料の半額を補填する仕組みよ。"
+          }
+        ],
+        "question": "How did Hannah's team address employers' fear of losing newly trained workers to competitors?",
+        "question_ja": "ハナのチームは、新たに訓練した社員を競合他社に奪われるという経営者の懸念にどう対処しましたか。",
+        "choices": [
+          "By forbidding graduates from changing companies for five full years",
+          "By requiring any member firm hiring another member's recent graduate to reimburse half the tuition",
+          "By excluding large factories from joining the regional chamber of commerce",
+          "By asking employees to pay their own full tuition upfront"
+        ],
+        "choices_ja": [
+          "修了生が丸5年間転職することを禁止することで",
+          "他社から修了直後の社員を雇った加盟企業に受講料の半額補填を義務付けることで",
+          "大工場を地域の商工会議所から除外することで",
+          "従業員自身に受講料全額を前払いさせることで"
+        ],
+        "answer": 2,
+        "explanation": "別の加盟社から修了直後の社員を採用した加盟企業が受講料の半額を補填する相互負担ルール（reimburses half the tuition）を導入して懸念に対処した。",
+        "key_vocab": [
+          {
+            "en": "poach",
+            "ja": "（優秀な人材を他社から）引き抜く",
+            "pos": "動詞"
+          },
+          {
+            "en": "reciprocity",
+            "ja": "相互主義、互恵関係",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, our architecture firm is bidding on the new municipal commuter station renovation. Should we propose standard rooftop silicon panels or those new semi-transparent perovskite glass awnings?",
+            "ja": "デイビッド、うちの建築事務所が新しい市営通勤駅改修の入札に参加する件なんだけど、標準的な屋根上シリコンパネルと新しい半透明ペロブスカイトガラス庇のどちらを提案すべきかな。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The perovskite glass awnings look stunning in renderings, and the curved canopy can't hold heavy silicon frames anyway.",
+            "ja": "ペロブスカイトガラス庇は完成予想図では見事だし、そもそも曲面キャノピーには重いシリコン架台は載せられないよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "True, though won't the city selection panel balk at the higher upfront price and shorter ten-year warranty?",
+            "ja": "たしかにね。でも市の選定委員会は高い初期価格と短い10年保証に二の足を踏むんじゃない？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let's pitch a hybrid bid: standard silicon over the flat concrete ticket hall for guaranteed baseline power, plus a pilot section of perovskite glass over the curved east platform backed by the national green-innovation grant.",
+            "ja": "ハイブリッド提案にしよう。平らなコンクリート切符売場の屋根には確実な基礎電源として標準シリコンを載せ、東口曲面ホームには国のグリーン革新助成金を活用したペロブスカイトガラスの試験区画を組み合わせるんだ。"
+          }
+        ],
+        "question": "What bidding strategy does David recommend for the station renovation?",
+        "question_ja": "デイビッドは駅改修の入札でどのような戦略を勧めていますか。",
+        "choices": [
+          "Use perovskite glass awnings across the entire commuter station",
+          "Propose only standard silicon panels and reinforce the curved canopy with steel",
+          "Combine standard silicon on the flat roof with a grant-funded perovskite pilot on the curved platform",
+          "Wait until perovskite warranties reach twenty-five years before bidding"
+        ],
+        "choices_ja": [
+          "通勤駅全体にペロブスカイトガラス庇を使用する",
+          "標準シリコンパネルのみを提案し曲面キャノピーを鋼鉄で補強する",
+          "平屋根に標準シリコンを載せ曲面ホームに助成金活用のペロブスカイト試験区画を組み合わせる",
+          "ペロブスカイトの保証が25年に達するまで入札を見送る"
+        ],
+        "answer": 3,
+        "explanation": "男性は「平屋根の切符売場に標準シリコン、東口曲面ホームには国の助成金を活用したペロブスカイトガラスの試験区画を組み合わせるハイブリッド提案（a hybrid bid）」を勧めている。",
+        "key_vocab": [
+          {
+            "en": "balk at",
+            "ja": "〜に二の足を踏む、しり込みする",
+            "pos": "句動詞"
+          },
+          {
+            "en": "canopy",
+            "ja": "キャノピー、天蓋、大きな庇",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you watch that wildlife documentary about New Caledonian crows last night, Sofia?",
+            "ja": "ソフィア、昨夜やっていたニューカレドニアカラスの野生生物ドキュメンタリー観た？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I did! Watching a crow slot two short sticks together to reach a snack inside a clear box completely blew my mind.",
+            "ja": "観たわ！カラスが2本の短い棒をはめ合わせて透明な箱の中のおやつを取る場面には完全に度肝を抜かれたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Same here—though my roommate argued the bird probably stumbled onto the trick by random trial and error.",
+            "ja": "僕もだよ。ただルームメイトは、鳥はたぶん偶然の試行錯誤でその仕掛けにぶつかっただけじゃないかと言っていたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The researchers actually addressed that! When they swapped out the box for a wider one requiring three connected pieces, the same crow inspected the gap first and assembled the longer rod on the very first attempt without random poking.",
+            "ja": "研究者たちはまさにその点も検証していたのよ！3本つなぐ必要があるもっと広い箱に入れ替えたとき、同じカラスが最初に隙間を観察してから、無作為につつくことなく最初の1回目で長い棒を組み立てたんですって。"
+          }
+        ],
+        "question": "How did researchers rule out purely random trial and error in the crow experiment?",
+        "question_ja": "カラスの実験で、研究者たちは純粋な偶然の試行錯誤をどのように否定しましたか。",
+        "choices": [
+          "By observing the crow inspect a wider gap and assemble a three-piece tool on its first try",
+          "By showing that wild crows never use sticks longer than one piece",
+          "By training the crow for six months inside an opaque wooden chamber",
+          "By replacing the sticks with pandanus leaves from the bird's native island"
+        ],
+        "choices_ja": [
+          "カラスがより広い隙間を観察し最初の試みで3本連結の道具を組み立てるのを観察したことで",
+          "野生のカラスは1本より長い棒を決して使わないことを示したことで",
+          "不透明な木箱の中でカラスを6か月間訓練したことで",
+          "棒をカラスの故郷の島のパンダナスの葉に置き換えたことで"
+        ],
+        "answer": 1,
+        "explanation": "3本つなぐ必要があるさらに広い箱に変えた際、「最初に隙間を観察し、無作為につつくことなく初回で長い棒を組み立てた（inspected the gap first and assembled the longer rod on the very first attempt）」ことで偶然の試行錯誤を否定した。",
+        "key_vocab": [
+          {
+            "en": "stumble onto",
+            "ja": "偶然見つける、たまたま行き当たる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "blow someone's mind",
+            "ja": "人を非常に驚かせる、度肝を抜く",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Marcus, are we still hosting our design team's brainstorming retreat at the downtown co-working loft on Friday?",
+            "ja": "マーカス、金曜日のデザインチームのブレインストーミング合宿は中心街のコワーキングロフトで開く予定のままでいいの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, I had to switch venues this morning. The city started jackhammering water mains right outside that loft yesterday, and the noise carries straight through their single-pane windows.",
+            "ja": "実は今朝会場を変更しなきゃならなくなったんだ。昨日市がそのロフトのすぐ外で水道管の削岩工事を始めて、単板ガラスの窓を騒音がそのまま突き抜けてくるんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good catch! Where are we meeting instead?",
+            "ja": "よく気づいたね！代わりにどこで集まるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I booked the garden conference suite at the Botanical Conservatory—it's ten minutes farther by subway, yet completely sound-insulated and even includes a quiet patio for breakout lunches.",
+            "ja": "植物園のガーデン会議スイートを予約したよ。地下鉄で10分遠いけど完全に防音されていて、分科ランチ用の静かな中庭まで付いているんだ。"
+          }
+        ],
+        "question": "Why did Marcus change the venue for Friday's retreat?",
+        "question_ja": "マーカスが金曜日の合宿会場を変更したのはなぜですか。",
+        "choices": [
+          "The downtown loft double-booked the room for another company.",
+          "Street construction noise outside the loft was too loud through its windows.",
+          "The Botanical Conservatory offered a cheaper lunch catering menu.",
+          "Several design team members live closer to the Botanical Conservatory."
+        ],
+        "choices_ja": [
+          "中心街のロフトが他社と部屋の予約を重複させてしまったから。",
+          "ロフト外の道路工事騒音が窓を通してうるさすぎたから。",
+          "植物園のほうが安いランチケータリングメニューを提供していたから。",
+          "デザインチームの複数メンバーが植物園の近くに住んでいるから。"
+        ],
+        "answer": 2,
+        "explanation": "ロフトのすぐ外で市の水道管削岩工事が始まり、単板ガラス窓を騒音がそのまま突き抜ける（noise carries straight through their single-pane windows）ため会場を植物園へ変更した。",
+        "key_vocab": [
+          {
+            "en": "jackhammer",
+            "ja": "削岩機で掘削する",
+            "pos": "動詞"
+          },
+          {
+            "en": "single-pane",
+            "ja": "単板（1枚）ガラスの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good afternoon. I'm calling about the micro-credential certificate in industrial heat-pump diagnostics offered by your vocational college.",
+            "ja": "こんにちは。貴校の専門学校が提供している産業用ヒートポンプ診断のマイクロクレデンシャル認定講座についてお電話しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Certainly! Our next twelve-week evening cohort starts May fifth and meets Tuesdays and Thursdays from six thirty to nine.",
+            "ja": "承知いたしました。次の12週間夜間コースは5月5日開始で、火曜・木曜の午後6時30分から9時まで開講します。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That fits my shift schedule nicely. Do I need an electrical engineering degree to enroll?",
+            "ja": "私のシフト日程にうまく合いますね。受講するのに電気工学の学位が必要ですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all—we designed it specifically for mid-career technicians. You simply need either two years of general factory maintenance experience or completion of our free one-Saturday basic wiring refresher.",
+            "ja": "まったく不要です。中堅技術者向けに特化して設計していますから。一般工場保守の実務経験2年以上、あるいは当校の無料・土曜1日完結の基礎配線復習講座の修了のどちらかがあれば大丈夫です。"
+          }
+        ],
+        "question": "Who is eligible to enroll in the heat-pump diagnostics course?",
+        "question_ja": "ヒートポンプ診断コースを受講できるのはどのような人ですか。",
+        "choices": [
+          "Only applicants holding a four-year electrical engineering degree",
+          "Current heat-pump manufacturers sponsored by an energy utility",
+          "Full-time university students who can attend weekday morning classes",
+          "Anyone with two years of factory maintenance experience or who takes the free Saturday refresher"
+        ],
+        "choices_ja": [
+          "4年制電気工学学位を持つ出願者のみ",
+          "電力会社から推薦された現役のヒートポンプ製造業者",
+          "平日午前の授業に出席できる全日制大学生",
+          "2年以上の工場保守経験があるか無料の土曜復習講座を修了した人"
+        ],
+        "answer": 4,
+        "explanation": "学位は不要で、「一般工場保守経験2年以上」または「無料の土曜1日基礎配線復習講座の修了」のどちらかがあれば受講可能と説明されている。",
+        "key_vocab": [
+          {
+            "en": "cohort",
+            "ja": "同期生グループ、開講期生",
+            "pos": "名詞"
+          },
+          {
+            "en": "refresher",
+            "ja": "復習講座、再習得コース",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how early the blackbirds in our city park have started singing lately? I heard one outside my window at four thirty this morning.",
+            "ja": "最近、市の公園のクロウタドリがどれだけ早く鳴き始めているか気づいた？今朝4時半に窓の外で聞こえたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I read a biology study about that! Urban songbirds often shift their dawn chorus earlier—and sing at noticeably higher pitches—than rural birds of the exact same species.",
+            "ja": "それについての生物学研究を読んだよ！都市の鳴禽類は、まったく同じ種の農村の鳥より夜明けの合唱を早めて、しかもはっきり高い音程で歌うことが多いんだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Is that because of bright streetlights keeping them awake?",
+            "ja": "明るい街灯のせいで目が覚めているからなの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Streetlights play a role in waking them early, yes, but the higher pitch is specifically an acoustic adaptation so their mating calls aren't drowned out by low-frequency morning traffic rumble.",
+            "ja": "早く目覚めるのには街灯も一因だけど、音程が高くなるのは具体的には、朝の低周波な交通轟音に求愛の鳴き声がかき消されないための音響的適応なんだよ。"
+          }
+        ],
+        "question": "According to the man, why do urban songbirds sing at a higher pitch than rural birds?",
+        "question_ja": "男性によると、都市の鳴禽類が農村の鳥より高い音程で歌うのはなぜですか。",
+        "choices": [
+          "Bright park streetlights stimulate higher vocal energy at dawn.",
+          "Urban birds imitate the high chimes of commuter trains and crosswalks.",
+          "Higher-pitched songs cut above low-frequency urban traffic noise.",
+          "Warmer city temperatures alter the shape of songbirds' vocal tracts."
+        ],
+        "choices_ja": [
+          "明るい公園の街灯が夜明けに高い発声エネルギーを刺激するから。",
+          "都市の鳥が通勤電車や横断歩道の高いチャイム音を模倣するから。",
+          "高い音程のさえずりのほうが低周波の都市交通騒音にかき消されにくいから。",
+          "都市の暖かい気温が鳴禽類の発声器官の形を変えるから。"
+        ],
+        "answer": 3,
+        "explanation": "街灯は早起きの一因だが、音程を高くするのは「低周波の朝の交通轟音に求愛の鳴き声がかき消されないための音響的適応（so their mating calls aren't drowned out by low-frequency morning traffic rumble）」と説明されている。",
+        "key_vocab": [
+          {
+            "en": "drown out",
+            "ja": "（他の音を）かき消す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "mating call",
+            "ja": "求愛の鳴き声",
+            "pos": "名詞句"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, did our HR department finish surveying employees who completed last year's AI workflow training?",
+            "ja": "クレア、人事部は昨年のAI業務フロー研修を修了した社員への追跡調査を終えたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes—we just compiled the six-month follow-up numbers, and they're pretty eye-opening.",
+            "ja": "ええ、ちょうど6か月後の追跡数値をまとめたところなんだけど、かなり目を見張る結果よ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me guess: everyone loved the workshop, then went straight back to their old spreadsheets?",
+            "ja": "当ててみようか。みんなワークショップは大絶賛したのに、結局すぐ元のスプレッドシートへ戻ったんだろ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only in departments where managers didn't attend! In the three teams whose supervisors joined the practice labs and adjusted weekly targets during the first month, over eighty percent of staff are still using the new tools daily.",
+            "ja": "管理職が参加しなかった部署だけね！上司も実習に参加して最初の1か月間の週次目標を調整した3チームでは、80％以上の社員が今も毎日新ツールを使っているわ。"
+          }
+        ],
+        "question": "What made the biggest difference in whether employees kept using the new AI tools?",
+        "question_ja": "社員が新しいAIツールを使い続けるかどうかで最も大きな違いを生んだ要因は何ですか。",
+        "choices": [
+          "Having team supervisors participate and adjust early workload targets",
+          "Offering cash bonuses to staff who finished the workshop fastest",
+          "Replacing all older spreadsheet software immediately after the class",
+          "Requiring employees to retake the AI workshop every six months"
+        ],
+        "choices_ja": [
+          "チーム上司も実習に参加し初期の業務目標を調整したこと",
+          "ワークショップを最も早く終えた社員に現金ボーナスを出したこと",
+          "講座直後に古いスプレッドシートソフトをすべて撤去したこと",
+          "社員に6か月ごとにAIワークショップを再受講させたこと"
+        ],
+        "answer": 1,
+        "explanation": "上司も実習に参加して最初の1か月の週次目標を調整した3チームでは80％以上が毎日定着した（supervisors joined the practice labs and adjusted weekly targets）点が決定的な違いだった。",
+        "key_vocab": [
+          {
+            "en": "eye-opening",
+            "ja": "目を見張るような、ハッとさせられる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "follow-up",
+            "ja": "追跡調査、事後確認",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Quiet Porous Asphalt in European Cities",
+        "speaker_gender": "female",
+        "passage": "Contrary to popular belief, most noise coming from cars traveling faster than forty kilometers per hour does not come from engines or exhaust pipes—it comes from rubber tires slapping against dense road surfaces and compressing trapped air pockets. Even as cities transition toward quiet electric vehicles, tire-road friction remains a major acoustic headache on urban expressways. To tackle the sound directly at its source, European road engineers pioneered double-layer porous asphalt. Unlike conventional sealed tarmac, porous pavement contains roughly twenty percent interconnected air voids resembling a rigid stone sponge. As tires roll across it, compressed air escapes downward into the microscopic channels instead of popping outward as loud noise, slashing traffic volume by up to five decibels—roughly equivalent to cutting highway traffic in half. The catch is maintenance: dust and autumn leaves gradually clog the pores, requiring specialized high-pressure vacuum trucks twice a year to preserve its quiet performance.",
+        "passage_ja": "一般的な思い込みとは異なり、時速40キロを超えて走る自動車から出る騒音の大半はエンジンや排気管からではなく、ゴムタイヤが緻密な路面を叩いて閉じ込められた空気ポケットを圧縮する際に生じる。都市が静かな電気自動車へ移行しつつある現在でも、タイヤと路面の摩擦音は都市高速道路の大きな音響上の悩みであり続けている。音を発生源で直接抑えるため、ヨーロッパの道路技術者たちは二層式の多孔質アスファルトを開拓した。従来の密閉舗装とは異なり、多孔質舗装は硬い石のスポンジのように約20％の連通した空隙を含んでいる。タイヤが上を転がると、圧縮空気は大きな騒音となって外へ弾ける代わりに微細な流路へ下方へ逃げ、交通騒音を最大5デシベル――高速道路交通量をほぼ半減させるのと同等――削減する。難点は保守であり、砂塵や落ち葉が徐々に空隙を詰まらせるため、静音性能を保つには年2回の専用高圧吸引清掃車による洗浄が必要となる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why does switching to electric vehicles alone not eliminate highway traffic noise?",
+            "question_ja": "電気自動車への切り替えだけでは高速道路の交通騒音が解消されないのはなぜですか。",
+            "choices": [
+              "Electric batteries produce a loud hum at speeds above forty kilometers per hour.",
+              "Electric cars are banned from driving on double-layer porous asphalt.",
+              "Above moderate speeds, most noise comes from tire-road contact rather than engines.",
+              "Exhaust pipes on electric buses remain louder than diesel trucks."
+            ],
+            "choices_ja": [
+              "時速40キロ以上では電気バッテリーが大きなうなり音を発するから。",
+              "電気自動車は二層式多孔質アスファルトの走行を禁じられているから。",
+              "一定速度以上では騒音の大半がエンジンではなくタイヤと路面の接触から生じるから。",
+              "電動バスの排気管がディーゼルトラックよりうるさいままだから。"
+            ],
+            "answer": 3,
+            "explanation": "時速40キロを超えると騒音の大半はエンジンではなくタイヤと路面の摩擦・空気圧縮から生じるため、EV化してもタイヤ路面騒音は課題として残る。",
+            "key_vocab": [
+              {
+                "en": "tarmac",
+                "ja": "アスファルト舗装路面",
+                "pos": "名詞"
+              },
+              {
+                "en": "the catch",
+                "ja": "隠れた難点、落とし穴",
+                "pos": "名詞句"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What maintenance drawback is associated with porous asphalt?",
+            "question_ja": "多孔質アスファルトにはどのような保守上の難点がありますか。",
+            "choices": [
+              "It melts rapidly during mild European summers.",
+              "It wears down rubber car tires twice as fast as sealed tarmac.",
+              "It doubles the number of highway lanes needed for commuter cars.",
+              "Dirt and fallen leaves clog its air channels, requiring twice-yearly vacuum cleaning."
+            ],
+            "choices_ja": [
+              "穏やかなヨーロッパの夏に急速に溶けてしまうこと。",
+              "密閉舗装の2倍の速さで車のゴムタイヤを摩耗させること。",
+              "通勤車に必要な高速車線数が倍増してしまうこと。",
+              "砂塵や落ち葉が空隙を詰まらせるため年2回の吸引清掃が必要なこと。"
+            ],
+            "answer": 4,
+            "explanation": "「砂塵や落ち葉が徐々に空隙を詰まらせるため、静音性能を保つには年2回の専用高圧吸引清掃車が必要（dust and autumn leaves gradually clog the pores, requiring specialized high-pressure vacuum trucks twice a year）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "void",
+                "ja": "空隙、隙間",
+                "pos": "名詞"
+              },
+              {
+                "en": "clog",
+                "ja": "詰まらせる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Hook-Crafting Culture Among New Caledonian Crows",
+        "speaker_gender": "male",
+        "passage": "On the South Pacific island of New Caledonia, biologists have uncovered something once considered uniquely human: regional tool-making styles passed down across bird generations. Wild New Caledonian crows craft hooked probes from forked shrub twigs to fish plump beetle grubs out of narrow tree crevices. Remarkably, slow-motion field videos show that crafting a functional hook takes up to ten distinct manufacturing steps—snipping off a side branch, stripping bark cleanly with the beak, and sculpting a tiny curved barb at the tip. Even more intriguing, crows living in different valleys of the same island consistently favor different leaf-cutting templates—some cutting wide straight strips, others producing intricate stepped shapes. Because young crows trail their parents for over a year, observing and practicing with discarded tools, researchers believe these valley-by-valley variations represent genuine cumulative animal culture.",
+        "passage_ja": "南太平洋のニューカレドニア島で、生物学者たちはかつて人間固有と考えられていた現象――鳥の世代を超えて受け継がれる地域的な道具製作様式――を発見した。野生のニューカレドニアカラスは、細い樹木の割れ目から丸々とした甲虫の幼虫を釣り出すため、二股の低木小枝から鉤付き探り棒を作る。驚くべきことに、スローモーション野外映像は機能的な鉤を作るのに最大10もの異なる加工工程――脇枝を切り落とし、くちばしで樹皮をきれいに剥ぎ、先端に極小の曲がった返しを削り出す――を要することを示している。さらに興味深いことに、同じ島の異なる渓谷に暮らすカラスは一貫して異なる葉の切り抜き型を好む。幅広い直線片を切る集団もいれば、複雑な階段状を作る集団もある。幼鳥は1年以上親に付き添い、使い捨てられた道具を観察・練習するため、研究者たちは渓谷ごとの差異が真の累積的動物文化を表していると考えている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What evidence suggests that New Caledonian crows possess regional 'cultures'?",
+            "question_ja": "ニューカレドニアカラスが地域的な「文化」を持つことを示唆する証拠は何ですか。",
+            "choices": [
+              "Crows in different valleys consistently craft distinct leaf-tool shapes passed to offspring.",
+              "Adult crows migrate between South Pacific islands to trade hooked twigs.",
+              "Every crow across the entire island uses the exact same wide straight template.",
+              "Young crows craft ten-step hooks automatically without ever watching their parents."
+            ],
+            "choices_ja": [
+              "異なる渓谷のカラスが一貫して異なる葉道具の型を作り子孫へ伝えていること。",
+              "成鳥カラスが鉤付き小枝を交換するため南太平洋の島々を渡り歩くこと。",
+              "島全体のすべてのカラスがまったく同じ幅広い直線型を使っていること。",
+              "幼鳥が親を一度も観察せず自動的に10工程の鉤を作れること。"
+            ],
+            "answer": 1,
+            "explanation": "同じ島の異なる渓谷ごとに一貫して異なる葉の切り抜き型を好み、幼鳥が1年以上親に付いて観察・練習して受け継ぐ点が地域文化の証拠とされている。",
+            "key_vocab": [
+              {
+                "en": "crevice",
+                "ja": "（岩や木の）狭い割れ目、隙間",
+                "pos": "名詞"
+              },
+              {
+                "en": "barb",
+                "ja": "（釣り針などの）返し、鉤爪",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "How do juvenile crows acquire their local tool-making style?",
+            "question_ja": "幼鳥カラスはどのようにして地元の道具製作様式を習得しますか。",
+            "choices": [
+              "By watching slow-motion training videos inside aviary cages",
+              "By following their parents for over a year and practicing with discarded tools",
+              "By stealing sculpted probes from adult birds of neighboring valleys",
+              "By instinctively shaping bark strips within days of hatching"
+            ],
+            "choices_ja": [
+              "鳥舎の檻の中でスローモーション訓練映像を観ることによって",
+              "1年以上親に付き添い使い捨てられた道具で練習することによって",
+              "隣の渓谷の成鳥から削り出した探り棒を盗むことによって",
+              "孵化から数日以内に本能的に樹皮片を形作ることによって"
+            ],
+            "answer": 2,
+            "explanation": "「幼鳥は1年以上親に付き添い、使い捨てられた道具を観察・練習する（trail their parents for over a year, observing and practicing with discarded tools）」と述べている。",
+            "key_vocab": [
+              {
+                "en": "trail",
+                "ja": "後ろをついて歩く、追跡する",
+                "pos": "動詞"
+              },
+              {
+                "en": "plump",
+                "ja": "丸々と太った",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Transparent Solar Windows in High-Rise Architecture",
+        "speaker_gender": "female",
+        "passage": "In densely packed metropolises like Tokyo, Seoul, or Manhattan, towering skyscrapers offer tiny rooftop footprints relative to their vast electricity consumption, making conventional rooftop solar panels insufficient to power the building beneath them. However, skyscrapers do possess enormous vertical surface area—millions of square meters of glass windows. Materials engineers are now perfecting transparent and tinted perovskite solar glazing that turns ordinary office facades into quiet power plants. By tuning the crystal chemistry to absorb invisible ultraviolet and near-infrared rays while allowing visible daylight to pass smoothly into office rooms, these windows generate clean electricity without turning workspaces dark. Even better, blocking infrared heat rays simultaneously slashes summer air-conditioning demand. While transparent solar glass yields lower efficiency per square meter than opaque rooftop arrays, covering an entire forty-story glass tower can offset a substantial share of its daily lighting and elevator load.",
+        "passage_ja": "東京、ソウル、マンハッタンのような人口密集大都市では、そびえ立つ超高層ビルは膨大な電力消費量に比べて屋上面積が極めて小さく、従来の屋上シリコンパネルでは建物全体の電力を賄うのに不十分である。しかし高層ビルには膨大な垂直表面積――何百万平方メートルものガラス窓――がある。材料工学者たちは現在、通常のオフィス外装を静かな発電所へ変える透明および着色ペロブスカイト太陽電池ガラスを完成させつつある。可視光線をオフィス室内へ滑らかに通しつつ目に見えない紫外線と近赤外線を吸収するよう結晶化学を調整することで、これらの窓は執務空間を暗くせずにクリーン電力を生み出す。さらに良いことに、赤外線熱線を遮断することで夏の冷房需要も同時に削減できる。透明太陽電池ガラスは不透明な屋上パネルより単位面積あたりの効率は低いものの、40階建てガラス張りのタワー全体を覆えば日々の照明やエレベーター負荷のかなりの割合を相殺できる。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How do transparent perovskite windows generate electricity without darkening indoor offices?",
+            "question_ja": "透明ペロブスカイト窓はどのようにしてオフィス室内を暗くせずに発電していますか。",
+            "choices": [
+              "By capturing invisible ultraviolet and near-infrared light while letting visible daylight through",
+              "By installing opaque silicon strips inside elevator shafts instead of windows",
+              "By reflecting all natural sunlight outward and running LED ceiling lamps",
+              "By absorbing indoor desk-lamp light during evening office hours"
+            ],
+            "choices_ja": [
+              "可視光線を通しつつ目に見えない紫外線と近赤外線を吸収することによって",
+              "窓の代わりにエレベーター昇降路内部に不透明シリコン帯を設置することによって",
+              "すべての自然太陽光を外へ反射し天井のLEDランプを点灯させることによって",
+              "夜間執務時間中に室内のデスクランプ光を吸収することによって"
+            ],
+            "answer": 1,
+            "explanation": "「可視光線を滑らかに室内へ通しながら、目に見えない紫外線と近赤外線を吸収するよう結晶化学を調整する（absorb invisible ultraviolet and near-infrared rays while allowing visible daylight to pass smoothly）」仕組みである。",
+            "key_vocab": [
+              {
+                "en": "glazing",
+                "ja": "（建築の）ガラス張り、窓ガラス材",
+                "pos": "名詞"
+              },
+              {
+                "en": "facade",
+                "ja": "（建物の）正面外観、ファサード",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What secondary energy benefit do these windows provide during hot summer months?",
+            "question_ja": "暑い夏期にこれらの窓はどのような副次的な省エネ効果をもたらしますか。",
+            "choices": [
+              "They store rainwater along skyscraper walls to cool elevator motors.",
+              "They automatically open glass vents whenever outdoor wind rises.",
+              "Blocking infrared heat rays reduces the building's air-conditioning demand.",
+              "They double the power conversion efficiency of rooftop silicon panels."
+            ],
+            "choices_ja": [
+              "エレベーターモーターを冷やすため高層ビルの壁沿いに雨水を貯める。",
+              "屋外の風が強まると自動的にガラス換気口を開く。",
+              "赤外線熱線を遮断することで建物の冷房需要を削減する。",
+              "屋上シリコンパネルの電力変換効率を倍増させる。"
+            ],
+            "answer": 3,
+            "explanation": "「赤外線熱線を遮断することで同時に夏の冷房需要を大幅に削減する（blocking infrared heat rays simultaneously slashes summer air-conditioning demand）」と説明されている。",
+            "key_vocab": [
+              {
+                "en": "slash",
+                "ja": "大幅に削減する",
+                "pos": "動詞"
+              },
+              {
+                "en": "offset",
+                "ja": "相殺する、埋め合わせる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Micro-Credentials for Mid-Career Workers",
+        "speaker_gender": "male",
+        "passage": "When workers in their thirties or forties face automation in their industry, returning to university full-time for a four-year degree is rarely realistic given mortgages, childcare, and full-time jobs. To bridge this gap, technical institutes and industry consortia are rapidly expanding \"micro-credentials\"—focused, competency-based certificates earned in six to sixteen weeks covering a single high-demand skill, such as industrial robotics calibration, cloud cybersecurity auditing, or solar battery diagnostics. Unlike traditional lecture courses graded by multiple-choice exams, credible micro-credentials require learners to demonstrate real tasks on industry-standard equipment and are co-designed directly with regional hiring managers. Labor-market studies show that stackable micro-credentials—which workers can accumulate gradually into an associate diploma—dramatically boost completion rates and wage mobility, provided employers verify them in digital hiring systems rather than filtering applicants strictly by four-year university diplomas.",
+        "passage_ja": "30代や40代の労働者が所属産業の自動化に直面したとき、住宅ローンや育児、フルタイム勤務を抱えながら4年制学位のために大学へ全日制で戻ることはめったに現実的ではない。この隔たりを埋めるため、専門教育機関や産業コンソーシアムは「マイクロクレデンシャル」――産業ロボット較正、クラウドサイバーセキュリティ監査、太陽電池診断など需要の高い単一技能を6〜16週間で習得する能力実証型の短期認定資格――を急速に拡充している。多肢選択試験で採点される従来の講義科目と異なり、信頼できるマイクロクレデンシャルは学習者が業界標準機器上で実際の作業を実演することを求め、地域の採用担当者と直接共同設計される。労働市場研究によれば、段階的に積み上げて準学士号へつなげられる「積み上げ型マイクロクレデンシャル」は、雇用主が4年制大学卒業証書だけで応募者を機械的に選別せずデジタル採用システムで正当評価する限り、修了率と賃金上昇を大きく高めるという。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "How do credible micro-credentials differ from traditional university lecture courses?",
+            "question_ja": "信頼できるマイクロクレデンシャルは従来の大学講義科目とどう異なりますか。",
+            "choices": [
+              "They require four years of full-time campus attendance without exams.",
+              "They assess practical skills on industry equipment and are co-designed with employers.",
+              "They are graded solely by automated multiple-choice tests online.",
+              "They prohibit mid-career adults from applying toward an associate diploma."
+            ],
+            "choices_ja": [
+              "試験なしで4年間の全日制通学を必要とする。",
+              "業界標準機器での実践技能を評価し雇用主と共同設計されている。",
+              "オンラインの自動多肢選択テストのみで採点される。",
+              "中堅成人が準学士号へ単位充当することを禁じている。"
+            ],
+            "answer": 2,
+            "explanation": "従来の多肢選択試験型講義と異なり、「業界標準機器で実務作業を実演して評価され、地域採用担当者と直接共同設計される（demonstrate real tasks on industry-standard equipment and are co-designed directly with regional hiring managers）」点が異なる。",
+            "key_vocab": [
+              {
+                "en": "competency-based",
+                "ja": "実務能力実証型の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "stackable",
+                "ja": "段階的に積み上げ可能な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What condition must employers meet for micro-credentials to boost workers' wage mobility?",
+            "question_ja": "マイクロクレデンシャルが労働者の賃金上昇につながるためには、雇用主がどの条件を満たす必要がありますか。",
+            "choices": [
+              "Pay employees' monthly mortgages during the sixteen-week program",
+              "Limit micro-credentials exclusively to workers under age thirty",
+              "Replace all technical institutes with in-house software courses",
+              "Recognize verified digital certificates rather than screening solely by four-year degrees"
+            ],
+            "choices_ja": [
+              "16週間の講座期間中に社員の毎月の住宅ローンを肩代わりすること",
+              "マイクロクレデンシャルを30歳未満の労働者のみに限定すること",
+              "すべての専門教育機関を社内ソフトウェア講座へ置き換えること",
+              "4年制学位だけで機械選別せず検証済みデジタル資格を正当評価すること"
+            ],
+            "answer": 4,
+            "explanation": "最終文で「雇用主が4年制大学卒業証書だけで厳格に応募者をふるい落とすのではなく、デジタル採用システムで資格を正当に確認する限り（provided employers verify them in digital hiring systems rather than filtering applicants strictly by four-year university diplomas）」と条件付けている。",
+            "key_vocab": [
+              {
+                "en": "wage mobility",
+                "ja": "賃金上昇の機会・流動性",
+                "pos": "名詞句"
+              },
+              {
+                "en": "screen",
+                "ja": "（応募者を）ふるい分ける、審査する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "How Urban Noise Alters Wildlife Communication",
+        "speaker_gender": "female",
+        "passage": "Urban noise pollution affects far more than human blood pressure; it is rapidly reshaping how wildlife communicates across metropolitan parks and waterways. Many songbirds, frogs, and even harbor-dwelling dolphins rely on delicate acoustic signals to attract mates, defend territory, and warn offspring of approaching predators. Because traffic engines and cargo ships generate a continuous wall of low-frequency rumble, animals that vocalize in lower registers suddenly find their calls masked. Field recordings reveal striking short-term behavioral shifts: European robins and great tits in noisy districts sing at higher pitches, project louder notes, or shift their territorial songs into the quieter pre-dawn hours before commuter rush hour begins. Yet bioacoustics researchers warn that these adaptations come at a hidden biological cost—singing louder burns extra metabolic energy, while altered song frequencies can make males less attractive to females accustomed to traditional acoustic cues.",
+        "passage_ja": "都市の騒音公害は人間の血圧に留まらず、大都市圏の公園や水路における野生生物のコミュニケーションのあり方を急速に変容させている。多くの鳴禽類、カエル、さらには港湾付近に棲むイルカまでもが、配偶者の誘引、縄張りの防衛、接近する捕食者の警告を繊細な音響信号に頼っている。交通機関のエンジンや貨物船が低周波轟音の絶え間ない壁を作り出すため、低い音域で鳴く動物は突如として自分の鳴き声が覆い隠されてしまう。野外録音は顕著な短期的行動変化を明らかにしている。騒がしい地区のヨーロッパコマドリやシジュウカラはより高い音程で歌い、より大きな声を発し、あるいは通勤ラッシュが始まる前の静かな夜明け前へと縄張り宣言の歌をずらしている。しかし生物音響学研究者は、これらの適応には隠れた生物学的コストが伴うと警告する。大声で歌えば余分な代謝エネルギーを消費し、音程が変わった歌は従来の音響手がかりに慣れたメスにとって魅力を低下させかねないのである。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "How have songbirds in noisy city districts adjusted their vocal behavior?",
+            "question_ja": "騒がしい都市地区の鳴禽類は発声行動をどのように調整していますか。",
+            "choices": [
+              "They stopped singing completely during spring breeding seasons.",
+              "They migrate away from metropolitan parks every morning before dawn.",
+              "They mimic the low-frequency engine rumble of cargo trucks.",
+              "They sing at higher pitches, louder volumes, or earlier before rush hour."
+            ],
+            "choices_ja": [
+              "春の繁殖期にさえずるのを完全にやめた。",
+              "毎朝夜明け前に大都市の公園から遠くへ移動している。",
+              "貨物トラックの低周波エンジン轟音を模倣している。",
+              "より高い音程や大きな声で歌ったり、ラッシュ前の早朝へ時間帯をずらしたりしている。"
+            ],
+            "answer": 4,
+            "explanation": "騒がしい地区の鳥は「より高い音程で歌い、より大声で発声し、通勤ラッシュ前の静かな夜明け前へ歌う時間帯をずらす（sing at higher pitches, project louder notes, or shift their territorial songs into the quieter pre-dawn hours）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "register",
+                "ja": "音域、声域",
+                "pos": "名詞"
+              },
+              {
+                "en": "mask",
+                "ja": "（音などを）覆い隠す、かき消す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What hidden drawback of these vocal adaptations do bioacoustics researchers note?",
+            "question_ja": "生物音響学研究者はこれらの発声適応のどのような隠れた欠点を指摘していますか。",
+            "choices": [
+              "Higher-pitched calls attract harbor dolphins closer to city bridges.",
+              "Singing louder uses extra energy, and altered pitches may reduce mating appeal.",
+              "Pre-dawn singing wakes up city commuters and lowers human blood pressure.",
+              "Birds permanently lose the ability to hear approaching predators."
+            ],
+            "choices_ja": [
+              "高い音程の鳴き声が港のイルカを都市の橋の近くへ引き寄せること。",
+              "大声で歌うと余分なエネルギーを消費し、音程変化が求愛の魅力を下げ得ること。",
+              "夜明け前のさえずりが通勤者を起こし人間の血圧を下げること。",
+              "鳥が接近する捕食者の音を聞く能力を永久に失うこと。"
+            ],
+            "answer": 2,
+            "explanation": "最終文で「大声で歌えば余分な代謝エネルギーを消費し、変化した周波数は従来の音響手がかりに慣れたメスにとって魅力を低下させかねない（burns extra metabolic energy, while altered song frequencies can make males less attractive to females）」と警告している。",
+            "key_vocab": [
+              {
+                "en": "metabolic",
+                "ja": "代謝の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "territorial",
+                "ja": "縄張りの",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Shore Power and Acoustic Zoning at Busy Cargo Ports",
+        "speaker_gender": "male",
+        "passage": "Residents living in port cities often endure a persistent low-frequency drone overnight, even when coastal highways fall silent. The culprit is rarely cranes alone; berthed container ships routinely keep huge auxiliary diesel generators running twenty-four hours a day to power onboard refrigeration units, lighting, and crew quarters. Beyond emitting tons of nitrogen oxides, these throbbing shipboard engines transmit deep acoustic vibrations straight into shoreline neighborhoods. Leading ports from Rotterdam to Los Angeles are countering the problem through \"cold ironing\"—installing high-voltage onshore electrical plugs right along container berths so docked vessels can shut off their diesel generators and draw clean grid power instead. Paired with landscaped earthen noise berms separating cargo rail spurs from residential streets, shore-power mandates have cut waterfront nighttime noise dramatically while simultaneously improving harbor air quality for dockworkers and nearby families.",
+        "passage_ja": "港湾都市に暮らす住民は、沿岸の高速道路が静まり返った深夜でも絶え間ない低周波のうなり音に悩まされることが多い。原因はクレーンだけではなく、着岸中のコンテナ船が船内の冷凍設備、照明、乗組員居住区の電力を賄うため巨大な補助ディーゼル発電機を24時間稼働させ続けている点にある。大量の窒素酸化物を排出するだけでなく、これら脈打つ船内エンジンは深い音響振動を沿岸住宅街へ直接伝えてしまう。ロッテルダムからロサンゼルスに至る主要港湾は「陸電供給（コールド・アイロニング）」でこの問題に対処している――コンテナ岸壁沿いに高圧陸上電源プラグを設置し、停泊中の船舶がディーゼル発電機を停止して代わりにクリーンな陸上送電網から受電できるようにするのである。貨物引き込み線と住宅街を隔てる緑化土塁防音堤と相まって、陸電供給の義務化は港湾労働者と近隣家族の空気質を同時に改善しながら、ウォーターフロントの夜間騒音を劇的に削減している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why do berthed container ships traditionally produce a constant nighttime hum?",
+            "question_ja": "停泊中のコンテナ船が従来、夜間に絶え間ないうなり音を発していたのはなぜですか。",
+            "choices": [
+              "They run auxiliary diesel generators continuously to power onboard systems.",
+              "Their main propellers keep spinning overnight to fight harbor tides.",
+              "Cargo cranes operate exclusively between midnight and dawn.",
+              "High-voltage onshore plugs buzz loudly during humid nights."
+            ],
+            "choices_ja": [
+              "船内設備へ電力を供給するため補助ディーゼル発電機を常時稼働させるから。",
+              "港の潮流に対抗するため主プロペラが一晩中回り続けるから。",
+              "貨物クレーンが深夜から夜明けの間にのみ稼働するから。",
+              "湿度の高い夜に高圧陸上電源プラグが大きなうなり音を発するから。"
+            ],
+            "answer": 1,
+            "explanation": "「着岸中のコンテナ船が船内冷凍設備、照明、居住区の電力を賄うため巨大な補助ディーゼル発電機を24時間稼働させ続けている（keep huge auxiliary diesel generators running twenty-four hours a day）」ことが原因。",
+            "key_vocab": [
+              {
+                "en": "auxiliary",
+                "ja": "補助の、予備の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "drone",
+                "ja": "低く単調なうなり音",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How does 'cold ironing' reduce both noise and air pollution at major ports?",
+            "question_ja": "「コールド・アイロニング（陸電供給）」は主要港湾の騒音と大気汚染の双方をどのように削減しますか。",
+            "choices": [
+              "By relocating container berths ten kilometers offshore into deep water",
+              "By replacing refrigerated cargo containers with dry wooden crates",
+              "By allowing docked ships to turn off diesel engines and plug into onshore grid electricity",
+              "By planting tall coastal pine forests directly atop cargo rail tracks"
+            ],
+            "choices_ja": [
+              "コンテナ岸壁を沖合10キロの深海域へ移転することによって",
+              "冷凍貨物コンテナを乾燥木箱へ置き換えることによって",
+              "停泊船がディーゼル発電機を止めて陸上電力網へ接続できるようにすることによって",
+              "貨物線路の真上に背の高い沿岸マツ林を植えることによって"
+            ],
+            "answer": 3,
+            "explanation": "岸壁の高圧陸上電源プラグに接続することで「停泊船がディーゼル発電機を停止してクリーンな陸上送電網の電力を使える（shut off their diesel generators and draw clean grid power instead）」ため、騒音と窒素酸化物排出の双方を削減できる。",
+            "key_vocab": [
+              {
+                "en": "berm",
+                "ja": "土塁、防音・防護用の盛土",
+                "pos": "名詞"
+              },
+              {
+                "en": "berthed",
+                "ja": "着岸・停泊した",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a mid-career administrative clerk applying for your city's Subsidized Adult Reskilling Grant so you can take an evening robotics-maintenance certificate course starting next month. You have worked full-time in the city for four years.",
+        "situation_ja": "あなたは中堅の事務職員で、来月開講する夜間のロボット保守認定講座を受講するため、市の成人リスキリング補助金に応募しようとしています。市内で4年間フルタイム勤務しています。",
+        "question": "What must you do before enrolling in the course to receive the grant?",
+        "question_ja": "補助金を受け取るために、講座へ申し込む前に何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Municipal Workforce Reskilling Grant Hotline. Employed city residents who have worked at least two years may receive up to eighty percent tuition reimbursement for approved evening and weekend technical certificates. Please pay close attention to one strict funding condition: grants are NEVER issued retroactively for courses already paid for or started. Before registering directly with a vocational college, applicants must first book a twenty-minute online Career Eligibility Review with a municipal advisor and receive a written Pre-Approval Voucher Code. Once your voucher code is emailed—usually within three business days—you can enter it at the college checkout portal to lock in the reduced tuition rate.",
+        "announcement_ja": "市・労働力リスキリング補助金ホットラインへのお電話ありがとうございます。市内で2年以上就労している在住者は、認定された夜間・週末技術資格講座の受講料の最大80％の補助を受けられます。ただし厳格な支給条件が1つありますので十分ご注意ください。すでに支払い済み、または受講開始済みの講座に対して遡及して補助金が支給されることは一切ありません。専門学校へ直接申し込む前に、申請者はまず市アドバイザーとの20分間のオンライン「キャリア適格審査」を予約し、書面の事前承認バウチャーコードを受け取る必要があります。通常3営業日以内にメールで届くバウチャーコードを専門学校の決済画面で入力すると、割引受講料が確定します。",
+        "choices": [
+          "Enroll in the robotics course today and submit your tuition receipt next month.",
+          "Wait until you have completed five full years of work in the city.",
+          "Ask your current employer to pay the remaining twenty percent before calling the advisor.",
+          "Complete an online Career Eligibility Review first to obtain a Pre-Approval Voucher Code."
+        ],
+        "choices_ja": [
+          "今日ロボット講座へ申し込み、来月受講料の領収書を提出する。",
+          "市内での勤務期間が満5年に達するまで待つ。",
+          "アドバイザーに連絡する前に現在の勤務先へ残り20％の負担を依頼する。",
+          "まずオンラインのキャリア適格審査を受け、事前承認バウチャーコードを取得する。"
+        ],
+        "answer": 4,
+        "explanation": "支払済・開始済の講座への遡及支給は一切不可。専門学校へ申し込む前にまずオンラインのキャリア適格審査を受け、事前承認バウチャーコードを取得して決済時に入力する必要がある。",
+        "key_vocab": [
+          {
+            "en": "retroactively",
+            "ja": "遡及して、さかのぼって",
+            "pos": "副詞"
+          },
+          {
+            "en": "eligibility",
+            "ja": "受給資格、適格性",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You own an older apartment building near a commuter railway line and want to apply for the city's Quiet Windows Soundproofing Rebate. You plan to hire your brother-in-law, a general carpenter, to install double-glazed windows next month.",
+        "situation_ja": "あなたは通勤鉄道路線近くに古いアパートを所有しており、市の静音窓防音リベート（補助金）を申請したいと考えています。来月、一般大工である義兄に複層ガラス窓の取り付けを依頼する予定です。",
+        "question": "Why will your current plan NOT qualify for the city rebate unless you change it?",
+        "question_ja": "計画を変更しない限り現在の計画が市のリベート対象にならないのはなぜですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Residential Acoustic Insulation Rebate program line. Property owners located within three hundred meters of elevated railways or expressways may claim up to four thousand dollars per apartment unit toward upgrading single-pane glass to certified triple- or double-glazed acoustic windows. However, to guarantee airtight frame sealing—which accounts for over half of sound reduction—rebate funds apply exclusively to installations performed by acoustic contractors listed on our City Approved Installer Registry. Work completed by unlisted general carpenters or do-it-yourself renovations is automatically ineligible, even when certified glass panels are used. You can search registered acoustic installers by postal code on our Housing Department website.",
+        "announcement_ja": "住宅防音断熱リベート事業案内へようこそ。高架鉄道または高速道路から300メートル以内に位置する物件所有者は、単板ガラスを認定済みの3層または複層防音窓へ改修する際、1戸あたり最大4000ドルの補助を申請できます。ただし、防音効果の半分以上を左右する気密枠シールを保証するため、リベート資金は市の「認定施工業者登録簿」に記載された防音専門業者による施工のみに適用されます。認定ガラスパネルを使用していても、未登録の一般大工による施工やDIY改修は自動的に対象外となります。登録防音業者は住宅局ウェブサイトで郵便番号から検索できます。",
+        "choices": [
+          "Installations must be carried out by a contractor on the City Approved Installer Registry.",
+          "Double-glazed acoustic windows are no longer eligible—only triple-glazed glass qualifies.",
+          "Apartment buildings older than twenty years cannot receive acoustic rebates.",
+          "Only buildings located farther than three hundred meters from railways qualify."
+        ],
+        "choices_ja": [
+          "市の認定施工業者登録簿に載っている防音専門業者による施工が必須だから。",
+          "複層防音窓はもはや対象外であり3層ガラスのみが対象だから。",
+          "築20年を超えるアパートは防音リベートを受けられないから。",
+          "鉄道から300メートルより離れた建物だけが対象だから。"
+        ],
+        "answer": 1,
+        "explanation": "認定ガラスを使っても「市の認定施工業者登録簿に記載された防音専門業者（acoustic contractors listed on our City Approved Installer Registry）」以外の一般大工やDIY施工は自動的に対象外となる。",
+        "key_vocab": [
+          {
+            "en": "airtight",
+            "ja": "気密性の、空気を通さない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "ineligible",
+            "ja": "資格がない、対象外の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a small solar-installer visiting an industrial trade show tomorrow to inspect flexible perovskite roof films. You registered online as a General Trade Visitor, and you want to bring back physical film samples to test in your shop.",
+        "situation_ja": "あなたは小規模な太陽光施工業者で、明日開催される産業見本市で柔軟ペロブスカイト屋根フィルムを視察します。一般業界来場者としてオンライン登録しており、自店で試すための実物フィルム見本を持ち帰りたいと考えています。",
+        "question": "What should you do tomorrow to receive physical test samples?",
+        "question_ja": "明日、実物の試験見本を受け取るために何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Next-Gen Photovoltaics Expo visitor update. General Trade Visitor badges grant full access to exhibition halls and live installation demonstrations from ten a.m. to five p.m. Please note, however, that encapsulated perovskite sample kits contain trace laboratory materials subject to safety-handling disclosures and are therefore NOT handed out at open booth counters. Registered installers wishing to take home evaluation sample kits must attend one of the fifteen-minute Safety & Disposal Briefings held at the top of every hour in Annex Room C, present a valid contractor license number, and sign a recycling return agreement before collecting a sealed kit.",
+        "announcement_ja": "次世代太陽光発電エキスポ来場者案内へようこそ。一般業界来場者バッジで午前10時から午後5時まで展示ホールおよび実演施工すべてにご入場いただけます。ただし、封止ペロブスカイト見本キットには安全取扱開示対象の微量試験物質が含まれているため、一般ブースカウンターでは配布しておりませんのでご注意ください。評価用見本キットの持ち帰りを希望する登録施工業者は、別館C室で毎正時に開催される15分間の安全・廃棄説明会に参加し、有効な施工業者免許番号を提示のうえ、リサイクル返却同意書に署名してから密封キットをお受け取りください。",
+        "choices": [
+          "Pick up a sealed film sample kit directly at the main exhibition booth counter.",
+          "Attend an hourly briefing in Annex Room C, show your contractor license, and sign a return form.",
+          "Upgrade your General Trade Visitor badge to a Research Press pass at ten a.m.",
+          "Order the sample kits online afterward so you do not need to sign a recycling agreement."
+        ],
+        "choices_ja": [
+          "メイン展示ブースカウンターで直接密封フィルム見本キットを受け取る。",
+          "別館C室の毎正時説明会に参加し施工業者免許番号を提示して返却同意書に署名する。",
+          "午前10時に一般業界来場者バッジを研究報道パスへアップグレードする。",
+          "リサイクル同意書への署名を避けるため後でオンライン注文する。"
+        ],
+        "answer": 2,
+        "explanation": "一般ブースでは配布しておらず、別館C室で毎正時にある15分間の安全・廃棄説明会に参加し、有効な施工業者免許番号を提示し、リサイクル返却同意書に署名する必要がある。",
+        "key_vocab": [
+          {
+            "en": "disclosure",
+            "ja": "情報開示、告知",
+            "pos": "名詞"
+          },
+          {
+            "en": "at the top of every hour",
+            "ja": "毎正時に（10:00, 11:00など）",
+            "pos": "慣用句"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are an amateur nature photographer visiting a coastal marine sanctuary this Saturday to photograph wild sea otters using stone tools. You own a tripod with a long telephoto lens and a small camera drone.",
+        "situation_ja": "あなたはアマチュア自然写真家で、今週土曜日に石の道具を使う野生ラッコを撮影するため沿岸海洋保護区を訪れます。望遠レンズ付きの三脚と小型カメラドローンを持っています。",
+        "question": "What rules must you follow while photographing sea otters at the sanctuary?",
+        "question_ja": "保護区でラッコを撮影する際、どのような規則に従わなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Kelp Bay Marine Wildlife Sanctuary visitor line. Autumn is a wonderful season to observe sea otters foraging along our rocky coves from the elevated Bluff Overlook Trail. To prevent disturbing resting mothers and pups, visitors may use tripods and telephoto lenses from designated wooden viewing platforms, provided pathways remain clear for wheelchairs. However, all aerial drones—regardless of weight or quiet propellers—are strictly prohibited anywhere inside the sanctuary airspace because overhead silhouettes trigger predator panic among marine mammals and nesting seabirds. Photographers wishing to shoot from kayaks on the bay must maintain at least fifty meters of open water from any floating otter raft.",
+        "announcement_ja": "ケルプ湾海洋野生生物保護区ビジター案内へようこそ。秋は高台のブラフ展望トレイルから岩場の入り江で採餌するラッコを観察するのに絶好の季節です。休息中の母子ラッコを驚かせないため、車椅子通行路を塞がない限り指定木製展望デッキから三脚や望遠レンズをご使用いただけます。ただし、重さや静音プロペラの有無にかかわらず、上空の影が海洋哺乳類や営巣海鳥に捕食者パニックを引き起こすため、保護区空域内でのドローン飛行は一切厳禁です。また湾上でカヤックから撮影する写真家は、浮かんでいるラッコの群れから最低50メートルの間隔を保つ必要があります。",
+        "choices": [
+          "Fly your small quiet drone high above the Bluff Overlook Trail only.",
+          "Walk down onto the rocky coves to photograph resting otter pups closely.",
+          "Leave your drone unused and shoot with your tripod from designated viewing decks without blocking pathways.",
+          "Paddle within twenty meters of floating otters if you leave your tripod ashore."
+        ],
+        "choices_ja": [
+          "小型静音ドローンをブラフ展望トレイルの真上高くでのみ飛行させる。",
+          "休息中の子ラッコを間近で撮るため岩場の入り江へ降りる。",
+          "ドローンは使わず、通路を塞がないよう指定展望デッキから三脚で撮影する。",
+          "三脚を岸に置いておけば浮かぶラッコの20メートル以内まで漕ぎ寄る。"
+        ],
+        "answer": 3,
+        "explanation": "小型・静音でもドローン飛行は一切厳禁。三脚と望遠レンズは車椅子通路を塞がない範囲で指定木製展望デッキから使用可能。",
+        "key_vocab": [
+          {
+            "en": "forage",
+            "ja": "餌を探す、採餌する",
+            "pos": "動詞"
+          },
+          {
+            "en": "silhouette",
+            "ja": "影、シルエット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You operate a fleet of three refrigerated delivery vans supplying downtown restaurants. Because the city's new Zero-Noise Night Delivery rule takes effect next month, you want a special overnight permit for your existing diesel vans while waiting for your new electric vans to arrive in six months.",
+        "situation_ja": "あなたは中心街の飲食店へ納品する冷蔵配送バン3台を運行しています。来月から市の新しい「夜間無騒音配送規則」が施行されるため、6か月後に新型電動バンが納車されるまでの間、既存のディーゼルバン向けの特別夜間許可証を取得したいと考えています。",
+        "question": "What must you submit to qualify for a temporary six-month waiver?",
+        "question_ja": "6か月間の一時適用免除（猶予許可）を受けるには何を提出しなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "This is an operational notice from the Downtown Commercial Mobility Office. Beginning on the first of next month, commercial deliveries inside the Central Residential Ring between eleven p.m. and six a.m. will be restricted exclusively to certified zero-emission electric vehicles operating below sixty decibels. Recognizing current supply delays for commercial electric vans, the city offers a one-time six-month Transitional Diesel Waiver for small fleet operators. To qualify, you cannot simply file an intent letter; you must upload a signed dealership purchase order showing a confirmed delivery window for replacement electric vans, along with proof that your current diesel cooling units have passed a muffler inspection within the past ninety days.",
+        "announcement_ja": "中心街商業モビリティ局からの業務案内です。来月1日より、中央住宅環状地区内での午後11時から午前6時までの商業配送は、60デシベル未満で稼働する認定ゼロエミッション電気自動車のみに限定されます。商用電動バンの現在の供給遅延を踏まえ、市は小規模事業者向けに1回限り6か月間の「経過的ディーゼル猶予許可」を設けています。対象となるには単なる意向書では不可であり、代替電動バンの納車予定時期が明記された署名入り販売店発注書と、現行ディーゼル冷蔵ユニットが過去90日以内にマフラー点検に合格した証明書の双方をアップロードする必要があります。",
+        "choices": [
+          "A signed electric-van purchase order with delivery dates plus a recent muffler inspection certificate",
+          "A written letter stating your intention to buy electric vans later this year",
+          "Receipts proving your downtown restaurant clients operate after eleven p.m.",
+          "A temporary noise fine deposit refundable once your diesel vans are retired"
+        ],
+        "choices_ja": [
+          "納車時期明記の署名入り電動バン発注書と90日以内のマフラー点検合格証明書",
+          "今年後半に電動バンを購入する意向を記した書面",
+          "取引先の中心街飲食店が午後11時以降も営業している証明書",
+          "ディーゼルバン退役後に返金される一時騒音罰金保証金"
+        ],
+        "answer": 1,
+        "explanation": "単なる意向書では不可で、①納車時期が明記された署名入り販売店発注書、②現行ディーゼル冷蔵ユニットの過去90日以内のマフラー点検合格証明書、の2点のアップロードが必要。",
+        "key_vocab": [
+          {
+            "en": "waiver",
+            "ja": "適用免除、特例猶予",
+            "pos": "名詞"
+          },
+          {
+            "en": "purchase order",
+            "ja": "正式発注書",
+            "pos": "名詞句"
+          }
+        ]
+      }
+    ]
+  }
+}

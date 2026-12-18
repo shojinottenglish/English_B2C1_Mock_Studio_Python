@@ -1,0 +1,2318 @@
+{
+  "exam_id": "exam_13",
+  "exam_number": 13,
+  "title": "第13回 大学中級レベル英語 模擬試験",
+  "theme_tag": "地熱発電の可能性・共感の心理学とVR・古代ローマのコンクリート技術・抗生物質耐性菌問題",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Materials chemists used electron microscopy to (   ) their claim that microscopic lime clasts allow ancient Roman harbor walls to seal cracks automatically.",
+        "choices": [
+          "refute",
+          "conceal",
+          "substantiate",
+          "forfeit"
+        ],
+        "answer": 3,
+        "translation": "材料化学者たちは、微細な石灰粒が古代ローマの港湾壁のひび割れを自動修復させているという主張を実証するため、電子顕微鏡を用いた。",
+        "explanation": "substantiate は「（主張・仮説など）を証拠によって実証する、裏付ける」。電子顕微鏡で科学的仮説を実証する文脈に最適。refute（論駁する）、conceal（隠す）、forfeit（喪失する）は不適。",
+        "key_vocab": [
+          {
+            "en": "substantiate",
+            "ja": "実証する、裏付ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "microscopy",
+            "ja": "顕微鏡検査・観察",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "To slow the spread of drug-resistant bacteria, veterinary authorities moved to (   ) the routine use of preventive antibiotics in healthy poultry flocks.",
+        "choices": [
+          "amplify",
+          "sponsor",
+          "induce",
+          "curtail"
+        ],
+        "answer": 4,
+        "translation": "薬剤耐性菌の拡大を遅らせるため、獣医当局は健康な家禽群への予防的抗生物質の日常的使用を削減・抑制する措置に踏み切った。",
+        "explanation": "curtail は「（支出・権限・使用など）を削減する、制限する」。抗生物質の過剰使用を抑制する公衆衛生文脈に合致。amplify（増幅する）、sponsor（後援する）、induce（誘発する）は不適。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "削減する、抑制する",
+            "pos": "動詞"
+          },
+          {
+            "en": "poultry",
+            "ja": "家禽（鶏など）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Geothermal developers often struggle to (   ) the urgency of carbon-free baseload energy with local residents' fears about underground micro-tremors.",
+        "choices": [
+          "reconcile",
+          "dismantle",
+          "alienate",
+          "provoke"
+        ],
+        "answer": 1,
+        "translation": "地熱発電の開発業者は、脱炭素のベースロード電源の緊急性と、地下の微小地震に対する地域住民の不安とを両立・調和させるのに苦労することが多い。",
+        "explanation": "reconcile A with B は「AとBを両立させる、調和させる」。対立しがちな2つの要請を調整する重要動詞。dismantle（解体する）、alienate（疎外する）、provoke（挑発する）は不適。",
+        "key_vocab": [
+          {
+            "en": "reconcile",
+            "ja": "両立させる、調和させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "baseload",
+            "ja": "ベースロード（常時安定供給）の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Overprescribing broad-spectrum medications for viral colds can (   ) the effectiveness of life-saving hospital treatments over time.",
+        "choices": [
+          "validate",
+          "accelerate",
+          "fortify",
+          "undermine"
+        ],
+        "answer": 4,
+        "translation": "ウイルス性の風邪に広域スペクトル薬を過剰処方することは、時間とともに命を救う病院治療の有効性を損ない得る。",
+        "explanation": "undermine は「（信頼・効果・基盤など）を徐々に弱める、損なう」。耐性菌発生により治療効果を損なう文脈に最適。validate（妥当性を証明する）、fortify（強化する）、accelerate（加速する）は不適。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "徐々に損なう、弱体化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "overprescribe",
+            "ja": "過剰処方する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "A consortium of Nordic utilities agreed to (   ) a deep-drilling pilot project aimed at tapping superheated geothermal reservoirs five kilometers underground.",
+        "choices": [
+          "abandon",
+          "impede",
+          "spearhead",
+          "boycott"
+        ],
+        "answer": 3,
+        "translation": "北欧の電力会社コンソーシアムは、地下5キロメートルの超高温地熱貯留層を開発するための深部掘削実証計画を主導することに合意した。",
+        "explanation": "spearhead は「（計画・改革・運動など）の先頭に立つ、主導する」。大規模実証事業を牽引する文脈に合う。abandon（放棄する）、impede（妨げる）、boycott（ボイコットする）は不適。",
+        "key_vocab": [
+          {
+            "en": "spearhead",
+            "ja": "主導する、先頭に立つ",
+            "pos": "動詞"
+          },
+          {
+            "en": "reservoir",
+            "ja": "貯留層、貯水池",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Randomized clinical trials are essential to measure the real-world (   ) of virtual-reality empathy workshops compared with conventional classroom discussions.",
+        "choices": [
+          "hostility",
+          "apology",
+          "scarcity",
+          "efficacy"
+        ],
+        "answer": 4,
+        "translation": "無作為化臨床試験は、従来の教室討論と比較したVR共感ワークショップの実社会における有効性を測定するために不可欠である。",
+        "explanation": "efficacy は「（薬・治療・介入などの）有効性、効力」。臨床・心理学研究で頻出の大学レベル名詞。hostility（敵意）、apology（謝罪）、scarcity（不足）は不適。",
+        "key_vocab": [
+          {
+            "en": "efficacy",
+            "ja": "有効性、効力",
+            "pos": "名詞"
+          },
+          {
+            "en": "randomized",
+            "ja": "無作為化された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Public health nurses found that interactive perspective-taking simulations helped reduce social (   ) surrounding patients recovering from chronic mental illness.",
+        "choices": [
+          "stigma",
+          "prestige",
+          "remedy",
+          "surplus"
+        ],
+        "answer": 1,
+        "translation": "保健師たちは、双方向の視点取得シミュレーションが慢性的な精神疾患から回復中の患者を取り巻く社会的偏見・汚名を減らすのに役立つことを見出した。",
+        "explanation": "stigma は「社会的偏見、汚名、烙印」。reduce social stigma surrounding ... は医療・社会学の定番表現。prestige（威信）、remedy（治療法・解決策）、surplus（余剰）は不適。",
+        "key_vocab": [
+          {
+            "en": "stigma",
+            "ja": "社会的偏見、汚名",
+            "pos": "名詞"
+          },
+          {
+            "en": "perspective-taking",
+            "ja": "他者の視点に立つこと",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Rising global oil prices during the 1970s served as an unexpected (   ) for Iceland's rapid nationwide transition to geothermal district heating.",
+        "choices": [
+          "obstacle",
+          "verdict",
+          "burden",
+          "catalyst"
+        ],
+        "answer": 4,
+        "translation": "1970年代の世界的な原油価格高騰は、アイスランドが地熱地域暖房へ全国的に急速移行する思いがけない触媒（きっかけ）となった。",
+        "explanation": "catalyst は「触媒、変化を促すきっかけ」。serve as a catalyst for ...（〜の触媒となる）は重要コロケーション。obstacle（障害）、burden（負担）、verdict（評決）は不適。",
+        "key_vocab": [
+          {
+            "en": "catalyst",
+            "ja": "触媒、契機",
+            "pos": "名詞"
+          },
+          {
+            "en": "district heating",
+            "ja": "地域暖房",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Engineers shut down the injection well immediately after seismic monitors registered vibrations approaching the safety (   ) set by municipal regulators.",
+        "choices": [
+          "souvenir",
+          "dividend",
+          "threshold",
+          "monologue"
+        ],
+        "answer": 3,
+        "translation": "地震計が市規制当局の設定した安全基準値（閾値）に近づく振動を記録した直後、技術者たちは注水井を即座に停止した。",
+        "explanation": "threshold は「閾値（いきち）、基準値、限界点」。safety threshold（安全閾値）は科学・工学英語の定番。souvenir（土産）、dividend（配当）、monologue（独白）は不適。",
+        "key_vocab": [
+          {
+            "en": "threshold",
+            "ja": "閾値、基準値",
+            "pos": "名詞"
+          },
+          {
+            "en": "seismic",
+            "ja": "地震の、地殻振動の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Without effective antibiotics, even routine knee replacements and minor dental surgeries could carry life-threatening medical (   ).",
+        "choices": [
+          "compliments",
+          "decorations",
+          "shortcuts",
+          "ramifications"
+        ],
+        "answer": 4,
+        "translation": "有効な抗生物質がなければ、日常的な人工膝関節置換術や軽微な歯科手術でさえ命に関わる医学的波及影響（結果）をもたらしかねない。",
+        "explanation": "ramification（通常複数形 ramifications）は「（行為・事態が引き起こす重大な）波及影響、結果」。compliments（賛辞）、decorations（装飾）、shortcuts（近道）は不適。",
+        "key_vocab": [
+          {
+            "en": "ramification",
+            "ja": "波及影響、重大な結果",
+            "pos": "名詞"
+          },
+          {
+            "en": "life-threatening",
+            "ja": "命に関わる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because pharmaceutical pollution has become so (   ) in rivers near manufacturing hubs, resistant bacterial genes now appear even in remote coastal estuaries.",
+        "choices": [
+          "pervasive",
+          "negligible",
+          "sporadic",
+          "temporary"
+        ],
+        "answer": 1,
+        "translation": "製薬拠点付近の河川で医薬品汚染が極めて広く浸透してしまったため、耐性菌遺伝子は今や遠隔の沿岸河口域にまで現れている。",
+        "explanation": "pervasive は「広く浸透した、蔓延している」。汚染が広範囲に及んでいる文脈にぴったり。negligible（無視できるほどの）、sporadic（散発的な）、temporary（一時的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pervasive",
+            "ja": "広く浸透した、蔓延した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "estuary",
+            "ja": "河口、三角江",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Psychologists found that guided post-session reflection creates an emotional environment far more (   ) to lasting behavioral change than passive VR viewing alone.",
+        "choices": [
+          "hostile",
+          "immune",
+          "averse",
+          "conducive"
+        ],
+        "answer": 4,
+        "translation": "心理学者たちは、体験後の指導付き振り返りが、受動的なVR視聴単独よりも持続的な行動変容につながりやすい情緒的環境を生み出すことを発見した。",
+        "explanation": "conducive to ... は「〜に役立つ、〜を促しやすい、〜に適した」。心理学・教育論文の必須形容詞。hostile（敵対的な）、averse（嫌がる）、immune（免疫がある・影響を受けない）は不適。",
+        "key_vocab": [
+          {
+            "en": "conducive",
+            "ja": "〜を促す、〜に役立つ",
+            "pos": "形容詞"
+          },
+          {
+            "en": "reflection",
+            "ja": "振り返り、省察",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Contrary to the assumption that concrete is an (   ) inert stone once cured, Roman marine mortar continues reacting chemically with seawater for centuries.",
+        "choices": [
+          "fragile",
+          "elastic",
+          "immutable",
+          "edible"
+        ],
+        "answer": 3,
+        "translation": "硬化してしまえばコンクリートは不変で不活性な石であるという想定に反し、ローマの海洋モルタルは何世紀にもわたり海水と化学反応を続ける。",
+        "explanation": "immutable は「不変の、変わり得ない」。海水と反応し続ける事実との対比（Contrary to the assumption）に完璧に合う。fragile（もろい）、elastic（弾力ある）、edible（食用の）は不適。",
+        "key_vocab": [
+          {
+            "en": "immutable",
+            "ja": "不変の、変化しない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "inert",
+            "ja": "不活性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "To replicate Vitruvius's two-thousand-year-old recipe, civil engineers (   ) measured volcanic ash grain sizes and kiln temperatures before pouring test blocks.",
+        "choices": [
+          "hastily",
+          "vaguely",
+          "recklessly",
+          "meticulously"
+        ],
+        "answer": 4,
+        "translation": "ウィトルウィウスの2,000年前の配合を再現するため、土木技術者たちは試験ブロックを打設する前に火山灰の粒径と窯の温度を細心の注意を払って綿密に計測した。",
+        "explanation": "meticulously は「細心の注意を払って、綿密に」。精密な実験再現の文脈に最適。hastily（慌てて）、vaguely（曖昧に）、recklessly（無謀に）は不適。",
+        "key_vocab": [
+          {
+            "en": "meticulously",
+            "ja": "綿密に、細心の注意を払って",
+            "pos": "副詞"
+          },
+          {
+            "en": "kiln",
+            "ja": "窯（かま）、焼成炉",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Without sustained investment in novel antimicrobial classes, several frontline hospital drugs risk becoming clinically (   ) within the next two decades.",
+        "choices": [
+          "obsolete",
+          "abundant",
+          "lucrative",
+          "versatile"
+        ],
+        "answer": 1,
+        "translation": "新しい系統の抗菌薬への継続投資がなければ、第一線の病院用薬剤のいくつかは今後20年以内に臨床上時代遅れ（使い物にならない状態）になる恐れがある。",
+        "explanation": "obsolete は「時代遅れの、廃れた、使い物にならなくなった」。耐性菌によって薬が効かなくなる文脈に合う。abundant（豊富な）、lucrative（儲かる）、versatile（多用途の）は不適。",
+        "key_vocab": [
+          {
+            "en": "obsolete",
+            "ja": "時代遅れの、効力を失った",
+            "pos": "形容詞"
+          },
+          {
+            "en": "antimicrobial",
+            "ja": "抗菌の、抗菌薬",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "For decades, physicians relied on routine doses of penicillin to (   ) postoperative infections that had once proved fatal.",
+        "choices": [
+          "look up to",
+          "ward off",
+          "give in to",
+          "come down with"
+        ],
+        "answer": 2,
+        "translation": "何十年もの間、医師たちはかつて致命的だった術後感染症を防ぐためにペニシリンの定例投与に頼ってきた。",
+        "explanation": "ward off は「（病気・危険・攻撃など）を防ぐ、かわす、寄せ付けない」。感染症予防の文脈に最適。look up to（尊敬する）、give in to（屈する）、come down with（病気になる）は不適。",
+        "key_vocab": [
+          {
+            "en": "ward off",
+            "ja": "防ぐ、寄せ付けない",
+            "pos": "句動詞"
+          },
+          {
+            "en": "postoperative",
+            "ja": "術後の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Whether enhanced geothermal plants achieve nationwide deployment will largely (   ) how quickly engineers lower deep-rock drilling costs.",
+        "choices": [
+          "break away from",
+          "catch up on",
+          "hinge on",
+          "do away with"
+        ],
+        "answer": 3,
+        "translation": "次世代型地熱発電所が全国展開を達成できるかどうかは、技術者が深部岩盤の掘削コストをどれだけ速く下げられるかに大きくかかっている。",
+        "explanation": "hinge on は「〜次第である、〜にかかっている」（= depend crucially on）。Whether ... will largely hinge on ... は学術・報道英語の定番構文。break away from（離脱する）、catch up on（遅れを取り戻す）、do away with（廃止する）は不適。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜次第である、〜にかかっている",
+            "pos": "句動詞"
+          },
+          {
+            "en": "deployment",
+            "ja": "展開、導入",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Follow-up interviews conducted six months later did not fully (   ) early claims that a single ten-minute VR session permanently transforms social attitudes.",
+        "choices": [
+          "put off",
+          "run over",
+          "turn down",
+          "bear out"
+        ],
+        "answer": 4,
+        "translation": "6か月後に実施された追跡インタビューは、わずか10分間のVR体験1回で社会的態度が恒久的に変わるという初期の主張を完全には裏付けなかった。",
+        "explanation": "bear out は「（主張・予測・証言など）を裏付ける、正しいと証明する」。did not fully bear out early claims は研究結果の検証でよく使われる句動詞。put off（延期する）、run over（ひく・超過する）、turn down（断る）は不適。",
+        "key_vocab": [
+          {
+            "en": "bear out",
+            "ja": "（主張・理論を）裏付ける、証明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "follow-up",
+            "ja": "追跡の、継続調査の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Unlocking Earth's Heat Anywhere",
+        "paragraphs": [
+          "Solar panels and wind turbines have grown remarkably affordable, yet both generate electricity intermittently, forcing grid operators to invest heavily in giant battery farms or backup gas plants. Geothermal power offers an enticing complement: heat radiating steadily from Earth's interior can spin steam turbines twenty-four hours a day regardless of cloud cover or calm winds. Historically, however, conventional geothermal plants could only be built in geologically rare pockets—such as Iceland, Kenya's Rift Valley, or volcanic regions of Japan—where naturally fractured rock, underground water, and shallow magma chambers happen to coincide. Because most major cities sit far from tectonic hotspots, geothermal power has long ( 19 ) of global electricity supply.",
+          "A new generation of engineers aims to break that geographic constraint through Enhanced Geothermal Systems, or EGS. Borrowing directional drilling techniques perfected by the oil and gas industry, crews bore twin horizontal wells several kilometers down into dense, hot basement rock that exists beneath nearly every continent. High-pressure water is pumped down one well to open hairline fractures in the heated granite, circulates through the rock like water flowing through an underground radiator, and returns to the surface through a second well to drive clean turbines before looping back underground. ( 20 ), recent field pilots in Utah and Nevada have cut drilling times in half by adopting synthetic diamond drill bits and real-time thermal sensors.",
+          "Despite this momentum, EGS must still clear economic and social hurdles before scaling globally. Upfront exploration and deep drilling remain capital-intensive, making financing difficult compared with modular solar farms that start generating revenue within months. Furthermore, injecting pressurized water deep underground can occasionally trigger minor earthquakes, a risk that halted an earlier pilot project in Switzerland and continues to worry neighboring municipalities. Industry analysts note that transparent seismic monitoring and closed-loop designs—which circulate fluid inside sealed underground pipes without fracturing surrounding rock—could ( 21 ) and help geothermal evolve into a mainstream pillar of clean energy."
+        ],
+        "paragraph_translations": [
+          "太陽光パネルと風力タービンは驚くほど手頃な価格になったが、いずれも発電が間欠的であるため、電力網運営者は巨大蓄電池施設や予備のガス発電所への多額の投資を強いられている。地熱発電は魅力的な補完手段を提供する。地球内部から安定して放射される熱は、雲量や無風に関わらず1日24時間蒸気タービンを回せるからだ。しかし歴史的に、従来型の地熱発電所はアイスランドやケニア大地溝帯、日本の火山地域のように、自然の亀裂岩盤、地下水、浅いマグマ溜まりが偶然そろう地質学的に希少な場所しか建設できなかった。多くの大都市は地殻変動のホットスポットから遠く離れているため、地熱発電は長らく世界の電力供給のごくわずかな割合しか占めてこなかった。",
+          "新世代の技術者たちは、次世代地熱システム（EGS）によってその地理的制約を打ち破ろうとしている。石油・ガス産業で洗練された傾斜掘削技術を応用し、作業チームはほぼすべての大陸の下に存在する緻密で高温の基盤岩へ数キロメートルの深さまで2本の水平坑井を掘る。高圧水を1本目の井戸から圧入して高温の花崗岩に微細な亀裂を開き、地下のラジエーターを流れる水のように岩盤内を循環させ、2本目の井戸から地上へ戻してクリーンなタービンを回した後に再び地下へ還流させる。とりわけ、ユタ州やネバダ州での最近の実証試験では、人工ダイヤモンド製ドリルビットとリアルタイム温度センサーの導入により掘削時間が半減した。",
+          "こうした勢いにもかかわらず、EGSが世界規模で普及するには依然として経済的・社会的障壁を越える必要がある。初期探査と深部掘削は資本集約的であり、数か月で収益を生み始めるモジュール式太陽光発電所と比べると資金調達が難しい。さらに、地下深部への加圧水注入は時に小規模な地震を誘発することがあり、このリスクはかつてスイスの実証計画を中止に追い込み、周辺自治体の懸念材料であり続けている。業界アナリストは、透明性の高い地震監視と、周囲の岩盤を破砕せず密閉地下配管内で流体を循環させるクローズドループ設計が、こうした地質上の懸念を和らげ、地熱がクリーンエネルギーの主流の柱へ進化する助けになり得ると指摘している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "accounted for only a tiny fraction",
+              "replaced coal plants across every continent",
+              "generated far more power than solar farms",
+              "eliminated the need for grid battery storage"
+            ],
+            "choices_ja": [
+              "ごくわずかな割合しか占めてこなかった",
+              "すべての大陸で石炭火力発電所を置き換えた",
+              "太陽光発電所よりはるかに多くの電力を生み出した",
+              "系統用蓄電池の必要性をなくした"
+            ],
+            "answer": 1,
+            "explanation": "地質学的に希少な場所にしか建てられず大都市の多くがホットスポットから遠いという制約の結果として、「世界の電力供給のごくわずかな割合しか占めてこなかった（accounted for only a tiny fraction）」が入る1が正解。",
+            "key_vocab": [
+              {
+                "en": "intermittently",
+                "ja": "間欠的に、断続的に",
+                "pos": "副詞"
+              },
+              {
+                "en": "coincide",
+                "ja": "同時に起きる、一致する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "In stark contrast to those technical gains",
+              "Encouragingly for commercial viability",
+              "Because underground water rarely heats up",
+              "Despite abandoning directional drilling tools"
+            ],
+            "choices_ja": [
+              "そうした技術的成果とはまったく対照的に",
+              "商業的実現性にとって心強いことに",
+              "地下水はめったに温まらないため",
+              "傾斜掘削ツールを放棄したにもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "空所後ではユタ州・ネバダ州の実証試験で掘削時間が半減したという前向きな成果が述べられている。2「Encouragingly for commercial viability（商業的実現性にとって心強いことに）」が論理的に最適。",
+            "key_vocab": [
+              {
+                "en": "basement rock",
+                "ja": "基盤岩",
+                "pos": "名詞"
+              },
+              {
+                "en": "circulate",
+                "ja": "循環する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "increase the frequency of minor earthquakes",
+              "halt geothermal research across Switzerland",
+              "ease these geological concerns",
+              "replace sealed pipes with open coal furnaces"
+            ],
+            "choices_ja": [
+              "小規模地震の発生頻度を増やすこと",
+              "スイス全域での地熱研究を停止させること",
+              "こうした地質上の懸念を和らげること",
+              "密閉配管を開放型石炭炉に置き換えること"
+            ],
+            "answer": 3,
+            "explanation": "前文で誘発地震リスクと周辺自治体の懸念を述べており、透明な地震監視と岩盤破砕を伴わないクローズドループ設計は「こうした地質上の懸念を和らげる（ease these geological concerns）」につながる3が正解。",
+            "key_vocab": [
+              {
+                "en": "capital-intensive",
+                "ja": "資本集約的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "closed-loop",
+                "ja": "閉ループの、密閉循環型の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Virtual Reality as an Empathy Machine?",
+        "paragraphs": [
+          "Over the past decade, documentary filmmakers, medical schools, and corporate trainers have hailed virtual reality headsets as the ultimate 'empathy machine.' Unlike a printed essay or a flat television screen, immersive VR places viewers inside a 360-degree sensory environment, allowing them to inhabit the first-person perspective of a refugee crossing a border, an elderly patient experiencing macular degeneration, or a wheelchair user navigating narrow subway stations. Early laboratory studies at Stanford University seemed to validate this enthusiasm: participants who experienced a virtual homelessness simulation were significantly more likely to sign affordable-housing petitions afterward than those who merely read a written narrative. Such findings persuaded educators and nonprofits that stepping literally into another person's shoes could ( 22 ) across divided societies.",
+          "As researchers ran larger and longer follow-up studies, however, a more nuanced picture emerged. Psychologists distinguish between affective empathy—feeling a brief surge of distress or pity—and cognitive empathy, which involves accurately understanding another person's ongoing constraints and acting constructively over time. Meta-analyses show that while a ten-minute VR film reliably sparks intense immediate emotion, those feelings frequently fade within days unless paired with real-world dialogue or structural action. ( 23 ), critics warn of 'empathy tourism': briefly sampling someone else's hardship from the comfort of a living room can create a flattering illusion of moral virtue without motivating sustained civic engagement—or worse, can overwhelm viewers into turning away defensively.",
+          "Rather than discarding VR altogether, behavioral scientists now advocate using headsets more selectively as one tool within a broader educational process. In medical training, for instance, simulations that reproduce age-related hearing loss work best when followed by structured debriefings alongside real older patients who discuss their daily priorities in their own voices. When immersive technology supplements genuine human conversation instead of substituting for it, virtual perspective-taking can ( 24 ) rather than delivering a fleeting emotional spectacle."
+        ],
+        "paragraph_translations": [
+          "過去10年間、ドキュメンタリー映画制作者、医学部、企業研修担当者はVRヘッドセットを究極の「共感マシン」と称賛してきた。印刷されたエッセイや平面のテレビ画面とは異なり、没入型VRは視聴者を360度の感覚環境に置き、国境を越える難民、黄斑変性症を経験する高齢患者、狭い地下鉄駅を移動する車椅子利用者の主観的視点に入ることを可能にする。スタンフォード大学での初期の実験室研究はこの熱意を裏付けるように見えた。ホームレス状態の仮想シミュレーションを体験した参加者は、単に文章の物語を読んだ人々よりも、事後に手頃な住宅を求める請願書へ署名する確率が有意に高かったのである。こうした知見は、文字通り他者の立場に足を踏み入れることが、分断された社会全体で根深い偏見を克服できると教育者やNPOに確信させた。",
+          "しかし、研究者がより大規模で長期の追跡研究を行うにつれ、より繊細な実像が浮かび上がってきた。心理学者は、一時的な苦痛や同情の高まりを感じる「情動的共感」と、他者の継続的な制約を正確に理解し時間をかけて建設的に行動する「認知的共感」を区別する。メタ分析によると、10分間のVR映像は確実に強烈な即時感情を呼び起こすものの、現実世界での対話や構造的行動と組み合わせない限り、その感情は数日以内に薄れることが多い。さらに悪いことに、批判派は「共感ツーリズム」の危険を警告する。快適な居間から他人の苦境をほんの少し味見するだけでは、持続的な市民参画を促さないまま自己満足的な道徳的優越感を生むか、あるいは視聴者を圧倒して防衛的に目を背けさせてしまいかねないのだ。",
+          "VRを完全に放棄するのではなく、行動科学者たちは現在、より幅広い教育プロセスの中の一つの道具としてヘッドセットを選択的に活用することを提唱している。例えば医学研修では、加齢性難聴を再現するシミュレーションは、実際の高齢患者が自らの声で日々の優先事項を語る体系的な振り返りセッションを続けることで最も高い効果を発揮する。没入技術が真の人間同士の対話を代替するのではなく補完するとき、仮想的な視点取得はつかの間の感情的見世物を提供するのではなく、持続的な理解と実践的行動を育むことができる。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "eliminate the cost of building affordable housing",
+              "replace face-to-face medical examinations",
+              "overcome entrenched prejudices",
+              "prevent filmmakers from producing flat documentaries"
+            ],
+            "choices_ja": [
+              "手頃な住宅を建設するコストをなくすこと",
+              "対面での医学診察を置き換えること",
+              "根深い偏見を克服すること",
+              "映画制作者が平面ドキュメンタリーを制作するのを防ぐこと"
+            ],
+            "answer": 3,
+            "explanation": "直後の across divided societies（分断された社会全体で）と結びつき、VRが共感マシンとして期待された役割を表す3「overcome entrenched prejudices（根深い偏見を克服すること）」が最適。",
+            "key_vocab": [
+              {
+                "en": "entrenched",
+                "ja": "根深い、定着した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "immersive",
+                "ja": "没入型の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "On the other hand, viewers gain permanent insight",
+              "Worse still",
+              "As a positive side effect",
+              "In spite of those short-lived feelings"
+            ],
+            "choices_ja": [
+              "一方で、視聴者は恒久的な洞察を得る",
+              "さらに悪いことに",
+              "好ましい副次効果として",
+              "そうした短命の感情にもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "前文で「即時感情は数日で薄れる」という限界を挙げ、空所後で「共感ツーリズム」や自己満足的幻想、さらには防衛的回避といった一層深刻な批判を続けている。段階的に負の論点を強める2「Worse still（さらに悪いことに）」が正解。",
+            "key_vocab": [
+              {
+                "en": "nuanced",
+                "ja": "繊細な、ニュアンスに富んだ",
+                "pos": "形容詞"
+              },
+              {
+                "en": "flattering",
+                "ja": "自尊心をくすぐる、自己満足的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "foster durable understanding and practical action",
+              "isolate medical students from real elderly patients",
+              "turn classroom reflection into passive entertainment",
+              "guarantee instant emotional distress without debriefing"
+            ],
+            "choices_ja": [
+              "持続的な理解と実践的行動を育むこと",
+              "医学生を実際の高齢患者から引き離すこと",
+              "教室での振り返りを受動的な娯楽に変えること",
+              "振り返りなしに即時の感情的苦痛を保証すること"
+            ],
+            "answer": 1,
+            "explanation": "直後の rather than delivering a fleeting emotional spectacle（つかの間の感情的見世物を提供するのではなく）と対比される前向きな結論「持続的な理解と実践的行動を育む（foster durable understanding and practical action）」1が正解。",
+            "key_vocab": [
+              {
+                "en": "debriefing",
+                "ja": "事後報告会、振り返りセッション",
+                "pos": "名詞"
+              },
+              {
+                "en": "fleeting",
+                "ja": "つかの間の、はかない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Confronting the Silent Pandemic of Antimicrobial Resistance",
+        "paragraphs": [
+          "Since the mass production of penicillin in the 1940s, antibiotics have formed the invisible safety net of modern medicine. Not only do they cure routine strep throats and urinary infections, they also make cesarean deliveries, organ transplants, cancer chemotherapy, and joint replacements survivable by keeping opportunistic bacterial infections in check. Today, however, that foundation is eroding rapidly. Through natural selection, bacteria exposed repeatedly to antimicrobial drugs evolve mutations—and even swap resistance genes directly across unrelated species—rendering once-reliable treatments ineffective. Public health bodies estimate that drug-resistant infections already contribute to several million deaths annually worldwide.",
+          "Human behavior across multiple sectors has dramatically accelerated this evolutionary arms race. In clinical settings, antibiotics are still frequently prescribed unnecessarily for viral colds or mild earaches, while patients who stop taking a course early once symptoms fade leave behind the hardiest surviving microbes. Equally consequential is industrial agriculture: in many countries, over half of all antibiotics sold by weight are administered to healthy cattle, pigs, and chickens—not to treat active illness, but to compensate for crowded barns and slightly speed weight gain. Resistant bacteria then travel from farms to human populations through contaminated meat, manure runoff into rivers, and direct contact with farmworkers.",
+          "Compounding the crisis is a broken pharmaceutical market. Unlike daily medications for blood pressure or cholesterol that patients purchase for decades, a successful new antibiotic is taken for only a week—and hospitals intentionally lock newly approved 'last-resort' drugs in reserve to delay resistance. Because low sales volumes rarely recover the billion-dollar cost of clinical trials, most major drug companies have exited antibiotic research altogether, leaving the development pipeline alarmingly thin.",
+          "Health economists argue that reversing this trend requires decoupling pharmaceutical rewards from sales volume. Pioneering 'subscription models' piloted in the United Kingdom and Sweden pay drugmakers a predictable annual fee simply for keeping an approved breakthrough antibiotic available to national health systems, regardless of how few doses are prescribed. Combined with rapid bedside diagnostic tests that distinguish bacterial from viral infections in minutes and strict agricultural stewardship, such market reforms offer a realistic path to preserving antibiotic efficacy for future generations."
+        ],
+        "paragraph_translations": [
+          "1940年代のペニシリン量産以来、抗生物質は現代医療の見えない安全網を形作ってきた。日常的な溶連菌感染症や尿路感染症を治すだけでなく、日和見細菌感染を抑え込むことで帝王切開、臓器移植、がん化学療法、人工関節置換術を安全に行えるようにしているのだ。しかし今日、その基盤は急速に侵食されている。自然選択によって、抗菌薬に繰り返しさらされた細菌は変異を進化させ、さらには無関係な種の間でも耐性遺伝子を直接交換して、かつて頼りになった治療法を無力化している。公衆衛生機関は、薬剤耐性感染症がすでに世界で年間数百万人の死亡に関与していると推計している。",
+          "複数分野にわたる人間の行動が、この進化上の軍拡競争を劇的に加速させてきた。臨床現場ではウイルス性の風邪や軽度の耳痛に対していまだに抗生物質が不必要に処方されることが多く、症状が和らぐと服用を途中でやめてしまう患者は最も強靭な生存菌を残してしまう。同様に重大なのが工業的畜産業である。多くの国で、重量ベースで販売される全抗生物質の半分以上が健康な牛・豚・鶏に投与されているが、その目的は発症中の病気の治療ではなく、過密な畜舎環境を補いわずかに増体を早めることにある。耐性菌はその後、汚染食肉や河川への堆肥流出、農場作業員との直接接触を通じて農場から人間社会へと広がる。",
+          "危機をさらに深刻化させているのが、機能不全に陥った製薬市場である。患者が何十年も購入し続ける血圧やコレステロールの毎日服用薬とは異なり、優れた新抗生物質の服用期間はわずか1週間ほどであり、しかも病院は耐性化を遅らせるため新承認の「切り札」薬を意図的に備蓄に回す。販売数量が少ないため臨床試験にかかる10億ドル規模の費用をめったに回収できず、大手製薬会社のほとんどが抗生物質研究から完全に撤退し、開発パイプラインは憂慮すべきほど細っている。",
+          "医療経済学者は、この流れを逆転させるには製薬企業の報酬を販売数量から切り離す必要があると主張する。英国やスウェーデンで試行されている先駆的な「サブスクリプション型モデル」は、処方量がいかに少なくても、承認済みの画期的新抗生物質を国の医療制度で利用可能な状態に保つこと自体に対して製薬会社へ予測可能な年間定額報酬を支払う仕組みだ。数分で細菌性とウイルス性の感染を見分ける迅速ベッドサイド診断検査や厳格な農業管理と組み合わせることで、こうした市場改革は将来の世代のために抗生物質の有効性を守る現実的な道筋を示している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to the second paragraph, why are large quantities of antibiotics given to healthy farm animals in many countries?",
+            "question_ja": "第2段落によると、多くの国で大量の抗生物質が健康な家畜に投与されているのはなぜですか。",
+            "choices": [
+              "To protect farmworkers from seasonal viral colds",
+              "To offset crowded living conditions and modestly accelerate growth",
+              "To eliminate bacteria from rivers downstream of agricultural barns",
+              "To replace clinical trials required for new human medications"
+            ],
+            "choices_ja": [
+              "農場作業員を季節性のウイルス風邪から守るため",
+              "過密な飼育環境を補い成長をわずかに早めるため",
+              "畜舎の下流にある河川から細菌を取り除くため",
+              "新しい人間用医薬品に必要な臨床試験を代替するため"
+            ],
+            "answer": 2,
+            "explanation": "第2段落の 'not to treat active illness, but to compensate for crowded barns and slightly speed weight gain' が直接の根拠。",
+            "evidence": "Paragraph 2: 'to compensate for crowded barns and slightly speed weight gain.'",
+            "key_vocab": [
+              {
+                "en": "opportunistic",
+                "ja": "日和見の、便乗的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "manure",
+                "ja": "堆肥、家畜の糞尿",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why have most major pharmaceutical companies stopped developing new antibiotics?",
+            "question_ja": "大手製薬会社のほとんどが新しい抗生物質の開発をやめてしまったのはなぜですか。",
+            "choices": [
+              "Governments have banned the clinical testing of last-resort drugs.",
+              "Patients prefer taking antibiotics daily for several decades.",
+              "Short treatment courses and restricted hospital use limit financial returns.",
+              "Diagnostic tests have already eliminated bacterial infections in hospitals."
+            ],
+            "choices_ja": [
+              "政府が切り札薬の臨床試験を禁止したから。",
+              "患者が抗生物質を何十年も毎日服用することを好むから。",
+              "短い服用期間と病院の温存策が収益性を制限するから。",
+              "診断検査がすでに病院内の細菌感染を一掃したから。"
+            ],
+            "answer": 3,
+            "explanation": "第3段落に、服用期間が1週間程度で病院も温存するため販売量が少なく、10億ドル規模の開発費を回収できない（low sales volumes rarely recover the billion-dollar cost）と明記されている。",
+            "evidence": "Paragraph 3: 'low sales volumes rarely recover the billion-dollar cost of clinical trials, most major drug companies have exited antibiotic research altogether'",
+            "key_vocab": [
+              {
+                "en": "last-resort",
+                "ja": "最後の切り札の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "pipeline",
+                "ja": "（新薬などの）開発パイプライン",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "How does the 'subscription model' piloted in the United Kingdom and Sweden work?",
+            "question_ja": "英国やスウェーデンで試行されている「サブスクリプション型モデル」はどのように機能しますか。",
+            "choices": [
+              "It pays pharmaceutical firms a fixed annual fee for drug availability regardless of sales volume.",
+              "It charges patients an annual membership fee for unlimited hospital antibiotics.",
+              "It requires livestock farmers to finance clinical trials for human hospitals.",
+              "It rewards drugmakers with higher bonuses whenever hospital prescriptions increase."
+            ],
+            "choices_ja": [
+              "販売数量にかかわらず薬剤の供給可能状態の維持に対して製薬会社へ年間定額報酬を支払う。",
+              "患者に無制限の病院抗生物質のための年会費を請求する。",
+              "畜産農家に人間用病院の臨床試験資金を負担させる。",
+              "病院での処方量が増えるたびに製薬会社へより高いボーナスを支払う。"
+            ],
+            "answer": 1,
+            "explanation": "第4段落の 'pay drugmakers a predictable annual fee simply for keeping an approved breakthrough antibiotic available to national health systems, regardless of how few doses are prescribed' が根拠。",
+            "evidence": "Paragraph 4: 'pay drugmakers a predictable annual fee simply for keeping an approved breakthrough antibiotic available... regardless of how few doses are prescribed.'",
+            "key_vocab": [
+              {
+                "en": "decouple",
+                "ja": "切り離す、分離する",
+                "pos": "動詞"
+              },
+              {
+                "en": "diagnostic",
+                "ja": "診断用の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "The Self-Healing Secret of Ancient Roman Concrete",
+        "paragraphs": [
+          "Along the battered coastlines of the Mediterranean stand Roman breakwaters, seawalls, and vaulted harbors that have endured relentless saltwater waves for two millennia. Meanwhile, modern steel-reinforced Portland cement structures built along oceans often corrode and crumble within fifty to eighty years. For generations, engineers credited Roman durability primarily to a volcanic ash called pozzolana, quarried near the town of Pozzuoli in southern Italy and praised by the Roman architect Vitruvius. Yet when modern labs replicated mortar using pozzolana and ordinary slaked lime, the resulting blocks still lacked the extraordinary longevity observed in ancient aqueducts and the unreinforced dome of the Pantheon.",
+          "A decisive clue had been hiding in plain sight inside ancient masonry samples: tiny, millimeter-scale white mineral chunks known as lime clasts. For decades, archaeologists dismissed these chalky flecks as mere evidence of sloppy mixing or low-grade raw materials—after all, why would skilled Roman builders leave unblended lumps inside prestige imperial monuments? In 2023, however, an interdisciplinary team of materials scientists and archaeologists analyzed two-thousand-year-old wall samples from the ancient Italian city of Privernum using high-resolution spectroscopy and chemical mapping, and reached a startling conclusion. Those white nodules were not defects at all; they were deliberate reservoirs of reactive calcium.",
+          "The breakthrough centered on how the Romans actually blended their mortar. Modern textbooks long assumed Roman masons first mixed burnt quicklime with water to create a smooth paste—a process called slaking—before adding volcanic ash and stone aggregate. Chemical signatures inside the Privernum clasts told a different story. The Romans practiced 'hot mixing': combining dry, highly reactive quicklime directly with pozzolana and water at extreme temperatures. The exothermic reaction heated the batch rapidly, reducing curing times for fast-moving imperial construction projects while intentionally leaving behind brittle, high-surface-area lime clasts embedded throughout the concrete matrix.",
+          "Those embedded clasts confer a remarkable self-healing capacity. Whenever thermal stress or wave impact opens a hairline fracture in a Roman wall, cracks naturally propagate straight through the fragile lime nodules. As rainwater or seawater seeps into the gap, it dissolves the reactive calcium inside the clasts, generating a saturated solution that rapidly recrystallizes as solid calcium carbonate—effectively gluing the crack shut before water can weaken the interior. In controlled laboratory stress tests, hot-mixed Roman-inspired concrete sealed cracks up to half a millimeter wide within two weeks, whereas conventional modern mixtures stayed permanently broken.",
+          "Beyond solving an archaeological puzzle, rediscovering Roman hot-mixing has urgent environmental implications today. Global Portland cement manufacturing accounts for roughly eight percent of human-made carbon dioxide emissions, both because kilns burn fossil fuels to heat limestone and because structures must be repeatedly demolished and rebuilt. Incorporating self-healing lime clasts and volcanic or industrial mineral ashes into modern low-carbon concretes could double or triple the service life of coastal bridges, tunnels, and seawalls—proving that an ancient empire's construction chemistry still holds vital lessons for sustainable twenty-first-century engineering."
+        ],
+        "paragraph_translations": [
+          "波に打ちつけられる地中海の海岸線沿いには、2,000年もの容赦ない塩水の波に耐え抜いてきたローマ時代の防波堤、護岸、アーチ式港湾がそびえている。一方、海沿いに建てられた現代の鉄筋ポルトランドセメント構造物は、しばしば50年から80年で腐食・崩落する。何世代もの間、技術者たちはローマの耐久性の主因を、南イタリアのポッツオーリ近郊で採掘されローマ建築家ウィトルウィウスが称賛したポッツォラーナと呼ばれる火山灰に求めてきた。しかし現代の実験室がポッツォラーナと通常の消石灰でモルタルを再現しても、できたブロックは古代水道橋やパンテオンの無筋ドームに見られる桁外れの長寿命には及ばなかった。",
+          "決定的な手がかりは、古代石造サンプルの目に見える場所に隠されていた。ライムクラスト（石灰粒）と呼ばれるミリメートル単位の小さな白い鉱物片である。何十年もの間、考古学者はこの白亜質の斑点を単なるずさんな撹拌や低品質原料の証拠として片づけてきた――なにしろ熟練のローマ建築家が威信をかけた皇帝記念建造物に混ざり残りの塊を残すはずがないと考えたからだ。しかし2023年、材料科学者と考古学者の学際チームが古代イタリア都市プリヴェルヌムの2,000年前の壁サンプルを高解像度分光法と化学マッピングで分析し、驚くべき結論に達した。あの白い結節は欠陥などではなく、反応性カルシウムの意図的な貯蔵庫だったのである。",
+          "画期的発見の核心は、ローマ人が実際にどのようにモルタルを混合したかにあった。現代の教科書は長らく、ローマの石工がまず焼成生石灰に水を加えて滑らかなペーストを作る「消化」工程を経てから火山灰と骨材を加えたと想定していた。しかしプリヴェルヌムの石灰粒内の化学的痕跡は異なる物語を語っていた。ローマ人は「ホットミキシング（高温混合）」――乾燥した高反応性の生石灰をポッツォラーナおよび水と極めて高温で直接混ぜる手法――を実践していたのだ。発熱反応が材料を急速に加熱して迅速な帝国建設事業の硬化時間を短縮すると同時に、コンクリート母材全体に脆くて表面積の大きい石灰粒を意図的に残したのである。",
+          "これら埋め込まれた石灰粒が驚異的な自己修復能力をもたらす。温度応力や波の衝撃でローマの壁に微細なひび割れが生じるたび、亀裂は必然的に脆い石灰粒の中を貫いて進む。雨水や海水がその隙間へ染み込むと、石灰粒内部の反応性カルシウムが溶け出し、飽和溶液が急速に硬い炭酸カルシウムとして再結晶化することで、水が内部を弱める前に亀裂を事実上接着して塞いでしまう。管理された実験室の負荷試験では、ローマ式に着想を得たホットミックス・コンクリートは最大0.5ミリ幅のひび割れを2週間以内に塞いだのに対し、従来の現代配合は割れたまま残った。",
+          "考古学上の謎を解き明かしただけでなく、ローマのホットミキシングの再発見は今日、差し迫った環境的意義を持つ。世界のポルトランドセメント製造は人為的二酸化炭素排出量の約8％を占めており、それは窯で石灰岩を加熱するため化石燃料を燃やすだけでなく、構造物を何度も解体・再建せねばならないからでもある。自己修復性の石灰粒と火山灰や産業鉱物灰を現代の低炭素コンクリートに取り入れれば、沿岸の橋梁・トンネル・防潮堤の耐用年数を2倍から3倍に延ばせる可能性があり、古代帝国の建設化学が持続可能な21世紀工学にとって依然として重要な教訓を秘めていることを証明している。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "How did archaeologists historically interpret the tiny white lime clasts found inside Roman concrete?",
+            "question_ja": "考古学者たちは歴史的に、ローマコンクリート内部の小さな白い石灰粒をどのように解釈していましたか。",
+            "choices": [
+              "As intentional calcium reservoirs designed to repair hairline cracks",
+              "As accidental flaws resulting from careless mixing or poor materials",
+              "As decorative chalk fragments quarried near the Pantheon",
+              "As corroded remnants of ancient iron reinforcement rods"
+            ],
+            "choices_ja": [
+              "微細な亀裂を修復するために設計された意図的なカルシウム貯蔵庫として",
+              "ずさんな混合や低品質な原料によって生じた偶発的な欠陥として",
+              "パンテオン付近で採掘された装飾用の白亜片として",
+              "古代の鉄筋補強棒が腐食した残骸として"
+            ],
+            "answer": 2,
+            "explanation": "第2段落に 'For decades, archaeologists dismissed these chalky flecks as mere evidence of sloppy mixing or low-grade raw materials' とある。",
+            "evidence": "Paragraph 2: 'archaeologists dismissed these chalky flecks as mere evidence of sloppy mixing or low-grade raw materials'",
+            "key_vocab": [
+              {
+                "en": "sloppy",
+                "ja": "ずさんな、雑な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "nodule",
+                "ja": "結節、小さな塊",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What practical construction advantage did 'hot mixing' provide to Roman builders besides creating lime clasts?",
+            "question_ja": "「ホットミキシング」は石灰粒を残すこと以外に、ローマの建築家にどのような実務上の利点をもたらしましたか。",
+            "choices": [
+              "It shortened curing times through heat generated during mixing.",
+              "It completely eliminated the need to quarry volcanic ash.",
+              "It allowed builders to mix concrete without using any water.",
+              "It cooled the mortar down so workers could carve decorative arches."
+            ],
+            "choices_ja": [
+              "混合時に発生する熱によって硬化時間を短縮した。",
+              "火山灰を採掘する必要性を完全になくした。",
+              "水を一切使わずにコンクリートを混合できるようにした。",
+              "職人が装飾アーチを彫れるようモルタルを冷却した。"
+            ],
+            "answer": 1,
+            "explanation": "第3段落の 'The exothermic reaction heated the batch rapidly, reducing curing times for fast-moving imperial construction projects' が根拠。",
+            "evidence": "Paragraph 3: 'The exothermic reaction heated the batch rapidly, reducing curing times for fast-moving imperial construction projects'",
+            "key_vocab": [
+              {
+                "en": "exothermic",
+                "ja": "発熱の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "curing",
+                "ja": "（コンクリートの）硬化、養生",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "According to the fourth paragraph, how does water trigger the self-healing process in Roman concrete?",
+            "question_ja": "第4段落によると、水はローマコンクリートの自己修復プロセスをどのように引き起こしますか。",
+            "choices": [
+              "It washes volcanic ash out of the wall to relieve thermal stress.",
+              "It expands steel bars inside the masonry to push cracks closed.",
+              "It dissolves calcium in fractured clasts, which recrystallizes to seal cracks.",
+              "It softens the surrounding stone until wave pressure fuses the surface."
+            ],
+            "choices_ja": [
+              "温度応力を逃がすために壁から火山灰を洗い流す。",
+              "石造内部の鉄筋を膨張させて亀裂を押し閉じる。",
+              "割れた石灰粒のカルシウムを溶かし、再結晶化させて亀裂を塞ぐ。",
+              "波圧が表面を融合させるまで周囲の石を軟化させる。"
+            ],
+            "answer": 3,
+            "explanation": "第4段落に 'it dissolves the reactive calcium inside the clasts, generating a saturated solution that rapidly recrystallizes as solid calcium carbonate—effectively gluing the crack shut' とある。",
+            "evidence": "Paragraph 4: 'dissolves the reactive calcium inside the clasts, generating a saturated solution that rapidly recrystallizes as solid calcium carbonate'",
+            "key_vocab": [
+              {
+                "en": "propagate",
+                "ja": "伝播する、広がる",
+                "pos": "動詞"
+              },
+              {
+                "en": "saturated",
+                "ja": "飽和状態の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why could adapting Roman hot-mixing techniques benefit the global climate today?",
+            "question_ja": "ローマのホットミキシング技術を応用することが今日の地球気候に有益となり得るのはなぜですか。",
+            "choices": [
+              "Because modern bridges no longer require any limestone or mineral ash",
+              "Because volcanic ash absorbs carbon dioxide directly from seawater",
+              "Because ancient seawalls generate geothermal energy for coastal towns",
+              "Because longer-lasting concrete reduces emissions from frequent rebuilding"
+            ],
+            "choices_ja": [
+              "現代の橋はもはや石灰岩も鉱物灰も必要としないから",
+              "火山灰が海水から直接二酸化炭素を吸収するから",
+              "古代の防潮堤が沿岸の町向けに地熱エネルギーを生むから",
+              "より長寿命なコンクリートが頻繁な再建による排出量を減らすから"
+            ],
+            "answer": 4,
+            "explanation": "第5段落でセメント製造がCO2排出の約8％を占め、頻繁な解体・再建も原因であるとしたうえで、耐用年数を2〜3倍に延ばせることが環境的意義だと説明している。",
+            "evidence": "Paragraph 5: 'structures must be repeatedly demolished and rebuilt. Incorporating self-healing lime clasts... could double or triple the service life'",
+            "key_vocab": [
+              {
+                "en": "demolish",
+                "ja": "解体する、取り壊す",
+                "pos": "動詞"
+              },
+              {
+                "en": "service life",
+                "ja": "耐用年数",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As multidrug-resistant bacteria steadily outpace conventional medicines, medical researchers are revisiting bacteriophage therapy—a century-old biological technique that deploys naturally occurring viruses called phages to hunt down and destroy specific bacterial strains. First explored in Eastern Europe before penicillin became widely available, this targeted approach is now attracting renewed clinical trials across North America and Western Europe.",
+        "Advocates point to major biological advantages over standard broad-spectrum antibiotics. Because each phage targets only one narrow bacterial species, therapy eliminates dangerous pathogens while leaving beneficial gut microbes largely untouched, minimizing severe digestive side effects. Moreover, phages multiply directly at the infection site until the target bacteria disappear and can even evolve alongside microbes, helping hospital doctors treat stubborn chronic wounds and prosthetic-joint infections that defy every existing drug.",
+        "Yet scaling phage therapy for mainstream regional hospitals remains complex. Precisely matching a patient's unique bacterial strain with an effective viral match from a specialized biological library takes days of laboratory screening—a dangerous delay during acute bloodstream infections. Additionally, because living viruses change naturally over time and require customized mixtures for individual patients, they fit poorly into rigid pharmaceutical approval frameworks designed for uniform, mass-manufactured chemical pills."
+      ],
+      "source_translations": [
+        "多剤耐性菌が従来の医薬品を着実に凌駕するにつれ、医学研究者たちは「バクテリオファージ療法」――ファージと呼ばれる天然のウイルスを用いて特定の細菌株を追跡・破壊する1世紀前の生物学的手法――を再評価している。ペニシリンが広く普及する前に東欧で初めて探究されたこの標的型手法は、現在北米や西欧で新たな臨床試験を集めている。",
+        "推進派は、標準的な広域抗生物質に対する大きな生物学的利点を指摘する。各ファージは狭い1種の細菌のみを標的にするため、有益な腸内細菌叢をほぼ傷つけずに危険な病原体を除去でき、重い消化器副作用を最小限に抑えられる。さらに、ファージは標的細菌が消えるまで感染部位で直接増殖し、微生物と共に進化することさえできるため、既存のあらゆる薬が効かない頑固な慢性創傷や人工関節感染症を病院の医師が治療する助けとなる。",
+        "しかし、ファージ療法を一般の地域病院へ広く普及させるには依然として複雑さが伴う。患者固有の細菌株に効くウイルスを専門の生物ライブラリから精密に照合するには数日間の検査室スクリーニングを要し、急性の血流感染症では危険な遅延となる。さらに、生きたウイルスは時間とともに自然に変化し患者ごとの個別配合を必要とするため、均一な大量生産化学錠剤向けに設計された厳格な医薬品承認枠組みに適合しにくい。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "耐性菌への対策として、特定の細菌だけを破壊するウイルスを用いるファージ療法が再注目されている。",
+          "keywords": [
+            "bacteriophage",
+            "viruses",
+            "resistant bacteria"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "有益な腸内細菌を守りつつ難治性の耐性菌感染を治療でき、患部で増殖・適応できる利点がある。",
+          "keywords": [
+            "gut microbes",
+            "targeted",
+            "chronic"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "適合ウイルスの選定に数日かかり急性症例で遅れが生じる点や、現行の医薬品承認制度に合いにくい点が課題である。",
+          "keywords": [
+            "screening",
+            "delay",
+            "approval"
+          ]
+        }
+      ],
+      "model_answer": "Facing growing antibiotic resistance, scientists are reviving phage therapy, which uses specialized viruses to eradicate specific bacterial infections. Supporters highlight that phages spare helpful gut flora, replicate at infected areas, and adapt to combat otherwise untreatable chronic cases. However, broad hospital adoption proves difficult because identifying suitable viral matches causes risky delays in urgent illnesses, and customized living treatments rarely satisfy standard regulatory rules built for uniform chemical drugs.",
+      "model_answer_ja": "増大する抗生物質耐性に直面し、科学者たちは特定の細菌感染を根絶するために特殊なウイルスを用いるファージ療法を復活させている。支持派は、ファージが有益な腸内細菌叢を守り、感染部位で複製し、他の方法では治療不能な慢性症例に対抗するため適応できる点を強調する。しかし、適合するウイルスの特定が緊急疾患で危険な遅延を招くことや、個別化された生きた治療法が均一な化学薬品向けの標準規制に適合しにくいことから、病院への幅広い普及は困難である。",
+      "explanation": "【要約の構成ポイント】第1段落（耐性菌対策としてのファージ療法再評価）→第2段落（有益な腸内細菌の保護・患部増殖・難治例への適応）→第3段落（ウイルス選定の遅延リスク・標準薬事承認制度への不適合）を68語で的確に要約。'leaving beneficial gut microbes largely untouched'→'spare helpful gut flora'、'rigid pharmaceutical approval frameworks'→'standard regulatory rules' と自然に言い換え、原文の5語連続一致をゼロにしている。",
+      "useful_expressions": [
+        {
+          "en": "Facing growing ..., scientists are reviving ...",
+          "ja": "増大する〜に直面し、科学者たちは…を復活させている"
+        },
+        {
+          "en": "Supporters highlight that ... spare ...",
+          "ja": "支持派は〜が…を傷つけずに守る点を強調している"
+        },
+        {
+          "en": "However, broad adoption proves difficult because ...",
+          "ja": "しかし、〜のため幅広い普及は困難である"
+        },
+        {
+          "en": "rarely satisfy standard regulatory rules built for ...",
+          "ja": "〜向けに作られた標準的な規制要件をめったに満たさない"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments strictly restrict the non-medical use of antibiotics in livestock farming?",
+      "topic_ja": "政府は畜産業における抗生物質の非医療的使用（成長促進・予防目的の日常投与）を厳格に制限すべきか。",
+      "points": [
+        "Public health",
+        "Food prices",
+        "Agricultural productivity",
+        "Global cooperation"
+      ],
+      "model_answer_agree": "I strongly believe governments should strictly restrict the non-medical use of antibiotics in livestock farming. Protecting the long-term effectiveness of essential medicines must take precedence over short-term commercial convenience.\n\nFirst, strict limits are vital for public health. Administering routine antibiotics to healthy farm animals accelerates the evolution of drug-resistant bacteria, which easily spread to humans through meat and waterways. Preserving critical antimicrobials ensures that everyday hospital surgeries remain safe.\n\nSecond, domestic restrictions strengthen global cooperation. Because resistant microbes cross national borders effortlessly through trade and travel, major agricultural nations must set rigorous regulatory standards. When leading economies phase out growth-promoting drugs, trading partners gain clear incentives to adopt cleaner farming practices worldwide.\n\nIn conclusion, curbing non-medical antibiotic use on farms safeguards human medicine and encourages international standards needed to contain antimicrobial resistance.",
+      "model_answer_agree_ja": "私は、政府は畜産業における抗生物質の非医療的使用を厳格に制限すべきだと強く考えます。不可欠な医薬品の長期的有効性を守ることは、短期的な商業上の便宜より優先されなければなりません。\n\n第一に、厳格な制限は公衆衛生にとって極めて重要です。健康な家畜への日常的な抗生物質投与は薬剤耐性菌の進化を加速させ、食肉や水路を通じて容易に人間へ広がります。重要な抗菌薬を温存することで、日常的な病院手術の安全性が保たれます。\n\n第二に、国内規制は国際協調を強化します。耐性菌は貿易や移動を通じて国境を容易に越えるため、主要農業国が厳格な規制基準を設ける必要があります。主要経済国が成長促進薬を段階廃止すれば、貿易相手国にもより衛生的な畜産を導入する明確な動機が生まれます。\n\n結論として、農場での非医療的抗生物質使用を抑制することは人間の医療を守り、薬剤耐性を封じ込めるのに必要な国際基準を促します。",
+      "model_answer_disagree": "I do not think governments should impose abrupt, strict restrictions on non-medical antibiotic use in livestock farming without gradual transition support. Overly rigid bans could cause serious economic disruption.\n\nFirst, sudden restrictions could sharply lower agricultural productivity. Many small and medium-sized farms currently rely on preventive medications to stop contagious outbreaks inside barns. Without affordable vaccines and upgraded ventilation systems already in place, losing these tools overnight could trigger devastating herd losses.\n\nSecond, reduced livestock output would drive up food prices. Higher production expenses for meat, milk, and eggs disproportionately burden low-income households already facing inflation. Instead of immediate prohibitions, governments should subsidize better barn hygiene, veterinary oversight, and alternative probiotics first.\n\nTherefore, phased agricultural modernization is far more practical than strict bans that jeopardize both farm productivity and affordable nutrition.",
+      "model_answer_disagree_ja": "私は、段階的な移行支援なしに政府が畜産業での非医療的抗生物質使用に急激で厳格な制限を課すべきだとは思いません。過度に硬直的な禁止は深刻な経済混乱を招きかねません。\n\n第一に、突然の制限は農業生産性を大きく低下させ得ます。多くの中小農場は現在、畜舎内での伝染病発生を防ぐため予防薬に依存しています。手頃なワクチンや改良換気設備がすでに整っていなければ、こうした手段を一夜にして失うことで壊滅的な家畜損失が起きかねません。\n\n第二に、畜産物の生産減少は食品価格を押し上げます。食肉・牛乳・卵の生産費上昇は、すでにインフレに直面している低所得世帯に不釣り合いな負担を強います。即時禁止ではなく、政府はまず畜舎衛生の改善や獣医管理、代替プロバイオティクスに助成すべきです。\n\nしたがって、農場生産性と手頃な栄養の双方を脅かす厳格な禁止より、段階的な農業近代化の方がはるかに現実的です。",
+      "explanation": "【構成と論点のコツ】賛成側では Public health（耐性菌の食物・水路経由の拡散と病院手術の安全）と Global cooperation（国境を越える耐性菌に対する主要国の基準先導）を採用。反対側では Agricultural productivity（代替ワクチンや換気設備未整備下での家畜損失）と Food prices（低所得世帯への価格高騰負担、段階的近代化案）を展開している。",
+      "useful_expressions": [
+        {
+          "en": "must take precedence over ...",
+          "ja": "〜より優先されなければならない"
+        },
+        {
+          "en": "cross national borders effortlessly",
+          "ja": "国境を容易に越える"
+        },
+        {
+          "en": "disproportionately burden low-income households",
+          "ja": "低所得世帯に不釣り合いな負担を強いる"
+        },
+        {
+          "en": "is far more practical than ... that jeopardize ...",
+          "ja": "〜を脅かす…よりもはるかに現実的である"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Okafor, our hospital's antibiotic stewardship audit came back this morning—total prescriptions in the emergency wing dropped eighteen percent this quarter.",
+            "ja": "オカフォー先生、今朝うちの病院の抗菌薬適正使用監査の結果が届きました。救急病棟の総処方数が今四半期18％減少しています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's impressive! Was it the new educational posters in the staff lounge?",
+            "ja": "それは素晴らしいね！職員休憩室に貼った新しい啓発ポスターの効果かな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, physicians said the real game-changer was installing the fifteen-minute rapid blood test right beside triage, so they no longer have to prescribe cautiously while waiting two days for lab cultures.",
+            "ja": "実は、医師たちの話では本当の決め手はトリアージのすぐ横に15分間の迅速血液検査機を導入したことだそうです。検査室の培養結果を2日間待つ間に念のため処方する必要がなくなったので。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Makes complete sense. Let's include funds for two more machines in next year's pediatric budget.",
+            "ja": "完全に理にかなっているね。来年度の小児科予算にあと2台分の購入費を盛り込もう。"
+          }
+        ],
+        "question": "What mainly caused the drop in emergency-room antibiotic prescriptions?",
+        "question_ja": "救急病棟での抗生物質処方数が減少した主な原因は何ですか。",
+        "choices": [
+          "Installing fast diagnostic tests right next to the triage area",
+          "Placing educational posters inside the staff lounge",
+          "Requiring pediatricians to approve all adult prescriptions",
+          "Extending laboratory culture wait times to two full days"
+        ],
+        "choices_ja": [
+          "トリアージのすぐ横に迅速診断検査機を設置したこと",
+          "職員休憩室内に啓発ポスターを掲示したこと",
+          "すべての成人処方に小児科医の承認を義務付けたこと",
+          "検査室の培養待ち時間を丸2日間に延長したこと"
+        ],
+        "answer": 1,
+        "explanation": "女性が 'the real game-changer was installing the fifteen-minute rapid blood test right beside triage' と明言している。",
+        "key_vocab": [
+          {
+            "en": "game-changer",
+            "ja": "状況を一変させる要因",
+            "pos": "名詞"
+          },
+          {
+            "en": "triage",
+            "ja": "トリアージ（緊急度判定）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sophia, how did the students react to the new VR headset exercise on age-related vision loss?",
+            "ja": "ソフィア、加齢による視力低下の新しいVRヘッドセット演習に対する学生たちの反応はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Most found it eye-opening—literally—especially trying to read tiny medication labels under simulated cataracts.",
+            "ja": "大半は文字通り目を開かされる思いだったみたいよ。特に白内障シミュレーション下で小さな薬のラベルを読もうとする場面ね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Did anyone feel motion sickness?",
+            "ja": "酔いを感じた学生はいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Two students got mildly dizzy during the fast street-crossing clip, so for Friday's lab I'm switching that segment to seated indoor navigation and shortening each headset turn to six minutes.",
+            "ja": "素早く横断歩道を渡る映像のときに2人が軽くめまいを起こしたから、金曜の実習ではそのパートを着席での室内移動に切り替えて、ヘッドセット装着時間も各6分に短縮するわ。"
+          }
+        ],
+        "question": "Why is the woman modifying Friday's VR lab?",
+        "question_ja": "女性が金曜日のVR実習を変更するのはなぜですか。",
+        "choices": [
+          "The medication labels were too large to look realistic.",
+          "A couple of students experienced mild dizziness during a fast scene.",
+          "The headsets ran out of battery after six minutes.",
+          "Students asked to spend more time simulating street crossings."
+        ],
+        "choices_ja": [
+          "薬のラベルが大きすぎて現実味がなかったから。",
+          "動きの速い場面で数名の学生が軽度のめまいを起こしたから。",
+          "ヘッドセットのバッテリーが6分で切れてしまったから。",
+          "学生が横断歩道シミュレーションにもっと時間をかけたいと要望したから。"
+        ],
+        "answer": 2,
+        "explanation": "女性が 'Two students got mildly dizzy during the fast street-crossing clip' と理由を述べている。",
+        "key_vocab": [
+          {
+            "en": "eye-opening",
+            "ja": "目からうろこの、ハッとさせられる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cataract",
+            "ja": "白内障",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, are our concrete test cylinders ready for the saltwater immersion tank?",
+            "ja": "ケン、コンクリートの試験用円柱サンプルは塩水浸漬タンクに入れる準備ができた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The conventional Portland batch is ready, yes, but the hot-mixed volcanic ash batch needs another forty-eight hours in the curing chamber.",
+            "ja": "従来のポルトランド配合は準備できているよ。でも高温混合の火山灰配合の方は養生室であと48時間必要なんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—I thought hot-mixing cured faster than standard cement.",
+            "ja": "待って、ホットミキシングは標準セメントより硬化が速いはずじゃなかった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "It does! We just poured that batch two days later because the quicklime shipment got delayed at customs.",
+            "ja": "速いんだよ！ただ生石灰の荷物が税関で遅れたせいで、その配合の打設が2日遅れただけなんだ。"
+          }
+        ],
+        "question": "Why isn't the volcanic ash concrete batch ready for the saltwater tank yet?",
+        "question_ja": "火山灰コンクリートの配合がまだ塩水タンクに入れられないのはなぜですか。",
+        "choices": [
+          "Hot-mixed concrete cures much slower than Portland cement.",
+          "The saltwater tank is undergoing repairs for forty-eight hours.",
+          "A customs delay postponed when the batch was poured.",
+          "The curing chamber failed to reach the required temperature."
+        ],
+        "choices_ja": [
+          "高温混合コンクリートはポルトランドセメントより硬化がずっと遅いから。",
+          "塩水タンクが48時間の修理中だから。",
+          "税関の遅延によってその配合の打設が遅れたから。",
+          "養生室が必要な温度に達しなかったから。"
+        ],
+        "answer": 3,
+        "explanation": "男性が 'We just poured that batch two days later because the quicklime shipment got delayed at customs.' と説明している。",
+        "key_vocab": [
+          {
+            "en": "immersion",
+            "ja": "浸漬、浸すこと",
+            "pos": "名詞"
+          },
+          {
+            "en": "customs",
+            "ja": "税関",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, did the town council vote on the geothermal district heating proposal last night?",
+            "ja": "エレナ、町議会は昨夜、地熱地域暖房の提案に採決を行った？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They postponed the final vote by a month. The environmental study cleared fine, but homeowners on Maple Hill balked at the upfront pipe hookup fee.",
+            "ja": "最終採決を1か月延期したわ。環境調査は問題なく通過したんだけど、メープルヒルの住宅所有者たちが初期の配管接続費に難色を示したの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Even though their winter heating bills would drop by forty percent?",
+            "ja": "冬の暖房費が40％も下がるのに？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right—five thousand dollars upfront is still tough for retirees on fixed incomes. So the utility is drafting a zero-interest ten-year installment plan to present next month.",
+            "ja": "そう、年金など固定収入の退職者にとっては初期5,000ドルはやはりきついのよ。だから電力・熱供給会社が来月提示する無利子10年分割プランを起草しているわ。"
+          }
+        ],
+        "question": "What caused the town council to delay its final vote?",
+        "question_ja": "町議会が最終採決を延期した原因は何ですか。",
+        "choices": [
+          "The environmental study flagged a risk of minor tremors.",
+          "Winter heating savings were lower than forty percent.",
+          "The utility refused to install pipes near Maple Hill.",
+          "Some residents objected to the steep upfront connection charge."
+        ],
+        "choices_ja": [
+          "環境調査が微小地震のリスクを指摘したから。",
+          "冬の暖房費節約幅が40％未満だったから。",
+          "供給会社がメープルヒル付近への配管設置を拒んだから。",
+          "一部の住民が高額な初期接続費に難色を示したから。"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'homeowners on Maple Hill balked at the upfront pipe hookup fee' と述べており、無利子10年分割案を作成中。",
+        "key_vocab": [
+          {
+            "en": "balk at",
+            "ja": "〜に二の足を踏む、難色を示す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "installment plan",
+            "ja": "分割払いプラン",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "I'm surprised how quiet the new municipal geothermal plant is—I expected huge noisy cooling towers.",
+            "ja": "新しい市営地熱発電所がこんなに静かだなんて驚いたわ。巨大な騒音のする冷却塔があると思っていたのに。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's because it's a closed-loop binary plant. The hot brine stays sealed inside pipes, transfers heat to a secondary fluid, and gets pumped right back underground.",
+            "ja": "密閉循環型のバイナリー発電所だからだよ。熱い熱水は配管内に密閉されたまま二次媒体へ熱を伝え、そのまま地下へ戻されるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So there's no sulfur smell drifting over the nearby farms either?",
+            "ja": "じゃあ近くの農場へ硫黄の臭いが流れていくこともないのね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Virtually zero. That's actually what won over the greenhouse growers next door—now they even buy our leftover lukewarm return water to warm their tomato beds in winter.",
+            "ja": "事実上ゼロさ。まさにそれで隣の温室栽培農家たちの賛同を得られたんだ。今では冬にトマトの苗床を温めるため、うちの余剰のぬるい還流水まで買ってくれているよ。"
+          }
+        ],
+        "question": "Why are neighboring greenhouse farmers pleased with the geothermal plant?",
+        "question_ja": "近隣の温室栽培農家がその地熱発電所に満足しているのはなぜですか。",
+        "choices": [
+          "It avoids sulfur odors and supplies warm return water for winter crops.",
+          "It uses open steam towers that humidify their tomato greenhouses.",
+          "It provides free electricity to local agricultural barns year-round.",
+          "It buys surplus winter tomatoes for the plant's employee cafeteria."
+        ],
+        "choices_ja": [
+          "硫黄臭が出ず、冬作物向けに温かい還流水を供給してくれるから。",
+          "開放型蒸気塔がトマト温室を加湿してくれるから。",
+          "地元の畜舎に年間を通じて無料電力を提供しているから。",
+          "発電所の社員食堂向けに余剰の冬トマトを買い取ってくれるから。"
+        ],
+        "answer": 1,
+        "explanation": "硫黄臭がほぼゼロであることに加え、余剰のぬるい還流水を冬のトマト苗床の加温に利用している（buy our leftover lukewarm return water to warm their tomato beds）点が決め手。",
+        "key_vocab": [
+          {
+            "en": "win over",
+            "ja": "〜を味方につける、説得する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "lukewarm",
+            "ja": "ぬるい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, I'm trying to book flights to Rome for our archaeology conference next month, and I want to visit the ancient harbor ruins at Ostia on the free afternoon.",
+            "ja": "ハンナ、来月の考古学会議に向けてローマ行きの航空券を予約しようとしているんだけど、空き時間の午後にオスティアの古代港湾遺跡を見に行きたいんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "You definitely should—the brick warehouses and marine mortar docks are extraordinary. Just make sure your free afternoon isn't Monday.",
+            "ja": "絶対行くべきよ。レンガ造りの倉庫や海洋モルタルの埠頭は圧巻だわ。ただ、空き時間の午後が月曜日に当たらないよう気をつけてね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, is the archaeological park closed on Mondays?",
+            "ja": "あ、その遺跡公園は月曜休園なの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, and the last admission is an hour before sunset, so I'd go Tuesday morning right after the opening keynote wraps up.",
+            "ja": "ええ、それに最終入場は日没1時間前だから、火曜の朝、開会基調講演が終わってすぐに行くのをおすすめするわ。"
+          }
+        ],
+        "question": "What does the woman advise the man to do?",
+        "question_ja": "女性は男性に何をするよう助言していますか。",
+        "choices": [
+          "Tour the Ostia harbor ruins on Monday afternoon before sunset",
+          "Visit the ancient harbor on Tuesday morning after the keynote",
+          "Skip the opening keynote to reach the brick warehouses early",
+          "Book a guided boat tour from Rome to Pozzuoli instead"
+        ],
+        "choices_ja": [
+          "月曜の午後の日没前にオスティア港湾遺跡を見学すること",
+          "基調講演後の火曜日の朝に古代港湾を訪れること",
+          "レンガ倉庫に早く着くため開会基調講演を欠席すること",
+          "代わりにローマからポッツオーリへのガイド付き船ツアーを予約すること"
+        ],
+        "answer": 2,
+        "explanation": "月曜休園で最終入場も早いため、女性が 'I'd go Tuesday morning right after the opening keynote wraps up.' と助言している。",
+        "key_vocab": [
+          {
+            "en": "wrap up",
+            "ja": "締めくくる、終わる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "keynote",
+            "ja": "基調講演",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, did your veterinary clinic switch to the new rapid swab test for livestock respiratory infections?",
+            "ja": "デビッド、あなたの動物病院は家畜の呼吸器感染症用の新しい迅速綿棒検査に切り替えた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We started using it on three dairy farms last month. At first, farmers balked at paying twelve dollars per test instead of just handing out cheap oral antibiotics.",
+            "ja": "先月から3軒の酪農場で使い始めたよ。最初、農家たちは安い経口抗生物質をそのまま与える代わりに1回12ドルの検査代を払うのを渋っていたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How did you convince them it was worth the cost?",
+            "ja": "費用の価値があるとどうやって納得させたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "When sixty percent of the coughs turned out to be viral—meaning antibiotics wouldn't have helped anyway—they realized they were actually saving money by avoiding wasted drug batches and milk withdrawal periods.",
+            "ja": "咳の60％がウイルス性――つまり抗生物質がそもそも効かない――と判明したら、無駄な薬代や生乳の出荷停止期間を避けられてむしろ節約になると気づいてくれたんだよ。"
+          }
+        ],
+        "question": "Why did the dairy farmers come to accept the rapid swab test?",
+        "question_ja": "酪農家たちが迅速綿棒検査を受け入れるようになったのはなぜですか。",
+        "choices": [
+          "The government made the twelve-dollar test completely free.",
+          "The test cured viral coughs faster than oral antibiotics.",
+          "Avoiding unnecessary antibiotics and milk discarding saved them money.",
+          "Dairy buyers threatened to stop purchasing milk without weekly tests."
+        ],
+        "choices_ja": [
+          "政府が12ドルの検査を完全に無料化したから。",
+          "その検査が経口抗生物質より速くウイルス性の咳を治したから。",
+          "不要な抗生物質や生乳の廃棄を避けることで結果的に節約になったから。",
+          "乳業買い手が毎週の検査なしでは生乳購入を止めると警告したから。"
+        ],
+        "answer": 3,
+        "explanation": "男性が 'realized they were actually saving money by avoiding wasted drug batches and milk withdrawal periods' と述べている。",
+        "key_vocab": [
+          {
+            "en": "swab",
+            "ja": "綿棒（検体採取用）",
+            "pos": "名詞"
+          },
+          {
+            "en": "withdrawal period",
+            "ja": "（投薬後の）出荷制限・休薬期間",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Clara, I heard our psychology department isn't renewing its license for the commercial VR empathy suite next year.",
+            "ja": "クララ、心理学科は来年、商用のVR共感ソフトのライセンスを更新しないって聞いたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right—the annual renewal fee jumped forty percent, and our own longitudinal data showed that student empathy scores rose just as much when we paired short video interviews with live community Q&A sessions.",
+            "ja": "そうなの。年間更新料が40％も上がったうえに、うちの縦断データでも、短いインタビュー動画と地域住民との生Q&Aセッションを組み合わせた方が学生の共感スコアが同じくらい上がることが示されたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's surprising. So are we putting the headsets in storage?",
+            "ja": "意外だね。じゃあヘッドセットは倉庫にしまうの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all—we're keeping them for spatial-memory experiments and architectural accessibility studies, where 3D depth actually makes an irreplaceable difference.",
+            "ja": "まさか。3Dの奥行きが本当にかけがえのない差を生む空間記憶実験や建築アクセシビリティ研究のために引き続き使うわよ。"
+          }
+        ],
+        "question": "What will the psychology department do with its VR headsets next year?",
+        "question_ja": "心理学科は来年、VRヘッドセットをどうしますか。",
+        "choices": [
+          "Renew the empathy software at a forty-percent discount",
+          "Place all headsets in storage indefinitely",
+          "Donate them to local community centers for Q&A sessions",
+          "Use them for spatial-memory and building-accessibility research"
+        ],
+        "choices_ja": [
+          "40％割引で共感ソフトウェアを更新する",
+          "すべてのヘッドセットを無期限に倉庫へ保管する",
+          "Q&Aセッション用に地域のコミュニティセンターへ寄付する",
+          "空間記憶および建築アクセシビリティ研究に使用する"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'we're keeping them for spatial-memory experiments and architectural accessibility studies' と答えている。",
+        "key_vocab": [
+          {
+            "en": "longitudinal",
+            "ja": "縦断的な（長期追跡の）",
+            "pos": "形容詞"
+          },
+          {
+            "en": "irreplaceable",
+            "ja": "かけがえのない、代替不可能な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Sato, I'm confused about my lab assignment on Roman concrete. Why did our seawater-cured sample gain strength over ninety days while the freshwater control barely changed?",
+            "ja": "佐藤教授、ローマコンクリートの実験課題で混乱しています。なぜ海水で養生したサンプルは90日間で強度が増したのに、淡水対照群はほとんど変わらなかったのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Check the mineral scan we ran on Tuesday. Seawater carries dissolved aluminum and magnesium ions that penetrate the volcanic ash pores and grow interlocking crystalline fibers.",
+            "ja": "火曜日に撮った鉱物スキャンを見てごらん。海水には溶存アルミニウムイオンやマグネシウムイオンが含まれていて、火山灰の細孔に浸透して絡み合う結晶繊維を成長させるんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh! So the salt water actually reinforces the mortar instead of corroding it?",
+            "ja": "あっ！つまり塩水はモルタルを腐食させるのではなく、むしろ補強しているんですね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly—as long as there's no modern steel rebar inside to rust and crack the concrete from within.",
+            "ja": "その通り。内部に錆びて内側からコンクリートを割ってしまう現代の鉄筋が入っていない限りね。"
+          }
+        ],
+        "question": "Why did the seawater-cured Roman mortar sample become stronger over time?",
+        "question_ja": "海水養生されたローマモルタルのサンプルが時間とともに強くなったのはなぜですか。",
+        "choices": [
+          "Minerals in seawater reacted with volcanic ash to form reinforcing crystals.",
+          "Freshwater dissolved all the lime clasts inside the control sample.",
+          "Steel rebar inside the mortar expanded in salty conditions.",
+          "Saltwater dried out the pores faster than freshwater did."
+        ],
+        "choices_ja": [
+          "海水中の鉱物イオンが火山灰と反応して補強結晶を形成したから。",
+          "淡水が対照サンプル内の石灰粒をすべて溶かしたから。",
+          "モルタル内部の鉄筋が塩分環境で膨張したから。",
+          "海水の方が淡水より速く細孔を乾燥させたから。"
+        ],
+        "answer": 1,
+        "explanation": "教授の 'Seawater carries dissolved aluminum and magnesium ions that penetrate the volcanic ash pores and grow interlocking crystalline fibers.' が根拠。",
+        "key_vocab": [
+          {
+            "en": "interlocking",
+            "ja": "互いに絡み合う",
+            "pos": "形容詞"
+          },
+          {
+            "en": "rebar",
+            "ja": "鉄筋",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, did the pharmaceutical startup agree to join the national antibiotic subscription pilot?",
+            "ja": "マイヤ、あの製薬スタートアップは国の抗生物質サブスクリプション実証に参加することに同意した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, they signed yesterday! Without that guaranteed annual payment, their investors were ready to shelve their new compound even though it passed Phase 2 trials.",
+            "ja": "ええ、昨日署名したわ！あの年間定額保証がなければ、第2相試験を通過していたのに投資家たちは新化合物の開発を棚上げする寸前だったのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Does the contract force hospitals to prescribe a minimum number of doses?",
+            "ja": "契約では病院に最低限の処方量を義務付けているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Quite the opposite—hospitals are required to reserve it strictly for severe resistant infections, while the company still receives its full annual fee as long as emergency supply chains stay stocked.",
+            "ja": "まったく逆よ。病院は重症の耐性菌感染症のみに厳格に温存する義務があり、製薬会社は緊急供給網の在庫を維持している限り年間の満額報酬を受け取れるの。"
+          }
+        ],
+        "question": "What must the pharmaceutical startup do to receive its full annual payment?",
+        "question_ja": "製薬スタートアップが年間報酬を満額受け取るために何をする必要がありますか。",
+        "choices": [
+          "Sell a minimum quota of doses to regional clinics every quarter",
+          "Maintain reliable emergency stockpiles while hospitals reserve the drug",
+          "Give up patent rights before finishing Phase 2 clinical trials",
+          "Offer free antibiotics to livestock farms participating in the pilot"
+        ],
+        "choices_ja": [
+          "毎四半期、地域クリニックへ最低割当量を販売すること",
+          "病院が薬を温存する一方で確実な緊急供給在庫を維持すること",
+          "第2相臨床試験を終える前に特許権を放棄すること",
+          "実証に参加する畜産農場へ無料の抗生物質を提供すること"
+        ],
+        "answer": 2,
+        "explanation": "女性が 'the company still receives its full annual fee as long as emergency supply chains stay stocked' と説明している。",
+        "key_vocab": [
+          {
+            "en": "shelve",
+            "ja": "（計画などを）棚上げする",
+            "pos": "動詞"
+          },
+          {
+            "en": "stockpile",
+            "ja": "備蓄、在庫",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Liam, our geothermal exploration team hit a snag at the Ridgeview borehole—rock temperatures at three kilometers were thirty degrees cooler than our geological survey predicted.",
+            "ja": "リアム、地熱探査チームがリッジビューの試掘孔で壁にぶつかったわ。深度3キロメートルの岩盤温度が地質調査の予測より30度低かったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Thirty degrees cooler? That won't generate steam efficiently for electricity turbines.",
+            "ja": "30度も低いって？それじゃ発電タービン用の蒸気を効率よく作れないな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right, drilling another kilometer deeper would blow our budget. Still, the temperature is plenty hot for direct municipal heating.",
+            "ja": "そうなの、さらに1キロ深く掘ると予算オーバーになるわ。それでも自治体の直接暖房には十分すぎるほど高温よ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good pivot! The neighboring university campus spends a fortune heating dorms with natural gas—let's pitch a direct-heat partnership before we cap the well.",
+            "ja": "いい方向転換だね！隣の大学キャンパスは学生寮の天然ガス暖房に大金をかけているから、坑井を塞ぐ前に直接熱供給の提携を提案してみよう。"
+          }
+        ],
+        "question": "What do the speakers decide to explore next for the Ridgeview well?",
+        "question_ja": "話し手たちはリッジビューの試掘井について次に何を検討することに決めましたか。",
+        "choices": [
+          "Drilling an extra kilometer deeper despite exceeding the budget",
+          "Immediately sealing the borehole and abandoning the site",
+          "Proposing direct geothermal heating to the nearby university campus",
+          "Installing natural gas boilers beside the electricity turbines"
+        ],
+        "choices_ja": [
+          "予算超過を承知でさらに1キロ深く掘削すること",
+          "直ちに試掘孔を塞いで現場から撤退すること",
+          "近隣の大学キャンパスに直接地熱暖房の提携を提案すること",
+          "発電タービンの横に天然ガスボイラーを設置すること"
+        ],
+        "answer": 3,
+        "explanation": "発電には温度が足りないが直接暖房には十分高温であるため、男性が 'let's pitch a direct-heat partnership'（隣の大学キャンパスへ直接熱供給の提携を提案しよう）と決めている。",
+        "key_vocab": [
+          {
+            "en": "hit a snag",
+            "ja": "暗礁に乗り上げる、思わぬ障害にぶつかる",
+            "pos": "熟語"
+          },
+          {
+            "en": "pivot",
+            "ja": "方向転換",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm returning this VR headset kit to the media lab, and I noticed the left audio strap makes a faint static noise whenever you turn your head.",
+            "ja": "すみません、メディアラボにこのVRヘッドセット一式を返却しに来たのですが、頭を動かすたびに左側のオーディオストラップからかすかな雑音がするのに気づきました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Thanks for flagging that! Which kit number is it—number seven?",
+            "ja": "お知らせいただきありがとうございます！キット番号はどれですか――7番でしょうか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, kit seven. I still need a working unit tomorrow morning for my focus-group interviews, though. Do you have a spare I can check out now?",
+            "ja": "ええ、7番です。ただ明日の朝、フォーカスグループ面接のために正常に動く機材がまだ必要なんです。今借りられる予備はありますか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "All twelve lab kits are booked out until 5:00 p.m. today, but kit four comes back at five-thirty, and I can hold it under your name for pickup at 8:30 a.m. tomorrow.",
+            "ja": "ラボの12台はすべて今日午後5時まで貸出中ですが、4番が5時30分に戻ってきますので、明朝8時30分受け取りでお名前で取り置きしておけますよ。"
+          }
+        ],
+        "question": "When will the man pick up a replacement VR headset?",
+        "question_ja": "男性はいつ代替のVRヘッドセットを受け取りますか。",
+        "choices": [
+          "Right now at the media lab counter",
+          "At 5:00 p.m. today after kit seven is repaired",
+          "At 5:30 p.m. today when all twelve kits return",
+          "At 8:30 a.m. tomorrow morning"
+        ],
+        "choices_ja": [
+          "今すぐメディアラボのカウンターで",
+          "7番が修理された今日の午後5時に",
+          "12台すべてが返却される今日の午後5時30分に",
+          "明日の朝8時30分に"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'I can hold it under your name for pickup at 8:30 a.m. tomorrow.' と明朝8:30受け取りの取り置きを案内している。",
+        "key_vocab": [
+          {
+            "en": "static",
+            "ja": "（音声の）雑音、ノイズ",
+            "pos": "名詞"
+          },
+          {
+            "en": "booked out",
+            "ja": "すべて予約・貸出済みの",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Iceland's Cascading Geothermal Economy",
+        "speaker_gender": "female",
+        "passage": "Nearly nine out of ten homes in Iceland are warmed by underground geothermal water, yet heating living rooms is only the first stop in what engineers call 'cascading use.' Rather than releasing warm water immediately after it spins electricity turbines or heats apartment radiators, Icelandic industrial parks route the cooling fluid through a sequence of lower-temperature applications. First, high-temperature steam above two hundred degrees Celsius drives turbines to produce zero-carbon electricity. Next, water cooling to around eighty degrees warms municipal buildings, greenhouses growing year-round tomatoes and cucumbers, and outdoor swimming pools. Even at thirty-five degrees, residual water heats sidewalks in Reykjavik to melt winter ice safely and warms onshore tanks for sustainable fish farming. By squeezing value from every degree of thermal energy, cascading design turns a single geothermal well into a diversified local economic engine.",
+        "passage_ja": "アイスランドの住宅の約10軒中9軒は地下の地熱水で暖房されているが、居間を温めることは技術者たちが「カスケード利用（段階的多目的利用）」と呼ぶ仕組みの最初の段階にすぎない。発電タービンを回したりアパートのラジエーターを温めたりした直後に温水を放流するのではなく、アイスランドの産業パークでは冷めていく流体をより低温の用途へと段階的に循環させる。まず摂氏200度超の高温蒸気がタービンを回してゼロ炭素電力を生み出す。次に約80度まで下がった温水が市営施設や一年中トマトやキュウリを育てる温室、屋外プールを温める。35度になっても残存温水はレイキャビクの歩道を温めて冬の氷を安全に溶かし、持続可能な陸上養殖の水槽を加温する。熱エネルギーの1度ごとから価値を引き出すことで、カスケード設計は1本の地熱井を多角的な地域経済エンジンへと変えている。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What is the main principle behind 'cascading use' of geothermal energy in Iceland?",
+            "question_ja": "アイスランドにおける地熱エネルギーの「カスケード利用」の基本原則は何ですか。",
+            "choices": [
+              "Reusing geothermal water sequentially across progressively lower-temperature tasks",
+              "Generating electricity only during icy winter months in Reykjavik",
+              "Pumping cold ocean water into greenhouses to cool summer crops",
+              "Building separate deep wells for every residential swimming pool"
+            ],
+            "choices_ja": [
+              "温度が段階的に下がる用途へ地熱水を連続的に再利用すること",
+              "レイキャビクの凍てつく冬期のみに発電を行うこと",
+              "夏作物を冷やすために冷たい海水を温室へ送水すること",
+              "すべての住民用プールごとに別々の深井戸を掘ること"
+            ],
+            "answer": 1,
+            "explanation": "'route the cooling fluid through a sequence of lower-temperature applications' が基本原則として説明されている。",
+            "key_vocab": [
+              {
+                "en": "cascading",
+                "ja": "段階的な、連鎖的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "residual",
+                "ja": "残留の、余剰の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How is thirty-five-degree geothermal water utilized in the final stage mentioned?",
+            "question_ja": "言及されている最終段階で、摂氏35度の地熱水はどのように利用されますか。",
+            "choices": [
+              "To spin high-pressure steam turbines for urban power grids",
+              "To melt ice on city sidewalks and warm onshore aquaculture tanks",
+              "To sterilize glass greenhouses between vegetable harvests",
+              "To heat municipal apartment radiators during autumn storms"
+            ],
+            "choices_ja": [
+              "都市電力網向けの高圧蒸気タービンを回すため",
+              "市内の歩道の氷を溶かし陸上養殖水槽を温めるため",
+              "野菜の収穫合間にガラス温室を殺菌するため",
+              "秋の嵐の間に市営アパートのラジエーターを温めるため"
+            ],
+            "answer": 2,
+            "explanation": "'Even at thirty-five degrees, residual water heats sidewalks in Reykjavik to melt winter ice safely and warms onshore tanks for sustainable fish farming.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "onshore",
+                "ja": "陸上の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "diversified",
+                "ja": "多角化した",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Pantheon's Unreinforced Concrete Dome",
+        "speaker_gender": "male",
+        "passage": "Completed in Rome around 125 CE, the Pantheon still boasts the largest unreinforced solid concrete dome in the world, spanning more than forty-three meters across without a single steel beam. Modern structural engineers marvel at how Roman builders kept such an immense roof from collapsing under its own weight. Their secret lay in deliberate material grading from bottom to top. In the massive foundation ring, builders mixed mortar with heavy, dense basalt rock to anchor the structure firmly. As the dome curved upward, they gradually switched to lighter brick fragments and porous volcanic tuff, finally capping the upper ring around the central open skylight—known as the oculus—with featherlight pumice stone. Meanwhile, recessed square coffers carved into the ceiling interior reduced dead load further while preserving structural ribs, showcasing sophisticated empirical engineering millennia before computer modeling.",
+        "passage_ja": "西暦125年頃にローマで完成したパンテオンは、鉄骨を一本も使わず直径43メートル超を架け渡す世界最大の無筋コンクリートドームを今も誇っている。現代の構造技術者たちは、ローマの建築家がこれほど巨大な屋根を自重で崩壊させずに支えた手腕に驚嘆する。その秘密は、下から上への意図的な材料の比重段階調整にあった。重厚な基礎リングでは構造を堅固に固定するため、重く緻密な玄武岩をモルタルに混ぜた。ドームが上方へ湾曲するにつれ、次第に軽いレンガ片や多孔質の火山凝灰岩へと切り替え、最終的にオクルスと呼ばれる中央の開放天窓を囲む最上部の輪には羽のように軽い軽石を用いた。さらに天井内側に彫られた四角い格間（こうま）が構造リブを保ちつつ死荷重を一層減らしており、コンピュータ解析の何千年も前の洗練された経験工学を示している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "How did Roman engineers prevent the Pantheon's massive dome from collapsing under its own weight?",
+            "question_ja": "ローマの技術者はパンテオンの巨大ドームが自重で崩落するのをどのように防ぎましたか。",
+            "choices": [
+              "By hiding thick iron reinforcement beams inside the lower foundation",
+              "By sealing the central skylight with heavy basalt blocks",
+              "By using progressively lighter stone aggregates as the dome rose higher",
+              "By pouring uniform dense volcanic rock throughout the entire roof"
+            ],
+            "choices_ja": [
+              "下部の基礎内部に太い鉄の補強梁を隠すことによって",
+              "中央の天窓を重い玄武岩ブロックで塞ぐことによって",
+              "ドームが高くなるにつれて段階的に軽い石材骨材を用いることによって",
+              "屋根全体に均一で緻密な火山岩を流し込むことによって"
+            ],
+            "answer": 3,
+            "explanation": "'deliberate material grading from bottom to top'――基礎は重い玄武岩、中段はレンガ片・凝灰岩、最上部は軽い軽石と段階的に軽量化したことが根拠。",
+            "key_vocab": [
+              {
+                "en": "pumice",
+                "ja": "軽石",
+                "pos": "名詞"
+              },
+              {
+                "en": "dead load",
+                "ja": "死荷重、自重",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What structural function did the recessed square coffers inside the ceiling serve?",
+            "question_ja": "天井内側の窪んだ四角い格間（coffer）はどのような構造的機能を果たしましたか。",
+            "choices": [
+              "They trapped rainwater entering through the open oculus.",
+              "They anchored timber scaffolding used during winter repairs.",
+              "They reflected sunlight down onto marble floor mosaics.",
+              "They trimmed roof weight while keeping load-bearing ribs intact."
+            ],
+            "choices_ja": [
+              "開放されたオクルスから入る雨水を溜めた。",
+              "冬期補修に使う木製足場を固定した。",
+              "大理石床のモザイクへ日光を反射させた。",
+              "荷重を支えるリブを残しつつ屋根の重量を削減した。"
+            ],
+            "answer": 4,
+            "explanation": "'recessed square coffers carved into the ceiling interior reduced dead load further while preserving structural ribs' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "recessed",
+                "ja": "窪んだ、奥まった",
+                "pos": "形容詞"
+              },
+              {
+                "en": "aggregate",
+                "ja": "骨材（砂利・砕石）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Perspective-Taking vs. Perspective-Getting",
+        "speaker_gender": "female",
+        "passage": "For decades, workplace workshops and conflict-resolution trainers have urged participants to practice 'perspective-taking'—mentally imagining how another colleague or customer feels in a difficult situation. Surprisingly, however, a series of twenty-five experiments led by behavioral scientist Nicholas Epley revealed that imagining someone else's viewpoint rarely improves accuracy. When people try to guess what a stranger or even a close spouse thinks, they rely heavily on their own assumptions and cultural stereotypes, often becoming more confident in completely wrong predictions. By contrast, a remarkably simple alternative—'perspective-getting,' or directly asking open-ended questions and listening carefully to the answer—boosted interpersonal accuracy dramatically. Epley's findings remind educators and VR designers alike that no simulation or mental exercise can replace the humble habit of letting other people explain their own experiences.",
+        "passage_ja": "何十年もの間、職場研修や紛争解決トレーナーは参加者に「視点取得（perspective-taking）」――困難な状況で同僚や顧客がどう感じているかを頭の中で想像すること――を実践するよう促してきた。しかし驚くべきことに、行動科学者ニコラス・エプリー主導の25件の連続実験は、他者の見方を想像しても正確さがめったに向上しないことを明らかにした。他者や親しい配偶者の考えを推測しようとするとき、人は自身の思い込みや文化的ステレオタイプに強く依存し、まったく誤った予測に対してかえって自信を深めることが多いのだ。対照的に、驚くほど単純な代替手段である「視点獲得（perspective-getting）」――直接自由回答式の質問をして答えに丁寧に耳を傾けること――は、対人理解の正確さを劇的に高めた。エプリーの知見は、どれほど高度なシミュレーションや心的訓練も、他者自身に自らの経験を語ってもらう謙虚な習慣の代わりにはならないことを教育者やVR設計者に改めて思い起こさせている。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What unexpected finding emerged from Nicholas Epley's twenty-five experiments?",
+            "question_ja": "ニコラス・エプリーの25件の実験からどのような意外な知見が得られましたか。",
+            "choices": [
+              "Mentally imagining another person's view often increases confidence without improving accuracy.",
+              "Close spouses accurately predict each other's thoughts without asking questions.",
+              "Workplace workshops eliminate cultural stereotypes after a single session.",
+              "Listening to direct answers makes people less certain of their colleagues' views."
+            ],
+            "choices_ja": [
+              "他者の視点を頭で想像すると正確さが上がらないまま自信だけ高まることが多い。",
+              "親しい配偶者同士は質問しなくても互いの考えを正確に予測できる。",
+              "職場研修は1回のセッションで文化的ステレオタイプを解消する。",
+              "直接の答えを聞くと同僚の見解に対する確信が弱まる。"
+            ],
+            "answer": 1,
+            "explanation": "'imagining someone else's viewpoint rarely improves accuracy... often becoming more confident in completely wrong predictions.' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "interpersonal",
+                "ja": "対人の、人間関係の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "humble",
+                "ja": "謙虚な、控えめな",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How does 'perspective-getting' differ from 'perspective-taking'?",
+            "question_ja": "「視点獲得（perspective-getting）」は「視点取得（perspective-taking）」とどう異なりますか。",
+            "choices": [
+              "It relies on VR headsets rather than written conflict case studies.",
+              "It involves directly asking people questions and listening to their explanations.",
+              "It encourages trainers to guess strangers' motives silently before meetings.",
+              "It avoids asking personal questions during workplace discussions."
+            ],
+            "choices_ja": [
+              "文章の事例研究ではなくVRヘッドセットに依存する。",
+              "相手に直接質問してその説明に耳を傾けることを伴う。",
+              "会議前に他人の動機を無言で推測するようトレーナーに促す。",
+              "職場での議論中に個人的な質問をするのを避ける。"
+            ],
+            "answer": 2,
+            "explanation": "'directly asking open-ended questions and listening carefully to the answer' が perspective-getting の定義。",
+            "key_vocab": [
+              {
+                "en": "open-ended",
+                "ja": "自由回答式の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "conflict resolution",
+                "ja": "紛争解決、対立解消",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "AI Screening for Novel Antibiotic Compounds",
+        "speaker_gender": "male",
+        "passage": "Discovering a genuinely new class of antibiotics traditionally takes a decade of costly laboratory trial and error, as chemists synthesize and test thousands of candidate molecules one by one. In recent years, however, computational biologists have begun training deep-learning models to predict which chemical structures can disrupt bacterial cell membranes without harming human tissue. In a landmark 2020 study at MIT, an AI algorithm screened more than one hundred million molecules in just days and flagged a forgotten diabetes drug candidate—later named halicin—that killed several notoriously drug-resistant pathogens in mice. Importantly, halicin attacks bacteria through a mechanism completely unlike standard penicillin, making it far harder for microbes to develop immediate cross-resistance. Researchers stress that AI does not replace rigorous human safety trials, yet it dramatically widens the early discovery funnel.",
+        "passage_ja": "真に新しい系統の抗生物質を発見するには、化学者が何千もの候補分子を一つずつ合成・試験するため、従来は10年もの高額な実験室での試行錯誤を要した。しかし近年、計算生物学者たちは、人間組織を傷つけずに細菌の細胞膜を破壊できる化学構造を予測する深層学習モデルの訓練を始めた。2020年のMITでの画期的研究では、AIアルゴリズムがわずか数日で1億以上の分子をスクリーニングし、忘れられていた糖尿病薬候補――後にハリシンと命名――を見つけ出したが、これはマウス実験で悪名高い複数の薬剤耐性病原体を死滅させた。重要なことに、ハリシンは標準的なペニシリンとは全く異なる機序で細菌を攻撃するため、微生物が即座に交差耐性を獲得しにくい。研究者たちはAIが厳格なヒト安全性試験に取って代わるわけではないと強調しつつも、初期探索の間口を劇的に広げると述べている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why is the compound halicin considered particularly promising against resistant bacteria?",
+            "question_ja": "化合物ハリシンが耐性菌に対して特に有望視されているのはなぜですか。",
+            "choices": [
+              "It has already completed all human clinical safety trials.",
+              "It can be manufactured cheaply from ordinary penicillin.",
+              "It kills bacteria using a mechanism distinct from conventional antibiotics.",
+              "It eliminates viral colds as well as bacterial infections."
+            ],
+            "choices_ja": [
+              "すでにすべてのヒト臨床安全性試験を完了しているから。",
+              "通常のペニシリンから安価に製造できるから。",
+              "従来の抗生物質とは異なる機序で細菌を攻撃するから。",
+              "細菌感染だけでなくウイルス性の風邪も除去するから。"
+            ],
+            "answer": 3,
+            "explanation": "'halicin attacks bacteria through a mechanism completely unlike standard penicillin, making it far harder for microbes to develop immediate cross-resistance.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "membrane",
+                "ja": "膜、細胞膜",
+                "pos": "名詞"
+              },
+              {
+                "en": "cross-resistance",
+                "ja": "交差耐性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What caution do researchers emphasize about AI-assisted drug discovery?",
+            "question_ja": "AI支援による創薬について、研究者たちはどのような注意点を強調していますか。",
+            "choices": [
+              "Deep-learning models can screen only a few thousand molecules per year.",
+              "Algorithms cannot analyze forgotten drug candidates from older libraries.",
+              "Halicin proved ineffective against drug-resistant pathogens in mice.",
+              "AI-selected molecules still require thorough human safety testing."
+            ],
+            "choices_ja": [
+              "深層学習モデルは年間数千分子しかスクリーニングできない。",
+              "アルゴリズムは古いライブラリの忘れられた薬候補を分析できない。",
+              "ハリシンはマウスの薬剤耐性病原体に効かないことが判明した。",
+              "AIが選んだ分子であっても徹底的なヒト安全性試験が依然として必要である。"
+            ],
+            "answer": 4,
+            "explanation": "'Researchers stress that AI does not replace rigorous human safety trials' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "synthesize",
+                "ja": "合成する",
+                "pos": "動詞"
+              },
+              {
+                "en": "notoriously",
+                "ja": "悪名高く、よく知られた厄介さで",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Biophilic Design in Healthcare Architecture",
+        "speaker_gender": "female",
+        "passage": "Walk into a hospital built in the 1970s, and you are likely to encounter windowless corridors, buzzing fluorescent tubes, and sterile vinyl floors. Back then, architects prioritized easy chemical disinfection above sensory comfort. In 1984, however, environmental psychologist Roger Ulrich published a groundbreaking study of gallbladder surgery patients: those assigned to rooms overlooking leafy trees required fewer strong painkillers, experienced fewer minor complications, and were discharged nearly a full day earlier than matched patients staring at a blank brick wall. Ulrich's work helped launch 'biophilic architecture'—designing clinics with daylight courtyards, natural timber finishes, acoustic dampening, and indoor gardens. Today, hospital planners view nature-connected design not as an indulgent luxury, but as an evidence-based intervention that eases patient anxiety, lowers nurse burnout, and trims recovery costs.",
+        "passage_ja": "1970年代に建てられた病院に足を踏み入れると、窓のない廊下、ブーンと鳴る蛍光灯、無味乾燥なビニール床に出会うことが多い。当時、建築家たちは感覚的な快適さよりも化学消毒のしやすさを最優先していた。しかし1984年、環境心理学者ロジャー・ウルリッチが胆嚢手術患者に関する画期的な研究を発表した。緑豊かな木々を見渡せる病室に割り当てられた患者は、殺風景なレンガ壁を見つめる同条件の患者と比べ、強い鎮痛剤の使用量が少なく、軽微な合併症も少なく、ほぼ丸1日早く退院したのである。ウルリッチの研究は、自然光の入る中庭、天然木仕上げ、吸音設計、屋内庭園を取り入れた病院設計である「バイオフィリック建築」の幕開けを促した。今日、病院計画担当者は自然とつながる設計を贅沢な装飾ではなく、患者の不安を和らげ、看護師の燃え尽きを減らし、回復コストを抑える根拠に基づく介入策とみなしている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What did Roger Ulrich's 1984 hospital study demonstrate?",
+            "question_ja": "ロジャー・ウルリッチの1984年の病院研究は何を実証しましたか。",
+            "choices": [
+              "Patients with views of trees recovered faster and needed less strong pain medication.",
+              "Windowless hospital corridors reduced postoperative bacterial infections.",
+              "Brick walls helped surgery patients sleep more deeply at night.",
+              "Vinyl floors lowered nurse burnout compared with natural timber."
+            ],
+            "choices_ja": [
+              "木々が見える患者は回復が早く、強い鎮痛剤の必要量も少なかった。",
+              "窓のない病院廊下は術後細菌感染を減らした。",
+              "レンガ壁は手術患者が夜間に深く眠るのを助けた。",
+              "ビニール床は天然木に比べて看護師の燃え尽きを減らした。"
+            ],
+            "answer": 1,
+            "explanation": "'those assigned to rooms overlooking leafy trees required fewer strong painkillers, experienced fewer minor complications, and were discharged nearly a full day earlier' が根拠。",
+            "key_vocab": [
+              {
+                "en": "discharge",
+                "ja": "退院させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "burnout",
+                "ja": "燃え尽き症候群",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How do modern hospital planners view biophilic design?",
+            "question_ja": "現代の病院計画担当者はバイオフィリック設計をどのようにみなしていますか。",
+            "choices": [
+              "As an expensive aesthetic trend unsuitable for busy clinics",
+              "As a research-backed strategy that supports recovery and staff well-being",
+              "As a substitute for chemical disinfection in surgical wards",
+              "As a program reserved exclusively for private luxury resorts"
+            ],
+            "choices_ja": [
+              "多忙な病院には不向きな高価な美的流行として",
+              "回復と職員の健康を支える根拠に基づく戦略として",
+              "外科病棟での化学消毒の代替手段として",
+              "民間高級リゾート専用のプログラムとして"
+            ],
+            "answer": 2,
+            "explanation": "'an evidence-based intervention that eases patient anxiety, lowers nurse burnout, and trims recovery costs.' に対応する2が正解。",
+            "key_vocab": [
+              {
+                "en": "sterile",
+                "ja": "無菌の、味気ない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "indulgent",
+                "ja": "贅沢な、甘やかされた",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Mining Lithium from Geothermal Brine",
+        "speaker_gender": "male",
+        "passage": "As electric-vehicle production surges worldwide, automakers face mounting pressure to source lithium—the core metal inside rechargeable batteries—without devastating local ecosystems. Conventional lithium extraction either blasts open-pit hard-rock mines or pumps groundwater into sprawling desert evaporation ponds that consume billions of liters of scarce freshwater over eighteen months. Now, energy companies near California's Salton Sea and Germany's Upper Rhine Valley are piloting a cleaner hybrid solution: direct lithium extraction from geothermal brine. Geothermal power plants already pump mineral-rich hot water from deep underground to spin turbines. By adding specialized filtration membranes along the return pipe, engineers can capture dissolved lithium in hours instead of months, then inject the cooled water straight back into the reservoir—producing renewable electricity and low-footprint battery metal from the exact same well.",
+        "passage_ja": "電気自動車の生産が世界で急増するにつれ、自動車メーカーは地域生態系を破壊せずに充電池の中核金属であるリチウムを調達する圧力にさらされている。従来のリチウム抽出は、露天掘りの硬岩鉱山を爆破するか、広大な砂漠の蒸発池に地下水を汲み上げて18か月かけて何十億リットルもの希少な淡水を消費するかのいずれかだった。現在、カリフォルニア州ソルトン湖やドイツの上ライン渓谷付近のエネルギー企業は、よりクリーンな複合解決策――地熱熱水からの直接リチウム抽出――を実証している。地熱発電所はタービンを回すためにすでに地下深部から鉱物豊富な熱水を汲み上げている。還流配管沿いに特殊な濾過膜を追加することで、技術者は数か月ではなく数時間で溶存リチウムを回収し、冷めた水をそのまま貯留層へ戻せるようになり、まったく同じ坑井から再生可能電力と環境負荷の低い電池金属を生み出している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What environmental drawback of desert evaporation ponds does the speaker note?",
+            "question_ja": "話し手は砂漠の蒸発池のどのような環境上の欠点を指摘していますか。",
+            "choices": [
+              "They rely on blasting hard rock near populated German valleys.",
+              "They release hot volcanic steam into nearby electric-vehicle factories.",
+              "They require vast volumes of scarce freshwater and take over a year.",
+              "They prevent geothermal power plants from spinning turbines."
+            ],
+            "choices_ja": [
+              "人口の多いドイツ渓谷付近での硬岩爆破に依存していること。",
+              "近くの電気自動車工場へ熱い火山蒸気を放出すること。",
+              "膨大な量の希少な淡水を消費し1年以上かかること。",
+              "地熱発電所がタービンを回すのを妨げること。"
+            ],
+            "answer": 3,
+            "explanation": "'sprawling desert evaporation ponds that consume billions of liters of scarce freshwater over eighteen months' が根拠。",
+            "key_vocab": [
+              {
+                "en": "brine",
+                "ja": "塩水、鉱物豊富な熱水",
+                "pos": "名詞"
+              },
+              {
+                "en": "evaporation",
+                "ja": "蒸発",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What makes direct lithium extraction at geothermal plants uniquely efficient?",
+            "question_ja": "地熱発電所での直接リチウム抽出がとりわけ効率的なのはなぜですか。",
+            "choices": [
+              "It extracts battery metal faster without needing filtration membranes.",
+              "It converts cooled brine directly into drinking water for California.",
+              "It eliminates the need to pump water back underground.",
+              "It recovers lithium quickly from existing power wells while returning water underground."
+            ],
+            "choices_ja": [
+              "濾過膜を必要とせずより速く電池金属を抽出できるから。",
+              "冷めた熱水をカリフォルニア向け飲料水へ直接変換できるから。",
+              "水を地下へ戻す必要性をなくすから。",
+              "既存の発電井から迅速にリチウムを回収しつつ水を地下へ還元できるから。"
+            ],
+            "answer": 4,
+            "explanation": "'capture dissolved lithium in hours instead of months, then inject the cooled water straight back into the reservoir—producing renewable electricity and low-footprint battery metal from the exact same well.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "low-footprint",
+                "ja": "環境負荷の低い",
+                "pos": "形容詞"
+              },
+              {
+                "en": "dissolved",
+                "ja": "溶存した、溶け込んだ",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a medical student registering for Saturday's Interprofessional VR Empathy Workshop at the Health Sciences Center. You wear prescription eyeglasses and also want to join the afternoon patient roundtable. Listen to the workshop coordinator's message.",
+        "situation_ja": "あなたは保健科学センターで土曜日に開かれる多職種連携VR共感ワークショップに申し込む医学生です。度付き眼鏡をかけており、午後の患者円卓会議にも参加したいと考えています。ワークショップ担当者の案内を聞きなさい。",
+        "question": "What should you do when you check in on Saturday morning?",
+        "question_ja": "土曜日の朝に受付をするとき何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, registered participants for Saturday's Interprofessional VR Empathy Workshop. Morning check-in opens at 8:45 a.m. in the Health Sciences Atrium, and sessions begin promptly at 9:15. Our standard VR headsets fit comfortably over small frames, but if you wear prescription glasses, please stop by Desk B during check-in to request a wide-spacer headset insert so the lenses do not scratch your frames. Regarding the afternoon patient roundtable at 1:30 p.m., seating is capped at thirty people for candid discussion. Unlike the morning VR lab, the roundtable requires a separate paper ticket, which will be handed out on a first-come, first-served basis at Desk A starting at 8:45.",
+        "announcement_ja": "土曜日の多職種連携VR共感ワークショップ登録者の皆様、こんにちは。午前の受付は午前8時45分に保健科学アトリウムで開始し、セッションは9時15分きっかりに始まります。標準VRヘッドセットは小さなフレームなら無理なく収まりますが、度付き眼鏡をご使用の方はレンズが眼鏡フレームを傷つけないよう、受付時にデスクBへ立ち寄ってワイドスペーサー付きヘッドセット・インサートをご請求ください。午後1時30分の患者円卓会議については、率直な議論のため定員30名に制限されています。午前のVR実習とは異なり、円卓会議には別途紙の整理券が必要で、午前8時45分からデスクAにて先着順で配布します。",
+        "choices": [
+          "Collect a roundtable ticket at Desk A and a wide-spacer insert at Desk B",
+          "Remove your prescription glasses before entering the Health Sciences Atrium",
+          "Arrive at 1:30 p.m. to request both a headset spacer and a roundtable seat",
+          "Register online for the afternoon roundtable after the morning session ends"
+        ],
+        "choices_ja": [
+          "デスクAで円卓会議の整理券を受け取り、デスクBでワイドスペーサーを受け取る",
+          "保健科学アトリウムに入る前に度付き眼鏡を外す",
+          "午後1時30分に到着してヘッドセットスペーサーと円卓会議の席の両方を頼む",
+          "午前のセッション終了後に午後の円卓会議へオンライン登録する"
+        ],
+        "answer": 1,
+        "explanation": "度付き眼鏡着用者はデスクBでワイドスペーサーを受け取り、午後円卓会議希望者は8:45からデスクAで先着順の紙整理券を受け取る必要がある。",
+        "key_vocab": [
+          {
+            "en": "candid",
+            "ja": "率直な、腹蔵のない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "first-come, first-served",
+            "ja": "先着順で",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a civil engineering intern touring a geothermal power station with a university class. You have a metal knee implant and brought a personal camera to take photos for your thesis. Listen to the plant safety officer's briefing.",
+        "situation_ja": "あなたは大学のクラスで地熱発電所を見学する土木工学インターンです。膝に金属製インプラントが入っており、卒業論文用の写真を撮るために個人カメラを持参しています。発電所の安全担当官による事前説明を聞きなさい。",
+        "question": "What must you do before the tour enters the turbine hall?",
+        "question_ja": "見学ツアーがタービン建屋に入る前に何をする必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to Clear Springs Geothermal Station. Before we leave the visitor lobby, please review our mandatory safety rules. Everyone must wear the yellow hard hats and ear protection distributed on the rack behind you. Personal cameras and smartphones are welcome along the outdoor wellhead walkway, but photography is strictly prohibited inside the main turbine hall and control room, so please lock cameras in the lobby cubbies before we go indoors. Finally, our generator hall creates strong localized magnetic fields; visitors with pacemakers or internal metal implants must notify me right now so we can guide you along the shielded upper observation balcony instead of the main generator floor.",
+        "announcement_ja": "クリアスプリングス地熱発電所へようこそ。ビジターロビーを出る前に、必須の安全規則を確認してください。全員、後ろのラックで配布している黄色のヘルメットと耳栓を着用してください。屋外の坑口歩道沿いでは個人カメラやスマートフォンの撮影は歓迎ですが、メインのタービン建屋および制御室内での撮影は厳禁ですので、屋内へ入る前にロビーのロッカーへカメラを鍵をかけて預けてください。最後に、発電機建屋は局所的に強い磁場を発生させます。ペースメーカーや体内金属インプラントのある方は、メイン発電機フロアの代わりに遮蔽された上部見学バルコニーへご案内しますので、今すぐ私にお知らせください。",
+        "choices": [
+          "Keep your camera for indoor photos and skip the ear protection",
+          "Store your camera in a lobby locker and inform the safety officer about your implant",
+          "Walk directly onto the main generator floor wearing a yellow hard hat",
+          "Stay inside the visitor lobby until the entire class finishes the outdoor tour"
+        ],
+        "choices_ja": [
+          "屋内写真用にカメラを持ち続け、耳栓の着用を省く",
+          "カメラをロビーのロッカーに預け、安全担当官へインプラントのことを伝える",
+          "黄色ヘルメットをかぶってメイン発電機フロアへ直接入る",
+          "クラス全員が屋外見学を終えるまでビジターロビー内に留まる"
+        ],
+        "answer": 2,
+        "explanation": "タービン建屋内は撮影厳禁なのでカメラをロビーのロッカー（lobby cubbies）に預け、さらに金属インプラントがあるため今すぐ安全担当官に申し出て遮蔽バルコニー経由の案内を受ける必要がある。",
+        "key_vocab": [
+          {
+            "en": "wellhead",
+            "ja": "坑口（井戸の地上設備）",
+            "pos": "名詞"
+          },
+          {
+            "en": "shielded",
+            "ja": "遮蔽された、防護された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You just finished five days of a seven-day prescribed antibiotic course for a bacterial ear infection, and your pain is completely gone. You also have an old half-full bottle of unused antibiotics from last winter in your cabinet. Listen to the community pharmacist's guidance message.",
+        "situation_ja": "あなたは細菌性中耳炎で処方された7日間の抗生物質コースのうち5日目を終えたばかりで、痛みは完全に消えました。また、戸棚には昨冬に飲み残した古い抗生物質のボトルが半分残っています。地域薬局の薬剤師による案内メッセージを聞きなさい。",
+        "question": "What should you do with both your current medication and the leftover bottle?",
+        "question_ja": "現在服用中の薬と昨冬の飲み残しボトルをそれぞれどうすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling Westside Pharmacy's Antibiotic Safety Line. First, even if your fever or pain disappears after a few days, please continue taking your prescribed antibiotic until the entire course is finished unless your doctor instructs otherwise—stopping early encourages surviving bacteria to develop drug resistance. Second, never save leftover antibiotics for future illnesses, and please do not flush unused pills down the toilet or throw them loosely into household trash, as pharmaceutical chemicals contaminate local waterways. Instead, bring any expired or leftover bottles to our green drop-off kiosk beside the pharmacy counter during regular business hours for safe high-temperature disposal free of charge.",
+        "announcement_ja": "ウェストサイド薬局の抗生物質安全案内ダイヤルにお電話いただきありがとうございます。まず、数日で発熱や痛みが消えたとしても、医師の特別な指示がない限り処方された抗生物質を全日数飲み切ってください。途中でやめると生き残った細菌が薬剤耐性を獲得しやすくなります。次に、残った抗生物質を将来の病気のために保管することは決してせず、また医薬品成分が地域の水路を汚染するため、未使用の錠剤をトイレに流したり家庭ごみへそのまま捨てたりしないでください。代わりに、期限切れや飲み残しのボトルは通常の営業時間内に薬局カウンター横の緑色の回収ボックスへお持ちいただければ、無料で安全に高温焼却処分いたします。",
+        "choices": [
+          "Stop taking the ear medication now and save the remaining two days for winter",
+          "Flush last winter's bottle down the toilet and finish the current prescription",
+          "Complete the full seven-day course and return the old bottle to the pharmacy kiosk",
+          "Throw both bottles in household trash now that your pain has disappeared"
+        ],
+        "choices_ja": [
+          "耳の薬の服用を今やめて残り2日分を冬用に保管する",
+          "昨冬のボトルをトイレに流し、現在の処方薬は飲み切る",
+          "7日間のコースを全量飲み切り、古いボトルは薬局の回収ボックスへ持ち込む",
+          "痛みが消えたので両方のボトルを家庭ごみに捨てる"
+        ],
+        "answer": 3,
+        "explanation": "現在の処方薬は痛みが消えても7日分を飲み切り、昨冬の残薬はトイレや家庭ごみに捨てず薬局の緑色回収ボックスへ持ち込む必要がある。",
+        "key_vocab": [
+          {
+            "en": "contaminate",
+            "ja": "汚染する",
+            "pos": "動詞"
+          },
+          {
+            "en": "disposal",
+            "ja": "処分、廃棄",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are an architectural history student who wants to examine ancient Roman mortar samples at the University Materials Archive next Wednesday. You only need to photograph the specimens under a microscope—not cut physical pieces for chemical testing. Listen to the archivist's voicemail.",
+        "situation_ja": "あなたは来週水曜日に大学材料アーカイブで古代ローマのモルタル標本を調査したい建築史専攻の学生です。化学試験のために標本片を削り取る必要はなく、顕微鏡下で写真を撮るだけです。アーカイブ担当者の留守番電話を聞きなさい。",
+        "question": "What must you submit by Monday to confirm your Wednesday appointment?",
+        "question_ja": "水曜日の予約を確定させるため、月曜日までに何を提出する必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Hi, this is Dr. Conti at the University Materials Archive regarding your request to inspect our Privernum Roman mortar collection next Wednesday. Because you are only conducting non-destructive optical microscopy and photography, you do not need committee approval or a destructive-sampling bond—those apply solely to researchers extracting powder for chemical dissolution. For optical inspection, simply email your faculty advisor's brief endorsement note along with our one-page Specimen Handling Agreement by 4:00 p.m. this Monday. Also note that our digital microscope workstation requires a blank USB flash drive formatted in FAT32, as we disable cloud uploads inside the archive room.",
+        "announcement_ja": "こんにちは、大学材料アーカイブのコンティ博士です。来週水曜日のプリヴェルヌム産ローマモルタル標本群の閲覧申請についてご連絡しました。今回は非破壊の光学顕微鏡観察と撮影のみとのことですので、委員会承認や破壊サンプリング保証金は不要です。それらは化学溶解用に粉末を採取する研究者のみに適用されます。光学観察の場合は、今週月曜日の午後4時までに指導教員の簡単な推薦メモと1ページの標本取扱同意書をメールでお送りいただくだけで結構です。なおアーカイブ室内ではクラウドアップロードを無効にしているため、デジタル顕微鏡端末用にFAT32形式の空のUSBメモリをご持参ください。",
+        "choices": [
+          "A formal committee proposal and a destructive-sampling bond",
+          "Chemical dissolution safety certificates from the chemistry department",
+          "Cloud upload login details for the digital microscope workstation",
+          "Your advisor's endorsement note and the signed Specimen Handling Agreement"
+        ],
+        "choices_ja": [
+          "正式な委員会申請書と破壊サンプリング保証金",
+          "化学科からの化学溶解安全証明書",
+          "デジタル顕微鏡端末用のクラウドアップロードログイン情報",
+          "指導教員の推薦メモと署名済みの標本取扱同意書"
+        ],
+        "answer": 4,
+        "explanation": "非破壊の光学観察・撮影のみなので委員会承認や保証金は不要で、月曜午後4時までに指導教員の推薦メモと1ページの標本取扱同意書をメール提出する。",
+        "key_vocab": [
+          {
+            "en": "non-destructive",
+            "ja": "非破壊の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "endorsement",
+            "ja": "推薦、承認",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a patient scheduled for minor outpatient surgery at Cedar Valley Hospital next Friday. You want to request one of the hospital's newly renovated garden-view recovery rooms without paying out-of-pocket private-suite fees. Listen to the admissions coordinator's message.",
+        "situation_ja": "あなたは来週金曜日、シーダーバレー病院で軽微な日帰り手術を受ける予定の患者です。自己負担の個室スイート料金を払わずに、新しく改装された庭園ビューの回復室を希望したいと考えています。入院受付担当者のメッセージを聞きなさい。",
+        "question": "What should you do if you want a garden-view bed at no extra charge?",
+        "question_ja": "追加料金なしで庭園ビューのベッドを希望する場合、どうすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is Admissions at Cedar Valley Hospital confirming your Friday morning procedure. Several patients have asked about our new biophilic wing overlooking the cedar courtyard. Please note that private overnight suites in that wing carry an out-of-pocket upgrade fee of one hundred eighty dollars. However, our shared four-bed outpatient recovery bays on the second floor also face the exact same courtyard garden and are fully covered by standard insurance at zero extra cost. Because outpatient bays cannot be reserved in advance by phone, simply check the 'Courtyard Preference' box on your online pre-admission form by Wednesday afternoon, and nurses will assign garden-facing bays in order of morning check-in.",
+        "announcement_ja": "こんにちは、シーダーバレー病院の入院受付です。金曜午前の処置の確認でお電話いたしました。杉の中庭を見渡す新しいバイオフィリック病棟について複数の患者様からお問い合わせをいただいております。同病棟の宿泊用個室スイートには180ドルの自己負担アップグレード料金がかかりますのでご注意ください。ただし、2階にある4床共用の日帰り回復区画も同じ中庭庭園に面しており、追加費用ゼロで標準保険が全額適用されます。日帰り区画は電話での事前予約ができないため、水曜午後までにオンライン事前入院フォームの『中庭希望』欄にチェックを入れていただければ、当日の朝の受付順に庭園側の区画をご案内いたします。",
+        "choices": [
+          "Check the Courtyard Preference box online by Wednesday and check in early Friday",
+          "Call the admissions desk before Wednesday to reserve an outpatient bay by phone",
+          "Pay the $180 upgrade fee to access the second-floor shared recovery bay",
+          "Switch your outpatient procedure to an overnight stay in a private suite"
+        ],
+        "choices_ja": [
+          "水曜までにオンラインで中庭希望欄にチェックを入れ、金曜朝早めに受付する",
+          "水曜前に受付へ電話して日帰り区画を電話予約する",
+          "2階の共用回復区画を使うため180ドルのアップグレード料を払う",
+          "日帰り処置を個室スイートの宿泊入院へ切り替える"
+        ],
+        "answer": 1,
+        "explanation": "追加料金なしの2階共用日帰り回復区画は電話予約不可なので、水曜午後までにオンライン事前フォームの『Courtyard Preference』にチェックを入れ、金曜朝の受付順に割り当てられるよう早めに受付するのが最適。",
+        "key_vocab": [
+          {
+            "en": "outpatient",
+            "ja": "外来・日帰りの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "out-of-pocket",
+            "ja": "自己負担の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ]
+  }
+}

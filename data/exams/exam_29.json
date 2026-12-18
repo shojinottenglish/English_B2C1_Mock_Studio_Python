@@ -1,0 +1,2328 @@
+{
+  "exam_id": "exam_29",
+  "exam_number": 29,
+  "title": "第29回 大学中級レベル英語 模擬試験",
+  "theme_tag": "AIによる気候予測モデル・フェアトレードとサプライチェーン透明性・視覚芸術と脳の情報処理・湿地帯の洪水緩和機能",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Meteorologists cautioned that because historical weather archives contain few extreme heatwaves, machine-learning models may struggle to (   ) future climate risks accurately from past observations alone.",
+        "choices": [
+          "confiscate",
+          "reprimand",
+          "extrapolate",
+          "placate"
+        ],
+        "answer": 3,
+        "translation": "気象学者たちは、過去の気象記録には極端な熱波の事例が少ないため、機械学習モデルは過去の観測データのみから将来の気候リスクを正確に外挿（推計）するのに苦労する可能性があると注意を促した。",
+        "explanation": "正解は 3 の extrapolate（既知のデータから未知の領域を推計する、外挿する）。from past observations（過去の観測から）future climate risks（将来の気候リスク）を予測する文脈に最適。1 の confiscate（没収する）、2 の reprimand（叱責する）、4 の placate（なだめる）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "extrapolate",
+            "ja": "（既知のデータから）推計する、外挿する",
+            "pos": "動詞"
+          },
+          {
+            "en": "meteorologist",
+            "ja": "気象学者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "The coastal disaster agency upgraded its mobile alert system so that early flood warnings can (   ) critical evacuation instructions across rural townships within seconds.",
+        "choices": [
+          "disseminate",
+          "suppress",
+          "hoard",
+          "nullify"
+        ],
+        "answer": 1,
+        "translation": "沿岸防災庁は、早期洪水警報によって重要な避難指示を数秒以内に農村地域の町々へ広く周知できるよう、モバイル警報システムを更新した。",
+        "explanation": "正解は 1 の disseminate（情報・知識などを広く普及させる、周知する）。警報システムが避難指示を広範囲に届ける文脈に合致する。2 の suppress（抑圧する、隠蔽する）、3 の hoard（買いだめする、溜め込む）、4 の nullify（無効にする）はいずれも反対または不自然。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "〜を広く伝える、普及させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "evacuation instruction",
+            "ja": "避難指示",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Five years of joint negotiations between cocoa cooperatives, shipping firms, and European retailers will (   ) in a binding ethical-sourcing treaty signed this autumn.",
+        "choices": [
+          "dwindle",
+          "recoil",
+          "deviate",
+          "culminate"
+        ],
+        "answer": 4,
+        "translation": "カカオ生産者協同組合、海運企業、欧州の小売業者の間で行われてきた5年間の共同交渉は、今秋署名される拘束力のある倫理的調達条約をもって頂点（結実）を迎える予定である。",
+        "explanation": "正解は 4 の culminate（〜で頂点に達する、〜という結果に結実する）。culminate in ... は長年の努力や交渉の最終的到達点を示す定番表現。1 の dwindle（次第に減る）、2 の recoil（ひるむ、後ずさりする）、3 の deviate（逸脱する）は自動詞でも文意が合わない。",
+        "key_vocab": [
+          {
+            "en": "culminate",
+            "ja": "（inを伴い）〜で頂点に達する、結実する",
+            "pos": "動詞"
+          },
+          {
+            "en": "cooperative",
+            "ja": "協同組合",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Restoring upstream tidal marshes can significantly (   ) seasonal storm-surge damage in low-lying port neighborhoods without requiring taller concrete seawalls.",
+        "choices": [
+          "aggravate",
+          "ameliorate",
+          "instigate",
+          "usurp"
+        ],
+        "answer": 2,
+        "translation": "上流の潮汐湿地帯を復元すれば、より高いコンクリート防潮堤を建設せずとも、低地の港湾地区における季節的な高潮被害を大幅に軽減できる。",
+        "explanation": "正解は 2 の ameliorate（悪条件・被害などを改善する、緩和する）。湿地復元が防潮堤に頼らず高潮被害を和らげるという文脈に最適。1 の aggravate（悪化させる）、3 の instigate（扇動する、引き起こす）、4 の usurp（権力などを簒奪する）はいずれも不適切。",
+        "key_vocab": [
+          {
+            "en": "ameliorate",
+            "ja": "〜を改善する、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "storm surge",
+            "ja": "高潮",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Neuroscientists emphasize that studying how visual circuits respond to abstract paintings does not (   ) appreciating art through cultural history and personal emotion.",
+        "choices": [
+          "entail",
+          "compel",
+          "preclude",
+          "induce"
+        ],
+        "answer": 3,
+        "translation": "神経科学者たちは、視覚回路が抽象画にどう反応するかを研究することは、文化史や個人的な感情を通じて芸術を鑑賞することを排除するものではないと強調している。",
+        "explanation": "正解は 3 の preclude（〜を妨げる、排除する、不可能にする）。科学的研究が文化的・感情的鑑賞と両立し得る（排除しない）という論理に完璧に合う。1 の entail（必然的に伴う）、2 の compel（強いる）、4 の induce（誘発する）は文意と噛み合わない。",
+        "key_vocab": [
+          {
+            "en": "preclude",
+            "ja": "〜を排除する、不可能にする",
+            "pos": "動詞"
+          },
+          {
+            "en": "visual circuit",
+            "ja": "視覚神経回路",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "When ocean buoys recorded a sudden four-degree jump in North Atlantic surface temperatures, climatologists initially checked whether the spike was a sensor error or a genuine climatic (   ).",
+        "choices": [
+          "anomaly",
+          "consensus",
+          "monotony",
+          "symmetry"
+        ],
+        "answer": 1,
+        "translation": "海洋ブイが北大西洋の海面水温の急激な4度上昇を記録した際、気候学者たちは当初、その急騰がセンサーの誤作動なのか、それとも本物の気候異常なのかを確認した。",
+        "explanation": "正解は 1 の anomaly（異常値、異例な現象）。a sudden four-degree jump（急激な4度上昇）が機器エラーか本物の気候異常かを確かめる文脈に最適。2 の consensus（合意）、3 の monotony（単調さ）、4 の symmetry（対称性）は不適切。",
+        "key_vocab": [
+          {
+            "en": "anomaly",
+            "ja": "異常、異常値、変則",
+            "pos": "名詞"
+          },
+          {
+            "en": "buoy",
+            "ja": "ブイ、浮標",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Advocates for ethical fashion argue that publishing full lists of subcontracted dyeing mills is essential for achieving genuine supply-chain (   ).",
+        "choices": [
+          "ambiguity",
+          "transparency",
+          "complacency",
+          "redundancy"
+        ],
+        "answer": 2,
+        "translation": "エシカルファッションの推進派は、下請け染色工場の全一覧を公開することが、真のサプライチェーン透明性を達成するうえで不可欠だと主張している。",
+        "explanation": "正解は 2 の transparency（透明性、情報公開性）。下請け工場リストの公開（publishing full lists）と直接結びつく。1 の ambiguity（曖昧さ）、3 の complacency（自己満足）、4 の redundancy（冗長性、余剰）はいずれも反対または無関係。",
+        "key_vocab": [
+          {
+            "en": "transparency",
+            "ja": "透明性、明朗さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "subcontracted",
+            "ja": "下請け委託された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Using ensemble neural networks, forecasters predicted the typhoon's shifting (   ) twelve hours earlier than conventional physics-based simulations.",
+        "choices": [
+          "incentive",
+          "threshold",
+          "apparatus",
+          "trajectory"
+        ],
+        "answer": 4,
+        "translation": "アンサンブル・ニューラルネットワークを用いることで、予報官たちは従来の物理ベース数値シミュレーションより12時間早く台風の変化する進路を予測した。",
+        "explanation": "正解は 4 の trajectory（軌道、進路、推移）。台風などの進路予測に最も的確な語。1 の incentive（動機づけ）、2 の threshold（閾値、境界）、3 の apparatus（装置、機構）は台風の進路を指せない。",
+        "key_vocab": [
+          {
+            "en": "trajectory",
+            "ja": "軌道、進路、推移",
+            "pos": "名詞"
+          },
+          {
+            "en": "conventional",
+            "ja": "従来の、慣習的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "During spring snowmelt, the restored floodplain marsh absorbs a massive (   ) of river water, preventing downstream bridges and farmland from being submerged.",
+        "choices": [
+          "dearth",
+          "remnant",
+          "influx",
+          "friction"
+        ],
+        "answer": 3,
+        "translation": "春の雪解け期、復元された氾濫原の湿地帯は大量の河川水の流入を吸収し、下流の橋梁や農地が水没するのを防いでいる。",
+        "explanation": "正解は 3 の influx（大量の流入、殺到）。雪解け期の大量の河川水（a massive influx of river water）を湿地帯が吸収する文脈にぴったり合う。1 の dearth（欠乏、不足）、2 の remnant（残りかす、遺物）、4 の friction（摩擦）は不適切。",
+        "key_vocab": [
+          {
+            "en": "influx",
+            "ja": "流入、殺到",
+            "pos": "名詞"
+          },
+          {
+            "en": "floodplain",
+            "ja": "氾濫原",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "After independent journalists uncovered falsified audit reports at two certified plantations, the eco-label organization struggled to restore its (   ) among European shoppers.",
+        "choices": [
+          "credibility",
+          "proximity",
+          "longevity",
+          "severity"
+        ],
+        "answer": 1,
+        "translation": "独立系ジャーナリストが認証農園2か所での監査報告書の改ざんを暴いた後、そのエコラベル団体は欧州の消費者の間で信頼性を回復するのに苦慮した。",
+        "explanation": "正解は 1 の credibility（信頼性、信憑性）。監査報告書改ざんの発覚後に失われたものとして restore its credibility（信頼性を回復する）が最も自然。2 の proximity（近接）、3 の longevity（長寿、持続年数）、4 の severity（厳しさ、深刻さ）は不自然。",
+        "key_vocab": [
+          {
+            "en": "credibility",
+            "ja": "信頼性、信用",
+            "pos": "名詞"
+          },
+          {
+            "en": "falsified",
+            "ja": "改ざんされた、偽造された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Atmospheric scientists described the simultaneous collapse of sea ice across both polar regions as an (   ) event with no parallel in modern instrumental records.",
+        "choices": [
+          "indifferent",
+          "mundane",
+          "lenient",
+          "unprecedented"
+        ],
+        "answer": 4,
+        "translation": "大気科学者たちは、両極域で同時に起きた海氷の急減を、近代の機器観測記録に前例のない未曾有の出来事だと表現した。",
+        "explanation": "正解は 4 の unprecedented（前例のない、未曾有の）。後ろの with no parallel in modern instrumental records（近代観測記録に類例がない）が直接の言い換えになっている。1 の indifferent（無関心な）、2 の mundane（ありふれた）、3 の lenient（寛大な）はいずれも不適切。",
+        "key_vocab": [
+          {
+            "en": "unprecedented",
+            "ja": "前例のない、かつてない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "simultaneous",
+            "ja": "同時の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Unlike marble sculptures intended to endure for centuries, sand mandalas and ice installations celebrate beauty that is deliberately (   ).",
+        "choices": [
+          "perpetual",
+          "ephemeral",
+          "stringent",
+          "tangible"
+        ],
+        "answer": 2,
+        "translation": "何世紀も残ることを意図した大理石彫刻とは異なり、砂曼荼羅や氷のインスタレーションは意図的にはかない美を称えている。",
+        "explanation": "正解は 2 の ephemeral（短命な、はかない、つかの間の）。前半の endure for centuries（何世紀も存続する）との対照から明確に選べる。1 の perpetual（永続的な）は反対語、3 の stringent（厳格な）、4 の tangible（有形の、具体的な）は文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "ephemeral",
+            "ja": "はかない、短命な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "endure",
+            "ja": "存続する、耐え抜く",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Verifying that fair-trade coffee beans remain unmixed during export requires (   ) record-keeping at every washing station, warehouse, and shipping terminal.",
+        "choices": [
+          "meticulous",
+          "haphazard",
+          "erratic",
+          "superficial"
+        ],
+        "answer": 1,
+        "translation": "フェアトレードのコーヒー豆が輸出過程で混ざらないように検証するには、すべての精製所・倉庫・積出港で極めて綿密な記録管理が求められる。",
+        "explanation": "正解は 1 の meticulous（細部まで行き届いた、綿密な）。トレーサビリティ検証のために各地点で必要な記録管理を形容するのに最適。2 の haphazard（無計画な、でたらめな）、3 の erratic（不規則な）、4 の superficial（表面的な）はいずれも正反対の性質。",
+        "key_vocab": [
+          {
+            "en": "meticulous",
+            "ja": "細心の、極めて綿密な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "verify",
+            "ja": "〜を検証する、立証する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Economists observed that when coastal wetlands are drained for luxury resorts, lower-income fishing households are (   ) exposed to subsequent storm flooding.",
+        "choices": [
+          "negligibly",
+          "arbitrarily",
+          "disproportionately",
+          "sporadically"
+        ],
+        "answer": 3,
+        "translation": "経済学者たちは、沿岸湿地帯が高級リゾート開発のために干拓されると、低所得の漁業世帯がその後の高潮浸水に不均衡に大きくさらされることを観察した。",
+        "explanation": "正解は 3 の disproportionately（不均衡に、不釣り合いなほど大きく）。災害や環境破壊の被害が低所得層に偏って集中する社会科学の頻出副詞。1 の negligibly（無視できるほどわずかに）、2 の arbitrarily（恣意的に）、4 の sporadically（散発的に）は文意と合わない。",
+        "key_vocab": [
+          {
+            "en": "disproportionately",
+            "ja": "不均衡に、過度に偏って",
+            "pos": "副詞"
+          },
+          {
+            "en": "subsequent",
+            "ja": "その後の、結果として起きる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "By publishing real-time water-level maps online, the watershed project has (   ) improved residents' preparedness ahead of the monsoon season.",
+        "choices": [
+          "nominally",
+          "vaguely",
+          "reluctantly",
+          "tangibly"
+        ],
+        "answer": 4,
+        "translation": "リアルタイムの水位マップをオンラインで公開することにより、その流域プロジェクトはモンスーン期を控えた住民の備えを目に見える形で向上させた。",
+        "explanation": "正解は 4 の tangibly（具体的に、はっきり目に見える形で）。実用的な公開データによって防災態勢が実質的に向上したことを示す。1 の nominally（名目上は）、2 の vaguely（漠然と）、3 の reluctantly（しぶしぶ）は肯定的な改善効果の記述と矛盾する。",
+        "key_vocab": [
+          {
+            "en": "tangibly",
+            "ja": "目に見える形で、具体的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "watershed",
+            "ja": "流域、分水界",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Before launching the global blockchain ledger for ethical textiles, software engineers spent six months meeting customs officers to (   ) technical incompatibilities between national databases.",
+        "choices": [
+          "give rise to",
+          "iron out",
+          "fall back on",
+          "put up with"
+        ],
+        "answer": 2,
+        "translation": "エシカル繊維向けの国際ブロックチェーン台帳を稼働させる前、ソフトウェア技術者たちは各国データベース間の技術的な非互換性を解消するため、6か月かけて税関職員と協議した。",
+        "explanation": "正解は 2 の iron out（問題・食い違い・障害などを解決する、取り除く）。データベース間の非互換性（technical incompatibilities）を解消する文脈に最適。1 の give rise to（〜を引き起こす）、3 の fall back on（〜に頼る）、4 の put up with（〜を我慢する）は不適切。",
+        "key_vocab": [
+          {
+            "en": "iron out",
+            "ja": "（問題・食い違いを）解決する、解消する",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "incompatibility",
+            "ja": "非互換性、両立しないこと",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Without mangrove belts and coastal marshes to slow incoming waves, riverside industrial districts often (   ) seasonal cyclones.",
+        "choices": [
+          "bear the brunt of",
+          "lose sight of",
+          "make amends for",
+          "steer clear of"
+        ],
+        "answer": 1,
+        "translation": "押し寄せる波を減衰させるマングローブ林や沿岸湿地帯がなければ、川沿いの工業地区は季節性サイクロンの直撃（最大の打撃）を受けることが多い。",
+        "explanation": "正解は 1 の bear the brunt of（〜の矢面に立つ、最大の打撃を受ける）。防護帯となる湿地がないためにサイクロンの被害を真っ向から受ける文脈に合致する。2 の lose sight of（〜を見失う）、3 の make amends for（〜の償いをする）、4 の steer clear of（〜を避ける）はいずれも不自然。",
+        "key_vocab": [
+          {
+            "en": "bear the brunt of",
+            "ja": "〜の最大の打撃を受ける、矢面に立つ",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "mangrove belt",
+            "ja": "マングローブ林帯",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Neuroimaging scans revealed that viewers' initial surge of visual-cortex activity began to (   ) once their brains recognized the recurring geometric pattern in the painting.",
+        "choices": [
+          "flare up",
+          "branch out",
+          "catch on",
+          "taper off"
+        ],
+        "answer": 4,
+        "translation": "脳画像スキャンにより、鑑賞者の脳が絵画内の反復する幾何学パターンを認識すると、当初急上昇していた視覚野の活動が次第に落ち着いて（減少して）いくことが明らかになった。",
+        "explanation": "正解は 4 の taper off（次第に減少する、先細りになる、収まっていく）。initial surge（当初の急上昇）がパターン認識後に徐々に落ち着くという変化に完璧に合う。1 の flare up（激化する、急に燃え上がる）、2 の branch out（多角化する、枝分かれする）、3 の catch on（流行する、理解する）は不適切。",
+        "key_vocab": [
+          {
+            "en": "taper off",
+            "ja": "次第に減少する、弱まる",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "visual cortex",
+            "ja": "視覚野",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Machine Learning and the New Frontier of Weather Prediction",
+        "paragraphs": [
+          "For more than half a century, numerical weather prediction has relied on solving intricate systems of fluid-dynamics and thermodynamics equations across millions of atmospheric grid points worldwide. While these rigorous physics-based simulations steadily improved global forecast accuracy over successive decades, they demand colossal supercomputers running continuously for hours to generate a single ten-day outlook. Over the past three years, however, artificial intelligence has profoundly transformed the discipline. Trained on four decades of global atmospheric reanalysis archives, modern deep-learning models can now produce comparable global forecasts in just minutes on a single desktop workstation, ( 19 ).",
+          "Despite these remarkable breakthroughs in processing speed and energy efficiency, atmospheric scientists caution that AI weather systems are not yet poised to replace physical models entirely. Because neural networks learn statistical correlations from historical archives rather than solving fundamental physical laws of mass and energy conservation, they occasionally underestimate rare, unprecedented extremes—such as rapidly intensifying tropical cyclones or stalled heat domes that behave outside past climate norms. Moreover, AI models sometimes produce overly smooth spatial fields across steep coastlines and mountain ranges, which can ( 20 ), even when a storm's overall path is projected accurately.",
+          "Consequently, leading meteorological centers across Europe, Japan, and North America are now converging on hybrid forecasting pipelines that combine the strengths of both paradigms. In these integrated frameworks, physics-based data assimilation engines continue to fuse noisy real-time readings from weather satellites, ocean buoys, and commercial aircraft into coherent initial atmospheric snapshots. Machine-learning systems then rapidly generate hundreds of ensemble scenarios to map probabilistic risk across multiple days, ( 21 ). Rather than rendering classical meteorology obsolete, artificial intelligence is expanding forecasters' capacity to issue earlier, better-calibrated warnings in a warming world."
+        ],
+        "paragraph_translations": [
+          "半世紀以上にわたり、数値天気予報は世界中の何百万もの大気格子点にわたって複雑な流体力学・熱力学の方程式系を解くことに依存してきた。こうした厳密な物理ベースのシミュレーションは何十年もかけて全球予報精度を着実に高めてきたが、10日先までの予報を1回生成するだけでも巨大なスーパーコンピュータを何時間も連続稼働させる必要がある。しかし過去3年間で、人工知能はこの分野を根本から変革した。過去40年分の全球大気再解析アーカイブで訓練された現代の深層学習モデルは、今や単一のデスクトップ・ワークステーション上でわずか数分のうちに同等の全球予報を作成でき、（ 19 ）。",
+          "こうした処理速度とエネルギー効率の目覚ましい飛躍にもかかわらず、大気科学者たちはAI気象システムが物理モデルを完全に置き換える段階にはまだないと注意を促している。ニューラルネットワークは質量やエネルギー保存の基本物理法則を解くのではなく過去の記録から統計的相関を学習するため、過去の気候基準から外れて振る舞う急速発達の熱帯低気圧や停滞性ヒートドームのような、まれで前例のない極端現象を過小評価することがある。さらに、AIモデルは急峻な海岸線や山脈周辺で空間分布を過度に滑らかに出力する場合があり、たとえ嵐の全体進路が正確に予測されていても（ 20 ）可能性がある。",
+          "その結果、欧州・日本・北米の主要気象機関は現在、両方の手法の長所を組み合わせたハイブリッド予報パイプラインへと収束しつつある。これらの統合枠組みでは、物理ベースのデータ同化エンジンが引き続き気象衛星・海洋ブイ・民間航空機からのノイズを含むリアルタイム観測値を整合的な大気初期状態へと統合する。その後、機械学習システムが数日間にわたる数百通りものアンサンブル予測シナリオを迅速に生成して確率的リスクを描き出し、（ 21 ）。人工知能は古典的気象学を時代遅れにするのではなく、温暖化する世界においてより早期で精度の高い警報を発出する予報官の能力を拡張しているのである。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "requiring even larger supercomputers than classical methods",
+              "slashing computational costs by orders of magnitude",
+              "eliminating the need for weather satellites altogether",
+              "limiting predictions exclusively to coastal urban centers"
+            ],
+            "choices_ja": [
+              "古典的手法以上に巨大なスーパーコンピュータを必要としつつ",
+              "計算コストを桁違いに削減している",
+              "気象衛星の必要性を完全に排除している",
+              "予測対象を沿岸都市部のみに限定している"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。前文で従来法は巨大スパコンを何時間も動かす必要があると述べ、対比としてAIモデルは単一のワークステーションで数分で実行できるとあるため、「計算コストを桁違いに削減している（slashing computational costs by orders of magnitude）」が論理的に最適。1 は真逆、3 は第3段落の衛星活用と矛盾、4 は global forecasts（全球予報）と矛盾。",
+            "key_vocab": [
+              {
+                "en": "orders of magnitude",
+                "ja": "桁違いの大きさ（の差）",
+                "pos": "名詞"
+              },
+              {
+                "en": "reanalysis archive",
+                "ja": "再解析データアーカイブ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "increase the physical resolution of satellite imagery",
+              "prevent meteorologists from tracking tropical storm paths",
+              "eliminate statistical uncertainty in long-term projections",
+              "blur localized peak wind gusts and intense rainfall bands"
+            ],
+            "choices_ja": [
+              "衛星画像の物理的解像度を高める",
+              "気象学者が熱帯低気圧の進路を追跡するのを妨げる",
+              "長期予測における統計的不確実性をなくす",
+              "局地的な最大瞬間風速や激しい降雨帯をぼかしてしまう"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。直前に「AIモデルは空間分布を過度に滑らかに出力する場合がある（produce overly smooth spatial fields）」とあり、直後に「たとえ嵐の全体進路が正確に予測されていても」と譲歩節が続くため、空間的な平滑化による弊害として「局地的な最大瞬間風速や激しい降雨帯をぼかしてしまう（blur localized peak wind gusts and intense rainfall bands）」が完璧に繋がる。",
+            "key_vocab": [
+              {
+                "en": "spatial field",
+                "ja": "空間場、空間分布",
+                "pos": "名詞"
+              },
+              {
+                "en": "wind gust",
+                "ja": "突風、瞬間風速",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "giving emergency planners clearer guidance on unlikely hazards",
+              "forcing governments to dismantle existing ocean buoy networks",
+              "replacing human meteorologists in national disaster agencies",
+              "delaying storm alerts until satellite archives are finalized"
+            ],
+            "choices_ja": [
+              "発生確率の低い危険現象について防災担当者により明確な指針を与えている",
+              "政府に既存の海洋ブイ網の解体を強いている",
+              "国の防災機関で人間の気象予報官に取って代わっている",
+              "衛星アーカイブが完成するまで嵐の警報を遅らせている"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。第3段落ではハイブリッド手法により多数のアンサンブル予測を迅速生成して確率的リスクを可視化する利点を述べており、直後の「より早期で精度の高い警報を発出する能力を拡張する」へ繋がる 1 が最も適切。2・3・4 はいずれも本文の協調的統合の趣旨に反する。",
+            "key_vocab": [
+              {
+                "en": "ensemble scenario",
+                "ja": "アンサンブル（集合）予測シナリオ",
+                "pos": "名詞"
+              },
+              {
+                "en": "assimilation",
+                "ja": "（気象データの）同化、統合",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Tracing Ethical Goods Through Global Supply Chains",
+        "paragraphs": [
+          "Over the past twenty years, fair-trade certification logos printed on specialty coffee, dark chocolate, and organic cotton garments have helped conscientious consumers direct greater revenue toward smallholder farmers across developing economies. By guaranteeing minimum floor prices and community development premiums for local schools and clinics, ethical labels insulated thousands of rural families from volatile global commodity markets. Yet as international supply networks grew longer, faster, and more fragmented across multiple borders, independent investigators uncovered a persistent structural weakness: conventional factory audits often examine only first-tier exporters while ( 22 ).",
+          "To close these troubling blind spots, international trade alliances and technology firms have turned to digital traceability tools ranging from satellite-verified GPS farm polygons to shared blockchain transaction ledgers. Whenever harvested cocoa beans, coffee cherries, or tea leaves are weighed at regional collection centers, handheld mobile devices log their exact geographic origin, farm-gate purchase price, and batch weight inside tamper-resistant records. Under stringent European Union deforestation regulations, major food importers must now verify that agricultural commodities did not originate from recently cleared rainforests, a legal mandate that ( 23 ).",
+          "Still, development economists caution that high-tech supply-chain transparency is no panacea for deep-rooted rural inequality. Complying with precise geolocation mapping and continuous digital verification requires reliable smartphones, stable cellular coverage, and specialized administrative training that the poorest farming cooperatives frequently lack. If multinational buyers simply drop non-compliant smallholders from their vendor lists rather than sharing technical and financial compliance costs, stringent transparency rules could inadvertently ( 24 ). True ethical trade therefore depends not only on tracking where goods originate, but on investing directly in the rural producers who sustain global supply chains."
+        ],
+        "paragraph_translations": [
+          "過去20年間、スペシャルティコーヒー、ダークチョコレート、有機綿衣料に印刷されたフェアトレード認証ロゴは、意識の高い消費者が発展途上国の小規模農家へより多くの収益を届ける手助けをしてきた。最低保証価格や地域の学校・診療所向けの地域開発プレミアムを保証することで、倫理的ラベルは何千もの農村世帯を不安定な国際一次産品市場の変動から守ってきた。しかし、国際供給網が複数の国境を越えてより長く高速かつ細分化されるにつれ、独立調査員たちは根強い構造的弱点を突き止めた。従来の工場監査はしばしば一次輸出業者のみを検査する一方で、（ 22 ）のである。",
+          "こうした憂慮すべき死角を埋めるため、国際貿易団体やテクノロジー企業は、衛星検証済みのGPS農地ポリゴンから共有ブロックチェーン取引台帳に至るデジタル・トレーサビリティツールの導入に踏み切った。収穫されたカカオ豆、コーヒーチェリー、茶葉が地域の集荷場で計量されるたびに、携帯型モバイル端末がその正確な地理的原産地、農家出荷価格、バッチ重量を改ざん耐性のある記録へ登録する。厳格な欧州連合の森林破壊防止規制の下では、大手食品輸入業者は現在、農産物が最近伐採された熱帯雨林由来でないことを検証しなければならず、この法的義務は（ 23 ）。",
+          "それでも開発経済学者たちは、ハイテクなサプライチェーン透明性が根深い農村格差に対する万能薬ではないと注意を促している。精密な位置情報マッピングや継続的なデジタル検証への対応には、信頼できるスマートフォン、安定した携帯電話網、専門的な事務研修が必要であり、最貧層の農業協同組合はこれらを欠いていることが多い。もし多国籍バイヤーが技術・財務面の対応費用を分担せず、単に基準未達の小規模農家を取引先一覧から外すだけなら、厳格な透明性ルールは意図せず（ 24 ）かねない。したがって真の倫理的貿易は、製品の原産地を追跡するだけでなく、世界の供給網を支える農村生産者へ直接投資することにかかっているのである。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "verifying wages across every single village farm",
+              "lowering retail prices for European coffee roasters",
+              "leaving upstream subcontractors and informal labor largely opaque",
+              "eliminating the role of smallholder cooperatives in exports"
+            ],
+            "choices_ja": [
+              "すべての村落農場の賃金を詳細に検証している",
+              "欧州のコーヒー焙煎業者の小売価格を引き下げている",
+              "上流の下請け業者や非公式労働をほとんど不透明なまま放置している",
+              "輸出における小規模農家協同組合の役割をなくしている"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。直前に「根強い弱点（persistent weakness）」として「一次輸出業者しか調べない」ことが挙げられ、第2段落冒頭で「これらの死角を埋める（close these blind spots）」と受けているため、上流の下請けや非公式労働が不透明（opaque）なまま残されているという 3 が完璧に合致する。",
+            "key_vocab": [
+              {
+                "en": "opaque",
+                "ja": "不透明な、分かりにくい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "smallholder",
+                "ja": "小規模農家",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "encourages retailers to abandon digital recordkeeping systems",
+              "is accelerating industry-wide adoption of farm-level verification",
+              "exempts major cocoa and tea importers from geolocation rules",
+              "prohibits developing nations from exporting agricultural crops"
+            ],
+            "choices_ja": [
+              "小売業者にデジタル記録管理システムの放棄を促している",
+              "農場レベルでの検証技術の業界全体への普及を加速させている",
+              "主要なカカオ・茶葉輸入業者に位置情報ルールを免除している",
+              "発展途上国が農作物を輸出することを禁じている"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。欧州の森林破壊防止規制が原産地証明を義務づけた結果、第2段落の主題であるGPS測量やブロックチェーンなどの「農場レベルでの検証（farm-level verification）」の普及を業界全体で加速させているという 2 が論理的に最も自然。1・3・4 は記述と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "tamper-resistant",
+                "ja": "改ざん耐性のある",
+                "pos": "形容詞"
+              },
+              {
+                "en": "farm-gate price",
+                "ja": "農家出荷価格、庭先価格",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "boost export profits for remote farming villages",
+              "reduce administrative burdens on newly formed cooperatives",
+              "guarantee universal smartphone access across rural regions",
+              "marginalize the very small-scale growers they aim to uplift"
+            ],
+            "choices_ja": [
+              "遠隔地の農村の輸出利益を押し上げる",
+              "新設された協同組合の事務負担を軽減する",
+              "農村地域全体でのスマートフォン普及を保証する",
+              "本来支援するはずの小規模生産者たちを市場から締め出してしまう"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。直前に「もし多国籍バイヤーが対応費用を分担せず基準未達の小規模農家を取引から外すだけなら」という仮定があるため、逆説的な帰結（inadvertently）として「本来支援・向上させるはずの小規模生産者自身を周縁化してしまう（marginalize the very small-scale growers they aim to uplift）」が最適。",
+            "key_vocab": [
+              {
+                "en": "panacea",
+                "ja": "万能薬、特効薬",
+                "pos": "名詞"
+              },
+              {
+                "en": "marginalize",
+                "ja": "〜を周縁化する、社会・市場から排除する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "How the Human Brain Interprets Abstract Visual Art",
+        "paragraphs": [
+          "Stand before a Renaissance portrait and your brain instantly recruits specialized visual circuits tuned to detect faces, posture, and familiar objects. Stand before a canvas of tangled paint splatters by Jackson Pollock or stark color blocks by Mark Rothko, however, and those recognition pathways encounter no recognizable figure at all. Yet millions of museumgoers report profound emotional absorption when viewing abstract art. Over the past two decades, a rapidly maturing discipline known as neuroaesthetics has used functional magnetic resonance imaging (fMRI) and eye-tracking devices to investigate how the human mind extracts meaning from non-representational forms.",
+          "According to neuroscientist Eric Kandel, abstract art engages the brain differently precisely because it omits literal detail. Ordinarily, visual perception blends \"bottom-up\" sensory signals—lines, contrast, and color wavelengths entering the retina—with \"top-down\" predictions drawn from memory and expectation. When a painting depicts a bowl of fruit, the brain quickly resolves ambiguity by matching sensory input to stored categories. Confronted with an abstract composition, by contrast, the viewer's top-down network must work far harder, projecting personal associations, emotional memories, and imagined narratives onto minimal visual cues.",
+          "Brain-imaging studies conducted by Edward Vessel and colleagues at New York University uncovered another striking phenomenon. When participants rated artworks as deeply moving—whether figurative or abstract—researchers observed synchronized activation not only in sensory regions, but also in the default mode network (DMN), a set of brain areas typically associated with daydreaming, self-reflection, and autobiographical memory. Normally, external visual tasks suppress the DMN so we can concentrate on the outside world. Profound aesthetic experiences appear to represent a rare cognitive state in which outward sensory attention and inward self-reflection operate simultaneously.",
+          "Critics from the humanities sometimes worry that mapping aesthetic pleasure onto neural circuits risks reducing artistic appreciation to mere brain chemistry. Most neuroaesthetics researchers reject such reductionism. Eye-tracking trials consistently confirm that cultural background, artistic training, and even gallery wall labels alter where viewers look and how long they linger. Rather than explaining away the mystery of art, neuroscience illuminates why an abstract painting is never a finished object on a wall, but an active collaboration between pigment, culture, and the viewer's own mind."
+        ],
+        "paragraph_translations": [
+          "ルネサンス期の肖像画の前に立てば、人の脳は顔・姿勢・見慣れた物体を検出するよう調整された専門の視覚回路を即座に動員する。しかし、ジャクソン・ポロックの絡み合う絵の具の飛沫やマーク・ロスコの簡潔な色面のキャンバスの前に立つと、それらの認識経路は判別できる像をまったく見いだせない。それにもかかわらず、何百万人もの美術館来館者が抽象画を鑑賞する際に深い感情的没入を報告している。過去20年間、神経美学として急速に発展してきた分野は、機能的磁気共鳴画像法（fMRI）や視線追跡装置を用いて、人間の心が非具象的な形態からどのように意味を引き出すかを探究してきた。",
+          "神経科学者エリック・カンデルによれば、抽象画が脳を異なる形で働かせるのは、まさに写実的な細部を省いているからである。通常、視覚認知は網膜に入る線・コントラスト・色の波長といった「ボトムアップ」の感覚信号と、記憶や予測から導かれる「トップダウン」の予測を融合させる。果物のボウルを描いた絵を見ると、脳は感覚入力を記憶内のカテゴリーと照合して曖昧さを素早く解消する。対照的に抽象的な構図に直面すると、鑑賞者のトップダウン回路ははるかに活発に働かざるを得ず、最小限の視覚的手がかりの上に個人的な連想や感情的記憶、想像上の物語を投影するのである。",
+          "ニューヨーク大学のエドワード・ヴェッセルらのチームが行った脳画像研究は、もう一つの驚くべき現象を明らかにした。被験者が具象画・抽象画を問わず作品を「深く心を動かされる」と評価した際、研究者たちは感覚領域だけでなく、通常は白昼夢・自己省察・自伝的記憶に関わる脳領域群であるデフォルト・モード・ネットワーク（DMN）にも同期的活性化を観察した。通常、外界を見る視覚課題は外界に集中するためDMNの活動を抑制する。深い美的体験は、外向きの感覚的注意と内向きの自己省察が同時に作動するというまれな認知状態を表しているようなのである。",
+          "人文学の批評家たちは、美的快感を神経回路に当てはめることが芸術鑑賞を単なる脳内化学反応へと矮小化する恐れがあると懸念することがある。しかし神経美学者の大半はそのような還元主義を退けている。視線追跡実験では、文化的背景、美術教育の経験、さらには美術館の解説ラベルまでもが、鑑賞者がどこを見てどれだけ長く目を留めるかを変えることが一貫して確認されている。芸術の神秘を説明し尽くして消すのではなく、神経科学は、抽象画が壁に掛かった完成品ではなく絵の具と文化と鑑賞者自身の心との能動的な協働作業である理由を照らし出しているのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to Eric Kandel in Paragraph 2, how does viewing abstract art differ from viewing a realistic still life?",
+            "question_ja": "第2段落のエリック・カンデルによれば、抽象画の鑑賞は写実的な静物画の鑑賞とどのように異なるか。",
+            "choices": [
+              "Abstract art requires greater top-down mental projection because literal clues are absent.",
+              "Abstract art disables bottom-up retinal signals for color and contrast.",
+              "Realistic paintings activate autobiographical memory more intensely than abstract forms.",
+              "Realistic paintings prevent viewers from using stored visual categories."
+            ],
+            "choices_ja": [
+              "写実的な手がかりがないため、抽象画はより大きなトップダウンの心的投影を必要とする。",
+              "抽象画は色やコントラストを捉えるボトムアップの網膜信号を無効にする。",
+              "写実画の方が抽象形態よりも自伝的記憶を強く活性化させる。",
+              "写実画は鑑賞者が記憶内の視覚カテゴリーを使うのを妨げる。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'Confronted with an abstract composition, by contrast, the viewer's top-down network must work far harder, projecting personal associations, emotional memories, and imagined narratives onto minimal visual cues.'",
+            "explanation": "正解は 1。第2段落でカンデルは、果物のボウルのような写実画では脳が記憶カテゴリーと照合して曖昧さをすぐ解消するが、抽象画では写実的細部がないためトップダウン回路がより活発に働き、個人的連想や記憶を投影する（projecting personal associations ... onto minimal visual cues）と説明している。2・4 は本文と逆、3 は記述なし。",
+            "key_vocab": [
+              {
+                "en": "non-representational",
+                "ja": "非具象的な、抽象的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "visual cue",
+                "ja": "視覚的手がかり",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What was unusual about the default mode network (DMN) activity observed in Edward Vessel's study?",
+            "question_ja": "エドワード・ヴェッセルの研究で観察されたデフォルト・モード・ネットワーク（DMN）の活動について、何が異例だったか。",
+            "choices": [
+              "The DMN switched off completely whenever participants viewed abstract canvases.",
+              "The DMN responded only when participants read biographical museum labels.",
+              "The DMN remained active alongside external visual attention during moving experiences.",
+              "The DMN showed activity exclusively among viewers with formal art training."
+            ],
+            "choices_ja": [
+              "被験者が抽象画を見るたびにDMNが完全に停止した。",
+              "被験者が伝記的な美術館ラベルを読んだときのみDMNが反応した。",
+              "深く心を動かされる体験の間、外界への視覚的注意と並行してDMNが活発なままだった。",
+              "正式な美術教育を受けた鑑賞者のみにDMNの活動が見られた。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'Normally, external visual tasks suppress the DMN so we can concentrate on the outside world. Profound aesthetic experiences appear to represent a rare cognitive state in which outward sensory attention and inward self-reflection operate simultaneously.'",
+            "explanation": "正解は 3。第3段落に、通常は外向きの視覚課題によって抑制されるDMNが、深く心を動かされる美的体験においては外向きの感覚的注意と同時に作動した（outward sensory attention and inward self-reflection operate simultaneously）ことが異例だと述べられている。1 は正反対、2・4 は本文の記載と異なる。",
+            "key_vocab": [
+              {
+                "en": "autobiographical memory",
+                "ja": "自伝的記憶",
+                "pos": "名詞"
+              },
+              {
+                "en": "aesthetic",
+                "ja": "美的な、審美的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "How do most neuroaesthetics researchers respond to the concern about reductionism mentioned in Paragraph 4?",
+            "question_ja": "第4段落で述べられている還元主義への懸念に対し、神経美学者の大半はどのように応じているか。",
+            "choices": [
+              "By arguing that cultural context plays a negligible role in visual perception",
+              "By showing that cultural background and training actively shape how viewers experience art",
+              "By recommending that museums remove explanatory wall labels from abstract galleries",
+              "By claiming that brain scans can objectively rank the historical value of paintings"
+            ],
+            "choices_ja": [
+              "文化的文脈は視覚認知において無視できる役割しか果たさないと主張することによって",
+              "文化的背景や教育経験が鑑賞者の芸術体験を能動的に形作ることを示すことによって",
+              "美術館が抽象画展示室から解説ラベルを撤去するよう勧告することによって",
+              "脳スキャンが絵画の歴史的価値を客観的に順位づけできると主張することによって"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Most neuroaesthetics researchers reject such reductionism. Eye-tracking trials consistently confirm that cultural background, artistic training, and even gallery wall labels alter where viewers look and how long they linger.'",
+            "explanation": "正解は 2。第4段落では、神経美学者の大半が還元主義を退け、視線追跡実験を通じて文化的背景・美術教育・壁面解説ラベルまでもが鑑賞行動を変化させること（alter where viewers look and how long they linger）を示していると述べられている。1・3・4 はいずれも本文の趣旨と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "reductionism",
+                "ja": "還元主義",
+                "pos": "名詞"
+              },
+              {
+                "en": "illuminate",
+                "ja": "〜を解明する、明らかにする",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Living Sponges: Restoring Wetlands for Urban Flood Defense",
+        "paragraphs": [
+          "Throughout the twentieth century, civil engineering approached river and coastal flooding primarily as an adversary to be walled out with reinforced concrete. Cities straightened meandering rivers into narrow channels, built ever-higher levees, and drained surrounding marshes to create flat land for highways, warehouses, and residential subdivisions. While such \"gray infrastructure\" successfully tamed moderate seasonal rains, intensifying downpours and rising sea levels have exposed its fragility. When extreme storms overwhelm a concrete levee, water concentrated inside an artificial channel surges outward with catastrophic force—leaving paved urban neighborhoods nowhere to absorb the overflow.",
+          "Faced with escalating disaster losses, hydrologists and municipal planners are increasingly re-embracing a far older defense mechanism: natural wetlands. Marshes, peatlands, and tidal mudflats function as vast living sponges. Their porous, organic-rich soils can retain millions of cubic meters of stormwater, releasing it gradually over days rather than hours and flattening dangerous downstream flood peaks. Along exposed coastlines, dense stands of salt-marsh grasses and mangrove roots create hydraulic friction that slows incoming storm surges and dissipates wave energy before it strikes port seawalls.",
+          "Quantitative economic studies have begun to put concrete price tags on these ecological services. Following Hurricane Sandy in 2012, researchers at the University of California, Santa Cruz and the insurance sector modeled flood damages across twelve northeastern U.S. states. Their analysis estimated that surviving coastal wetlands prevented roughly 625 million dollars in direct property destruction during that single storm—reducing average damages by more than twenty percent in counties with intact marshes. Unlike concrete embankments that depreciate every year and require costly structural retrofits as seas rise, healthy coastal marshes trap river sediment and naturally accrete upward, keeping pace with moderate sea-level rise.",
+          "Transforming this insight into urban policy, however, is far from effortless. Because historical urbanization paved over prime floodplains decades ago, purchasing enough contiguous land near densely populated river basins can be prohibitively expensive and politically contentious. Farmers and developers often resist converting productive acreage back into periodically flooded marshes, while insurers demand rigorous engineering proof before lowering flood premiums for towns protected by vegetation rather than steel gates. Furthermore, wetlands cannot neutralize every hazard: during prolonged multi-day monsoons, saturated soils eventually reach capacity, meaning ecological restoration cannot stand completely alone.",
+          "For this reason, forward-looking cities from Rotterdam to Kumamoto are adopting hybrid \"gray-and-green\" flood architectures. Under this strategy, reinforced sluice gates and underground retention tunnels still protect dense historic cores, while restored upstream floodplains and terraced riverfront parks deliberately absorb surplus water during high-flow events—and serve as vibrant wildlife sanctuaries and recreational corridors in dry months. By treating rivers not as pipes to be sealed off but as dynamic systems requiring room to breathe, wetland restoration reframes urban flood defense as an investment in both resilience and civic quality of life."
+        ],
+        "paragraph_translations": [
+          "20世紀を通じて、土木工学は河川や沿岸の洪水を主として鉄筋コンクリートで締め出すべき敵とみなしてきた。都市は蛇行する河川を狭い水路へと直線化し、より高い堤防を築き、周囲の湿地を干拓して高速道路や倉庫、住宅地のための平坦な土地を造成した。こうした「グレーインフラ」は中程度の季節降雨を抑えることには成功したものの、激甚化する豪雨と海面上昇がその脆弱性を露呈させている。極端な嵐がコンクリート堤防を越えると、人工水路内に集中した水は壊滅的な勢いで溢れ出し、舗装された市街地には溢水を吸収する場所が残されていないのである。",
+          "増大する災害損失に直面し、水文学者や都市計画担当者ははるかに古くからの防御機構——自然湿地帯——を再び見直している。沼沢地、泥炭地、干潟は巨大な「生きたスポンジ」として機能する。有機物に富んだ多孔質の土壌は数百万立方メートルもの雨水を貯留でき、数時間ではなく数日かけて徐々に放流することで下流の危険な洪水ピークを平坦化する。外海に面した沿岸部では、塩性湿地の密生した草本やマングローブの根が水理的摩擦を生み、押し寄せる高潮を減速させ波浪エネルギーが港の防潮堤を襲う前に減衰させる。",
+          "定量的な経済研究は、こうした生態系サービスに具体的な金額評価を与え始めている。2012年のハリケーン・サンディの後、カリフォルニア大学サンタクルーズ校の研究者らと保険業界は米国北東部12州の洪水被害をモデル化した。その分析では、現存する沿岸湿地帯がわずか1回の嵐だけで約6億2500万ドル相当の直接的資産被害を防ぎ、健全な湿地を持つ郡では平均被害額を20パーセント以上削減したと推計された。毎年老朽化し海面上昇に伴い高額な補強改修を要するコンクリート護岸とは異なり、健全な沿岸湿地は河川の堆積物を捕捉して自然に上方へ堆積成長し、中程度の海面上昇に歩調を合わせることができる。",
+          "しかし、この知見を都市政策へ転換することは決して容易ではない。歴史的な都市化によって数十年前に主要な氾濫原が舗装されてしまったため、人口密集河川流域の近くに十分な連続用地を買い取ることは法外に高額で政治的論争も招きやすい。農家や開発業者は生産性の高い農地を定期的に冠水する湿地へ戻すことに抵抗しがちであり、保険会社も鋼鉄の水門ではなく植生によって守られた町の洪水保険料を引き下げる前には厳格な工学的証明を求める。さらに湿地はあらゆる危険を無力化できるわけではない。何日も続く長雨のモンスーン時には飽和した土壌はやがて容量限界に達するため、生態系復元だけで完全に賄うことはできない。",
+          "このため、ロッテルダムから熊本に至る先進都市は、ハイブリッド型の「グレー＆グリーン」治水設計を採用している。この戦略では、強化水門や地下貯留トンネルが依然として密集する歴史的中心市街地を守る一方で、復元された上流の氾濫原や階段状の河川敷公園が高水時に意図的に余剰水を吸収し、乾季には豊かな野生生物保護区や市民の憩いの回廊として機能する。河川を密閉すべき管としてではなく呼吸する余地を必要とする動的システムと捉えることで、湿地復元は都市治水をレジリエンスと市民の生活の質の双方への投資として再定義しているのである。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to Paragraph 1, what weakness of traditional \"gray infrastructure\" has become apparent during extreme storms?",
+            "question_ja": "第1段落によれば、従来の「グレーインフラ」のどのような弱点が極端な嵐の際に明らかになっているか。",
+            "choices": [
+              "Straightened rivers tend to dry out completely during mild rainy seasons.",
+              "Reinforced levees prevent underground aquifers from supplying drinking water.",
+              "Concrete walls are more expensive to inspect than natural river channels.",
+              "Water forced into narrow channels overflows violently onto paved ground that cannot absorb it."
+            ],
+            "choices_ja": [
+              "直線化された河川は穏やかな雨季に完全に干上がる傾向がある。",
+              "鉄筋コンクリートの堤防は地下帯水層が飲料水を供給するのを妨げる。",
+              "コンクリート壁は自然の河川水路よりも点検費用が高い。",
+              "狭い水路に集中した水が、吸収力のない舗装地へ激しく溢れ出す。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 1: 'When extreme storms overwhelm a concrete levee, water concentrated inside an artificial channel surges outward with catastrophic force—leaving paved urban neighborhoods nowhere to absorb the overflow.'",
+            "explanation": "正解は 4。第1段落の最終文に、極端な嵐がコンクリート堤防を越えると人工水路内に集中した水が壊滅的な勢いで溢れ出し、舗装された市街地にはそれを吸収する場所がない（nowhere to absorb the overflow）と説明されている。1〜3 は本文に記載がない。",
+            "key_vocab": [
+              {
+                "en": "levee",
+                "ja": "堤防、土手",
+                "pos": "名詞"
+              },
+              {
+                "en": "catastrophic",
+                "ja": "壊滅的な、大惨事の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What advantage do healthy coastal marshes have over concrete embankments as sea levels rise?",
+            "question_ja": "海面が上昇する中で、健全な沿岸湿地にはコンクリート護岸と比べてどのような利点があるか。",
+            "choices": [
+              "They eliminate the need for flood insurance in coastal counties.",
+              "They prevent hurricanes from forming over the northeastern Atlantic.",
+              "They capture sediment and gradually build elevation instead of deteriorating.",
+              "They absorb unlimited amounts of water even during multi-day monsoons."
+            ],
+            "choices_ja": [
+              "沿岸部の郡における洪水保険の必要性を完全になくす。",
+              "北東大西洋上でハリケーンが発生するのを防ぐ。",
+              "老朽化する代わりに堆積物を捕捉して徐々に標高を高めていく。",
+              "何日も続くモンスーンの間でさえ無限の水量を吸収できる。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'Unlike concrete embankments that depreciate every year and require costly structural retrofits as seas rise, healthy coastal marshes trap river sediment and naturally accrete upward, keeping pace with moderate sea-level rise.'",
+            "explanation": "正解は 3。第3段落末尾に、毎年老朽化し改修費を要するコンクリート護岸と異なり、健全な沿岸湿地は河川の堆積物を捕捉して自然に上方へ成長し（trap river sediment and naturally accrete upward）、中程度の海面上昇に追随できるとある。1・2 は誇張、4 は第4段落の「長雨で飽和する」と矛盾。",
+            "key_vocab": [
+              {
+                "en": "accrete",
+                "ja": "（堆積によって）徐々に増大・成長する",
+                "pos": "動詞"
+              },
+              {
+                "en": "retrofit",
+                "ja": "改修工事、後付け補強",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Which obstacle to urban wetland restoration is mentioned in Paragraph 4?",
+            "question_ja": "第4段落で言及されている、都市の湿地復元に対する障害はどれか。",
+            "choices": [
+              "High costs and political opposition to buying back developed floodplain land",
+              "A global shortage of native salt-marsh grass and mangrove seeds",
+              "Refusal by hydrologists to share storm modeling data with city planners",
+              "International laws prohibiting municipalities from altering river channels"
+            ],
+            "choices_ja": [
+              "開発済みの氾濫原用地を買い戻す際の高額な費用と政治的反発",
+              "在来の塩性湿地草本やマングローブ種子の世界的な不足",
+              "水文学者が都市計画担当者への嵐モデルデータ共有を拒否していること",
+              "自治体が河川水路を変更することを禁じる国際法"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'purchasing enough contiguous land near densely populated river basins can be prohibitively expensive and politically contentious. Farmers and developers often resist converting productive acreage back into periodically flooded marshes...'",
+            "explanation": "正解は 1。第4段落では、人口密集河川流域付近で連続した用地を買い取ることの法外な費用と政治的論争（prohibitively expensive and politically contentious）、農家・開発業者の抵抗、保険会社の慎重姿勢、長雨時の飽和限界が障害として挙げられている。2〜4 は本文に一切登場しない。",
+            "key_vocab": [
+              {
+                "en": "contiguous",
+                "ja": "隣接した、連続する",
+                "pos": "形容詞"
+              },
+              {
+                "en": "contentious",
+                "ja": "論争を招く、議論の的となる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "How does the hybrid \"gray-and-green\" strategy described in Paragraph 5 work?",
+            "question_ja": "第5段落で説明されているハイブリッド型「グレー＆グリーン」戦略はどのように機能するか。",
+            "choices": [
+              "It dismantles all sluice gates and tunnels in historic city centers to let rivers flood freely.",
+              "It combines engineered barriers for dense urban cores with restored floodplains that absorb excess water.",
+              "It restricts restored riverfront parks to emergency flood use and closes them to residents year-round.",
+              "It diverts river sediment away from coastal marshes to protect shipping canals."
+            ],
+            "choices_ja": [
+              "河川を自由に氾濫させるため、歴史的市街地の水門やトンネルをすべて撤去する。",
+              "密集市街地向けの人工防御施設と、余剰水を吸収する復元氾濫原を組み合わせる。",
+              "復元された河川敷公園を緊急治水専用に限定し、年間を通じて住民に閉鎖する。",
+              "航路を守るため河川の堆積物を沿岸湿地から遠ざける。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 5: 'Under this strategy, reinforced sluice gates and underground retention tunnels still protect dense historic cores, while restored upstream floodplains and terraced riverfront parks deliberately absorb surplus water during high-flow events—and serve as vibrant wildlife sanctuaries and recreational corridors in dry months.'",
+            "explanation": "正解は 2。第5段落では、強化水門や地下貯留トンネルで密集市街地を守りつつ、復元された上流氾濫原や階段状河川敷公園が高水時の余剰水を吸収し、乾季には自然保護区や憩いの場としても機能する組み合わせ戦略が解説されている。1・3 は本文と正反対、4 は記述なし。",
+            "key_vocab": [
+              {
+                "en": "sluice gate",
+                "ja": "水門、樋門",
+                "pos": "名詞"
+              },
+              {
+                "en": "retention tunnel",
+                "ja": "地下貯留トンネル、調整池トンネル",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As nations struggle to meet ambitious climate targets, several European food retailers and regulatory agencies are now experimenting with mandatory carbon-footprint labels on packaged groceries. Modeled on familiar nutrition charts, these color-coded tags estimate the greenhouse gas emissions generated across farming, industrial processing, packaging, and long-distance transport. Policymakers hope that displaying climate impacts directly on supermarket shelves will steadily guide everyday shoppers toward lower-emission dietary choices.",
+        "Advocates contend that standardized climate labeling creates powerful market incentives across the entire food system. When consumers can compare similar everyday items at a glance, they frequently substitute high-emission meats and air-freighted produce with locally grown plant-based alternatives. Simultaneously, food manufacturers eager to earn greener ratings invest in cleaner refrigeration, lighter recyclable packaging, and regenerative farming partnerships, cutting emissions well before products reach supermarket checkout counters.",
+        "Critics, however, warn that calculating accurate lifecycle emissions for thousands of multi-ingredient processed foods remains extraordinarily difficult. Small agricultural producers often lack the specialized technical expertise and funding needed to audit complex international supply networks, risking unfair exclusion from major retail chains. Moreover, behavioral economists caution that overwhelmed shoppers already juggling price, freshness, and nutrition labels may experience information fatigue and ignore carbon scores during hurried weekday trips."
+      ],
+      "source_translations": [
+        "各国が野心的な気候目標の達成に苦慮する中、欧州の複数の食品小売業者や規制当局は現在、包装済み食料品へのカーボンフットプリント表示の義務化を試験導入している。おなじみの栄養成分表にならったこれらの色分けラベルは、農業・工業的加工・包装・長距離輸送の全工程で発生する温室効果ガス排出量を推計して示す。政策立案者たちは、スーパーの棚で気候への影響を直接提示することで、日常の買い物客をより低排出な食生活の選択へと着実に導きたいと考えている。",
+        "賛成派は、標準化された気候表示が食品システム全体に強力な市場インセンティブを生み出すと主張する。消費者は類似の日常食品を一目で比較できると、排出量の多い食肉や空輸青果物を地元産の植物性代替食品へ置き換えることが多い。同時に、より環境評価の高い格付けを得ようとする食品メーカーは、よりクリーンな冷蔵設備や軽量なリサイクル可能包装、環境再生型農業との提携に投資し、商品がスーパーのレジに届くずっと前の段階で排出量を削減する。",
+        "しかし批判派は、何千種類もの複合原料加工食品について正確なライフサイクル排出量を算出することは極めて困難なままだと警告する。小規模農業生産者は複雑な国際供給網を監査するための専門的な技術知識や資金を欠くことが多く、大手小売チェーンから不当に排除される危険がある。さらに行動経済学者たちは、価格・鮮度・栄養表示をすでに見比べている多忙な買い物客が情報疲れを起こし、慌ただしい平日の買い物では炭素スコアを無視する可能性があると注意を促している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "欧州の規制当局や小売業者が、消費者の低排出な選択を促すため食品への炭素排出量表示の義務化を試験導入している。",
+          "keywords": [
+            "carbon-footprint labels",
+            "packaged groceries",
+            "lower-emission choices"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "賛成派は、消費者が低排出食品を選びやすくなり、メーカー側も農業・包装・冷蔵の環境改善へ投資すると論じている。",
+          "keywords": [
+            "market incentives",
+            "plant-based alternatives",
+            "cleaner production"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "反対派は、排出量算定の複雑さ、監査費による小規模農家の不利益、買い物客の情報過多による無視を懸念している。",
+          "keywords": [
+            "complex calculation",
+            "small producers",
+            "information fatigue"
+          ]
+        }
+      ],
+      "model_answer": "Some governments and grocery chains are testing compulsory climate-impact tags on retail food items to encourage greener purchasing habits. Proponents argue that clear comparisons prompt buyers to pick lower-emission foods while pushing producers to modernize farming, packaging, and cooling methods. Nevertheless, skeptics note that measuring full emissions is highly complex, auditing costs may disadvantage small farmers, and busy customers might overlook extra labels due to information overload.",
+      "model_answer_ja": "一部の政府や食料品チェーンは、より環境に優しい購買習慣を促すため、小売食品への気候影響ラベルの義務付けを試験導入している。賛成派は、明確な比較によって購買者が低排出食品を選びやすくなり、生産者も農業・包装・冷却手法の近代化を迫られると主張する。一方で懐疑派は、全排出量の測定は極めて複雑で、監査費用が小規模農家に不利に働き、多忙な顧客は情報過多のため追加ラベルを見落としうると指摘している。",
+      "explanation": "全3段落の核（①気候影響表示の試験導入と目的、②消費者行動の変化とメーカーの生産改善という利点、③測定の複雑さ・小規模農家の監査負担・消費者の情報過多という懸念）を過不足なく67語に要約している。mandatory carbon-footprint labels → compulsory climate-impact tags、cleaner refrigeration → cooling methods、information fatigue → information overload のように自然な言い換えを徹底し、原文からの5語以上の連続コピーをゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "encourage greener purchasing habits",
+          "ja": "より環境に配慮した購買習慣を促す"
+        },
+        {
+          "en": "prompt buyers to ...",
+          "ja": "購買者に〜するよう促す"
+        },
+        {
+          "en": "disadvantage small farmers",
+          "ja": "小規模農家に不利に働く"
+        },
+        {
+          "en": "overlook extra labels due to information overload",
+          "ja": "情報過多のため追加ラベルを見落とす"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should require companies to disclose the full environmental and labor conditions of their overseas supply chains.",
+      "topic_ja": "賛成か反対か：政府は企業に対し、海外サプライチェーンにおける環境および労働条件の完全な開示を義務づけるべきである。",
+      "points": [
+        "Consumer awareness",
+        "Business costs",
+        "Human rights",
+        "International trade"
+      ],
+      "model_answer_agree": "I agree that governments should legally require corporations to disclose the full environmental and labor conditions behind their overseas supply chains. Mandatory transparency is essential for safeguarding human rights and strengthening consumer awareness.\n\nFirst, compulsory reporting plays a crucial role in protecting human rights. When global brands outsource manufacturing to distant subcontractors, unsafe factories and forced labor often remain hidden from scrutiny. Legal disclosure rules compel executives to audit every tier of production and remedy abuses rather than pleading ignorance.\n\nSecond, open supply-chain records significantly enhance consumer awareness. Today, many shoppers wish to avoid goods linked to deforestation or worker exploitation, yet vague marketing slogans make informed choices nearly impossible. Verified public data empowers citizens to reward ethical companies with their spending.\n\nIn conclusion, mandatory supply-chain disclosure upholds worker dignity and equips consumers to promote responsible global commerce.",
+      "model_answer_agree_ja": "私は、政府が企業に対し海外サプライチェーンの背後にある環境・労働条件の完全開示を法的に義務づけるべきだという意見に賛成である。強制力のある透明性は、人権の擁護と消費者意識の強化に不可欠である。\n\n第一に、報告の義務化は人権を守るうえで極めて重要な役割を果たす。グローバルブランドが遠隔地の下請け業者へ製造を委託するとき、危険な工場や強制労働はしばしば監視の目から隠されたままになる。法的開示ルールがあれば、経営陣は「知らなかった」と言い逃れするのではなく、生産のあらゆる階層を監査し人権侵害を是正せざるを得なくなる。\n\n第二に、公開されたサプライチェーン記録は消費者意識を大きく高める。今日、多くの買い物客は森林破壊や労働搾取に関わる商品を避けたいと望んでいるが、曖昧な宣伝文句だけでは的確な選択がほぼ不可能である。検証済みの公開データは、市民が購買行動を通じて倫理的な企業を支援する力となる。\n\n結論として、サプライチェーン開示の義務化は労働者の尊厳を守り、消費者が責任ある国際商取引を後押しする基盤を整えるのである。",
+      "model_answer_disagree": "I disagree that governments should require all companies to disclose every environmental and labor detail across their overseas supply chains. Although ethical sourcing is admirable, sweeping legal mandates would create excessive business costs and disrupt international trade.\n\nFirst, comprehensive supply-chain audits impose heavy business costs, particularly on small and medium-sized enterprises. Tracing raw materials through dozens of foreign intermediaries requires expensive software and specialized inspectors. Unlike multinational giants, smaller importers could struggle to survive these compliance expenses, reducing competition and raising retail prices.\n\nSecond, strict national disclosure laws could unintentionally harm international trade. Faced with legal liability, corporations might abruptly sever ties with suppliers in developing nations that lack formal certification systems. Consequently, low-income communities that depend on export jobs could lose vital income instead of gaining better working conditions.\n\nTherefore, governments should support cooperative capacity-building programs rather than enforcing rigid universal disclosure laws.",
+      "model_answer_disagree_ja": "私は、政府がすべての企業に対し海外サプライチェーン全体にわたる環境・労働面のあらゆる詳細を開示するよう義務づけるべきだという意見に反対である。倫理的調達は称賛に値するが、包括的な法的義務は過度な企業コストを生み、国際貿易を混乱させかねない。\n\n第一に、包括的なサプライチェーン監査は、とりわけ中小企業に重い企業コストを課す。数十もの海外仲介業者を通じて原材料を追跡するには高価なソフトウェアと専門検査員が必要になる。多国籍大企業とは異なり、小規模な輸入業者はこうした法令順守費用に耐えられず、市場競争が弱まり小売価格が上昇する恐れがある。\n\n第二に、厳格な国内開示法は意図せず国際貿易を損ないかねない。法的責任に直面した企業は、正式な認証制度を欠く途上国の供給業者との取引を突然打ち切るかもしれない。その結果、輸出雇用に依存する低所得地域は労働条件の改善を得るどころか、重要な収入源を失う可能性がある。\n\nしたがって政府は、一律の厳格な開示法を強制するのではなく、協調的な能力構築支援プログラムを推進すべきである。",
+      "explanation": "賛成案（138語）は「Human rights」と「Consumer awareness」の2観点を軸に、遠隔下請けでの強制労働・危険工場の隠蔽防止と、曖昧な宣伝に代わる検証済み公開データによる消費者の選択力強化を4段落で説得力高く論じている。反対案（142語）は「Business costs」と「International trade」を取り上げ、中小輸入業者の監査コスト負担と、途上国サプライヤーの取引排除による雇用喪失という現実的リスクを提示している。",
+      "useful_expressions": [
+        {
+          "en": "remain hidden from scrutiny",
+          "ja": "精査・監視の目から隠されたままである"
+        },
+        {
+          "en": "plead ignorance",
+          "ja": "知らなかったと言い逃れする"
+        },
+        {
+          "en": "sever ties with ...",
+          "ja": "〜との取引・関係を断ち切る"
+        },
+        {
+          "en": "capacity-building program",
+          "ja": "能力構築・実務基盤強化プログラム"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Daniel, did the weather-modeling team figure out why the coastal wind forecast was off by fifteen knots yesterday?",
+            "ja": "ダニエル、気象モデルチームは昨日沿岸の風予報が15ノットも外れた原因を突き止めた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, and thankfully it wasn't a flaw in the new neural network itself. We spent all morning auditing the training weights before checking the raw inputs.",
+            "ja": "ああ、ありがたいことに新しいニューラルネットワーク自体の欠陥じゃなかったよ。生データを確認する前に午前中ずっと学習重みを監査しちゃったんだけどね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So what caused the glitch?",
+            "ja": "じゃあ何が不具合の原因だったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Two offshore buoys suffered a firmware bug after Tuesday's update and transmitted barometric pressure readings in the wrong units. Once we excluded those feeds, the forecast matched reality almost exactly.",
+            "ja": "沖合のブイ2基が火曜日のアップデート後にファームウェアの不具合を起こして、気圧データを間違った単位で送信していたんだ。その配信を除外したら予報は実測とほぼ完全に一致したよ。"
+          }
+        ],
+        "question": "What caused the inaccurate wind forecast?",
+        "question_ja": "不正確な風予報の原因は何だったか。",
+        "choices": [
+          "An outdated training archive inside the neural network",
+          "A storm that damaged offshore buoys on Tuesday",
+          "Errors made by analysts auditing the model weights",
+          "Incorrect pressure units sent by malfunctioning buoys"
+        ],
+        "choices_ja": [
+          "ニューラルネットワーク内の古い学習アーカイブ",
+          "火曜日に沖合のブイを破損させた嵐",
+          "モデルの重みを監査した分析官のミス",
+          "不具合を起こしたブイから送られた誤った気圧単位"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。男性は火曜日のアップデート後に沖合のブイ2基がファームウェア不具合を起こし、気圧を誤った単位（in the wrong units）で送信していたことが原因だと説明している。1 はニューラルネットワークの欠陥ではないと明確に否定。",
+        "key_vocab": [
+          {
+            "en": "barometric pressure",
+            "ja": "気圧",
+            "pos": "名詞"
+          },
+          {
+            "en": "glitch",
+            "ja": "一時的な不具合、誤作動",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Mei, our specialty coffee line is finally ready to switch to fully traceable beans from Peru. Did procurement finalize the supplier contract?",
+            "ja": "メイ、うちのスペシャルティコーヒー商品がついにペルー産の完全トレーサブル豆へ切り替えられる準備が整ったよ。調達部はサプライヤー契約を確定させた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Almost, except legal asked us to pause for a week. The Peruvian cooperative wants a five-year price floor, whereas our board usually caps contracts at two years.",
+            "ja": "あと一歩なんだけど、法務部から1週間待つように言われたの。ペルーの協同組合が5年間の最低価格保証を求めているのに対して、うちの取締役会は通常契約を2年上限にしているから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Could we lose them to a European roaster if we hesitate?",
+            "ja": "もたついていたら欧州の焙煎業者に奪われないかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I doubt it—our CFO is actually sympathetic because guaranteeing three to five years helps farmers invest in solar drying racks. She's proposing a four-year compromise at tomorrow's board meeting.",
+            "ja": "それはないと思うわ——実はCFOも、3〜5年保証すれば農家が太陽光乾燥棚に投資できるからと理解を示しているの。明日の取締役会で4年間の折衷案を提案する予定よ。"
+          }
+        ],
+        "question": "Why has the coffee supplier contract not been signed yet?",
+        "question_ja": "コーヒー供給契約がまだ締結されていない理由は何か。",
+        "choices": [
+          "The Peruvian farmers cannot meet the company's traceability standards.",
+          "The two sides have not yet agreed on the length of the price guarantee.",
+          "A European roaster offered a higher price for the same harvest.",
+          "The CFO opposed funding solar drying equipment in Peru."
+        ],
+        "choices_ja": [
+          "ペルーの農家が同社のトレーサビリティ基準を満たせないから。",
+          "最低価格保証の期間について双方がまだ合意していないから。",
+          "欧州の焙煎業者が同じ収穫に対してより高い価格を提示したから。",
+          "CFOがペルーの太陽光乾燥設備への支援に反対したから。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。協同組合側は5年の最低価格保証（five-year price floor）を求めている一方、会社の取締役会は通常2年上限としており、CFOが4年の折衷案（four-year compromise）を明日提案する段階だから。4 はCFOが理解を示している（sympathetic）ため逆。",
+        "key_vocab": [
+          {
+            "en": "procurement",
+            "ja": "調達、購買部門",
+            "pos": "名詞"
+          },
+          {
+            "en": "price floor",
+            "ja": "最低保証価格、下限価格",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Klein, I just finished setting up the eye-tracking headset for the abstract-art experiment, and our first volunteer arrives in twenty minutes.",
+            "ja": "クライン教授、抽象画実験用の視線追跡ヘッドセットの設営が終わりました。最初の被験者が20分後に来ます。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great work, Maya. Wait—did you check the overhead fluorescent lights in Gallery Room Two? Last time they created glare on the glossy prints.",
+            "ja": "よくやった、マヤ。待って、第2展示室の天井の蛍光灯は確認したかい？前回は光沢プリントに反射光が出てしまったんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I dimmed the ceiling lights and switched to indirect floor lamps. The bigger headache is that our color printer jammed while printing the consent forms.",
+            "ja": "天井照明は落として間接フロアランプに切り替えました。もっと困っているのは、同意書を印刷している途中でカラープリンターが紙詰まりを起こしたことです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Don't waste time fixing that old machine—the consent forms are strictly black and white anyway. Run twenty copies on the photocopier across the hall.",
+            "ja": "あの古い機械を直すのに時間を使わないで——どうせ同意書はモノクロなんだから。廊下の向かいのコピー機で20部刷っておいで。"
+          }
+        ],
+        "question": "What will the woman probably do next?",
+        "question_ja": "女性は次に何をする可能性が高いか。",
+        "choices": [
+          "Print copies of the consent forms on a photocopier across the hall",
+          "Replace the overhead fluorescent lights with floor lamps",
+          "Repair the jammed color printer before the volunteer arrives",
+          "Reschedule the first volunteer for later in the afternoon"
+        ],
+        "choices_ja": [
+          "廊下の向かいのコピー機で同意書を印刷する",
+          "天井の蛍光灯をフロアランプに取り替える",
+          "被験者が来る前に紙詰まりしたカラープリンターを修理する",
+          "最初の被験者の予定を午後遅くに変更する"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。照明の調整はすでに終わっており（I dimmed ... and switched）、教授が「古い機械の修理に時間を使わず、廊下の向かいのコピー機で20部刷れ（Run twenty copies on the photocopier across the hall）」と指示している。",
+        "key_vocab": [
+          {
+            "en": "glare",
+            "ja": "ぎらつき、まぶしい反射光",
+            "pos": "名詞"
+          },
+          {
+            "en": "consent form",
+            "ja": "同意書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Tessa, did the town council approve buying the old dairy pasture along Cedar Creek for our wetland buffer?",
+            "ja": "テッサ、町議会は湿地緩衝帯用にシーダークリーク沿いの旧酪農牧草地を買収する案を承認した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, we went with an alternative plan. Buying the pasture outright would have wiped out the town's entire environmental reserve fund.",
+            "ja": "実は別案にしたの。牧草地を丸ごと買い取ると町の環境積立金がすべて吹き飛んでしまうから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, that's a pity. So the flood-mitigation project is on hold?",
+            "ja": "ああ、それは残念。じゃあ洪水緩和プロジェクトは保留になったのか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all! The landowner agreed to a conservation easement—he keeps ownership and grazes cattle there in dry summers, while the town pays an annual stipend for the right to let the meadow flood during spring storms.",
+            "ja": "とんでもない！地主さんが保全地役権に同意してくれたの——所有権は手元に残して乾いた夏には牛を放牧できる一方で、町が毎年報奨金を支払って春の嵐のときに牧草地へ遊水させる権利を得るのよ。"
+          }
+        ],
+        "question": "How will the town use the old dairy pasture for flood control?",
+        "question_ja": "町は洪水対策として旧酪農牧草地をどのように活用するか。",
+        "choices": [
+          "By purchasing the entire property with its reserve fund",
+          "By building a permanent concrete reservoir across the creek",
+          "By paying the owner annually for seasonal floodwater storage rights",
+          "By relocating the landowner's cattle to municipal farmland"
+        ],
+        "choices_ja": [
+          "積立金を使って土地全体を買収することによって",
+          "小川を横断する恒久的なコンクリート貯水池を建設することによって",
+          "季節的な遊水権の見返りに地主へ年額の報奨金を支払うことによって",
+          "地主の牛を町有農地へ移設することによって"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。買収ではなく保全地役権（conservation easement）の契約を結び、町が年額の報奨金（annual stipend）を支払って春の嵐の際に牧草地へ冠水・貯留させる権利を得る仕組みになったと説明している。",
+        "key_vocab": [
+          {
+            "en": "wipe out",
+            "ja": "（資金などを）使い果たす、一掃する",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "stipend",
+            "ja": "定期給付金、報奨金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I dropped off two linen blazers for dry cleaning on Monday, and the receipt says they'd be ready after two today.",
+            "ja": "すみません、月曜日に麻のブレザーを2着ドライクリーニングに出したのですが、控えには今日2時以降に仕上がると書いてあります。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check under your ticket number, Ms. Alvarez. Ah—here's the navy one, freshly pressed. Hmm, the beige one is still tagged for spot treatment.",
+            "ja": "番号で確認しますね、アルバレス様。あ、紺色の方はこちらに仕上がってプレス済みです。うーん、ベージュの方はまだシミ抜き工程の札がついていますね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh dear, I need the beige blazer for a panel talk tomorrow morning at nine.",
+            "ja": "あら困った、ベージュのブレザーは明朝9時のパネル討論で着る必要があるんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I completely understand. Our specialist comes in at four, so we can prioritize it and have it pressed by six-thirty tonight. Or, if you don't want to make a second trip, I can drop it at your apartment concierge on my way home around seven at no extra charge.",
+            "ja": "承知いたしました。専門担当者が4時に出勤しますので、最優先で処理して今夜6時30分までに仕上げられます。あるいは二度手間をおかけしないよう、7時頃の帰宅途中にマンションのコンシェルジュへ無料でお届けすることもできますよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Leaving it with the concierge would save me so much hassle. Thank you!",
+            "ja": "コンシェルジュに預けていただけると本当に助かります。ありがとうございます！"
+          }
+        ],
+        "question": "How will the woman receive her beige blazer?",
+        "question_ja": "女性はベージュのブレザーをどのように受け取るか。",
+        "choices": [
+          "She will pick it up at the shop at 6:30 p.m. tonight.",
+          "The clerk will deliver it to her apartment concierge this evening.",
+          "She will collect it tomorrow morning before her 9:00 a.m. panel talk.",
+          "The shop will ship it by courier for an extra fee."
+        ],
+        "choices_ja": [
+          "今夜午後6時30分に店頭で受け取る。",
+          "店員が今夜彼女のマンションのコンシェルジュへ届ける。",
+          "明朝9時のパネル討論の前に取りに行く。",
+          "店が追加料金で宅配便にて発送する。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。店員が「7時頃の帰宅途中にマンションのコンシェルジュへ無料で届ける（drop it at your apartment concierge ... at no extra charge）」と提案し、女性がそれをお願いしている。",
+        "key_vocab": [
+          {
+            "en": "spot treatment",
+            "ja": "部分シミ抜き処理",
+            "pos": "名詞"
+          },
+          {
+            "en": "hassle",
+            "ja": "面倒、手間",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sophie, I just read your draft report on regional rail ridership. Your analysis of weekend tourism growth is super persuasive.",
+            "ja": "ソフィー、地方鉄道の利用者数に関する報告書草稿を読んだよ。週末の観光需要増加の分析がとても説得力があるね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Thanks, Victor. Do you think the executive summary is ready to circulate to the ministry?",
+            "ja": "ありがとう、ビクター。要旨はもう省庁へ回覧できる状態だと思う？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost. One thing caught my eye, though: the chart comparing ticket revenue uses 2019 figures adjusted for inflation, whereas the table on page six lists unadjusted nominal figures.",
+            "ja": "あと少しだね。1点気になったのが、運賃収入を比較するグラフは2019年の数値をインフレ調整しているのに、6ページの表は未調整の名目値になっているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good catch! If the deputy director spots that mismatch during Friday's briefing, it'll distract from our main recommendation. I'll recalculate page six right now.",
+            "ja": "よく気づいてくれたわ！金曜日のブリーフィングで次長がその不整合を見つけたら、肝心の提言から話が逸れてしまうもの。今すぐ6ページを再計算するわ。"
+          }
+        ],
+        "question": "What flaw did the man find in the woman's draft report?",
+        "question_ja": "男性が女性の報告書草稿で見つけた不備は何か。",
+        "choices": [
+          "The executive summary omitted data on weekend tourism.",
+          "The 2019 ridership figures were missing from page six.",
+          "The main recommendation contradicted the ministry's budget plan.",
+          "Two sections presented revenue figures using inconsistent bases."
+        ],
+        "choices_ja": [
+          "要旨に週末観光に関するデータが抜けていた。",
+          "6ページから2019年の利用者数データが欠落していた。",
+          "主要な提言が省庁の予算計画と矛盾していた。",
+          "2つの箇所で収入数値の算出基準が統一されていなかった。"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。男性はグラフがインフレ調整済み数値（adjusted for inflation）であるのに対し、6ページの表が未調整の名目値（unadjusted nominal figures）になっている不整合（mismatch）を指摘している。",
+        "key_vocab": [
+          {
+            "en": "adjusted for inflation",
+            "ja": "インフレ調整済みの",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "good catch",
+            "ja": "よく気づいたね、ナイス指摘",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hey Lucas, are you still planning to audit Dr. Takahashi's seminar on environmental economics this term?",
+            "ja": "ねえルーカス、今学期も高橋博士の環境経済学ゼミを聴講する予定？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I wanted to, especially for the sessions on carbon border tariffs. Unfortunately, the seminar meets on Thursdays at two, right when my lab's mandatory safety orientation runs.",
+            "ja": "そうしたかったんだ、特に炭素国境調整措置の回をね。あいにくゼミは木曜2時で、ちょうど研究室の必修安全オリエンテーションと重なるんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—isn't the safety orientation only for the first two weeks of the semester?",
+            "ja": "待って、安全オリエンテーションって学期の最初の2週間だけじゃなかった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right, I'd only miss two lectures. I emailed Dr. Takahashi to ask if I could join starting week three, and she said that's fine as long as I catch up on the recorded videos beforehand.",
+            "ja": "そうなんだ、欠席するのは2回だけ。第3週から合流していいか高橋博士にメールしたら、事前に録画動画で追いついておけば大丈夫って返事をくれたよ。"
+          }
+        ],
+        "question": "What will the man do about Dr. Takahashi's seminar?",
+        "question_ja": "男性は高橋博士のゼミについてどうするか。",
+        "choices": [
+          "Drop the seminar completely due to a semester-long conflict",
+          "Skip his lab safety orientation during the first two weeks",
+          "Watch the first two recorded lectures and join in the third week",
+          "Switch to an online-only economics course offered next term"
+        ],
+        "choices_ja": [
+          "学期を通じた時間重複のためゼミを完全に諦める",
+          "最初の2週間の研究室安全オリエンテーションを欠席する",
+          "最初の2回の録画講義を視聴し、第3週から参加する",
+          "来学期開講のオンライン専用経済学講座へ切り替える"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。安全オリエンテーションは最初の2週間のみで、博士から「事前に録画動画で追いつけば第3週から参加してよい（join starting week three ... catch up on the recorded videos beforehand）」と許可を得ている。",
+        "key_vocab": [
+          {
+            "en": "audit a course",
+            "ja": "講義を聴講する（単位取得なしで受講する）",
+            "pos": "熟語"
+          },
+          {
+            "en": "catch up on",
+            "ja": "〜の遅れを取り戻す",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I heard the neighborhood bakery on Elm Street is closing at the end of the month. Did rising flour prices finally catch up with them?",
+            "ja": "エルム通りの地元のパン屋さんが今月末で閉店するって聞いたよ。小麦粉の値上がりがついに響いたのかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's what everyone assumed at first, because their weekend lines have been longer than ever. I actually chatted with the owner, Mrs. Novak, yesterday morning.",
+            "ja": "週末の行列はこれまで以上に長いから、最初はみんなそう思い込んでいたの。実は昨日の朝、店主のノヴァクさんと少し話したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Don't tell me the building owner doubled the rent again.",
+            "ja": "まさか大家がまた家賃を倍にしたなんて言わないよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No, business is thriving. Her husband just retired from teaching, and they've decided to move closer to their grandchildren in Oregon. She's even hoping to sell her sourdough starter and ovens to one of her head bakers.",
+            "ja": "いいえ、商売は絶好調なの。ご主人が教員を定年退職したばかりで、オレゴン州の孫たちの近くへ引っ越すことにしたんですって。サワードウの酵母とオーブンを料理長格のパン職人のひとりに譲りたいとまで言っていたわ。"
+          }
+        ],
+        "question": "Why is the bakery on Elm Street closing?",
+        "question_ja": "エルム通りのパン屋が閉店する理由は何か。",
+        "choices": [
+          "The owner is relocating to live nearer to her family.",
+          "Rising ingredient costs made the business unprofitable.",
+          "The landlord unexpectedly doubled the monthly lease.",
+          "The head baker resigned to open a competing shop."
+        ],
+        "choices_ja": [
+          "店主が家族の近くへ引っ越すため。",
+          "原材料費の上昇で商売が赤字になったため。",
+          "大家が突然月額家賃を倍増させたため。",
+          "チーフのパン職人が競合店を開くため辞職したため。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。商売は繁盛しており（business is thriving）、夫の退職を機にオレゴン州の孫たちの近くへ移住する（move closer to their grandchildren in Oregon）ため閉店すると説明されている。2・3 は男性の誤った推測。",
+        "key_vocab": [
+          {
+            "en": "thrive",
+            "ja": "繁盛する、盛んになる",
+            "pos": "動詞"
+          },
+          {
+            "en": "catch up with",
+            "ja": "（悪い影響などが）ついに及ぶ、追いつく",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Arthur, did the city's historic preservation board approve the glass atrium addition for our maritime museum?",
+            "ja": "アーサー、市の歴史建造物保存委員会はうちの海事博物館のガラス張りアトリウム増築案を承認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They gave preliminary approval to the steel-and-glass framing, since it clearly distinguishes the modern wing from the 1890 brick facade.",
+            "ja": "1890年のレンガ造り正面と現代棟を明確に区別できるという理由で、鉄骨とガラスの骨組み自体には仮承認を出してくれたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome! So can the contractors break ground in May?",
+            "ja": "素晴らしい！じゃあ施工業者は5月に着工できるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not until we revise the exterior lighting plan. The board felt our proposed spotlights were too bright and would wash out the harbor promenade's historic gas-style streetlamps.",
+            "ja": "屋外照明計画を修正するまでは無理なんだ。委員会は僕らの提案したスポットライトが明るすぎて、港湾遊歩道の歴史的なガス灯風街灯の風情を台無しにすると感じたんだ。"
+          }
+        ],
+        "question": "What must be revised before museum construction can begin?",
+        "question_ja": "博物館の着工前に修正しなければならない点は何か。",
+        "choices": [
+          "The steel-and-glass framing of the new wing",
+          "The preservation method for the 1890 brick facade",
+          "The contractor's May construction schedule",
+          "The brightness of the exterior lighting design"
+        ],
+        "choices_ja": [
+          "新棟の鉄骨とガラスの骨組み",
+          "1890年のレンガ正面の保存手法",
+          "施工業者の5月の工事工程",
+          "屋外照明デザインの明るさ"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。鉄骨・ガラス骨組みは仮承認されたが、提案されたスポットライトが明るすぎて港湾遊歩道の歴史的街灯をかき消してしまう（wash out）ため、屋外照明計画（exterior lighting plan）を修正する必要がある。",
+        "key_vocab": [
+          {
+            "en": "break ground",
+            "ja": "着工する、起工する",
+            "pos": "熟語"
+          },
+          {
+            "en": "wash out",
+            "ja": "（強い光が他の光・色を）かき消す、薄れさせる",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Rachel, have you tested the new voice-translation earbuds we bought for the international trade delegates?",
+            "ja": "レイチェル、国際貿易代表団向けに購入した新しい音声翻訳イヤホンを試してみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, I tried them with a colleague from Madrid in the conference room this morning. For casual greetings and scheduling, the latency was barely a second—really impressive.",
+            "ja": "ええ、今朝会議室でマドリード出身の同僚と試したわ。日常の挨拶や日程調整なら遅延は1秒未満で、本当に見事だったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds like we can skip hiring simultaneous interpreters for the factory tour, then.",
+            "ja": "それなら工場見学では同時通訳を雇わなくて済みそうだね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Whoa, hold on—when we stepped near the printing presses, background machinery noise threw off the microphones, and it mangled technical terms like 'tensile strength.' Let's keep human interpreters for the factory floor and use the earbuds only for informal lunches.",
+            "ja": "ちょっと待って——印刷機の近くへ移動した途端、周囲の機械音でマイクが乱れて、引張強度みたいな専門用語もめちゃくちゃに誤訳されたのよ。工場現場には人間の通訳を残して、イヤホンは非公式の昼食会だけに使いましょう。"
+          }
+        ],
+        "question": "What does the woman recommend regarding the translation earbuds?",
+        "question_ja": "女性は音声翻訳イヤホンについて何を推奨しているか。",
+        "choices": [
+          "Returning them to the vendor because their delay is too long",
+          "Restricting their use to informal settings and keeping interpreters for the factory",
+          "Using them to replace simultaneous interpreters during the entire visit",
+          "Asking delegates to bring their own microphones for the factory tour"
+        ],
+        "choices_ja": [
+          "遅延が長すぎるため販売元へ返品すること",
+          "非公式の場に限定して使用し、工場見学には人間の通訳を残すこと",
+          "訪問全体を通じて同時通訳の代わりにイヤホンを使うこと",
+          "工場見学用に代表団へ自前のマイクを持参してもらうこと"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。女性は機械騒音や専門用語の誤訳を理由に「工場現場には人間の通訳を残し、イヤホンは非公式の昼食会のみに使う（keep human interpreters for the factory floor and use the earbuds only for informal lunches）」と提案している。",
+        "key_vocab": [
+          {
+            "en": "latency",
+            "ja": "遅延時間、レイテンシー",
+            "pos": "名詞"
+          },
+          {
+            "en": "mangle",
+            "ja": "（言葉・翻訳などを）台無しにする、ひどく歪める",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Owen, you've been staring at that patient intake spreadsheet for an hour. Everything okay?",
+            "ja": "オーウェン、1時間も患者受付のスプレッドシートを睨みつけているけど、大丈夫？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We had a twenty-five percent drop in missed dental appointments last month, and I'm trying to figure out which policy change actually worked.",
+            "ja": "先月、歯科の無断キャンセルが25パーセントも減ったんだけど、どの施策変更が実際に効いたのか見極めようとしてるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—didn't the clinic introduce text-message reminders AND start charging a ten-dollar cancellation fee in the exact same week?",
+            "ja": "待って、クリニックはまったく同じ週にSMSリマインダーを導入したのと同時に、10ドルのキャンセル料徴収も始めなかったっけ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly my point! Because we rolled out both simultaneously across every branch, there's no clean way to tell whether reminders or penalties drove the improvement. Next time we test a policy, we need a control group.",
+            "ja": "まさにそこなんだよ！全院で同時に両方導入してしまったから、リマインダーと違約金のどちらが改善を生んだのかはっきり判別できないんだ。次に施策を試すときは対照群を設けないとね。"
+          }
+        ],
+        "question": "Why is the man frustrated while analyzing the clinic's data?",
+        "question_ja": "クリニックのデータを分析する中で、男性が苛立っている理由は何か。",
+        "choices": [
+          "He cannot isolate which of two simultaneous changes reduced missed appointments.",
+          "Missed dental appointments increased by twenty-five percent last month.",
+          "Patients complained angrily about the new text-message reminders.",
+          "Several branch clinics failed to submit their monthly intake spreadsheets."
+        ],
+        "choices_ja": [
+          "同時に導入した2つの施策のどちらがキャンセル減をもたらしたか切り分けられないから。",
+          "先月、歯科の無断キャンセルが25パーセント増加したから。",
+          "患者が新しいSMSリマインダーに激しく苦情を言ったから。",
+          "複数の分院が月次受付スプレッドシートを提出しなかったから。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。SMSリマインダーとキャンセル料の2つを全院で同時導入（rolled out both simultaneously）したため、どちらが効果を生んだか特定できない（no clean way to tell）ことに頭を悩ませている。",
+        "key_vocab": [
+          {
+            "en": "roll out",
+            "ja": "（新制度・製品を）導入する、展開する",
+            "pos": "熟語・句動詞"
+          },
+          {
+            "en": "control group",
+            "ja": "対照群",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hi Nora, I'm calling from the university alumni office. We'd love to feature your marine-acoustics startup in our autumn magazine.",
+            "ja": "こんにちはノラ、大学同窓会事務局の者です。秋の会報誌でぜひあなたの海洋音響スタートアップを特集したいのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm honored you thought of us! When would you need the interview and lab photos?",
+            "ja": "お声がけいただき光栄です！インタビューと実験室の写真はいつ頃必要ですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Our print deadline is July twentieth, so ideally we'd send a writer and photographer next Tuesday.",
+            "ja": "印刷締切が7月20日なので、理想的には来週火曜日にライターとカメラマンを派遣したいのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Ah, my entire engineering team is heading out on a research vessel next week for sea trials until July twelfth. We could do a phone interview from shore on Monday, though you'd have to use our existing high-resolution press photos instead of a live shoot.",
+            "ja": "ああ、来週は技術チーム全員が7月12日まで海上試験のため調査船に出るんです。月曜に陸から電話取材なら対応できますが、現地撮影の代わりに既存の報道用高解像度写真を使っていただく形になります。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That works seamlessly for our layout team. Let's lock in Monday at ten.",
+            "ja": "レイアウトチームにとっても問題ありません。月曜の10時で確定しましょう。"
+          }
+        ],
+        "question": "How will the alumni magazine prepare the feature on the woman's startup?",
+        "question_ja": "同窓会誌は女性のスタートアップの特集をどのように準備するか。",
+        "choices": [
+          "By sending a photographer aboard the research vessel next week",
+          "By postponing the article until the winter issue",
+          "By conducting a Monday phone interview and using existing press photos",
+          "By filming the engineering team in the lab after July twentieth"
+        ],
+        "choices_ja": [
+          "来週、調査船にカメラマンを同乗させて撮影する",
+          "記事の掲載を冬号まで延期する",
+          "月曜日に電話取材を行い、既存の報道用写真を使用する",
+          "7月20日以降に実験室で技術チームを撮影する"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。女性は来週海上試験で不在のため、月曜日に電話取材（phone interview on Monday）を行い、現地撮影の代わりに既存の報道用高解像度写真（existing high-resolution press photos）を使う案を提示し、男性が「月曜10時で確定しよう」と合意している。",
+        "key_vocab": [
+          {
+            "en": "sea trial",
+            "ja": "海上公試、海上試験",
+            "pos": "名詞"
+          },
+          {
+            "en": "lock in",
+            "ja": "（予定・条件を）確定する",
+            "pos": "熟語・句動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Why Beavers Are Becoming Unlikely Flood Engineers",
+        "speaker_gender": "male",
+        "passage": "For centuries, farmers and forestry officials across Europe and North America treated Eurasian and North American beavers as destructive pests whose dams flooded pastures and toppled timber trees. In recent decades, however, hydrological monitoring has triggered a dramatic reassessment. When beavers construct stepped chains of woody dams across upland streams, they create shallow ponds that slow fast-moving rainwater during intense storms. In a five-year study conducted in Devon, England, researchers measured peak river discharges downstream of a beaver wetland and found that flood crests dropped by up to thirty percent—and arrived hours later, giving village residents crucial time to prepare. Beyond flood buffering, beaver ponds filter agricultural nitrates and sustain amphibians during summer droughts. While careful culvert protection is still required to prevent road flooding, conservation agencies increasingly view beavers as low-cost, self-maintaining ecological engineers.",
+        "passage_ja": "何世紀もの間、欧州や北米の農家や林業関係者は、ヨーロッパビーバーやアメリカビーバーを、ダムを作って牧草地を冠水させ用材木を倒す有害動物とみなしてきた。しかしここ数十年、水文観測によって劇的な再評価が起きている。ビーバーが上流域の渓流に階段状の木製ダム群を築くと、激しい嵐の際に急流となる雨水を減速させる浅い池が形成される。英国デヴォン州で行われた5年間の研究で、研究者たちはビーバー湿地下流の河川ピーク流量を測定し、洪水ピークが最大30パーセント低下し、到達も数時間遅れて村の住民に貴重な避難準備時間を与えたことを発見した。洪水緩衝以外にも、ビーバーの池は農業由来の硝酸塩をろ過し、夏の干ばつ期に両生類を支える。道路冠水を防ぐための排水管保護は依然必要だが、保全機関はビーバーを低コストで自己維持する生態学的エンジニアと見るようになっている。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What did the five-year study in Devon, England reveal about beaver wetlands?",
+            "question_ja": "英国デヴォン州での5年間の研究は、ビーバー湿地について何を明らかにしたか。",
+            "choices": [
+              "They significantly lowered and delayed downstream flood peaks.",
+              "They eliminated the need for protecting road culverts completely.",
+              "They increased agricultural nitrate levels in upland streams.",
+              "They caused severe timber shortages across surrounding valleys."
+            ],
+            "choices_ja": [
+              "下流の洪水ピークを大幅に低下させ、到達を遅らせた。",
+              "道路の排水管を保護する必要性を完全になくした。",
+              "上流域の渓流における農業由来硝酸塩の濃度を高めた。",
+              "周辺の谷一帯に深刻な木材不足を引き起こした。"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。デヴォン州の研究では、下流の洪水ピークが最大30%低下し到達も数時間遅れた（dropped by up to thirty percent—and arrived hours later）ことが確認された。2 は排水管保護が依然必要とされており誤り、3 は硝酸塩をろ過するため逆。",
+            "key_vocab": [
+              {
+                "en": "peak discharge",
+                "ja": "ピーク流量、最大流出量",
+                "pos": "名詞"
+              },
+              {
+                "en": "culvert",
+                "ja": "暗渠（あんきょ）、道路下排水管",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "Besides flood control, what ecological benefit of beaver ponds is mentioned?",
+            "question_ja": "洪水調整以外に、ビーバーの池のどのような生態学的利点が言及されているか。",
+            "choices": [
+              "They prevent winter ice from blocking shipping canals.",
+              "They provide irrigation water for commercial timber plantations.",
+              "They filter farm pollutants and support amphibians during dry spells.",
+              "They attract migratory seabirds away from coastal airports."
+            ],
+            "choices_ja": [
+              "冬の氷が運河を塞ぐのを防ぐ。",
+              "商業用植林地に灌漑用水を供給する。",
+              "農業汚染物質をろ過し、乾燥期に両生類を支える。",
+              "渡り海鳥を沿岸の空港から遠ざける。"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。本文に「洪水緩衝以外にも、ビーバーの池は農業由来の硝酸塩をろ過し、夏の干ばつ期に両生類を支える（filter agricultural nitrates and sustain amphibians during summer droughts）」と明記されている。",
+            "key_vocab": [
+              {
+                "en": "nitrate",
+                "ja": "硝酸塩",
+                "pos": "名詞"
+              },
+              {
+                "en": "amphibian",
+                "ja": "両生類",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "How Museum Lighting Shapes Perception of Masterpieces",
+        "speaker_gender": "female",
+        "passage": "When museum curators hang a seventeenth-century oil painting, lighting is never merely a practical matter of brightness—it fundamentally alters what viewers perceive. Traditional halogen spotlights emitted warm, continuous spectra that brought out deep reds and ochres, yet they also generated intense heat and ultraviolet radiation capable of accelerating pigment fading and canvas brittleness. Over the past decade, major museums have transitioned to tunable light-emitting diodes (LEDs), which produce virtually zero ultraviolet output while allowing conservators to adjust color temperature with surgical precision. Interestingly, perceptual trials at the Rijksmuseum and other European institutions found that when galleries shifted slightly toward cooler daylight spectra, viewers not only spotted finer brushwork in shadowed regions, but also stayed significantly longer before complex compositions. Conservators must still balance visual revelation against photochemical aging, proving that exhibiting art is an ongoing negotiation between preservation and sight.",
+        "passage_ja": "美術館の学芸員が17世紀の油彩画を展示するとき、照明は単なる明るさの実務問題ではなく、鑑賞者が知覚する内容を根本的に変えてしまう。従来のハロゲンスポットライトは温かみのある連続スペクトルを放ち深い赤や黄土色を引き立てたが、同時に顔料の退色やキャンバスの脆化を加速させ得る強い熱と紫外線も発生させた。過去10年間で主要美術館は調色可能なLED照明へ移行しており、紫外線出力を実質ゼロに抑えながら保存修復家が色温度を極めて精密に調整できるようになった。興味深いことに、アムステルダム国立美術館など欧州の機関で行われた知覚実験では、展示室をやや寒色寄りの昼光スペクトルへ寄せると、鑑賞者は暗部の繊細な筆致をよりよく見分けられるだけでなく、複雑な構図の作品の前により長く滞在することが分かった。保存修復家は依然として視覚的鮮明さと光化学的劣化の均衡を取らねばならず、美術展示が保存と視覚体験の絶えざる折衝であることを示している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What major drawback did traditional halogen spotlights pose for historic paintings?",
+            "question_ja": "従来のハロゲンスポットライトは歴史的絵画にどのような大きな欠点をもたらしたか。",
+            "choices": [
+              "They failed to reveal warm red and ochre pigments clearly.",
+              "Their heat and ultraviolet light hastened fading and material decay.",
+              "They consumed less electricity but distorted canvas proportions.",
+              "They prevented curators from illuminating shadowed brushstrokes."
+            ],
+            "choices_ja": [
+              "温かみのある赤や黄土色の顔料を鮮明に映し出せなかった。",
+              "熱と紫外線が退色や素材の劣化を早めた。",
+              "消費電力は少ないがキャンバスの比率を歪めた。",
+              "学芸員が暗部の筆致を照らすのを妨げた。"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。本文第2文に、ハロゲン照明は深い赤や黄土色を引き立てた一方で「顔料の退色やキャンバスの脆化を加速させる強い熱と紫外線を発した（generated intense heat and ultraviolet radiation capable of accelerating pigment fading and canvas brittleness）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "brittleness",
+                "ja": "脆さ、脆化",
+                "pos": "名詞"
+              },
+              {
+                "en": "tunable",
+                "ja": "（色温度・波長などを）自在に調整できる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What happened in European perceptual trials when galleries shifted LED lighting slightly toward cooler daylight tones?",
+            "question_ja": "欧州の知覚実験で、展示室のLED照明をやや寒色寄りの昼光色へ調整した際、何が起きたか。",
+            "choices": [
+              "Visitors reported eye fatigue and left the galleries sooner.",
+              "Conservators detected rapid photochemical damage to oil glazes.",
+              "Paintings appeared flatter and lost depth in bright highlights.",
+              "Viewers noticed subtler brushwork in shadows and lingered longer."
+            ],
+            "choices_ja": [
+              "来館者が眼精疲労を訴え、展示室から早く退出した。",
+              "保存修復家が油彩釉薬の急速な光化学的損傷を検出した。",
+              "絵画が平坦に見え、明るいハイライト部分の奥行きが失われた。",
+              "鑑賞者が暗部のより繊細な筆致に気づき、より長く足を留めた。"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。本文に「やや寒色寄りの昼光スペクトルへ寄せると、鑑賞者は暗部のより繊細な筆致を見つけ（spotted finer brushwork in shadowed regions）、複雑な構図の前により長く滞在した（stayed significantly longer）」と明記されている。",
+            "key_vocab": [
+              {
+                "en": "brushwork",
+                "ja": "筆致、筆遣い",
+                "pos": "名詞"
+              },
+              {
+                "en": "photochemical aging",
+                "ja": "光化学的劣化・経年変化",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Digital Product Passports in the European Textile Market",
+        "speaker_gender": "male",
+        "passage": "Starting later this decade, garments sold across the European Union will be required to carry a \"Digital Product Passport\"—a scannable QR code or embedded micro-tag linked to a standardized online dossier. Rather than displaying a simple country-of-origin label, each passport will document the exact fiber composition, chemical dyes applied, factory audit records, and disassembly instructions for recycling mills. Policymakers anticipate two simultaneous benefits. First, shoppers can inspect verifiable sustainability claims right in the fitting room instead of relying on vague eco-friendly slogans. Second, automated textile-sorting facilities will be able to scan discarded clothing in milliseconds and separate pure cotton from polyester blends accurately—currently a major bottleneck that sends most worn garments to landfills or incinerators. For global apparel exporters, adapting to these rules demands costly data coordination with upstream spinners and dye houses, yet early adopters report faster customs clearance and stronger retail partnerships.",
+        "passage_ja": "今2020年代後半から、欧州連合全域で販売される衣料品には「デジタル製品パスポート」——標準化されたオンライン記録に紐づくスキャン可能なQRコードや埋め込みマイクロタグ——の付与が義務づけられる予定である。単なる原産国表示ではなく、各パスポートには正確な繊維組成、使用された化学染料、工場監査記録、そしてリサイクル工場向けの解体手順が記録される。政策立案者たちは2つの同時的効果を期待している。第一に、買い物客は曖昧な環境配慮スローガンに頼らず、試着室で検証可能な持続可能性の主張を直接確認できる。第二に、自動繊維選別施設が廃棄衣料を数ミリ秒でスキャンし、純綿とポリエステル混紡を正確に分離できるようになる——これは現在、大半の古着が埋立地や焼却炉へ送られる最大のボトルネックである。世界の衣料輸出業者にとって、この規則への対応は上流の紡績工場や染色工場との高コストなデータ連携を要するが、先行導入企業は通関の迅速化や小売パートナーシップの強化を報告している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How will Digital Product Passports help textile recycling facilities?",
+            "question_ja": "デジタル製品パスポートは繊維リサイクル施設にどのように役立つか。",
+            "choices": [
+              "By replacing chemical dyes with water-soluble natural pigments",
+              "By eliminating the need for consumers to return worn clothing to stores",
+              "By allowing machines to separate different fiber types quickly and accurately",
+              "By reducing the energy needed to incinerate blended garments"
+            ],
+            "choices_ja": [
+              "化学染料を水溶性の天然顔料に置き換えること",
+              "消費者が古着を店舗へ返却する必要性をなくすこと",
+              "機械が異なる繊維種別を迅速かつ正確に選別できるようにすること",
+              "混紡衣料を焼却するのに必要なエネルギーを減らすこと"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。本文に「自動繊維選別施設が廃棄衣料を数ミリ秒でスキャンし、純綿とポリエステル混紡を正確に分離できるようになる（scan discarded clothing in milliseconds and separate pure cotton from polyester blends accurately）」と述べられている。",
+            "key_vocab": [
+              {
+                "en": "dossier",
+                "ja": "詳細記録ファイル、調査書類",
+                "pos": "名詞"
+              },
+              {
+                "en": "bottleneck",
+                "ja": "障害、隘路（あいろ）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What benefit have early-adopting apparel exporters already experienced?",
+            "question_ja": "先行導入した衣料輸出業者はすでにどのような利点を経験しているか。",
+            "choices": [
+              "Faster customs clearance and stronger ties with retail partners",
+              "Complete exemption from European factory audit requirements",
+              "Lower raw cotton prices from upstream spinning mills",
+              "Guaranteed government subsidies covering all software expenses"
+            ],
+            "choices_ja": [
+              "通関手続きの迅速化と小売パートナーとの連携強化",
+              "欧州の工場監査要件の全面免除",
+              "上流紡績工場からの原綿価格の引き下げ",
+              "ソフトウェア費用全額を賄う政府補助金の保証"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。最終文に「先行導入企業は通関の迅速化とより強固な小売パートナーシップを報告している（report faster customs clearance and stronger retail partnerships）」と明記されている。",
+            "key_vocab": [
+              {
+                "en": "customs clearance",
+                "ja": "通関手続き",
+                "pos": "名詞"
+              },
+              {
+                "en": "upstream",
+                "ja": "（供給網の）上流の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Using Bioacoustics to Monitor Restored Wetlands",
+        "speaker_gender": "female",
+        "passage": "When conservationists restore a drained wetland, proving that biodiversity is genuinely rebounding has historically required teams of biologists to wade through mud at dawn, counting frogs and songbirds by hand. Because field surveys are expensive and weather-dependent, most sites are checked only a few days per year, leaving huge gaps in ecological data. Now, acoustic ecologists are deploying waterproof, solar-powered audio recorders across restored marshes to capture continuous soundscapes twenty-four hours a day. Machine-learning classifiers trained on thousands of regional calls can sift through months of recordings overnight, identifying dozens of elusive nocturnal amphibians, marsh wrens, and aquatic insects simultaneously. Researchers even track changes in overall \"acoustic complexity\"—a measure of how richly overlapping frequencies fill dawn and dusk choruses—allowing land managers to detect water-quality declines or invasive species arrivals months before visual surveys would notice.",
+        "passage_ja": "自然保護活動家が干拓された湿地を復元する際、生物多様性が真に回復していることを証明するには、従来は生物学者チームが夜明けに泥の中を歩き回り、カエルや鳴禽類を手作業で数える必要があった。現地調査は費用が高く天候にも左右されるため、大半の場所は年に数日しか点検されず、生態データに大きな空白が生じていた。現在、音響生態学者たちは復元湿地に防水・太陽光駆動の録音機を配置し、24時間連続の音風景を記録している。何千もの地域鳴き声で訓練された機械学習分類器は、数か月分の録音を一晩で選別し、姿を見せない夜行性両生類やミソサザイ類、水生昆虫など数十種を同時に識別できる。研究者たちは夜明けや夕暮れの合唱で重なり合う周波数の豊かさを測る全体的な「音響複雑性」の変化まで追跡しており、目視調査が気づく数か月前に水質悪化や外来種の侵入を察知できるようになっている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why did traditional wetland biodiversity surveys often leave large gaps in data?",
+            "question_ja": "従来の湿地生物多様性調査でデータに大きな空白が生じやすかった理由は何か。",
+            "choices": [
+              "Frogs and songbirds rarely make sounds during dawn field visits.",
+              "Waterproof audio devices could not function in muddy marshes.",
+              "Land managers prohibited biologists from entering restored sites.",
+              "Manual field surveys were costly, weather-dependent, and infrequent."
+            ],
+            "choices_ja": [
+              "夜明けの現地訪問時にカエルや鳴禽類がほとんど鳴かないから。",
+              "防水録音機器が泥だらけの湿地で機能しなかったから。",
+              "土地管理者が生物学者の復元地への立ち入りを禁じたから。",
+              "手作業の現地調査は高コストで天候に左右され、頻度も少なかったから。"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。本文第2文に「現地調査は費用が高く天候に左右されるため、大半の場所は年に数日しか点検されず（expensive and weather-dependent, most sites are checked only a few days per year）」大きな空白が生じたとある。",
+            "key_vocab": [
+              {
+                "en": "soundscape",
+                "ja": "音風景、サウンドスケープ",
+                "pos": "名詞"
+              },
+              {
+                "en": "elusive",
+                "ja": "姿を見せない、捉えにくい",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What early-warning advantage does tracking \"acoustic complexity\" provide?",
+            "question_ja": "「音響複雑性」の追跡はどのような早期警戒上の利点をもたらすか。",
+            "choices": [
+              "It predicts approaching thunderstorms several weeks ahead.",
+              "It alerts managers to water-quality drops or invasive species before visual checks.",
+              "It measures the exact depth of stormwater stored in marsh soil.",
+              "It automatically repels invasive aquatic insects using high frequencies."
+            ],
+            "choices_ja": [
+              "接近する雷雨を数週間前に予測する。",
+              "目視調査より前に水質低下や外来種侵入を管理者へ知らせる。",
+              "湿地土壌に蓄えられた雨水の正確な水深を測定する。",
+              "高周波音を使って外来の水生昆虫を自動的に撃退する。"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。最終文に「目視調査が気づく数か月前に水質悪化や外来種の侵入を察知できる（detect water-quality declines or invasive species arrivals months before visual surveys would notice）」とある。",
+            "key_vocab": [
+              {
+                "en": "sift through",
+                "ja": "（大量のデータなどを）精査する、ふるい分ける",
+                "pos": "熟語・句動詞"
+              },
+              {
+                "en": "nocturnal",
+                "ja": "夜行性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Microclimate Forecasting for Precision Agriculture",
+        "speaker_gender": "male",
+        "passage": "Standard regional weather forecasts typically issue a single temperature and rainfall prediction covering an area ten kilometers wide. For fruit growers in hilly valleys, however, a difference of just two degrees Celsius between a ridge and a valley floor can determine whether spring apple blossoms survive an overnight frost. To bridge this resolution gap, agricultural meteorologists are combining low-cost soil and canopy sensors with localized AI downscaling models. By feeding real-time readings on humidity, wind drift, and slope elevation into neural networks, orchards receive hyper-local frost alerts accurate down to individual hillside plots six hours in advance. Armed with this precision, growers activate wind machines or micro-sprinklers only on vulnerable rows rather than heating an entire estate, cutting diesel consumption and water usage by nearly forty percent during volatile spring cold snaps.",
+        "passage_ja": "標準的な地域天気予報は通常、幅10キロメートルの範囲に対して単一の気温・降水量予測しか出さない。しかし丘陵の谷間に暮らす果樹農家にとって、尾根と谷底のわずか摂氏2度の気温差が、春のリンゴの花が一晩の霜を乗り切れるかどうかを左右する。この解像度ギャップを埋めるため、農業気象学者たちは低コストの土壌・樹冠センサーと局地AIダウンスケーリングモデルを組み合わせている。湿度・風の流れ・斜面標高のリアルタイム測定値をニューラルネットワークに入力することで、果樹園は斜面区画ごとの超局地的な霜警報を6時間前に受け取れる。この精度を武器に、生産者は農園全体を加熱するのではなく脆弱な列だけで防霜ファンや微細スプリンクラーを作動させ、不安定な春の寒波におけるディーゼル消費量と水使用量を約4割削減している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why are standard regional weather forecasts insufficient for fruit growers in hilly valleys?",
+            "question_ja": "標準的な地域天気予報が丘陵谷間の果樹農家にとって不十分な理由は何か。",
+            "choices": [
+              "They cannot capture small elevation-based temperature differences that cause localized frost.",
+              "They are issued too infrequently during the summer harvest season.",
+              "They focus exclusively on wind speed rather than nighttime humidity.",
+              "They require farmers to purchase expensive satellite dishes."
+            ],
+            "choices_ja": [
+              "局地的な霜を引き起こす標高による小さな気温差を捉えられないから。",
+              "夏の収穫期における発表頻度が少なすぎるから。",
+              "夜間の湿度ではなく風速のみに焦点を当てているから。",
+              "農家に高価な衛星受信アンテナの購入を要するから。"
+            ],
+            "answer": 1,
+            "explanation": "正解は 1。標準予報は10キロ四方に単一予測しか出さず、尾根と谷底のわずか2度の差（difference of just two degrees Celsius between a ridge and a valley floor）による局地的な霜を捉えきれない点が課題として挙げられている。",
+            "key_vocab": [
+              {
+                "en": "downscaling",
+                "ja": "ダウンスケーリング（広域データからの高解像度化）",
+                "pos": "名詞"
+              },
+              {
+                "en": "cold snap",
+                "ja": "急激な寒波",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How does hyper-local frost forecasting help orchards save fuel and water?",
+            "question_ja": "超局地的な霜予報は、果樹園の燃料と水の節約にどのように役立つか。",
+            "choices": [
+              "By identifying frost-resistant apple varieties suitable for valley floors",
+              "By allowing growers to delay spring planting until frost risk ends",
+              "By enabling targeted frost protection only on the rows at risk",
+              "By automatically shutting off irrigation pipes throughout winter"
+            ],
+            "choices_ja": [
+              "谷底に適した耐霜性リンゴ品種を特定することによって",
+              "霜の危険が去るまで春の植え付けを遅らせられるようにすることによって",
+              "危険のある列のみに絞った防霜対策を可能にすることによって",
+              "冬季を通じて灌漑パイプを自動遮断することによって"
+            ],
+            "answer": 3,
+            "explanation": "正解は 3。最終文に「農園全体を加熱するのではなく脆弱な列だけで防霜ファンや微細スプリンクラーを作動させる（activate wind machines or micro-sprinklers only on vulnerable rows rather than heating an entire estate）」ことでディーゼルと水を約4割削減すると述べられている。",
+            "key_vocab": [
+              {
+                "en": "hyper-local",
+                "ja": "超局地的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "vulnerable",
+                "ja": "脆弱な、被害を受けやすい",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Why Optical Illusions Reveal the Brain's Predictive Shortcuts",
+        "speaker_gender": "female",
+        "passage": "People often joke that optical illusions expose embarrassing flaws in human eyesight. Vision neuroscientists, however, view them in the opposite light: illusions offer rare windows into the remarkably efficient shortcuts our brains use to make sense of an ambiguous three-dimensional world. Because incoming light hits the flat retina as a two-dimensional pattern, the visual system must constantly guess object size, shadow, and surface color based on lifetime experience. In famous brightness illusions, two gray squares emitting the exact same amount of light appear drastically different because one sits inside a cast shadow. Rather than acting like a passive camera light meter, the brain automatically compensates for assumed shadow to preserve stable object recognition as lighting shifts. Understanding these predictive priors not only illuminates human visual art and architecture, but also helps computer-vision researchers diagnose why autonomous-driving cameras sometimes misread painted crosswalk shadows on sunlit roads.",
+        "passage_ja": "人々はしばしば、錯視は人間の視覚の恥ずべき欠陥を露呈していると冗談めかして言う。しかし視覚神経科学者たちはそれを正反対に捉えている。錯視は、曖昧な三次元世界を理解するために脳が用いる極めて効率的な近道を垣間見る貴重な窓なのである。入射光は平面の網膜に二次元パターンとして映るため、視覚系は生涯の経験に基づき物体の大きさ・影・表面色を絶えず推測しなければならない。有名な明度錯視では、まったく同じ光量を放つ2つの灰色の正方形が、一方が落ちた影の中にあるために劇的に異なる色に見える。受動的なカメラの露出計のように振る舞うのではなく、脳は照明が変わっても安定した物体認識を保つため、想定された影を自動的に補正するのである。こうした予測的前提を理解することは、人間の視覚芸術や建築を解明するだけでなく、自動運転カメラが晴天の路上に描かれた横断歩道の影を時に誤認する理由をコンピュータビジョン研究者が診断する助けにもなっている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why do two identically lit gray squares appear different in classic brightness illusions?",
+            "question_ja": "古典的な明度錯視で、同じ光量の2つの灰色の正方形が異なって見えるのはなぜか。",
+            "choices": [
+              "The flat retina fails to detect gray wavelengths accurately.",
+              "The brain automatically adjusts perceived brightness to account for shadows.",
+              "Human eyes focus on background objects before foreground shapes.",
+              "Three-dimensional depth cues block light from reaching the visual cortex."
+            ],
+            "choices_ja": [
+              "平面の網膜が灰色の波長を正確に検出できないから。",
+              "脳が影を考慮して知覚される明るさを自動的に補正するから。",
+              "人間の目は前景の形よりも先に背景の物体に焦点を合わせるから。",
+              "三次元の奥行き手がかりが視覚野への光を遮るから。"
+            ],
+            "answer": 2,
+            "explanation": "正解は 2。本文では「脳は受動的なカメラ露出計ではなく、照明が変わっても安定した物体認識を維持するため想定された影を自動的に補正する（automatically compensates for assumed shadow）」と説明している。",
+            "key_vocab": [
+              {
+                "en": "compensate for",
+                "ja": "〜を補正する、埋め合わせる",
+                "pos": "熟語・句動詞"
+              },
+              {
+                "en": "predictive prior",
+                "ja": "予測的事前知識・前提",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "According to the speaker, how does studying visual illusions aid autonomous-driving research?",
+            "question_ja": "話し手によれば、錯視の研究は自動運転研究にどのように役立つか。",
+            "choices": [
+              "It provides brighter reflective paint formulas for urban crosswalks.",
+              "It shows why human drivers react slower than onboard light meters.",
+              "It reduces the number of camera lenses needed on electric vehicles.",
+              "It helps engineers understand why machine cameras misinterpret road shadows."
+            ],
+            "choices_ja": [
+              "都市の横断歩道向けに明るい反射塗料の配合を提供する。",
+              "人間の運転手が車載露出計より反応が遅い理由を示す。",
+              "電気自動車に必要なカメラレンズの数を減らす。",
+              "機械カメラが路上の影を誤認する理由を技術者が理解する助けになる。"
+            ],
+            "answer": 4,
+            "explanation": "正解は 4。最終文に「自動運転カメラが晴天の路上に描かれた横断歩道の影をなぜ時に誤読するのかをコンピュータビジョン研究者が診断する助けになる（helps computer-vision researchers diagnose why autonomous-driving cameras sometimes misread painted crosswalk shadows）」とある。",
+            "key_vocab": [
+              {
+                "en": "diagnose",
+                "ja": "（原因を）診断する、突き止める",
+                "pos": "動詞"
+              },
+              {
+                "en": "ambiguous",
+                "ja": "曖昧な、多義的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You run a small organic tea import shop and want to attend a seminar on the new European deforestation traceability rules. You need hands-on guidance on uploading GPS farm maps and want to attend in person on Thursday.",
+        "situation_ja": "あなたは小規模な有機茶輸入店を経営しており、欧州の新たな森林破壊防止トレーサビリティ規制に関するセミナーに参加したいと考えています。GPS農地マップのアップロードに関する実務指導が必要で、木曜日に現地参加したいです。",
+        "question": "Which session should you register for, and what must you bring?",
+        "question_ja": "どのセッションに登録し、何を持参すべきか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling the Trade Compliance Center. Our briefing series on the European deforestation regulation has been updated for this Thursday. Please note that the morning overview from nine to eleven is now livestream-only due to room renovations. In-person attendees have two afternoon options in Building B. Session One, from one to two-thirty, covers legal penalties for large multinational corporations. Session Two, from three to four-thirty, is a hands-on technical clinic specifically for small importers learning how to upload GPS farm-boundary files. To join Session Two, please bring your own laptop with at least one sample polygon file saved offline, as the seminar room's Wi-Fi will be restricted during the test.",
+        "announcement_ja": "貿易コンプライアンスセンターにお電話いただきありがとうございます。今週木曜日の欧州森林破壊防止規制に関する説明会シリーズが更新されました。午前9時から11時の概要説明は会議室改修のためオンライン配信のみとなりましたのでご注意ください。B棟での現地参加は午後に2つの選択肢があります。午後1時から2時30分のセッション1は大手多国籍企業向けの法的罰則を扱います。午後3時から4時30分のセッション2は、GPS農地境界ファイルのアップロード方法を学ぶ小規模輸入業者向けの実務技術クリニックです。セッション2にご参加の方は、テスト中は会場Wi-Fiが制限されるため、サンプルのポリゴンファイルを少なくとも1つオフライン保存したご自身のノートパソコンをご持参ください。",
+        "choices": [
+          "The morning overview at 9:00 a.m. with printed farm maps",
+          "Afternoon Session One with your corporate legal records",
+          "Afternoon Session Two with a laptop containing an offline sample file",
+          "Afternoon Session Two without a laptop, since Wi-Fi terminals are provided"
+        ],
+        "choices_ja": [
+          "印刷した農地マップを持って午前9時の概要説明に参加する",
+          "企業の法務記録を持って午後のセッション1に参加する",
+          "オフラインのサンプルファイルを入れたノートパソコンを持って午後のセッション2に参加する",
+          "Wi-Fi端末が貸し出されるためノートパソコンなしで午後のセッション2に参加する"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。午前の部はオンライン限定、午後セッション1は大企業向け罰則解説である。小規模輸入業者でGPS農地マップアップロードの実務指導を現地で受けるには、午後セッション2に登録し、サンプルファイルをオフライン保存したノートパソコン（your own laptop with at least one sample polygon file saved offline）を持参する必要がある。",
+        "key_vocab": [
+          {
+            "en": "hands-on",
+            "ja": "実践的な、実地体験型の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "farm-boundary file",
+            "ja": "農地境界データファイル",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are an amateur photographer visiting the Riverside Marsh Reserve on Sunday morning to photograph migratory waterbirds. You plan to bring a tripod and a compact camera drone.",
+        "situation_ja": "あなたはアマチュア写真家で、日曜日の朝に渡り水鳥を撮影するためリバーサイド湿地保護区を訪れます。三脚と小型カメラドローンを持参する予定です。",
+        "question": "What rule applies to your equipment inside the reserve?",
+        "question_ja": "保護区内でのあなたの機材に適用される規則はどれか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Riverside Marsh Reserve visitor information hotline. To protect nesting herons and migratory shorebirds during the sensitive spring breeding season, recreational camera drones are strictly prohibited throughout the entire reserve from March through July, even for registered photography pass holders. Handheld cameras and standard tripods are welcome along the main boardwalk, provided tripods are folded when crowded and never block wheelchair access. However, please note that the North Observation Hide—popular for sunrise photography—will remain closed until eight a.m. this Sunday for roof repairs. Early arrivals wishing to use tripods before eight should head to the South Viewing Deck instead.",
+        "announcement_ja": "リバーサイド湿地保護区ビジター案内ホットラインへようこそ。繊細な春季の繁殖期において営巣中のサギ類や渡りシギ・チドリ類を保護するため、登録済み撮影パス所持者であっても、3月から7月まで保護区全域で娯楽用カメラドローンの使用は厳格に禁止されております。手持ちカメラおよび標準的な三脚は、混雑時に折りたたみ車椅子の通行を妨げない限りメイン木道でご利用いただけます。ただし、日の出撮影に人気の北観察小屋は屋根補修のため今週日曜日は午前8時まで閉鎖されます。8時前に三脚を使いたい早朝来訪者の方は、代わりに南展望デッキへお回りください。",
+        "choices": [
+          "Leave your drone behind and make sure your tripod does not block wheelchair paths.",
+          "Register for a photography pass at the gate so you can fly your drone at sunrise.",
+          "Set up your tripod inside the North Observation Hide before 8:00 a.m.",
+          "Use only handheld cameras, because all tripods are banned from March through July."
+        ],
+        "choices_ja": [
+          "ドローンは持参せず、三脚が車椅子通路を塞がないようにする。",
+          "日の出時にドローンを飛ばせるよう入口で撮影パスを登録する。",
+          "午前8時前に北観察小屋の内部に三脚を設置する。",
+          "3月から7月はすべての三脚が禁止されているため手持ちカメラのみ使う。"
+        ],
+        "answer": 1,
+        "explanation": "正解は 1。カメラドローンはパス所持者でも全面禁止（strictly prohibited）、三脚は車椅子の通行を妨げない限り利用可能（provided tripods do not block wheelchair access）である。北観察小屋は8時まで閉鎖なので 3 は不可。",
+        "key_vocab": [
+          {
+            "en": "boardwalk",
+            "ja": "（湿地などの）木道",
+            "pos": "名詞"
+          },
+          {
+            "en": "observation hide",
+            "ja": "野鳥観察小屋、ブラインド",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are visiting the Contemporary Art Center today with your elderly aunt, who uses a folding cane and prefers avoiding stairs. You want to attend the 2:00 p.m. neuroaesthetics curator talk on the fourth floor.",
+        "situation_ja": "あなたは今日、折りたたみ杖を使い階段を避けたい高齢の叔母と一緒に現代アートセンターを訪れています。4階で午後2時から行われる神経美学の学芸員トークに参加したいと考えています。",
+        "question": "How should you reach the fourth-floor talk?",
+        "question_ja": "4階のトーク会場へどのように向かうべきか。",
+        "speaker_gender": "male",
+        "announcement": "Attention museum guests. Due to scheduled cable maintenance, the main glass elevators in the Central Atrium are out of service until four o'clock this afternoon. Visitors attending the two o'clock curator talk on the fourth floor may use the grand staircase behind the sculpture court. For guests with mobility needs, strollers, or anyone who prefers not to climb stairs, our staff-operated service lift in the West Wing is open all day. Simply check in with the attendant wearing a green vest next to the museum shop by one forty-five, and she will escort you directly to the fourth-floor auditorium with priority seating.",
+        "announcement_ja": "美術館ご来館の皆様へお知らせいたします。定期ケーブル点検のため、中央アトリウムのメインガラスエレベーターは本日午後4時まで運転を休止しております。4階で午後2時からの学芸員トークにご参加の方は、彫刻コート裏の大階段をご利用いただけます。移動に配慮が必要な方、ベビーカーをご利用の方、または階段を避けたい方は、西棟のスタッフ操作式業務用エレベーターを終日ご利用いただけます。午後1時45分までにミュージアムショップ横の緑のベストを着た係員にお声がけいただければ、優先席のある4階講堂まで直接ご案内いたします。",
+        "choices": [
+          "Wait in the Central Atrium until the glass elevators reopen at 2:00 p.m.",
+          "Take the grand staircase behind the sculpture court with your aunt.",
+          "Ask the ticket counter to move the curator talk to the first floor.",
+          "Meet the attendant in a green vest near the shop by 1:45 p.m. to use the West Wing lift."
+        ],
+        "choices_ja": [
+          "ガラスエレベーターが午後2時に再開するまで中央アトリウムで待つ。",
+          "叔母と一緒に彫刻コート裏の大階段を上る。",
+          "チケット窓口に学芸員トークを1階へ移すよう頼む。",
+          "午後1時45分までにショップ付近の緑のベストの係員に会い、西棟エレベーターを使う。"
+        ],
+        "answer": 4,
+        "explanation": "正解は 4。メインエレベーターは4時まで休止中だが、階段を避けたい来館者は午後1時45分までにミュージアムショップ横の緑のベストを着た係員（attendant wearing a green vest）に声をかければ、西棟のスタッフ操作エレベーターで4階講堂へ直接案内してもらえる。",
+        "key_vocab": [
+          {
+            "en": "out of service",
+            "ja": "運転休止中の、故障中の",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "priority seating",
+            "ja": "優先席",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You live in a riverside apartment building in Harbor Town. A strong coastal storm is approaching tonight, and you want to move your compact car to free elevated municipal parking before the flood warning takes effect.",
+        "situation_ja": "あなたはハーバータウンの川沿いアパートに住んでいます。今夜強い沿岸暴風雨が接近しており、洪水警報が発効する前にコンパクトカーを無料の市営高台駐車場へ移動したいと考えています。",
+        "question": "Where should you park, and what do you need to display?",
+        "question_ja": "どこに駐車し、何を提示（掲示）する必要があるか。",
+        "speaker_gender": "female",
+        "announcement": "This is a Harbor Town Emergency Management alert. High tide combined with heavy rain may flood riverside streets south of Bridge Avenue after midnight. To help residents protect their vehicles, two elevated garages will waive parking fees starting at five p.m. tonight until noon tomorrow. The Central Station Garage is reserved exclusively for emergency vehicles and hospital staff. General residents should park on Levels Three through Five of the Hilltop Civic Garage—Levels One and Two remain closed for resurfacing. When entering, please take a paper ticket and leave a copy of your utility bill or residential parking permit visibly on your dashboard so the exit fee is automatically waived tomorrow.",
+        "announcement_ja": "こちらはハーバータウン危機管理局の警報です。満潮と大雨の重なりにより、今夜午前0時以降、ブリッジ通りより南の川沿い道路が冠水する恐れがあります。住民の皆様の車両保護のため、高台にある2か所の立体駐車場で今夜午後5時から明日正午まで駐車料金を免除します。中央駅駐車場は緊急車両および病院職員専用です。一般住民の方はヒルトップ市民駐車場の3階から5階へ駐車してください——1階と2階は舗装工事のため閉鎖中です。入庫時は紙の駐車券を取り、明日出庫時に料金が自動免除されるよう、公共料金請求書のコピーまたは住民駐車許可証をダッシュボード上の見える位置に置いてください。",
+        "choices": [
+          "Park on Levels 1 or 2 of the Hilltop Civic Garage with your driver's license on display.",
+          "Park on Levels 3 to 5 of the Hilltop Civic Garage and place proof of residence on the dashboard.",
+          "Park at the Central Station Garage after midnight using your paper ticket.",
+          "Leave your car south of Bridge Avenue until the warning is lifted at noon."
+        ],
+        "choices_ja": [
+          "運転免許証を掲示してヒルトップ市民駐車場の1〜2階に駐車する。",
+          "ヒルトップ市民駐車場の3〜5階に駐車し、居住証明をダッシュボードに置く。",
+          "午前0時以降に紙の駐車券を使って中央駅駐車場に駐車する。",
+          "正午に警報が解除されるまでブリッジ通り南側に車を置いたままにする。"
+        ],
+        "answer": 2,
+        "explanation": "正解は 2。中央駅駐車場は緊急車両・病院職員専用、ヒルトップ市民駐車場の1〜2階は工事閉鎖中のため、一般住民はヒルトップ市民駐車場の3〜5階（Levels Three through Five of the Hilltop Civic Garage）に停め、公共料金請求書や住民駐車許可証（居住証明）をダッシュボードに置く必要がある。",
+        "key_vocab": [
+          {
+            "en": "resurfacing",
+            "ja": "再舗装工事",
+            "pos": "名詞"
+          },
+          {
+            "en": "utility bill",
+            "ja": "公共料金請求書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a university student applying for a summer fellowship at the Climate AI Lab. You have already uploaded your transcript and essay, and now you want to make sure your professor's recommendation letter arrives before Friday's deadline.",
+        "situation_ja": "あなたは気候AI研究所の夏季フェローシップに応募している大学生です。成績証明書とエッセイはすでにアップロード済みで、教授の推薦状が金曜日の締切までに確実に届くようにしたいと考えています。",
+        "question": "What should you do regarding the recommendation letter?",
+        "question_ja": "推薦状に関して何をすべきか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for contacting the Climate AI Lab Fellowship Office. Please be aware that student applications close this Friday at five p.m. Pacific Time. Applicants must upload transcripts and research essays personally through the online portal. However, for confidentiality reasons, recommendation letters cannot be uploaded by students or sent as email attachments to our general inbox. Instead, enter your professor's institutional email address in the 'Referees' tab of your application dashboard by Thursday noon. Our system will immediately send your professor a secure upload link, and faculty referees actually have an extra forty-eight hours—until Sunday at five p.m.—to submit their letters.",
+        "announcement_ja": "気候AI研究所フェローシップ事務局にお問い合わせいただきありがとうございます。学生の応募締切は今週金曜日の太平洋時間午後5時ですのでご注意ください。応募者は成績証明書と研究エッセイをオンラインポータルからご自身でアップロードする必要があります。ただし守秘義務の観点から、推薦状は学生によるアップロードや代表受信箱へのメール添付では受け付けられません。代わりに、木曜正午までに応募ダッシュボードの「推薦者（Referees）」タブに教授の所属機関メールアドレスを入力してください。システムが直ちに教授へ安全なアップロード用リンクを送信し、教員の推薦者には実際には48時間の猶予——日曜午後5時まで——が与えられています。",
+        "choices": [
+          "Ask your professor to email the letter as a PDF attachment to the general inbox.",
+          "Upload a signed scan of your professor's letter to your portal before Friday at 5:00 p.m.",
+          "Enter your professor's institutional email in the Referees tab by Thursday noon.",
+          "Request a 48-hour extension for your own transcript and essay submission."
+        ],
+        "choices_ja": [
+          "教授に推薦状をPDF添付で代表受信箱へメール送付してもらう。",
+          "金曜午後5時前に教授の署名入りスキャンを自分のポータルへアップロードする。",
+          "木曜正午までに「Referees」タブに教授の所属機関メールアドレスを入力する。",
+          "自身の成績証明書とエッセイ提出について48時間の延長を申請する。"
+        ],
+        "answer": 3,
+        "explanation": "正解は 3。推薦状は学生によるアップロードも一般メール添付も不可であり、木曜正午までに応募ダッシュボードの「Referees」タブに教授の所属機関メールアドレスを入力（enter your professor's institutional email address in the 'Referees' tab ... by Thursday noon）すれば、システムから安全なアップロードリンクが送られる。",
+        "key_vocab": [
+          {
+            "en": "confidentiality",
+            "ja": "守秘義務、機密性",
+            "pos": "名詞"
+          },
+          {
+            "en": "referee",
+            "ja": "推薦人、身元保証人",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

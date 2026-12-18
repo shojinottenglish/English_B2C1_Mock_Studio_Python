@@ -1,0 +1,2318 @@
+{
+  "exam_id": "exam_12",
+  "exam_number": 12,
+  "title": "第12回 大学中級レベル英語 模擬試験",
+  "theme_tag": "量子暗号通信の基礎・市民科学（シチズンサイエンス）・都市河川の自然再生・生成AIと著作権法",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Channelizing urban rivers inside rigid concrete walls tends to (   ) downstream flooding during extreme cloudbursts by accelerating water velocity.",
+        "choices": [
+          "appease",
+          "accommodate",
+          "compensate",
+          "exacerbate"
+        ],
+        "answer": 4,
+        "translation": "都市河川を硬いコンクリート護岸に閉じ込めることは、水流の速度を速めることで激しい豪雨時の下流洪水を悪化させる傾向がある。",
+        "explanation": "exacerbate は「（問題・症状・災害など）を悪化させる」。水流加速により洪水を悪化させる文脈に最適。appease（なだめる）、compensate（補償する）、accommodate（収容する・適応させる）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "exacerbate",
+            "ja": "悪化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "velocity",
+            "ja": "速度、流速",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Over the past five years, low-cost smartphone biodiversity apps have helped citizen-science bird surveys (   ) across hundreds of suburban neighborhoods.",
+        "choices": [
+          "dwindle",
+          "subside",
+          "proliferate",
+          "stagnate"
+        ],
+        "answer": 3,
+        "translation": "過去5年間で、低コストのスマートフォン生物多様性アプリのおかげで、市民科学による野鳥調査が何百もの郊外地域で急増した。",
+        "explanation": "proliferate は「急増する、急速に広まる」。スマホアプリの普及で市民科学調査が急拡大した文脈に合う。dwindle（減少する）、subside（収まる）、stagnate（停滞する）はいずれも逆の意味。",
+        "key_vocab": [
+          {
+            "en": "proliferate",
+            "ja": "急増する、拡散する",
+            "pos": "動詞"
+          },
+          {
+            "en": "suburban",
+            "ja": "郊外の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Several media publishers filed lawsuits accusing automated web crawlers of using disguised network addresses to (   ) paywalls and scrape copyrighted articles.",
+        "choices": [
+          "endorse",
+          "uphold",
+          "cherish",
+          "circumvent"
+        ],
+        "answer": 4,
+        "translation": "複数のメディア出版社が、自動ウェブクローラーが偽装されたネットワークアドレスを使って課金壁を回避し、著作権保護記事を収集しているとして訴訟を起こした。",
+        "explanation": "circumvent は「（規制・障害・課金壁など）を回避する、すり抜ける」。paywall をすり抜けて記事を収集するIT・法務文脈にぴったり。endorse（支持する）、uphold（擁護・維持する）、cherish（大切にする）は不適。",
+        "key_vocab": [
+          {
+            "en": "circumvent",
+            "ja": "回避する、すり抜ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "scrape",
+            "ja": "（ウェブからデータを）自動収集する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "To (   ) public trust in automated water-quality sensors, the river authority publishes raw calibration logs online every Monday morning.",
+        "choices": [
+          "bolster",
+          "tarnish",
+          "sever",
+          "repel"
+        ],
+        "answer": 1,
+        "translation": "自動水質センサーへの市民の信頼を強化するため、河川管理局は毎週月曜日の朝に生データの較正ログをオンライン公開している。",
+        "explanation": "bolster は「（信頼・士気・体制など）を強化する、てこ入れする」。bolster public trust は頻出のフォーマル表現。tarnish（傷つける・曇らせる）、sever（断ち切る）、repel（撃退する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "強化する、支える",
+            "pos": "動詞"
+          },
+          {
+            "en": "calibration",
+            "ja": "較正、目盛り調整",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "University consortia established open repositories so that independent physicists could rapidly (   ) peer-reviewed findings on quantum error correction.",
+        "choices": [
+          "hoard",
+          "obscure",
+          "suppress",
+          "disseminate"
+        ],
+        "answer": 4,
+        "translation": "大学コンソーシアムは、独立した物理学者が量子誤り訂正に関する査読済み研究成果を迅速に普及させられるよう、オープンリポジトリを設立した。",
+        "explanation": "disseminate は「（情報・知識・研究成果など）を広く伝える、普及させる」。学術公開リポジトリの目的に完全合致。hoard（ため込む）、suppress（抑圧する）、obscure（分かりにくくする）は文意と逆。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "広く伝える、普及させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "repository",
+            "ja": "保管庫、リポジトリ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Cybersecurity analysts warned that (   ) toward long-term data archiving could leave sensitive hospital records exposed once quantum decryption matures.",
+        "choices": [
+          "vigilance",
+          "integrity",
+          "complacency",
+          "eloquence"
+        ],
+        "answer": 3,
+        "translation": "サイバーセキュリティ専門家は、長期データ保管に対する慢心が、量子解読技術が成熟した際に機密の病院記録を危険にさらしかねないと警告した。",
+        "explanation": "complacency は「自己満足、慢心、油断」。将来リスクへの危機感の欠如を指すC1定番名詞。vigilance（警戒心）、integrity（誠実さ・完全性）、eloquence（雄弁）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "慢心、自己満足",
+            "pos": "名詞"
+          },
+          {
+            "en": "decryption",
+            "ja": "復号、解読",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Independent illustrators argue that unconsented AI style imitation threatens not only their royalty income but also their creative (   ).",
+        "choices": [
+          "servitude",
+          "proximity",
+          "monotony",
+          "autonomy"
+        ],
+        "answer": 4,
+        "translation": "独立系イラストレーターたちは、無断のAI作風模倣はロイヤリティ収入だけでなく、彼らの創作上の自律性も脅かすと主張している。",
+        "explanation": "autonomy は「自律性、自主性」。表現者としての主体性や自律性を表す重要語。servitude（隷属）、proximity（近接）、monotony（単調さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "autonomy",
+            "ja": "自律性、自主権",
+            "pos": "名詞"
+          },
+          {
+            "en": "royalty",
+            "ja": "著作権使用料、印税",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "After two days of tense debate, legal experts from twelve nations still failed to reach a binding (   ) on how training datasets should be licensed.",
+        "choices": [
+          "consensus",
+          "pretext",
+          "remnant",
+          "fatigue"
+        ],
+        "answer": 1,
+        "translation": "2日間の緊迫した議論の後も、12か国の法専門家は学習用データセットのライセンス方式について拘束力のある合意に達することができなかった。",
+        "explanation": "consensus は「合意、総意」。reach a consensus on ...（〜について合意に達する）は極めて頻出の学術・外交コロケーション。pretext（口実）、remnant（残り物）、fatigue（疲労）は不適。",
+        "key_vocab": [
+          {
+            "en": "consensus",
+            "ja": "合意、コンセンサス",
+            "pos": "名詞"
+          },
+          {
+            "en": "binding",
+            "ja": "法的拘束力のある",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Long-term hydrological charts reveal that restoring riverside wetlands significantly alters the flood (   ) of the entire metropolitan basin.",
+        "choices": [
+          "apology",
+          "courtesy",
+          "rehearsal",
+          "trajectory"
+        ],
+        "answer": 4,
+        "translation": "長期の水文図を見ると、川沿いの湿地帯を再生することが都市圏流域全体の洪水の推移・軌道を大きく変えることがわかる。",
+        "explanation": "trajectory は「軌道、推移、経過」。現象の進行経路や長期的傾向を指す。apology（謝罪）、rehearsal（リハーサル）、courtesy（礼儀）は不適。",
+        "key_vocab": [
+          {
+            "en": "trajectory",
+            "ja": "軌道、推移",
+            "pos": "名詞"
+          },
+          {
+            "en": "hydrological",
+            "ja": "水文学の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "During the routine penetration test, engineers uncovered a previously unknown software (   ) in the optical router's firmware.",
+        "choices": [
+          "gratitude",
+          "symmetry",
+          "vulnerability",
+          "tranquility"
+        ],
+        "answer": 3,
+        "translation": "定期的な侵入テストの際、技術者たちは光ルーターのファームウェアにこれまで知られていなかったソフトウェア脆弱性を発見した。",
+        "explanation": "vulnerability は「脆弱性、弱点」。ITセキュリティで software vulnerability（ソフトウェア脆弱性）は定番。gratitude（感謝）、symmetry（対称性）、tranquility（静けさ）は不適。",
+        "key_vocab": [
+          {
+            "en": "vulnerability",
+            "ja": "脆弱性、弱点",
+            "pos": "名詞"
+          },
+          {
+            "en": "penetration test",
+            "ja": "侵入テスト、ペネトレーションテスト",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Many classical musicians remain (   ) about generative composition software, appreciating its speed for sketching ideas yet fearing it may devalue human artistry.",
+        "choices": [
+          "unanimous",
+          "indifferent",
+          "complacent",
+          "ambivalent"
+        ],
+        "answer": 4,
+        "translation": "多くのクラシック音楽家は生成作曲ソフトに対して相反する感情を抱いており、アイデアの下書きの速さを評価する一方で人間の芸術性の価値を下げるのではないかと懸念している。",
+        "explanation": "ambivalent は「相反する感情を抱いた、愛憎半ばの」。評価（appreciating）と懸念（fearing）の両方を持つ文脈に完璧に合致。unanimous（満場一致の）、indifferent（無関心な）、complacent（慢心した）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambivalent",
+            "ja": "相反する感情を抱いた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "devalue",
+            "ja": "価値を下げる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "The appeals court ruled (   ) that purely machine-generated photographs lacking human creative selection cannot receive statutory copyright protection.",
+        "choices": [
+          "unequivocally",
+          "vaguely",
+          "hesitantly",
+          "casually"
+        ],
+        "answer": 1,
+        "translation": "控訴裁判所は、人間の創作的選択を欠く純粋に機械生成された写真は法定著作権保護を受けられないと明確に判決を下した。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。裁判所が断固として判断を下す文脈に最適。vaguely（曖昧に）、hesitantly（ためらいがちに）、casually（気楽に）は不適。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "statutory",
+            "ja": "法定の、法律で定められた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Although fiber-optic quantum links perform well across metro distances, satellite relays currently represent the only commercially (   ) route for transcontinental connections.",
+        "choices": [
+          "futile",
+          "viable",
+          "obsolete",
+          "erroneous"
+        ],
+        "answer": 2,
+        "translation": "光ファイバー量子リンクは都市圏距離では良好に機能するものの、大陸間接続においては衛星中継が現在唯一の商業的に実行可能な経路である。",
+        "explanation": "viable は「実行可能な、採算の取れる、存続し得る」。commercially viable（商業的に実行可能な）は極めて頻出。futile（無益な）、obsolete（時代遅れの）、erroneous（誤った）は不適。",
+        "key_vocab": [
+          {
+            "en": "viable",
+            "ja": "実行可能な、成り立つ",
+            "pos": "形容詞"
+          },
+          {
+            "en": "transcontinental",
+            "ja": "大陸横断の、大陸間の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Quantum key distribution appeals to defense ministries because any (   ) attempt to tap the optical fiber immediately disturbs the photons and alerts both endpoints.",
+        "choices": [
+          "transparent",
+          "cordial",
+          "clandestine",
+          "benevolent"
+        ],
+        "answer": 3,
+        "translation": "光ファイバーを盗聴しようとするいかなる秘密裏の試みも直ちに光子を乱して両端に警告を発するため、量子鍵配送は防衛省庁にとって魅力的である。",
+        "explanation": "clandestine は「秘密の、ひそかな、極秘の」。盗聴行為（attempt to tap）を修飾するC1重要形容詞。transparent（透明な）、cordial（心のこもった）、benevolent（慈悲深い）は不適。",
+        "key_vocab": [
+          {
+            "en": "clandestine",
+            "ja": "秘密の、ひそかな",
+            "pos": "形容詞"
+          },
+          {
+            "en": "tap",
+            "ja": "（通信回線を）盗聴する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Because volunteer water samples still required laboratory cross-checking, the watershed team (   ) attributed the spike in nitrate levels to upstream fertilizer runoff.",
+        "choices": [
+          "recklessly",
+          "arrogantly",
+          "permanently",
+          "tentatively"
+        ],
+        "answer": 4,
+        "translation": "ボランティアの水質サンプルはまだ実験室での照合を必要としていたため、流域調査チームは硝酸塩濃度の上昇を上流の肥料流出によるものだと暫定的に帰属させた。",
+        "explanation": "tentatively は「暫定的に、仮に、慎重に」。追加検証が必要な段階での仮の結論を表す学術副詞。recklessly（無謀に）、arrogantly（傲慢に）、permanently（永久に）は不適。",
+        "key_vocab": [
+          {
+            "en": "tentatively",
+            "ja": "暫定的に、仮に",
+            "pos": "副詞"
+          },
+          {
+            "en": "runoff",
+            "ja": "地表流出水",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Volunteer observations submitted through regional smartphone portals now (   ) nearly half of all verified amphibian distribution records in the national database.",
+        "choices": [
+          "account for",
+          "call off",
+          "give in to",
+          "look out for"
+        ],
+        "answer": 1,
+        "translation": "地域のスマートフォンポータル経由で提出されるボランティア観測は、今や国家データベースにおける検証済み両生類分布記録のほぼ半分を占めている。",
+        "explanation": "account for は「（割合・数量）を占める、〜を説明する」。統計や割合を述べる論文英語の定番句動詞。call off（中止する）、give in to（屈する）、look out for（警戒する）は不適。",
+        "key_vocab": [
+          {
+            "en": "account for",
+            "ja": "（割合）を占める、説明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "amphibian",
+            "ja": "両生類",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Despite hundreds of pages of technical briefs, the courtroom clash over AI training data ultimately seemed to (   ) whether statistical pattern extraction constitutes fair use.",
+        "choices": [
+          "drop off at",
+          "boil down to",
+          "make up for",
+          "run out of"
+        ],
+        "answer": 2,
+        "translation": "何百ページもの技術的準備書面にもかかわらず、AI学習データをめぐる法廷での対立は、結局のところ統計的パターン抽出がフェアユースに該当するかどうかに帰着するように思われた。",
+        "explanation": "boil down to は「結局〜に帰着する、要約すると〜になる」。複雑な議論の核心をまとめる表現。drop off at（〜に降ろす）、make up for（埋め合わせる）、run out of（切らす）は不適。",
+        "key_vocab": [
+          {
+            "en": "boil down to",
+            "ja": "結局〜に帰着する",
+            "pos": "熟語"
+          },
+          {
+            "en": "constitute",
+            "ja": "〜を構成する、〜に該当する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Before demolishing the concrete culvert downtown, city engineers spent six months meeting with shopkeepers to (   ) concerns over temporary delivery detours.",
+        "choices": [
+          "show off",
+          "turn down",
+          "iron out",
+          "break into"
+        ],
+        "answer": 3,
+        "translation": "中心街のコンクリート暗渠を撤去する前に、市の技術者たちは一時的な搬入迂回路への懸念を解消するため、商店主たちと6か月間協議を重ねた。",
+        "explanation": "iron out は「（問題・食い違い・懸念など）を解消する、解決する、円滑に整える」。着工前の実務調整の文脈にぴったり。show off（見せびらかす）、turn down（断る）、break into（押し入る）は不適。",
+        "key_vocab": [
+          {
+            "en": "iron out",
+            "ja": "（問題や懸念を）解消する、解決する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "culvert",
+            "ja": "暗渠（あんきょ）、地下排水路",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "How Quantum Physics Safeguards Secret Keys",
+        "paragraphs": [
+          "Modern online banking, medical portals, and diplomatic networks rely on mathematical encryption schemes whose security depends on computational difficulty. Specifically, standard public-key systems assume that factoring extraordinarily large integers takes conventional supercomputers centuries to complete. That assumption, however, faces a looming challenge. Physicists and computer scientists have shown that a sufficiently powerful quantum computer could run specialized algorithms capable of breaking widely used encryption in hours rather than millennia. Even though full-scale quantum machines do not yet exist, security agencies warn of 'harvest now, decrypt later' attacks, in which adversaries ( 19 ) to unlock them years from now.",
+          "One radical response is Quantum Key Distribution, or QKD, which replaces mathematical assumptions with the fundamental laws of physics. In a typical QKD link, a sender encodes a random cryptographic key into streams of individual photons—tiny particles of light—and fires them along an optical fiber to a receiver. According to quantum mechanics, merely measuring an unknown photon inevitably alters its delicate quantum state. Consequently, if an eavesdropper secretly intercepts photons along the cable and tries to measure or copy them, the intrusion introduces unmistakable statistical errors into the transmission. By comparing a small sample of their received bits over an ordinary channel, sender and receiver can detect spying instantly and ( 20 ) before any confidential message is ever sent.",
+          "Despite its theoretical elegance, QKD is far from a drop-in replacement for the global internet's security architecture. Photons gradually scatter and fade inside glass fibers, limiting direct links to roughly one hundred kilometers without trusted intermediate relay stations—each of which introduces physical security risks of its own. Moreover, QKD requires dedicated optical hardware and still needs classical authentication to confirm who sits at the opposite end of the line. For everyday web traffic, therefore, most cryptographers are simultaneously deploying post-quantum mathematical algorithms that run on existing servers, viewing QKD as ( 21 ) for ultra-sensitive financial, governmental, and energy-grid backbones."
+        ],
+        "paragraph_translations": [
+          "現代のオンラインバンキング、医療ポータル、外交ネットワークは、計算の困難さに安全性を依存する数学的暗号方式に支えられている。具体的には、標準的な公開鍵方式は、極めて大きな整数の素因数分解に従来のスーパーコンピュータでは何世紀もかかるという前提に立っている。しかしその前提は差し迫った課題に直面している。物理学者と計算機科学者は、十分に強力な量子コンピュータであれば、広く使われている暗号を何千年ではなく数時間で破る専用アルゴリズムを実行できることを示した。本格的な量子計算機はまだ存在しないものの、セキュリティ機関は「今収集し、後で復号する」攻撃――攻撃者が今日暗号化通信を記録しておき、数年後に解読する手法――を警告している。",
+          "これに対する抜本的な対応策の一つが、数学的前提を物理学の基本法則に置き換える量子鍵配送（QKD）である。典型的なQKDリンクでは、送信者がランダムな暗号鍵を個々の光子（光の微小粒子）の列に符号化し、光ファイバーを通して受信者へ送る。量子力学によれば、未知の光子を測定するだけでその繊細な量子状態は不可避的に変化する。したがって、盗聴者がケーブルの途中でひそかに光子を傍受して測定・複製しようとすると、その侵入は通信に紛れもない統計的誤差をもたらす。受信ビットの一部を通常回線で照合することで、送受信者は盗聴を即座に検知し、機密メッセージを送る前に侵害された鍵を破棄できる。",
+          "理論的な美しさにもかかわらず、QKDは世界のインターネットのセキュリティ基盤をそのまま置き換えられるものではない。光子はガラスファイバー内で徐々に散乱・減衰するため、信頼できる中間中継局なしでは直接リンクはおおむね100キロメートルに制限され、中継局自体が物理的なセキュリティリスクを生む。さらにQKDは専用の光学機器を必要とし、回線の反対側に誰がいるかを確認するための古典的認証も依然として不可欠である。そのため日常のウェブ通信では、大半の暗号学者が既存サーバーで動く耐量子計算機暗号アルゴリズムを並行導入しつつ、QKDを超機密の金融・政府・電力網基幹向けの専門的補完層とみなしている。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "store intercepted encrypted traffic today",
+              "delete archived banking records immediately",
+              "replace optical cables with copper wiring",
+              "publish public decryption keys openly"
+            ],
+            "choices_ja": [
+              "傍受した暗号化通信を今日のうちに保存しておく",
+              "保管済みの銀行記録を直ちに削除する",
+              "光ケーブルを銅線に置き換える",
+              "公開復号鍵を公に発表する"
+            ],
+            "answer": 1,
+            "explanation": "直前の 'harvest now, decrypt later' attacks（今収集し、後で復号する攻撃）の具体的説明であり、空所後の to unlock them years from now（数年後に解読するために）につながる「傍受した暗号化通信を今日保存しておく」1が正解。",
+            "key_vocab": [
+              {
+                "en": "adversary",
+                "ja": "敵対者、攻撃者",
+                "pos": "名詞"
+              },
+              {
+                "en": "looming",
+                "ja": "差し迫った、不気味に迫る",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "boost the laser intensity to hide the errors",
+              "switch immediately to unencrypted radio waves",
+              "discard the compromised key completely",
+              "charge the eavesdropper an optical access fee"
+            ],
+            "choices_ja": [
+              "誤差を隠すためにレーザー強度を上げる",
+              "直ちに暗号化なしの電波へ切り替える",
+              "侵害された鍵を完全に破棄する",
+              "盗聴者に光回線アクセス料を請求する"
+            ],
+            "answer": 3,
+            "explanation": "盗聴を検知した直後かつ 'before any confidential message is ever sent'（機密メッセージを送る前に）行う処置は「侵害された鍵を完全に破棄すること（discard the compromised key completely）」である。",
+            "key_vocab": [
+              {
+                "en": "eavesdropper",
+                "ja": "盗聴者",
+                "pos": "名詞"
+              },
+              {
+                "en": "intrusion",
+                "ja": "侵入、侵害",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "an outdated method abandoned by banks",
+              "a specialized complementary layer",
+              "a cheaper alternative to ordinary web browsers",
+              "an obstacle to building fiber-optic networks"
+            ],
+            "choices_ja": [
+              "銀行に放棄された時代遅れの手法",
+              "専門的な補完層（特化型の補強手段）",
+              "通常のウェブブラウザのより安価な代替品",
+              "光ファイバー網構築の障害"
+            ],
+            "answer": 2,
+            "explanation": "第3段落ではQKDに距離や専用機器の制約があるため日常通信には耐量子数学アルゴリズムを導入しつつ、金融・政府・電力網といった超機密基幹向けの「専門的な補完層（a specialized complementary layer）」として位置づける2が文脈に最適。",
+            "key_vocab": [
+              {
+                "en": "cryptographer",
+                "ja": "暗号学者",
+                "pos": "名詞"
+              },
+              {
+                "en": "backbone",
+                "ja": "基幹網、中枢",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Harnessing Citizen Science for Biodiversity",
+        "paragraphs": [
+          "Tracking how climate shifts and urban expansion reshape wild plant and animal populations requires observations across entire continents and across every season. Even well-funded national research institutes cannot station professional biologists in every backyard, wetland, and mountain pass simultaneously. To bridge this vast geographic gap, ecologists have increasingly enlisted citizen scientists—non-specialist volunteers who photograph insects, log spring flower blooms, or record migratory bird songs using smartphone platforms. Over the last decade, global archives such as iNaturalist and eBird have accumulated hundreds of millions of geo-tagged sightings, enabling researchers to detect subtle range shifts that ( 22 ) through institutional field surveys alone.",
+          "Still, relying on amateur observations raises legitimate methodological concerns. Volunteer participation is rarely distributed evenly across a map; urban parks, coastal resorts, and scenic trails generate dense clusters of uploads, whereas remote marshes and arid plains remain under-sampled. Enthusiasts are also naturally drawn to charismatic species like colorful butterflies or rare owls while overlooking inconspicuous beetles or drab weeds. ( 23 ), statisticians have devised sophisticated weighting models and verification workflows. Many platforms pair automated image-recognition filters with community peer review, requiring independent confirmations from experienced naturalists before an observation earns 'research-grade' status.",
+          "Beyond generating massive datasets, citizen science transforms the social fabric of conservation itself. Residents who spend weekends cataloging neighborhood pollinators or monitoring stream frogs develop sharper ecological literacy and stronger attachment to local green spaces. When city councils debate whether to pave over a seasonal meadow or dim park lighting, informed volunteers often provide both credible baseline records and compelling civic testimony. In this way, participatory monitoring does more than fill academic spreadsheets; it ( 24 ) between scientific institutions and the communities whose daily choices shape local ecosystems."
+        ],
+        "paragraph_translations": [
+          "気候変動や都市拡大が野生動植物の個体群をどう変えているかを追跡するには、大陸全体かつ全季節にわたる観測が必要である。潤沢な資金を持つ国立研究機関であっても、すべての裏庭、湿地、峠にプロの生物学者を同時に配置することはできない。この巨大な地理的空白を埋めるため、生態学者たちはスマートフォン基盤を使って昆虫を撮影し、春の開花を記録し、渡り鳥の鳴き声を録音する非専門家のボランティアである「市民科学者」の協力を強めている。過去10年間で、iNaturalistやeBirdのような国際アーカイブは数億件もの位置情報付き目撃記録を蓄積し、機関による現地調査だけでは何年も気づかれなかったであろう微細な分布域の変化を研究者が検知できるようにした。",
+          "それでも、アマチュアの観測に依存することにはもっともな方法論上の懸念が伴う。ボランティアの参加は地図上に均等に分布することはめったになく、都市公園や沿岸リゾート、景勝地の遊歩道に投稿が密集する一方、遠隔地の湿地や乾燥地帯は調査不足のまま残る。愛好家はまた、色鮮やかなチョウや希少なフクロウのような魅力的な種に自然と惹かれ、目立たない甲虫や地味な雑草を見落としがちだ。こうした偏りに対処するため、統計学者たちは洗練された重み付けモデルと検証手順を考案してきた。多くのプラットフォームは自動画像認識フィルターとコミュニティ査読を組み合わせ、熟練ナチュラリストによる独立確認を経て初めて観測記録に「研究グレード」の地位を与えている。",
+          "膨大なデータセットを生み出すだけでなく、市民科学は自然保全の社会的基盤そのものを変革する。週末に近所の送粉者を記録したり小川のカエルを観察したりする住民は、より鋭い生態学リテラシーと地域の緑地への強い愛着を育む。市議会が季節性の草地を舗装するか公園照明を落とすかを議論するとき、知見を得たボランティアは信頼できる基礎記録と説得力ある市民証言の双方を提供することが多い。このように参加型モニタリングは学術用の表計算シートを埋める以上の役割を果たし、科学機関と、日々の選択が地域生態系を形作る住民社会との間に永続的な架け橋を築いている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "would have gone unnoticed for years",
+              "had already eliminated all urban wildlife",
+              "could be solved without any field data",
+              "were deliberately hidden by park rangers"
+            ],
+            "choices_ja": [
+              "何年もの間気づかれなかったであろう",
+              "すでにすべての都市野生生物を絶滅させていた",
+              "現地データなしで解決できただろう",
+              "公園監視員によって意図的に隠されていた"
+            ],
+            "answer": 1,
+            "explanation": "プロの研究者だけでは全地域を網羅できないという前文を受け、数億件の市民記録のおかげで「機関調査だけでは何年も気づかれなかったであろう（would have gone unnoticed for years）」微細な分布変化を捉えられるようになったという1が最適。",
+            "key_vocab": [
+              {
+                "en": "enlist",
+                "ja": "〜の協力を得る、参加させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "range shift",
+                "ja": "分布域の移動・変化",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "Rather than inviting university statisticians",
+              "To compensate for such sampling biases",
+              "Because rare owls prefer crowded city parks",
+              "Despite abandoning peer review altogether"
+            ],
+            "choices_ja": [
+              "大学の統計学者を招くのではなく",
+              "こうした標本抽出の偏りを補うために",
+              "希少なフクロウは混雑した都市公園を好むため",
+              "査読を完全に放棄したにもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "前文までで地域偏在と人気種への偏り（bias）を指摘し、空所後で統計学者が重み付けモデルと検証手順を考案したと述べている。原因・目的をつなぐ2「To compensate for such sampling biases」が正解。",
+            "key_vocab": [
+              {
+                "en": "inconspicuous",
+                "ja": "目立たない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "devise",
+                "ja": "考案する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "replaces formal university biology degrees",
+              "restricts public access to municipal wetlands",
+              "discourages city councils from funding parks",
+              "builds a lasting bridge"
+            ],
+            "choices_ja": [
+              "正式な大学生物学学位に取って代わる",
+              "市の湿地帯への一般立入りを制限する",
+              "市議会が公園に予算をつけるのを妨げる",
+              "永続的な架け橋を築く"
+            ],
+            "answer": 4,
+            "explanation": "空所直後の 'between scientific institutions and the communities...' と自然に結びつくのは4「builds a lasting bridge（永続的な架け橋を築く）」。",
+            "key_vocab": [
+              {
+                "en": "civic",
+                "ja": "市民の、市政の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "participatory",
+                "ja": "参加型の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Daylighting Buried Rivers in Modern Cities",
+        "paragraphs": [
+          "Beneath the asphalt avenues and crowded shopping arcades of many major cities flow forgotten rivers. During the nineteenth and twentieth centuries, rapid industrialization and public-health fears prompted municipal engineers to enclose urban streams inside underground concrete culverts. Burying waterways freed valuable surface land for multi-lane highways, railway yards, and parking lots while hiding sewage-tainted water and foul summer odors from view. Yet as extreme downpours intensify under climate change, those rigid subterranean pipes have revealed a dangerous structural flaw: once storm runoff exceeds a culvert's fixed capacity, water backs up rapidly, inundating residential basements, electrical substations, and transit tunnels with little warning.",
+          "In response, urban planners from Seoul to Zurich and Seattle have embraced 'daylighting'—uncovering buried streams and restoring meandering, vegetated riverbanks. Perhaps the most celebrated milestone is Seoul's Cheonggyecheon project, where authorities dismantled a deteriorating elevated expressway in 2005 to expose nearly six kilometers of flowing stream bordered by native sedges, stepping stones, and pedestrian walkways. Beyond improving stormwater drainage and lowering local air pollution, daylighted channels measurably cool surrounding districts by up to three degrees Celsius during humid summer afternoons and reintroduce aquatic insects, kingfishers, and migratory fish to dense downtown cores.",
+          "Nevertheless, renaturalizing an urban river is rarely as straightforward as removing concrete slabs. Excavating beneath historic streets requires carefully rerouting dense tangles of gas mains, subway conduits, storm sewers, and fiber-optic cables at enormous capital expense while minimizing disruption to nearby merchants. Furthermore, newly created waterfront parks often trigger 'green gentrification': as scenic riverfronts attract luxury apartments and trendy cafes, soaring rents and property taxes can displace the working-class residents and small family workshops that long occupied the neighborhood. Without parallel safeguards such as rent stabilization or community land trusts, ecological restoration risks deepening urban inequality.",
+          "Forward-thinking municipalities now treat river daylighting as an integrated social and engineering undertaking rather than a purely aesthetic makeover. By pairing terraced floodplains that safely absorb seasonal surges with durable affordable housing commitments and resident-led watershed councils, cities can unlock buried waterways as resilient civic corridors that serve both ecological recovery and everyday neighborhood life."
+        ],
+        "paragraph_translations": [
+          "多くの大都市のアスファルト大通りや賑やかな商店街の下には、忘れられた川が流れている。19世紀から20世紀にかけて、急速な工業化と公衆衛生上の懸念から、市の土木技術者は都市の河川を地下のコンクリート暗渠に封じ込めた。水路を埋設することで多車線の高速道路や鉄道操車場、駐車場のための貴重な地上用地が確保され、下水で汚れた水や夏の悪臭も視界から隠された。しかし気候変動のもとで極端な豪雨が激化するにつれ、そうした硬直的な地下管は危険な構造的欠陥を露呈した。雨水流出が暗渠の固定容量を超えると、水は急速に逆流し、ほとんど前触れもなく住宅の地下室や変電所、交通トンネルを浸水させるのである。",
+          "これに対し、ソウルからチューリッヒ、シアトルに至る都市計画家たちは「デイライティング（開渠化）」――埋設河川を掘り起こし、蛇行する植生豊かな川岸を再生する手法――を取り入れている。おそらく最も有名な節目がソウルの清渓川プロジェクトであり、当局は2005年に老朽化した高架高速道路を撤去し、在来のスゲ類や飛び石、遊歩道に縁取られた約6キロメートルの水流を蘇らせた。雨水排水の改善と局地的な大気汚染低減に加え、開渠化された水路は蒸し暑い夏の午後に周辺地区を最大摂氏3度冷却し、過密な都心部に水生昆虫やカワセミ、回遊魚を呼び戻している。",
+          "それにもかかわらず、都市河川の自然再生はコンクリート板を剥がすほど単純なことはめったにない。歴史ある街路の下を掘削するには、近隣商店への支障を最小限に抑えつつ、密集して絡み合ったガス本管、地下鉄配管、雨水下水道、光ファイバーケーブルを莫大な資本費用で慎重に移設する必要がある。さらに、新設された水辺公園はしばしば「グリーン・ジェントリフィケーション」を引き起こす。景観のよい川辺が高級マンションや流行のカフェを引き寄せるにつれ、高騰する家賃と固定資産税が長年その地区に暮らしてきた労働者階級の住民や家族経営の小規模工房を追い出しかねないのだ。家賃安定策やコミュニティ・ランド・トラストのような並行対策がなければ、生態系再生は都市格差を広げる恐れがある。",
+          "先進的な自治体は現在、河川の開渠化を単なる景観刷新ではなく、社会と工学を統合した事業として位置づけている。季節の増水を安全に吸収する段々状の氾濫原を、永続的で手頃な住宅供給の確約や住民参加型の流域協議会と組み合わせることで、都市は埋設水路を生態系回復と日常の地域生活の双方に資する強靭な市民回廊として蘇らせることができる。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What major problem with underground concrete culverts has become evident in recent years?",
+            "question_ja": "近年、地下コンクリート暗渠のどのような大きな問題が明らかになっていますか。",
+            "choices": [
+              "They cool downtown streets too rapidly during winter months.",
+              "They cannot handle extreme rainfall, causing sudden urban flooding.",
+              "They prevent municipalities from building elevated highways above them.",
+              "They attract too many aquatic birds into subway tunnels."
+            ],
+            "choices_ja": [
+              "冬期に都心の街路を冷やしすぎてしまうこと。",
+              "極端な豪雨に対応できず突発的な都市洪水を招くこと。",
+              "自治体がその上に高架高速道路を建設するのを妨げること。",
+              "地下鉄トンネル内に水鳥を過剰に引き寄せてしまうこと。"
+            ],
+            "answer": 2,
+            "explanation": "第1段落の 'once storm runoff exceeds a culvert's fixed capacity, water backs up rapidly, inundating basements and transit tunnels with little warning.' が根拠。",
+            "evidence": "Paragraph 1: 'once storm runoff exceeds a culvert's fixed capacity, water backs up rapidly, inundating basements and transit tunnels with little warning.'",
+            "key_vocab": [
+              {
+                "en": "inundate",
+                "ja": "浸水させる、氾濫させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "subterranean",
+                "ja": "地下の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the third paragraph, what is 'green gentrification'?",
+            "question_ja": "第3段落によると、「グリーン・ジェントリフィケーション」とは何ですか。",
+            "choices": [
+              "The high engineering cost of relocating underground utility pipes",
+              "The spread of invasive riverside weeds into downtown apartments",
+              "The displacement of existing lower-income residents due to rising rents near new parks",
+              "The replacement of waterfront cafes with industrial concrete workshops"
+            ],
+            "choices_ja": [
+              "地下インフラ配管を移設するための高額な工事費",
+              "都心マンションへの外来川岸雑草の拡散",
+              "新設公園付近の家賃高騰による既存の低所得住民の立ち退き・流出",
+              "水辺のカフェを工業用コンクリート工房に置き換えること"
+            ],
+            "answer": 3,
+            "explanation": "第3段落に 'as scenic riverfronts attract luxury apartments and trendy cafes, soaring rents can displace the working-class residents and small workshops' と説明されている。",
+            "evidence": "Paragraph 3: 'as scenic riverfronts attract luxury apartments and trendy cafes, soaring rents can displace the working-class residents and small workshops'",
+            "key_vocab": [
+              {
+                "en": "gentrification",
+                "ja": "高級化（に伴う元住民の流出）",
+                "pos": "名詞"
+              },
+              {
+                "en": "reroute",
+                "ja": "経路を変更する、移設する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What approach does the author recommend in the final paragraph?",
+            "question_ja": "最終段落で筆者はどのようなアプローチを推奨していますか。",
+            "choices": [
+              "Combining flood-resilient river engineering with housing protections and resident input",
+              "Focusing exclusively on aesthetic landscaping to attract commercial developers",
+              "Keeping historic downtown streams underground while restoring rural rivers only",
+              "Replacing pedestrian walkways with concrete walls to reduce upkeep expenses"
+            ],
+            "choices_ja": [
+              "洪水耐性のある河川工学を住宅保護と住民参画と組み合わせること",
+              "商業開発業者を惹きつけるため景観美化の造園のみに集中すること",
+              "歴史的都心部の河川は地下に残し農村部の川のみを再生すること",
+              "維持費を下げるため遊歩道をコンクリート壁に置き換えること"
+            ],
+            "answer": 1,
+            "explanation": "第4段落の 'pairing terraced floodplains that safely absorb seasonal surges with affordable housing commitments and resident-led watershed councils' が根拠。",
+            "evidence": "Paragraph 4: 'pairing terraced floodplains that safely absorb seasonal surges with affordable housing commitments and resident-led watershed councils'",
+            "key_vocab": [
+              {
+                "en": "floodplain",
+                "ja": "氾濫原",
+                "pos": "名詞"
+              },
+              {
+                "en": "undertaking",
+                "ja": "事業、企て",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Generative AI and the Crossroads of Copyright Law",
+        "paragraphs": [
+          "For more than three centuries, copyright law has rested on a straightforward social bargain: grant human creators temporary exclusive control over their writings, compositions, and visual art so they can earn a livelihood, and society reaps a richer cultural commons in return. The sudden rise of generative artificial intelligence—systems capable of producing persuasive essays, orchestral scores, and photorealistic illustrations in seconds—has strained every pillar of that legal framework. Courts, legislatures, and creative guilds across the globe now confront two interlocking questions: whether training AI models on copyrighted material without explicit permission violates intellectual property rights, and whether works produced with AI assistance qualify for copyright protection themselves.",
+          "The training controversy hinges on the boundary between learning and copying. AI developers contend that neural networks do not store intact books or paintings like a digital photocopy machine; instead, they ingest billions of tokens and pixels to infer abstract statistical relationships—grammar, lighting, harmony, and composition—much as a human art student studies masters in a museum before painting an original canvas. Under American legal doctrine, developers argue this process constitutes 'transformative fair use,' creating wholly new tools that do not simply substitute for a specific source work. Publishers, novelists, and visual artists counter that commercial AI models directly compete in the same licensing markets as the creators whose portfolios built them, occasionally reproducing recognizable passages or signature artistic styles without attribution or compensation.",
+          "Jurisdictions have diverged sharply in how they balance innovation against creator rights. Japan amended its copyright statute in 2018 to create one of the world's most permissive data-analysis exceptions, allowing machine-learning training on publicly accessible works provided it does not 'unreasonably prejudice the interests' of copyright holders—a caveat regulators are now clarifying as generative outputs rival commercial illustration. By contrast, the European Union's AI Act obliges general-purpose model providers to publish detailed summaries of their training corpora and to honor machine-readable opt-out signals posted by rightsholders. Meanwhile, in the United States, dozens of high-profile lawsuits filed by newspapers, record labels, and authors continue to test how traditional fair-use standards apply to commercial AI.",
+          "Equally contentious is the question of authorship for AI-assisted outputs. Both the U.S. Copyright Office and courts in several European nations have generally maintained that copyright protects only 'human authorship,' refusing registration for images produced solely from brief text prompts. Yet real-world creative workflows rarely fall into neat extremes. A film designer who spends weeks iterating prompts, repainting lighting layers by hand, and editing an AI-generated draft exercises substantial human judgment—leaving examiners to decide precisely how much human intervention suffices to merit legal protection.",
+          "Looking ahead, many legal economists believe courtroom victories alone will not resolve the stalemate. Instead, they anticipate the emergence of collective licensing regimes similar to music performing-rights societies, paired with transparent technical standards for provenance tagging and dataset disclosure. If structured equitably, such mechanisms could allow AI research to advance responsibly while ensuring that human authors, journalists, and artists share fairly in the economic value their work continues to sustain."
+        ],
+        "paragraph_translations": [
+          "3世紀以上にわたり、著作権法は明快な社会的取引に立脚してきた。人間の創作者に文章・楽曲・視覚芸術に対する一時的な排他的管理権を与えて生計を立てられるようにし、見返りに社会全体がより豊かな文化共有財産を得るという仕組みである。説得力あるエッセイやオーケストラ譜、写真のように精巧なイラストを数秒で生み出せる生成AIの急台頭は、その法的枠組みのあらゆる柱に負荷をかけている。世界中の裁判所、立法府、創作者団体は今、相互に絡み合う2つの問いに直面している。明示的許諾なしに著作物でAIモデルを学習させることは知的財産権の侵害か、そしてAIの支援を受けて作られた作品は著作権保護の対象となり得るのかという問いである。",
+          "学習をめぐる論争は「学習」と「複製」の境界線にかかっている。AI開発者は、ニューラルネットワークはデジタル複写機のように本や絵画をそのまま保存するのではなく、人間の美術学生がオリジナル作品を描く前に美術館で巨匠を学ぶのと同様に、何十億ものトークンやピクセルを取り込んで文法・光・和声・構図といった抽象的な統計関係を推論しているのだと主張する。米国の法理のもとで開発者らは、この過程は特定の元作品の単なる代替ではなく全く新しい道具を生む「変容的フェアユース」に当たると論じる。これに対し出版社、小説家、視覚芸術家は、商用AIモデルは自らの作品群を土台としながら同じライセンス市場で創作者と直接競合しており、時にクレジットや対価なしに判別可能な文章や独自の作風を再現していると反論する。",
+          "革新と創作者の権利をどう均衡させるかについて、各法域の対応は大きく分かれている。日本は2018年に著作権法を改正し、著作権者の利益を「不当に害する」場合を除き公開著作物での機械学習を認める世界屈指の寛容なデータ解析例外を設けたが、生成物が商業イラストと競合するにつれ当局はこの但し書きの解釈を明確化しつつある。対照的に欧州連合のAI法は、汎用モデル提供者に対し学習コーパスの詳細な要約公表と、権利者が掲示した機械可読なオプトアウト信号の尊重を義務付けている。一方米国では、新聞社・レコード会社・作家が起こした数十件の注目訴訟が、従来のフェアユース基準が商用AIにどう適用されるかを検証し続けている。",
+          "同様に議論が分かれるのがAI支援生成物の著作者性である。米国著作権局および欧州複数国の裁判所は概して、著作権は「人間の創作性」のみを保護するとの立場を維持し、短いテキストプロンプトだけで作られた画像の登録を拒否してきた。しかし実際の創作工程はきれいな両極端に収まることはめったにない。何週間もプロンプトを反復調整し、光の層を手描きで修正し、AI生成の下書きを編集する映画デザイナーは相当な人間的判断を行使しており、審査官は法的保護に値する人間的関与の境界線をどこに引くか判断を迫られている。",
+          "将来を見据えると、法廷での勝敗だけではこの膠着状態は解決しないとする法経済学者が多い。代わりに彼らは、音楽著作権管理団体に似た集中許諾制度の登場と、来歴タグ付けやデータセット開示の透明な技術標準の組み合わせを予測している。公正に設計されれば、こうした仕組みはAI研究の責任ある進展を可能にしつつ、人間の作家・ジャーナリスト・芸術家が自らの作品が支え続ける経済的価値を公平に分かち合えるようにするだろう。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "How do AI developers justify training models on copyrighted works in the second paragraph?",
+            "question_ja": "第2段落で、AI開発者は著作物を使ってモデルを学習させることをどのように正当化していますか。",
+            "choices": [
+              "They claim models only analyze works whose copyrights expired centuries ago.",
+              "They argue models extract abstract patterns much like human students studying art.",
+              "They state that neural networks automatically pay royalties to every original author.",
+              "They insist that copyright law applies only to printed books and not digital files."
+            ],
+            "choices_ja": [
+              "モデルは何世紀も前に著作権が切れた作品のみを分析していると主張する。",
+              "モデルは美術を学ぶ人間の学生と同様に抽象的パターンを抽出していると論じる。",
+              "ニューラルネットワークがすべての原作者に自動でロイヤリティを支払うと述べる。",
+              "著作権法は印刷書籍のみに適用されデジタルファイルには適用されないと主張する。"
+            ],
+            "answer": 2,
+            "explanation": "第2段落に 'they ingest billions of tokens and pixels to infer abstract statistical relationships... much as a human art student studies masters in a museum' とある。",
+            "evidence": "Paragraph 2: 'infer abstract statistical relationships... much as a human art student studies masters in a museum before painting an original canvas.'",
+            "key_vocab": [
+              {
+                "en": "transformative",
+                "ja": "変容的な、革新的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "attribution",
+                "ja": "帰属表示、クレジット表記",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "How does the European Union's regulatory approach in the third paragraph differ from Japan's 2018 amendment?",
+            "question_ja": "第3段落にある欧州連合の規制アプローチは、日本の2018年法改正とどのように異なりますか。",
+            "choices": [
+              "The EU requires training dataset summaries and compliance with rightsholder opt-outs.",
+              "The EU completely bans machine learning on all publicly available texts.",
+              "Japan obliges every AI startup to pay flat monthly fees to European newspapers.",
+              "Japan refuses to allow any machine learning on works created after 2018."
+            ],
+            "choices_ja": [
+              "EUは学習データセット要約の公表と権利者のオプトアウト尊重を義務付けている。",
+              "EUはすべての公開テキストでの機械学習を完全に禁止している。",
+              "日本はすべてのAIスタートアップに欧州新聞社への定額月謝支払いを課している。",
+              "日本は2018年以降に作られた作品での機械学習を一切認めていない。"
+            ],
+            "answer": 1,
+            "explanation": "第3段落に 'the European Union's AI Act obliges general-purpose model providers to publish detailed summaries of their training corpora and to honor machine-readable opt-out signals posted by rightsholders' とある。",
+            "evidence": "Paragraph 3: 'obliges general-purpose model providers to publish detailed summaries of their training corpora and to honor machine-readable opt-out signals'",
+            "key_vocab": [
+              {
+                "en": "permissive",
+                "ja": "寛容な、許容的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "caveat",
+                "ja": "但し書き、警告条件",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "Why does determining copyright eligibility for AI-assisted works remain difficult according to the fourth paragraph?",
+            "question_ja": "第4段落によると、AI支援作品の著作権適格性を判断するのが依然として難しいのはなぜですか。",
+            "choices": [
+              "Film designers are forbidden from registering any digital images in the United States.",
+              "Text prompts are legally classified as musical scores rather than writings.",
+              "Hybrid creative workflows blur the line on how much human input is enough.",
+              "European courts have granted full copyright to works created with zero human edits."
+            ],
+            "choices_ja": [
+              "映画デザイナーは米国でいかなるデジタル画像も登録することを禁じられているから。",
+              "テキストプロンプトが文章ではなく楽譜として法的に分類されているから。",
+              "人間とAIの混成制作工程により十分な人間的関与の境界が曖昧になるから。",
+              "欧州の裁判所が人間の編集ゼロで作られた作品に完全な著作権を認めたから。"
+            ],
+            "answer": 3,
+            "explanation": "第4段落の 'real-world creative workflows rarely fall into neat extremes... leaving examiners to decide precisely how much human intervention suffices to merit legal protection.' が根拠。",
+            "evidence": "Paragraph 4: 'leaving examiners to decide precisely how much human intervention suffices to merit legal protection.'",
+            "key_vocab": [
+              {
+                "en": "contentious",
+                "ja": "議論を呼ぶ、論争的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "suffice",
+                "ja": "十分である",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What long-term path forward do many legal economists envision in the final paragraph?",
+            "question_ja": "最終段落で、多くの法経済学者はどのような長期的解決策を思い描いていますか。",
+            "choices": [
+              "Abolishing copyright protection for all digital media worldwide",
+              "Relying exclusively on individual courtroom victories to set industry norms",
+              "Prohibiting collective licensing bodies from working with technology firms",
+              "Building collective licensing systems alongside provenance and disclosure standards"
+            ],
+            "choices_ja": [
+              "世界中のすべてのデジタルメディアに対する著作権保護を廃止すること",
+              "業界規範を定めるために個別の法廷勝利のみに依存すること",
+              "集中許諾団体がテクノロジー企業と協働するのを禁じること",
+              "来歴表示や開示基準と並行して集中許諾制度を構築すること"
+            ],
+            "answer": 4,
+            "explanation": "最終段落の 'the emergence of collective licensing regimes similar to music performing-rights societies, paired with transparent technical standards for provenance tagging and dataset disclosure' が直接の根拠。",
+            "evidence": "Paragraph 5: 'collective licensing regimes... paired with transparent technical standards for provenance tagging and dataset disclosure.'",
+            "key_vocab": [
+              {
+                "en": "stalemate",
+                "ja": "膠着状態、行き詰まり",
+                "pos": "名詞"
+              },
+              {
+                "en": "provenance",
+                "ja": "来歴、出所",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Academic publishing is undergoing a major structural shift toward open-access journals, which allow anyone with an internet connection to read and download peer-reviewed research articles completely free of charge. Traditionally, commercial scientific publishers locked newly published papers behind expensive institutional subscriptions that only wealthy research universities and major corporate laboratories could comfortably afford to maintain year after year.",
+        "Supporters contend that open access accelerates scientific discovery and promotes social fairness. Because taxpayers fund a large proportion of university research through national public grants, citizens, clinicians, municipal policymakers, and independent scholars in developing nations should not encounter paywalls when consulting vital medical or environmental findings. Bibliometric studies also indicate that freely available papers attract broader international readership and faster citations, helping multidisciplinary teams build rapidly upon recent experimental breakthroughs.",
+        "However, the transition has introduced unexpected financial pressures on researchers themselves. To cover professional editing, archiving, and server expenses without subscription income, many prominent open-access journals now charge authors steep article-processing fees running into several thousand dollars per accepted paper. Consequently, early-career academics and scientists at underfunded regional institutions often struggle to publish in prestigious venues, while opportunistic 'predatory' journals exploit the author-pays model by accepting substandard manuscripts with minimal peer review."
+      ],
+      "source_translations": [
+        "学術出版は、インターネット接続さえあれば誰でも査読済み研究論文を完全に無料で閲覧・ダウンロードできるオープンアクセス誌への大きな構造転換を遂げつつある。従来、商業科学出版社は富裕な研究大学や大手企業研究所しか毎年維持できない高額な機関購読契約の背後に新刊論文を閉じ込めていた。",
+        "支持派は、オープンアクセスが科学的発見を加速させ社会的公正を促進すると主張する。大学研究の大きな割合は国の公的助成金を通じて納税者が出資しているため、市民や臨床医、自治体の政策立案者、発展途上国の独立研究者が重要な医療・環境知見を参照する際に課金壁に阻まれるべきではないというのだ。計量書誌学の研究も、無料で読める論文はより広い国際読者層と迅速な引用を獲得し、学際的チームが最新の実験成果を素早く発展させる助けになることを示している。",
+        "しかし、この移行は研究者自身に予期せぬ経済的負担をもたらしている。購読収入なしに専門編集・アーカイブ・サーバー費を賄うため、多くの著名なオープンアクセス誌は現在、受理論文1本あたり数千ドルに及ぶ高額な論文掲載料を著者に請求する。その結果、若手研究者や資金の乏しい地方機関の科学者は有力誌への掲載に苦労する一方、便乗的な「ハゲタカ」誌が著者負担モデルを悪用し、最小限の査読で低水準の原稿を受理する問題が生じている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "学術出版は高額な機関購読型から誰でも無料で読めるオープンアクセス誌へと移行しつつある。",
+          "keywords": [
+            "open-access",
+            "free",
+            "subscriptions"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "公的資金研究への公平なアクセスを実現し、読者層拡大や迅速な引用により研究発展を促す利点がある。",
+          "keywords": [
+            "fairness",
+            "taxpayers",
+            "citations"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "高額な著者掲載料が資金の少ない研究者の障壁となり、粗悪な査読を行うハゲタカ誌の横行も招いている。",
+          "keywords": [
+            "fees",
+            "underfunded",
+            "predatory"
+          ]
+        }
+      ],
+      "model_answer": "Scholarly publishing is steadily moving from costly subscription journals to open-access platforms offering free articles worldwide. Advocates argue this model ensures fair access to publicly financed studies while broadening global readership and accelerating scientific progress. Nevertheless, high publication charges imposed on authors disadvantage researchers with modest budgets. Moreover, author-funded revenue encourages dishonest publishers to approve low-quality papers without rigorous scholarly screening.",
+      "model_answer_ja": "学術出版は高額な購読誌から世界中で論文を無料提供するオープンアクセス基盤へと着実に移行している。推進派は、このモデルが公的資金研究への公正なアクセスを保証し、国際読者層を広げて科学の進歩を加速させると主張する。それでも著者に課される高額な掲載料は予算の限られた研究者に不利に働く。さらに著者負担の収益構造は、不誠実な出版社が厳格な学術審査なしに低品質論文を承認する事態を招いている。",
+      "explanation": "【要約の構成ポイント】第1段落（購読型から無料オープンアクセスへの移行）→第2段落（公的資金研究の公平性＋国際読者・進歩加速）→第3段落（高額掲載料による予算不足研究者の不利益＋ハゲタカ誌の審査甘さ）の3段落構成を63語で凝縮した。'expensive institutional subscriptions'→'costly subscription journals'、'steep article-processing fees'→'high publication charges'、'predatory journals'→'dishonest publishers' と自然に言い換え、原文の5語連続コピーをゼロに抑えている。",
+      "useful_expressions": [
+        {
+          "en": "move from ... to ...",
+          "ja": "〜から…へと移行する"
+        },
+        {
+          "en": "ensure fair access to ...",
+          "ja": "〜への公正なアクセスを保証する"
+        },
+        {
+          "en": "disadvantage ... with modest budgets",
+          "ja": "予算の限られた〜に不利に働く"
+        },
+        {
+          "en": "without rigorous scholarly screening",
+          "ja": "厳格な学術審査なしに"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should works generated entirely by artificial intelligence be eligible for copyright protection?",
+      "topic_ja": "人工知能によって完全に生成された作品も、著作権保護の対象とすべきか。",
+      "points": [
+        "Human creativity",
+        "Technological innovation",
+        "Economic fairness",
+        "Legal enforcement"
+      ],
+      "model_answer_agree": "I believe works generated entirely by artificial intelligence should be eligible for limited copyright protection. Updating intellectual property rules is vital as creative industries adopt automated tools.\n\nFirst, granting protection encourages technological innovation. Developing and training sophisticated generative systems requires substantial investment in computing infrastructure and specialized engineering. Without legal safeguards for the resulting commercial assets, firms may hesitate to fund groundbreaking research in design, gaming, and medical visualization.\n\nSecond, clear ownership simplifies legal enforcement. When AI outputs automatically enter the public domain, businesses face uncertainty over whether competitors can copy costly digital assets overnight. Establishing defined rights—perhaps with shorter durations than human works—would provide predictable legal standards for global markets.\n\nIn conclusion, extending carefully tailored copyright rules to AI-generated content fosters innovation and brings much-needed legal clarity to emerging digital industries.",
+      "model_answer_agree_ja": "私は、人工知能によって完全に生成された作品も限定的な著作権保護の対象とすべきだと考えます。創作産業が自動化ツールを取り入れる中、知的財産ルールの更新は不可欠です。\n\n第一に、保護を認めることは技術革新を促します。高度な生成システムの開発と学習には、計算基盤と専門工学への多額の投資が必要です。生み出された商業資産に法的保護がなければ、企業はデザインやゲーム、医療可視化における画期的な研究への資金投入をためらうかもしれません。\n\n第二に、明確な所有権は法執行を簡素化します。AI生成物が自動的にパブリックドメインに入ると、企業は競合他社が高額なデジタル資産を一夜にして複製できるのではないかという不確実性に直面します。人間作品より短い期間で明確な権利を定めれば、国際市場に予測可能な法的基準を提供できます。\n\n結論として、慎重に設計された著作権ルールをAI生成コンテンツへ適用することは、革新を育み新興デジタル産業に不可欠な法的明確性をもたらします。",
+      "model_answer_disagree": "I do not think works generated entirely by artificial intelligence should be eligible for copyright protection. Intellectual property law was created to reward human effort, not automated output.\n\nFirst, restricting copyright protects human creativity. Authors, composers, and illustrators invest years honing original skills and personal vision. Allowing companies to claim exclusive monopolies over millions of instantaneously generated files would flood markets and undermine incentives for genuine human artistry.\n\nSecond, excluding purely automated works promotes economic fairness. Generative models already rely heavily on vast collections of human-created texts and images for training. Granting corporations copyright over synthetic outputs derived from that collective cultural heritage would unfairly concentrate profits while leaving original creators uncompensated.\n\nTherefore, copyright protection should remain strictly reserved for works demonstrating meaningful human authorship, preserving both artistic vitality and economic justice.",
+      "model_answer_disagree_ja": "私は、人工知能によって完全に生成された作品を著作権保護の対象にすべきだとは思いません。知的財産法は自動出力ではなく人間の努力に報いるために作られたものです。\n\n第一に、著作権を限定することは人間の創造性を守ります。作家や作曲家、イラストレーターは何年もかけて独自の技術と表現力を磨きます。企業が瞬時に大量生成されたファイルに排他的独占権を主張できるようにすれば、市場が溢れ真の人間の芸術性への意欲が損なわれます。\n\n第二に、純粋な自動生成物を除外することは経済的公正を促進します。生成モデルはすでに学習のため膨大な人間制作の文章や画像に大きく依存しています。その集合的な文化遺産から生まれた合成出力に企業著作権を与えれば、原作者が無報酬のまま利益が不公正に集中します。\n\nしたがって、著作権保護は意味のある人間的創作性を示す作品に厳格に限定し、芸術的活力と経済的正義の双方を守るべきです。",
+      "explanation": "【構成と論点のコツ】賛成側では Technological innovation（計算基盤・開発投資へのインセンティブ）と Legal enforcement（権利明確化による市場の予見可能性、期間短縮案などの具体策）を採用。反対側では Human creativity（長年の研鑽と大量生成による市場氾濫防止）と Economic fairness（学習元となった人間の文化遺産との公平性）を用いて120〜150語の4段落にまとめている。",
+      "useful_expressions": [
+        {
+          "en": "Updating ... rules is vital as ...",
+          "ja": "〜するにつれ…のルールを更新することは不可欠である"
+        },
+        {
+          "en": "Without legal safeguards for ..., firms may hesitate to ...",
+          "ja": "〜への法的保護がなければ、企業は…をためらうかもしれない"
+        },
+        {
+          "en": "was created to reward ..., not ...",
+          "ja": "…ではなく〜に報いるために作られた"
+        },
+        {
+          "en": "remain strictly reserved for ...",
+          "ja": "〜に厳格に限定されたままである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Morales, our citizen-science frog survey received over six hundred audio clips this spring, which is double last year's count.",
+            "ja": "モラレス博士、今春の市民科学カエル調査では600件以上の音声クリップが集まりました。昨年の2倍です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's wonderful, Leo, though I noticed quite a few recordings from the downtown pond have loud traffic humming in the background.",
+            "ja": "素晴らしいわね、レオ。ただ中心街の池からの録音には背景に大きな交通騒音が入っているものが結構あるのに気づいたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right—our automated call classifier flagged about eighty clips as uncertain because of that.",
+            "ja": "ええ、そのせいで自動鳴き声分類器が約80件を不確実と判定しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let's ask our three senior biology interns to verify those eighty clips manually before we publish the seasonal map.",
+            "ja": "季節分布図を公表する前に、上級生物学インターン3人にその80件を手作業で検証してもらいましょう。"
+          }
+        ],
+        "question": "Why will the biology interns listen to eighty audio recordings?",
+        "question_ja": "生物学インターンが80件の音声録音を聞くのはなぜですか。",
+        "choices": [
+          "To confirm frog calls that background noise made hard to classify",
+          "To delete duplicate submissions uploaded from last spring",
+          "To record clearer sample clips at the downtown pond",
+          "To train citizen volunteers on how to hold their smartphones"
+        ],
+        "choices_ja": [
+          "背景騒音で分類が難しかったカエルの鳴き声を確認するため",
+          "昨春にアップロードされた重複投稿を削除するため",
+          "中心街の池でより鮮明なサンプル音声を録音するため",
+          "市民ボランティアにスマートフォンの持ち方を指導するため"
+        ],
+        "answer": 1,
+        "explanation": "交通騒音のせいで自動分類器が80件を不確実と判定したため、インターンに手作業で検証（verify those eighty clips manually）してもらう。",
+        "key_vocab": [
+          {
+            "en": "flag",
+            "ja": "（要確認などの）印を付ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "manually",
+            "ja": "手作業で、手動で",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did the river-restoration committee approve the pedestrian footbridge near Mill Street?",
+            "ja": "河川再生委員会はミル通り近くの歩行者用連絡橋を承認した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They liked the timber design, but the civil engineer pointed out that the central support pillar would trap floating branches during autumn floods.",
+            "ja": "木造デザインは好評だったんだけど、土木技師が中央の支柱が秋の増水時に流木を引っかけてしまうって指摘したんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So are we scrapping the bridge altogether?",
+            "ja": "じゃあ橋の計画そのものを白紙にするの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not at all. The architects are redesigning it as a single-span arch anchored on both banks so nothing obstructs the water channel.",
+            "ja": "いや全然。建築家たちが水路を一切遮らないよう、両岸に固定する単径間アーチ橋に設計し直しているよ。"
+          }
+        ],
+        "question": "Why is the footbridge being redesigned?",
+        "question_ja": "歩行者用橋が設計し直されているのはなぜですか。",
+        "choices": [
+          "Timber materials proved too expensive for the city budget.",
+          "The original pillar design risked blocking floodwater debris.",
+          "Shopkeepers on Mill Street opposed having a pedestrian crossing.",
+          "The river banks were too narrow to support an arch structure."
+        ],
+        "choices_ja": [
+          "木材が市予算には高すぎることが分かったから。",
+          "元の支柱設計では増水時の流木などを詰まらせる恐れがあったから。",
+          "ミル通りの商店主が歩行者用橋の設置に反対したから。",
+          "川岸が狭すぎてアーチ構造を支えられなかったから。"
+        ],
+        "answer": 2,
+        "explanation": "男性が 'the central support pillar would trap floating branches during autumn floods' と述べており、水路を遮らない単径間アーチへ設計変更中。",
+        "key_vocab": [
+          {
+            "en": "scrap",
+            "ja": "（計画などを）白紙撤回する、廃棄する",
+            "pos": "動詞"
+          },
+          {
+            "en": "obstruct",
+            "ja": "妨げる、塞ぐ",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, our marketing team wants to use a generative image tool for the background banners of next month's book fair.",
+            "ja": "クレア、マーケティングチームが来月のブックフェアの背景バナーに画像生成ツールを使いたいと言っているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hold on—remember our publisher guild pledge? We promised readers that all promotional artwork would either credit human illustrators or carry a clear AI disclosure label.",
+            "ja": "ちょっと待って、出版社組合の誓約を覚えている？販促アートワークはすべて人間のイラストレーターを明記するか、明確なAI使用表示ラベルを付けるって読者に約束したわよね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good catch. Actually, our graphic artist already drafted two watercolor concepts last week, so we might not even need generated images.",
+            "ja": "よく気づいてくれた。実はうちのグラフィック担当者が先週すでに水彩画の案を2つ描いてくれていたから、生成画像は要らないかもしれないな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let's review her sketches this afternoon. Using original artwork will also save us any legal headaches.",
+            "ja": "今日の午後に彼女のスケッチを見ましょう。オリジナル作品を使えば法的な頭痛の種も避けられるわ。"
+          }
+        ],
+        "question": "What will the speakers probably do this afternoon?",
+        "question_ja": "話し手たちは今日の午後、おそらく何をしますか。",
+        "choices": [
+          "Draft a new AI disclosure policy for the publisher guild",
+          "Generate several banner options using new image software",
+          "Look over the watercolor drafts made by their graphic artist",
+          "Postpone next month's book fair to resolve legal issues"
+        ],
+        "choices_ja": [
+          "出版社組合向けの新しいAI開示方針を起草する",
+          "新しい画像ソフトを使ってバナー案をいくつか生成する",
+          "グラフィック担当者が描いた水彩画の下絵を確認する",
+          "法的問題を解決するため来月のブックフェアを延期する"
+        ],
+        "answer": 3,
+        "explanation": "女性が 'Let's review her sketches this afternoon.' と提案しており、グラフィック担当者の水彩画案を確認する流れになっている。",
+        "key_vocab": [
+          {
+            "en": "pledge",
+            "ja": "誓約、公約",
+            "pos": "名詞"
+          },
+          {
+            "en": "disclosure",
+            "ja": "開示、公表",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, how did the quantum key link test between the main bank branch and the suburban data center go?",
+            "ja": "ケン、銀行本店と郊外データセンター間の量子鍵リンク試験はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Mixed news. The photon receiver worked smoothly at night, when the fiber temperature stayed stable, but error rates crept up around midday.",
+            "ja": "一長一短だったよ。ファイバー温度が安定した夜間は光子受信機が順調に動いたけど、正午頃にエラー率がじわじわ上がったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—isn't the cable buried underground?",
+            "ja": "待って、ケーブルは地下に埋設されていなかった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Most of it is, except a two-kilometer stretch strapped along the steel railway bridge, where direct sunlight expands the conduit. We're adding thermal insulation along that bridge next week.",
+            "ja": "大部分はそうなんだけど、鉄製の鉄道橋に沿って固定された2キロ区間だけは直射日光で管が膨張するんだ。来週その橋に断熱材を追加するよ。"
+          }
+        ],
+        "question": "What caused the error rates to rise around midday?",
+        "question_ja": "正午頃にエラー率が上昇した原因は何ですか。",
+        "choices": [
+          "Heavy commuter trains shaking the underground subway tunnel",
+          "A suspected eavesdropping attempt along the suburban branch",
+          "Software bugs inside the bank's classical authentication server",
+          "Sunlight heating an exposed section of optical cable on a bridge"
+        ],
+        "choices_ja": [
+          "混雑した通勤列車が地下トンネルを揺らしたこと",
+          "郊外支店沿いでの盗聴の疑いがある行為",
+          "銀行の古典的認証サーバー内のソフトウェアバグ",
+          "橋の上の露出した光ケーブル区間が日光で温まったこと"
+        ],
+        "answer": 4,
+        "explanation": "男性が 'a two-kilometer stretch strapped along the steel railway bridge, where direct sunlight expands the conduit' と原因を説明している。",
+        "key_vocab": [
+          {
+            "en": "creep up",
+            "ja": "じわじわ上がる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "thermal insulation",
+            "ja": "断熱材、断熱処理",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you submitting your climate-modeling paper to the *Journal of Atmospheric Systems*?",
+            "ja": "気候モデリングの論文は『大気システム誌』に投稿するの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I was planning to, until I saw their open-access processing charge jumped to four thousand dollars this year.",
+            "ja": "そのつもりだったんだけど、今年のオープンアクセス掲載料が4,000ドルに跳ね上がったのを見て考え直したの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ouch. Doesn't our university library have a read-and-publish agreement that waives fees for faculty?",
+            "ja": "うわ、痛いね。うちの大学図書館は教員向けに料金を免除する購読・出版包括契約を結んでいなかった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They do for several European publishers, but not that one. I'm going to submit to a society-run journal whose fee fits inside my grant.",
+            "ja": "欧州の出版社いくつかとは結んでいるけど、そこは対象外なの。自分の助成金に収まる学会運営誌に投稿するつもりよ。"
+          }
+        ],
+        "question": "Why did the woman decide against submitting to the *Journal of Atmospheric Systems*?",
+        "question_ja": "女性はなぜ『大気システム誌』への投稿を見送ることに決めましたか。",
+        "choices": [
+          "Its open-access author fee is too high and not covered by her library.",
+          "Its peer-review process takes longer than European journals.",
+          "The university library canceled its print subscription to that journal.",
+          "Her research grant prohibits publishing in open-access journals."
+        ],
+        "choices_ja": [
+          "オープンアクセス著者掲載料が高すぎて大学図書館の免除対象外だから。",
+          "査読プロセスが欧州の学術誌より長くかかるから。",
+          "大学図書館がその学術誌の冊子体購読を打ち切ったから。",
+          "彼女の研究助成金がオープンアクセス誌への掲載を禁じているから。"
+        ],
+        "answer": 1,
+        "explanation": "掲載料が4,000ドルに上がり、大学図書館の免除契約も対象外（not that one）なため、助成金内に収まる学会誌へ切り替えた。",
+        "key_vocab": [
+          {
+            "en": "waive",
+            "ja": "（料金・要件を）免除する",
+            "pos": "動詞"
+          },
+          {
+            "en": "society-run",
+            "ja": "学会運営の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, Professor Tanaka. In today's seminar on urban rivers, you mentioned that Zurich restored streams right beside busy streets. Doesn't litter become a huge headache?",
+            "ja": "すみません、田中教授。今日の都市河川セミナーでチューリッヒが賑やかな通りのすぐ横に小川を再生したとおっしゃいましたが、ゴミ問題が大きな悩みの種になりませんか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That was a big fear initially, especially among shop owners who worried shallow water would turn into an open trash bin.",
+            "ja": "当初はそれが大きな懸念だったよ。特に商店主たちは浅い水路がむき出しのゴミ箱になるのではと心配していた。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How did the city prevent that?",
+            "ja": "市はどうやってそれを防いだのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Interestingly, once residents could actually see clear water and small trout swimming past cafés, informal social pressure kept littering surprisingly low—far lower than along adjacent concrete alleys.",
+            "ja": "興味深いことに、澄んだ水や小さなマスがカフェの前を泳ぐのが実際に目に見えるようになると、暗黙の社会的抑制が働いてポイ捨てが驚くほど少なくなったんだよ。隣接するコンクリート路地よりずっと低い水準にね。"
+          }
+        ],
+        "question": "What surprised people about Zurich's restored urban streams?",
+        "question_ja": "チューリッヒの再生された都市小川について、人々を驚かせたことは何ですか。",
+        "choices": [
+          "Shop owners had to pay daily fines for littering near cafés.",
+          "Visible clean water and wildlife discouraged people from littering.",
+          "Trout populations declined because the streams were too shallow.",
+          "Concrete alleys remained cleaner than vegetated riverbanks."
+        ],
+        "choices_ja": [
+          "商店主がカフェ付近のポイ捨てに対して毎日の罰金を払わされたこと。",
+          "目に見える澄んだ水と生き物が人々のポイ捨てを抑制したこと。",
+          "小川が浅すぎてマスの個体数が減少したこと。",
+          "コンクリート路地の方が植生川岸より清潔に保たれたこと。"
+        ],
+        "answer": 2,
+        "explanation": "澄んだ水やマスが見えることで暗黙の社会的抑制が働き、ポイ捨てが驚くほど低く抑えられた（kept littering surprisingly low）と教授が説明している。",
+        "key_vocab": [
+          {
+            "en": "adjacent",
+            "ja": "隣接した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "social pressure",
+            "ja": "社会的圧力・抑制",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Maya, did you add the machine-readable opt-out file to our photography studio's website?",
+            "ja": "マイヤ、うちの写真スタジオのウェブサイトに機械可読なオプトアウトファイルを追加してくれた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I uploaded it last Tuesday so compliant AI crawlers skip our high-resolution gallery.",
+            "ja": "先週の火曜日にアップロードしたわ。ルールを守るAIクローラーなら高解像度ギャラリーを飛ばすはずよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great. Does that stop unauthorized scrapers too?",
+            "ja": "いいね。無許可のスクレイパーもそれで止められるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not by itself, since rogue bots ignore opt-out tags. That's why I also embedded invisible digital watermarks in every portfolio image so we can prove provenance if anything shows up elsewhere.",
+            "ja": "それだけでは無理ね、悪質なボットはオプトアウトタグを無視するから。だからこそ、どこか別の場所で無断利用されたときに出所を証明できるよう、全ポートフォリオ画像に見えない電子透かしも埋め込んだの。"
+          }
+        ],
+        "question": "Why did the woman add invisible digital watermarks to the studio's photos?",
+        "question_ja": "女性はなぜスタジオの写真に見えない電子透かしを加えましたか。",
+        "choices": [
+          "To make high-resolution files load faster for web visitors",
+          "To help compliant AI crawlers index the photography studio",
+          "To verify ownership in case non-compliant bots copy the images",
+          "To replace the need for uploading an opt-out file altogether"
+        ],
+        "choices_ja": [
+          "ウェブ訪問者向けに高解像度ファイルの読み込みを速めるため",
+          "ルールを守るAIクローラーが写真スタジオを索引化するのを助けるため",
+          "ルールを守らないボットが画像を複製した場合に所有権・出所を証明するため",
+          "オプトアウトファイルをアップロードする必要を完全になくすため"
+        ],
+        "answer": 3,
+        "explanation": "悪質なボットはオプトアウトタグを無視するため、無断転載時に出所を証明できるよう（prove provenance if anything shows up elsewhere）電子透かしを埋め込んだ。",
+        "key_vocab": [
+          {
+            "en": "rogue",
+            "ja": "悪質な、ルールに従わない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "watermark",
+            "ja": "透かし、電子透かし",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, you've been volunteering with the amateur astronomy club's asteroid-tracking project for six months now, right?",
+            "ja": "デビッド、アマチュア天文クラブの小惑星追跡プロジェクトにボランティア参加してもう半年になるわよね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, every Friday night I inspect stacked telescope frames taken by automated observatories in Chile.",
+            "ja": "うん、毎週金曜の夜にチリの自動天文台が撮影した合成望遠鏡画像をチェックしているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Can't software spot moving dots automatically?",
+            "ja": "動く点なんてソフトウェアが自動で見つけられないの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Algorithms catch the bright, fast ones easily, but faint slow-moving objects crossing crowded star fields still fool computer scripts—human eyes are surprisingly better at spotting genuine trails versus camera glitches.",
+            "ja": "アルゴリズムは明るくて速い天体は簡単に見つけるんだけど、星が密集した領域を横切る暗くて遅い天体はいまだにプログラムを騙すんだ。本物の軌跡かカメラのノイズか見分ける点では人間の目の方が驚くほど優れているんだよ。"
+          }
+        ],
+        "question": "Why are human volunteers still valuable in the asteroid-tracking project?",
+        "question_ja": "小惑星追跡プロジェクトで人間のボランティアが依然として貴重なのはなぜですか。",
+        "choices": [
+          "Automated observatories in Chile cannot operate on Friday nights.",
+          "Computer scripts fail to detect bright, fast-moving asteroids.",
+          "Volunteers operate the physical telescopes in Chile remotely.",
+          "Human observers distinguish dim asteroids from image artifacts more reliably."
+        ],
+        "choices_ja": [
+          "チリの自動天文台は金曜日の夜に稼働できないから。",
+          "コンピュータプログラムが明るくて速い小惑星の検出に失敗するから。",
+          "ボランティアがチリの物理的な望遠鏡を遠隔操作しているから。",
+          "人間の観察者の方が暗い小惑星と画像ノイズをより確実に区別できるから。"
+        ],
+        "answer": 4,
+        "explanation": "男性の 'human eyes are surprisingly better at spotting genuine trails versus camera glitches' が直接の根拠。",
+        "key_vocab": [
+          {
+            "en": "glitch",
+            "ja": "不具合、誤作動ノイズ",
+            "pos": "名詞"
+          },
+          {
+            "en": "stacked",
+            "ja": "重ね合わせた、合成された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you hear the city planning board rejected the luxury condo tower next to Willow Creek Park?",
+            "ja": "都市計画委員会がウィロー・クリーク公園の隣の高級コンドミニアム計画を却下したって聞いた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Really? I thought the developer met all the height and setback rules.",
+            "ja": "本当？開発業者は高さ制限も壁面後退規定も全部満たしていたと思ったのに。"
+          },
+          {
+            "speaker": "Man",
+            "text": "They did on paper, but the new riverfront zoning code requires any project above fifty units to reserve twenty percent as affordable rentals, and the developer only offered eight percent.",
+            "ja": "書類上はね。でも新しい水辺区画規定では50戸超の計画は20％を手頃な賃貸住宅に充てる義務があるのに、業者は8％しか提示しなかったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good—otherwise restoring the creek would just price out everyone who has lived here for decades.",
+            "ja": "よかったわ。そうじゃなければ小川の再生が、何十年もここに住んできた人たちを家賃高騰で追い出すだけになってしまうもの。"
+          }
+        ],
+        "question": "Why did the planning board reject the condo proposal?",
+        "question_ja": "都市計画委員会はなぜコンドミニアム計画を却下しましたか。",
+        "choices": [
+          "It did not include enough affordable rental apartments.",
+          "The building exceeded the park's maximum height limit.",
+          "Residents opposed restoring Willow Creek Park.",
+          "The developer failed to submit setback measurements on time."
+        ],
+        "choices_ja": [
+          "手頃な賃貸住宅の戸数が規定に足りていなかったから。",
+          "建物が公園の最大高さ制限を超えていたから。",
+          "住民がウィロー・クリーク公園の再生に反対したから。",
+          "開発業者が期限までに壁面後退の計測書を提出しなかったから。"
+        ],
+        "answer": 1,
+        "explanation": "20％の手頃な賃貸枠が必要なのに業者が8％しか提示しなかった（only offered eight percent）ことが却下理由。",
+        "key_vocab": [
+          {
+            "en": "price out",
+            "ja": "価格高騰で（人を）締め出す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "zoning code",
+            "ja": "用途地域・区画規定",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Patel, are we upgrading our campus email server to quantum hardware next semester?",
+            "ja": "パテル教授、来学期に大学のメールサーバーを量子ハードウェアへアップグレードするのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not hardware—optical quantum routers would cost millions and wouldn't work over standard campus Wi-Fi anyway.",
+            "ja": "ハードウェアではないよ。光量子ルーターは何百万ドルもするし、そもそも通常の学内Wi-Fiでは動かないからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then what was the IT memo about 'quantum-ready encryption' referring to?",
+            "ja": "ではIT部門の通知にあった『量子対応暗号』というのは何を指しているのですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a software update installing new lattice-based mathematical encryption that runs on our ordinary servers but resists future quantum attacks.",
+            "ja": "それは通常のサーバー上で動作しつつ将来の量子攻撃に耐える、新しい格子ベースの数学的暗号を導入するソフトウェア更新のことだよ。"
+          }
+        ],
+        "question": "What is the university IT department actually planning to do?",
+        "question_ja": "大学のIT部門が実際に計画していることは何ですか。",
+        "choices": [
+          "Replace all campus Wi-Fi routers with optical quantum cables",
+          "Update existing server software to quantum-resistant math algorithms",
+          "Build a new quantum computer inside the computer science building",
+          "Move student email accounts to an external banking network"
+        ],
+        "choices_ja": [
+          "すべての学内Wi-Fiルーターを光量子ケーブルに交換すること",
+          "既存サーバーのソフトを耐量子数学アルゴリズムへ更新すること",
+          "計算機科学棟の中に新しい量子コンピュータを建設すること",
+          "学生用メールアカウントを外部の銀行ネットワークへ移すこと"
+        ],
+        "answer": 2,
+        "explanation": "教授が 'a software update installing new lattice-based mathematical encryption that runs on our ordinary servers' と明確に説明している。",
+        "key_vocab": [
+          {
+            "en": "lattice-based",
+            "ja": "格子ベースの（耐量子暗号手法）",
+            "pos": "形容詞"
+          },
+          {
+            "en": "resist",
+            "ja": "〜に耐える、抵抗する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, I'm struggling to get high school students excited about our weekend lichen-mapping walk.",
+            "ja": "ハンナ、週末の地衣類マッピング観察会に高校生を興味づけるのに苦労しているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, calling it 'lichen mapping' sounds pretty dry if they don't know what lichens do.",
+            "ja": "だって地衣類の働きを知らない子には『地衣類マッピング』って呼び方だとかなり地味に聞こえるわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "True—once I explain that certain lichens vanish when sulfur dioxide rises, they realize tree bark is basically a living air-pollution sensor.",
+            "ja": "確かに。二酸化硫黄が増えると特定の地衣類が消えると説明すれば、樹皮が生きた大気汚染センサーなんだって気づくんだけどね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Lead with that on the poster! Call it 'Living Air-Quality Detectives' and show how their neighborhood data feeds into the city's pollution map.",
+            "ja": "ポスターの冒頭にそれを出しましょうよ！『生きた大気質探偵』と名付けて、自分たちの地域のデータが市の大気汚染マップにどう反映されるか見せるの。"
+          }
+        ],
+        "question": "What does the woman recommend changing about the event promotion?",
+        "question_ja": "女性はイベントの宣伝について何を変えるよう勧めていますか。",
+        "choices": [
+          "Replacing the lichen walk with an indoor chemistry lecture",
+          "Offering cash prizes to high school students who attend",
+          "Framing the walk around air-pollution detection and civic impact",
+          "Moving the mapping walk away from residential neighborhoods"
+        ],
+        "choices_ja": [
+          "地衣類観察会を屋内の化学講義に置き換えること",
+          "参加する高校生に賞金を提供すること",
+          "大気汚染検知と市政への貢献を前面に出した打ち出し方にすること",
+          "マッピング観察会を住宅街から別の場所へ移すこと"
+        ],
+        "answer": 3,
+        "explanation": "女性が 'Call it \"Living Air-Quality Detectives\" and show how their neighborhood data feeds into the city's pollution map.' と宣伝の見せ方を変えるよう助言している。",
+        "key_vocab": [
+          {
+            "en": "lichen",
+            "ja": "地衣類（ちいるい）",
+            "pos": "名詞"
+          },
+          {
+            "en": "lead with",
+            "ja": "〜を冒頭・前面に打ち出す",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I'm trying to download high-resolution scans of nineteenth-century botanical prints from the museum's public-domain archive, but the download button is grayed out.",
+            "ja": "すみません、博物館のパブリックドメイン・アーカイブから19世紀の植物版画の高解像度スキャンをダウンロードしたいのですが、ボタンがグレーアウトしています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me take a look—ah, you're browsing the collection from a guest session. Last month we started requiring a free registered account for TIFF files over fifty megabytes.",
+            "ja": "拝見しますね……ああ、ゲストセッションで閲覧されていますね。先月から50メガバイト超のTIFFファイルには無料のアカウント登録を必須にしたのです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, is there any restriction on using the prints in my university textbook once I register?",
+            "ja": "ああ、登録すれば大学の教科書にその版画を使うことに制限はありますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "None at all—they're still completely copyright-free. The login simply stops automated bots from crashing our image server.",
+            "ja": "一切ありません。引き続き完全に著作権フリーです。ログインは単に自動ボットによる画像サーバーのダウンを防ぐためのものです。"
+          }
+        ],
+        "question": "Why must the woman create a free account?",
+        "question_ja": "女性はなぜ無料アカウントを作成する必要がありますか。",
+        "choices": [
+          "To pay a textbook licensing fee for nineteenth-century prints",
+          "To request permission from the original botanical illustrators",
+          "To access copyright-protected artworks restricted to museum staff",
+          "To download large high-resolution files while preventing bot overload"
+        ],
+        "choices_ja": [
+          "19世紀の版画に対する教科書利用料を支払うため",
+          "元の植物画家から利用許可を申請するため",
+          "博物館職員限定の著作権保護作品にアクセスするため",
+          "ボットの過負荷を防ぎつつ大容量の高解像度ファイルをダウンロードするため"
+        ],
+        "answer": 4,
+        "explanation": "50MB超のTIFF高解像度ファイル取得には無料登録が必要で、その理由は 'stops automated bots from crashing our image server' である。",
+        "key_vocab": [
+          {
+            "en": "public domain",
+            "ja": "パブリックドメイン（著作権消滅・共有財産）",
+            "pos": "名詞"
+          },
+          {
+            "en": "grayed out",
+            "ja": "グレーアウトした、選択不可になった",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Satellite-Assisted Quantum Communication",
+        "speaker_gender": "female",
+        "passage": "While fiber-optic cables transmit quantum encryption keys reliably across metropolitan areas, glass fibers absorb photons steadily over long distances. Beyond roughly two hundred kilometers, signal loss becomes so severe that direct fiber links stop working. Unlike ordinary internet signals, quantum keys cannot simply be copied and boosted by conventional amplifiers without destroying their fragile quantum state. To overcome this distance barrier, researchers turned skyward. In the near-vacuum of outer space, photons travel thousands of kilometers with minimal scattering. In 2016, scientists launched the experimental satellite Micius, which successfully beamed entangled photon pairs to ground stations more than twelve hundred kilometers apart and later facilitated a quantum-encrypted video call between Beijing and Vienna. Although clouds and daylight still interfere with optical ground links, orbiting relays show how global quantum networks may eventually take shape.",
+        "passage_ja": "光ファイバーケーブルは都市圏内で量子暗号鍵を確実に伝送できるが、ガラス繊維は長距離になるにつれて光子を着実に吸収してしまう。およそ200キロメートルを超えると信号損失が極めて大きくなり、直接ファイバー接続は機能しなくなる。通常のインターネット信号とは異なり、量子鍵はその繊細な量子状態を壊さずに従来の増幅器で単純に複製・増幅することはできない。この距離の壁を越えるため、研究者たちは空へ目を向けた。宇宙空間のほぼ真空の中では、光子はほとんど散乱せずに何千キロメートルも移動できる。2016年、科学者たちは実験衛星「墨子（Micius）」を打ち上げ、1,200キロメートル以上離れた地上局へ量子もつれ光子対を送信することに成功し、その後北京とウィーンの間での量子暗号ビデオ通話も実現した。雲や日光は依然として光地上リンクを妨げるものの、軌道上中継機は世界規模の量子ネットワークがいずれどう形づくられるかを示している。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why can't engineers simply use conventional signal amplifiers to extend fiber-optic quantum links?",
+            "question_ja": "光ファイバー量子リンクを延長するために、技術者が従来の信号増幅器を単純に使えないのはなぜですか。",
+            "choices": [
+              "Copying photons to amplify them ruins their delicate quantum state.",
+              "Glass fibers melt when amplifiers run beyond two hundred kilometers.",
+              "International laws ban optical amplifiers on transcontinental cables.",
+              "Amplifiers operate only during cloudy weather or nighttime hours."
+            ],
+            "choices_ja": [
+              "増幅のために光子を複製すると繊細な量子状態が壊れてしまうから。",
+              "200キロメートルを超えて増幅器を動かすとガラス繊維が溶けるから。",
+              "国際法が大陸間ケーブルでの光増幅器を禁じているから。",
+              "増幅器は曇天時や夜間しか動作しないから。"
+            ],
+            "answer": 1,
+            "explanation": "'quantum keys cannot simply be copied and boosted by conventional amplifiers without destroying their fragile quantum state.' が直接の理由。",
+            "key_vocab": [
+              {
+                "en": "amplifier",
+                "ja": "増幅器",
+                "pos": "名詞"
+              },
+              {
+                "en": "entangled",
+                "ja": "量子もつれ状態の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What remaining limitation affects satellite-based optical quantum links?",
+            "question_ja": "衛星ベースの光学量子リンクに依然として残っている制約は何ですか。",
+            "choices": [
+              "Outer space scatters photons faster than underground fiber cables.",
+              "Cloud cover and daylight still disrupt signals reaching ground stations.",
+              "Satellites cannot transmit signals between Asia and Europe.",
+              "Ground stations must sit within two hundred kilometers of each other."
+            ],
+            "choices_ja": [
+              "宇宙空間は地下ファイバーケーブルより速く光子を散乱させる。",
+              "雲や日光が依然として地上局に届く信号を妨害する。",
+              "衛星はアジアとヨーロッパ間で信号を送信できない。",
+              "地上局同士が200キロメートル以内に配置されなければならない。"
+            ],
+            "answer": 2,
+            "explanation": "'Although clouds and daylight still interfere with optical ground links' が制約として述べられている。",
+            "key_vocab": [
+              {
+                "en": "scatter",
+                "ja": "散乱する",
+                "pos": "動詞"
+              },
+              {
+                "en": "facilitate",
+                "ja": "容易にする、実現を助ける",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "BioBlitz Events in Urban Conservation",
+        "speaker_gender": "male",
+        "passage": "Once a year, dozens of metropolitan parks host a lively twenty-four-hour biological sprint known as a BioBlitz. During the event, professional taxonomists team up with families, high schoolers, and amateur naturalists to locate and identify as many living species as possible within a defined boundary—from canopy birds and pond turtles down to mosses, spiders, and microscopic fungi. Equipped with magnifying lenses, moth lamps, and smartphone apps, participants turn routine weekend outings into structured biodiversity inventories. City ecologists value BioBlitz weekends because they often uncover surprising residents, including rare native orchids or newly arrived invasive beetles that require early containment. Equally important, working shoulder to shoulder with field scientists demystifies research for young participants, showing them that even a modest city park harbors a complex, interdependent web of life.",
+        "passage_ja": "年に一度、数十もの大都市公園で「バイオブリッツ」として知られる活気ある24時間の生物調査スプリントが開催される。イベント中、プロの分類学者が家族連れや高校生、アマチュアの自然愛好家とチームを組み、定められた区域内で樹冠の鳥や池のカメからコケ、クモ、微小な菌類に至るまで可能な限り多くの生物種を見つけて同定する。虫眼鏡や誘蛾灯、スマートフォンアプリを手に参加者は通常の週末散策を体系的な生物多様性目録づくりへと変える。都市生態学者がバイオブリッツの週末を重宝するのは、希少な在来ランや早期封じ込めが必要な新来外来甲虫など、意外な生息種がしばしば発見されるからである。同様に重要な点として、野外科学者と肩を並べて作業することで若い参加者にとって研究が身近になり、ささやかな都市公園でさえ複雑で相互依存的な生命の網を宿していることを実感できる。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do city ecologists find BioBlitz data practically useful?",
+            "question_ja": "都市生態学者がバイオブリッツのデータを実用的に有益だと考えるのはなぜですか。",
+            "choices": [
+              "It replaces all long-term government wildlife regulations.",
+              "It focuses exclusively on large mammals and migrating birds.",
+              "It can reveal rare native species or newly introduced invasive pests.",
+              "It keeps amateur volunteers out of sensitive park boundaries."
+            ],
+            "choices_ja": [
+              "長期的な政府の野生生物規制をすべて代替するから。",
+              "大型哺乳類と渡り鳥のみに焦点を当てているから。",
+              "希少な在来種や新たに侵入した外来害虫を発見できることがあるから。",
+              "アマチュアボランティアを繊細な公園区域外に遠ざけられるから。"
+            ],
+            "answer": 3,
+            "explanation": "'often uncover surprising residents, including rare native orchids or newly arrived invasive beetles that require early containment.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "taxonomist",
+                "ja": "分類学者",
+                "pos": "名詞"
+              },
+              {
+                "en": "containment",
+                "ja": "封じ込め、拡散防止",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What educational impact does the speaker highlight at the end?",
+            "question_ja": "話し手は最後でどのような教育的効果を強調していますか。",
+            "choices": [
+              "Young volunteers become certified taxonomists in twenty-four hours.",
+              "Participants learn how to build smartphone apps for city parks.",
+              "Families stop visiting rural forests in favor of urban lawns.",
+              "Science feels more accessible and local parks appear ecologically richer."
+            ],
+            "choices_ja": [
+              "若いボランティアが24時間で認定分類学者になれること。",
+              "参加者が都市公園向けスマホアプリの作り方を学べること。",
+              "家族連れが都市の芝生を好んで農村の森林へ行かなくなること。",
+              "科学がより身近に感じられ地域の公園が生態学的に豊かに見えること。"
+            ],
+            "answer": 4,
+            "explanation": "'demystifies research for young participants, showing them that even a modest city park harbors a complex, interdependent web of life.' に対応する4が正解。",
+            "key_vocab": [
+              {
+                "en": "demystify",
+                "ja": "分かりやすくする、神秘性を解く",
+                "pos": "動詞"
+              },
+              {
+                "en": "harbor",
+                "ja": "（生き物などを）宿す、生息させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Sponge Cities and Permeable Urban Design",
+        "speaker_gender": "female",
+        "passage": "For over a century, conventional urban engineering treated rainwater as a nuisance to be swept off asphalt streets and flushed into rivers as fast as possible. As intense cloudbursts overwhelm concrete storm drains worldwide, however, planners are pioneering the 'sponge city' concept—popularized by landscape architect Kongjian Yu. Instead of fighting water with ever-taller seawalls and wider pipes, sponge cities absorb and slow rainfall right where it falls. Municipalities replace impervious parking lots with porous paving stones, construct sunken neighborhood rain gardens, and restore connected wetland parks along urban creeks. During heavy storms, these green sponges temporarily hold surging runoff, drastically cutting flash-flood damage. Later, during dry spells, stored and naturally filtered water can be reused to irrigate street trees and replenish urban aquifers.",
+        "passage_ja": "1世紀以上にわたり、従来の都市工学は雨水をアスファルト街路から素早く排除して川へ流し去る厄介者として扱ってきた。しかし世界各地で激しい豪雨がコンクリート排水管の容量を超えつつある今、都市計画家たちは造園家・兪孔堅（コンジャン・ユー）によって広められた「スポンジ都市」構想を先駆的に導入している。より高い防潮堤や太い配管で水と戦う代わりに、スポンジ都市は雨を降ったその場で吸収し流れを緩やかにする。自治体は不透水性の駐車場を透水性舗装ブロックに置き換え、沈み込み式の地域レインガーデンを造成し、都市河川沿いに連なる湿地公園を再生する。豪雨時にはこれらの緑のスポンジが急増する流出水を一時貯留し、突発的洪水被害を大幅に減らす。その後の渇水期には、貯留され自然濾過された水を街路樹の散水や都市帯水層の涵養に再利用できる。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How does the sponge city approach differ from traditional urban drainage?",
+            "question_ja": "スポンジ都市のアプローチは従来の都市排水とどのように異なりますか。",
+            "choices": [
+              "It slows and absorbs rainwater locally rather than rapidly piping it away.",
+              "It builds taller concrete barriers around all municipal parks.",
+              "It covers neighborhood gardens with smooth asphalt sheets.",
+              "It pumps untreated stormwater directly into drinking-water taps."
+            ],
+            "choices_ja": [
+              "雨水を急速に配管で流し去るのではなく、その場で遅らせ吸収する。",
+              "すべての市立公園の周囲により高いコンクリート障壁を建てる。",
+              "地域の庭園を滑らかなアスファルトシートで覆う。",
+              "未処理の雨水を直接飲料水の蛇口へ送水する。"
+            ],
+            "answer": 1,
+            "explanation": "'Instead of fighting water with ever-taller seawalls and wider pipes, sponge cities absorb and slow rainfall right where it falls.' が直接の対比。",
+            "key_vocab": [
+              {
+                "en": "impervious",
+                "ja": "水を通さない、不透水性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "porous",
+                "ja": "多孔質の、透水性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How is captured stormwater used during dry weather in a sponge city?",
+            "question_ja": "スポンジ都市では、渇水期に貯留した雨水がどのように利用されますか。",
+            "choices": [
+              "To cool underground power substations",
+              "To water urban greenery and refill groundwater reserves",
+              "To flush concrete storm pipes before winter frost",
+              "To generate hydroelectric power for neighborhood parking lots"
+            ],
+            "choices_ja": [
+              "地下の変電所を冷却するために",
+              "都市の緑に散水し地下水の蓄えを補充するために",
+              "冬の霜の前にコンクリート排水管を洗浄するために",
+              "地域の駐車場向けに水力発電を行うために"
+            ],
+            "answer": 2,
+            "explanation": "'reused to irrigate street trees and replenish urban aquifers'（街路樹の散水と都市帯水層の補充に再利用）が根拠。",
+            "key_vocab": [
+              {
+                "en": "irrigate",
+                "ja": "灌漑する、散水する",
+                "pos": "動詞"
+              },
+              {
+                "en": "aquifer",
+                "ja": "帯水層（地下水層）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Cryptographic Content Credentials for Digital Media",
+        "speaker_gender": "male",
+        "passage": "As synthetic photos and realistic voice clones flood social networks, journalists and audiences face growing difficulty telling authentic eyewitness footage from fabricated media. Rather than relying solely on forensic AI-detection tools—which frequently misclassify real photographs or fail against newer generators—a broad alliance of news agencies, camera manufacturers, and software firms is promoting Content Credentials. Working like a tamper-evident nutrition label for digital files, the system embeds a cryptographically signed history directly into an image at the moment a camera shutter clicks. Whenever an editor crops the frame, adjusts exposure, or blends in AI-generated elements, each modification is logged transparently. If someone tries to erase or alter that provenance record, the digital signature breaks visibly. Adoption still requires major social platforms to preserve metadata upon upload rather than stripping it away.",
+        "passage_ja": "合成写真や精巧な音声クローンがSNSに溢れるにつれ、ジャーナリストや視聴者は本物の目撃映像と捏造メディアを見分けるのにますます苦労している。本物の写真を誤判定したり新型生成器に太刀打ちできなかったりすることが多い事後的なAI検出ツールだけに頼るのではなく、報道機関・カメラメーカー・ソフトウェア企業の幅広い連合が「コンテンツクレデンシャル」を推進している。デジタルファイルの改ざん検知機能付き栄養成分表示のように機能するこの仕組みは、カメラのシャッターが切られた瞬間に暗号署名された履歴を画像に直接埋め込む。編集者がトリミングや露出調整を行ったりAI生成要素を合成したりするたびに、各変更が透明に記録される。誰かがその来歴記録を消去・改変しようとすれば、デジタル署名が目に見えて破損する。普及には依然として、主要SNSプラットフォームがアップロード時にメタデータを剥ぎ取らず保持することが求められる。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What problem with forensic AI-detection tools does the speaker mention?",
+            "question_ja": "話し手は事後的なAI検出ツールのどのような問題点に言及していますか。",
+            "choices": [
+              "They require expensive specialized camera shutters to run.",
+              "They strip metadata automatically from authentic photographs.",
+              "They often make mistakes on real images or lag behind new AI models.",
+              "They prevent news editors from cropping or brightening photos."
+            ],
+            "choices_ja": [
+              "動作させるために高価な専用カメラシャッターが必要である。",
+              "本物の写真からメタデータを自動的に削除してしまう。",
+              "本物の画像を誤判定したり新型AIモデルに遅れを取ったりすることが多い。",
+              "報道編集者が写真をトリミングしたり明るくしたりするのを妨げる。"
+            ],
+            "answer": 3,
+            "explanation": "'which frequently misclassify real photographs or fail against newer generators' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "forensic",
+                "ja": "鑑識の、科学捜査的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "tamper-evident",
+                "ja": "改ざんが明白に分かる",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What hurdle still limits the widespread effectiveness of Content Credentials?",
+            "question_ja": "コンテンツクレデンシャルの幅広い実効性を今も制限している障壁は何ですか。",
+            "choices": [
+              "Camera manufacturers refuse to sign digital images.",
+              "Journalists are prohibited from logging exposure edits.",
+              "Cryptographic signatures make image files too blurry to view.",
+              "Many social media platforms remove file metadata when images are uploaded."
+            ],
+            "choices_ja": [
+              "カメラメーカーがデジタル画像への署名を拒んでいること。",
+              "ジャーナリストが露出編集を記録することを禁じられていること。",
+              "暗号署名によって画像ファイルが不鮮明になってしまうこと。",
+              "多くのSNSプラットフォームが画像投稿時にメタデータを削除してしまうこと。"
+            ],
+            "answer": 4,
+            "explanation": "'Adoption still requires major social platforms to preserve metadata upon upload rather than stripping it away.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "strip away",
+                "ja": "剥ぎ取る、取り除く",
+                "pos": "句動詞"
+              },
+              {
+                "en": "eyewitness",
+                "ja": "目撃者",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Public Domain Day and Cultural Renewal",
+        "speaker_gender": "female",
+        "passage": "Every January 1, librarians, filmmakers, and theater troupes celebrate Public Domain Day—the annual moment when copyright expires on a new wave of classic novels, musical compositions, and early films, freeing them for anyone to republish, translate, or remix without licensing fees. Under United States law, most works published ninety-five years earlier enter the public domain each New Year, while many European nations apply a term of seventy years after the creator's death. Cultural historians emphasize that expiration does not merely produce quirky parody films. Far more significantly, it rescues thousands of out-of-print books and deteriorating silent films that commercial studios no longer bother to distribute, allowing digital libraries and educators to digitize, annotate, and circulate forgotten works to a brand-new generation of readers.",
+        "passage_ja": "毎年1月1日、司書や映画制作者、劇団は「パブリックドメイン・デー」を祝う。古典小説、楽曲、初期映画の新たな一群の著作権が満了し、誰でもライセンス料なしで再出版・翻訳・リミックスできるようになる年に一度の節目である。米国法では通常95年前に出版された作品が毎年新年にパブリックドメインに入り、欧州の多くの国では創作者の死後70年という期間を適用している。文化史家たちは、著作権満了が単に風変わりなパロディ映画を生むだけではないと強調する。はるかに重要なのは、商業スタジオがもはや流通させようとしない何千冊もの絶版本や劣化しつつある無声映画を救い出し、デジタル図書館や教育者が忘れられた作品をデジタル化・注釈付けして新世代の読者へ届けられるようにする点だ。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "According to cultural historians, what is one of the most valuable effects of copyright expiration?",
+            "question_ja": "文化史家によると、著作権満了の最も価値ある効果の一つは何ですか。",
+            "choices": [
+              "Allowing libraries to preserve and share neglected out-of-print works",
+              "Extending exclusive commercial distribution rights for film studios",
+              "Ensuring every country adopts an identical ninety-five-year copyright term",
+              "Preventing theater troupes from remixing classic novels"
+            ],
+            "choices_ja": [
+              "図書館が放置された絶版本などを保存・共有できるようにすること",
+              "映画スタジオの独占的商業配給権を延長すること",
+              "すべての国が一律95年の著作権期間を採用するようにすること",
+              "劇団が古典小説をリミックスするのを防ぐこと"
+            ],
+            "answer": 1,
+            "explanation": "'rescues thousands of out-of-print books and deteriorating silent films... allowing digital libraries and educators to digitize, annotate, and circulate forgotten works' が根拠。",
+            "key_vocab": [
+              {
+                "en": "out-of-print",
+                "ja": "絶版の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "deteriorating",
+                "ja": "劣化しつつある",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How do copyright durations typically differ between the United States and many European countries as described in the passage?",
+            "question_ja": "本文で述べられているように、米国と多くの欧州諸国では著作権期間の算定が通常どう異なりますか。",
+            "choices": [
+              "European laws protect early films forever, whereas U.S. laws expire in ten years.",
+              "U.S. works enter after ninety-five years from publication, while Europe commonly uses seventy years past the author's death.",
+              "The United States celebrates Public Domain Day in July instead of January.",
+              "European nations prohibit educators from annotating public-domain books."
+            ],
+            "choices_ja": [
+              "欧州法は初期映画を永久保護するのに対し米国法は10年で満了する。",
+              "米国作品は出版から95年後に移行する一方、欧州は著作者死後70年を用いるのが一般的だ。",
+              "米国は1月ではなく7月にパブリックドメイン・デーを祝う。",
+              "欧州諸国は教育者がパブリックドメイン書籍に注釈を付けるのを禁じている。"
+            ],
+            "answer": 2,
+            "explanation": "'Under United States law, most works published ninety-five years earlier enter the public domain... while many European nations apply a term of seventy years after the creator's death.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "expire",
+                "ja": "満了する、期限切れになる",
+                "pos": "動詞"
+              },
+              {
+                "en": "annotate",
+                "ja": "注釈を付ける",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Volunteer Stream Monitoring and Freshwater Mussels",
+        "speaker_gender": "male",
+        "passage": "Often overlooked beneath riverbed gravel, freshwater mussels serve as natural water-treatment plants for urban and rural streams alike. A single adult mussel filters dozens of liters of water every day, removing algae, suspended sediment, and trace bacteria. Because mussels remain anchored in one spot for decades and absorb pollutants directly through their gills, ecologists treat them as remarkably sensitive indicators of watershed health. Across North America, however, freshwater mussels have become one of the most imperiled animal groups due to concrete channelization and agricultural runoff. To map surviving colonies before river-renaturalization projects begin, watershed associations now train local volunteers to snorkel shallow riffles, photograph shell shapes without disturbing the streambed, and submit GPS coordinates so engineers can relocate endangered mussels safely prior to excavation.",
+        "passage_ja": "川底の砂利の下で見過ごされがちな淡水二枚貝は、都市と農村いずれの河川にとっても天然の浄水場として機能している。成体の二枚貝1匹は毎日数十リットルの水を濾過し、藻類、浮遊堆積物、微量の細菌を取り除く。二枚貝は何十年も同じ場所に定着し、えらから汚染物質を直接吸収するため、生態学者はそれらを流域の健全性を測る極めて鋭敏な指標とみなしている。しかし北米全域で、淡水二枚貝はコンクリート護岸化や農業排水のために最も絶滅危惧度の高い動物群の一つとなっている。河川自然再生工事が始まる前に残存群落を地図化するため、流域協会は現在地元ボランティアを訓練し、浅瀬をシュノーケリングして川底を乱さずに貝殻の形状を撮影させ、掘削前に技術者が絶滅危惧の二枚貝を安全に移植できるようGPS座標を提出してもらっている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why are freshwater mussels considered especially reliable indicators of river health?",
+            "question_ja": "淡水二枚貝が河川の健全性の特に信頼できる指標とみなされるのはなぜですか。",
+            "choices": [
+              "They migrate rapidly downstream whenever pollution enters a stream.",
+              "They grow only inside artificial concrete channels.",
+              "They stay in one place for decades and absorb water pollutants directly.",
+              "They thrive best in waters heavy with agricultural fertilizer runoff."
+            ],
+            "choices_ja": [
+              "川に汚染が入るたびに素早く下流へ移動するから。",
+              "人工的なコンクリート水路の中でしか育たないから。",
+              "何十年も同じ場所にとどまり水中の汚染物質を直接吸収するから。",
+              "農業肥料の流出が多い水域で最もよく繁栄するから。"
+            ],
+            "answer": 3,
+            "explanation": "'Because mussels remain anchored in one spot for decades and absorb pollutants directly through their gills' が根拠。",
+            "key_vocab": [
+              {
+                "en": "sediment",
+                "ja": "堆積物、沈殿物",
+                "pos": "名詞"
+              },
+              {
+                "en": "imperiled",
+                "ja": "絶滅の危機に瀕した、危険にさらされた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do engineers use the GPS data submitted by snorkeling volunteers?",
+            "question_ja": "技術者たちはシュノーケリングをするボランティアが提出したGPSデータをどのように活用していますか。",
+            "choices": [
+              "To sell rare shells to natural history museums",
+              "To locate areas where concrete walls can be widened safely",
+              "To harvest algae for municipal water-treatment plants",
+              "To move endangered mussel colonies out of harm's way before digging"
+            ],
+            "choices_ja": [
+              "希少な貝殻を自然史博物館へ販売するため",
+              "コンクリート護岸を安全に拡幅できる場所を特定するため",
+              "市営浄水場向けに藻類を採取するため",
+              "掘削前に絶滅危惧の二枚貝群落を安全な場所へ移植するため"
+            ],
+            "answer": 4,
+            "explanation": "'so engineers can relocate endangered mussels safely prior to excavation.' が直接の理由。",
+            "key_vocab": [
+              {
+                "en": "riffle",
+                "ja": "（川の）浅瀬、早瀬",
+                "pos": "名詞"
+              },
+              {
+                "en": "excavation",
+                "ja": "掘削工事",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are an amateur photographer joining Sunday's municipal BioBlitz at Harbor Wetland Park. You want to document rare night-flying moths with the insect group, and you have never attended a BioBlitz before. Listen to the park coordinator's orientation message.",
+        "situation_ja": "あなたは日曜日にハーバー湿地公園で開催される市主催バイオブリッツに参加するアマチュア写真家です。昆虫班に入って希少な夜行性のガを記録したいと考えており、バイオブリッツへの参加は初めてです。公園担当者のオリエンテーション案内を聞きなさい。",
+        "question": "What must you do before joining the moth survey?",
+        "question_ja": "ガの調査班に参加する前に何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Harbor Wetland BioBlitz information line. Daytime bird and plant teams check in at the Visitor Pavilion at 8:00 a.m. Sunday, whereas the nocturnal moth survey meets at the East Boardwalk Gate at 7:30 p.m. Please bring a red-filter headlamp, since bright white flashlights disturb nesting herons. First-time BioBlitz participants are required to complete a twenty-minute safety and photo-tagging briefing before going into the field; for evening teams, that briefing runs at 6:45 p.m. inside the Boathouse Classroom. Returning volunteers who attended last year may skip the briefing and head straight to the East Gate at 7:30.",
+        "announcement_ja": "ハーバー湿地バイオブリッツ案内ダイヤルへようこそ。日中の野鳥・植物班は日曜午前8時にビジターパビリオンで受付を行いますが、夜間のガ調査班は午後7時30分に東ボードウォーク門に集合します。強い白色懐中電灯は営巣中のサギを驚かせるため、赤色フィルター付きヘッドランプをご持参ください。バイオブリッツ初参加の方は、現地に出る前に20分間の安全および写真タグ付け説明会を修了することが必須です。夜間班向け説明会は午後6時45分からボートハウス教室で行います。昨年参加した経験者ボランティアは説明会を省略し、7時30分に直接東門へ向かっていただけます。",
+        "choices": [
+          "Attend the 6:45 p.m. briefing at the Boathouse Classroom with a red-filter headlamp",
+          "Check in at the Visitor Pavilion at 8:00 a.m. to register for the evening team",
+          "Go directly to the East Boardwalk Gate at 7:30 p.m. with a bright white flashlight",
+          "Email your previous BioBlitz photos to skip the safety orientation"
+        ],
+        "choices_ja": [
+          "赤色フィルター付きヘッドランプを持って午後6時45分のボートハウス教室での説明会に出席する",
+          "夜間班の登録をするため午前8時にビジターパビリオンで受付する",
+          "明るい白色懐中電灯を持って午後7時30分に直接東ボードウォーク門へ行く",
+          "安全オリエンテーションを省略するため以前のバイオブリッツ写真をメール送信する"
+        ],
+        "answer": 1,
+        "explanation": "初参加かつ夜間のガ調査班希望なので、赤色フィルター付きヘッドランプを持参し、午後6時45分からボートハウス教室の必須説明会に出席する必要がある。",
+        "key_vocab": [
+          {
+            "en": "nocturnal",
+            "ja": "夜行性の、夜間の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "headlamp",
+            "ja": "ヘッドランプ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a freelance illustrator who wants to register a children's book cover with the national copyright office. You generated the sky background with an AI tool, but hand-painted the main characters and lettering yourself. Listen to the copyright office guidance recording.",
+        "situation_ja": "あなたは国の著作権局に児童書の表紙を登録したいフリーランスイラストレーターです。空の背景はAIツールで生成しましたが、主要キャラクターと文字デザインは自分で手描きしました。著作権局の案内録音を聞きなさい。",
+        "question": "How should you submit your registration application?",
+        "question_ja": "登録申請をどのように提出すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling the Copyright Registration Advisory Line. Works created wholly by humans may be submitted via our Standard Online Form without extra attachments. Works generated exclusively through automated prompts are not eligible for registration and will be refused without refund. If your artwork combines original human illustration with minor AI-generated elements, you may still register the human-authored portions using the Standard Online Form—provided you complete Section 6, the 'Limitation of Claim' statement, explicitly disclaiming the AI-generated portions. Applications that omit this disclosure for hybrid works will be returned for manual review, delaying approval by up to four months.",
+        "announcement_ja": "著作権登録相談ダイヤルにお電話いただきありがとうございます。完全に人間が創作した作品は追加添付なしで標準オンラインフォームから提出できます。自動プロンプトのみで生成された作品は登録対象外であり、返金なしで却下されます。作品がオリジナルの人間によるイラストと一部のAI生成要素を組み合わせている場合でも、第6欄の『権利主張の制限』欄を記入し、AI生成部分を明確に除外宣言すれば、標準オンラインフォームで人間創作部分を登録できます。混成作品でこの開示を省略した申請は手作業審査のため差し戻され、承認が最大4か月遅れます。",
+        "choices": [
+          "Submit the Standard Online Form without mentioning the sky background",
+          "Use the Standard Online Form and disclaim the AI sky in Section 6",
+          "Avoid applying because any AI background makes the entire cover ineligible",
+          "Request a refund and repaint the sky background before using a paper form"
+        ],
+        "choices_ja": [
+          "空の背景には触れずに標準オンラインフォームを提出する",
+          "標準オンラインフォームを使い、第6欄でAI生成の空を権利主張から除外宣言する",
+          "AI背景が少しでも入ると表紙全体が対象外になるため申請を見送る",
+          "返金を求めてから紙の申請書を使う前に空の背景を描き直す"
+        ],
+        "answer": 2,
+        "explanation": "人間手描きのキャラクター・文字とAI背景の混成作品なので、標準オンラインフォームの第6欄（Section 6, Limitation of Claim）でAI生成部分を明示的に除外宣言（disclaim）して提出する。",
+        "key_vocab": [
+          {
+            "en": "disclaim",
+            "ja": "（権利主張などを）放棄・除外宣言する",
+            "pos": "動詞"
+          },
+          {
+            "en": "hybrid",
+            "ja": "混成の、ハイブリッドの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You manage IT security for a mid-sized regional clinic. You want to attend next week's free webinar on post-quantum encryption standards and earn continuing-education credit. Listen to the conference organizer's announcement.",
+        "situation_ja": "あなたは中規模の地域クリニックでITセキュリティを担当しています。来週開催される耐量子暗号標準に関する無料ウェビナーに参加し、継続教育単位を取得したいと考えています。主催者の案内を聞きなさい。",
+        "question": "What must you do to receive the continuing-education certificate?",
+        "question_ja": "継続教育修了証を受け取るために何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Attention registrants for next Thursday's Healthcare Cybersecurity Webinar on Post-Quantum Encryption. Live streaming begins at 1:00 p.m. Eastern Time, and general attendance is free of charge. If you simply wish to watch the replay later, a recording will be posted on our public portal on Friday morning. However, participants seeking official continuing-education credit must join the live broadcast for at least fifty minutes, respond to two interactive poll questions that appear on screen during the session, and complete a brief evaluation form within twenty-four hours after the webinar concludes. Watching the Friday replay alone does not qualify for credit.",
+        "announcement_ja": "来週木曜日の『耐量子暗号に関する医療サイバーセキュリティ・ウェビナー』登録者の皆様へお知らせします。ライブ配信は東部時間午後1時に開始し、一般視聴は無料です。後日録画を視聴したいだけの場合は、金曜朝に公開ポータルへ録画を掲載します。ただし、公式な継続教育単位の取得を希望される参加者は、ライブ配信に最低50分間参加し、セッション中に画面へ表示される2つの双方向投票質問に回答したうえで、ウェビナー終了後24時間以内に簡単な評価フォームを完了する必要があります。金曜日の録画視聴のみでは単位認定の対象になりません。",
+        "choices": [
+          "Pay an upgrade fee before watching Friday's recorded replay",
+          "Attend live for thirty minutes and email notes to the organizer",
+          "Watch live for at least fifty minutes, answer two polls, and submit the post-event form",
+          "Complete the evaluation form before 1:00 p.m. on Thursday"
+        ],
+        "choices_ja": [
+          "金曜日の録画配信を視聴する前にアップグレード料金を支払う",
+          "ライブに30分参加して主催者にメモをメール送信する",
+          "ライブを最低50分視聴し、2つの投票に回答し、終了後の評価フォームを提出する",
+          "木曜日の午後1時前に評価フォームを完了しておく"
+        ],
+        "answer": 3,
+        "explanation": "単位取得の3条件は、①ライブに最低50分参加、②2つの画面投票に回答、③終了後24時間以内に評価フォーム提出。よって3が正解。",
+        "key_vocab": [
+          {
+            "en": "continuing education",
+            "ja": "継続教育、生涯専門研修",
+            "pos": "名詞"
+          },
+          {
+            "en": "poll",
+            "ja": "アンケート投票",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You run a bakery along Maple Street, where the city is uncovering a buried creek next month. Your flour supplier delivers large pallets every Wednesday at 7:00 a.m. Listen to the municipal construction liaison's voicemail.",
+        "situation_ja": "あなたは来月、市が埋設河川の開渠化工事を行うメープル通り沿いでパン屋を経営しています。小麦粉業者が毎週水曜午前7時に大型パレットを搬入します。市の工事連絡担当者の留守番電話を聞きなさい。",
+        "question": "How should you arrange your Wednesday flour deliveries next month?",
+        "question_ja": "来月の水曜日の小麦粉搬入をどのように手配すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello, this is David Chen from the Maple Creek Daylighting Project calling local business owners. Starting May 4, Maple Street between First and Third Avenues will close to all heavy commercial trucks between 8:00 a.m. and 6:00 p.m. on weekdays while excavation crews remove the concrete culvert. Early-morning deliveries finished before 8:00 a.m. may still use Maple Street normally on Mondays, Tuesdays, Thursdays, and Fridays. However, every Wednesday morning from 6:00 to 8:00 a.m., utility crews will block the entire street to shift gas pipes, so Wednesday suppliers must unload at the temporary loading zone on Oak Alley, where city porters will provide free electric hand-trucks.",
+        "announcement_ja": "こんにちは、メープル川開渠化プロジェクトのデビッド・チェンです。沿道事業主の皆様へご連絡しています。5月4日から、1番街と3番街の間のメープル通りは、掘削班がコンクリート暗渠を撤去する間、平日の午前8時から午後6時まで大型商業トラックの通行を全面禁止します。午前8時までに完了する早朝搬入については、月・火・木・金曜日は通常通りメープル通りを利用できます。ただし、毎週水曜日の午前6時から8時はインフラ作業班がガス管移設のため通り全体を封鎖するため、水曜日の納品業者はオーク路地の仮設荷捌き場で荷降ろしする必要があり、そこでは市の係員が無料の電動ハンドトラックを貸し出します。",
+        "choices": [
+          "Continue unloading on Maple Street at 7:00 a.m. as usual every Wednesday",
+          "Move Wednesday deliveries to 10:00 a.m. when utility crews finish",
+          "Cancel all weekday flour deliveries throughout the month of May",
+          "Have the supplier unload at Oak Alley and use the city's electric hand-trucks"
+        ],
+        "choices_ja": [
+          "毎週水曜午前7時に通常通りメープル通りで荷降ろしを続ける",
+          "インフラ作業班が終わる午前10時に水曜日の搬入を移す",
+          "5月中の平日の小麦粉搬入をすべてキャンセルする",
+          "業者にオーク路地で荷降ろししてもらい市の電動ハンドトラックを使う"
+        ],
+        "answer": 4,
+        "explanation": "午前8時前の搬入でも、毎週水曜6:00〜8:00だけはガス管移設でメープル通りが全面封鎖されるため、オーク路地の仮設荷捌き場（temporary loading zone on Oak Alley）と無料電動ハンドトラックを利用する。",
+        "key_vocab": [
+          {
+            "en": "liaison",
+            "ja": "連絡担当者、調整役",
+            "pos": "名詞"
+          },
+          {
+            "en": "loading zone",
+            "ja": "荷捌き場、積降し区画",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a postdoctoral researcher whose paper was just accepted by an open-access journal charging a $2,800 publication fee. Your personal grant has only $1,000 left, and you want to apply for the university's Open-Access Equity Fund. Listen to the library advisor's message.",
+        "situation_ja": "あなたは博士研究員で、論文が掲載料2,800ドルのオープンアクセス誌に受理されたばかりです。個人の研究助成金は1,000ドルしか残っておらず、大学のオープンアクセス支援基金に申請したいと考えています。図書館アドバイザーのメッセージを聞きなさい。",
+        "question": "What should you do next to secure university funding?",
+        "question_ja": "大学の資金支援を確保するために次に何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hi, this is Dr. Novak from the University Library Publishing Desk returning your call about the Open-Access Equity Fund. Good news: postdoctoral researchers are eligible for up to two thousand dollars per fiscal year to bridge remaining journal fees after external grants are exhausted. One strict requirement, though: you must submit our online funding request along with the journal's official acceptance letter before you pay the publisher's invoice. We cannot reimburse charges that have already been paid on a personal credit card. Also, verify that the journal appears on the Directory of Open Access Journals, as unlisted titles are automatically declined.",
+        "announcement_ja": "こんにちは、大学図書館出版デスクのノヴァク博士です。オープンアクセス支援基金について折り返しお電話しました。朗報ですが、博士研究員は外部助成金を使い切った後の残余掲載料を補填するため、1会計年度あたり最大2,000ドルの支給対象となります。ただし厳格な条件が一つあります。出版社の請求書を支払う前に、オンライン資金申請書と学術誌の公式受理通知書を提出しなければなりません。個人クレジットカードですでに支払われた費用は事後精算できません。また、未掲載誌は自動却下されるため、その学術誌がオープンアクセス誌ディレクトリ（DOAJ）に載っていることもご確認ください。",
+        "choices": [
+          "Check DOAJ listing and apply with the acceptance letter before paying the invoice",
+          "Pay the full $2,800 on your personal card and request reimbursement later",
+          "Wait until next fiscal year because postdocs cannot combine grants with the fund",
+          "Ask the publisher to reduce the fee to $1,000 before submitting an acceptance letter"
+        ],
+        "choices_ja": [
+          "DOAJ掲載を確認し、請求書を支払う前に受理通知書を添えて申請する",
+          "個人カードで2,800ドル全額を払い後日精算を申請する",
+          "博士研究員は助成金と基金を併用できないため来会計年度まで待つ",
+          "受理通知書を出す前に出版社へ掲載料を1,000ドルに減額するよう頼む"
+        ],
+        "answer": 1,
+        "explanation": "個人カードで先払いすると精算不可なため、DOAJ掲載を確認し、請求書支払い前に公式受理通知書を添えてオンライン申請する（apply with the acceptance letter before paying the invoice）が正解。",
+        "key_vocab": [
+          {
+            "en": "reimburse",
+            "ja": "払い戻す、事後精算する",
+            "pos": "動詞"
+          },
+          {
+            "en": "invoice",
+            "ja": "請求書",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

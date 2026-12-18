@@ -1,0 +1,2318 @@
+{
+  "exam_id": "exam_14",
+  "exam_number": 14,
+  "title": "第14回 大学中級レベル英語 模擬試験",
+  "theme_tag": "海洋酸性化と貝類養殖・ユニバーサルデザイン都市・アルゴリズム採用の倫理・渡り鳥の磁場感知能力",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Evidence that automated resume filters disproportionately screened out career-break applicants helped (   ) a municipal audit of hiring software.",
+        "choices": [
+          "dissolve",
+          "subdue",
+          "postpone",
+          "instigate"
+        ],
+        "answer": 4,
+        "translation": "自動履歴書フィルターがキャリア中断のある応募者を不釣り合いに除外していたという証拠が、採用ソフトに関する市の監査を引き起こすきっかけとなった。",
+        "explanation": "instigate は「（調査・行動・改革・騒動など）を引き起こす、誘発する、扇動する」。差別的除外の証拠が監査の契機となった文脈に最適。dissolve（溶解・解散する）、subdue（鎮圧する）、postpone（延期する）は不適。",
+        "key_vocab": [
+          {
+            "en": "instigate",
+            "ja": "引き起こす、誘発する",
+            "pos": "動詞"
+          },
+          {
+            "en": "screen out",
+            "ja": "ふるい落とす、除外する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Cultivating dense seagrass beds beside oyster hatcheries can locally (   ) seawater acidity by absorbing excess dissolved carbon dioxide during daylight.",
+        "choices": [
+          "ameliorate",
+          "aggravate",
+          "confiscate",
+          "disregard"
+        ],
+        "answer": 1,
+        "translation": "カキ孵化場の隣に密集した海草藻場を育てることは、日中に過剰な溶存二酸化炭素を吸収することで局地的な海水酸性化を改善・緩和できる。",
+        "explanation": "ameliorate は「（悪化した状態・問題など）を改善する、和らげる」。酸性化を局地的に改善する学術文脈に最適。aggravate（悪化させる）、confiscate（没収する）、disregard（無視する）は不適。",
+        "key_vocab": [
+          {
+            "en": "ameliorate",
+            "ja": "改善する、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "hatchery",
+            "ja": "孵化場、種苗生産場",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Heavy electromagnetic interference inside the laboratory did not completely (   ) magnetic orientation in the robins, yet it sharply reduced their directional accuracy.",
+        "choices": [
+          "facilitate",
+          "nurture",
+          "endorse",
+          "preclude"
+        ],
+        "answer": 4,
+        "translation": "実験室内の強い電磁干渉はコマドリの磁気定位を完全には妨げなかったものの、方向感覚の精度を著しく低下させた。",
+        "explanation": "preclude は「〜を不可能にする、妨げる、排除する」。did not completely preclude ...（完全には不可能にしなかった）は研究論文で頻出。facilitate（促進する）、endorse（支持する）、nurture（育てる）は不適。",
+        "key_vocab": [
+          {
+            "en": "preclude",
+            "ja": "不可能にする、妨げる",
+            "pos": "動詞"
+          },
+          {
+            "en": "orientation",
+            "ja": "定位、方向認識",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Throughout the city council hearing, disability advocates took turns to (   ) that tactile paving and step-free stations benefit parents with strollers and seniors as well.",
+        "choices": [
+          "conceal",
+          "renounce",
+          "reiterate",
+          "fabricate"
+        ],
+        "answer": 3,
+        "translation": "市議会の公聴会を通じて、障害者権利擁護者たちは点字ブロックや段差のない駅がベビーカーを押す親や高齢者にも恩恵をもたらすことを繰り返し強調した。",
+        "explanation": "reiterate は「（主張・要点など）を繰り返し述べる、反復する」。公聴会で重要論点を繰り返し訴える場面に合致。conceal（隠す）、renounce（放棄する）、fabricate（捏造する）は不適。",
+        "key_vocab": [
+          {
+            "en": "reiterate",
+            "ja": "繰り返し述べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "tactile paving",
+            "ja": "点字ブロック、視覚障害者誘導用ブロック",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "New European employment guidelines (   ) that companies must inform candidates in writing whenever automated scoring tools evaluate their video interviews.",
+        "choices": [
+          "hesitate",
+          "fluctuate",
+          "speculate",
+          "stipulate"
+        ],
+        "answer": 4,
+        "translation": "新しい欧州雇用ガイドラインは、自動採点ツールが動画面接を評価する際には必ず候補者へ書面で通知しなければならないと規定している。",
+        "explanation": "stipulate は「（法律・契約・規定が）〜を明記する、規定する」。stipulate that ... は法務・政策文脈の最重要動詞。hesitate（ためらう）、fluctuate（変動する）、speculate（推測する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stipulate",
+            "ja": "規定する、明記する",
+            "pos": "動詞"
+          },
+          {
+            "en": "candidate",
+            "ja": "応募者、候補者",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Independent auditors checked whether the upgraded recruiting algorithm achieved statistical (   ) in interview selection rates across male and female applicants.",
+        "choices": [
+          "parity",
+          "apathy",
+          "hostility",
+          "scarcity"
+        ],
+        "answer": 1,
+        "translation": "独立監査人は、改良された採用アルゴリズムが男女応募者の面接通過率において統計的な同等性を達成しているかを確認した。",
+        "explanation": "parity は「同等、均衡、対等性」。アルゴリズム公正性評価で statistical parity（統計的同等性）は専門的にもよく使われる語。apathy（無関心）、hostility（敵意）、scarcity（不足）は不適。",
+        "key_vocab": [
+          {
+            "en": "parity",
+            "ja": "同等、均衡",
+            "pos": "名詞"
+          },
+          {
+            "en": "selection rate",
+            "ja": "通過率、採用率",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Oceanographers initially treated the sudden spring die-off of juvenile oysters in Oregon as a localized weather (   ) before discovering deeper carbonate chemistry shifts.",
+        "choices": [
+          "remedy",
+          "anomaly",
+          "courtesy",
+          "monopoly"
+        ],
+        "answer": 2,
+        "translation": "海洋学者たちは当初、オレゴン州でのカキ稚貝の突発的な春の大量死を局地的な気象異常として扱っていたが、その後より深い炭酸塩化学の変化を発見した。",
+        "explanation": "anomaly は「異常、例外、変則事象」。a localized weather anomaly（局地的な気象異常）は自然科学英語の定番。remedy（治療法）、courtesy（礼儀）、monopoly（独占）は不適。",
+        "key_vocab": [
+          {
+            "en": "anomaly",
+            "ja": "異常、例外事象",
+            "pos": "名詞"
+          },
+          {
+            "en": "die-off",
+            "ja": "大量死",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Without independent regulatory (   ), proprietary hiring software can quietly perpetuate historical workplace biases behind a veil of mathematical neutrality.",
+        "choices": [
+          "compliment",
+          "amusement",
+          "oversight",
+          "exhaustion"
+        ],
+        "answer": 3,
+        "translation": "独立した規制上の監督がなければ、独自の採用ソフトウェアは数学的中立性というベールの背後で過去の職場バイアスを静かに永続させかねない。",
+        "explanation": "oversight は「監督、監視」（※文脈により「見落とし」の意味もあるが、regulatory oversight は「規制当局による監督」）。compliment（賛辞）、amusement（娯楽）、exhaustion（疲労）は不適。",
+        "key_vocab": [
+          {
+            "en": "oversight",
+            "ja": "監督、監視",
+            "pos": "名詞"
+          },
+          {
+            "en": "perpetuate",
+            "ja": "永続させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Strict financial penalties for violating accessibility codes act as a powerful (   ) against developers cutting corners on elevator installation.",
+        "choices": [
+          "incentive",
+          "souvenir",
+          "catalyst",
+          "deterrent"
+        ],
+        "answer": 4,
+        "translation": "アクセシビリティ建築基準違反に対する厳格な罰金は、開発業者がエレベーター設置で手抜きをすることへの強力な抑止力として機能する。",
+        "explanation": "deterrent は「抑止力、妨げ」で deterrent against ... の形をとる。不正や手抜きを抑止する文脈に最適。incentive（誘因）、souvenir（土産）、catalyst（触媒）は不適。",
+        "key_vocab": [
+          {
+            "en": "deterrent",
+            "ja": "抑止力",
+            "pos": "名詞"
+          },
+          {
+            "en": "cut corners",
+            "ja": "手抜きをする、経費をけちる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Small-scale clam farmers now face an acute (   ): investing in costly water-buffering tanks strains their finances, yet doing nothing risks losing an entire harvest.",
+        "choices": [
+          "predicament",
+          "privilege",
+          "harmony",
+          "triumph"
+        ],
+        "answer": 1,
+        "translation": "小規模な貝類養殖業者は今、深刻な苦境（ジレンマ）に直面している。高価な水質緩衝タンクへの投資は財務を圧迫するが、何もしなければ収穫全体を失う恐れがあるのだ。",
+        "explanation": "predicament は「苦境、窮地、板挟みの状況」。投資負担と収穫喪失の板挟みを表すC1重要語。privilege（特権）、harmony（調和）、triumph（勝利）は不適。",
+        "key_vocab": [
+          {
+            "en": "predicament",
+            "ja": "苦境、窮地",
+            "pos": "名詞"
+          },
+          {
+            "en": "acute",
+            "ja": "深刻な、急性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Adding sloped curb cuts and audible crosswalk signals yielded immediate, (   ) improvements in pedestrian safety and retail foot traffic downtown.",
+        "choices": [
+          "abstract",
+          "trivial",
+          "dubious",
+          "tangible"
+        ],
+        "answer": 4,
+        "translation": "歩道の切り下げスロープと音響式信号機を導入したことで、中心街の歩行者安全と商業店舗への来客数に即時かつ目に見える具体的な改善がもたらされた。",
+        "explanation": "tangible は「具体的な、明白な、実体のある」。tangible improvements（目に見える具体的な改善）は極めて頻出。abstract（抽象的な）、dubious（疑わしい）、trivial（些細な）は不適。",
+        "key_vocab": [
+          {
+            "en": "tangible",
+            "ja": "具体的な、明白な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "curb cut",
+            "ja": "歩道の縁石切り下げスロープ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Marine biologists emphasize that cutting global carbon emissions remains (   ) if coral reefs and commercial shellfish beds are to survive past mid-century.",
+        "choices": [
+          "optional",
+          "negligible",
+          "imperative",
+          "obsolete"
+        ],
+        "answer": 3,
+        "translation": "海洋生物学者たちは、サンゴ礁と商業用貝類養殖場が今世紀半ば以降も生き残るためには、世界的な炭素排出削減が不可欠であると強調している。",
+        "explanation": "imperative は「不可欠な、極めて重要な、必須の」。remain imperative（不可欠であり続ける）は学術・政策英語の定番。optional（任意の）、negligible（無視できる）、obsolete（時代遅れの）は不適。",
+        "key_vocab": [
+          {
+            "en": "imperative",
+            "ja": "不可欠な、必須の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "shellfish",
+            "ja": "貝類、甲殻類",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Ice-core and sediment records reveal that ocean pH is currently declining at an (   ) rate—roughly ten times faster than during any natural warming event of the past fifty million years.",
+        "choices": [
+          "accustomed",
+          "moderate",
+          "predictable",
+          "unprecedented"
+        ],
+        "answer": 4,
+        "translation": "氷床コアと堆積物の記録は、海洋のpHが現在前例のない速度――過去5,000万年間のいかなる自然温暖化事象よりもおよそ10倍速い速度――で低下していることを明らかにしている。",
+        "explanation": "unprecedented は「前例のない、空前の」。過去5,000万年で最も速い変化を修飾する最適語。accustomed（慣れた）、moderate（穏やかな）、predictable（予測可能な）は不適。",
+        "key_vocab": [
+          {
+            "en": "unprecedented",
+            "ja": "前例のない、空前の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "ice-core",
+            "ja": "氷床コアの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "The facial-analysis screening tool was (   ) designed to eliminate human prejudice, yet independent tests found it consistently ranked non-native speakers lower.",
+        "choices": [
+          "ostensibly",
+          "reluctantly",
+          "randomly",
+          "scarcely"
+        ],
+        "answer": 1,
+        "translation": "その表情分析選考ツールは表向きには人間の偏見を排除するよう設計されていたが、独立テストでは非ネイティブ話者を一貫して低く評価することが判明した。",
+        "explanation": "ostensibly は「表向きは、うわべは」。表向きの目的と実際の結果（yet以下）を対比するC1定番副詞。reluctantly（渋々）、randomly（無作為に）、scarcely（ほとんど〜ない）は不適。",
+        "key_vocab": [
+          {
+            "en": "ostensibly",
+            "ja": "表向きは、うわべは",
+            "pos": "副詞"
+          },
+          {
+            "en": "prejudice",
+            "ja": "偏見",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Chronic exposure to low-level radio-frequency noise from urban electronics can be (   ) to migratory songbirds attempting to calibrate their internal magnetic compass.",
+        "choices": [
+          "beneficial",
+          "lucrative",
+          "courteous",
+          "detrimental"
+        ],
+        "answer": 4,
+        "translation": "都市の電子機器から出る微弱な無線周波数ノイズへの慢性的な暴露は、体内磁気コンパスを調整しようとする渡り鳴禽類にとって有害になり得る。",
+        "explanation": "detrimental to ... は「〜に有害な、不利益をもたらす」。be detrimental to health/wildlife は頻出構文。beneficial（有益な）、courteous（礼儀正しい）、lucrative（儲かる）は不適。",
+        "key_vocab": [
+          {
+            "en": "detrimental",
+            "ja": "有害な、不利益な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "calibrate",
+            "ja": "調整する、較正する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Rather than retrofitting outdated turnstiles one by one, the transit agency voted to (   ) narrow waist-high gates entirely and install wide step-free fare paddles.",
+        "choices": [
+          "put up with",
+          "look forward to",
+          "do away with",
+          "keep track of"
+        ],
+        "answer": 3,
+        "translation": "旧式の回転改札機を1台ずつ改修するのではなく、交通局は狭い腰高のゲートを完全に廃止し、幅広で段差のない運賃ゲートを設置することを可決した。",
+        "explanation": "do away with は「〜を廃止する、撤廃する」。旧式ゲートを完全に撤廃して新設備へ替える文脈にぴったり。put up with（我慢する）、look forward to（楽しみにする）、keep track of（追跡・把握する）は不適。",
+        "key_vocab": [
+          {
+            "en": "do away with",
+            "ja": "〜を廃止する、撤廃する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "turnstile",
+            "ja": "回転式改札口",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "By replacing rigid degree filters with skills-based work samples, employers can (   ) an overlooked pool of talented technicians who learned their craft outside universities.",
+        "choices": [
+          "drop out of",
+          "run short of",
+          "steer clear of",
+          "tap into"
+        ],
+        "answer": 4,
+        "translation": "硬直的な学歴フィルターを技能ベースの業務サンプル評価へ置き換えることで、企業は大学外で技術を磨いた見過ごされてきた優秀な技術者層を活用・開拓できる。",
+        "explanation": "tap into は「（資源・人材層・市場など）を開拓する、活用する、引き出す」。tap into an overlooked pool of talent はビジネス・社会英語の定番。drop out of（脱落する）、run short of（不足する）、steer clear of（避ける）は不適。",
+        "key_vocab": [
+          {
+            "en": "tap into",
+            "ja": "〜を活用する、開拓する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "overlooked",
+            "ja": "見過ごされた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Although the retailer promised fair AI screening, an external review found that its vendor's accuracy claims (   ) independent statistical verification standards.",
+        "choices": [
+          "fell short of",
+          "came up with",
+          "made up for",
+          "went along with"
+        ],
+        "answer": 1,
+        "translation": "その小売業者は公正なAI選考を約束していたが、外部調査により導入ベンダーの精度主張は独立した統計検証基準に達していないことが判明した。",
+        "explanation": "fall short of は「（基準・期待・目標など）に達しない、及ばない」。fall short of standards は極めて頻出のフォーマル表現。come up with（思いつく）、make up for（埋め合わせる）、go along with（賛同する）は不適。",
+        "key_vocab": [
+          {
+            "en": "fall short of",
+            "ja": "〜に達しない、及ばない",
+            "pos": "熟語"
+          },
+          {
+            "en": "vendor",
+            "ja": "販売業者、ベンダー",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Acidifying Seas and the Struggle of Shellfish Farmers",
+        "paragraphs": [
+          "Roughly a quarter of all carbon dioxide emitted by human industry is absorbed directly by the world's oceans. While that oceanic uptake slows atmospheric warming, it triggers a quiet chemical transformation beneath the waves. When carbon dioxide dissolves in seawater, it forms carbonic acid, lowering average surface pH by about thirty percent since the start of the Industrial Revolution. This shift—known as ocean acidification—does not make seawater burn to the touch, yet it steadily strips away dissolved carbonate ions, the microscopic chemical building blocks that oysters, clams, mussels, and scallops require to ( 19 ) during their vulnerable larval stage.",
+          "Nowhere was this threat felt sooner than along the Pacific Northwest coast of the United States. Beginning around 2005, commercial oyster hatcheries in Oregon and Washington suffered catastrophic larval die-offs reaching eighty percent, nearly collapsing a regional industry worth hundreds of millions of dollars. Collaborating with marine chemists, growers discovered that seasonal coastal winds were pulling deep, naturally carbon-rich water to the surface—water now pushed past a corrosive tipping point by additional human emissions. In response, hatcheries installed continuous real-time pH sensors along intake pipes, scheduled water pumping only during calmer afternoon hours when surface photosynthesis raises alkalinity, and buffered incoming tank water with food-grade sodium carbonate. ( 20 ), these emergency adaptations restored hatchery survival rates within a few seasons.",
+          "Still, marine scientists caution that hatchery water treatment only protects shellfish during their first few weeks indoors. Once juvenile oysters and clams are transplanted into open coastal estuaries to grow to market size, farmers cannot chemically buffer an entire bay. Long-term resilience therefore depends on selective breeding of acid-tolerant shellfish lines, planting carbon-absorbing kelp and seagrass meadows adjacent to aquaculture beds, and above all, curbing global fossil-fuel emissions so coastal waters do not ( 21 ) for marine life."
+        ],
+        "paragraph_translations": [
+          "人間の産業活動が排出する二酸化炭素のおよそ4分の1は、世界の海洋に直接吸収されている。この海洋吸収は大気温暖化を緩やかにする一方、水面下で静かな化学変化を引き起こしている。二酸化炭素が海水に溶け込むと炭酸を生成し、産業革命の開始以来、表層平均pHを約30％（水素イオン濃度ベースで酸性側へ）低下させてきた。海洋酸性化として知られるこの変化は触って火傷するほど海水を酸性にするわけではないが、カキ、アサリ、ムール貝、ホタテが脆弱な幼生期に最初の保護殻を形成するために必要な微小化学構成要素である溶存炭酸イオンを着実に奪っていく。",
+          "この脅威が最も早く実感されたのは米国太平洋岸北西部であった。2005年頃から、オレゴン州とワシントン州の商業カキ孵化場は最大80％に達する壊滅的な幼生大量死に見舞われ、数億ドル規模の地域産業が崩壊寸前に陥った。海洋化学者と協力し、養殖業者は季節性の沿岸風が深海の自然に炭素豊富な水を表層へ引き上げており、その水が人為的排出の上乗せによって腐食性の臨界点を超えていることを突き止めた。対応策として孵化場は取水管にリアルタイムpHセンサーを常設し、表層の光合成でアルカリ度が高まる穏やかな午後の時間帯のみに取水を限定し、食品グレードの炭酸ナトリウムで取水タンクを緩衝処理した。幸いなことに、これらの緊急適応策は数シーズンのうちに孵化場の生残率を回復させた。",
+          "それでも海洋科学者は、孵化場の水処理が貝類を守れるのは屋内で過ごす最初の数週間だけだと警告する。稚貝が開かれた沿岸河口域へ移植されて出荷サイズまで育つ段階では、養殖業者が湾全体を化学的に緩衝処理することはできない。したがって長期的な強靭性は、耐酸性のある貝類系統の選抜育種、養殖場の隣への炭素吸収性コンブや海草藻場の植栽、そして何より沿岸海域が海洋生物にとって取り返しのつかないほど過酷な環境にならないよう世界的な化石燃料排出を抑えることにかかっている。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "construct their initial protective shells",
+              "migrate across deep ocean trenches",
+              "absorb sunlight through underwater leaves",
+              "filter oil spills from industrial harbors"
+            ],
+            "choices_ja": [
+              "最初の保護殻を形成すること",
+              "深い海溝を横断して回遊すること",
+              "水中の葉を通して日光を吸収すること",
+              "工業港から流出油を濾過すること"
+            ],
+            "answer": 1,
+            "explanation": "溶存炭酸イオン（carbonate ions）はカキやアサリなどの貝類が幼生期に「最初の保護殻を形成する（construct their initial protective shells）」ための構成要素である。",
+            "key_vocab": [
+              {
+                "en": "larval",
+                "ja": "幼生の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "alkalinity",
+                "ja": "アルカリ度",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "Regardless of these sensor installations",
+              "Fortunately for coastal livelihoods",
+              "In opposition to marine chemists",
+              "Without buffering incoming seawater"
+            ],
+            "choices_ja": [
+              "これらのセンサー設置とは無関係に",
+              "沿岸地域の生計にとって幸いなことに",
+              "海洋化学者に反対して",
+              "取水した海水を緩衝処理することなく"
+            ],
+            "answer": 2,
+            "explanation": "直前の緊急適応策（センサー常設・午後取水・炭酸ナトリウム緩衝）の結果として、空所後で「数シーズンで孵化場の生残率が回復した」という好結果が続いているため、2「Fortunately for coastal livelihoods」が自然。",
+            "key_vocab": [
+              {
+                "en": "tipping point",
+                "ja": "臨界点、転換点",
+                "pos": "名詞"
+              },
+              {
+                "en": "buffer",
+                "ja": "（酸性度などを）緩衝処理する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "grow warmer than indoor hatchery tanks",
+              "lose all seasonal winds along the Pacific",
+              "become irreversibly hostile",
+              "produce excessive amounts of sodium carbonate"
+            ],
+            "choices_ja": [
+              "屋内孵化場タンクより温かくなること",
+              "太平洋沿いの季節風をすべて失うこと",
+              "取り返しのつかないほど過酷（不適）になること",
+              "過剰な量の炭酸ナトリウムを生み出すこと"
+            ],
+            "answer": 3,
+            "explanation": "空所後の 'for marine life' と結びつき、排出削減の目的を表す3「become irreversibly hostile（海洋生物にとって取り返しのつかないほど過酷な環境にならないよう）」が文脈に完全一致。",
+            "key_vocab": [
+              {
+                "en": "irreversibly",
+                "ja": "不可逆的に、取り返しがつかないほど",
+                "pos": "副詞"
+              },
+              {
+                "en": "aquaculture",
+                "ja": "水産養殖",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "The Quantum Compass Inside Migratory Birds",
+        "paragraphs": [
+          "Every autumn, tiny European robins weighing less than twenty grams launch solitary nocturnal flights spanning thousands of kilometers from Scandinavia to the Mediterranean, returning with pinpoint accuracy to the exact same garden the following spring. While migratory birds use the sun, constellations, and familiar landmarks to steer, cage experiments in the 1960s proved they also sense Earth's faint geomagnetic field. Yet unlike a pocket compass needle that points simply toward magnetic north or south, a bird's compass measures the inclination angle—how steeply magnetic field lines dip toward the ground—telling the bird whether it is flying poleward or toward the equator. For decades, biophysicists puzzled over which biological organ could possibly ( 22 ) with such extraordinary delicacy.",
+          "A remarkable clue surfaced when researchers placed robins inside chambers illuminated by single colors of light: the birds oriented accurately under blue or green wavelengths, yet became completely disoriented under dim red light. That wavelength dependence pointed straight to the avian retina—and specifically to a light-sensitive protein called cryptochrome-4. According to the leading 'radical-pair' hypothesis, when a blue photon strikes cryptochrome-4 inside a robin's eye, it creates a pair of electrons whose quantum spin states remain briefly linked. Because Earth's weak magnetic field subtly tilts how those paired electrons recombine chemically, neuroscientists propose that migratory birds literally ( 23 ) superimposed gently over their normal nighttime vision.",
+          "Strikingly, laboratory studies later revealed that broadband electromagnetic noise emitted by AM radio transmitters and ordinary urban electronics can scramble this delicate quantum mechanism, even at intensities far below human safety limits. When researchers shielded outdoor wooden testing huts in Germany with grounded aluminum panels, confused robins immediately recovered their seasonal migratory heading. Understanding magnetoreception does not merely satisfy scientific curiosity about quantum biology; it also highlights how invisible electromagnetic clutter near cities may ( 24 ) during crucial seasonal journeys."
+        ],
+        "paragraph_translations": [
+          "毎年秋になると、体重20グラム未満の小さなヨーロッパコマドリはスカンジナビアから地中海へ数千キロメートルに及ぶ単独夜間飛行を開始し、翌春にはピンポイントの正確さでまったく同じ庭へ戻ってくる。渡り鳥は太陽、星座、見慣れた目印を使って針路をとるが、1960年代の鳥かご実験によって地球のかすかな地磁気も感知していることが証明された。しかし単に磁北や磁南を指すポケットコンパスの針とは異なり、鳥のコンパスは伏角――磁力線が地面に向かってどれほど急角度で傾いているか――を測定し、極方向へ飛んでいるのか赤道方向へ飛んでいるのかを知らせる。何十年もの間、生物物理学者たちは一体どの生体器官がこれほど繊細に微弱な磁気の傾きを感知できるのか首をひねってきた。",
+          "研究者がコマドリを単色光で照らされた実験室に入れた際、驚くべき手がかりが浮かび上がった。鳥は青色や緑色の波長のもとでは正確に定位したのに、薄暗い赤色光のもとでは完全に方向感覚を失ったのだ。この波長依存性は鳥の網膜――具体的にはクリプトクロム4と呼ばれる光感受性タンパク質――を直接指し示した。有力な「ラジカル対」仮説によれば、青い光子がコマドリの眼内のクリプトクロム4に当たると、量子スピン状態が一時的に連動した電子対が生じる。地球の微弱な磁場がこれら対電子の化学的再結合の仕方をわずかに傾けるため、神経科学者たちは渡り鳥が通常の夜間視界の上にそっと重なる微かな視覚模様として磁場を文字通り見ているのではないかと提唱している。",
+          "驚くべきことに、その後の実験室研究により、AMラジオ送信機や一般的な都市電子機器から発せられる広帯域の電磁ノイズが、人間の安全基準をはるかに下回る強度であってもこの繊細な量子機構を混乱させ得ることが明らかになった。ドイツの研究者が屋外の木製実験小屋を接地アルミパネルで遮蔽したところ、混乱していたコマドリは即座に季節の渡り方向を取り戻した。磁気受容の解明は量子生物学に関する科学的好奇心を満たすだけでなく、都市近郊の目に見えない電磁ノイズがいかに重要な季節移動中の野生生物の航法を妨げ得るかをも浮き彫りにしている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "detect such minuscule magnetic tilts",
+              "generate strong radio signals at night",
+              "block blue wavelengths from entering the eye",
+              "replace visual landmarks during daytime flights"
+            ],
+            "choices_ja": [
+              "それほど微小な磁気の傾きを感知すること",
+              "夜間に強い電波信号を発すること",
+              "青色波長が目に入るのを遮断すること",
+              "昼間飛行中に視覚的目印を置き換えること"
+            ],
+            "answer": 1,
+            "explanation": "直前で鳥のコンパスが「地磁気の伏角（inclination angle）」を測ることを説明しており、どの生体器官が「それほど微小な磁気の傾きを感知できるのか（detect such minuscule magnetic tilts）」と続く1が正解。",
+            "key_vocab": [
+              {
+                "en": "inclination",
+                "ja": "傾き、伏角",
+                "pos": "名詞"
+              },
+              {
+                "en": "minuscule",
+                "ja": "ごく微小な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "hear magnetic pulses as low humming sounds",
+              "perceive magnetic fields as faint visual patterns",
+              "ignore Earth's equator when blue light is absent",
+              "store aluminum particles inside their wings"
+            ],
+            "choices_ja": [
+              "磁気パルスを低い唸り音として聞く",
+              "磁場を微かな視覚模様として知覚する",
+              "青色光がないときに地球の赤道を無視する",
+              "翼の内部にアルミニウム粒子を蓄える"
+            ],
+            "answer": 2,
+            "explanation": "網膜内の光感受性タンパク質での反応を受け、空所後の 'superimposed gently over their normal nighttime vision'（通常の夜間視界にそっと重ね合わされた）に続く2「perceive magnetic fields as faint visual patterns」が最適。",
+            "key_vocab": [
+              {
+                "en": "retina",
+                "ja": "網膜",
+                "pos": "名詞"
+              },
+              {
+                "en": "superimpose",
+                "ja": "重ね合わせる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "improve robins' nighttime vision over urban parks",
+              "help birds avoid wooden testing huts in Germany",
+              "eliminate the need for solar and star navigation",
+              "disrupt wildlife navigation"
+            ],
+            "choices_ja": [
+              "都市公園上空でのコマドリの夜間視力を向上させる",
+              "ドイツの木製実験小屋を鳥が避けるのを助ける",
+              "太陽や星による航法の必要性をなくす",
+              "野生生物の航法を妨害する"
+            ],
+            "answer": 4,
+            "explanation": "都市電子機器の電磁ノイズが鳥の量子コンパスを混乱させるという第3段落の主題を受け、空所後の 'during crucial seasonal journeys' につながる4「disrupt wildlife navigation」が正解。",
+            "key_vocab": [
+              {
+                "en": "broadband",
+                "ja": "広帯域の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "clutter",
+                "ja": "雑然とした蓄積、ノイズの氾濫",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Universal Design and the Power of the Curb-Cut Effect",
+        "paragraphs": [
+          "For much of modern architectural history, accessibility for people with disabilities was treated as an awkward afterthought—a narrow metal ramp bolted onto a service entrance at the rear of a courthouse, or a separate key-operated lift tucked beside a grand marble staircase. Beginning in the 1970s, however, architect Ronald Mace and disability rights pioneers advanced a transformative principle known as Universal Design: rather than retrofitting specialized exceptions for a small minority, planners should design buildings, transit networks, and public streets from the outset so that people of every age, mobility level, and sensory capacity can navigate them intuitively and with dignity.",
+          "One of the most compelling validations of this philosophy is what policy analysts call the 'curb-cut effect.' In the late 1960s and 1970s, wheelchair activists in Berkeley, California, fought tirelessly—and occasionally poured concrete ramps themselves at night—to persuade the city to install sloped sidewalk curb cuts at street corners. Once those cuts became standard nationwide, planners noticed an unexpected windfall: they did not serve wheelchair users alone. Parents pushing strollers, travelers rolling heavy suitcases, cyclists, delivery workers wheeling hand trucks, and older adults unsteady on high steps all immediately relied on them. A feature championed by a marginalized group ended up raising everyday convenience for the entire urban population.",
+          "Similar spillover gains appear across digital and transit infrastructure today. Closed captions originally mandated for deaf television viewers are now switched on routinely by commuters watching news on noisy trains, language learners practicing comprehension, and patrons in crowded cafes. Low-floor buses that kneel flush against station platforms cut boarding times for all passengers by up to thirty percent, keeping rush-hour timetables more reliable. Clear pictograms, high-contrast signage, and tactile floor guidance tiles—first invented in Okayama, Japan, in 1965—similarly assist both visually impaired pedestrians and first-time international visitors unfamiliar with local scripts.",
+          "Yet embedding universal design deeply into aging cities demands more than good intentions. Historic subway systems face steep structural retrofitting costs, and poorly maintained ramps or blocked tactile paths quickly defeat their purpose. Urbanists therefore emphasize co-designing infrastructure directly with disabled residents, seniors, and caregivers from the earliest blueprint stage—ensuring that inclusive cities are not merely compliant with legal minimums, but genuinely livable for everyone across a lifetime."
+        ],
+        "paragraph_translations": [
+          "近代建築史の大部分において、障害者のためのアクセシビリティはぎこちない後付けとして扱われてきた――裁判所の裏手の業務用出入口にボルト留めされた狭い金属製スロープや、壮麗な大理石階段の横にひっそり置かれた鍵付き専用リフトのようにである。しかし1970年代以降、建築家ロナルド・メイスと障害者権利運動の先駆者たちは「ユニバーサルデザイン」として知られる革新的な原則を打ち出した。少数のために特殊な例外設備を後付けするのではなく、あらゆる年齢・移動能力・感覚特性を持つ人々が直感的かつ尊厳をもって利用できるよう、計画者は最初から建物・交通網・公道を設計すべきだという考え方である。",
+          "この哲学の最も説得力ある実証の一つが、政策アナリストが「カーブカット効果」と呼ぶ現象だ。1960年代後半から70年代にかけて、カリフォルニア州バークレーの車椅子活動家たちは、市に交差点の歩道縁石切り下げスロープを設置させるため粘り強く運動し、時には夜間に自らコンクリートを打ってスロープを作ることさえした。その切り下げが全国標準になると、都市計画家たちは予期せぬ副次的恩恵に気づいた。それらは車椅子利用者だけの役に立ったのではない。ベビーカーを押す親、重いスーツケースを引く旅行者、自転車利用者、台車を運ぶ配達員、高い段差で足元がふらつく高齢者も皆、直ちにそれを活用したのである。周縁化された集団が訴えた設備が、結果的に都市住民全体の日常的利便性を高めたのだ。",
+          "同様の波及効果は今日のデジタル基盤や交通インフラにも見られる。もともと聴覚障害のあるテレビ視聴者のために義務付けられたクローズドキャプション（字幕）は、今や騒がしい電車内でニュースを見る通勤客や読解練習中の語学学習者、混雑したカフェの利用者によって日常的にオンにされている。駅ホームと段差なく接する低床ノンステップバスは全乗客の乗降時間を最大30％短縮し、ラッシュ時の定時運行をより確実にする。分かりやすいピクトグラム、高コントラスト表示、そして1965年に日本の岡山で初めて考案された点字ブロックも同様に、視覚障害のある歩行者と現地の文字に不慣れな海外初訪問者の双方を助けている。",
+          "しかし老朽化した都市にユニバーサルデザインを深く根付かせるには、善意以上のものが求められる。歴史ある地下鉄網は巨額の構造改修費に直面しており、手入れの行き届かないスロープや物で塞がれた点字ブロックはたちまち目的を失う。そのため都市計画家は、基本設計の最初期段階から障害のある住民、高齢者、介護者と直接共同設計（コデザイン）することを重視しており、包摂的な都市が単に法的最低基準を満たすだけでなく、生涯を通じて誰にとっても真に住みよい場となることを目指している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What is the main idea behind the 'curb-cut effect' described in the second paragraph?",
+            "question_ja": "第2段落で述べられている「カーブカット効果」の核心的な考え方とは何ですか。",
+            "choices": [
+              "Sidewalk ramps are cheaper to build at night than during regular work hours.",
+              "Design improvements made for disabled people often end up benefiting society at large.",
+              "Wheelchair activists prefer separate service entrances to busy street corners.",
+              "Urban planners originally invented sloped sidewalks specifically for delivery workers."
+            ],
+            "choices_ja": [
+              "歩道スロープは通常の作業時間より夜間に建設する方が安く済む。",
+              "障害者のために作られた設計改善が結果として社会全体に恩恵をもたらすことが多い。",
+              "車椅子活動家は混雑した交差点より独立した業務用出入口を好む。",
+              "都市計画家はもともと配達員専用に歩道スロープを考案した。"
+            ],
+            "answer": 2,
+            "explanation": "第2段落末尾の 'A feature championed by a marginalized group ended up raising everyday convenience for the entire urban population.' がカーブカット効果の核心。",
+            "evidence": "Paragraph 2: 'A feature championed by a marginalized group ended up raising everyday convenience for the entire urban population.'",
+            "key_vocab": [
+              {
+                "en": "windfall",
+                "ja": "思いがけない恩恵・授かり物",
+                "pos": "名詞"
+              },
+              {
+                "en": "marginalized",
+                "ja": "周縁化された、社会的に疎外された",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why does the author mention low-floor buses in the third paragraph?",
+            "question_ja": "第3段落で筆者が低床ノンステップバスに言及しているのはなぜですか。",
+            "choices": [
+              "To show that inclusive transit design speeds up boarding and improves punctuality for everyone",
+              "To illustrate why historic subway stations are easier to retrofit than buses",
+              "To explain how tactile floor tiles were first invented in Japan in 1965",
+              "To argue that buses are quieter than commuter trains during rush hour"
+            ],
+            "choices_ja": [
+              "包摂的な交通設計が乗降を速め全員にとっての定時性を高めることを示すため",
+              "歴史ある地下鉄駅の方がバスより改修が容易な理由を例示するため",
+              "1965年に日本で点字ブロックが最初に考案された経緯を説明するため",
+              "ラッシュ時は通勤電車よりバスの方が静かであると主張するため"
+            ],
+            "answer": 1,
+            "explanation": "第3段落の 'Low-floor buses that kneel flush against station platforms cut boarding times for all passengers by up to thirty percent, keeping rush-hour timetables more reliable.' が根拠。",
+            "evidence": "Paragraph 3: 'cut boarding times for all passengers by up to thirty percent, keeping rush-hour timetables more reliable.'",
+            "key_vocab": [
+              {
+                "en": "flush",
+                "ja": "段差なく平らに接した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "spillover",
+                "ja": "波及効果、副次的影響",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What do urbanists recommend in the final paragraph to make cities genuinely inclusive?",
+            "question_ja": "最終段落で、都市計画家たちは都市を真に包摂的にするために何を推奨していますか。",
+            "choices": [
+              "Replacing all historic subway lines with surface delivery roads",
+              "Limiting accessibility upgrades to the minimum standards required by law",
+              "Involving disabled residents, seniors, and caregivers from the earliest design stage",
+              "Assigning private volunteers to repair damaged ramps independently"
+            ],
+            "choices_ja": [
+              "歴史ある地下鉄路線をすべて地上配送道路に置き換えること",
+              "アクセシビリティ改修を法律で定められた最低基準に限定すること",
+              "最初期の設計段階から障害のある住民・高齢者・介護者を参画させること",
+              "損傷したスロープの修理を民間ボランティアに独自に任せること"
+            ],
+            "answer": 3,
+            "explanation": "第4段落の 'co-designing infrastructure directly with disabled residents, seniors, and caregivers from the earliest blueprint stage' が根拠。",
+            "evidence": "Paragraph 4: 'co-designing infrastructure directly with disabled residents, seniors, and caregivers from the earliest blueprint stage'",
+            "key_vocab": [
+              {
+                "en": "blueprint",
+                "ja": "設計図、基本計画",
+                "pos": "名詞"
+              },
+              {
+                "en": "compliant",
+                "ja": "規則・基準に準拠した",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "The Ethics of Algorithmic Hiring",
+        "paragraphs": [
+          "When a major retail chain or tech company posts an entry-level opening online today, it frequently receives thousands of applications within forty-eight hours. Unable to ask human recruiters to read every file thoroughly, a vast majority of large employers now deploy algorithmic hiring software—ranging from automated resume parsers to recorded video-interview systems that analyze word choice, vocal pace, and even subtle facial movements. Vendors market these platforms with an appealing double promise: slashing administrative screening costs while removing subjective human prejudice from the first round of hiring. Yet a growing body of computer-science audits and employment lawsuits warns that automated gatekeepers can automate discrimination at industrial scale.",
+          "The root problem rarely lies in deliberately biased programming; rather, it stems from the historical data on which machine-learning models are trained. If a corporation feeds an algorithm ten years of past personnel records from a department that historically promoted mostly men or graduates of elite urban universities, the model quickly extracts hidden proxies for those demographics. Even when explicit labels like gender, age, or ethnicity are deleted from resumes, neural networks can still infer them from graduation years, postal codes, women's sports teams, or gaps in employment caused by parental caregiving. Famously, one major technology firm had to scrap an experimental recruiting engine after internal tests revealed it systematically downgraded resumes containing the word 'women's'—such as 'women's chess club captain.'",
+          "Video-interview scoring tools raise even sharper ethical and scientific objections. Some commercial systems claim to infer personality traits such as 'conscientiousness' or 'leadership potential' from micro-expressions, eye contact, and speech cadence. Psychologists and disability advocates counter that there is scant peer-reviewed proof linking facial symmetry or steady gaze to actual workplace performance. Worse, such criteria risk penalizing neurodivergent candidates, applicants with facial paralysis, non-native speakers with accents, or low-income job seekers recording interviews in dimly lit rooms with poor microphones.",
+          "Recognizing these hazards, policymakers have begun erecting new guardrails. New York City enacted a landmark local law requiring employers using automated employment decision tools to notify candidates in advance and publish annual independent bias audits examining selection rates across gender and racial categories. Similarly, the European Union's AI Act classifies recruitment software as 'high-risk,' mandating rigorous data governance, human oversight, and clear documentation before deployment. Critics point out that early compliance has been uneven—some companies narrowly define which tools count as 'automated' to avoid audits—yet transparency laws have already forced several major vendors to discontinue facial-expression scoring altogether.",
+          "Ultimately, employment ethicists argue that algorithms need not be banned from recruiting, provided they are held to higher standards than the flawed human processes they aim to improve. Used thoughtfully—for instance, to strip identifying details for blind skills evaluations or to check whether job descriptions use exclusionary language—software can actually broaden opportunity. Left unchecked as an opaque black box, however, algorithmic hiring risks turning past social inequities into permanent mathematical fate."
+        ],
+        "paragraph_translations": [
+          "今日、大手小売チェーンやテクノロジー企業がオンラインで新卒・初級職の求人を出すと、48時間以内に何千件もの応募が届くことが珍しくない。人間の採用担当者が全応募書類を精読することは不可能なため、大企業の大多数は現在、自動履歴書解析ツールから、言葉選び・話す速度・さらには微細な表情の動きまで分析する録画動画面接システムに至るまで、アルゴリズム採用ソフトウェアを導入している。販売業者はこれらのプラットフォームを魅力的な二重の約束で売り込む――管理選考コストを大幅に削減すると同時に、一次選考から主観的な人間の偏見を取り除くというものだ。しかし増加する計算機科学監査や雇用訴訟は、自動化された門番が産業規模で差別を自動化し得ると警告している。",
+          "根本原因が意図的な差別プログラミングにあることはめったになく、むしろ機械学習モデルの学習に用いられる過去データに由来する。企業が、歴史的に主に男性や都市部の名門大学卒業生を昇進させてきた部署の過去10年分の人事記録をアルゴリズムに読み込ませれば、モデルはたちまちそれらの属性を示す隠れた代理指標を抽出する。性別・年齢・民族といった明示的項目を履歴書から削除しても、ニューラルネットワークは卒業年、郵便番号、女子スポーツチーム、あるいは育児介護による職歴の空白からそれらを推測できてしまう。有名な事例として、ある大手テクノロジー企業は、社内テストで「女子チェス部主将」のように「women's（女子の）」という語を含む履歴書を体系的に減点していたことが判明し、実験的な採用エンジンを破棄せざるを得なくなった。",
+          "動画面接の採点ツールはさらに鋭い倫理的・科学的反論を呼んでいる。一部の商用システムは、微表情、視線、話し方のリズムから「誠実性」や「リーダーシップ潜在力」といった性格特性を推定できると主張する。心理学者や障害者権利擁護者は、顔の対称性や安定した視線を実際の職務遂行能力と結びつける査読済み証拠はほとんどないと反論する。さらに悪いことに、そうした基準は神経多様性のある応募者、顔面麻痺のある人、なまりのある非ネイティブ話者、あるいは暗い部屋や低品質マイクで面接を録画せざるを得ない低所得求職者に不利に働く恐れがある。",
+          "こうした危険を認識し、政策立案者は新たな安全策を設け始めている。ニューヨーク市は、自動雇用決定ツールを使う企業に対し候補者への事前通知と、性別・人種区分ごとの通過率を調べる年次独立バイアス監査の公表を義務付ける画期的な市条例を制定した。同様に欧州連合のAI法も採用ソフトウェアを「高リスク」に分類し、導入前の厳格なデータ管理、人間による監督、明確な文書化を義務付けている。批判派は初期の遵守状況にばらつきがある――監査を避けるため「自動」に該当するツールの範囲を狭く解釈する企業もある――と指摘するものの、透明性法はすでに複数の大手ベンダーに表情採点そのものを廃止させる成果を上げている。",
+          "最終的に雇用倫理学者たちは、改善対象である欠陥ある人間プロセスよりも高い基準が課される限り、採用からアルゴリズムを全面禁止する必要はないと論じる。例えばブラインド技能評価のために個人特定情報を除去したり、求人票に排他的な表現がないか検査したりするなど思慮深く使えば、ソフトウェアは実際に機会を広げることができる。しかし不透明なブラックボックスのまま放置すれば、アルゴリズム採用は過去の社会的不平等を永続的な数学的運命へと変えてしまう危険をはらんでいる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the second paragraph, why does deleting gender or age labels from resumes fail to eliminate algorithmic bias?",
+            "question_ja": "第2段落によると、履歴書から性別や年齢の項目を削除してもアルゴリズムバイアスが解消されないのはなぜですか。",
+            "choices": [
+              "Human recruiters secretly re-enter demographic labels before scoring resumes.",
+              "Algorithms infer demographic traits indirectly from proxy clues in historical data.",
+              "Job applicants are legally required to list their age on online portals.",
+              "Machine-learning software ignores past personnel records when ranking applicants."
+            ],
+            "choices_ja": [
+              "人間の採用担当者が採点前にこっそり属性項目を再入力するから。",
+              "アルゴリズムが過去データ内の代理手がかりから属性を間接的に推測するから。",
+              "応募者がオンラインポータルに年齢記載を法的に義務付けられているから。",
+              "機械学習ソフトは応募者順位付けの際に過去の人事記録を無視するから。"
+            ],
+            "answer": 2,
+            "explanation": "第2段落の 'Even when explicit labels like gender, age, or ethnicity are deleted from resumes, neural networks can still infer them from graduation years, postal codes, women's sports teams, or gaps in employment' が直接の根拠。",
+            "evidence": "Paragraph 2: 'neural networks can still infer them from graduation years, postal codes, women's sports teams, or gaps in employment'",
+            "key_vocab": [
+              {
+                "en": "proxy",
+                "ja": "代理指標、代替変数",
+                "pos": "名詞"
+              },
+              {
+                "en": "downgrade",
+                "ja": "評価を下げる、格下げする",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What major criticism do psychologists and advocates make about video-interview scoring tools in the third paragraph?",
+            "question_ja": "第3段落で心理学者や擁護者たちは、動画面接採点ツールに対してどのような大きな批判を行っていますか。",
+            "choices": [
+              "They cost more to operate than hiring additional human interviewers.",
+              "They prevent companies from storing recorded videos for forty-eight hours.",
+              "They lack solid scientific proof and can unfairly disadvantage diverse applicants.",
+              "They favor neurodivergent candidates over applicants with strong eye contact."
+            ],
+            "choices_ja": [
+              "人間の面接官を追加雇用するより運用コストが高い。",
+              "企業が録画動画を48時間保存することを妨げる。",
+              "確かな科学的根拠を欠き、多様な応募者に不当に不利に働き得る。",
+              "視線を合わせる応募者より神経多様性のある応募者を優遇する。"
+            ],
+            "answer": 3,
+            "explanation": "第3段落に 'scant peer-reviewed proof linking facial symmetry or steady gaze to actual workplace performance' および神経多様性・顔面麻痺・非ネイティブ・低所得者への不利が述べられている。",
+            "evidence": "Paragraph 3: 'scant peer-reviewed proof linking facial symmetry or steady gaze to actual workplace performance... risk penalizing neurodivergent candidates...'",
+            "key_vocab": [
+              {
+                "en": "scant",
+                "ja": "乏しい、ほとんどない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "neurodivergent",
+                "ja": "神経多様性のある",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What concrete effect have new transparency regulations already produced according to the fourth paragraph?",
+            "question_ja": "第4段落によると、新しい透明性規制はすでにどのような具体的効果を生んでいますか。",
+            "choices": [
+              "Every employer in New York City has stopped using online application forms.",
+              "The European Union removed recruitment software from its high-risk category.",
+              "All technology vendors achieved uniform compliance within the first year.",
+              "Several major software vendors have abandoned facial-expression scoring."
+            ],
+            "choices_ja": [
+              "ニューヨーク市のすべての企業がオンライン応募フォームの使用をやめた。",
+              "欧州連合が採用ソフトウェアを高リスク分類から除外した。",
+              "すべてのテクノロジーベンダーが初年度内に均一な法令遵守を達成した。",
+              "複数の大手ソフトウェアベンダーが表情採点を廃止した。"
+            ],
+            "answer": 4,
+            "explanation": "第4段落末尾の 'yet transparency laws have already forced several major vendors to discontinue facial-expression scoring altogether.' が根拠。",
+            "evidence": "Paragraph 4: 'transparency laws have already forced several major vendors to discontinue facial-expression scoring altogether.'",
+            "key_vocab": [
+              {
+                "en": "guardrail",
+                "ja": "安全策、歯止め",
+                "pos": "名詞"
+              },
+              {
+                "en": "discontinue",
+                "ja": "廃止する、中止する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "How do employment ethicists view the future role of algorithms in recruiting in the final paragraph?",
+            "question_ja": "最終段落で雇用倫理学者たちは、採用におけるアルゴリズムの将来の役割をどう見ていますか。",
+            "choices": [
+              "Software can expand fairness if used carefully for blind evaluations and auditing language.",
+              "Algorithms should be banned permanently because human hiring is completely unbiased.",
+              "Black-box neural networks should replace blind skills evaluations entirely.",
+              "Hiring software works best when companies keep audit standards confidential."
+            ],
+            "choices_ja": [
+              "ブラインド評価や求人表現の検査など思慮深く使えば公平性を広げられる。",
+              "人間の採用は完全に無偏見なのでアルゴリズムは永久禁止すべきである。",
+              "ブラックボックス型ニューラルネットがブラインド技能評価を完全に置き換えるべきだ。",
+              "採用ソフトは企業が監査基準を非公開に保つときに最もよく機能する。"
+            ],
+            "answer": 1,
+            "explanation": "最終段落に 'Used thoughtfully—for instance, to strip identifying details for blind skills evaluations or to check whether job descriptions use exclusionary language—software can actually broaden opportunity.' とある。",
+            "evidence": "Paragraph 5: 'strip identifying details for blind skills evaluations or to check whether job descriptions use exclusionary language—software can actually broaden opportunity.'",
+            "key_vocab": [
+              {
+                "en": "exclusionary",
+                "ja": "排他的な、排除的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "inequity",
+                "ja": "不公平、不平等",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Inspired by symphony orchestras that began auditioning musicians behind opaque curtains in the 1970s, a growing number of corporations and national government agencies have adopted 'blind hiring.' Under this structured procedure, human-resources software automatically strips applicants' names, photographs, birth dates, home addresses, and university titles from initial applications before hiring managers ever review them.",
+        "Proponents emphasize that anonymizing early screening substantially reduces unconscious social prejudice. Numerous field experiments across Europe and North America have shown that identical resumes receive markedly different callback rates depending solely on whether the name at the top signals a particular gender or ethnic background. By focusing managers squarely on practical work samples and verified problem-solving skills, blind recruitment helps organizations discover qualified talent they might otherwise have overlooked while steadily strengthening workplace diversity.",
+        "Nonetheless, labor researchers observe that blind hiring is far from a complete cure for recruitment bias. Anonymity ends the moment shortlisted candidates enter live in-person or video interviews, where subjective impressions and personal chemistry quickly resurface. Moreover, masking demographic details during early screening can accidentally prevent employers from tracking whether underrepresented groups are advancing fairly, and small firms often lack the dedicated administrative staff needed to manually redact complex design portfolios."
+      ],
+      "source_translations": [
+        "1970年代に不透明なカーテンの後ろで音楽家のオーディションを始めた交響楽団にヒントを得て、ますます多くの企業や国の行政機関が「ブラインド採用」を導入している。この体系的な手順では、採用担当者が書類を審査する前に人事ソフトが初期応募書類から氏名・写真・生年月日・住所・出身大学名を自動的に削除する。",
+        "推進派は、初期選考の匿名化が無意識の社会的偏見を大幅に減らすと強調する。欧州と北米での数多くの実証実験により、まったく同一の履歴書であっても冒頭の氏名が特定の性別や民族背景を示すかどうかに応じて面接連絡率が著しく異なることが示されてきた。実務的な業務サンプルと実証された問題解決能力へ担当者の注目を真っ直ぐ向けることで、ブラインド採用は見過ごされがちだった優秀な人材の発掘と職場の多様性強化を着実に助ける。",
+        "それにもかかわらず、労働研究者たちはブラインド採用が採用バイアスの完全な解決策からは程遠いと指摘する。書類通過者が対面または動画面接に進んだ瞬間に匿名性は終わり、主観的印象や個人的な相性がたちまち再浮上するからだ。さらに、初期選考で属性情報を隠すと少数派グループが公平に通過しているか追跡できなくなる恐れがあり、中小企業には複雑なデザイン・ポートフォリオを手作業で黒塗りする専任の管理人員が不足しがちである。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "多くの企業や官公庁が、初期書類から氏名や出身校などの個人情報を除くブラインド採用を導入している。",
+          "keywords": [
+            "blind hiring",
+            "anonymize",
+            "personal details"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "無意識の偏見を減らし、実務能力重視の評価によって多様な優秀人材を発掘できる利点がある。",
+          "keywords": [
+            "unconscious bias",
+            "skills",
+            "diversity"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "面接段階で匿名性が失われ偏見が再燃し得る点や、多様性の進捗把握難・中小企業の事務負担が課題である。",
+          "keywords": [
+            "interviews",
+            "tracking",
+            "small firms"
+          ]
+        }
+      ],
+      "model_answer": "Many employers now practice blind hiring by erasing identifying details such as names and schools during initial resume reviews. Supporters note that anonymous screening curbs unconscious bias, promotes diversity, and helps evaluators judge candidates strictly on job skills. However, scholars warn that prejudice often returns once live interviews begin. Additionally, concealing demographic data complicates diversity monitoring, and smaller businesses struggle with the extra administrative effort required to redact applications.",
+      "model_answer_ja": "多くの雇用主は現在、初期の履歴書審査で氏名や出身校などの個人特定情報を消去するブラインド採用を実践している。支持派は、匿名選考が無意識の偏見を抑え、多様性を促し、評価者が職務能力のみに基づいて候補者を判断する助けになると指摘する。しかし学者は、対面面接が始まると偏見がしばしば戻ってくると警告する。さらに属性情報の秘匿は多様性の監視を難しくし、中小企業は書類の黒塗りに要する追加の事務負担に苦慮している。",
+      "explanation": "【要約の構成ポイント】第1段落（個人特定情報を消去するブラインド採用の広がり）→第2段落（無意識バイアス抑制・多様性促進・能力本位評価）→第3段落（対面面接での偏見再燃・多様性追跡の難化・中小企業の事務負担）を68語で簡潔に網羅した。'strips applicants' names'→'erasing identifying details'、'reduces unconscious prejudice'→'curbs unconscious bias' など的確に言い換え、5語連続一致をゼロにしている。",
+      "useful_expressions": [
+        {
+          "en": "practice ... by erasing identifying details",
+          "ja": "個人特定情報を消去して〜を実践する"
+        },
+        {
+          "en": "judge candidates strictly on ...",
+          "ja": "〜のみに基づいて候補者を評価する"
+        },
+        {
+          "en": "warn that ... often returns once ...",
+          "ja": "〜すると…がしばしば再燃すると警告する"
+        },
+        {
+          "en": "struggle with the extra administrative effort required to ...",
+          "ja": "〜に必要な追加の事務労力に苦慮する"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should companies be legally required to disclose when artificial intelligence is used to evaluate job applicants?",
+      "topic_ja": "企業は、求職者の評価に人工知能を使用している場合、その事実を法的に開示する義務を負うべきか。",
+      "points": [
+        "Fairness",
+        "Corporate efficiency",
+        "Privacy",
+        "Accountability"
+      ],
+      "model_answer_agree": "I strongly believe companies should be legally required to disclose when artificial intelligence evaluates job applicants. Transparency is essential whenever automated software shapes life-changing career opportunities.\n\nFirst, mandatory disclosure promotes fairness. Many recruiting algorithms rely on historical records that can unintentionally penalize women, older workers, or applicants with disabilities. When candidates know AI is involved, they can request reasonable accommodations—such as an alternative to automated video scoring—rather than being silently rejected by flawed criteria.\n\nSecond, legal disclosure strengthens corporate accountability. Requiring employers to state which tools screen applications encourages firms to audit vendors regularly and verify that evaluation standards genuinely reflect job performance. Without clear notice, unfair practices remain hidden behind proprietary black boxes.\n\nIn conclusion, requiring disclosure safeguards fairness and holds employers accountable, fostering greater public trust in modern hiring systems.",
+      "model_answer_agree_ja": "私は、企業は求職者の評価に人工知能を使用している場合、法的に開示する義務を負うべきだと強く考えます。自動化されたソフトウェアが人生を左右するキャリア機会に影響を与える以上、透明性は不可欠です。\n\n第一に、開示義務は公平性を促進します。多くの採用アルゴリズムは過去の記録に依存しており、女性、高齢労働者、障害のある応募者に意図せず不利に働くことがあります。AIの関与を知っていれば、候補者は欠陥ある基準で静かに不合格にされるのではなく、自動動画採点の代替など合理的配慮を求めることができます。\n\n第二に、法的開示は企業の説明責任を強化します。選考に使うツールを明示させることで、企業はベンダーを定期監査し評価基準が真に職務遂行能力を反映しているか検証するようになります。明確な通知がなければ、不公正な慣行は独自のブラックボックスの背後に隠れたままになります。\n\n結論として、開示義務は公平性を守り企業に説明責任を果たさせ、現代の採用制度への社会的信頼を高めます。",
+      "model_answer_disagree": "I do not think companies should face strict legal mandates to disclose every use of artificial intelligence in hiring. While ethical recruitment matters, overly broad disclosure laws could create unintended drawbacks.\n\nFirst, rigid mandates can reduce corporate efficiency. Modern human-resources software routinely blends simple keyword sorting with minor AI features for scheduling and proofreading. Forcing firms—especially small businesses—to draft detailed legal notices and manage constant opt-out requests for routine tools would slow hiring cycles and inflate administrative costs.\n\nSecond, public disclosure does not automatically solve fairness or privacy issues, and could even expose proprietary evaluation systems to gaming. Applicants might manipulate resumes with hidden keywords merely to trick automated parsers rather than demonstrating genuine qualifications.\n\nTherefore, instead of blanket disclosure mandates, regulators should focus on confidential third-party bias audits that protect candidates without burdening everyday recruitment operations.",
+      "model_answer_disagree_ja": "私は、企業が採用におけるあらゆる人工知能の使用を厳格な法的義務として開示させられるべきだとは思いません。倫理的な採用は重要ですが、過度に広範な開示法は意図しない弊害を生みかねません。\n\n第一に、硬直的な義務付けは企業の効率性を低下させ得ます。現代の人事ソフトは単純なキーワード分類と日程調整や校正向けの軽微なAI機能を日常的に組み合わせています。特に中小企業に、日常的なツールごとに詳細な法的通知を作成させ頻繁なオプトアウト要請を処理させれば、採用サイクルが遅れ管理費が膨らみます。\n\n第二に、公開開示は自動的に公平性やプライバシー問題を解決するわけではなく、独自の評価システムを悪用の標的（ゲーミング）にさらしかねません。応募者が真の適性を示す代わりに自動解析器を騙すためだけの隠しキーワードで履歴書を操作する恐れがあります。\n\nしたがって一律の開示義務ではなく、規制当局は日常の採用業務を圧迫せずに候補者を守る非公開の第三者バイアス監査に注力すべきです。",
+      "explanation": "【構成と論点のコツ】賛成側では Fairness（合理的配慮の申請機会・意図せぬ不利の防止）と Accountability（ベンダー定期監査とブラックボックス排除）を軸に展開。反対側では Corporate efficiency（中小企業の事務負担・採用遅延）と、開示による制度悪用（resume gaming）のリスク・代替案（第三者バイアス監査）を120〜150語の4段落で論理的に示している。",
+      "useful_expressions": [
+        {
+          "en": "Transparency is essential whenever ...",
+          "ja": "〜するときはいつでも透明性が不可欠である"
+        },
+        {
+          "en": "request reasonable accommodations",
+          "ja": "合理的配慮を申請する"
+        },
+        {
+          "en": "holds employers accountable",
+          "ja": "雇用主に説明責任を負わせる"
+        },
+        {
+          "en": "instead of blanket ... mandates, regulators should focus on ...",
+          "ja": "一律の〜義務の代わりに、規制当局は…に注力すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, our shellfish hatchery's carbonate sensor tripped an alarm at 4:00 a.m.—seawater pH dipped right down to 7.6.",
+            "ja": "トム、うちの貝類孵化場の炭酸塩センサーが午前4時に警報を鳴らしたわ。海水のpHが7.6まで一気に下がったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ugh, another strong north wind upwelling deep water. Did the automatic valve shut off the intake pump in time?",
+            "ja": "うわあ、また強い北風による深層水の湧昇だね。自動バルブは間に合って取水ポンプを止めた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, thankfully, so none of the acidic water reached the larval tanks. Still, our reserve holding tank only has enough buffered water to last until 2:00 p.m.",
+            "ja": "ええ、幸い止まったから酸性水は幼生タンクには一切入らなかったわ。それでも予備貯水タンクの緩衝処理済みの水は午後2時までしか持たないの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Okay, I'll mix a fresh batch of sodium carbonate right now so we can safely refill during the afternoon high tide.",
+            "ja": "分かった、午後の満潮時に安全に補充できるよう、今すぐ新しい炭酸ナトリウム溶液を調合しておくよ。"
+          }
+        ],
+        "question": "Why were the oyster larvae unharmed despite the early-morning pH drop?",
+        "question_ja": "早朝のpH低下にもかかわらずカキの幼生が無事だったのはなぜですか。",
+        "choices": [
+          "The automatic valve stopped incoming acidic seawater before it entered the tanks.",
+          "The afternoon high tide raised ocean alkalinity before 4:00 a.m.",
+          "The man had already mixed extra sodium carbonate into the larval tanks.",
+          "The north wind blew warm freshwater into the reserve holding tank."
+        ],
+        "choices_ja": [
+          "自動バルブがタンクに入る前に酸性海水の流入を止めたから。",
+          "午後の満潮が午前4時前に海水のアルカリ度を高めたから。",
+          "男性がすでに余分な炭酸ナトリウムを幼生タンクへ混ぜていたから。",
+          "北風が温かい淡水を予備貯水タンクへ吹き込んだから。"
+        ],
+        "answer": 1,
+        "explanation": "女性が自動バルブが間に合って取水ポンプを止めたため 'none of the acidic water reached the larval tanks' と述べている。",
+        "key_vocab": [
+          {
+            "en": "trip an alarm",
+            "ja": "警報を作動させる",
+            "pos": "熟語"
+          },
+          {
+            "en": "upwelling",
+            "ja": "（深層水の）湧昇",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, did the human-resources director approve purchasing that automated video-interview platform we demoed?",
+            "ja": "エレナ、人事部長は僕たちがデモを見たあの自動動画面接プラットフォームの購入を承認した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "She actually turned it down after reviewing our legal counsel's memo.",
+            "ja": "実は法務顧問の意見書を読んだ後で却下したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? Was it over our city's new bias-audit ordinance?",
+            "ja": "本当？うちの市の新しいバイアス監査条例のせい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Partly, and also because the vendor refused to share any independent validation studies proving their facial-scoring algorithm actually predicts on-the-job performance.",
+            "ja": "一部はそれもあるけど、ベンダー側が自社の表情採点アルゴリズムが実際の職務成果を予測するという独立検証研究を一切開示しようとしなかったからでもあるわ。"
+          }
+        ],
+        "question": "Why did the HR director reject the video-interview software?",
+        "question_ja": "人事部長はなぜ動画面接ソフトウェアの導入を却下しましたか。",
+        "choices": [
+          "The platform cost more than hiring ten extra human recruiters.",
+          "Legal concerns arose and the vendor gave no independent proof of its scoring accuracy.",
+          "Job applicants complained that the video portal crashed on smartphones.",
+          "The company decided to stop interviewing entry-level applicants online."
+        ],
+        "choices_ja": [
+          "人間の採用担当者を10人追加雇用するよりコストが高かったから。",
+          "法的懸念に加え、ベンダーが採点精度の独立検証データを提供しなかったから。",
+          "応募者から動画ポータルがスマートフォンで落ちるという苦情が出たから。",
+          "会社が初級職応募者のオンライン面接をやめることに決めたから。"
+        ],
+        "answer": 2,
+        "explanation": "法務懸念と 'the vendor refused to share any independent validation studies proving their facial-scoring algorithm actually predicts on-the-job performance' が理由。",
+        "key_vocab": [
+          {
+            "en": "legal counsel",
+            "ja": "法務顧問、顧問弁護士",
+            "pos": "名詞"
+          },
+          {
+            "en": "validation study",
+            "ja": "妥当性検証研究",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, I just walked past the newly renovated Central Station plaza—the wide step-free entrance looks fantastic, but did you notice the yellow tactile guide tiles near the bus shelter?",
+            "ja": "ケンジ、今改装されたばかりの中央駅広場を通ってきたんだけど、幅広の段差なし入口は素晴らしいのに、バス待合所近くの黄色い点字ブロックに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "No, what's wrong with them?",
+            "ja": "いや、何か問題があったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Two cafés set out heavy sidewalk menu boards right on top of the tactile strip, completely blocking the path to the crosswalk button.",
+            "ja": "カフェ2軒が点字ブロックの真上に重い立て看板を出していて、横断歩道ボタンへの誘導路を完全に塞いでいるのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a classic maintenance oversight. Let's photograph it and send an alert to the transit accessibility coordinator before rush hour.",
+            "ja": "典型的な運用管理の見落としだね。写真を撮ってラッシュアワー前に交通アクセシビリティ担当者へ通報しておこう。"
+          }
+        ],
+        "question": "What problem did the woman notice at the renovated station plaza?",
+        "question_ja": "女性は改装された駅広場でどのような問題に気づきましたか。",
+        "choices": [
+          "The step-free entrance was too narrow for wheelchairs.",
+          "The crosswalk button next to the bus shelter was broken.",
+          "Café signs were obstructing the tactile walkway for visually impaired pedestrians.",
+          "Contractors forgot to install yellow guide tiles near the plaza."
+        ],
+        "choices_ja": [
+          "段差なし入口が車椅子には狭すぎたこと。",
+          "バス待合所横の横断歩道ボタンが故障していたこと。",
+          "カフェの看板が視覚障害者用の点字誘導路を塞いでいたこと。",
+          "施工業者が広場付近に黄色い点字ブロックを設置し忘れていたこと。"
+        ],
+        "answer": 3,
+        "explanation": "女性が 'Two cafés set out heavy sidewalk menu boards right on top of the tactile strip, completely blocking the path' と報告している。",
+        "key_vocab": [
+          {
+            "en": "tactile strip",
+            "ja": "点字誘導帯、点字ブロック列",
+            "pos": "名詞"
+          },
+          {
+            "en": "maintenance oversight",
+            "ja": "維持管理上の見落とし",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Lindqvist, our migratory robin orientation tests inside the rooftop aviary went haywire again last night—the birds hopped in completely random directions.",
+            "ja": "リンドクビスト博士、昨夜も屋上鳥舎でのコマドリ定位実験がまたおかしくなりました。鳥たちが完全にランダムな方向へ跳び回ったんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—didn't we ground the aluminum shielding around the aviary last Friday?",
+            "ja": "待って、先週金曜日に鳥舎の周りのアルミ遮蔽板を接地しなかったかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We did, and the radio-frequency meter showed zero interference on Friday. Then I checked the roof this morning and noticed the engineering department installed a temporary wireless weather relay ten meters away on Monday.",
+            "ja": "しましたし、金曜日は電波計で干渉ゼロでした。でも今朝屋上を確認したら、工学部が月曜日に10メートル離れた場所に仮設の無線気象中継機を設置していたんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Aha! That explains it. I'll call the engineering chair right away to ask if they can power it down during our evening observation windows.",
+            "ja": "なるほど！それで説明がつくわ。今すぐ工学部長に電話して、私たちの夜間観測時間帯だけ電源を切ってもらえるか頼んでみるわ。"
+          }
+        ],
+        "question": "What likely disrupted the robins' orientation last night?",
+        "question_ja": "昨夜コマドリの定位を乱した可能性が高い原因は何ですか。",
+        "choices": [
+          "The aluminum shielding panels came loose during a storm.",
+          "The researchers accidentally used dim red lights inside the aviary.",
+          "The radio-frequency meter inside the rooftop lab malfunctioned.",
+          "A newly mounted wireless weather transmitter nearby emitted interference."
+        ],
+        "choices_ja": [
+          "嵐の間にアルミ遮蔽パネルが外れたこと。",
+          "研究者が誤って鳥舎内で薄暗い赤色光を使ったこと。",
+          "屋上実験室内の電波計が故障したこと。",
+          "近くに新設された無線気象中継機が電磁干渉を発したこと。"
+        ],
+        "answer": 4,
+        "explanation": "男性が 'the engineering department installed a temporary wireless weather relay ten meters away on Monday' と原因を突き止め、博士も納得している。",
+        "key_vocab": [
+          {
+            "en": "go haywire",
+            "ja": "狂う、めちゃくちゃになる",
+            "pos": "熟語"
+          },
+          {
+            "en": "aviary",
+            "ja": "鳥舎、大型鳥かご",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Marcus, our company tried blind resume reviews for the engineering internship this spring—how did it go?",
+            "ja": "マーカス、この春エンジニア職インターンにブラインド履歴書審査を試したわよね、どうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really well at the shortlist stage. Once we hid names and university prestige, our interview pool became much more diverse, including three standout candidates from regional technical colleges.",
+            "ja": "書類選考の段階ではとてもうまくいったよ。氏名と大学名を隠したら、面接候補者層がずっと多様になって、地方高専出身の飛び抜けて優秀な3人も残ったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome! Did you hire them?",
+            "ja": "すごい！その人たちを採用したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Only one so far—which taught us a lesson. During the unstructured panel interviews, some managers slipped back into favoring familiar campus backgrounds, so next cycle we're introducing standardized scoring rubrics for interviews too.",
+            "ja": "今のところ1人だけなんだ――それが教訓になったよ。自由形式の面接になると一部の管理職がまた見慣れた出身校を好む傾向に戻ってしまったから、次の採用期は面接にも標準採点ルーブリックを導入するよ。"
+          }
+        ],
+        "question": "What change is the company making for its next recruiting cycle?",
+        "question_ja": "その会社は次の採用サイクルに向けてどのような変更を行いますか。",
+        "choices": [
+          "Using structured, standardized rubrics during live interviews",
+          "Canceling blind resume reviews for engineering interns",
+          "Limiting interview invitations to regional technical colleges",
+          "Replacing panel interviews with automated facial-scoring software"
+        ],
+        "choices_ja": [
+          "対面面接において構造化された標準採点ルーブリックを導入すること",
+          "エンジニア職インターンのブラインド履歴書審査を中止すること",
+          "面接案内を地方高専出身者のみに限定すること",
+          "パネル面接を自動表情採点ソフトウェアに置き換えること"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'next cycle we're introducing standardized scoring rubrics for interviews too' と述べている。",
+        "key_vocab": [
+          {
+            "en": "shortlist",
+            "ja": "最終候補リストに絞る",
+            "pos": "動詞"
+          },
+          {
+            "en": "rubric",
+            "ja": "評価基準表、ルーブリック",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Patel, I'm surprised to see long rows of kelp floating right next to your mussel lines in the bay—doesn't the seaweed get tangled in your harvest gear?",
+            "ja": "パテル博士、湾内のムール貝養殖ロープのすぐ隣にコンブの長い列が浮かんでいて驚きました。海藻が収穫機材に絡まりませんか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We leave a four-meter navigation lane between them to prevent tangling. Planting kelp right beside shellfish is actually intentional—it's called restorative multi-trophic aquaculture.",
+            "ja": "絡まないように間に4メートルの航行レーンを空けています。貝類のすぐ横にコンブを植えるのは実は意図的で、修復型多栄養段階養殖と呼ばれています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How does the kelp help the mussels?",
+            "ja": "コンブはムール貝にどう役立つのですか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "During sunny days, the fast-growing kelp absorbs carbon dioxide and excess nitrogen right out of the water, creating a local halo of higher pH where mussel shells grow noticeably thicker—plus we sell the dried kelp to local restaurants.",
+            "ja": "晴れた日に成長の早いコンブが水中から二酸化炭素と余剰窒素を吸収し、ムール貝の殻が目に見えて厚く育つ高pHの局所的な保護圏を作ってくれるんです。しかも乾燥コンブは地元レストランにも販売できますよ。"
+          }
+        ],
+        "question": "Why does the marine scientist grow kelp alongside mussel lines?",
+        "question_ja": "海洋科学者がムール貝の養殖ロープと並べてコンブを育てているのはなぜですか。",
+        "choices": [
+          "Kelp shades the mussels from excessive summer sunlight.",
+          "Kelp locally reduces water acidity and provides a second marketable crop.",
+          "Kelp keeps larger predatory fish away from the navigation lane.",
+          "Mussels feed directly on dried kelp harvested by local restaurants."
+        ],
+        "choices_ja": [
+          "コンブが夏の過度な日光からムール貝を遮るから。",
+          "コンブが局地的に海水酸性度を下げ、販売可能な第2の作物にもなるから。",
+          "コンブが大型の捕食魚を航行レーンから遠ざけるから。",
+          "ムール貝が地元レストランで収穫された乾燥コンブを直接食べるから。"
+        ],
+        "answer": 2,
+        "explanation": "コンブが二酸化炭素を吸収して高pHの局所保護圏を作り貝殻を厚くするうえ、乾燥コンブを地元レストランに販売もできる点が挙げられている。",
+        "key_vocab": [
+          {
+            "en": "tangled",
+            "ja": "絡まった",
+            "pos": "形容詞"
+          },
+          {
+            "en": "halo",
+            "ja": "保護圏、光輪",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, I love how the new municipal library put acoustic reading booths on every floor, though I noticed the signage above the restrooms uses pale gray text on white walls.",
+            "ja": "サム、新しい市立図書館が全フロアに防音読書ブースを設けたのは素敵だけど、トイレ上の案内表示が白い壁に薄い灰色の文字を使っているのに気づいたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, the interior architect insisted on a minimalist monochrome palette.",
+            "ja": "ああ、インテリア建築家がミニマルなモノトーン配色にこだわったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It looks sleek in magazine photos, sure, but visitors with low vision—and even my dad without his reading glasses—can barely make out the icons from ten feet away.",
+            "ja": "雑誌の写真では洗練されて見えるだろうけど、弱視の利用者や老眼鏡を外したうちの父でさえ3メートル離れたらピクトグラムがほとんど判別できないわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "You're completely right. I'll bring that up at tomorrow's facilities review so we can swap them for high-contrast navy plaques with raised Braille.",
+            "ja": "まったく君の言う通りだ。明日の施設点検会議で取り上げて、凸面点字付きの高コントラストな濃紺プレートへ交換できるようにするよ。"
+          }
+        ],
+        "question": "What problem with the library's restroom signage does the woman point out?",
+        "question_ja": "女性は図書館のトイレ案内表示のどのような問題点を指摘していますか。",
+        "choices": [
+          "The signs are mounted too high above the acoustic booths.",
+          "The restrooms lack pictograms for international visitors.",
+          "Low contrast between the pale gray lettering and white walls makes signs hard to read.",
+          "The navy plaques were delivered without raised Braille labels."
+        ],
+        "choices_ja": [
+          "表示が防音ブースの上の高い位置に取り付けられすぎていること。",
+          "トイレに海外からの来館者向けピクトグラムがないこと。",
+          "薄い灰色の文字と白い壁のコントラストが低く読みにくいこと。",
+          "濃紺プレートが凸面点字ラベルなしで納品されたこと。"
+        ],
+        "answer": 3,
+        "explanation": "白い壁に薄い灰色の文字（pale gray text on white walls）で弱視者らに判別しにくく、男性が高コントラスト濃紺プレートへの交換を提案している。",
+        "key_vocab": [
+          {
+            "en": "sleek",
+            "ja": "洗練された、スタイリッシュな",
+            "pos": "形容詞"
+          },
+          {
+            "en": "low vision",
+            "ja": "弱視、ロービジョン",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you read the article about how European robins navigate using quantum reactions inside their eyes?",
+            "ja": "ヨーロッパコマドリが眼の中の量子反応を使って航行するっていう記事を読んだ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yeah, it blew my mind—especially that non-migratory chickens have a version of the same protein, yet it's far less magnetically sensitive.",
+            "ja": "ええ、衝撃を受けたわ。特に渡りをしないニワトリにも同じタンパク質の変種があるのに、磁気への感度がずっと低いっていう点がね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So evolution fine-tuned that specific protein in long-distance migrants?",
+            "ja": "じゃあ進化が長距離渡り鳥のその特定タンパク質を精密調整したってこと？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exactly! And biophysicists are actually studying robin cryptochrome now to see if they can engineer ultra-sensitive bio-inspired magnetic sensors that work at room temperature.",
+            "ja": "その通り！しかも生物物理学者たちは今、室温で動作する超高感度な生体模倣磁気センサーを開発できないか、コマドリのクリプトクロムを研究しているのよ。"
+          }
+        ],
+        "question": "Why are some biophysicists studying robin cryptochrome beyond bird biology?",
+        "question_ja": "一部の生物物理学者が鳥類生物学の枠を超えてコマドリのクリプトクロムを研究しているのはなぜですか。",
+        "choices": [
+          "To teach non-migratory chickens how to follow magnetic fields",
+          "To replace optical fiber cables inside urban radio transmitters",
+          "To measure ocean pH levels in coastal estuaries",
+          "To inspire ultra-sensitive magnetic sensors operating at room temperature"
+        ],
+        "choices_ja": [
+          "渡りをしないニワトリに磁場をたどる方法を教えるため",
+          "都市の電波送信機内の光ファイバーケーブルを置き換えるため",
+          "沿岸河口域の海水pH値を測定するため",
+          "室温で動作する超高感度磁気センサーの開発に着想を得るため"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'see if they can engineer ultra-sensitive bio-inspired magnetic sensors that work at room temperature' と述べている。",
+        "key_vocab": [
+          {
+            "en": "fine-tune",
+            "ja": "精密調整する",
+            "pos": "動詞"
+          },
+          {
+            "en": "bio-inspired",
+            "ja": "生体模倣の、生物にヒントを得た",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Liam, why did our customer-support job ad attract so few experienced applicants over age forty this month?",
+            "ja": "リアム、今月のカスタマーサポート求人広告はなぜ40歳以上の経験豊富な応募者がこれほど少なかったのかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I ran the ad copy through a linguistic-bias checker yesterday, and it flagged phrases like 'digital native' and 'fast-paced recent grad energy.'",
+            "ja": "昨日、言語バイアス診断ツールに求人原稿をかけてみたんだけど、『デジタルネイティブ』とか『スピード感のある新卒エネルギー』みたいな表現が警告されたんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh! We didn't mean to exclude older candidates—we just copied an old startup template.",
+            "ja": "あっ！年配の候補者を排除するつもりはなかったのよ、古いスタートアップのひな形をそのまま流用しただけで。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly. Let's rewrite the posting to focus strictly on concrete competencies—like conflict de-escalation and ticketing software—and repost it for two more weeks.",
+            "ja": "まさにそれ。紛争沈静化スキルやチケット管理ソフト運用といった具体的な職務能力に絞って求人票を書き直し、あと2週間再掲載しよう。"
+          }
+        ],
+        "question": "What caused older experienced applicants to avoid applying for the job?",
+        "question_ja": "経験豊富な年配の応募者がその求人への応募を避けた原因は何ですか。",
+        "choices": [
+          "Phrasing in the job posting unintentionally signaled a preference for younger applicants.",
+          "The linguistic-bias checker automatically deleted resumes from older workers.",
+          "The company removed ticketing software requirements from its startup template.",
+          "Applicants over forty were not allowed to view the online ad for two weeks."
+        ],
+        "choices_ja": [
+          "求人票の言い回しが意図せず若手応募者優遇の印象を与えていたこと。",
+          "言語バイアス診断ツールが年配労働者の履歴書を自動削除していたこと。",
+          "会社がスタートアップひな形からチケット管理ソフト要件を削除したこと。",
+          "40歳以上の応募者が2週間オンライン広告を閲覧できなかったこと。"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'flagged phrases like \"digital native\" and \"fast-paced recent grad energy\"' と指摘し、女性も意図せず古いひな形を流用したと認めている。",
+        "key_vocab": [
+          {
+            "en": "competency",
+            "ja": "職務遂行能力、コンピテンシー",
+            "pos": "名詞"
+          },
+          {
+            "en": "de-escalation",
+            "ja": "鎮静化、エスカレート抑止",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, how did the neighborhood accessibility walk with the city transport planners go?",
+            "ja": "クレア、市の交通計画担当者との地域アクセシビリティ点検ウォークはどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Surprisingly productive! Walking the route beside a wheelchair user and a parent with a double stroller opened their eyes way faster than any PowerPoint report.",
+            "ja": "驚くほど有意義だったわ！車椅子利用者と2人乗りベビーカーの親と並んでルートを歩いたおかげで、どんなパワポ報告書よりもずっと早く担当者が気づいてくれたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "What stood out to them the most?",
+            "ja": "一番印象に残ったのは何だった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The crossing signal on Pine Avenue—it gives pedestrians only twelve seconds before turning red, which leaves older walkers stranded in the middle island. The engineers agreed right on the spot to extend it to twenty-two seconds.",
+            "ja": "パイン通りの横断歩道信号よ。赤になるまで歩行者に12秒しか与えられなくて、高齢の歩行者が中央島に取り残されてしまうの。技術者たちはその場で22秒へ延長することに同意してくれたわ。"
+          }
+        ],
+        "question": "What immediate improvement did the transport engineers agree to make?",
+        "question_ja": "交通技術者たちはどのような即時改善に同意しましたか。",
+        "choices": [
+          "Widen the sidewalks along Pine Avenue for double strollers",
+          "Lengthen the pedestrian crossing time at the Pine Avenue traffic light",
+          "Remove the central pedestrian island to speed up rush-hour traffic",
+          "Present a PowerPoint accessibility report at the next town meeting"
+        ],
+        "choices_ja": [
+          "2人乗りベビーカー用にパイン通りの歩道を拡幅すること",
+          "パイン通り信号の歩行者横断時間を延長すること",
+          "ラッシュ時の交通を速めるため中央の歩行者島を撤去すること",
+          "次の町民会議でアクセシビリティのパワポ報告書を発表すること"
+        ],
+        "answer": 2,
+        "explanation": "女性が 'The engineers agreed right on the spot to extend it to twenty-two seconds.' と述べている。",
+        "key_vocab": [
+          {
+            "en": "stranded",
+            "ja": "取り残された、立ち往生した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "on the spot",
+            "ja": "その場で、即座に",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Kim, I'm writing my term paper on ocean acidification, and I noticed several Oregon oyster farms have started raising native Olympia oysters alongside Pacific oysters. Why?",
+            "ja": "キム教授、海洋酸性化についての期末レポートを書いているのですが、オレゴン州のカキ養殖場数軒がマガキと並んで在来のオリンピアガキを育て始めているのに気づきました。なぜですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Great observation. Pacific oysters grow fast and dominate commercial markets, yet their larvae are notoriously sensitive to sudden drops in carbonate availability.",
+            "ja": "いい着眼点だね。マガキは成長が早くて商業市場の大半を占めているけれど、幼生が炭酸イオンの急減に非常に弱いことで知られているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So native Olympia oysters handle acidic water better?",
+            "ja": "では在来のオリンピアガキの方が酸性水に強いのですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes—having evolved in cold, naturally carbon-rich Pacific upwelling zones, they brood their larvae internally for ten days before releasing them, giving young shells a head start against corrosive water.",
+            "ja": "そう、冷たくて自然に炭素豊富な太平洋湧昇帯で進化してきたため、放出前の10日間体内で幼生を保育し、腐食性の水に対して若い殻に有利なスタートを与えられるんだよ。"
+          }
+        ],
+        "question": "Why are native Olympia oysters more resilient to acidic coastal water?",
+        "question_ja": "在来のオリンピアガキが酸性の沿岸水に対してより強い耐性を持つのはなぜですか。",
+        "choices": [
+          "They grow twice as fast as commercial Pacific oysters.",
+          "They avoid coastal upwelling zones during spring months.",
+          "They shelter larvae inside their bodies during early shell formation.",
+          "They do not require dissolved carbonate ions to build shells."
+        ],
+        "choices_ja": [
+          "商業用マガキの2倍の速さで成長するから。",
+          "春の間に沿岸の湧昇帯を避けるから。",
+          "初期の殻形成の間、体内で幼生を保護・保育するから。",
+          "殻を作るのに溶存炭酸イオンを必要としないから。"
+        ],
+        "answer": 3,
+        "explanation": "教授の 'they brood their larvae internally for ten days before releasing them, giving young shells a head start against corrosive water' が根拠。",
+        "key_vocab": [
+          {
+            "en": "brood",
+            "ja": "（卵・幼生を）抱いて育てる、保育する",
+            "pos": "動詞"
+          },
+          {
+            "en": "head start",
+            "ja": "有利なスタート、先行優位",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I received an email inviting me to complete an automated video screening for the data-analyst position, and the notice mentions an AI speech-scoring tool.",
+            "ja": "すみません、データアナリスト職の自動動画選考への案内メールを受け取ったのですが、通知にAI音声採点ツールを使用すると記載されていました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, that's our standard first-round notice under the city's transparency guidelines. How can I assist you?",
+            "ja": "はい、市の透明性ガイドラインに基づく標準的な一次選考通知です。どのようなご用件でしょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I have a mild speech stutter, so automated vocal-pace scoring usually misreads my pauses. Is there a human-reviewed option available?",
+            "ja": "私には軽度の吃音があり、自動の話速採点では間合いが誤判定されやすいのです。人間が審査する選択肢はありますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Absolutely. Just reply to the invitation email with the subject line 'Alternative Assessment Request' before Friday, and we'll swap your video screening for a written case study graded directly by our analytics manager.",
+            "ja": "もちろんです。金曜日までに件名を『代替評価申請』として案内メールへ返信していただければ、動画選考を分析マネージャーが直接採点する記述式ケーススタディへ変更いたします。"
+          }
+        ],
+        "question": "How can the man opt out of the AI video screening?",
+        "question_ja": "男性はどうすればAI動画選考を回避して代替評価を受けられますか。",
+        "choices": [
+          "Visit the human-resources office in person before Friday",
+          "Record the video interview without enabling the microphone",
+          "Ask the analytics manager for extra speaking time on the video portal",
+          "Reply to the invitation email by Friday requesting an alternative assessment"
+        ],
+        "choices_ja": [
+          "金曜日までに人事オフィスを直接訪問する",
+          "マイクを有効にせず動画面接を録画する",
+          "動画ポータル上で分析マネージャーに発言時間延長を頼む",
+          "金曜日までに案内メールへ返信して代替評価を申請する"
+        ],
+        "answer": 4,
+        "explanation": "女性が 'Just reply to the invitation email with the subject line \"Alternative Assessment Request\" before Friday' と案内している。",
+        "key_vocab": [
+          {
+            "en": "stutter",
+            "ja": "吃音（きつおん）",
+            "pos": "名詞"
+          },
+          {
+            "en": "alternative assessment",
+            "ja": "代替評価",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "The Invention of Tactile Paving in Okayama",
+        "speaker_gender": "female",
+        "passage": "Today, textured yellow paving blocks guide visually impaired pedestrians across railway platforms, crosswalks, and airport terminals on every inhabited continent. Few commuters realize that this global safety standard originated in 1965 in Okayama, Japan, through the quiet determination of inventor Seiichi Miyake. Deeply concerned about a close friend who was losing his eyesight, Miyake spent his own savings designing concrete tiles featuring two unmistakable raised patterns felt easily through shoe soles or a white cane: parallel bars indicating a safe straight path forward, and grids of blister dots signaling caution at curb edges or train platforms. Okayama Prefecture first laid Miyake's 'Tenji blocks' near a local school for the blind in March 1967. Within a decade, Japan National Railways mandated them nationwide, and international standards organizations eventually adopted the two-pattern language worldwide.",
+        "passage_ja": "今日、凹凸のついた黄色い舗装ブロックは、人が住むすべての大陸の駅ホーム、横断歩道、空港ターミナルで視覚障害のある歩行者を導いている。この世界的な安全標準が1965年、発明家・三宅精一氏の静かな決意によって日本の岡山で誕生したことを知る通勤客は少ない。視力を失いつつあった親しい友人を深く案じた三宅氏は私財を投じ、靴底や白杖を通して容易に判別できる2種類の明確な突起パターンを持つコンクリートタイルを設計した。安全な直進経路を示す平行線（誘導ブロック）と、歩道縁石や駅ホームの端で注意を促す点状突起の格子（警告ブロック）である。岡山県は1967年3月に地元の盲学校付近へ初めて三宅氏の「点字ブロック」を敷設した。10年以内に日本国有鉄道が全国標準として義務化し、やがて国際標準化機構もこの2パターン言語を世界中で採用した。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What motivated Seiichi Miyake to invent tactile paving blocks?",
+            "question_ja": "三宅精一氏が点字ブロックを発明する動機となったのは何ですか。",
+            "choices": [
+              "He wanted to help a close friend who was losing his vision navigate safely.",
+              "Japan National Railways hired him to redesign train platforms in 1965.",
+              "International standards bodies held a global urban-design contest.",
+              "He sought to reduce slipping accidents on rainy concrete sidewalks."
+            ],
+            "choices_ja": [
+              "視力を失いつつあった親しい友人が安全に歩けるよう助けたいと思ったから。",
+              "1965年に国鉄が駅ホーム再設計のため彼を雇ったから。",
+              "国際標準化機構が世界的な都市デザインコンテストを開催したから。",
+              "雨の日のコンクリート歩道での転倒事故を減らそうとしたから。"
+            ],
+            "answer": 1,
+            "explanation": "'Deeply concerned about a close friend who was losing his eyesight, Miyake spent his own savings designing concrete tiles' が直接の動機。",
+            "key_vocab": [
+              {
+                "en": "blister dot",
+                "ja": "点状突起",
+                "pos": "名詞"
+              },
+              {
+                "en": "determination",
+                "ja": "決意、強い意志",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What do the grids of raised dots on tactile blocks indicate to pedestrians?",
+            "question_ja": "点字ブロック上の点状突起の格子は歩行者に何を示していますか。",
+            "choices": [
+              "A straight obstacle-free walkway ahead",
+              "A warning point such as a curb edge or platform boundary",
+              "The location of an underground subway elevator",
+              "An area reserved exclusively for bicycle commuters"
+            ],
+            "choices_ja": [
+              "前方の障害物のない直進経路",
+              "歩道縁石やホーム端などの注意・警告地点",
+              "地下の地下鉄エレベーターの位置",
+              "自転車通勤者専用の区域"
+            ],
+            "answer": 2,
+            "explanation": "'grids of blister dots signaling caution at curb edges or train platforms' が根拠。",
+            "key_vocab": [
+              {
+                "en": "unmistakable",
+                "ja": "紛れもない、明確な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "cane",
+                "ja": "杖（白杖）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Restoring Wild Oyster Reefs for Coastal Defense",
+        "speaker_gender": "male",
+        "passage": "Before industrial overharvesting and shoreline dredging wiped out nearly eighty-five percent of Earth's wild oyster reefs, dense underwater beds of oysters once lined estuaries from New York Harbor to Hong Kong. Today, coastal engineers are actively rebuilding these living reefs—not primarily for seafood, but as self-repairing coastal defenses. Volunteers and marine contractors submerge recycled restaurant oyster shells inside biodegradable mesh cages along eroding shorelines. Free-swimming wild oyster larvae naturally cement themselves onto the calcium-rich shells, gradually fusing into rugged three-dimensional ridges. Unlike rigid concrete seawalls that crack under storm surges and require expensive repairs, living oyster reefs absorb wave energy, trap shoreline sediment, filter hundreds of millions of liters of murky harbor water, and even grow vertically over time to keep pace with gradual sea-level rise.",
+        "passage_ja": "工業的な乱獲と沿岸浚渫が地球上の野生カキ礁の約85％を失わせる以前、密集した海底のカキ床がかつてニューヨーク港から香港に至る河口域を縁取っていた。今日、沿岸工学者たちは主に食用ではなく、自己修復する沿岸防衛施設としてこれらの生きた礁を積極的に再建している。ボランティアや海洋施工業者は、レストランから回収したカキ殻を生分解性メッシュかごに入れて侵食海岸沿いへ沈める。海中を浮遊する野生カキの幼生はカルシウム豊富な殻へ自然に固着し、次第に頑丈な立体礁へと融合していく。高潮でひび割れ高額な補修を要する硬直的なコンクリート防潮堤とは異なり、生きたカキ礁は波のエネルギーを吸収し、海岸堆積物を捕捉し、濁った港湾水を何億リットルも濾過するうえ、緩やかな海面上昇に歩調を合わせて垂直方向へ成長することさえできる。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do restoration teams place recycled restaurant oyster shells in mesh cages underwater?",
+            "question_ja": "再生チームがレストランから回収したカキ殻をメッシュかごに入れて海底に沈めるのはなぜですか。",
+            "choices": [
+              "To prevent commercial fishing boats from dredging shallow bays",
+              "To supply dissolved fertilizer for nearby seagrass farms",
+              "To give wild oyster larvae a calcium-rich surface to attach and build reefs",
+              "To replace concrete foundations beneath New York Harbor bridges"
+            ],
+            "choices_ja": [
+              "商業漁船が浅い湾を浚渫するのを防ぐため",
+              "近隣の海草農場へ溶存肥料を供給するため",
+              "野生カキ幼生が固着して礁を形成できるカルシウム豊富な基盤を与えるため",
+              "ニューヨーク港の橋梁下のコンクリート基礎を置き換えるため"
+            ],
+            "answer": 3,
+            "explanation": "'Free-swimming wild oyster larvae naturally cement themselves onto the calcium-rich shells, gradually fusing into rugged three-dimensional ridges.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "dredging",
+                "ja": "浚渫（しゅんせつ：海底掘削）",
+                "pos": "名詞"
+              },
+              {
+                "en": "murky",
+                "ja": "濁った",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What advantage do living oyster reefs have over rigid concrete seawalls?",
+            "question_ja": "生きたカキ礁には硬直的なコンクリート防潮堤と比べてどのような利点がありますか。",
+            "choices": [
+              "They can be constructed instantly overnight before a hurricane hits.",
+              "They eliminate the presence of shoreline sediment completely.",
+              "They stop global carbon emissions from entering estuaries.",
+              "They filter harbor water and can grow upward as sea levels slowly rise."
+            ],
+            "choices_ja": [
+              "ハリケーン襲来前の一晩で即座に建設できる。",
+              "海岸の堆積物を完全に取り除く。",
+              "世界的な炭素排出が河口域へ入るのを止める。",
+              "港湾水を濾過し、緩やかな海面上昇に合わせて上方へ成長できる。"
+            ],
+            "answer": 4,
+            "explanation": "'filter hundreds of millions of liters of murky harbor water, and even grow vertically over time to keep pace with gradual sea-level rise.' が根拠。",
+            "key_vocab": [
+              {
+                "en": "storm surge",
+                "ja": "高潮",
+                "pos": "名詞"
+              },
+              {
+                "en": "keep pace with",
+                "ja": "〜に遅れずについていく、歩調を合わせる",
+                "pos": "熟語"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Magnetoreception in Sea Turtles and Salmon",
+        "speaker_gender": "female",
+        "passage": "Migratory songbirds are far from the only travelers tuned into Earth's magnetic field. Loggerhead sea turtles hatch on Florida beaches, swim straight into the North Atlantic gyre for nearly a decade, and eventually return to nest along the exact stretch of coastline where they emerged—even though open ocean offers no permanent visual landmarks. Experiments by biologist Kenneth Lohmann showed that hatchling turtles sense both magnetic inclination and field intensity, forming a two-coordinate 'magnetic map.' When researchers surrounded laboratory swimming tanks with coils mimicking the magnetic signature of Portugal, young Florida turtles immediately turned southward, steering safely back toward warm currents instead of drifting into frigid northern waters. Pacific salmon rely on a strikingly similar geomagnetic imprint, memorizing the magnetic signature of their home river mouth as juveniles so they can locate it years later from thousands of kilometers away.",
+        "passage_ja": "地球の磁場に同調している旅人は渡り鳴禽類だけではない。アカウミガメはフロリダの砂浜で孵化し、約10年間北大西洋環流へ泳ぎ出た後、外洋には恒久的な視覚的目印がないにもかかわらず、最終的に自らが孵化した海岸線のまさに同じ区間へ産卵に戻ってくる。生物学者ケネス・ローマンによる実験は、ウミガメ幼体が磁気の伏角と磁場強度の双方を感知して2座標の「磁気地図」を形成していることを示した。研究者が実験室の水槽をコイルで囲んでポルトガル沖の磁気特徴を再現すると、フロリダ産の幼ガメは直ちに南へ針路を変え、冷たい北方海域へ流されるのを避けて暖かい海流へと安全に向かった。太平洋サケも驚くほど似た地磁気刷り込みに頼っており、幼魚期に母川河口の磁気特徴を記憶することで何年も後に何千キロも離れた場所からそこを見つけ出せるのだ。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How did young Florida sea turtles react when lab coils reproduced Portugal's magnetic field?",
+            "question_ja": "実験室のコイルでポルトガル沖の磁場を再現したとき、フロリダ産の幼ガメはどのように反応しましたか。",
+            "choices": [
+              "They turned south to stay within warm Atlantic currents.",
+              "They stopped swimming and sank to the bottom of the tank.",
+              "They swam directly north toward colder European waters.",
+              "They lost all sense of direction until visual landmarks appeared."
+            ],
+            "choices_ja": [
+              "暖かい大西洋海流内にとどまるため南へ針路を変えた。",
+              "泳ぐのをやめて水槽の底へ沈んだ。",
+              "より冷たい欧州海域へ向かって真北へ泳いだ。",
+              "視覚的目印が現れるまで方向感覚を完全に失った。"
+            ],
+            "answer": 1,
+            "explanation": "'young Florida turtles immediately turned southward, steering safely back toward warm currents' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "gyre",
+                "ja": "海洋環流",
+                "pos": "名詞"
+              },
+              {
+                "en": "frigid",
+                "ja": "極寒の、凍えるほど冷たい",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What do loggerhead turtles and Pacific salmon have in common according to the passage?",
+            "question_ja": "本文によると、アカウミガメと太平洋サケに共通していることは何ですか。",
+            "choices": [
+              "Both spend ten years migrating inside the North Atlantic gyre.",
+              "Both memorize the magnetic signature of their birthplace to return years later.",
+              "Both rely primarily on constellations above the ocean surface.",
+              "Both hatch inside freshwater rivers before entering warm currents."
+            ],
+            "choices_ja": [
+              "どちらも北大西洋環流の中で10年間回遊する。",
+              "どちらも出生地の磁気特徴を記憶し何年も後に戻ってくる。",
+              "どちらも主に海面上の星座に依存している。",
+              "どちらも暖かい海流に入る前に淡水河川内で孵化する。"
+            ],
+            "answer": 2,
+            "explanation": "ウミガメもサケも幼少期に出生地・母川河口の磁気特徴を記憶し、何年も後に遠洋から戻る点が共通している。",
+            "key_vocab": [
+              {
+                "en": "imprint",
+                "ja": "刷り込み、刻印",
+                "pos": "名詞"
+              },
+              {
+                "en": "juvenile",
+                "ja": "幼体の、幼魚の",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Structured Work-Sample Tests in Fair Hiring",
+        "speaker_gender": "male",
+        "passage": "For decades, traditional hiring relied heavily on unstructured interviews and prestigious university degrees—two filters that organizational psychologists have repeatedly shown to be surprisingly weak predictors of actual job success. Unstructured chats tend to reward candidates who share an interviewer's hobbies or speaking style, while degree requirements exclude skilled professionals who entered their field through apprenticeships or self-study. As an alternative, evidence-based employers are turning to paid, standardized work-sample tests. Instead of asking abstract brainteasers or letting opaque AI guess personality from video clips, hiring teams ask finalists to complete a realistic ninety-minute task mirroring the real job—such as debugging a sample code module, drafting a concise policy memo, or resolving a simulated customer complaint. Scored blindly against clear criteria, work samples consistently rank among the strongest, fairest predictors of future job performance.",
+        "passage_ja": "何十年もの間、従来の採用は非構造化面接と名門大学学位に大きく依存してきたが、これら2つのフィルターは実際の職務成功を予測する力が驚くほど弱いことを組織心理学者が繰り返し示してきた。非構造化の雑談面接は面接官と趣味や話し方が似た候補者を優遇しがちであり、学歴要件は徒弟制度や独学で分野に入った熟練専門家を排除してしまう。代替策として、根拠重視の企業は有給の標準化されたワークサンプルテスト（業務実技試験）へ移行しつつある。抽象的ななぞなぞを出したり不透明なAIに動画から性格を推測させたりする代わりに、採用チームは最終候補者にサンプルコードのデバッグ、簡潔な政策メモの作成、模擬顧客苦情対応など実務を反映した90分の現実的課題を依頼する。明確な基準で匿名採点されるワークサンプルは、将来の職務遂行能力を予測する最も強力かつ公正な手法の一つと一貫して評価されている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why do organizational psychologists criticize traditional unstructured job interviews?",
+            "question_ja": "組織心理学者が従来の非構造化採用面接を批判しているのはなぜですか。",
+            "choices": [
+              "They take much longer than ninety-minute work-sample tasks.",
+              "They prevent interviewers from checking university graduation years.",
+              "They predict job performance poorly and often favor personal similarity.",
+              "They require expensive software to score customer complaints."
+            ],
+            "choices_ja": [
+              "90分のワークサンプル課題よりはるかに長い時間がかかるから。",
+              "面接官が大学の卒業年を確認するのを妨げるから。",
+              "職務成果の予測力が弱く個人的な類似性を優遇しがちだから。",
+              "顧客苦情を採点するために高価なソフトウェアを必要とするから。"
+            ],
+            "answer": 3,
+            "explanation": "'weak predictors of actual job success. Unstructured chats tend to reward candidates who share an interviewer's hobbies or speaking style' が根拠。",
+            "key_vocab": [
+              {
+                "en": "brainteaser",
+                "ja": "難問、思考パズル",
+                "pos": "名詞"
+              },
+              {
+                "en": "apprenticeship",
+                "ja": "徒弟制度、実地見習い研修",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How do paid work-sample tests evaluate job candidates?",
+            "question_ja": "有給ワークサンプルテストは求職者をどのように評価しますか。",
+            "choices": [
+              "By analyzing vocal cadence and micro-expressions during a video chat",
+              "By ranking applicants solely on their university grade averages",
+              "By asking finalists to solve abstract mathematical riddles",
+              "By blindly grading realistic job tasks using clear predetermined criteria"
+            ],
+            "choices_ja": [
+              "ビデオチャット中の話速や微表情を分析することによって",
+              "大学の成績平均点のみで応募者を順位付けすることによって",
+              "最終候補者に抽象的な数学パズルを解かせることによって",
+              "明確な事前基準を用いて実務に即した課題を匿名採点することによって"
+            ],
+            "answer": 4,
+            "explanation": "'complete a realistic ninety-minute task mirroring the real job... Scored blindly against clear criteria' が根拠。",
+            "key_vocab": [
+              {
+                "en": "mirror",
+                "ja": "〜を反映する、模す",
+                "pos": "動詞"
+              },
+              {
+                "en": "predetermined",
+                "ja": "あらかじめ定められた",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Sensory-Friendly Hours in Public Spaces",
+        "speaker_gender": "female",
+        "passage": "Universal design is often pictured purely in physical terms—elevators, wider doorways, and sloped walkways. Increasingly, however, museums, supermarkets, and international airports are expanding accessibility to include sensory design for neurodivergent visitors, including autistic people and individuals sensitive to bright glare or loud noise. Ordinary retail environments can feel painfully overwhelming because of flickering fluorescent lights, booming background music, and sudden loudspeaker announcements. In response, hundreds of grocery chains and cultural institutions now schedule weekly 'sensory-friendly hours'—dimming overhead lights, muting store radio, pausing non-emergency announcements, and setting aside quiet decompression lounges. Store managers quickly discovered that these calmer periods attract not only neurodivergent shoppers, but also migraine sufferers, exhausted parents with sleeping infants, and older patrons who simply appreciate a peaceful atmosphere—another clear example of inclusive design enriching everyday civic life.",
+        "passage_ja": "ユニバーサルデザインはしばしばエレベーター、幅広のドア、スロープ歩道といった純粋に物理的な側面だけで想像されがちである。しかし近年、博物館やスーパーマーケット、国際空港は、自閉スペクトラム症の人々や強いまぶしさ・大音量に敏感な人々を含む神経多様性のある来館者のため、感覚設計へとアクセシビリティを広げている。通常の商業環境はちらつく蛍光灯、大音量のBGM、突然の館内放送によって苦痛なほど圧倒的に感じられることがある。これに応え、何百もの食料品チェーンや文化施設が現在、週ごとの「センサリ・フレンドリーアワー（感覚配慮時間帯）」を設定し、頭上照明を落とし、店内ラジオを消音し、緊急以外の放送を止め、静かなクールダウン休憩室を設けている。店長たちはすぐ、この落ち着いた時間帯が神経多様性のある買い物客だけでなく、片頭痛持ち、眠る乳児を連れた疲れた親、静かな雰囲気を好む高齢客も引き寄せることに気づいた。包摂的設計が日常の市民生活を豊かにするもう一つの明確な例である。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What adjustments do stores typically make during 'sensory-friendly hours'?",
+            "question_ja": "店舗は「感覚配慮時間帯」に通常どのような調整を行いますか。",
+            "choices": [
+              "Lowering lighting, turning off music, and halting routine loudspeaker announcements",
+              "Closing elevators and widening checkout lanes for faster shopping",
+              "Playing calming classical music at higher volume across the aisles",
+              "Restricting entry strictly to shoppers holding medical certificates"
+            ],
+            "choices_ja": [
+              "照明を落とし、BGMを消し、通常の館内放送を停止する",
+              "エレベーターを閉じ、迅速な買い物向けにレジ通路を広げる",
+              "通路全体で落ち着いたクラシック音楽をより大きな音量で流す",
+              "医師の診断書を持つ買い物客のみに入場を厳格に制限する"
+            ],
+            "answer": 1,
+            "explanation": "'dimming overhead lights, muting store radio, pausing non-emergency announcements, and setting aside quiet decompression lounges' が根拠。",
+            "key_vocab": [
+              {
+                "en": "flickering",
+                "ja": "ちらつく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "decompression",
+                "ja": "緊張緩和、クールダウン",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Who else besides neurodivergent visitors has welcomed sensory-friendly shopping hours?",
+            "question_ja": "神経多様性のある来館者以外に、どのような人々が感覚配慮時間帯を歓迎していますか。",
+            "choices": [
+              "Store radio announcers looking for quieter studio spaces",
+              "People with migraines, parents of sleeping babies, and older shoppers",
+              "International tourists seeking guided museum loudspeaker tours",
+              "Retail contractors installing brighter fluorescent lights"
+            ],
+            "choices_ja": [
+              "より静かなスタジオ空間を探す店内ラジオアナウンサー",
+              "片頭痛のある人、眠る乳児を連れた親、高齢の買い物客",
+              "館内放送付きの博物館ガイドツアーを求める外国人観光客",
+              "より明るい蛍光灯を設置する店舗工事業者"
+            ],
+            "answer": 2,
+            "explanation": "'migraine sufferers, exhausted parents with sleeping infants, and older patrons' が明記されている。",
+            "key_vocab": [
+              {
+                "en": "migraine",
+                "ja": "片頭痛",
+                "pos": "名詞"
+              },
+              {
+                "en": "mute",
+                "ja": "消音する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Pteropods: The Canary in the Acidifying Ocean",
+        "speaker_gender": "male",
+        "passage": "Drifting near the surface of polar and subpolar seas are tiny, free-swimming marine snails known as pteropods, nicknamed 'sea butterflies' because their delicate muscular wings beat gracefully through cold water. Though rarely larger than a lentil, pteropods play an outsized role in marine food webs: they serve as a staple food source for juvenile pink salmon, herring, seabirds, and baleen whales. Because pteropods construct ultra-thin shells out of aragonite—a highly soluble form of calcium carbonate—marine chemists monitor them as an early-warning indicator of ocean acidification. Surveys in the Southern Ocean and along the California coast have already documented wild pteropods bearing pitted, partially dissolved shells, forcing the snails to expend extra energy repairing damage instead of growing or reproducing. Scientists warn that severe pteropod declines could ripple rapidly upward through commercial fisheries.",
+        "passage_ja": "極域および亜極域の海面近くを漂うのは翼足類（プテロポッド）として知られる微小な遊泳性巻貝で、繊細な筋肉質の翼を冷たい水中で優雅に羽ばたかせることから「海のチョウ」の愛称を持つ。レンズ豆より大きくなることはめったにないが、翼足類は海洋食物網で極めて大きな役割を担っており、カラフトマスの幼魚、ニシン、海鳥、ヒゲクジラの主食となっている。翼足類は炭酸カルシウムの中でも非常に溶けやすいアラゴナイトで極薄の殻を作るため、海洋化学者はそれらを海洋酸性化の早期警戒指標として監視している。南極海やカリフォルニア沖の調査ではすでに、穴が開いたり部分的に溶けたりした殻を持つ野生の翼足類が記録されており、巻貝は成長や繁殖の代わりに損傷修復へ余分なエネルギーを費やさざるを得なくなっている。科学者は翼足類の深刻な減少が商業漁業へと急速に波及しかねないと警告している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why are pteropods especially vulnerable to ocean acidification?",
+            "question_ja": "翼足類が海洋酸性化に対して特に脆弱なのはなぜですか。",
+            "choices": [
+              "They live only in warm tropical waters with few marine plants.",
+              "They cannot swim away from commercial fishing nets.",
+              "Their very thin shells are made of a calcium mineral that dissolves easily.",
+              "They feed exclusively on juvenile salmon and herring."
+            ],
+            "choices_ja": [
+              "海草の少ない暖かい熱帯海域にしか生息していないから。",
+              "商業漁網から泳いで逃げられないから。",
+              "極めて薄い殻が溶けやすいカルシウム鉱物で作られているから。",
+              "サケ幼魚とニシンのみを餌にしているから。"
+            ],
+            "answer": 3,
+            "explanation": "'construct ultra-thin shells out of aragonite—a highly soluble form of calcium carbonate' が根拠。",
+            "key_vocab": [
+              {
+                "en": "soluble",
+                "ja": "溶けやすい、可溶性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "pitted",
+                "ja": "穴だらけになった、腐食孔のある",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "Why are fisheries managers concerned about shell damage in wild pteropods?",
+            "question_ja": "漁業関係者が野生翼足類の殻の損傷を懸念しているのはなぜですか。",
+            "choices": [
+              "Damaged pteropods release toxic chemicals into California estuaries.",
+              "Pteropods are the most expensive luxury seafood sold in polar ports.",
+              "Thick pteropod shells clog the intake pipes of oyster hatcheries.",
+              "Declining pteropod numbers could disrupt food supplies for salmon and other fish."
+            ],
+            "choices_ja": [
+              "損傷した翼足類がカリフォルニアの河口へ有毒化学物質を放出するから。",
+              "翼足類が極域の港で売られる最も高価な高級海産物だから。",
+              "厚い翼足類の殻がカキ孵化場の取水管を詰まらせるから。",
+              "翼足類の減少がサケなど商業魚種の餌供給を乱しかねないから。"
+            ],
+            "answer": 4,
+            "explanation": "翼足類はカラフトマス幼魚やニシンなどの主食であり、減少が商業漁業へ波及し得る（ripple rapidly upward through commercial fisheries）ことが懸念理由。",
+            "key_vocab": [
+              {
+                "en": "outsized",
+                "ja": "極めて大きな、並外れた",
+                "pos": "形容詞"
+              },
+              {
+                "en": "ripple",
+                "ja": "波及する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a marine biology student volunteering at a weekend community oyster-reef building event at Harbor Point. You do not own heavy work gloves, and you plan to take the 8:00 a.m. shuttle bus from downtown. Listen to the volunteer coordinator's message.",
+        "situation_ja": "あなたは週末にハーバーポイントで開催される地域カキ礁造成イベントにボランティア参加する海洋生物学専攻の学生です。厚手の作業用手袋を持っておらず、中心街から午前8時のシャトルバスに乗る予定です。ボランティア担当者のメッセージを聞きなさい。",
+        "question": "What should you do before boarding the shuttle bus on Saturday?",
+        "question_ja": "土曜日にシャトルバスへ乗る前に何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello Harbor Point Oyster Reef volunteers! Because Saturday's morning low tide arrives thirty minutes earlier than originally charted, our downtown shuttle from Civic Plaza will now leave promptly at 7:30 a.m. rather than 8:00, so we can set shell cages before water rises. Please wear closed-toe waterproof boots; open sandals are not allowed on oyster shells. We have plenty of cut-resistant work gloves to lend out on site, so don't worry if you don't own a pair. However, all volunteers must sign the electronic shoreline safety waiver via the link emailed yesterday—staff cannot accept paper forms at the bus stop, and anyone without a completed digital waiver will not be allowed to board.",
+        "announcement_ja": "ハーバーポイント・カキ礁ボランティアの皆様、こんにちは！土曜朝の干潮が当初の潮見表より30分早まるため、シビック広場発の中心街シャトルバスは午前8時ではなく7時30分きっかりに出発することになりました。水位が上がる前に殻かごを設置するためです。つま先の閉じた防水ブーツを着用してください。カキ殻の上ではサンダルは不可です。耐切創作業手袋は現地で十分に貸し出しますので、お持ちでなくてもご安心ください。ただし、全ボランティアは昨日メール送付したリンクから電子沿岸安全同意書へ署名する必要があります。バス停で紙の用紙は受け付けられず、デジタル同意書未完了の方は乗車できません。",
+        "choices": [
+          "Sign the digital safety waiver online and reach Civic Plaza by 7:30 a.m. in waterproof boots",
+          "Buy cut-resistant work gloves and bring a printed paper waiver to the 8:00 a.m. bus",
+          "Arrive at Civic Plaza at 8:00 a.m. wearing sandals to pick up boots on site",
+          "Wait until the afternoon high tide to sign the electronic waiver at the shoreline"
+        ],
+        "choices_ja": [
+          "オンラインで電子安全同意書に署名し、防水ブーツを履いて午前7時30分までにシビック広場へ行く",
+          "耐切創作業手袋を買い、印刷した紙の同意書を持って午前8時のバスへ行く",
+          "現地でブーツを借りるためサンダル履きで午前8時にシビック広場へ到着する",
+          "午後の満潮まで待ってから海岸で電子同意書に署名する"
+        ],
+        "answer": 1,
+        "explanation": "手袋は現地貸出があるが、シャトル出発が7:30に前倒しされ、つま先の閉じた防水ブーツ着用と乗車前のオンライン電子同意書（digital waiver）完了が必須。",
+        "key_vocab": [
+          {
+            "en": "cut-resistant",
+            "ja": "耐切創の（切れにくい）",
+            "pos": "形容詞"
+          },
+          {
+            "en": "waiver",
+            "ja": "免責同意書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are planning a visit to the Metropolitan Natural History Museum with your nephew, who is autistic and sensitive to loud crowds. You want to visit during Sensory-Friendly Hours and also see the new Ocean Acidification Hall. Listen to the museum's accessibility line.",
+        "situation_ja": "あなたは自閉スペクトラム症で人混みの騒音に敏感な甥と一緒にメトロポリタン自然史博物館を訪れる計画を立てています。感覚配慮時間帯に訪れ、さらに新しい海洋酸性化展示ホールも見たいと考えています。博物館のアクセシビリティ案内を聞きなさい。",
+        "question": "When should you schedule your visit, and what should you request at the entrance?",
+        "question_ja": "いつ訪問を予定すべきで、入口で何を申し出るべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Metropolitan Natural History Museum Accessibility Line. Our Sensory-Friendly Hours run every second Saturday and every fourth Sunday of the month from 8:30 to 10:30 a.m., before general admission opens. Please note that during Saturday morning sensory sessions, the Ocean Acidification Hall undergoes routine aquarium tank maintenance and remains closed; however, it is fully open with dimmed lights and muted sound effects during the fourth Sunday session. Noise-canceling headphones and visual floor maps are available free of charge at the North Coat Check with no deposit required. Advance online registration is recommended so you can enter directly through the quiet East Garden door.",
+        "announcement_ja": "メトロポリタン自然史博物館アクセシビリティ案内へようこそ。感覚配慮時間帯は毎月第2土曜日と第4日曜日の午前8時30分から10時30分まで、一般開館前に実施しています。なお土曜朝の感覚配慮回では海洋酸性化ホールが定例水槽メンテナンスのため閉鎖されますが、第4日曜日の回では照明を落とし効果音を消音した状態で全面開放されます。ノイズキャンセリングヘッドホンと視覚的フロアマップは北コート預かり所で保証金不要・無料にて貸し出しています。静かな東庭園口から直接入場できるよう、事前のオンライン登録をおすすめします。",
+        "choices": [
+          "Visit on the second Saturday morning and pay a deposit for headphones at the East door",
+          "Visit on the fourth Sunday morning and pick up free headphones at the North Coat Check",
+          "Arrive after 10:30 a.m. on Saturday so the Ocean Acidification Hall is quieter",
+          "Skip online registration and wait in the general admission lobby on Sunday"
+        ],
+        "choices_ja": [
+          "第2土曜日の朝に訪れ、東口で保証金を払ってヘッドホンを借りる",
+          "第4日曜日の朝に訪れ、北コート預かり所で無料のヘッドホンを受け取る",
+          "海洋酸性化ホールが静かになる土曜午前10時30分以降に到着する",
+          "オンライン登録を省き、日曜日に一般入場ロビーで待つ"
+        ],
+        "answer": 2,
+        "explanation": "海洋酸性化ホールは第2土曜朝は水槽メンテで閉鎖、第4日曜朝に開放。また北コート預かり所で無料・保証金不要でヘッドホンを借りられる。",
+        "key_vocab": [
+          {
+            "en": "noise-canceling",
+            "ja": "ノイズキャンセリングの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "deposit",
+            "ja": "保証金、デポジット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a human-resources manager at a mid-sized logistics firm in New York City. Your company uses an automated resume-ranking tool to screen applicants for warehouse supervisor jobs, and you need to stay compliant with the city's annual AI bias-audit law. Listen to your legal advisor's voicemail.",
+        "situation_ja": "あなたはニューヨーク市にある中規模物流会社の人事マネージャーです。同社は倉庫監督職の応募者選考に自動履歴書順位付けツールを使用しており、市の年次AIバイアス監査法を遵守する必要があります。法務アドバイザーの留守番電話を聞きなさい。",
+        "question": "Which action is required before continuing to use the resume-ranking tool?",
+        "question_ja": "履歴書順位付けツールを使い続ける前に求められる対応はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Hi, this is Jordan from Morales Employment Law following up on your warehouse recruiting software. Since your tool ranks resumes automatically to decide who gets interviewed, it definitely falls under the city's Automated Employment Decision Tool law. Two items are urgent before next month's hiring wave. First, our internal HR team cannot conduct the bias audit itself—the statute requires an independent third-party auditor who had no role in building or selling the software, and you must post a public summary of those audit results on your company's careers webpage. Second, you must notify all city-based applicants at least ten business days before using the tool on their files, either directly in the job posting or by email.",
+        "announcement_ja": "こんにちは、モラレス労働法務事務所のジョーダンです。御社の倉庫採用ソフトウェアの件でフォローアップのお電話です。面接対象者を決めるために履歴書を自動順位付けしているため、市の自動雇用決定ツール条例の適用対象に間違いなく該当します。来月の採用活動前に急務が2点あります。第1に、社内の人事チーム自身でバイアス監査を行うことはできません。条例はソフトの開発・販売に一切関与していない独立第三者監査人を義務付けており、その監査結果の要約を自社採用ページ上で公開する必要があります。第2に、市の対象応募者全員に対し、ツール適用から少なくとも10営業日前までに求人票またはメールで通知しなければなりません。",
+        "choices": [
+          "Have your internal HR team run a bias audit and keep results confidential",
+          "Ask the software vendor to audit its own code and notify applicants one day prior",
+          "Hire an independent auditor, publish the audit summary, and give candidates ten business days' notice",
+          "Stop posting warehouse supervisor jobs on your company's public careers webpage"
+        ],
+        "choices_ja": [
+          "社内人事チームにバイアス監査を実施させ結果を非公開に保つ",
+          "ソフト販売ベンダーに自社コードを監査させ応募者へ1日前に通知する",
+          "独立監査人に依頼して監査要約を公開し、候補者へ10営業日前までに通知する",
+          "自社公開採用ページへの倉庫監督職求人の掲載を停止する"
+        ],
+        "answer": 3,
+        "explanation": "①独立第三者監査人による監査と採用ページでの結果要約公開、②ツール使用の少なくとも10営業日前までの通知、が必須要件。",
+        "key_vocab": [
+          {
+            "en": "statute",
+            "ja": "法令、条例",
+            "pos": "名詞"
+          },
+          {
+            "en": "business day",
+            "ja": "営業日",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are an amateur birdwatcher signing up for an evening coastal migration-tracking tour at Seabrook Bird Observatory. You want to bring your smartphone to log sightings on an observation app during the radar demonstration. Listen to the observatory's recorded instructions.",
+        "situation_ja": "あなたはシーブルック鳥類観測所の夜間沿岸渡り追跡ツアーに申し込むアマチュア野鳥観察者です。レーダー実演中に観察アプリへ記録するためスマートフォンを持参したいと考えています。観測所の録音案内を聞きなさい。",
+        "question": "What must you do with your smartphone during the observatory tour?",
+        "question_ja": "観測所ツアー中、スマートフォンをどのように扱う必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for registering for tonight's Autumn Migration Tracking Tour at Seabrook Bird Observatory. Check-in starts at 6:30 p.m. at the Dune Cabin. Tonight's program includes two parts: an indoor weather-radar presentation at 7:00, followed by a visit to our outdoor magnetic-orientation research hut at 8:00. Smartphones are welcome inside the Dune Cabin for note-taking. However, when we walk out to the magnetic-orientation hut where tagged songbirds are resting before release, all visitors must switch phones completely to Airplane Mode—not merely silent or vibrate—because wireless radio signals interfere with the birds' natural compass. You can reconnect and upload your app sightings once we return to the parking area at 9:00.",
+        "announcement_ja": "今夜のシーブルック鳥類観測所・秋の渡り追跡ツアーにご登録いただきありがとうございます。受付は午後6時30分にデューンキャビンで始まります。今夜のプログラムは2部構成で、午後7時に屋内での気象レーダー解説、続いて午後8時に屋外の磁気定位研究小屋の見学を行います。デューンキャビン内ではメモ用としてのスマートフォン使用を歓迎します。ただし、放鳥前の標識鳴禽類が休んでいる磁気定位小屋へ移動する際は、無線電波信号が鳥の天然コンパスを妨害するため、単なるマナーモードやバイブではなく完全に機内モードへ切り替えてください。午後9時に駐車場へ戻ってから再接続してアプリへ観察記録をアップロードできます。",
+        "choices": [
+          "Leave your smartphone locked in your car during the entire evening",
+          "Keep your phone on vibrate mode inside the magnetic-orientation hut",
+          "Upload live sightings from the research hut before 9:00 p.m.",
+          "Use it for notes indoors, then switch completely to Airplane Mode at the research hut"
+        ],
+        "choices_ja": [
+          "夜間の全時間帯を通じてスマートフォンを車に施錠して置いておく",
+          "磁気定位研究小屋の中ではスマートフォンをバイブ設定にしておく",
+          "午後9時前に研究小屋からリアルタイムで観察記録をアップロードする",
+          "屋内ではメモに使い、研究小屋では完全に機内モードへ切り替える"
+        ],
+        "answer": 4,
+        "explanation": "デューンキャビン（屋内）ではメモ用にスマホ可、8時の磁気定位研究小屋では単なるサイレントではなく完全な機内モード（Airplane Mode）にする必要がある。",
+        "key_vocab": [
+          {
+            "en": "airplane mode",
+            "ja": "機内モード",
+            "pos": "名詞"
+          },
+          {
+            "en": "tagged",
+            "ja": "標識を付けた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a commuter using a power wheelchair who rides the Blue Line subway daily to Oakridge Station. Next Tuesday morning, you need to reach a 9:00 a.m. medical appointment near Oakridge Station. Listen to the transit authority's service alert.",
+        "situation_ja": "あなたは毎日ブルーライン地下鉄でオークリッジ駅まで通勤している電動車椅子利用者です。来週火曜日の朝、オークリッジ駅近くで午前9時の診察予約があります。交通局の運行案内を聞きなさい。",
+        "question": "How should you travel to Oakridge Station next Tuesday morning?",
+        "question_ja": "来週火曜日の朝、オークリッジ駅へどのように移動すべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Metro Transit Accessibility Alert for Blue Line riders. Beginning Monday at 10:00 p.m. through Wednesday at 6:00 a.m., the sole street-to-platform elevator at Oakridge Station will be out of service for safety-cable replacement. Trains will continue stopping at Oakridge normally, so riders who can use stairs are unaffected. For riders requiring step-free access, Metro is operating a dedicated wheelchair-accessible shuttle van every ten minutes between neighboring Riverside Station—which has two working elevators—and Oakridge Plaza. Please allow an extra fifteen minutes for the transfer, or call our Paratransit Desk twenty-four hours in advance if you prefer free door-to-door van pickup directly from your home.",
+        "announcement_ja": "メトロ交通・ブルーラインご利用者様向けアクセシビリティ運行情報です。月曜午後10時から水曜午前6時まで、オークリッジ駅の地上とホームを結ぶ唯一のエレベーターが安全ケーブル交換工事のため休止となります。列車は通常通りオークリッジ駅に停車するため、階段を利用できる乗客には影響ありません。段差のない移動が必要な乗客のために、正常稼働するエレベーター2基を備えた隣のリバーサイド駅とオークリッジ広場を結ぶ車椅子対応専用シャトルバンを10分間隔で運行します。乗り換えに15分余裕を見ていただくか、自宅からの無料ドアツードア送迎を希望される場合は24時間前までにパラトランジット受付へお電話ください。",
+        "choices": [
+          "Exit at Riverside Station and take the accessible shuttle van, or book door-to-door pickup 24 hours early",
+          "Stay on the Blue Line train to Oakridge Station and use the secondary platform elevator",
+          "Take the stairs at Oakridge Plaza because trains will skip Riverside Station on Tuesday",
+          "Call the Paratransit Desk on Tuesday morning at 8:45 a.m. for an immediate transfer"
+        ],
+        "choices_ja": [
+          "リバーサイド駅で降りて車椅子対応シャトルバンに乗るか、24時間前に自宅送迎を予約する",
+          "ブルーラインでオークリッジ駅まで乗り2基目のホームエレベーターを使う",
+          "火曜日は列車がリバーサイド駅を通過するためオークリッジ広場の階段を使う",
+          "火曜午前8時45分にパラトランジット受付へ電話して即時送迎を頼む"
+        ],
+        "answer": 1,
+        "explanation": "月曜22時〜水曜6時はオークリッジ駅の唯一のエレベーターが休止。隣のリバーサイド駅で降りて10分間隔の車椅子対応シャトルバンを使うか、24時間前までに無料ドアツードア送迎を予約するのが正解。",
+        "key_vocab": [
+          {
+            "en": "out of service",
+            "ja": "休止中、故障中で",
+            "pos": "熟語"
+          },
+          {
+            "en": "door-to-door",
+            "ja": "戸別送迎の、ドアツードアの",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ]
+  }
+}

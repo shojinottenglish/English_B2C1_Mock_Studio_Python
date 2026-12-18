@@ -1,0 +1,2345 @@
+{
+  "exam_id": "exam_03",
+  "exam_number": 3,
+  "title": "第3回 大学中級レベル英語 模擬試験",
+  "theme_tag": "バイオミミクリ（生体模倣）・食品ロス削減政策・キャッシュレス社会・深海生態系探査",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Aerospace engineers studied the serrated wing edges of silent owls to (   ) their noise-dampening airflow on next-generation wind turbine blades.",
+        "choices": [
+          "depreciate",
+          "abbreviate",
+          "interrogate",
+          "emulate"
+        ],
+        "answer": 4,
+        "translation": "航空宇宙技術者たちは、次世代風力タービンブレード上で消音気流を模倣するため、静かに飛ぶフクロウの鋸歯状の翼縁を研究した。",
+        "explanation": "emulate は「（優れた手本・自然の仕組みなどを）見習って模倣する、倣う」。バイオミミクリの文脈で最重要の動詞。abbreviate（省略する）、interrogate（尋問する）、depreciate（価値が下がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "emulate",
+            "ja": "見習う、模倣する",
+            "pos": "動詞"
+          },
+          {
+            "en": "serrated",
+            "ja": "鋸歯状の、ギザギザの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Supermarket chains introduced automated inventory forecasting to (   ) the volume of unsold bakery and dairy goods discarded every evening.",
+        "choices": [
+          "cultivate",
+          "exaggerate",
+          "provoke",
+          "curtail"
+        ],
+        "answer": 4,
+        "translation": "スーパーマーケットチェーンは、毎晩廃棄される売れ残りのパンや乳製品の量を削減するため、自動在庫予測を導入した。",
+        "explanation": "curtail は「（量・支出・廃棄・活動などを）削減する、切り詰める」。食品ロスを抑える文脈に最適。cultivate（耕す・育む）、provoke（引き起こす・挑発する）、exaggerate（誇張する）は不適。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "削減する、切り詰める",
+            "pos": "動詞"
+          },
+          {
+            "en": "inventory",
+            "ja": "在庫、棚卸し品",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Marine biologists deployed autonomous underwater cameras to (   ) earlier sonar readings suggesting a vast coral garden near the volcanic ridge.",
+        "choices": [
+          "confiscate",
+          "postpone",
+          "substantiate",
+          "manipulate"
+        ],
+        "answer": 3,
+        "translation": "海洋生物学者たちは、火山性海嶺の近くに広大なサンゴ園があることを示唆した以前のソナー測定値を立証するため、自律型水中カメラを投入した。",
+        "explanation": "substantiate は「（主張・仮説・測定結果などを証拠で）立証する、裏づける」。水中カメラでソナーの推測を実証する学術文脈に一致する。confiscate（没収する）、postpone（延期する）、manipulate（巧みに操作する）は不適。",
+        "key_vocab": [
+          {
+            "en": "substantiate",
+            "ja": "立証する、証拠で裏づける",
+            "pos": "動詞"
+          },
+          {
+            "en": "ridge",
+            "ja": "海嶺、尾根",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Central bankers are trying to (   ) the public's desire for instant digital payments with strict privacy safeguards against commercial data tracking.",
+        "choices": [
+          "boycott",
+          "evade",
+          "condemn",
+          "reconcile"
+        ],
+        "answer": 4,
+        "translation": "中央銀行家たちは、即時デジタル決済に対する市民の要望と、商業的データ追跡を防ぐ厳格なプライバシー保護措置とを両立させようとしている。",
+        "explanation": "reconcile A with B は「AとBを調和させる、両立させる」。利便性とプライバシー保護という相反しがちな要請の折り合いをつける文脈に最適。boycott（ボイコットする）、evade（回避する）、condemn（非難する）は不適。",
+        "key_vocab": [
+          {
+            "en": "reconcile",
+            "ja": "調和させる、両立させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "safeguard",
+            "ja": "保護措置、安全策",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Consumer advocates criticized software loopholes that allow certain retail platforms to (   ) national regulations requiring fee-free payment options.",
+        "choices": [
+          "rehabilitate",
+          "commemorate",
+          "illuminate",
+          "circumvent"
+        ],
+        "answer": 4,
+        "translation": "消費者擁護団体は、手数料無料の決済手段の提供を義務づける国の規制を一部小売プラットフォームが巧みに回避できてしまうソフトウェアの抜け穴を批判した。",
+        "explanation": "circumvent は「（規則・法律・障害などを）巧みに回避する、出し抜く」。loopholes（抜け穴）を使って規制をすり抜ける文脈にぴったり。commemorate（記念する）、illuminate（照らす）、rehabilitate（社会復帰させる・修復する）は不適。",
+        "key_vocab": [
+          {
+            "en": "circumvent",
+            "ja": "巧みに回避する、すり抜ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "loophole",
+            "ja": "抜け穴",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Under the new municipal ordinance, large hotels must partner with registered charities to redistribute their untouched catering (   ) before closing.",
+        "choices": [
+          "deficit",
+          "surplus",
+          "warranty",
+          "prejudice"
+        ],
+        "answer": 2,
+        "translation": "新しい市条例のもとで、大型ホテルは営業終了前に手つかずの宴会余剰食品を再配分するため、登録された慈善団体と提携しなければならない。",
+        "explanation": "surplus は「余剰、余り、黒字」。untouched catering surplus（手つかずのケータリング余剰食品）を慈善団体へ回す文脈に最適。deficit（赤字・不足）、warranty（品質保証）、prejudice（偏見）は不適。",
+        "key_vocab": [
+          {
+            "en": "surplus",
+            "ja": "余剰、余り",
+            "pos": "名詞"
+          },
+          {
+            "en": "ordinance",
+            "ja": "条例、法令",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Deep-sea researchers noted that even small seabed mining plumes could push fragile hydrothermal communities past an irreversible ecological (   ).",
+        "choices": [
+          "monologue",
+          "souvenir",
+          "threshold",
+          "compliment"
+        ],
+        "answer": 3,
+        "translation": "深海研究者たちは、小規模な海底採掘の泥煙であっても、脆弱な熱水噴出孔生物群集を不可逆的な生態学的臨界点を超えて追いやりかねないと指摘した。",
+        "explanation": "threshold は「臨界点、しきい値、境界」。past an irreversible ecological threshold（不可逆的な生態学的臨界点を超えて）は環境科学の定番表現。monologue（独白）、souvenir（土産）、compliment（賛辞）は不適。",
+        "key_vocab": [
+          {
+            "en": "threshold",
+            "ja": "臨界点、しきい値",
+            "pos": "名詞"
+          },
+          {
+            "en": "irreversible",
+            "ja": "不可逆的な、元に戻せない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "France's 2016 law prohibiting supermarkets from destroying edible food served as a powerful legislative (   ) for similar reforms across Europe.",
+        "choices": [
+          "symptom",
+          "handicap",
+          "obstacle",
+          "catalyst"
+        ],
+        "answer": 4,
+        "translation": "スーパーマーケットによる可食食品の廃棄を禁じたフランスの2016年法は、欧州全域での同様の改革を促す強力な立法上の触媒（起爆剤）となった。",
+        "explanation": "catalyst は「触媒、変化を促すきっかけ・起爆剤」。serve as a catalyst for ...（〜の起爆剤となる）は頻出表現。symptom（症状）、handicap（不利）、obstacle（障害）は文意と逆・不適。",
+        "key_vocab": [
+          {
+            "en": "catalyst",
+            "ja": "触媒、起爆剤",
+            "pos": "名詞"
+          },
+          {
+            "en": "edible",
+            "ja": "食べられる、可食の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Food-safety agencies simplified packaging labels to eliminate consumer (   ) over the difference between 'best before' and 'use by' dates.",
+        "choices": [
+          "ambiguity",
+          "hospitality",
+          "prosperity",
+          "velocity"
+        ],
+        "answer": 1,
+        "translation": "食品安全当局は、「賞味期限（best before）」と「消費期限（use by）」の違いに関する消費者の曖昧さ（誤解の余地）をなくすため、包装表示を簡素化した。",
+        "explanation": "ambiguity は「曖昧さ、多義性、不明確さ」。2種類の期限表示による曖昧さを解消する文脈にぴったり。hospitality（歓待）、prosperity（繁栄）、velocity（速度）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambiguity",
+            "ja": "曖昧さ、不明確さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "eliminate",
+            "ja": "排除する、なくす",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Privacy advocates argue that holding physical banknotes preserves a basic level of financial (   ) for citizens who prefer not to share every purchase with banks.",
+        "choices": [
+          "fragrance",
+          "autonomy",
+          "jealousy",
+          "turbulence"
+        ],
+        "answer": 2,
+        "translation": "プライバシー擁護派は、すべての購入履歴を銀行と共有したくない市民にとって、物理的な紙幣を持つことは基本的な経済的自律性を守ると主張している。",
+        "explanation": "autonomy は「自律性、自主性、自治」。銀行に監視されずに決済できる経済的自律性（financial autonomy）を表すのに最適。fragrance（香り）、jealousy（嫉妬）、turbulence（乱気流・混乱）は不適。",
+        "key_vocab": [
+          {
+            "en": "autonomy",
+            "ja": "自律性、自主性",
+            "pos": "名詞"
+          },
+          {
+            "en": "banknote",
+            "ja": "紙幣",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Although harvesting fresh water from desert fog using beetle-inspired mesh looks promising in labs, engineers are still testing whether large-scale arrays are economically (   ).",
+        "choices": [
+          "hostile",
+          "trivial",
+          "feasible",
+          "arrogant"
+        ],
+        "answer": 3,
+        "translation": "甲虫に着想を得た網を使って砂漠の霧から淡水を採取する技術は研究室では有望に見えるが、技術者たちは大規模設備が経済的に実現可能かどうかをまだ検証している。",
+        "explanation": "feasible は「実行可能な、実現可能な」。economically feasible（経済的に実現可能な）は工学・政策の最重要表現。hostile（敵対的な）、trivial（些細な）、arrogant（傲慢な）は不適。",
+        "key_vocab": [
+          {
+            "en": "feasible",
+            "ja": "実行可能な、実現可能な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "array",
+            "ja": "配列、大規模装置群",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "High-definition submersibles captured the (   ) glass-like skeletons of deep-sea sponges, inspiring architects to design lighter yet stronger skyscrapers.",
+        "choices": [
+          "blunt",
+          "clumsy",
+          "lenient",
+          "intricate"
+        ],
+        "answer": 4,
+        "translation": "高精細潜水艇は深海海綿の精巧なガラス質の骨格を撮影し、建築家たちがより軽量でありながら強固な超高層ビルを設計する着想を与えた。",
+        "explanation": "intricate は「入り組んだ、精巧な、緻密な」。自然界の繊細かつ強固な格子骨格を描写するのに最適。blunt（鈍い・率直な）、clumsy（不器用な）、lenient（寛大な）は不適。",
+        "key_vocab": [
+          {
+            "en": "intricate",
+            "ja": "精巧な、入り組んだ",
+            "pos": "形容詞"
+          },
+          {
+            "en": "submersible",
+            "ja": "潜水艇、潜水調査船",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Within two years of launching municipal food-waste composting, the city documented (   ) savings of over four million dollars in landfill disposal fees.",
+        "choices": [
+          "tangible",
+          "fictitious",
+          "cynical",
+          "sporadic"
+        ],
+        "answer": 1,
+        "translation": "自治体の食品廃棄物堆肥化事業を開始して2年以内に、市は埋立処分費で400万ドルを超える具体的な（目に見える）節約効果を記録した。",
+        "explanation": "tangible は「具体的な、有形の、はっきり実感できる」。400万ドル超という明確な成果（tangible savings）を表すのに最適。fictitious（架空の）、cynical（冷笑的な）、sporadic（散発的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "tangible",
+            "ja": "具体的な、目に見える",
+            "pos": "形容詞"
+          },
+          {
+            "en": "landfill",
+            "ja": "ごみ埋立地",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "The new digital transit pass was (   ) introduced to speed up boarding times, though critics suspected the agency mainly sought to reduce station staffing.",
+        "choices": [
+          "abruptly",
+          "ostensibly",
+          "fondly",
+          "harshly"
+        ],
+        "answer": 2,
+        "translation": "新しいデジタル乗車パスは表向きには乗車時間を短縮するために導入されたが、批判者たちは当局の主な狙いが駅員削減にあると疑っていた。",
+        "explanation": "ostensibly は「表向きは、うわべは」。後続の though critics suspected ...（批判者は別の本音を疑った）という対比と完璧に呼応する。abruptly（突然に）、fondly（愛情を込めて）、harshly（厳しく）は不適。",
+        "key_vocab": [
+          {
+            "en": "ostensibly",
+            "ja": "表向きは、うわべは",
+            "pos": "副詞"
+          },
+          {
+            "en": "suspect",
+            "ja": "疑う、感づく",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Because deep-ocean organisms decompose rapidly once brought to surface pressure, technicians must (   ) seal each specimen inside chilled pressurized cylinders.",
+        "choices": [
+          "casually",
+          "recklessly",
+          "meticulously",
+          "vaguely"
+        ],
+        "answer": 3,
+        "translation": "深海生物は海面の気圧に引き上げられると急速に分解してしまうため、技術者たちは各標本を冷却された加圧シリンダー内へ細心の注意を払って密閉しなければならない。",
+        "explanation": "meticulously は「細心の注意を払って、几帳面に」。壊れやすい深海標本を丁寧に扱う文脈に最適。casually（気軽に）、recklessly（無謀に）、vaguely（漠然と）は不適。",
+        "key_vocab": [
+          {
+            "en": "meticulously",
+            "ja": "細心の注意を払って、緻密に",
+            "pos": "副詞"
+          },
+          {
+            "en": "specimen",
+            "ja": "標本、検体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "When designing passive cooling ducts for the tropical museum, the architectural team decided to (   ) the natural ventilation geometry of African termite mounds.",
+        "choices": [
+          "break away from",
+          "put up with",
+          "fall behind on",
+          "draw on"
+        ],
+        "answer": 4,
+        "translation": "熱帯地域の美術館向けにパッシブ冷却ダクトを設計する際、建築チームはアフリカのシロアリ塚の自然換気構造から着想を得る（活用する）ことに決めた。",
+        "explanation": "draw on ... は「（知識・経験・自然の仕組み・資源など）を活用する、〜から着想を得る」。バイオミミクリ建築の定番表現。break away from（〜から離脱する）、put up with（我慢する）、fall behind on（遅れをとる）は不適。",
+        "key_vocab": [
+          {
+            "en": "draw on",
+            "ja": "〜を活用する、〜に依拠する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "termite mound",
+            "ja": "シロアリ塚",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Instead of paying haulers to (   ) bruised apples and misshapen carrots, regional growers now sell them directly to juice makers and soup kitchens.",
+        "choices": [
+          "dispose of",
+          "look up to",
+          "preside over",
+          "abide by"
+        ],
+        "answer": 1,
+        "translation": "傷のあるリンゴや形の不揃いなニンジンを処分するために回収業者へ料金を払う代わりに、地域の生産者は現在それらをジュース製造業者や炊き出し施設へ直接販売している。",
+        "explanation": "dispose of ... は「〜を処分する、廃棄する」。規格外農産物を廃棄する代わりに有効活用する文脈に最適。look up to（尊敬する）、preside over（議長を務める）、abide by（遵守する）は不適。",
+        "key_vocab": [
+          {
+            "en": "dispose of",
+            "ja": "〜を処分する、廃棄する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "misshapen",
+            "ja": "形のいびつな、規格外の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "After hours of debate over cashless retail laws, lawmakers agreed that the issue essentially (   ) balancing digital convenience with equal access for elderly residents.",
+        "choices": [
+          "gives rise to",
+          "boils down to",
+          "runs counter to",
+          "makes up for"
+        ],
+        "answer": 2,
+        "translation": "キャッシュレス小売法に関する何時間もの議論の末、議員たちはこの問題が本質的にはデジタルの利便性と高齢住民の平等なアクセスとの両立に要約されるという点で一致した。",
+        "explanation": "boil down to ... は「結局〜に帰着する、要するに〜に要約される」。essentially（本質的に）と非常によく共起する。give rise to（〜を引き起こす）、run counter to（〜に反する）、make up for（埋め合わせる）は不適。",
+        "key_vocab": [
+          {
+            "en": "boil down to",
+            "ja": "結局〜に帰着する、要するに〜だ",
+            "pos": "句動詞"
+          },
+          {
+            "en": "lawmaker",
+            "ja": "議員、立法者",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Biomimicry: Engineering Solutions Tested by Evolution",
+        "paragraphs": [
+          "For centuries, industrial engineering treated the natural world primarily as a warehouse of raw materials—timber, iron ore, petroleum, and limestone—to be extracted, heated, and reshaped through energy-intensive manufacturing. In recent decades, however, a multidisciplinary field known as biomimicry has encouraged scientists and designers to look at nature not merely as a resource supply, but as a living research library. Having survived nearly four billion years of evolutionary pressure under strict energy constraints, plants, insects, and marine organisms have already solved countless structural and aerodynamic challenges that human industries still struggle to master. Rather than forcing materials into shape with extreme heat and toxic chemicals, biomimetic design asks how engineers can ( 19 ).",
+          "One celebrated example comes from Japanese high-speed rail engineering in the 1990s. Early bullet trains emerging from narrow mountain tunnels at three hundred kilometers per hour compressed air ahead of their noses, generating loud sonic booms that disturbed nearby residential neighborhoods. Eiji Nakatsu, a chief engineer and avid birdwatcher, noticed how kingfishers plunge cleanly from air into water with almost no splash thanks to their sleek, wedge-shaped beaks. By modeling the redesigned train nose directly after the kingfisher's bill, engineers eliminated tunnel booms while simultaneously cutting electricity consumption and ( 20 ).",
+          "Similar nature-inspired breakthroughs are now transforming architecture and materials science. In Zimbabwe, the Eastgate Centre office complex regulates indoor temperatures using passive airflow channels inspired by self-cooling African termite mounds, slashing air-conditioning use dramatically compared with conventional glass towers. Meanwhile, materials chemists are developing non-toxic underwater adhesives modeled on marine mussels and water-repellent exterior paints inspired by microscopic bumps on lotus leaves. Advocates emphasize that biomimicry rarely involves copying an organism's outward appearance literally; instead, its greatest breakthroughs arise from translating underlying biological principles into ( 21 )."
+        ],
+        "paragraph_translations": [
+          "何世紀もの間、産業工学は自然界を主に原材料――木材・鉄鉱石・石油・石灰岩――の倉庫として扱い、エネルギー多消費型の製造工程で採掘・加熱・成形してきた。しかしここ数十年、「バイオミミクリ（生体模倣）」と呼ばれる学際分野が、科学者や設計者に対し、自然を単なる資源供給源ではなく生きた研究図書館として見るよう促している。厳しいエネルギー制約のもとで約40億年の進化圧を生き抜いてきた植物・昆虫・海洋生物は、人間の産業が今なお苦戦する無数の構造的・空気力学的課題をすでに解決している。極端な熱や有害化学物質で素材を力任せに成形するのではなく、生体模倣設計は技術者がどのように「自然の省エネルギーな戦略を現代技術へ適応できるか」を問いかける。",
+          "よく知られた一例が1990年代の日本の高速鉄道工学にある。狭い山岳トンネルから時速300キロで飛び出す初期の新幹線は先頭前方の空気を圧縮し、近隣の住宅街を悩ませる大きなトンネル微気圧波（衝撃音）を発生させていた。主任技師で熱心な野鳥観察家でもあった仲津英治氏は、カワセミが流線型のくさび形くちばしのおかげでほとんど水しぶきを上げずに空気中から水中へ飛び込む様子に着目した。改良された列車先頭部をカワセミのくちばしに倣って設計することで、技術者たちはトンネル騒音を解消すると同時に消費電力を削減し、最高運行速度の引き上げをも実現した。",
+          "同様の自然着想の革新は現在、建築や材料科学をも変革している。ジンバブエのイーストゲート・センター複合オフィスビルは、自己冷却するアフリカのシロアリ塚に着想を得た自然換気経路で室内温度を調節し、従来のガラス張りビルと比べて冷房使用量を劇的に削減している。一方、材料化学者たちはイガイ（ムラサキガイ）に倣った無毒の水中接着剤や、ハスの葉の微細突起に着想を得た撥水外壁塗料を開発している。推進者たちは、バイオミミクリは生物の外見を文字通り真似ることではなく、根底にある生物学的原理を「持続可能で拡張性の高い産業設計」へ翻訳することで最大の革新が生まれると強調している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "adapt nature's energy-efficient strategies into modern engineering",
+              "replace biological ecosystems with synthetic concrete structures",
+              "extract deeper iron ore reserves using hotter furnaces",
+              "restrict academic research strictly to museum fossil collections"
+            ],
+            "choices_ja": [
+              "自然の省エネルギーな戦略を現代工学へ適応させること",
+              "生物学的生態系を合成コンクリート構造物へ置き換えること",
+              "より高温の炉を使ってより深い鉄鉱石埋蔵量を採掘すること",
+              "学術研究を博物館の化石コレクションだけに厳格に限定すること"
+            ],
+            "answer": 1,
+            "explanation": "自然界が厳しいエネルギー制約の中で進化的に解決してきた仕組みを「生きた研究図書館」として学ぶのがバイオミミクリである。力任せの高熱・有害化学物質と対比される「自然の省エネ戦略の応用」（1）が最適。",
+            "key_vocab": [
+              {
+                "en": "aerodynamic",
+                "ja": "空気力学的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "multidisciplinary",
+                "ja": "学際的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "forcing passenger trains to slow down inside mountain tunnels",
+              "enabling higher cruising speeds with smoother air resistance",
+              "increasing the total weight of every steel passenger car",
+              "replacing electric railway lines with diesel locomotives"
+            ],
+            "choices_ja": [
+              "旅客列車に山岳トンネル内での減速を強いること",
+              "空気抵抗を抑えてより高い巡航速度を可能にすること",
+              "すべての鋼鉄製客車の総重量を増やすこと",
+              "電化鉄道路線をディーゼル機関車へ置き換えること"
+            ],
+            "answer": 2,
+            "explanation": "カワセミ型の先頭形状によりトンネル騒音をなくし、消費電力を削減したのと同時（while simultaneously）に得られた空気力学的メリットは「空気抵抗低減による高速化」（2）である。",
+            "key_vocab": [
+              {
+                "en": "wedge-shaped",
+                "ja": "くさび形の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "avid",
+                "ja": "熱心な、夢中の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "expensive ornaments sold exclusively in botanical gift shops",
+              "rigid regulations banning architects from using glass windows",
+              "sustainable and scalable designs for everyday human industry",
+              "genetic modifications that alter how insects build nests"
+            ],
+            "choices_ja": [
+              "植物園の土産物店でのみ販売される高価な装飾品",
+              "建築家にガラス窓の使用を禁じる厳格な規制",
+              "日常の人間産業向けの持続可能で拡張性の高い設計",
+              "昆虫の巣作りの仕方を変える遺伝子改変"
+            ],
+            "answer": 3,
+            "explanation": "バイオミミクリは外見の単純なコピーではなく、生物学的原理をビル換気・無毒接着剤・撥水塗料といった「持続可能で拡張性のある産業設計」（3）へ翻訳するものだと結んでいる。",
+            "key_vocab": [
+              {
+                "en": "adhesive",
+                "ja": "接着剤",
+                "pos": "名詞"
+              },
+              {
+                "en": "scalable",
+                "ja": "拡張性のある、規模拡大可能な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Public Policy Tools for Slashing Food Waste",
+        "paragraphs": [
+          "Roughly one-third of all food produced globally is lost or wasted somewhere between farm fields and kitchen tables—a staggering inefficiency that wastes agricultural freshwater, inflates household grocery bills, and generates nearly eight percent of global greenhouse gas emissions when rotting produce releases methane in landfills. For years, public campaigns treated food waste almost exclusively as an individual moral failure, urging shoppers to plan meals carefully and finish leftovers. Yet policy researchers now argue that consumer education alone moves the needle very slowly unless governments also reform ( 22 ).",
+          "Over the past decade, several nations have demonstrated how targeted legal and economic incentives can reshape food supply chains rapidly. In 2016, France enacted a landmark law banning large supermarkets from discarding unsold edible groceries and requiring stores to establish formal donation agreements with local food banks. South Korea took a complementary approach at the household level by deploying smart municipal food-waste bins that weigh residents' discarded scraps and charge disposal fees strictly by weight. Within just a few years, South Korea's pay-as-you-throw system pushed municipal food-waste recycling rates above ninety percent while ( 23 ).",
+          "Equally impactful—and far less costly to administer—are seemingly modest regulatory adjustments to date labeling and cosmetic produce standards. Studies show that millions of consumers throw away completely safe yogurt, pasta, and canned goods every week simply because they misread 'best before' quality suggestions as strict 'use by' safety deadlines. Several European countries have therefore removed 'best before' dates altogether from long-shelf-life staples such as rice, coffee, and dry noodles, replacing them with 'often good after' reminders. Combining clear legal standards, smart pricing, and logistics connecting farms directly to charities proves that reducing food waste is ( 24 )."
+        ],
+        "paragraph_translations": [
+          "世界で生産される全食料のおよそ3分の1が、農地から家庭の食卓までのどこかで損失・廃棄されている。これは農業用淡水を浪費し、家計の食料費を押し上げ、さらに埋立地で腐敗した食品がメタンを放出して世界の温室効果ガス排出量の約8％を生むという驚くべき非効率である。長年の間、広報キャンペーンは食品ロスをほぼ個人の道徳的失敗としてのみ扱い、買い物客に計画的な献立と食べ残し防止を呼びかけてきた。しかし政策研究者たちは現在、政府が「サプライチェーン全体にわたる制度的・商業的インセンティブ」も改革しない限り、消費者教育だけでは変化が極めて遅いと主張している。",
+          "過去10年間で、いくつかの国が的を絞った法的・経済的インセンティブによって食品サプライチェーンを急速に変革できることを実証した。2016年、フランスは大型スーパーによる売れ残り可食食品の廃棄を禁じ、地域のフードバンクと正式な寄付協定を結ぶことを義務づける画期的な法律を制定した。韓国は家庭レベルで補完的な手法をとり、住民が捨てる生ごみの重さを自動計測して重量に応じて厳密に処分手数料を課すスマート自治体回収箱を配備した。わずか数年で韓国の従量制は自治体の食品廃棄物リサイクル率を90％超へ押し上げると同時に、家庭から出る生ごみの総量自体を大幅に削減した。",
+          "同等に効果が高く、しかも行政コストがはるかに低いのが、日付表示や農産物の外観規格に対する一見控えめな規制見直しである。調査によると、何百万人もの消費者が「賞味期限（品質目安）」を厳格な「消費期限（安全期限）」と誤解しただけで、完全に安全なヨーグルトやパスタ、缶詰を毎週捨てている。そこで欧州の複数の国は、米・コーヒー・乾麺といった長期保存可能な主食品から「賞味期限」表示自体を撤廃し、「期限後も多くの場合おいしく食べられます」という注意書きへ置き換えた。明確な法基準、賢明な価格づけ、農場と慈善団体を直接結ぶ物流を組み合わせることで、食品ロス削減が「個人の善意だけでなく測定可能な政策成果によって達成できる現実的課題」であることが証明されている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "the commercial and legal incentives across the food supply chain",
+              "international tariffs on imported kitchen refrigerators",
+              "traditional cooking recipes taught in culinary academies",
+              "residential zoning rules governing suburban apartment balconies"
+            ],
+            "choices_ja": [
+              "食品サプライチェーン全体にわたる商業的・法的インセンティブ",
+              "輸入家庭用冷蔵庫に対する国際関税",
+              "調理専門学校で教えられる伝統的料理レシピ",
+              "郊外アパートのバルコニーを規制する住宅用途地域規定"
+            ],
+            "answer": 1,
+            "explanation": "第1段落は個人の意識改革だけでは不十分だと述べ、続く第2段落でフランスのスーパー規制法や韓国の従量課金制といった法的・経済的インセンティブを紹介している。よって（1）が最適。",
+            "key_vocab": [
+              {
+                "en": "move the needle",
+                "ja": "目に見える変化を起こす",
+                "pos": "熟語"
+              },
+              {
+                "en": "staggering",
+                "ja": "驚くべき、圧倒的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "forcing grocery stores to stop selling fresh fruit altogether",
+              "encouraging families to buy larger quantities of perishable meat",
+              "prompting households to shrink the total volume of food they discard",
+              "eliminating municipal trash collection in rural farming counties"
+            ],
+            "choices_ja": [
+              "食料品店に生鮮果物の販売全面停止を強いること",
+              "家庭により大量の傷みやすい肉を買うよう促すこと",
+              "各家庭が廃棄する食品の総量自体を減らすよう促したこと",
+              "農村地域での自治体ごみ収集を廃止したこと"
+            ],
+            "answer": 3,
+            "explanation": "重さに応じた従量課金（pay-as-you-throw）により、リサイクル率を90％超に上げただけでなく、各家庭が捨てる生ごみの総量自体を減らす（3）効果が生まれた。",
+            "key_vocab": [
+              {
+                "en": "pay-as-you-throw",
+                "ja": "ごみ従量課金制",
+                "pos": "形容詞"
+              },
+              {
+                "en": "complementary",
+                "ja": "補完的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "impossible without banning supermarkets from selling packaged food",
+              "an achievable systemic goal rather than solely a personal habit",
+              "a temporary concern limited strictly to luxury hotel restaurants",
+              "far more expensive than expanding municipal landfill sites"
+            ],
+            "choices_ja": [
+              "スーパーでの包装食品販売を禁止しなければ不可能なこと",
+              "個人の習慣のみならず達成可能な体系的政策目標であること",
+              "高級ホテルのレストランにのみ限られた一時的な懸念であること",
+              "自治体の埋立地を拡張するよりはるかに高価であること"
+            ],
+            "answer": 2,
+            "explanation": "文章全体が「個人の道徳論から制度・政策設計へ」という流れで、具体例の成功を踏まえて「個人の習慣だけでなく達成可能な体系的目標」（2）と総括している。",
+            "key_vocab": [
+              {
+                "en": "staple",
+                "ja": "主食品、定番品",
+                "pos": "名詞"
+              },
+              {
+                "en": "cosmetic standard",
+                "ja": "外観規格（見た目の基準）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Navigating the Transition to Cashless Societies",
+        "paragraphs": [
+          "In cities from Stockholm to Seoul, tapping a smartphone or contactless card has become so routine that pulling out crumpled banknotes at a coffee counter can trigger a momentary look of surprise. Supporters of cashless commerce point to undeniable operational gains. Electronic transactions speed up checkout queues, relieve small shopkeepers of the expense and robbery risk of transporting cash to banks, and leave transparent digital audit trails that help tax authorities curb underground tax evasion. For frequent travelers and online merchants, seamless mobile wallets have made cross-border retail dramatically smoother than it was a generation ago.",
+          "Yet countries that moved furthest and fastest toward eliminating physical currency have recently begun reconsidering an all-digital future. In Sweden—long celebrated as the global pioneer of cashless banking—the central bank and civil-defense agencies issued formal warnings after noting that roughly one million older adults, rural residents with weak mobile coverage, and low-income newcomers struggled to pay bills or buy medication when local bank branches stopped handling cash. For households without bank accounts, smartphones, or high credit scores, a 'card-only' sign on a pharmacy or bus door functions not as a convenience, but as a barrier to basic civic participation.",
+          "Resilience during emergencies has emerged as an equally pressing concern. Digital payment networks depend on an uninterrupted chain of electricity grids, cellular towers, fiber-optic cables, and cloud clearing servers. When severe ice storms, earthquakes, or coordinated cyberattacks disrupt telecom infrastructure for even forty-eight hours, card terminals freeze instantly. Civil-preparedness manuals in Sweden, Norway, and Japan therefore advise every household to keep a modest reserve of small-denomination bills and coins at home so citizens can still buy groceries and fuel if electronic networks go dark.",
+          "Privacy advocates raise a final structural question: every digital swipe generates permanent metadata revealing where a person travels, what medical clinics they visit, and which newspapers or charities they support. Unlike cash—which settles a transaction immediately without an intermediary recording the buyer's identity—private payment platforms operate as commercial gatekeepers capable of monetizing spending patterns or freezing accounts mistakenly. Rather than choosing between nostalgic reliance on coins and total digitization, many economists now endorse a 'dual-rail' approach: expanding fast, low-fee digital tools while legally guaranteeing the right to pay with physical cash for essential everyday goods."
+        ],
+        "paragraph_translations": [
+          "ストックホルムからソウルに至る都市では、スマートフォンや非接触カードをかざすことがあまりにも日常的になり、カフェのレジでくしゃくしゃの紙幣を取り出すと一瞬驚かれるほどになっている。キャッシュレス商取引の支持者は、否定しがたい運用上の利点を挙げる。電子決済はレジ待ちを短縮し、小規模商店主を銀行へ現金を運ぶ手間や強盗リスクから解放し、税務当局が地下経済の脱税を取り締まるのに役立つ透明なデジタル監査記録を残す。頻繁に旅行する人やオンライン事業者にとっても、シームレスなモバイルウォレットは国境を越えた小売を一世代前より劇的に円滑にした。",
+          "しかし、物理的通貨の廃止に向けて最も遠く、最も速く進んだ国々が、近年になって完全デジタル化の未来を再考し始めている。長年キャッシュレス銀行業務の世界的先駆者として称賛されてきたスウェーデンでは、中央銀行と民間防衛当局が、約100万人の高齢者、携帯電波の弱い地方住民、低所得の新規移住者が、地元銀行支店の現金取扱終了によって請求書支払いや薬の購入に苦戦していると指摘し、公式な警告を発した。銀行口座やスマホ、高い信用スコアを持たない世帯にとって、薬局やバスの入口にある「カード専用」の表示は利便性ではなく基本的な市民生活への障壁として機能するのである。",
+          "緊急時の強靭性も同様に差し迫った懸念として浮上している。デジタル決済網は電力網、携帯基地局、光ファイバーケーブル、クラウド決済サーバーという途切れのない連鎖に依存している。激しい氷雨嵐や地震、組織的サイバー攻撃によって通信インフラが48時間でも遮断されれば、カード端末は瞬時に停止する。そのためスウェーデン、ノルウェー、日本の防災マニュアルは、電子網が遮断されても市民が食料や燃料を購入できるよう、各家庭に少額紙幣と硬貨の控えめな予備を常備するよう助言している。",
+          "プライバシー擁護派は最後の構造的な疑問を投げかける。デジタル決済のたびに、その人がどこへ移動し、どの診療所を訪れ、どの新聞や慈善団体を支持しているかを示す恒久的なメタデータが生成されるのだ。仲介者が購入者の身元を記録せず即座に決済を完結させる現金とは異なり、民間の決済プラットフォームは購買パターンを収益化したり誤って口座を凍結したりし得る商業的門番として機能する。硬貨への郷愁的依存と完全デジタル化の二者択一ではなく、多くの経済学者は現在、迅速で低手数料のデジタル手段を拡充しつつ、生活必需品については物理的現金で支払う権利を法的に保障する「デュアルレール（二本立て）」方式を支持している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "Why did Sweden's central bank and civil-defense agencies issue warnings about going completely cashless?",
+            "question_ja": "スウェーデンの中央銀行と民間防衛当局が完全キャッシュレス化について警告を発したのはなぜですか。",
+            "choices": [
+              "Small coffee shops refused to install contactless card terminals.",
+              "Tax authorities found that electronic audit trails increased tax evasion.",
+              "Vulnerable groups such as elderly and rural citizens faced exclusion from essential services.",
+              "International travelers complained that banknotes were too difficult to exchange."
+            ],
+            "choices_ja": [
+              "小規模カフェが非接触カード端末の導入を拒んだから。",
+              "電子監査記録が脱税を増やすと税務当局が判明させたから。",
+              "高齢者や地方住民などの脆弱な層が必須サービスから排除される事態に直面したから。",
+              "海外旅行者が紙幣の両替が難しすぎると苦情を述べたから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'noting that roughly one million older adults, rural residents with weak mobile coverage, and low-income newcomers struggled to pay bills or buy medication when local bank branches stopped handling cash.'",
+            "explanation": "第2段落より、約100万人の高齢者、電波の弱い地方住民、低所得の新規移住者が請求書支払いや薬購入などの基本サービスから排除される問題が明らかになったため（3）。",
+            "key_vocab": [
+              {
+                "en": "tax evasion",
+                "ja": "脱税",
+                "pos": "名詞"
+              },
+              {
+                "en": "civic participation",
+                "ja": "市民生活への参加",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why do preparedness manuals in several countries recommend keeping small bills and coins at home?",
+            "question_ja": "複数の国の防災マニュアルが自宅に少額紙幣と硬貨を保管しておくよう勧めているのはなぜですか。",
+            "choices": [
+              "Card terminals stop functioning when disasters or cyberattacks knock out telecom grids.",
+              "Banks charge extra monthly interest on unused digital wallet balances.",
+              "Grocery stores offer large emergency discounts exclusively to cash payers.",
+              "Physical coins are required to operate cellular towers during ice storms."
+            ],
+            "choices_ja": [
+              "災害やサイバー攻撃で通信網が遮断されるとカード端末が停止するから。",
+              "銀行が未使用のデジタルウォレット残高に月額追加利息を課すから。",
+              "食料品店が現金払い客のみに大規模な緊急割引を行うから。",
+              "氷雨嵐の際に携帯基地局を動かすのに硬貨が必要だから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'When severe ice storms, earthquakes, or coordinated cyberattacks disrupt telecom infrastructure for even forty-eight hours, card terminals freeze instantly.'",
+            "explanation": "第3段落より、災害やサイバー攻撃で電力・通信インフラが止まるとカード端末が即座に停止するため、食料や燃料を買う手段として現金の備えが推奨されている（1）。",
+            "key_vocab": [
+              {
+                "en": "small-denomination",
+                "ja": "少額面（紙幣・硬貨）の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "go dark",
+                "ja": "（通信網・電力などが）停止・遮断される",
+                "pos": "熟語"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What does the 'dual-rail' approach endorsed by many economists entail?",
+            "question_ja": "多くの経済学者が支持する「デュアルレール」方式には何が含まれますか。",
+            "choices": [
+              "Banning private mobile wallets in favor of government-run cash banks",
+              "Replacing all physical banknotes with anonymous international credit cards",
+              "Allowing commercial platforms to monetize metadata from essential purchases",
+              "Promoting efficient digital payments while legally preserving the option to use cash"
+            ],
+            "choices_ja": [
+              "民間モバイルウォレットを禁止し国営の現金銀行のみにすること",
+              "すべての紙幣を匿名の国際クレジットカードへ置き換えること",
+              "生活必需品購入のメタデータ収益化を商業プラットフォームに認めること",
+              "効率的なデジタル決済を推進しつつ現金払いの選択肢を法的に保障すること"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'expanding fast, low-fee digital tools while legally guaranteeing the right to pay with physical cash for essential everyday goods.'",
+            "explanation": "最終文より、迅速・低手数料のデジタル手段を広げつつ、日常必需品について物理的現金で支払う権利を法的に保障する二本立て方式（4）が正解。",
+            "key_vocab": [
+              {
+                "en": "intermediary",
+                "ja": "仲介者、媒介機関",
+                "pos": "名詞"
+              },
+              {
+                "en": "endorse",
+                "ja": "支持する、推奨する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Life Without Sunlight: Exploring and Protecting Deep-Sea Ecosystems",
+        "paragraphs": [
+          "For most of human history, scientists assumed the abyssal ocean floor—lying more than three thousand meters beneath the waves under crushing pressure and near-freezing darkness—was an almost lifeless mud desert sustained only by scraps of dead plankton drifting down from sunlit waters above. That assumption shattered dramatically in 1977 when oceanographers piloting the research submersible Alvin along the Galápagos Rift discovered towering chimney-like structures venting superheated, mineral-rich water from beneath Earth's crust. Clustered tightly around these hydrothermal vents thrived dense colonies of giant crimson tube worms, blind shrimp, and pale clams—living completely without sunlight.",
+          "Biological analysis soon revealed a revolutionary survival mechanism called chemosynthesis. Whereas land plants and surface algae harness solar energy to convert carbon dioxide into food, specialized bacteria dwelling around deep-sea vents oxidize dissolved hydrogen sulfide and methane emerging from volcanic fissures to produce organic nutrients. Giant tube worms, which lack both mouths and digestive tracts, host billions of these symbiotic microbes inside specialized internal organs, feeding off the compounds the bacteria synthesize. The discovery forced biologists to rewrite textbooks about the outer boundaries of life—and even sparked astrobiologists' interest in subsurface oceans beneath the icy crusts of Jupiter's moon Europa and Saturn's moon Enceladus.",
+          "More recent deep-ocean expeditions equipped with remotely operated vehicles and environmental DNA sampling have uncovered surprising biodiversity far beyond volcanic vents. Vast abyssal plains once dismissed as barren sediment are studded with potato-sized metallic rocks called polymetallic nodules, which form over millions of years as manganese, cobalt, and nickel precipitate molecule by molecule from seawater. Remarkably, these slow-growing nodules provide the only hard anchoring surface for delicate glass sponges, stalked crinoids, and translucent octopuses across thousands of square kilometers of soft ooze. In 2024, researchers even reported evidence that certain metallic nodules may generate trace amounts of 'dark oxygen' on the seafloor through tiny electrochemical charges—a finding still being verified by independent teams.",
+          "Ironically, the very mineral richness that makes deep-sea habitats scientifically extraordinary has placed them at the center of an intense industrial debate. Because polymetallic nodules contain metals prized for electric-vehicle batteries and grid-scale storage, commercial consortiums have developed tracked seafloor collectors designed to vacuum nodules up from depths exceeding four thousand meters. Mining proponents contend that harvesting seabed nodules causes less deforestation and community displacement than expanding open-pit mines in tropical rainforests.",
+          "Marine ecologists, however, urge extreme caution before commercial extraction begins. Unlike sunlit coastal reefs that can sometimes rebound within decades, deep-sea ecosystems operate in biological slow motion: cold-water corals and nodule-dwelling sponges grow mere millimeters per century, and disturbing ancient seafloor sediments lifts dense silt plumes that can drift for tens of kilometers, suffocating filter-feeding organisms far outside mining tracts. Because scientists estimate that fewer than twenty percent of deep-ocean species have even been formally named, over thirty nations and hundreds of marine researchers have called for a precautionary moratorium until rigorous environmental baselines and binding international governance are firmly established."
+        ],
+        "paragraph_translations": [
+          "人類史の大半において、科学者たちは海面下3,000メートル以上、凄まじい水圧と氷点下近い暗闇の下に横たわる深海底は、上層の陽光海域から沈んでくる死んだプランクトン片だけでわずかに支えられる、ほぼ無生物の泥砂漠だと考えていた。その前提は1977年、ガラパゴス海嶺沿いを研究潜水艇アルビン号で調査していた海洋学者たちが、地殻の下から超高温で鉱物豊富な熱水を噴出するそびえ立つ煙突状構造を発見したことで劇的に覆された。これらの熱水噴出孔の周囲に密集して、巨大な深紅のチューブワーム、目のないエビ、白い二枚貝の濃密な群集が、太陽光を一切使わずに繁栄していたのである。",
+          "生物学的分析により、ほどなく「化学合成」と呼ばれる革新的な生存メカニズムが明らかになった。陸上の植物や表層藻類が太陽エネルギーを使って二酸化炭素を栄養へ変換するのに対し、深海噴出孔の周囲に棲む特殊な細菌は、火山の裂け目から湧き出る溶解硫化水素やメタンを酸化させて有機栄養素を作り出す。口も消化管も持たない巨大チューブワームは、特殊な体内器官にこれら共生微生物を何十億も宿し、細菌が合成する化合物を栄養源としている。この発見は生命の生存限界に関する教科書の書き換えを迫っただけでなく、木星の衛星エウロパや土星の衛星エンケラドゥスの氷殻下に広がる地下海に対する宇宙生物学者の関心をもかき立てた。",
+          "遠隔操作無人探査機（ROV）や環境DNA採取装置を備えた近年の深海探査は、火山性噴出孔の外側にも驚くべき生物多様性が存在することを明らかにした。かつて不毛な堆積地と軽視されていた広大な深海平原には「多金属団塊（マンガン団塊）」と呼ばれるジャガイモ大の金属塊が点在しており、マンガン・コバルト・ニッケルが海水から分子単位で沈殿して何百万年もかけて形成される。注目すべきことに、この成長の極めて遅い団塊は、数千平方キロに広がる柔らかい軟泥の上で、繊細なガラス海綿や有柄ウミユリ、半透明のタコにとって唯一の硬い定着基盤を提供している。2024年には、特定の金属団塊が微小な電気化学的電荷によって海底で微量の「暗黒酸素」を生成している可能性を示す証拠さえ報告され、独立チームによる検証が続いている。",
+          "皮肉なことに、深海生息地を科学的に特別なものにしているまさにその鉱物の豊富さが、激しい産業論争の渦中へ深海を押し出している。多金属団塊には電気自動車バッテリーや系統蓄電に重宝される金属が含まれるため、商業コンソーシアムは水深4,000メートル超の海底から団塊を吸引回収する履帯式海底採掘機を開発した。採掘推進派は、海底団塊の採取は熱帯雨林で露天掘り鉱山を拡大するより森林破壊や住民移転が少ないと主張している。",
+          "しかし海洋生態学者たちは、商業採掘を始める前に最大限の慎重さを求めている。数十年で回復する場合もある陽光下の沿岸サンゴ礁とは異なり、深海生態系は生物学的なスローモーションで動いている。冷水サンゴや団塊上に棲む海綿は1世紀に数ミリしか成長せず、古代の海底堆積物を撹拌すると濃厚な泥煙（シルトプルーム）が巻き上がり、数十キロ先まで漂って採掘区画外の濾過摂食生物をも窒息させかねない。科学者たちは深海種のうち正式に命名されたものさえ20％未満と見積もっているため、30か国以上と数百名の海洋研究者が、厳格な環境基準データと拘束力ある国際統治が確立されるまでの予防的一時停止（モラトリアム）を求めている。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "How do giant tube worms survive near hydrothermal vents without mouths or digestive tracts?",
+            "question_ja": "巨大チューブワームは口も消化管もないのに、熱水噴出孔の近くでどのように生き延びていますか。",
+            "choices": [
+              "By catching dead plankton that drift down from sunlit surface waters",
+              "By absorbing nutrients produced by symbiotic bacteria living inside their bodies",
+              "By scraping metallic minerals directly off polymetallic nodules",
+              "By migrating upward to warmer surface currents during winter months"
+            ],
+            "choices_ja": [
+              "陽光下の表層水から沈んでくる死んだプランクトンを捕らえることで",
+              "体内に棲む共生細菌が作り出す栄養分を吸収することで",
+              "多金属団塊から金属鉱物を直接削り取ることで",
+              "冬期に暖かい表層海流へ移動することで"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Giant tube worms, which lack both mouths and digestive tracts, host billions of these symbiotic microbes inside specialized internal organs, feeding off the compounds the bacteria synthesize.'",
+            "explanation": "第2段落より、チューブワームは特殊な体内器官に何十億もの化学合成共生細菌を宿し、細菌が作る有機化合物を栄養源としている（2）。",
+            "key_vocab": [
+              {
+                "en": "symbiotic",
+                "ja": "共生の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "fissure",
+                "ja": "裂け目、亀裂",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What ecological role do polymetallic nodules play on abyssal plains?",
+            "question_ja": "多金属団塊は深海平原でどのような生態学的役割を果たしていますか。",
+            "choices": [
+              "They serve as the sole hard surface for sponges and other creatures to attach to.",
+              "They release superheated volcanic water that warms freezing abyssal plains.",
+              "They shield filter-feeding organisms from drifting silt plumes.",
+              "They grow rapidly enough to rebuild disturbed habitats within a decade."
+            ],
+            "choices_ja": [
+              "海綿などの生物が定着できる唯一の硬い基盤として機能している。",
+              "氷点下近い深海平原を温める超高温の火山水を放出している。",
+              "濾過摂食生物を漂う泥煙から守っている。",
+              "撹乱された生息地を10年以内に再建できるほど急速に成長する。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'these slow-growing nodules provide the only hard anchoring surface for delicate glass sponges, stalked crinoids, and translucent octopuses across thousands of square kilometers of soft ooze.'",
+            "explanation": "第3段落より、軟泥が広がる深海平原において、多金属団塊はガラス海綿やウミユリなどが定着できる唯一の硬い表面（the only hard anchoring surface）を提供している（1）。",
+            "key_vocab": [
+              {
+                "en": "precipitate",
+                "ja": "沈殿する、析出する",
+                "pos": "動詞"
+              },
+              {
+                "en": "translucent",
+                "ja": "半透明の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What argument do supporters of deep-sea nodule mining make?",
+            "question_ja": "深海団塊採掘の推進派はどのような主張をしていますか。",
+            "choices": [
+              "Deep-sea sponges can recover faster than sunlit coastal coral reefs.",
+              "Extracting nodules produces dark oxygen that helps marine wildlife.",
+              "Seabed harvesting avoids the deforestation and displacement linked to land mining.",
+              "Over eighty percent of deep-ocean species have already been cataloged."
+            ],
+            "choices_ja": [
+              "深海海綿は陽光下の沿岸サンゴ礁より速く回復できる。",
+              "団塊を採掘すると海洋生物に役立つ暗黒酸素が発生する。",
+              "海底採取は陸上採掘に伴う森林破壊や住民移転を回避できる。",
+              "深海種の80％以上がすでにカタログ化されている。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'Mining proponents contend that harvesting seabed nodules causes less deforestation and community displacement than expanding open-pit mines in tropical rainforests.'",
+            "explanation": "第4段落より、採掘推進派は熱帯雨林での露天掘り鉱山拡大と比べて森林破壊や地域住民移転が少ない（3）と主張している。",
+            "key_vocab": [
+              {
+                "en": "proponent",
+                "ja": "推進派、支持者",
+                "pos": "名詞"
+              },
+              {
+                "en": "displacement",
+                "ja": "立ち退き、移転、追い出し",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why are over thirty nations calling for a precautionary moratorium on deep-sea mining?",
+            "question_ja": "30か国以上が深海採掘の予防的一時停止（モラトリアム）を求めているのはなぜですか。",
+            "choices": [
+              "Battery manufacturers no longer require cobalt or nickel for electric vehicles.",
+              "Tracked seafloor collectors cannot operate below three thousand meters.",
+              "Hydrothermal vents are expected to run dry within the next twenty years.",
+              "Most deep-sea species remain undescribed and ecosystems recover extremely slowly."
+            ],
+            "choices_ja": [
+              "電池メーカーが電気自動車向けにコバルトやニッケルを不要としたから。",
+              "履帯式海底採掘機が水深3,000メートル以下で稼働できないから。",
+              "熱水噴出孔が今後20年以内に枯渇すると見込まれているから。",
+              "深海種の大多数が未記載であり生態系の回復も極めて遅いから。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'deep-sea ecosystems operate in biological slow motion... fewer than twenty percent of deep-ocean species have even been formally named'",
+            "explanation": "最終段落より、深海生態系の成長・回復は極めて遅く（1世紀に数ミリ）、泥煙の広域拡散リスクもあり、しかも深海種の20％未満しか命名されていないため、予防的一時停止が求められている（4）。",
+            "key_vocab": [
+              {
+                "en": "moratorium",
+                "ja": "一時停止、モラトリアム",
+                "pos": "名詞"
+              },
+              {
+                "en": "suffocate",
+                "ja": "窒息させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "A growing number of European and Asian supermarket chains are replacing traditional paper price stickers with electronic shelf labels powered by dynamic-pricing software. Rather than manually marking down perishable meat, fish, and prepared salads just before closing time, these algorithms automatically lower item prices gradually as expiration dates approach.",
+        "Retailers report that automated dynamic pricing delivers both financial and ecological rewards. By adjusting discounts dynamically based on real-time stock levels and customer foot traffic, supermarkets sell far more near-expiry groceries before they spoil, cutting store food waste by up to thirty percent. At the same time, budget-conscious shoppers gain predictable access to affordable fresh produce throughout the afternoon, while store employees spend far fewer labor hours applying manual clearance tags.",
+        "Nonetheless, consumer groups and labor analysts have voiced meaningful reservations about the technology. Critics worry that identical software could easily be used in reverse to raise prices during sudden heat waves, holiday rushes, or temporary supply shortages, squeezing lower-income families. Furthermore, installing digital shelf displays and inventory software demands heavy upfront investment that small independent neighborhood grocers often cannot afford, potentially widening their competitive gap with multinational retail chains."
+      ],
+      "source_translations": [
+        "欧州やアジアでますます多くのスーパーマーケットチェーンが、従来の紙の値札シールを、ダイナミックプライシング（変動価格設定）ソフトで動く電子棚札へ置き換えている。閉店直前に傷みやすい肉・魚・総菜サラダを手作業で値引きする代わりに、これらのアルゴリズムは消費期限が近づくにつれて商品価格を段階的に自動引き下げする。",
+        "小売業者は、自動化された変動価格設定が財務面と環境面の双方に恩恵をもたらすと報告している。リアルタイムの在庫水準と来店客数に応じて割引率を動的に調整することで、スーパーは期限間近の食品が傷む前にはるかに多く売り切ることができ、店舗の食品ロスを最大30％削減できる。同時に、節約志向の買い物客は午後を通じて手頃な生鮮食品を買いやすくなり、店員も手作業の見切りシール貼りに費やす労働時間を大幅に減らせる。",
+        "それでもなお、消費者団体や労働アナリストはこの技術に対する重大な懸念を表明している。批判者たちは、同じソフトウェアが逆に猛暑や連休の混雑、一時的な供給不足の際に価格をつり上げる用途にも容易に使われ、低所得世帯を圧迫するのではないかと危惧している。さらに、電子棚札と在庫ソフトの導入には高額な初期投資が必要であり、地域の小規模独立系食料品店には手が出ないことが多く、多国籍小売チェーンとの競争格差を広げかねない。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：欧米・アジアのスーパーで、消費期限が近づく生鮮食品を自動で段階値引きする電子棚札・変動価格ソフトの導入が増えている。",
+          "keywords": [
+            "supermarkets",
+            "electronic",
+            "dynamic pricing",
+            "expiration",
+            "discounts"
+          ],
+          "keywords_en": [
+            "supermarkets",
+            "electronic",
+            "dynamic pricing",
+            "expiration",
+            "discounts"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、店舗の食品ロス削減、節約志向の客への手頃な商品提供、店員の値引き作業時間短縮がある。",
+          "keywords": [
+            "waste",
+            "shoppers",
+            "affordable",
+            "labor",
+            "staff"
+          ],
+          "keywords_en": [
+            "waste",
+            "shoppers",
+            "affordable",
+            "labor",
+            "staff"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、需要急増時の値上げ悪用による低所得層圧迫の懸念と、高額な初期投資が払えない中小商店の競争力低下がある。",
+          "keywords": [
+            "raise prices",
+            "shortages",
+            "investment",
+            "small",
+            "gap"
+          ],
+          "keywords_en": [
+            "raise prices",
+            "shortages",
+            "investment",
+            "small",
+            "gap"
+          ]
+        }
+      ],
+      "model_answer": "More grocery chains now use digital shelf tags that automatically discount perishable items nearing expiry. This approach cuts unsold food spoilage, helps cost-conscious consumers buy cheaper fresh meals, and frees workers from manual relabeling. However, critics fear retailers might exploit the same tools to hike prices during peak demand or shortages, hurting poorer families. Additionally, steep setup costs disadvantage smaller local stores against major corporations.",
+      "model_answer_ja": "より多くの食料品チェーンが、期限間近の生鮮品を自動値引きするデジタル棚札を利用している。この手法は売れ残り食品の廃棄を減らし、節約志向の消費者が安価な生鮮食品を買う助けとなり、店員を手作業の値札貼り替えから解放する。しかし批判派は、小売業者が同じ仕組みを悪用して需要急増時や品薄時に値上げし貧困世帯を苦しめる恐れがあると懸念する。さらに高額な導入費は小規模地元店を大企業に対し不利にする。",
+      "explanation": "【要約のポイント（65語）】①第1段落（electronic shelf labels / dynamic-pricing software → digital shelf tags that automatically discount perishable items nearing expiry）を1文に圧縮。②第2段落の3メリット（食品ロス削減・消費者の節約・店員の省力化）を1文で網羅。③第3段落は However / Additionally で対比し、需要急増時の値上げ懸念と中小商店への初期費用格差を的確に言い換えている。5語以上の連続コピーはゼロ。",
+      "useful_expressions": [
+        {
+          "en": "More grocery chains now use ... that automatically ...",
+          "ja": "より多くの食料品チェーンが自動的に〜する…を利用している"
+        },
+        {
+          "en": "This approach cuts ..., helps ..., and frees workers from ...",
+          "ja": "この手法は〜を減らし、…を助け、従業員を〜から解放する"
+        },
+        {
+          "en": "However, critics fear retailers might exploit ... to hike prices",
+          "ja": "しかし批判派は、小売業者が価格引き上げに〜を悪用するのではないかと懸念する"
+        },
+        {
+          "en": "steep setup costs disadvantage smaller local stores against ...",
+          "ja": "高額な導入費用は小規模地元店を〜に対して不利にする"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments require all retail businesses to continue accepting physical cash?",
+      "topic_ja": "政府はすべての小売事業者に対し、物理的な現金の受け入れを継続するよう義務づけるべきか。",
+      "points": [
+        "Financial inclusion",
+        "Business efficiency",
+        "Emergency resilience",
+        "Privacy protection"
+      ],
+      "model_answer_agree": "I agree that governments should require retail businesses to keep accepting physical cash. Even as digital wallets expand, banknotes remain an indispensable public utility.\n\nFirst, regarding financial inclusion, millions of elderly citizens, minors, and low-income residents do not own smartphones or credit cards. Allowing pharmacies, supermarkets, and transit kiosks to refuse legal tender effectively excludes vulnerable groups from purchasing daily necessities.\n\nSecond, physical currency strengthens emergency resilience. Electronic payment networks depend heavily on electricity and cellular signals. During severe earthquakes, typhoons, or major cyberattacks, card terminals frequently fail for days, leaving physical cash as the only dependable way for communities to buy food and medicine.\n\nIn conclusion, legally protecting the right to pay in cash ensures both equal access for every resident and vital stability during unforeseen crises.",
+      "model_answer_agree_ja": "私は、政府が小売事業者に物理的現金の受け入れ継続を義務づけるべきだという意見に賛成である。デジタルウォレットが広がる中でも、紙幣は不可欠な公共インフラであり続けている。\n\n第一に、金融包摂の観点では、何百万人もの高齢者や未成年、低所得住民がスマートフォンやクレジットカードを所有していない。薬局やスーパー、交通売店が法定通貨の受け取りを拒否できるようにすれば、脆弱な層が日用品の購入から事実上排除されてしまう。\n\n第二に、物理通貨は緊急時の強靭性を高める。電子決済網は電力と携帯電波に大きく依存している。大地震や台風、大規模サイバー攻撃の際にはカード端末が何日も停止することが多く、地域社会が食料や医薬品を買う唯一の確実な手段として現金が残る。\n\n結論として、現金で支払う権利を法的に守ることは、全住民の平等なアクセスと予期せぬ危機時の重要な安定性の双方を保証する。",
+      "model_answer_disagree": "I disagree with requiring every retail business to accept physical cash. While cash should remain available at essential public outlets, imposing a universal mandate on all stores is overly rigid.\n\nFirst, from the perspective of business efficiency, handling coins and banknotes imposes heavy hidden expenses on small cafés and family shops. Counting registers, securing safes, and transporting deposits to banks waste valuable staff hours and increase the risk of workplace theft.\n\nSecond, financial inclusion can be protected more effectively without burdening every micro-business. Contactless payments shorten rush-hour queues and automate bookkeeping for independent merchants operating on thin margins. Rather than forcing tiny stores to maintain dual payment systems, governments can ensure financial inclusion by requiring cash acceptance strictly at essential providers such as hospitals, grocery stores, and public transit.\n\nTherefore, a targeted policy is far more practical than a blanket legal mandate.",
+      "model_answer_disagree_ja": "私は、すべての小売事業者に物理的現金の受け入れを義務づけることには反対である。必須の公共拠点で現金が使える状態は保つべきだが、全店舗に一律の義務を課すのは過度に硬直的である。\n\n第一に、事業効率の観点では、硬貨や紙幣の取り扱いは小規模なカフェや家族経営の商店に大きな隠れコストを強いる。レジ締めや金庫管理、銀行への入金輸送は貴重な従業員の労働時間を奪い、職場の盗難リスクも高める。\n\n第二に、すべての零細事業者に負担をかけずとも金融包摂はより効果的に守れる。非接触決済は混雑時の行列を短縮し、薄利で経営する独立商店の会計処理を自動化する。小規模店に二重の決済体制を強制するのではなく、政府は病院・食料品店・公共交通といった必須事業者に絞って現金受け入れを義務づけることで金融包摂を確保できる。\n\nしたがって、一律の法的義務よりも的を絞った政策のほうがはるかに実用的である。",
+      "explanation": "【大学中級レベル（120〜150語）の構成ガイド】賛成例では「Financial inclusion（高齢者・未成年・低所得者の排除防止）」と「Emergency resilience（地震・台風・サイバー攻撃時の決済維持）」を選択。反対例では「Business efficiency（小規模店のレジ締め・防犯・銀行輸送コスト）」と消費者・零細店の実務利便性を挙げつつ、必須施設に限定した折衷案を示している。4段落構成・語数厳守で説得力の高い論旨を展開している。",
+      "useful_expressions": [
+        {
+          "en": "remain an indispensable public utility",
+          "ja": "不可欠な公共インフラであり続けている"
+        },
+        {
+          "en": "effectively excludes vulnerable groups from ...",
+          "ja": "脆弱な層を〜から事実上排除してしまう"
+        },
+        {
+          "en": "imposes heavy hidden expenses on small shops",
+          "ja": "小規模店舗に大きな隠れコストを強いる"
+        },
+        {
+          "en": "a targeted policy is far more practical than a blanket mandate",
+          "ja": "一律の義務よりも的を絞った政策のほうがはるかに実用的である"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hey Alex, did you hear our neighborhood supermarket started discounting bakery items automatically on digital price screens after six p.m.?",
+            "ja": "ねえアレックス、近所のスーパーが午後6時以降に電子値札画面でパン類を自動値引きし始めたって聞いた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I stopped by last night and picked up a whole-grain loaf for forty percent off. The cashier said their evening waste dropped in half.",
+            "ja": "うん、昨夜寄って全粒粉パンを4割引きで買ったよ。レジの人の話だと夜の廃棄が半分に減ったんだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's awesome! I should swing by around seven tonight to grab some pastries for tomorrow's department breakfast.",
+            "ja": "すごいわね！明日の学科の朝食会用に、今夜7時ごろ寄ってペストリーを買おうかしら。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Careful—by seven the shelves are pretty much wiped clean. If you want a decent selection, aim for six-fifteen right after the second markdown kicks in.",
+            "ja": "気をつけて、7時には棚はほぼ空っぽだよ。ちゃんと選びたいなら、2段階目の値引きが始まる直後の6時15分を狙うといいよ。"
+          }
+        ],
+        "question": "What does the man advise the woman to do?",
+        "question_ja": "男性は女性に何をするよう助言していますか。",
+        "choices": [
+          "Go to the supermarket around six-fifteen rather than seven.",
+          "Ask the cashier to hold whole-grain bread until tomorrow morning.",
+          "Shop at a different bakery for the department breakfast.",
+          "Wait until closing time to get a larger discount."
+        ],
+        "choices_ja": [
+          "7時ではなく6時15分ごろにスーパーへ行くこと。",
+          "レジ店員に全粒粉パンを明朝まで取り置きしてもらうこと。",
+          "学科の朝食会用に別のパン屋で買うこと。",
+          "さらに大きな割引を得るため閉店時間まで待つこと。"
+        ],
+        "answer": 1,
+        "explanation": "7時には棚がほぼ空になるので、選びたいなら2段階目値引き直後の6時15分を狙え（aim for six-fifteen）と助言している（1）。",
+        "key_vocab": [
+          {
+            "en": "wiped clean",
+            "ja": "きれいさっぱり売り切れた",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "markdown",
+            "ja": "値引き、値下げ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Park, the robotics lab just finished testing our new adhesive pads modeled after gecko toe hairs.",
+            "ja": "パク先生、ヤモリの足指の毛を模倣した新しい粘着パッドの試験がロボット工学研究室でちょうど終わりました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How did they hold up on vertical glass panels? Last month's silicone batch lost grip after twenty cycles.",
+            "ja": "垂直のガラスパネルでの耐久はどうだった？先月のシリコン試作品は20回で粘着力を失ったわよね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "The new polymer micro-fibers held steady through five hundred cycles on clean glass—no sticky residue at all.",
+            "ja": "新しいポリマー微細繊維は、きれいなガラスなら500回繰り返してもびくともせず、べたつく跡も一切残りませんでした。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Impressive. Now let's test them on dusty concrete and damp brick before we pitch the prototype to window-cleaning contractors.",
+            "ja": "素晴らしいわ。じゃあ窓清掃業者に試作機を売り込む前に、埃のついたコンクリートや湿ったレンガでも試してみましょう。"
+          }
+        ],
+        "question": "What does the woman want to do before pitching the prototype to contractors?",
+        "question_ja": "女性は業者へ試作機を売り込む前に何をしたいと考えていますか。",
+        "choices": [
+          "Switch back to last month's silicone material.",
+          "Test how the pads perform on dusty and damp surfaces.",
+          "Run five hundred more cycles on clean glass panels.",
+          "Add chemical glue to increase grip on vertical windows."
+        ],
+        "choices_ja": [
+          "先月のシリコン素材へ戻すこと。",
+          "埃っぽい面や湿った面でのパッドの性能を試験すること。",
+          "きれいなガラス面でさらに500回試験すること。",
+          "垂直窓への吸着力を高めるため化学接着剤を加えること。"
+        ],
+        "answer": 2,
+        "explanation": "きれいなガラスでの成功を受け、女性は売り込む前に埃のついたコンクリートや湿ったレンガでも試験しよう（test them on dusty concrete and damp brick）と提案している（2）。",
+        "key_vocab": [
+          {
+            "en": "residue",
+            "ja": "残留物、べたつき跡",
+            "pos": "名詞"
+          },
+          {
+            "en": "pitch",
+            "ja": "売り込む、提案する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, my phone battery died on the train, so I'll have to pay for my museum admission in cash today.",
+            "ja": "すみません、電車の中でスマホの電池が切れてしまったので、今日の博物館入館料は現金で支払わないといけないのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm sorry, ma'am—these express ticket kiosks near the main entrance only accept contactless cards and mobile wallets.",
+            "ja": "申し訳ありません、正面入口付近のこちらの自動券売機は非接触カードとモバイルウォレット専用となっております。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh dear, does that mean I can't get into the deep-sea exhibit without a credit card?",
+            "ja": "まあ困ったわ、クレジットカードがないと深海展に入れないということかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not at all! Just step over to the staffed reception counter beside the coatroom—they happily take banknotes and coins, and there's barely any line right now.",
+            "ja": "とんでもない！クローク横の有人受付カウンターへお進みください。あちらは紙幣も硬貨も喜んで承っておりますし、今ちょうど列もほとんどありませんよ。"
+          }
+        ],
+        "question": "Where should the woman go to buy her ticket?",
+        "question_ja": "女性はチケットを買うためにどこへ行くべきですか。",
+        "choices": [
+          "To an automated kiosk near the main entrance",
+          "To the train station to charge her phone battery",
+          "To the staffed reception counter next to the coatroom",
+          "To the gift shop inside the deep-sea exhibit"
+        ],
+        "choices_ja": [
+          "正面入口付近の自動券売機",
+          "スマホの電池を充電するために駅",
+          "クローク横の有人受付カウンター",
+          "深海展内部のミュージアムショップ"
+        ],
+        "answer": 3,
+        "explanation": "自動券売機はキャッシュレス専用だが、クローク横の有人受付カウンター（staffed reception counter beside the coatroom）なら現金で支払える（3）。",
+        "key_vocab": [
+          {
+            "en": "express kiosk",
+            "ja": "簡易自動端末・自動券売機",
+            "pos": "名詞"
+          },
+          {
+            "en": "coatroom",
+            "ja": "クローク、手荷物預かり所",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Nina, how did the student council's meeting with the campus dining director go regarding leftover cafeteria food?",
+            "ja": "ニーナ、学食の売れ残り食品についての学生自治会と食堂部長との会議はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Way better than expected! Starting next Monday, any untouched hot trays left at two p.m. will be chilled, sealed, and placed in the free community fridge at the student union.",
+            "ja": "予想よりずっとうまくいったわ！来週月曜から、午後2時に残った手つかずの温かい料理トレイは冷却・密閉されて学生会館の無料コミュニティ冷蔵庫に置かれることになったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't the university's legal office worry about food-safety liability last semester?",
+            "ja": "待って、先学期は大学の法務室が食品安全上の法的責任を心配していなかったっけ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They did, until we showed them the regional Good Samaritan food-donation statute, which shields institutions from liability whenever meals are chilled and labeled according to health-department guidelines.",
+            "ja": "そうだったんだけど、保健局の指針通りに冷却・表示された食品寄付の責任を免除する地域の善きサマリア人食品寄付法を示したら納得してくれたのよ。"
+          }
+        ],
+        "question": "What resolved the university legal office's concern?",
+        "question_ja": "大学法務室の懸念を解消したのは何ですか。",
+        "choices": [
+          "Promising to sell leftover trays at a fifty-percent discount",
+          "Hiring a private insurance company to inspect the student union",
+          "Serving only dry snacks instead of hot cafeteria dishes",
+          "Pointing out a regional law that protects properly handled food donations"
+        ],
+        "choices_ja": [
+          "売れ残りトレイを半額で販売すると約束したこと",
+          "学生会館を検査する民間保険会社を雇ったこと",
+          "温かい料理の代わりに乾燥軽食のみを提供すること",
+          "適切に扱われた食品寄付を免責する地域法を示したこと"
+        ],
+        "answer": 4,
+        "explanation": "指針通りに冷却・表示された寄付を免責する地域の食品寄付法（Good Samaritan food-donation statute）を示したことで法務室の懸念が解消した（4）。",
+        "key_vocab": [
+          {
+            "en": "statute",
+            "ja": "制定法、法令",
+            "pos": "名詞"
+          },
+          {
+            "en": "shield from liability",
+            "ja": "法的責任から免責・保護する",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Mori, I'm fascinated by the abyssal expedition footage you showed in lecture. How did the team keep the camera lights from scaring away deep-sea fish?",
+            "ja": "森教授、講義で見せてくださった深海探査映像に魅了されました。チームはどうやってカメラのライトで深海魚を驚かせて追い払わないようにしたんですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good observation! Traditional bright white halogen lamps blind deep-ocean creatures that evolved in near-total darkness.",
+            "ja": "いい着眼点だね！従来の明るい白色ハロゲンランプはほぼ完全な暗闇で進化した深海生物の目をくらませてしまうんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So did you shoot exclusively with sonar instead of optical video?",
+            "ja": "では、光学ビデオの代わりにソナーだけで撮影したんですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, we used dim red LED illumination. Because red wavelengths disappear within the top few meters of ocean water, most abyssal fish never evolved receptors to see red light at all.",
+            "ja": "実は、淡い赤色LED照明を使ったんだよ。赤い波長は海面から数メートル以内で消えてしまうため、ほとんどの深海魚は赤い光を感知する受容体を進化させていないんだ。"
+          }
+        ],
+        "question": "Why did the research team use dim red LED lights underwater?",
+        "question_ja": "研究チームが水中で淡い赤色LEDライトを使ったのはなぜですか。",
+        "choices": [
+          "Most deep-sea fish cannot detect red wavelengths and remain undisturbed.",
+          "Red LEDs travel farther through seawater than white halogen lamps.",
+          "Red light helps blind shrimp locate hydrothermal vents.",
+          "Optical cameras overheat underwater when using white lamps."
+        ],
+        "choices_ja": [
+          "ほとんどの深海魚は赤色波長を感知できず驚かないから。",
+          "赤色LEDは白色ハロゲンより海水中を遠くまで届くから。",
+          "赤色光は目のないエビが熱水噴出孔を見つけるのを助けるから。",
+          "白色ランプを使うと光学カメラが水中で過熱するから。"
+        ],
+        "answer": 1,
+        "explanation": "赤色波長は浅い海で消えるため、ほとんどの深海魚は赤い光を感知する受容体を持たず、邪魔されずに撮影できる（1）。",
+        "key_vocab": [
+          {
+            "en": "wavelength",
+            "ja": "波長",
+            "pos": "名詞"
+          },
+          {
+            "en": "receptor",
+            "ja": "受容体",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, our regional bakery chain is reviewing whether to remove 'best before' dates from our dry biscuit tins next year.",
+            "ja": "クレア、うちの地域ベーカリーチェーンで来年、焼き菓子缶から「賞味期限」表示をなくすか検討しているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I read that several British supermarkets tried that with pasta and tea, and household waste dropped noticeably.",
+            "ja": "イギリスのいくつかのスーパーがパスタや紅茶でそれを試して、家庭の廃棄が顕著に減ったって読んだわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right, though our customer-service manager worries shoppers might assume we're trying to hide stale inventory.",
+            "ja": "そうなんだけど、顧客対応部長は、買い物客が古い在庫を隠そうとしていると誤解するんじゃないかと心配しているんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Easy fix—print the roasting or baking month clearly on the lid alongside a short note explaining how to check crispness by smell and taste.",
+            "ja": "簡単に解決できるわ。蓋に製造・焼き上げ月をはっきり印刷して、香りや味でサクサク感を確かめる短い案内を添えればいいのよ。"
+          }
+        ],
+        "question": "How does the woman suggest reassuring skeptical customers?",
+        "question_ja": "女性は懐疑的な顧客を安心させるためにどのような提案をしていますか。",
+        "choices": [
+          "Keeping strict 'use by' dates on all dry biscuit tins",
+          "Printing the baking month with simple guidance on checking freshness",
+          "Offering automatic refunds on any tin older than two weeks",
+          "Selling dry biscuits exclusively in transparent plastic bags"
+        ],
+        "choices_ja": [
+          "すべての焼き菓子缶に厳格な消費期限を残すこと",
+          "焼き上げ月と鮮度の確認方法の簡単な案内を印刷すること",
+          "2週間を超えた缶には自動返金を提供すること",
+          "焼き菓子を透明なプラスチック袋のみで販売すること"
+        ],
+        "answer": 2,
+        "explanation": "古い在庫隠しと誤解されないよう、製造・焼き上げ月と香り・味での鮮度確認メモを蓋に印刷する（2）よう提案している。",
+        "key_vocab": [
+          {
+            "en": "stale",
+            "ja": "鮮度が落ちた、古くなった",
+            "pos": "形容詞"
+          },
+          {
+            "en": "crispness",
+            "ja": "サクサク感、パリッと感",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "How is your hardware store adjusting since you added QR-code mobile payments last spring?",
+            "ja": "昨春QRコード決済を導入してから、あなたの金物店の調子はどう？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Younger homeowners love it—nearly sixty percent of our weekend sales are digital now, and closing the cash drawer takes ten minutes instead of forty.",
+            "ja": "若い住宅所有者には大好評だよ。週末の売上の6割近くがデジタルになって、レジ締めも40分が10分で済むようになった。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Sounds like a total win. Are you planning to go completely cash-free soon?",
+            "ja": "完全な大成功みたいね。もうすぐ完全キャッシュレスにする予定？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not a chance. Half of our weekday contractors and retired woodworkers still pay with bills, and keeping one traditional register costs far less than losing loyal regulars.",
+            "ja": "とんでもない。平日の大工さんや退職した木工愛好家の半分は今も現金払いだし、従来のレジを1台残す費用は常連客を失う損失よりずっと安いからね。"
+          }
+        ],
+        "question": "Why will the man continue accepting cash at his hardware store?",
+        "question_ja": "男性が金物店で現金の受け入れを続ける理由は何ですか。",
+        "choices": [
+          "QR-code software slows down his weekend checkout lines.",
+          "The city passed an ordinance requiring two cash registers per shop.",
+          "Many regular weekday customers still prefer paying with physical money.",
+          "Digital payment fees exceed forty percent of his weekend revenue."
+        ],
+        "choices_ja": [
+          "QRコード決済が週末のレジを遅くしているから。",
+          "市が1店舗につき現金レジ2台を義務づける条例を可決したから。",
+          "平日の常連客の多くが依然として現金払いを好んでいるから。",
+          "デジタル決済手数料が週末売上の40％を超えているから。"
+        ],
+        "answer": 3,
+        "explanation": "平日の大工や退職者など常連客の多くが現金払いを続けており、常連を失う損失よりレジ1台維持するほうが安いから（3）。",
+        "key_vocab": [
+          {
+            "en": "not a chance",
+            "ja": "とんでもない、あり得ない",
+            "pos": "熟語"
+          },
+          {
+            "en": "regular",
+            "ja": "常連客",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Yuki, are you entering the university's Sustainable Architecture Prize this semester?",
+            "ja": "ユキ、今学期の大学のサステナブル建築賞に応募するの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm working on a bus-shelter roof inspired by desert cactus ribs—the ridges shade the surface and channel morning dew down to water native planter boxes.",
+            "ja": "砂漠のサボテンの畝に着想を得たバス停屋根を作っているの。ひだが表面を遮光しつつ朝の露を下の在来植物プランターへ導く仕組みよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's brilliant! Have you built the scale model yet? Entries close next Friday.",
+            "ja": "素晴らしいね！縮尺模型はもう作ったの？応募締切は来週の金曜日だよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "My CAD blueprints are done, but the workshop's 3D printer broke down yesterday, so I'm booking time at the municipal maker-space downtown to print the roof ribs tomorrow.",
+            "ja": "CAD図面は終わったんだけど、昨日工房の3Dプリンターが故障してしまって、明日都心の市民メイカースペースの枠を予約して屋根のひだを出力するところよ。"
+          }
+        ],
+        "question": "Why is the woman going to the municipal maker-space tomorrow?",
+        "question_ja": "女性が明日、都心の市民メイカースペースへ行くのはなぜですか。",
+        "choices": [
+          "To attend a lecture on desert cactus biology",
+          "To submit her CAD blueprints before Friday's deadline",
+          "To pick up native plants for her bus-shelter planter",
+          "To 3D-print parts of her model because the campus printer is broken"
+        ],
+        "choices_ja": [
+          "砂漠サボテンの生物学に関する講義を聴くため",
+          "金曜の締切前にCAD図面を提出するため",
+          "バス停プランター用の在来植物を受け取るため",
+          "学内プリンターが故障したため模型の部品を3D出力するため"
+        ],
+        "answer": 4,
+        "explanation": "工房の3Dプリンターが壊れたため、屋根のひだ部品を出力しに（to print the roof ribs）市民メイカースペースの枠を予約した（4）。",
+        "key_vocab": [
+          {
+            "en": "blueprint",
+            "ja": "設計図、青写真",
+            "pos": "名詞"
+          },
+          {
+            "en": "channel",
+            "ja": "（水などを）導く、流す",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you see the announcement about the city's smart compost-bin rollout in our apartment district?",
+            "ja": "私たちのマンション地区での市のスマート生ごみ堆肥箱導入のお知らせ見た？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, they're installing locked stainless-steel bins next month that open with a resident keycard and bill us per kilogram.",
+            "ja": "うん、来月住民キーカードで開いてキロ単位で課金される施錠式ステンレス箱が設置されるんだよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I actually like the idea, though I'm slightly annoyed that we have to buy special green biodegradable liners every month.",
+            "ja": "私は賛成なんだけど、毎月専用の緑色の生分解性ゴミ袋を買わなきゃいけないのはちょっと面倒だわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, read the fine print on the back of the flyer—for the new smart bins, you dump food scraps loose directly into the hopper without any bag at all, so you don't pay for liners anymore.",
+            "ja": "実はチラシの裏の細かい注意書きを読んでごらん。新しいスマート箱は袋を一切使わず生ごみを直接投入口へばらで入れる方式だから、もう専用袋を買う必要はないんだよ。"
+          }
+        ],
+        "question": "What misunderstanding does the man clear up?",
+        "question_ja": "男性はどのような誤解を解いていますか。",
+        "choices": [
+          "Residents will no longer need to purchase special compost bags.",
+          "Apartment residents will not be charged by weight for food scraps.",
+          "The smart bins will remain unlocked without requiring a keycard.",
+          "Installation in their district has been postponed until next year."
+        ],
+        "choices_ja": [
+          "住民は専用の堆肥用ゴミ袋を買う必要がなくなること。",
+          "マンション住民は生ごみの重量課金を受けないこと。",
+          "スマート箱はキーカード不要で施錠されないこと。",
+          "地区への設置が来年まで延期されたこと。"
+        ],
+        "answer": 1,
+        "explanation": "女性は専用の生分解性ゴミ袋を毎月買う必要があると誤解していたが、男性は袋なしで直接投入するため専用袋は不要（don't pay for liners anymore）と訂正している（1）。",
+        "key_vocab": [
+          {
+            "en": "fine print",
+            "ja": "（契約書・チラシなどの）細かい注意書き",
+            "pos": "名詞"
+          },
+          {
+            "en": "liner",
+            "ja": "（ごみ箱用の）内袋",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, I'm trying to finalize the speaker lineup for next month's Ocean Governance Forum, and we still need someone to cover deep-sea mining regulations.",
+            "ja": "ハンナ、来月の海洋統治フォーラムの登壇者リストを固めているんだけど、深海採掘規制を担当する人がまだ決まっていないんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "What about Dr. Mendez from the Maritime Law Institute? She published a brilliant comparison of seabed treaties last winter.",
+            "ja": "海事法研究所のメンデス博士はどう？昨冬、海底条約の見事な比較論文を発表したわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I reached out to her on Tuesday, but she'll be aboard a research vessel in the South Pacific all month with only intermittent satellite email.",
+            "ja": "火曜に連絡したんだけど、来月ずっと南太平洋の調査船に乗っていて、衛星メールも断続的にしか繋がらないんだって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "In that case, invite her senior research fellow, Kenji Watanabe—he co-authored that treaty paper and spoke clearly at last year's Geneva summit.",
+            "ja": "それなら、彼女の上席研究員の渡辺健二さんを招いてみて。その条約論文の共著者で、昨年のジュネーブサミットでも明快に話していたわよ。"
+          }
+        ],
+        "question": "Why can Dr. Mendez not speak at the forum?",
+        "question_ja": "メンデス博士がフォーラムで登壇できないのはなぜですか。",
+        "choices": [
+          "She declined because she disagrees with the forum's organizers.",
+          "She will be at sea on a research ship with limited connectivity.",
+          "She is attending a competing maritime summit in Geneva.",
+          "Her treaty paper has not been officially published yet."
+        ],
+        "choices_ja": [
+          "フォーラム主催者と意見が合わず辞退したから。",
+          "通信環境が限られた洋上の調査船に乗っているから。",
+          "ジュネーブの別の海事サミットに出席しているから。",
+          "彼女の条約論文がまだ正式に出版されていないから。"
+        ],
+        "answer": 2,
+        "explanation": "メンデス博士は来月ずっと南太平洋の調査船上にあり、衛星メールも断続的（intermittent）だから登壇できない（2）。",
+        "key_vocab": [
+          {
+            "en": "intermittent",
+            "ja": "断続的な、途切れ途切れの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "reach out to",
+            "ja": "〜に連絡を取る",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ben, why did the ferry company switch back to accepting paper commuter vouchers alongside its mobile transit app?",
+            "ja": "ベン、フェリー会社はどうしてモバイル交通アプリと並行して紙の通勤回数券の受け入れを再開したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Remember that big coastal storm in November that knocked out two cellular towers near the pier?",
+            "ja": "11月に桟橋近くの携帯基地局を2基なぎ倒した大きな沿岸嵐を覚えているかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh right—commuters couldn't load their digital QR passes when the signal dropped!",
+            "ja": "ああそうだわ、電波が途切れて通勤客がデジタルQRパスを表示できなかったのよね！"
+          },
+          {
+            "speaker": "Man",
+            "text": "Exactly. Boarding backed up for forty-five minutes, so the transit authority added offline paper backups and upgraded the app so tickets stay cached even without service.",
+            "ja": "その通り。乗船が45分も滞ったから、交通局はオフラインの紙の予備券を復活させたうえ、圏外でもチケットがキャッシュ保存されるようアプリも改修したんだ。"
+          }
+        ],
+        "question": "What triggered the ferry company's decision to restore paper backups?",
+        "question_ja": "フェリー会社が紙の予備券を復活させるきっかけとなったのは何ですか。",
+        "choices": [
+          "Passengers complained that mobile tickets were more expensive.",
+          "A storm disrupted mobile signals and caused major boarding delays.",
+          "The ferry app was permanently shut down after a cyberattack.",
+          "Commuters voted to ban smartphones inside the ferry terminal."
+        ],
+        "choices_ja": [
+          "モバイル乗車券が高すぎると乗客が苦情を言ったこと。",
+          "嵐で携帯電波が途絶え、大規模な乗船遅延が起きたこと。",
+          "サイバー攻撃後にフェリーアプリが永久停止されたこと。",
+          "乗客がターミナル内でのスマホ禁止を投票で決めたこと。"
+        ],
+        "answer": 2,
+        "explanation": "11月の嵐で基地局が被害を受け電波が途絶え、デジタルQRパスが表示できず乗船が45分遅延したことがきっかけである（2）。",
+        "key_vocab": [
+          {
+            "en": "back up",
+            "ja": "（列・交通などが）渋滞する、滞る",
+            "pos": "句動詞"
+          },
+          {
+            "en": "cached",
+            "ja": "キャッシュ保存された、一時保存された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you try that new 'ugly produce' subscription box from Meadowbrook Farms?",
+            "ja": "メドウブルック農場の新しい「規格外野菜」定期便ボックス、試してみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, my first delivery arrived Tuesday—curved cucumbers, twin-rooted carrots, and speckled apples, all tasting far fresher than supermarket produce.",
+            "ja": "ええ、火曜日に初回が届いたわ。曲がったキュウリ、二股のニンジン、斑点のあるリンゴばかりだったけど、どれもスーパーよりずっと新鮮でおいしかったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds great for cutting farm waste. Any catch?",
+            "ja": "農場の廃棄削減に最高だね。何か欠点はある？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, you can't choose exact items ahead of time—they sent me three kilos of turnips this week, so I've been frantically searching online for turnip soup recipes!",
+            "ja": "そうね、事前に正確な品目を選べないことかしら。今週はカブが3キロも届いたから、必死でカブのスープのレシピをネット検索しているのよ！"
+          }
+        ],
+        "question": "What minor drawback of the produce box does the woman mention?",
+        "question_ja": "女性は野菜定期便ボックスのどのような小さな欠点を挙げていますか。",
+        "choices": [
+          "The fruits and vegetables arrive slightly stale by Tuesday.",
+          "The delivery fee is higher than buying organic food at supermarkets.",
+          "Subscribers cannot pick exactly which items they receive each week.",
+          "Meadowbrook Farms discontinued deliveries to her neighborhood."
+        ],
+        "choices_ja": [
+          "果物や野菜が火曜日までに少し鮮度が落ちて届くこと。",
+          "配送料がスーパーで有機食品を買うより高いこと。",
+          "購読者が毎週届く具体的な品目を事前に選べないこと。",
+          "メドウブルック農場が彼女の地域への配達を中止したこと。"
+        ],
+        "answer": 3,
+        "explanation": "女性は you can't choose exact items ahead of time（事前に正確な品目を選べない）ため、カブが3キロ届いて困っていると話している（3）。",
+        "key_vocab": [
+          {
+            "en": "speckled",
+            "ja": "斑点のある",
+            "pos": "形容詞"
+          },
+          {
+            "en": "frantically",
+            "ja": "必死になって、慌てて",
+            "pos": "副詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Shark-Skin Micro-Patterns in Hospital Hygiene",
+        "speaker_gender": "female",
+        "passage": "Unlike whales and sea turtles, whose shells and flanks rapidly become encrusted with barnacles and algae, fast-swimming sharks remain remarkably clean throughout their lives. When materials engineers examined shark skin under high-powered electron microscopes, they discovered it is not smooth at all; instead, it is tiled with millions of tiny, diamond-shaped tooth-like scales called dermal denticles. These microscopic ridges disrupt water flow right along the skin's surface, preventing barnacle larvae and bacteria from gaining a stable foothold. Inspired by this purely physical defense, biomedical engineers manufactured thin adhesive plastic films etched with identical shark-skin micro-patterns for hospital bed rails, surgical trays, and restroom door handles. Laboratory trials confirmed that bacterial colonies struggled to establish biofilms on the textured films—without relying on harsh chemical disinfectants that gradually breed drug-resistant superbugs.",
+        "passage_ja": "クジラやウミガメの甲羅や体側にはすぐにフジツボや藻類がびっしり付着するのに対し、高速で泳ぐサメは生涯を通じて驚くほど清潔な状態を保つ。材料技術者が高倍率の電子顕微鏡でサメ肌を観察したところ、それはまったく滑らかではなく、楯鱗（じゅんりん）と呼ばれる何百万もの微小なひし形の歯状うろこが敷き詰められていることがわかった。これら微細な隆起が皮膚表面直上の水流を乱し、フジツボ幼生や細菌が安定した足場を得るのを防ぐのである。この純粋に物理的な防御に着想を得て、生体医工学技術者たちは同じサメ肌微細パターンを刻んだ薄い粘着プラスチックフィルムを製造し、病院のベッド柵や手術トレイ、トイレのドアノブへ応用した。実験室試験により、薬剤耐性菌を徐々に生み出す強い化学消毒剤に頼らずとも、凹凸フィルム上では細菌群落がバイオフィルムを形成しにくいことが確認された。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How does shark skin naturally prevent barnacles and bacteria from attaching?",
+            "question_ja": "サメの皮膚はどのようにしてフジツボや細菌の付着を自然に防いでいますか。",
+            "choices": [
+              "By secreting a toxic chemical oil that kills approaching microbes",
+              "Through tiny diamond-shaped scales whose ridges deny organisms a foothold",
+              "By shedding its entire outer skin layer every few hours",
+              "Through an ultra-smooth polished surface that reflects sunlight"
+            ],
+            "choices_ja": [
+              "接近する微生物を殺す有毒な化学油を分泌することで",
+              "微生物に足場を与えない微細なひし形うろこの隆起構造によって",
+              "数時間ごとに外皮全体を生え変わらせることで",
+              "太陽光を反射する超平滑な表面によって"
+            ],
+            "answer": 2,
+            "explanation": "サメ肌は滑らかではなく微小なひし形の歯状うろこ（dermal denticles）の隆起が水流を乱し、フジツボや細菌に足場を与えない物理構造になっている（2）。",
+            "key_vocab": [
+              {
+                "en": "encrusted with",
+                "ja": "〜がびっしり付着した",
+                "pos": "形容詞句"
+              },
+              {
+                "en": "foothold",
+                "ja": "足場、手がかり",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What key advantage do shark-skin hospital films have over chemical disinfectants?",
+            "question_ja": "サメ肌パターンの病院用フィルムには化学消毒剤と比べてどのような重要な利点がありますか。",
+            "choices": [
+              "They deter bacterial buildup physically without fostering drug-resistant superbugs.",
+              "They automatically sterilize airborne viruses across an entire ward.",
+              "They glow brightly whenever a surgical tray requires washing.",
+              "They dissolve harmlessly into water after a single patient visit."
+            ],
+            "choices_ja": [
+              "薬剤耐性菌を生み出さずに物理的に細菌の定着を抑えられる。",
+              "病棟全体の空気感染ウイルスを自動で殺菌できる。",
+              "手術トレイの洗浄が必要になると明るく光る。",
+              "患者1回の利用後に水へ無害に溶ける。"
+            ],
+            "answer": 1,
+            "explanation": "薬剤耐性菌（drug-resistant superbugs）を徐々に生み出す強い化学消毒剤に頼らず、物理的な凹凸でバイオフィルム形成を抑える点が大きな利点（1）。",
+            "key_vocab": [
+              {
+                "en": "disinfectant",
+                "ja": "消毒剤",
+                "pos": "名詞"
+              },
+              {
+                "en": "superbug",
+                "ja": "薬剤耐性菌、スーパーバグ",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Bioluminescence in the Midnight Zone",
+        "speaker_gender": "male",
+        "passage": "Below two hundred meters, sunlight fades rapidly into permanent twilight, and past one thousand meters lies the pitch-black 'midnight zone.' Yet this vast darkness is surprisingly alive with biological light: marine surveys estimate that more than three-quarters of all open-ocean deep-sea creatures produce their own bioluminescence through chemical reactions inside specialized cells. Far from serving merely as decorative glow, living light performs a remarkable array of survival tasks. Anglerfish dangle glowing lures in front of their jaws to attract curious prey, while certain midwater squid eject luminous clouds of mucus to blind pursuing predators—the deep-sea equivalent of an octopus's ink cloud. Even more ingeniously, hatchetfish line their bellies with downward-facing light organs tuned precisely to match faint blue daylight filtering from above, erasing their dark silhouettes from predators looking upward.",
+        "passage_ja": "水深200メートル以深では太陽光が急速に薄れて永遠の薄明となり、1,000メートルを超えると漆黒の「ミッドナイトゾーン（漸深層）」が広がる。しかしこの広大な暗闇は驚くほど生物の光に満ちている。海洋調査の推計では、外洋の深海生物の4分の3以上が特殊細胞内の化学反応によって独自の生物発光を行っている。生きた光は単なる飾りではなく、驚くほど多様な生存機能を果たす。チョウチンアンコウは好奇心旺盛な獲物を誘うため顎の前に光る疑似餌を垂らし、中層イカのある種は追ってくる捕食者の目をくらませるため光る粘液の雲を噴射する――タコの墨の深海版だ。さらに巧みなことに、ムネエソは腹部に下向きの発光器を並べ、上方から差し込む淡い青い昼光に正確に色調を合わせて下から見上げる捕食者から自らの黒い影を消しているのである。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do certain midwater squid release clouds of glowing mucus?",
+            "question_ja": "中層イカのある種が光る粘液の雲を噴射するのはなぜですか。",
+            "choices": [
+              "To attract small prey toward their tentacles",
+              "To signal mating partners across several kilometers",
+              "To confuse and temporarily blind attacking predators",
+              "To illuminate rocky caves along the abyssal seafloor"
+            ],
+            "choices_ja": [
+              "触手のもとへ小さな獲物を誘き寄せるため",
+              "数キロ離れた交尾相手に合図を送るため",
+              "襲ってくる捕食者を混乱させ一時的に目をくらませるため",
+              "深海底の岩の洞窟を照らすため"
+            ],
+            "answer": 3,
+            "explanation": "本文に eject luminous clouds of mucus to blind pursuing predators（追ってくる捕食者の目をくらませるため光る粘液雲を噴射する）とある（3）。",
+            "key_vocab": [
+              {
+                "en": "luminous",
+                "ja": "光を放つ、発光性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "lure",
+                "ja": "疑似餌、おとり",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "How do hatchetfish use the light organs along their undersides?",
+            "question_ja": "ムネエソは腹部に並ぶ発光器をどのように使っていますか。",
+            "choices": [
+              "To disguise their shadows by matching faint overhead light",
+              "To warm cold seawater immediately beneath their fins",
+              "To startle larger fish with sudden flashes of red light",
+              "To locate volcanic fissures along the ocean floor"
+            ],
+            "choices_ja": [
+              "上方からの淡い光に合わせて自らの影を消すため",
+              "ひれのすぐ下の冷たい海水を温めるため",
+              "赤い光の突然の閃光で大型魚を驚かせるため",
+              "海底沿いの火山の裂け目を見つけるため"
+            ],
+            "answer": 1,
+            "explanation": "上方から差し込む淡い青い光に正確に発光を合わせ、下から見上げる捕食者に対して自らの黒いシルエットを消す（erasing their dark silhouettes）（1）。",
+            "key_vocab": [
+              {
+                "en": "silhouette",
+                "ja": "影絵、輪郭",
+                "pos": "名詞"
+              },
+              {
+                "en": "ingeniously",
+                "ja": "巧みに、創意工夫して",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Community Surplus Fridges in Urban Neighborhoods",
+        "speaker_gender": "female",
+        "passage": "Across cities in Germany, Britain, and Japan, brightly painted glass-fronted refrigerators are appearing outside community centers, bakeries, and university student unions. Known as 'community fridges,' these volunteer-maintained stations allow local grocery stores, caterers, and households departing on vacation to drop off surplus edible produce, bread, and sealed dairy products that would otherwise end up in the trash. Unlike traditional charity food pantries that often require income verification or formal referrals, community fridges operate on a radical open-access model: anyone—whether a cash-strapped student, a busy parent, or an environmentally minded neighbor—can take what they need free of charge and without judgment. To meet strict municipal hygiene codes, trained volunteers inspect shelves twice daily, log internal temperatures, and enforce clear rules barring raw meat or unlabeled home-cooked leftovers.",
+        "passage_ja": "ドイツ、イギリス、日本の各都市で、地域センターやパン屋、大学学生会館の屋外に明るい色で塗られたガラス扉の冷蔵庫が登場している。「コミュニティ冷蔵庫」と呼ばれるこれらのボランティア運営拠点では、地元の食料品店やケータリング業者、旅行に出かける家庭が、放置すればごみになる余剰の可食農産物やパン、未開封の乳製品を置いていくことができる。所得確認や正式な紹介状を要することが多い従来の慈善フードパントリーとは異なり、コミュニティ冷蔵庫は徹底したオープンアクセス方式で運営されている。金銭的に厳しい学生でも、忙しい親でも、環境意識の高い近隣住民でも、誰でも無料で偏見の目なしに必要な分を持ち帰れるのだ。厳格な自治体衛生基準を満たすため、訓練を受けたボランティアが1日2回棚を点検し、庫内温度を記録し、生肉や無表示の家庭の食べ残しを禁じる明確なルールを徹底している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How do community fridges differ from traditional charity food pantries?",
+            "question_ja": "コミュニティ冷蔵庫は従来の慈善フードパントリーとどのように異なりますか。",
+            "choices": [
+              "They charge a nominal weight-based fee for every loaf of bread.",
+              "They allow anyone to take surplus food without income checks or referrals.",
+              "They accept exclusively home-cooked leftovers from neighborhood residents.",
+              "They are funded and staffed entirely by national supermarket chains."
+            ],
+            "choices_ja": [
+              "パン1斤ごとにわずかな重量制料金を課している。",
+              "所得確認や紹介状なしで誰でも余剰食品を持ち帰れる。",
+              "近隣住民の家庭で作った食べ残しのみを受け入れている。",
+              "全国スーパーチェーンが全額出資し店員を配置している。"
+            ],
+            "answer": 2,
+            "explanation": "所得確認や紹介状が必要な従来型パントリーとは異なり、誰でも無料で偏見なしに利用できるオープンアクセス方式（2）が特徴。",
+            "key_vocab": [
+              {
+                "en": "cash-strapped",
+                "ja": "金銭的に苦しい、資金難の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "referral",
+                "ja": "紹介状、斡旋",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How do organizers ensure food safety inside community fridges?",
+            "question_ja": "運営者たちはコミュニティ冷蔵庫内の食品安全をどのように確保していますか。",
+            "choices": [
+              "By locking the doors whenever municipal inspectors are away",
+              "By discarding all donated fruits and vegetables after two hours",
+              "By allowing only registered caterers to open the glass doors",
+              "By inspecting stock twice a day, logging temperatures, and banning risky items"
+            ],
+            "choices_ja": [
+              "市の検査官が不在の間は扉を施錠することによって",
+              "寄付された果物や野菜を2時間後にすべて廃棄することによって",
+              "登録されたケータリング業者のみにガラス扉の開閉を許すことによって",
+              "1日2回の棚点検、温度記録、高リスク品目の禁止を徹底することによって"
+            ],
+            "answer": 4,
+            "explanation": "訓練されたボランティアが1日2回棚を点検し、庫内温度を記録し、生肉や無表示の食べ残しを禁止することで安全を保っている（4）。",
+            "key_vocab": [
+              {
+                "en": "bar",
+                "ja": "禁じる、締め出す",
+                "pos": "動詞"
+              },
+              {
+                "en": "hygiene code",
+                "ja": "衛生基準、衛生法規",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Offline Digital Currencies and Central Banks",
+        "speaker_gender": "male",
+        "passage": "As paper cash usage declines across advanced economies, more than a hundred central banks are actively researching Central Bank Digital Currencies—electronic equivalents of national banknotes backed directly by the state rather than private commercial banks. One of the toughest engineering puzzles researchers are tackling is how to make a digital currency work completely offline. In rural valleys with spotty mobile coverage or cities struck by power blackouts, standard smartphone payment apps fail because they must contact a remote bank server to verify balances. To replicate cash's resilience, central-bank technologists are testing specialized smart cards equipped with tamper-resistant microchips that transfer value directly from card to card via near-field radio waves, syncing transactions later once internet service returns. Balancing this offline convenience against the risk of counterfeiting remains a central focus of current pilot trials.",
+        "passage_ja": "先進国で紙の現金の利用が減る中、100以上の中央銀行が「中央銀行デジタル通貨（CBDC）」――民間商業銀行ではなく国家が直接裏づける法定紙幣の電子版――を積極的に研究している。研究者たちが取り組む最難関の技術課題の一つが、デジタル通貨を完全にオフラインで機能させる方法である。携帯電波が不安定な農村の渓谷や停電に見舞われた都市では、通常のスマホ決済アプリは残高確認のため遠隔の銀行サーバーへ接続しなければならないため使えなくなる。現金の強靭さを再現するため、中央銀行の技術者たちは耐タンパー性（改ざん防止）マイクロチップを備えた専用スマートカードを検証中だ。近距離無線通信でカードからカードへ直接価値を移転し、ネット復旧後に取引を同期する仕組みである。このオフライン利便性と偽造リスクとのバランスを取ることが、現在の実証試験の中心課題となっている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why do conventional smartphone payment apps fail during power blackouts?",
+            "question_ja": "停電時に従来のスマホ決済アプリが使えなくなるのはなぜですか。",
+            "choices": [
+              "They require contacting a remote bank server to confirm balances.",
+              "Commercial banks automatically lock accounts during severe storms.",
+              "Smartphone batteries cannot power near-field radio waves offline.",
+              "Central banks prohibit electronic transfers during emergencies."
+            ],
+            "choices_ja": [
+              "残高確認のために遠隔の銀行サーバーへ接続する必要があるから。",
+              "激しい嵐の間、商業銀行が口座を自動ロックするから。",
+              "スマホのバッテリーはオフラインで近距離無線を駆動できないから。",
+              "緊急時には中央銀行が電子送金を禁止するから。"
+            ],
+            "answer": 1,
+            "explanation": "通常のスマホ決済アプリは残高検証のため遠隔の銀行サーバーへ接続する必要がある（contact a remote bank server to verify balances）ため停電や圏外で使えない（1）。",
+            "key_vocab": [
+              {
+                "en": "tamper-resistant",
+                "ja": "耐改ざん性の、不正操作防止の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "counterfeiting",
+                "ja": "偽造、贋作",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What ongoing challenge are pilot trials of offline smart cards trying to resolve?",
+            "question_ja": "オフライン対応スマートカードの実証試験が解決しようとしている継続的課題は何ですか。",
+            "choices": [
+              "Convincing private commercial banks to stop issuing physical coins",
+              "Replacing near-field radio chips with satellite internet dishes",
+              "Preventing counterfeiting while preserving offline payment convenience",
+              "Eliminating all transaction syncing after internet service returns"
+            ],
+            "choices_ja": [
+              "民間商業銀行に硬貨発行の停止を納得させること",
+              "近距離無線チップを衛星インターネットアンテナへ置き換えること",
+              "オフライン決済の利便性を保ちつつ偽造を防ぐこと",
+              "ネット復旧後の取引同期をすべて廃止すること"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、オフラインの利便性と偽造リスク（risk of counterfeiting）とのバランスを取ることが実証試験の中心課題とある（3）。",
+            "key_vocab": [
+              {
+                "en": "spotty",
+                "ja": "不安定な、むらのある",
+                "pos": "形容詞"
+              },
+              {
+                "en": "replicate",
+                "ja": "再現する、複製する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Self-Cleaning Glass Inspired by the Lotus Leaf",
+        "speaker_gender": "female",
+        "passage": "Sacred lotus plants grow rooted in muddy pond bottoms, yet their broad green leaves emerge spotless above the water every morning. Botanists who studied this 'lotus effect' under scanning microscopes found that the leaf's surface is coated with waxy, nanoscale bumps spaced just micrometers apart. Because water droplets can touch only the tiny peaks of these bumps, surface tension pulls each drop into a nearly perfect sphere that rolls effortlessly across the leaf even at a gentle tilt. As the spherical droplets tumble downward, they pick up dust, soot, and fungal spores like miniature rolling snowballs, leaving the leaf clean without any detergent. Architectural glassmakers have replicated this microscopic topography on skyscraper facade panels and solar-farm glass covers—dramatically cutting window-washing costs, conserving freshwater, and keeping desert solar panels operating near peak efficiency.",
+        "passage_ja": "ハスの植物は泥の多い池の底に根を張って育つが、その広く緑色の葉は毎朝泥一つない清潔な姿で水面に現れる。走査型顕微鏡でこの「ロータス効果」を研究した植物学者たちは、葉の表面がわずか数マイクロメートル間隔のワックス状のナノサイズ突起で覆われていることを発見した。水滴はこれら突起の微小な先端にしか触れられないため、表面張力によって各水滴はほぼ完全な球体となり、わずかな傾きでも葉の上を軽々と転がり落ちる。球形の水滴は転がり落ちながら、小さな雪だるまのように埃やすす、菌類の胞子を巻き取り、洗剤なしで葉をきれいにする。建築ガラスメーカーはこの微細凹凸構造を高層ビルの外壁パネルや太陽光発電所のカバーガラスへ再現し、窓清掃費を劇的に削減し、淡水を節約し、砂漠の太陽光パネルを最大効率近くに保っている。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why do raindrops clean lotus leaves so effectively?",
+            "question_ja": "雨粒がハスの葉を非常に効果的にきれいにできるのはなぜですか。",
+            "choices": [
+              "Lotus leaves release a natural soap whenever rain falls.",
+              "Nanoscale waxy bumps force water into rolling spheres that gather dirt.",
+              "Muddy pond water washes fungal spores off smooth flat leaves.",
+              "Steeply angled stems shake dust off before droplets land."
+            ],
+            "choices_ja": [
+              "雨が降るたびにハスの葉が天然石けんを分泌するから。",
+              "ナノサイズのワックス突起が水を球体にして転がし、汚れを巻き取るから。",
+              "泥の池の水が平滑な葉から菌類の胞子を洗い流すから。",
+              "急角度の茎が水滴が落ちる前に埃を振り落とすから。"
+            ],
+            "answer": 2,
+            "explanation": "ナノサイズのワックス突起により水滴がほぼ完全な球体になって転がり落ち、埃やすすを巻き取る（2）ため、洗剤なしで清潔に保たれる。",
+            "key_vocab": [
+              {
+                "en": "spotless",
+                "ja": "汚れ一つない、極めて清潔な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "topography",
+                "ja": "表面の微細凹凸構造、地形",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Which commercial benefit of lotus-inspired glass is mentioned for desert solar farms?",
+            "question_ja": "砂漠の太陽光発電所にとって、ハスに着想を得たガラスのどのような商業的利点が挙げられていますか。",
+            "choices": [
+              "It lowers nighttime temperatures inside glass office towers.",
+              "It absorbs rainwater to irrigate nearby agricultural plots.",
+              "It doubles the thickness of photovoltaic silicon cells.",
+              "It helps panels maintain near-peak power output while saving cleaning water."
+            ],
+            "choices_ja": [
+              "ガラス張りオフィスビルの夜間温度を下げる。",
+              "雨水を吸収して近隣の農地へ灌漑する。",
+              "太陽光シリコンセルの厚さを2倍にする。",
+              "洗浄水を節約しつつパネルを最大効率近くに保てる。"
+            ],
+            "answer": 4,
+            "explanation": "最終文に、淡水を節約しつつ砂漠の太陽光パネルを最大効率近くに保つ（conserving freshwater, and keeping desert solar panels operating near peak efficiency）とある（4）。",
+            "key_vocab": [
+              {
+                "en": "surface tension",
+                "ja": "表面張力",
+                "pos": "名詞"
+              },
+              {
+                "en": "spore",
+                "ja": "胞子",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Mapping the Seafloor with Environmental DNA",
+        "speaker_gender": "male",
+        "passage": "For over a century, cataloging deep-ocean wildlife required dragging heavy trawl nets along the seabed—a destructive method that crushed delicate corals while still missing swift fish and burrowing worms. Today, oceanographers are turning to a gentle molecular technique known as environmental DNA, or eDNA. As marine animals swim, breathe, and shed skin cells, they leave behind microscopic genetic traces suspended in surrounding seawater. By simply lowering clean Niskin sampling bottles from a ship and filtering a few liters of deep water, scientists can sequence thousands of genetic barcodes in a laboratory and identify sharks, octopuses, and rare crustaceans that never once appeared on camera. Although eDNA cannot yet tell researchers an animal's exact body size or age, it allows conservation teams to monitor vast marine reserves rapidly without disturbing a single grain of seafloor sediment.",
+        "passage_ja": "1世紀以上にわたり、深海の野生生物を分類・記録するには海底に重いトロール網を引きずる必要があった。それは繊細なサンゴを押しつぶす破壊的な手法であるうえ、泳ぎの速い魚や穴を掘る蠕虫を見逃していた。今日、海洋学者たちは「環境DNA（eDNA）」と呼ばれる穏やかな分子技術へ移行しつつある。海洋動物は泳ぎ、呼吸し、皮膚細胞を剥がす際に周囲の海水中に微細な遺伝的痕跡を残す。船から清潔なニスキン採水ボトルを降ろして数リットルの深層水をろ過するだけで、科学者たちは研究室で何千もの遺伝子バーコードを解読し、カメラに一度も映らなかったサメやタコ、希少甲殻類を特定できる。eDNAは動物の正確な体長や年齢まではまだ判別できないものの、保全チームが海底堆積物を一粒も乱さずに広大な海洋保護区を迅速に監視することを可能にしている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What major advantage does eDNA sampling have over traditional seabed trawling?",
+            "question_ja": "eDNA採取には従来の海底トロール網と比べてどのような大きな利点がありますか。",
+            "choices": [
+              "It detects diverse elusive species without physically damaging seabed habitats.",
+              "It captures live deep-sea corals intact for public aquarium displays.",
+              "It accurately measures the exact weight and age of every fish nearby.",
+              "It eliminates the need for any laboratory DNA sequencing equipment."
+            ],
+            "choices_ja": [
+              "海底生息地を物理的に傷つけずに多様な希少種を検出できる。",
+              "水族館展示用に生きた深海サンゴを無傷で捕獲できる。",
+              "付近のすべての魚の正確な体重と年齢を計測できる。",
+              "研究室のDNA解析装置を一切不要にする。"
+            ],
+            "answer": 1,
+            "explanation": "海底を傷つけるトロール網と異なり、数リットルの海水採取だけで海底堆積物を一粒も乱さずにカメラにも映らない多様な生物を検出できる（1）。",
+            "key_vocab": [
+              {
+                "en": "trawl net",
+                "ja": "トロール網、底引き網",
+                "pos": "名詞"
+              },
+              {
+                "en": "elusive",
+                "ja": "捉えにくい、めったに姿を見せない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What current limitation of eDNA analysis is noted in the passage?",
+            "question_ja": "本文で指摘されているeDNA解析の現在の限界は何ですか。",
+            "choices": [
+              "It cannot detect rare crustaceans or deep-sea sharks.",
+              "It works only in sunlit waters shallower than two hundred meters.",
+              "It cannot determine an organism's exact physical size or age.",
+              "It requires dragging metal bottles across fragile coral colonies."
+            ],
+            "choices_ja": [
+              "希少な甲殻類や深海ザメを検出できない。",
+              "水深200メートルより浅い陽光海域でしか機能しない。",
+              "生物の正確な体の大きさや年齢までは判別できない。",
+              "脆弱なサンゴ群落の上を金属ボトルで引きずる必要がある。"
+            ],
+            "answer": 3,
+            "explanation": "本文に Although eDNA cannot yet tell researchers an animal's exact body size or age（動物の正確な体長や年齢まではまだ分からない）と明記されている（3）。",
+            "key_vocab": [
+              {
+                "en": "crustacean",
+                "ja": "甲殻類",
+                "pos": "名詞"
+              },
+              {
+                "en": "sequence",
+                "ja": "（DNA配列を）解読する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a university student volunteering for the first time with the Campus Food Recovery Network tonight. You own a bicycle, and you have already completed the online food-hygiene quiz.",
+        "situation_ja": "あなたは大学生で、今夜初めてキャンパス食品回収ネットワークのボランティアに参加します。自転車を所有しており、すでにオンラインの食品衛生クイズを修了しています。",
+        "question": "What should you do when your shift starts at 6:00 p.m.?",
+        "question_ja": "午後6時にシフトが始まったら何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Hi volunteers, thanks for joining tonight's Campus Food Recovery shift! Because we're collecting surplus boxed lunches from three downtown cafés as well as the main cafeteria, please pay close attention to your role assignment. Experienced volunteers who have completed at least three prior shifts will pick up insulated cargo bikes from the east shed for the downtown café loop. First-time volunteers—even those who ride bikes daily and have finished the online hygiene quiz—must stay at the Student Union Kitchen to weigh, label, and shelve incoming trays alongside a shift captain. Please arrive ten minutes early to collect your hairnet and volunteer badge at Room 104.",
+        "announcement_ja": "ボランティアの皆さん、今夜のキャンパス食品回収シフトへの参加ありがとうございます！今夜は大学中央食堂だけでなく都心のカフェ3店舗からも余剰弁当を回収するため、役割分担をよく聞いてください。過去に3回以上シフトを経験したベテランボランティアは、都心カフェ巡回用に東側物置から保冷カーゴバイクを受け取ってください。初回ボランティアの方は、普段自転車に乗っていてオンライン衛生クイズを終えていても、学生会館キッチンに留まり、シフトリーダーと一緒に運ばれてくるトレイの計量・ラベル貼り・陳列を行っていただきます。104号室でヘアネットとボランティア証を受け取るため10分前にお越しください。",
+        "choices": [
+          "Pick up an insulated cargo bike at the east shed for the café loop.",
+          "Retake the online food-hygiene quiz at Room 104 before six p.m.",
+          "Work inside the Student Union Kitchen weighing and labeling trays.",
+          "Ride your personal bicycle directly to the three downtown cafés."
+        ],
+        "choices_ja": [
+          "カフェ巡回用に東側物置で保冷カーゴバイクを受け取る。",
+          "午後6時前に104号室でオンライン食品衛生クイズを受け直す。",
+          "学生会館キッチン内でトレイの計量とラベル貼りを行う。",
+          "自分の自転車で直接都心のカフェ3店舗へ向かう。"
+        ],
+        "answer": 3,
+        "explanation": "初回ボランティア（first-time volunteers）は自転車利用者・クイズ修了者であっても、学生会館キッチンで計量・ラベル貼り・陳列を担当する（3）。",
+        "key_vocab": [
+          {
+            "en": "insulated",
+            "ja": "保冷・断熱加工された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "shift captain",
+            "ja": "シフト責任者、リーダー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are visiting the Maritime Science Aquarium and want to join the special 'Behind-the-Scenes Deep-Sea Lab' tour. You are wearing open-toed sandals today, and you prefer the afternoon tour.",
+        "situation_ja": "あなたは海洋科学水族館を訪れており、特別な「深海研究室バックヤードツアー」に参加したいと思っています。今日はつま先の開いたサンダルを履いており、午後のツアーを希望しています。",
+        "question": "What do you need to do to join the afternoon lab tour?",
+        "question_ja": "午後の研究室ツアーに参加するには何をする必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Attention Aquarium visitors. Tickets are still available for today's Behind-the-Scenes Deep-Sea Lab tours at eleven-thirty a.m. and two-thirty p.m., where marine technicians demonstrate pressurized specimen tanks and bioluminescent jellyfish displays. Because the laboratory floor is frequently wet and contains electrical equipment, closed-toe footwear is strictly required for safety. If you are wearing sandals or flip-flops today, you do not have to miss the tour—complimentary disposable rubber overshoes are available at the North Desk right across from the ticket booth. Simply collect a pair before lining up at Gate C fifteen minutes prior to your two-thirty departure.",
+        "announcement_ja": "水族館へお越しの皆様へご案内です。本日の「深海研究室バックヤードツアー」（午前11時半および午後2時半）はただいまチケットに空きがございます。海洋技術者が加圧標本タンクや発光クラゲ展示を実演します。研究室の床は濡れていることが多く電気機器もあるため、安全上つま先の閉じた履物が厳格に義務づけられています。本日サンダルやビーチサンダルをお履きの方もツアーを諦める必要はありません。チケット売場の真向かいにあるノースデスクにて無料の使い捨てゴム製オーバーシューズをご用意しております。午後2時半出発の15分前にゲートCへお並びになる前に、ぜひ一足お受け取りください。",
+        "choices": [
+          "Reschedule your visit for another day when you wear sneakers.",
+          "Pick up free rubber overshoes at the North Desk before lining up at Gate C.",
+          "Buy a separate laboratory safety pass at the eleven-thirty morning desk.",
+          "Wait outside the pressurized tank room while the technician finishes."
+        ],
+        "choices_ja": [
+          "スニーカーを履いて来られる別の日に予定を変更する。",
+          "ゲートCに並ぶ前にノースデスクで無料のゴム製オーバーシューズを受け取る。",
+          "午前11時半の受付で別途研究室安全パスを購入する。",
+          "技術者が実演を終えるまで加圧タンク室の外で待つ。"
+        ],
+        "answer": 2,
+        "explanation": "つま先の閉じた靴が必須だが、サンダル履きの場合はチケット売場向かいのノースデスクで無料のゴム製オーバーシューズを受け取れば参加できる（2）。",
+        "key_vocab": [
+          {
+            "en": "closed-toe",
+            "ja": "つま先が覆われた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "overshoe",
+            "ja": "靴の上から履くカバーシューズ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You own a small family-run bookstore with four employees. You want to apply for a municipal grant to install a contactless card reader while continuing to accept cash at your counter.",
+        "situation_ja": "あなたは従業員4名の小規模な家族経営書店を営んでいます。レジで現金の受け入れを続けながら非接触カードリーダーを導入するため、市の助成金を申請したいと考えています。",
+        "question": "How much of the equipment cost can your bookstore receive from the grant?",
+        "question_ja": "あなたの書店は助成金から機器費用のどれだけの割合を受け取れますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Small Business Digital Modernization Grant information line. This program helps locally owned retailers with fewer than fifteen employees upgrade checkout hardware. Businesses transitioning to fully cashless operations are eligible for a fifty-percent hardware subsidy up to one thousand dollars. However, under our new Inclusive Commerce Bonus, small shops that install contactless readers while signing a two-year pledge to keep accepting physical cash qualify for an enhanced eighty-percent subsidy up to sixteen hundred dollars. Please submit two vendor quotes and last year's business license via our website before June thirtieth.",
+        "announcement_ja": "中小企業デジタル近代化助成金のご案内回線へようこそ。本制度は従業員15名未満の地元所有小売店によるレジ機器更新を支援するものです。完全キャッシュレス営業へ移行する事業者は、上限1,000ドルまで機器費用の50％の補助対象となります。ただし、新設の「包摂的商業ボーナス」のもと、非接触リーダーを導入しつつ物理的現金の受け入れを2年間継続する誓約書に署名する小規模店舗は、上限1,600ドルまで80％の手厚い補助を受けられます。6月30日までにウェブサイトから業者見積書2通と昨年の営業許可証をご提出ください。",
+        "choices": [
+          "Zero percent, because bookstores are ineligible.",
+          "Fifty percent up to one thousand dollars.",
+          "One hundred percent if you submit two vendor quotes.",
+          "Eighty percent up to sixteen hundred dollars."
+        ],
+        "choices_ja": [
+          "書店は対象外のため0％。",
+          "上限1,000ドルまでの50％。",
+          "業者見積書2通を出せば100％。",
+          "上限1,600ドルまでの80％。"
+        ],
+        "answer": 4,
+        "explanation": "従業員4名（15名未満）で、非接触リーダーを導入しつつ現金受け入れ継続を誓約する場合、「包摂的商業ボーナス」により上限1,600ドルまで80％補助（4）が受けられる。",
+        "key_vocab": [
+          {
+            "en": "subsidy",
+            "ja": "補助金、助成金",
+            "pos": "名詞"
+          },
+          {
+            "en": "vendor quote",
+            "ja": "業者見積書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are an architecture student attending a one-day Biomimicry Design Symposium on Saturday. You want to attend the hands-on 'Termite-Mound Passive Cooling' modeling workshop in the afternoon, and you have already registered for general admission online.",
+        "situation_ja": "あなたは建築学科の学生で、土曜日の1日限りのバイオミミクリ設計シンポジウムに参加します。午後の実習型「シロアリ塚パッシブ冷却」モデリング・ワークショップに参加したいと考えており、すでにオンラインで一般参加登録を済ませています。",
+        "question": "What should you do when you arrive at the conference hall on Saturday morning?",
+        "question_ja": "土曜日の朝に会場へ着いたら何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello symposium participants! This is a quick logistical update ahead of Saturday's Biomimicry Design Symposium at Civic Hall. Morning keynote lectures in the Main Auditorium are open to all general-admission registrants with no extra signup required. However, our two afternoon hands-on workshops—Termite-Mound Passive Cooling and Lotus-Leaf Surface Coatings—are capped at thirty participants each due to material kits. Because pre-registration filled only twenty seats per workshop, the remaining ten spots will be distributed in person starting at eight-thirty a.m. at the Mezzanine Workshop Desk on a first-come, first-served basis. Remember to bring a laptop with basic 3D-viewing software installed.",
+        "announcement_ja": "シンポジウム参加者の皆様こんにちは！土曜日に市民ホールで開催されるバイオミミクリ設計シンポジウム直前の運営案内です。メイン講堂での午前の基調講演は、追加申込不要で一般登録者の皆様全員が聴講できます。ただし、午後の2つの実習ワークショップ――「シロアリ塚パッシブ冷却」と「ハスの葉表面コーティング」――は教材キットの関係で各回定員30名となっております。事前登録では各回20席しか埋まっていないため、残り10席を当日午前8時半から中2階のワークショップ受付にて先着順で配布いたします。基本的な3D閲覧ソフトを入れたノートパソコンをご持参ください。",
+        "choices": [
+          "Go to the Mezzanine Workshop Desk at 8:30 a.m. to claim one of the remaining seats.",
+          "Walk straight into the Main Auditorium since afternoon workshops need no signup.",
+          "Wait until noon to purchase a material kit online.",
+          "Switch to the Lotus-Leaf workshop because Passive Cooling is completely full."
+        ],
+        "choices_ja": [
+          "残り枠を確保するため午前8時半に中2階のワークショップ受付へ行く。",
+          "午後のワークショップは申込不要なので直接メイン講堂へ入る。",
+          "正午まで待ってオンラインで教材キットを購入する。",
+          "パッシブ冷却は満席なのでハスの葉ワークショップへ変更する。"
+        ],
+        "answer": 1,
+        "explanation": "午後ワークショップは残り10席が午前8時半から中2階ワークショップ受付（Mezzanine Workshop Desk）で先着配布されるため、朝8時半にそこへ行くのが正解（1）。",
+        "key_vocab": [
+          {
+            "en": "capped at",
+            "ja": "上限が〜に設定された",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "mezzanine",
+            "ja": "中2階",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You just arrived at an international airport after a long flight and want to buy a single-ride subway ticket into the city center. You only have a fifty-dollar bill in local currency, and your foreign debit card is temporarily blocked.",
+        "situation_ja": "あなたは長距離フライト後に国際空港へ到着したばかりで、市内中心部行きの地下鉄片道切符を買いたいと思っています。現地通貨の50ドル紙幣しか持っておらず、海外デビットカードは一時的に利用停止中です。",
+        "question": "Where can you buy your subway ticket?",
+        "question_ja": "地下鉄の切符はどこで買えますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to Metro Airport Station. To reach downtown quickly, please select the ticket counter that matches your payment method. Our blue self-service machines along the left wall accept major credit cards, mobile wallets, and exact cash in bills of twenty dollars or smaller; they cannot dispense change for fifty- or hundred-dollar notes. Travelers carrying larger local bills or needing to break cash should visit the yellow Transit Information Window directly opposite Platform One, where attendants accept all banknote denominations and sell both single-ride tickets and multi-day visitor passes. Currency exchange booths are located one level up in Arrivals.",
+        "announcement_ja": "メトロ空港駅へようこそ。都心へ素早く向かうため、お支払い方法に合った切符売場をお選びください。左壁沿いの青い自動券売機は主要クレジットカード、モバイルウォレット、および20ドル以下の紙幣による現金に対応していますが、50ドル札や100ドル札のお釣りは出せません。高額の現地紙幣をお持ちの方や両替が必要な旅行者の方は、1番ホームの真向かいにある黄色い交通案内窓口へお越しください。係員がすべての金種の紙幣を受け付け、片道切符と複数日パスの双方を販売しております。外貨両替所は1つ上の到着階にございます。",
+        "choices": [
+          "At the blue self-service machines along the left wall",
+          "At the currency exchange booth on the Arrivals level",
+          "At the yellow Transit Information Window opposite Platform One",
+          "From the train conductor aboard the Platform One subway car"
+        ],
+        "choices_ja": [
+          "左壁沿いの青い自動券売機",
+          "到着階にある外貨両替所",
+          "1番ホーム真向かいの黄色い交通案内窓口",
+          "1番ホームの地下鉄車両内の車掌"
+        ],
+        "answer": 3,
+        "explanation": "50ドル紙幣は青い自動券売機ではお釣りが出ず不可だが、1番ホーム向かいの黄色い交通案内窓口（yellow Transit Information Window）なら全金種対応で片道切符を買える（3）。",
+        "key_vocab": [
+          {
+            "en": "dispense change",
+            "ja": "お釣りを出す",
+            "pos": "熟語"
+          },
+          {
+            "en": "denomination",
+            "ja": "（紙幣・硬貨の）額面、金種",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

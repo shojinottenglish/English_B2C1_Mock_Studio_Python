@@ -1,0 +1,2329 @@
+{
+  "exam_id": "exam_22",
+  "exam_number": 22,
+  "title": "第22回 大学中級レベル英語 模擬試験",
+  "theme_tag": "サーキュラーエコノミーと製品寿命・データ主権と越境移転・古代ギリシャの民主制と弁論・火山灰と気候変動史",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Urban housing analysts warn that converting long-term residential apartments into short-stay vacation rentals can (   ) affordability shortages in historic city centers.",
+        "choices": [
+          "rectify",
+          "placate",
+          "exacerbate",
+          "compensate"
+        ],
+        "answer": 3,
+        "translation": "都市住宅アナリストたちは、長期居住用アパートを短期休暇向け賃貸へ転換することが歴史的市街地における手頃な住宅不足を悪化させかねないと警告している。",
+        "explanation": "exacerbate は「（問題・状況・対立など）を悪化させる、深刻化させる」。住宅不足をさらに悪化させる文脈に最適。rectify（是正する）、placate（なだめる）、compensate（補償する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "exacerbate",
+            "ja": "悪化させる、深刻化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "affordability",
+            "ja": "手頃な価格であること、購入しやすさ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Following the deregulation of municipal broadband networks, independent fiber-optic providers began to (   ) across mid-sized towns that had previously relied on a single carrier.",
+        "choices": [
+          "dwindle",
+          "subside",
+          "proliferate",
+          "vacate"
+        ],
+        "answer": 3,
+        "translation": "自治体のブロードバンド網が規制緩和された後、以前は単一の通信事業者に頼っていた中規模都市全体で独立系光ファイバー事業者が急増し始めた。",
+        "explanation": "proliferate は「急増する、急速に広まる」。規制緩和によって新規事業者が次々と増える文脈に最適。dwindle（減少する）、subside（静まる、沈下する）、vacate（立ち退く）は不適。",
+        "key_vocab": [
+          {
+            "en": "proliferate",
+            "ja": "急増する、増殖する",
+            "pos": "動詞"
+          },
+          {
+            "en": "deregulation",
+            "ja": "規制緩和",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "To (   ) investor confidence after two consecutive quarters of declining exports, the electronics manufacturer unveiled a multi-year cost-restructuring roadmap.",
+        "choices": [
+          "bolster",
+          "impair",
+          "forfeit",
+          "ostracize"
+        ],
+        "answer": 1,
+        "translation": "2四半期連続の輸出減少のあと投資家の信頼を強化するため、その電機メーカーは複数年にわたるコスト再編ロードマップを発表した。",
+        "explanation": "bolster は「（信頼・経済・議論など）を強化する、てこ入れする」。bolster confidence（信頼を強化する）は定番コロケーション。impair（損なう）、forfeit（喪失する）、ostracize（排斥する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "強化する、支える",
+            "pos": "動詞"
+          },
+          {
+            "en": "unveil",
+            "ja": "発表する、公開する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Public health agencies partnered with regional radio stations to (   ) verified drought-relief guidelines to farming villages with limited internet connectivity.",
+        "choices": [
+          "suppress",
+          "withhold",
+          "confine",
+          "disseminate"
+        ],
+        "answer": 4,
+        "translation": "公衆衛生機関は地域のラジオ局と連携し、インターネット接続が限られた農村部へ検証済みの干ばつ支援指針を広く普及させた。",
+        "explanation": "disseminate は「（情報・知識・思想など）を広める、普及させる」。ラジオ局を通じて指針を広く届ける文脈にぴったり。suppress（抑え込む）、withhold（差し控える）、confine（閉じ込める）は逆または不適。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "広める、普及させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "connectivity",
+            "ja": "接続性、通信環境",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Political scientists caution that repeated delays in releasing public-contract records can gradually (   ) citizens' trust in local democratic institutions.",
+        "choices": [
+          "endorse",
+          "venerate",
+          "undermine",
+          "substantiate"
+        ],
+        "answer": 3,
+        "translation": "政治学者たちは、公共契約記録の公開が繰り返し遅れると、地域の民主的制度に対する市民の信頼が徐々に損なわれかねないと警告している。",
+        "explanation": "undermine は「（信頼・権威・基盤など）を徐々に弱める、損なう」。undermine trust（信頼を損なう）は極めて頻出。endorse（支持する）、venerate（崇敬する）、substantiate（実証する）は不適。",
+        "key_vocab": [
+          {
+            "en": "undermine",
+            "ja": "徐々に損なう、弱体化させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "institution",
+            "ja": "制度、機関",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Because the cyberattack originated from servers located overseas, federal prosecutors had to determine whether domestic courts held legal (   ) over the suspects.",
+        "choices": [
+          "jurisdiction",
+          "allegiance",
+          "compliment",
+          "nostalgia"
+        ],
+        "answer": 1,
+        "translation": "そのサイバー攻撃は海外に置かれたサーバーから発信されたため、連邦検察官は国内裁判所が容疑者に対する法的管轄権を有するか判断しなければならなかった。",
+        "explanation": "jurisdiction は「管轄権、司法権」。hold legal jurisdiction over ...（〜に対する法的管轄権を持つ）は法律・国際関係分野の頻出表現。allegiance（忠誠）、compliment（賛辞）、nostalgia（郷愁）は不適。",
+        "key_vocab": [
+          {
+            "en": "jurisdiction",
+            "ja": "管轄権、法域",
+            "pos": "名詞"
+          },
+          {
+            "en": "prosecutor",
+            "ja": "検察官",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Environmental advocates accuse several smartphone makers of practicing planned (   ) by sealing batteries with permanent glue so consumers must replace devices prematurely.",
+        "choices": [
+          "serenity",
+          "obsolescence",
+          "benevolence",
+          "eloquence"
+        ],
+        "answer": 2,
+        "translation": "環境保護団体は、消費者が端末を早期に買い替えざるを得ないようバッテリーを永久接着剤で密封することで、複数のスマートフォンメーカーが計画的陳腐化を行っていると非難している。",
+        "explanation": "obsolescence は「陳腐化、時代遅れになること」。planned obsolescence（計画的陳腐化）は循環経済・製品寿命分野の重要専門語。serenity（静穏）、benevolence（慈悲）、eloquence（雄弁）は不適。",
+        "key_vocab": [
+          {
+            "en": "planned obsolescence",
+            "ja": "計画的陳腐化",
+            "pos": "名詞"
+          },
+          {
+            "en": "prematurely",
+            "ja": "時期尚早に、早まって",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "After three days of marathon negotiations on deep-sea mining rules, delegates still struggled to reach a binding (   ) acceptable to both coastal and landlocked states.",
+        "choices": [
+          "prejudice",
+          "surplus",
+          "consensus",
+          "dilemma"
+        ],
+        "answer": 3,
+        "translation": "深海採掘規則に関する3日間の長時間交渉の後も、代表団は沿岸国と内陸国の双方が受け入れられる拘束力ある合意に達するのに苦慮した。",
+        "explanation": "consensus は「合意、総意」。reach a consensus（合意に達する）は国際交渉の定番表現。prejudice（偏見）、surplus（余剰）、dilemma（ジレンマ）は不適。",
+        "key_vocab": [
+          {
+            "en": "consensus",
+            "ja": "合意、総意",
+            "pos": "名詞"
+          },
+          {
+            "en": "landlocked",
+            "ja": "内陸の、海に面していない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "While the hospital network centralized purchasing to lower supply costs, individual clinics retained considerable (   ) in scheduling staff and designing patient outreach.",
+        "choices": [
+          "monotony",
+          "liability",
+          "hostility",
+          "autonomy"
+        ],
+        "answer": 4,
+        "translation": "その病院ネットワークは資材費を下げるため購買を一元化したが、個々の診療所は人員配置や患者向け啓発活動の設計において相当な自律性を維持した。",
+        "explanation": "autonomy は「自律性、自治権、裁量」。購買の一元化（centralized）と対比され、各診療所が裁量を保つ文脈に最適。monotony（単調さ）、liability（法的責任）、hostility（敵意）は不適。",
+        "key_vocab": [
+          {
+            "en": "autonomy",
+            "ja": "自律性、自治権",
+            "pos": "名詞"
+          },
+          {
+            "en": "outreach",
+            "ja": "地域支援・啓発活動",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Historians view the 1815 eruption of Mount Tambora as a decisive (   ) that spurred European governments to establish systematic meteorological observation networks.",
+        "choices": [
+          "catalyst",
+          "obstacle",
+          "remnant",
+          "substitute"
+        ],
+        "answer": 1,
+        "translation": "歴史家たちは1815年のタンボラ山噴火を、欧州諸国政府が体系的な気象観測網を確立するきっかけとなった決定的な触媒と見なしている。",
+        "explanation": "catalyst は「触媒、大きな変化を引き起こすきっかけ」。大きな政策・制度変化を促した契機を表す語として最適。obstacle（障害）、remnant（遺物）、substitute（代替品）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "catalyst",
+            "ja": "触媒、きっかけ",
+            "pos": "名詞"
+          },
+          {
+            "en": "meteorological",
+            "ja": "気象学の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "During the parliamentary inquiry, the aviation safety director (   ) denied allegations that inspectors had been pressured to overlook fuselage maintenance flaws.",
+        "choices": [
+          "vaguely",
+          "sporadically",
+          "unequivocally",
+          "reluctantly"
+        ],
+        "answer": 3,
+        "translation": "議会の聴聞会で、航空安全局長は検査官が機体整備の欠陥を見逃すよう圧力をかけられていたという疑惑を明確に否定した。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。unequivocally deny（きっぱりと否定する）は報道・公式声明の定番表現。vaguely（曖昧に）、sporadically（散発的に）、reluctantly（渋々）は不適。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "allegation",
+            "ja": "（未証明の）主張、疑惑",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than insisting on an idealized zero-waste target overnight, the mayor adopted a (   ) phased approach that prioritized industrial packaging recovery first.",
+        "choices": [
+          "frivolous",
+          "pragmatic",
+          "erratic",
+          "dogmatic"
+        ],
+        "answer": 2,
+        "translation": "一晩で理想的なゼロ・ウェイスト目標を達成することに固執するのではなく、市長はまず産業用包装材の回収を優先する現実的な段階的アプローチを採用した。",
+        "explanation": "pragmatic は「現実的な、実務的な」。理想論（idealized）と対比される実利的な政策判断に最適。frivolous（軽薄な）、erratic（不規則な）、dogmatic（独断的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "現実的な、実用主義の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "phased",
+            "ja": "段階的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Small-business groups complained that the zoning board's permit rejections appeared (   ), since applicants with nearly identical architectural plans received opposite rulings.",
+        "choices": [
+          "meticulous",
+          "impartial",
+          "cohesive",
+          "arbitrary"
+        ],
+        "answer": 4,
+        "translation": "中小企業団体は、ほぼ同一の建築計画を出した申請者たちが正反対の裁定を受けていることから、都市計画委員会の許可却下は恣意的に見えると抗議した。",
+        "explanation": "arbitrary は「恣意的な、根拠のない、気まぐれな」。同一条件なのに正反対の判断が下される不統一さを批判する文脈に最適。meticulous（綿密な）、impartial（公平な）、cohesive（まとまりのある）は逆または不適。",
+        "key_vocab": [
+          {
+            "en": "arbitrary",
+            "ja": "恣意的な、独断的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "zoning board",
+            "ja": "都市計画・用途地域委員会",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Because the archaeological team has excavated less than five percent of the harbor site, scholars emphasize that any conclusions about ancient trade volumes remain (   ).",
+        "choices": [
+          "tentative",
+          "irrefutable",
+          "perpetual",
+          "unanimous"
+        ],
+        "answer": 1,
+        "translation": "考古学チームが港湾遺跡の5％未満しか発掘していないため、学者たちは古代の交易量に関するいかなる結論も暫定的なものにとどまると強調している。",
+        "explanation": "tentative は「暫定的な、仮の」。発掘がまだごく一部しか進んでいない段階の結論を表すのに最適。irrefutable（反論の余地がない）、perpetual（永続的な）、unanimous（満場一致の）は不適。",
+        "key_vocab": [
+          {
+            "en": "tentative",
+            "ja": "暫定的な、仮の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "excavate",
+            "ja": "発掘する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Sociologists noted that algorithm-driven recommendation feeds have become so (   ) in daily media consumption that few teenagers notice how subtly their viewpoints are shaped.",
+        "choices": [
+          "scarce",
+          "transient",
+          "pervasive",
+          "dormant"
+        ],
+        "answer": 3,
+        "translation": "社会学者たちは、アルゴリズム主導のおすすめフィードが日々のメディア消費に極めて広く浸透しているため、自分の見解がいかに巧妙に形成されているかに気づく10代の若者はほとんどいないと指摘した。",
+        "explanation": "pervasive は「広く浸透した、隅々まで行き渡った」。日常のメディア消費に広く深く行き渡っている状況を表すのに最適。scarce（乏しい）、transient（一時的な）、dormant（休止状態の）は不適。",
+        "key_vocab": [
+          {
+            "en": "pervasive",
+            "ja": "広く浸透した、蔓延した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "subtly",
+            "ja": "巧妙に、かすかに",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Although municipal recycling rates climbed modestly last year, the city still (   ) its statutory benchmark of diverting sixty percent of household waste from landfills.",
+        "choices": [
+          "lived up to",
+          "fell short of",
+          "zeroed in on",
+          "gave way to"
+        ],
+        "answer": 2,
+        "translation": "昨年、市のリサイクル率はわずかに上昇したものの、家庭ごみの60％を埋立地から回避させるという法定目標には依然として及ばなかった。",
+        "explanation": "fall short of ... は「（目標・期待・基準など）に達しない、及ばない」。Although による譲歩構造（率は少し上がったが目標には未達）に完全一致。live up to（期待に応える）、zero in on（焦点を絞る）、give way to（〜に取って代わられる）は不適。",
+        "key_vocab": [
+          {
+            "en": "fall short of",
+            "ja": "〜に達しない、及ばない",
+            "pos": "句動詞"
+          },
+          {
+            "en": "benchmark",
+            "ja": "基準、指標",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "According to the national energy audit, outdated commercial heating and cooling systems (   ) nearly forty percent of peak winter electricity demand.",
+        "choices": [
+          "account for",
+          "dispose of",
+          "interfere with",
+          "prevail over"
+        ],
+        "answer": 1,
+        "translation": "国のエネルギー監査によれば、老朽化した商業用冷暖房システムが冬季ピーク電力需要の約40％を占めている。",
+        "explanation": "account for ... は「（割合・数値など）を占める、〜の原因を説明する」。割合（nearly forty percent）と結びつく最頻出句動詞。dispose of（処分する）、interfere with（干渉する）、prevail over（〜に打ち勝つ）は不適。",
+        "key_vocab": [
+          {
+            "en": "account for",
+            "ja": "〜を占める、〜を説明する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "outdated",
+            "ja": "時代遅れの、老朽化した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Despite dozens of technical clauses in the cross-border privacy treaty, legal negotiators admitted that the deadlock ultimately (   ) how governments define national security exceptions.",
+        "choices": [
+          "branched out into",
+          "came down with",
+          "dropped out of",
+          "boiled down to"
+        ],
+        "answer": 4,
+        "translation": "越境プライバシー条約には何十もの技術的条項があるにもかかわらず、法律交渉担当者たちは、行き詰まりは結局のところ各国政府が国家安全保障上の例外をどう定義するかに帰着すると認めた。",
+        "explanation": "boil down to ... は「結局〜に帰着する、要約すると〜になる」。複雑な議論の核心を1点に絞る文脈に最適。branch out into（新分野に進出する）、come down with（病気にかかる）、drop out of（中退・脱落する）は不適。",
+        "key_vocab": [
+          {
+            "en": "boil down to",
+            "ja": "結局〜に帰着する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "deadlock",
+            "ja": "行き詰まり、膠着状態",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Right-to-Repair Laws and Extending Product Lifespans",
+        "paragraphs": [
+          "Over the past two decades, the average service life of household appliances and personal electronics has shrunk noticeably even as their internal components have grown more sophisticated. Rather than replacing a worn battery or cracked display, consumers are routinely advised to buy an entirely new unit because repairs cost nearly as much as replacement models. Manufacturers often restrict access to diagnostic software, proprietary screws, and spare parts, channeling maintenance exclusively through authorized service centers. In response, lawmakers across the European Union and several U.S. states have enacted 'right-to-repair' statutes aimed at ( 19 ).",
+          "Advocates of the circular economy emphasize that keeping existing devices operational yields far greater ecological savings than simply recycling discarded hardware. Extracting rare-earth metals and smelting aluminum for a brand-new laptop generate the majority of its lifetime carbon footprint before a customer ever switches it on. By requiring producers to publish repair manuals and supply replacement components for up to ten years, right-to-repair policies not only curb mounting electronic waste but also revitalize independent neighborhood repair shops. Still, industry associations have pushed back vigorously, contending that ( 20 ).",
+          "Balancing durability with technological progress therefore demands thoughtful engineering standards rather than blunt mandates. Encouragingly, several pioneering manufacturers have begun adopting modular architectures in which screens, memory boards, and batteries snap out cleanly without specialized adhesives. Early consumer surveys indicate that buyers are increasingly willing to pay a modest upfront premium for repairable goods once transparent 'repairability scores' appear alongside retail price tags. If standardized durability labeling spreads globally, ( 21 )."
+        ],
+        "paragraph_translations": [
+          "過去20年間、家庭用電化製品や個人向け電子機器は内部部品が高度化しているにもかかわらず、平均耐用年数は目に見えて短くなってきた。劣化したバッテリーや割れた画面を交換する代わりに、修理費が新品とほぼ変わらないため、消費者は機器全体を買い替えるよう日常的に勧められる。メーカーは診断用ソフトウェアや専用ねじ、交換部品へのアクセスを制限し、修理を正規サービスセンターのみに囲い込むことが多い。これを受け、欧州連合や米国の複数の州の議員たちは、（19）ことを目指した「修理する権利」法を制定した。",
+          "サーキュラーエコノミー（循環型経済）の推進派は、既存機器を稼働させ続ける方が、廃棄されたハードウェアを単にリサイクルするよりもはるかに大きな環境負荷削減をもたらすと強調する。新品ノートパソコン用のレアアース採掘やアルミニウム精錬は、顧客が電源を入れる前にその生涯二酸化炭素排出量の大半を発生させてしまう。メーカーに修理マニュアルの公開と最長10年間の交換部品供給を義務づけることで、修理する権利政策は増え続ける電子廃棄物を抑えるだけでなく、地域の独立系修理店も活性化させる。それでも業界団体は強く反発しており、（20）と主張している。",
+          "したがって、耐久性と技術進歩の均衡を図るには、画一的な義務づけではなく周到な設計基準が求められる。心強いことに、いくつかの先駆的メーカーは特殊な接着剤を使わずに画面、メモリ基板、バッテリーをきれいに取り外せるモジュラー構造を採用し始めている。初期の消費者調査によれば、店頭の値札と並んで透明な「修理容易性スコア」が表示されると、修理可能な製品に対しわずかな初期価格の上乗せをいとわない購入者が増えている。標準化された耐久性表示が世界的に広まれば、（21）。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "shortening mandatory warranty periods for electronic devices",
+              "restoring consumers' ability to fix their own possessions",
+              "banning independent shops from ordering foreign components",
+              "accelerating the annual release cycle of flagship smartphones"
+            ],
+            "choices_ja": [
+              "電子機器の法定保証期間を短縮する",
+              "消費者が自分の所有物を修理できる権利を回復する",
+              "独立系修理店が海外部品を発注することを禁止する",
+              "主力スマートフォンの年次発売サイクルを加速させる"
+            ],
+            "answer": 2,
+            "explanation": "メーカーが修理を正規店に囲い込む現状への対抗策として「修理する権利」法が制定された文脈。したがって「消費者が自分の所有物を修理できる権利を回復する」が最も自然。",
+            "key_vocab": [
+              {
+                "en": "proprietary",
+                "ja": "独自の、特許で保護された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "statute",
+                "ja": "法令、制定法",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "open access to schematics could jeopardize cybersecurity and patents",
+              "electronic waste volumes have already declined without legislation",
+              "consumers strongly prefer thicker devices with removable covers",
+              "recycling discarded metals eliminates all manufacturing emissions"
+            ],
+            "choices_ja": [
+              "設計図への自由なアクセスはサイバーセキュリティや特許を脅かしかねない",
+              "電子廃棄物の量は法制化なしですでに減少している",
+              "消費者は取り外し可能なカバー付きの厚い端末を強く好んでいる",
+              "廃棄金属のリサイクルは製造時の排出をすべて解消する"
+            ],
+            "answer": 1,
+            "explanation": "Still（それでも）で業界団体の反論を導入している箇所。メーカー側が修理マニュアルや部品の開放に反対する現実的根拠は「設計図への自由なアクセスはサイバーセキュリティや特許を脅かしかねない」である。",
+            "key_vocab": [
+              {
+                "en": "smelt",
+                "ja": "精錬する",
+                "pos": "動詞"
+              },
+              {
+                "en": "jeopardize",
+                "ja": "危険にさらす、損なう",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "municipal governments will cease operating recycling centers",
+              "manufacturers will face declining demand for durable appliances",
+              "market competition itself may reward longer-lasting product design",
+              "specialized adhesives will become mandatory in laptop assembly"
+            ],
+            "choices_ja": [
+              "自治体はリサイクルセンターの運営を停止するだろう",
+              "メーカーは耐久性の高い家電への需要減に直面するだろう",
+              "市場競争そのものが長寿命な製品設計に報いるようになるかもしれない",
+              "ノートパソコン組立で特殊接着剤が義務づけられるだろう"
+            ],
+            "answer": 3,
+            "explanation": "直前で「修理容易性スコアが値札の横に示されると、消費者は修理可能な製品に喜んで追加料金を払う」と述べているため、標準化表示が広まれば「市場競争そのものが長寿命設計に報いる」という結論につながる。",
+            "key_vocab": [
+              {
+                "en": "modular",
+                "ja": "モジュール式の、部品交換可能な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "upfront premium",
+                "ja": "初期費用の上乗せ",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Data Sovereignty and Cross-Border Information Flows",
+        "paragraphs": [
+          "Modern global commerce depends as heavily on the instantaneous movement of digital records as it once did on maritime shipping lanes and railway corridors. From cloud-hosted medical diagnostics and real-time logistics tracking to international payment clearing and fraud detection, cross-border data flows underpin nearly every sector of the contemporary economy. Yet over the last decade, governments have grown increasingly wary of allowing sensitive citizen information to reside on servers governed by foreign legal systems. Invoking national security, regulatory accountability, and personal privacy, dozens of countries have adopted 'data localization' laws, ( 22 ).",
+          "Proponents of strict data sovereignty contend that domestic storage empowers regulators to audit corporate compliance swiftly and shields residents from intrusive foreign intelligence surveillance. In highly regulated fields such as public banking, telecommunications, and national health registries, keeping primary databases within territorial borders also assures operational continuity during geopolitical crises. Trade economists, however, highlight steep unintended consequences. Requiring firms to duplicate cloud infrastructure inside every single national market raises operating expenses disproportionately for small exporters, emerging startups, and academic research consortiums, ( 23 ).",
+          "In search of a workable middle ground, policymakers have begun promoting 'data free flow with trust'—an international framework combining enforceable privacy safeguards with mutual recognition of regulatory standards. Rather than erecting rigid digital walls across borders, participating nations certify trusted corporate transfer protocols and establish joint oversight boards to resolve cross-border disputes transparently. Although geopolitical rivalries continue to complicate universal ratification, policy analysts agree that interoperable privacy rules are vital to ( 24 )."
+        ],
+        "paragraph_translations": [
+          "現代の国際商業は、かつて海上輸送路や鉄道回廊に依存していたのと同じくらい、デジタル記録の瞬時の移動に強く依存している。クラウド上の医療診断やリアルタイム物流追跡から国際決済処理や不正検知に至るまで、越境データ流通は現代経済のほぼあらゆる部門を支えている。しかし過去10年間、各国政府は機微な市民情報が外国法制度の管轄下にあるサーバーに置かれることに警戒感を強めてきた。国家安全保障、規制上の説明責任、個人情報保護を理由に、数十か国が「データローカライゼーション」法を採択し、（22）のである。",
+          "厳格なデータ主権の推進派は、国内保管によって規制当局が企業の法令遵守を迅速に監査でき、外国諜報機関による侵入的な監視から住民を守れると主張する。公的銀行業務、通信、国民健康登録といった規制の厳しい分野では、主データベースを領土内に保持することが地政学的危機の際の業務継続性も保証する。しかし貿易経済学者たちは深刻な意図せぬ結果を指摘している。すべての国内市場ごとにクラウド基盤の重複構築を企業に義務づけることは、小規模輸出業者、新興スタートアップ、学術研究コンソーシアムの運営費を不均衡に押し上げ、（23）。",
+          "実行可能な折衷案を模索するなかで、政策立案者たちは「信頼性のある自由なデータ流通（DFFT）」――実効性あるプライバシー保護措置と規制基準の相互承認を組み合わせた国際枠組み――を推進し始めている。国境をまたいで硬直的なデジタルの壁を築く代わりに、参加国は信頼できる企業のデータ移転手順を認証し、越境紛争を透明に解決するための合同監視委員会を設置する。地政学的対立が普遍的な批准を難しくし続けているものの、政策アナリストたちは相互運用可能なプライバシー規則が（24）ために不可欠である点で一致している。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "mandating that specified records remain on local servers",
+              "encouraging startups to lease cloud space in foreign nations",
+              "removing encryption requirements for international banking data",
+              "abolishing national privacy agencies in favor of trade courts"
+            ],
+            "choices_ja": [
+              "指定された記録を国内サーバー内に留めるよう義務づけている",
+              "スタートアップに外国のクラウド領域を借りるよう奨励している",
+              "国際銀行データに対する暗号化要件を撤廃している",
+              "貿易裁判所を優先して国内のプライバシー機関を廃止している"
+            ],
+            "answer": 1,
+            "explanation": "直前で外国法制度下のサーバーに市民情報を置くことへの警戒が述べられ、「データローカライゼーション法」の定義を説明する分詞構文なので、「指定された記録を国内サーバー内に留めるよう義務づけている」が正解。",
+            "key_vocab": [
+              {
+                "en": "underpin",
+                "ja": "支える、土台となる",
+                "pos": "動詞"
+              },
+              {
+                "en": "wary of",
+                "ja": "〜に警戒している",
+                "pos": "形容詞句"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "enabling small laboratories to analyze global datasets effortlessly",
+              "slowing international collaboration and fragmenting digital markets",
+              "eliminating cybersecurity threats from domestic banking networks",
+              "reducing electricity consumption across regional server farms"
+            ],
+            "choices_ja": [
+              "小規模研究所が世界データセットを容易に解析できるようにしている",
+              "国際協力を鈍化させデジタル市場を分断している",
+              "国内銀行網からサイバーセキュリティ脅威を取り除いている",
+              "地域サーバーファーム全体の電力消費を削減している"
+            ],
+            "answer": 2,
+            "explanation": "小規模輸出業者や学術研究コンソーシアムの運営費が不均衡に上がるという「意図せぬ悪影響（steep unintended consequences）」の帰結として、「国際協力を鈍化させデジタル市場を分断している」が論理的に一致する。",
+            "key_vocab": [
+              {
+                "en": "disproportionately",
+                "ja": "不均衡に、過度に",
+                "pos": "副詞"
+              },
+              {
+                "en": "fragment",
+                "ja": "分断する、細分化する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "preventing multinational enterprises from auditing their own files",
+              "isolating domestic health registries from scientific advances",
+              "replacing international shipping lanes with local supply hubs",
+              "preserving both citizen privacy and open economic innovation"
+            ],
+            "choices_ja": [
+              "多国籍企業が自社ファイルを監査するのを防ぐ",
+              "国内の健康登録簿を科学の進歩から隔離する",
+              "国際航路を地域の供給拠点へ置き換える",
+              "市民のプライバシーと開かれた経済革新の双方を守る"
+            ],
+            "answer": 4,
+            "explanation": "第3段落のテーマである「信頼性のある自由なデータ流通（実行可能な折衷案）」の目標は、プライバシー保護と開かれた越境経済・革新の両立。「市民のプライバシーと開かれた経済革新の双方を守る」が最適。",
+            "key_vocab": [
+              {
+                "en": "ratification",
+                "ja": "批准",
+                "pos": "名詞"
+              },
+              {
+                "en": "interoperable",
+                "ja": "相互運用可能な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Rhetoric and Civic Participation in Classical Athenian Democracy",
+        "paragraphs": [
+          "In fifth-century B.C.E. Athens, political authority rested neither with a hereditary monarch nor with an elected parliament, but directly with the Ekklesia—the public assembly open to all adult male citizens. Meeting roughly forty times a year on the rocky hillside of the Pnyx, thousands of citizens debated foreign alliances, taxation, military expeditions, and municipal grain supplies before voting openly by a simple show of hands. Because almost every legislative decision emerged from live face-to-face persuasion rather than closed-door committees, mastery of spoken argument rapidly became the defining currency of Athenian public life.",
+          "This intensely participatory system created strong demand for professional instructors of oratory known as sophists. Traveling across the Greek world, sophists offered fee-based lessons in logic, legal framing, and persuasive delivery, teaching ambitious citizens how to structure speeches that could sway a skeptical crowd of six thousand listeners. Even everyday courtroom disputes were tried before juries numbering hundreds of ordinary citizens without professional judges or state prosecutors. To their admirers, these educators democratized political influence by enabling talented speakers from non-aristocratic families to compete effectively against entrenched noble clans in both the assembly and the popular law courts.",
+          "Yet the rise of formal rhetorical training also provoked sharp philosophical criticism. Thinkers such as Plato feared that persuasive technique could be detached from moral truth, empowering charismatic speakers to flatter voters' immediate passions rather than advocate prudent long-term policies. During the prolonged Peloponnesian War, Athenian assemblies occasionally endorsed reckless military campaigns swayed by stirring oratory, only to regret those decisions days later. In response, citizens introduced procedural safeguards such as graphe paranomon, a legal mechanism allowing any speaker to be prosecuted if a decree he championed violated established constitutional laws.",
+          "Despite these recurring tensions—and despite the glaring exclusion of women, enslaved people, and foreign residents from citizenship—the Athenian experiment left an enduring political lesson. Open public debate can harness collective wisdom and hold political leaders directly accountable, yet a democracy remains resilient only when citizens cultivate critical listening skills capable of distinguishing substantive evidence from polished rhetorical manipulation."
+        ],
+        "paragraph_translations": [
+          "紀元前5世紀のアテナイにおいて、政治権力は世襲君主にも選出議会にもなく、すべての成人男性市民に開かれた民会（エクレシア）に直接委ねられていた。プニュクスの岩がちな丘陵で年に約40回開かれた集会では、何千人もの市民が対外同盟、課税、軍事遠征、市への穀物供給について議論したのち、単純な挙手で公開採決した。ほぼすべての立法決定が密室委員会ではなく生の対面説得から生まれたため、口頭弁論の熟達こそがアテナイ公的生活を規定する最も重要な資質へと急速になった。",
+          "この高度に参加型の制度は、「ソフィスト」として知られる弁論術の専門教師に対する強い需要を生み出した。ギリシャ世界を旅して回ったソフィストは、論理学、法的構成、説得力のある話し方について有料の講義を行い、懐疑的な6000人の聴衆を動かす演説の組み立て方を野心的な市民に教えた。日常的な法廷紛争でさえ、職業裁判官や検察官なしに数百人の一般市民からなる陪審の前で審理されたのである。支持者から見れば、こうした教育者たちは非貴族出身でも才能ある弁士が民会や民衆法廷で既得権を持つ名門氏族と互角に競えるようにすることで、政治的影響力を民主化したのである。",
+          "しかし、体系的な修辞訓練の台頭は鋭い哲学的批判も招いた。プラトンのような思想家たちは、説得技術が道徳的真理から切り離され、カリスマ的弁士が賢明な長期政策を唱える代わりに有権者の目先の情念に迎合する力を与えてしまうのではないかと危惧した。長期にわたったペロポネソス戦争中、アテナイ民会は扇情的な弁論に流されて無謀な軍事遠征を承認し、数日後に後悔することもあった。これに対し市民たちは、自らが主導した決議が既存の基本法に違反した場合に弁士を告発できる「違法提案告発（グラフェー・パラノモーン）」などの手続き上の安全装置を導入した。",
+          "こうした繰り返される緊張関係――さらに女性、奴隷、在留外国人が市民権から明白に排除されていた事実――にもかかわらず、アテナイの実験は永続的な政治的教訓を残した。開かれた公開討論は集合知を引き出し政治指導者に直接的な説明責任を負わせ得るが、民主制が強靭であり続けるのは、市民が実質的な証拠と洗練された修辞的操作とを見分ける批判的傾聴力を養う場合に限られるのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to the second paragraph, why did admirers view the sophists positively?",
+            "question_ja": "第2段落によれば、支持者たちがソフィストを肯定的に評価したのはなぜか。",
+            "choices": [
+              "They offered free legal representation to foreign residents in Athenian courts.",
+              "They helped citizens outside noble families gain influence through public speaking.",
+              "They replaced live assembly debates with written legislative committee reports.",
+              "They persuaded aristocrats to share municipal grain supplies with rural laborers."
+            ],
+            "choices_ja": [
+              "アテナイの法廷で在留外国人に無料の法的代理を提供したから。",
+              "名門氏族以外の市民が弁論を通じて影響力を得る手助けをしたから。",
+              "生の民会討論を書面による立法委員会報告書に置き換えたから。",
+              "貴族たちに市の穀物供給を農村労働者と分け合うよう説得したから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'these educators democratized political influence by enabling talented speakers from non-aristocratic families to compete effectively against entrenched noble clans'",
+            "explanation": "第2段落より、ソフィストは非貴族出身の有能な弁士が既得権を持つ名門氏族に対抗できるようにすることで政治的影響力を民主化したと支持者に評価された。2が正確。",
+            "key_vocab": [
+              {
+                "en": "oratory",
+                "ja": "弁論術、雄弁",
+                "pos": "名詞"
+              },
+              {
+                "en": "entrenched",
+                "ja": "根強く定着した、既得権化した",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What was the purpose of the legal procedure called graphe paranomon?",
+            "question_ja": "「グラフェー・パラノモーン」と呼ばれる法的手続きの目的は何だったか。",
+            "choices": [
+              "To punish speakers whose approved decrees conflicted with existing fundamental laws",
+              "To prohibit traveling teachers from charging fees for rhetoric lessons in Athens",
+              "To extend voting privileges in the assembly to women and foreign merchants",
+              "To require military commanders to submit budgets before the Peloponnesian War"
+            ],
+            "choices_ja": [
+              "自らが推進して可決された決議が既存の基本法に反する場合に弁士を訴追すること",
+              "旅する教師がアテナイで弁論術講義の授業料を取ることを禁じること",
+              "女性や外国人商人に民会での投票権を拡大すること",
+              "ペロポネソス戦争前に軍事司令官へ予算書提出を義務づけること"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'a legal mechanism allowing any speaker to be prosecuted if a decree he championed violated established constitutional laws.'",
+            "explanation": "第3段落に「自らが主導した決議が既存の基本法に違反した場合に弁士を告発できる法的手続き」と明記されている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "champion",
+                "ja": "（法案・主義を）擁護する、主導する",
+                "pos": "動詞"
+              },
+              {
+                "en": "decree",
+                "ja": "決議、法令",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What does the author conclude is necessary for a democratic system to remain resilient?",
+            "question_ja": "民主制が強靭であり続けるために何が必要だと筆者は結論づけているか。",
+            "choices": [
+              "Limiting assembly participation to speakers trained by professional philosophers",
+              "Holding closed-door committee hearings prior to every public vote",
+              "Eliminating all emotional appeals from legislative and judicial proceedings",
+              "Developing citizens' ability to evaluate arguments critically rather than be swayed by style"
+            ],
+            "choices_ja": [
+              "民会参加を専門の哲学者に訓練された弁士のみに限定すること",
+              "すべての公開投票に先立ち密室委員会の公聴会を開くこと",
+              "立法および司法手続きから感情的訴えを一切排除すること",
+              "表現の巧みさに流されず議論を批判的に見極める市民の力を養うこと"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'only when citizens cultivate critical listening skills capable of distinguishing substantive evidence from polished rhetorical manipulation.'",
+            "explanation": "最終段落では、実質的な証拠と洗練された修辞的操作とを見分ける批判的傾聴力（critical listening skills）を市民が養うことが民主制の強靭さに不可欠と結論づけている。4が正解。",
+            "key_vocab": [
+              {
+                "en": "substantive",
+                "ja": "実質的な、本質的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "manipulation",
+                "ja": "操作、巧みな誘導",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Volcanic Ash Layers and Historical Climate Anomalies",
+        "paragraphs": [
+          "In the summer of 1816, farmers across New England and Western Europe watched in dismay as frost blackened emerging cornfields in June and snow squalls swept through mountain valleys in July. Harvest failures drove grain prices to crippling heights, triggering bread riots from Switzerland to Ireland and forcing thousands of impoverished rural families to migrate westward. Contemporaries speculated darkly about sunspots, divine displeasure, or mysterious atmospheric shifts, completely unaware that the catastrophe had begun a full year earlier on the opposite side of the planet with the cataclysmic eruption of Mount Tambora in Indonesia.",
+          "Modern atmospheric physics has since illuminated the exact mechanism behind such 'volcanic winters.' While heavy ash plumes settle back to Earth within days or weeks, colossal explosive eruptions inject tens of millions of metric tons of sulfur dioxide gas high into the stratosphere, more than twenty kilometers above sea level. There, the gas reacts with atmospheric water vapor to form a shimmering veil of microscopic sulfuric acid droplets. Carried rapidly around the globe by high-altitude jet streams, these reflective aerosols scatter incoming solar radiation back into space, cooling Earth's lower atmosphere for one to three years before gradually settling out.",
+          "For decades, reconstructing the climatic impact of eruptions that occurred long before modern thermometers existed relied primarily on scattered medieval chronicles describing 'darkened suns' or unusually bitter winters. Today, however, paleoclimatologists cross-reference historical manuscripts with microscopic physical archives preserved inside polar ice sheets and ancient tree rings. Each major volcanic blast leaves a distinct spike of sulfate acidity locked within annual snowfall layers in Greenland and Antarctica, alongside microscopic shards of volcanic glass known as cryptotephra whose chemical fingerprint can pinpoint the exact volcano responsible.",
+          "Tree-ring chronologies provide the crucial complementary record of how surface ecosystems responded. When stratospheric aerosols chill summer growing seasons, high-latitude conifers produce abnormally narrow, low-density growth rings. By synchronizing ice-core sulfate spikes with tree-ring anomalies in 2015, an international research team resolved a long-standing mystery surrounding the 'Late Antique Little Ice Age' beginning in 536 C.E.—a prolonged cold snap linked to crop collapses, plague outbreaks, and political upheaval from the Mediterranean to Central Asia. Rather than a single disaster, the team proved that three massive eruptions struck in rapid succession across the Northern Hemisphere and the tropics within a single decade.",
+          "Studying these historical volcanic disruptions is far more than an academic exercise in rewriting ancient chronicles. Climate modelers now test the accuracy of twenty-first-century warming simulations by checking whether their algorithms can faithfully reproduce the temperature drops recorded after Tambora or the 1991 eruption of Mount Pinatubo. Equally important, the record underscores how abruptly planetary climate shocks can destabilize food systems—and reminds contemporary policymakers considering artificial 'stratospheric aerosol injection' to offset global warming that tampering with upper-atmosphere chemistry carries profound regional risks, including disrupted monsoons and uneven precipitation."
+        ],
+        "paragraph_translations": [
+          "1816年の夏、ニューイングランドや西欧の農家たちは、6月に霜が芽吹いたばかりのトウモロコシ畑を黒く枯らし、7月に雪嵐が山間の谷を襲う光景を呆然と見つめた。凶作により穀物価格が破滅的な水準まで高騰し、スイスからアイルランドにかけてパン暴動が勃発したほか、困窮した何千もの農村家族が西方への移住を余儀なくされた。同時代の人々は太陽黒点や神の怒り、謎の大気異変などを不吉に憶測したが、その大惨事がちょうど1年前、地球の反対側にあるインドネシア・タンボラ山の破局的噴火から始まっていたことにはまったく気づいていなかった。",
+          "その後の現代大気物理学は、こうした「火山の冬」の正確な仕組みを解明した。重い火山灰の噴煙は数日から数週間以内に地表へ降下する一方、巨大な爆発的噴火は何千万トンもの二酸化硫黄ガスを海抜20キロメートル以上の成層圏高くまで噴き上げる。そこでガスは大気中の水蒸気と反応し、微細な硫酸液滴の薄いベールを形成する。高高度のジェット気流に乗って急速に地球全体へ運ばれたこれらの反射性エアロゾルは、降り注ぐ太陽放射を宇宙空間へ散乱させ、徐々に沈降するまでの1〜3年間、地球の下層大気を冷却する。",
+          "何十年もの間、近代温度計が存在するはるか以前の噴火による気候影響を復元する作業は、「暗くなった太陽」や異常な厳冬を記した断片的な中世年代記に主に依存していた。しかし今日、古気候学者たちは歴史写本を、極地氷床や古木の年輪の内部に保存された微細な物理的記録と照合している。大規模噴火のたびにグリーンランドや南極の年間積雪層の中に硫酸塩酸性度の明確な急上昇が閉じ込められ、さらに「クリプトテフラ」と呼ばれる微細な火山ガラス片が伴う。その化学的指紋によって原因となった正確な火山を特定できるのである。",
+          "年輪年代学は、地表の生態系がどう反応したかを示す不可欠な補完記録を提供する。成層圏エアロゾルが夏の生育期を冷やすと、高緯度の針葉樹は異常に幅が狭く密度の低い年輪を形成する。2015年、国際研究チームは氷床コアの硫酸塩急上昇と年輪異常の時期を精密に同期させることで、西暦536年に始まった「古代末期小氷期」――地中海から中央アジアにかけて凶作、疫病流行、政治的動乱と結びついた長期寒冷期――をめぐる長年の謎を解明した。単一の災害ではなく、わずか10年のうちに北半球と熱帯で3度もの巨大噴火が立て続けに起きていたことを実証したのである。",
+          "こうした歴史的な火山性気候攪乱の研究は、単に古代年代記を書き換える学術的営みにとどまらない。気候モデル研究者は現在、タンボラ山や1991年のピナツボ山噴火後に記録された気温低下をアルゴリズムが忠実に再現できるか検証することで、21世紀の温暖化シミュレーションの精度を試している。同様に重要な点として、この記録は地球規模の気候ショックがいかに急激に食料システムを不安定化させ得るかを浮き彫りにしており、地球温暖化を相殺するため人工的な「成層圏エアロゾル注入」を検討する現代の政策立案者に対し、上層大気化学への介入にはモンスーンの乱れや降水量の偏りなど深刻な地域的リスクが伴うことを警告している。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why does an explosive volcanic eruption cool the Earth for up to three years?",
+            "question_ja": "爆発的火山噴火が最大3年間にわたり地球を冷却するのはなぜか。",
+            "choices": [
+              "Heavy ash clouds remain suspended in the lower atmosphere for several winters.",
+              "Sulfur gas in the stratosphere forms tiny droplets that reflect sunlight back to space.",
+              "Volcanic eruptions temporarily reduce the intensity of solar sunspot cycles.",
+              "High-altitude jet streams stop circulating warm air from tropical oceans."
+            ],
+            "choices_ja": [
+              "重い火山灰の雲が数冬にわたり下層大気に滞留し続けるから。",
+              "成層圏の硫黄ガスが太陽光を宇宙へ反射する微細な液滴を形成するから。",
+              "火山噴火が太陽黒点周期の強さを一時的に弱めるから。",
+              "高高度のジェット気流が熱帯海洋からの暖気循環を止めるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'the gas reacts with atmospheric water vapor to form a shimmering veil of microscopic sulfuric acid droplets... these reflective aerosols scatter incoming solar radiation back into space'",
+            "explanation": "第2段落より、成層圏に注入された二酸化硫黄ガスが水蒸気と反応して微細な硫酸液滴（reflective aerosols）を作り、太陽放射を宇宙空間へ散乱反射することで1〜3年間冷却をもたらす。重い火山灰は数日〜数週間で降下するので1は誤り。2が正解。",
+            "key_vocab": [
+              {
+                "en": "stratosphere",
+                "ja": "成層圏",
+                "pos": "名詞"
+              },
+              {
+                "en": "aerosol",
+                "ja": "エアロゾル（浮遊微粒子）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What allows paleoclimatologists to identify the specific volcano responsible for an ancient sulfate spike in polar ice?",
+            "question_ja": "古気候学者が極地氷床の古代硫酸塩急上昇の原因となった特定の火山を同定できるのは何のおかげか。",
+            "choices": [
+              "The exact chemical composition of microscopic volcanic glass shards",
+              "Detailed weather logs compiled by medieval European monasteries",
+              "The thickness of annual snowfall layers across Greenland's coast",
+              "Changes in tree-ring width measured near equatorial rainforests"
+            ],
+            "choices_ja": [
+              "微細な火山ガラス片の正確な化学組成",
+              "中世ヨーロッパの修道院が編纂した詳細な気象日誌",
+              "グリーンランド沿岸部における年間積雪層の厚さ",
+              "赤道熱帯雨林付近で測定された年輪幅の変化"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'microscopic shards of volcanic glass known as cryptotephra whose chemical fingerprint can pinpoint the exact volcano responsible.'",
+            "explanation": "第3段落に「クリプトテフラと呼ばれる微細な火山ガラス片の化学的指紋（chemical fingerprint）によって原因となった正確な火山を特定できる」と明記されている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "shard",
+                "ja": "破片",
+                "pos": "名詞"
+              },
+              {
+                "en": "pinpoint",
+                "ja": "正確に特定する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What did the 2015 international study establish about the Late Antique Little Ice Age?",
+            "question_ja": "2015年の国際研究は「古代末期小氷期」について何を実証したか。",
+            "choices": [
+              "It affected Mediterranean farmland but spared Central Asian ecosystems.",
+              "It was triggered by three major eruptions occurring within ten years.",
+              "It had been mistakenly attributed to volcanic activity instead of plague.",
+              "It caused high-latitude conifers to produce unusually dense growth rings."
+            ],
+            "choices_ja": [
+              "地中海の農地には影響したが中央アジアの生態系には及ばなかった。",
+              "10年以内に発生した3度の巨大噴火によって引き起こされた。",
+              "疫病ではなく火山活動に誤って帰因させられていた。",
+              "高緯度の針葉樹に異常に高密度な年輪を形成させた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Rather than a single disaster, the team proved that three massive eruptions struck in rapid succession across the Northern Hemisphere and the tropics within a single decade.'",
+            "explanation": "第4段落より、2015年の国際研究チームは単一の災害ではなく10年以内に3度の巨大噴火が相次いだことを実証した。4は低密度（low-density）と逆。2が正解。",
+            "key_vocab": [
+              {
+                "en": "synchronize",
+                "ja": "同期させる、一致させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "in rapid succession",
+                "ja": "立て続けに",
+                "pos": "前置詞句"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "According to the final paragraph, what warning does the volcanic climate record hold for modern policymakers?",
+            "question_ja": "最終段落によれば、火山性気候変動の記録は現代の政策立案者にどのような警告を発しているか。",
+            "choices": [
+              "Modern warming simulations cannot model temperature changes after 1991.",
+              "Volcanic eruptions will soon reverse twenty-first-century planetary warming.",
+              "Artificially injecting aerosols into the stratosphere could disrupt regional rainfall.",
+              "Historical chronicles exaggerate the scale of nineteenth-century grain shortages."
+            ],
+            "choices_ja": [
+              "現代の温暖化シミュレーションは1991年以降の気温変化をモデル化できない。",
+              "火山噴火はまもなく21世紀の地球温暖化を逆転させるだろう。",
+              "成層圏へ人工的にエアロゾルを注入すると地域の降水パターンを乱す恐れがある。",
+              "歴史年代記は19世紀の穀物不足の規模を誇張している。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 5: 'tampering with upper-atmosphere chemistry carries profound regional risks, including disrupted monsoons and uneven precipitation.'",
+            "explanation": "最終段落で、人工的な成層圏エアロゾル注入によって上層大気化学に介入することには「モンスーンの乱れや降水量の偏り（disrupted monsoons and uneven precipitation）」という深刻な地域的リスクが伴うと警告している。3が正解。",
+            "key_vocab": [
+              {
+                "en": "tamper with",
+                "ja": "〜にみだりに手を加える、改ざんする",
+                "pos": "句動詞"
+              },
+              {
+                "en": "precipitation",
+                "ja": "降水（量）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "To curb the rapid growth of discarded smartphones, laptops, and small household appliances, several national governments are debating legislation that would require electronics companies to adopt modular product designs. Under such proposals, core components like rechargeable batteries, glass screens, and charging ports would have to be easily removable with ordinary household tools rather than permanently sealed inside fragile plastic or metal casings.",
+        "Advocates argue that mandatory modularity would deliver substantial environmental and financial benefits across society. When consumers can swap out a single worn component instead of purchasing a brand-new gadget, household spending drops noticeably while toxic heavy metals stay out of municipal landfills. Moreover, extending device lifespans dramatically lowers the carbon emissions tied to mining rare minerals and fabricating microprocessors, accelerating the broader transition toward a circular economy.",
+        "Critics, however, caution that strict design mandates could produce unintended engineering and commercial drawbacks. Devices built with removable compartments tend to be thicker and harder to seal effectively against water and dust, potentially sacrificing durability in everyday use. Furthermore, smaller manufacturers worry that redesigning assembly lines and stocking spare parts for many years would inflate production expenses, ultimately forcing higher retail prices on budget-conscious buyers."
+      ],
+      "source_translations": [
+        "廃棄されるスマートフォン、ノートパソコン、小型家電の急速な増加を抑えるため、複数の国政府が電子機器企業にモジュラー設計の採用を義務づける法案を議論している。こうした提案のもとでは、充電式バッテリーやガラス画面、充電端子などの主要部品は、壊れやすいプラスチックや金属の筐体に永久密封するのではなく、一般的な家庭用工具で容易に取り外せるようにしなければならない。",
+        "推進派は、モジュラー化の義務づけが社会全体に環境面と経済面で大きな利益をもたらすと主張する。消費者が新品を買い替える代わりに劣化した単一部品だけを交換できれば、家計支出が目に見えて抑えられると同時に、有害な重金属が自治体の埋立地に入るのを防げる。さらに、機器寿命の延長は希少鉱物の採掘や半導体製造に伴う炭素排出を大幅に減らし、循環型経済へのより広範な移行を加速させる。",
+        "しかし批判派は、厳格な設計義務が技術面および商業面で意図せぬ欠点を生みかねないと警告している。着脱式区画を備えた機器は厚みが増し防水・防塵性能を効果的に確保しにくくなる傾向があり、日常使用での耐久性を損なう恐れがある。さらに中小メーカーは、生産ラインの再設計や長年にわたる交換部品在庫の維持が製造費を押し上げ、結果として価格に敏感な消費者に高い小売価格を強いることになると懸念している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：電子廃棄物の急増を抑えるため、主要部品を一般工具で容易に交換できるモジュラー設計を義務づける法制化が議論されている。",
+          "keywords": [
+            "modular",
+            "electronics",
+            "replaceable",
+            "legislation",
+            "e-waste"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、消費者の出費削減、埋立地への有害金属流入の抑制、鉱物採掘・製造に伴う炭素排出削減による循環経済の促進がある。",
+          "keywords": [
+            "household spending",
+            "landfills",
+            "carbon emissions",
+            "lifespans",
+            "circular economy"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、機器の大型化や防水・防塵性能低下の懸念に加え、製造ライン刷新と長期部品在庫によるコスト増・小売価格上昇がある。",
+          "keywords": [
+            "thicker",
+            "water",
+            "dust",
+            "production costs",
+            "higher prices"
+          ]
+        }
+      ],
+      "model_answer": "Policymakers are considering rules requiring tech firms to manufacture gadgets with easily replaceable parts to cut electronic waste. Supporters point out that repairing worn components saves consumers money, keeps hazardous metals from landfills, and slashes emissions from mining and chipmaking. Conversely, opponents warn that detachable structures make products bulkier and less resistant to moisture, while retooling factories and maintaining long-term spare inventories could raise retail costs.",
+      "model_answer_ja": "政策立案者たちは、電子廃棄物を削減するため部品を容易に交換できる機器の製造をIT企業に義務づける規則を検討している。支持派は、劣化した部品の修理が消費者の節約になり、有害金属の埋立を防ぎ、採掘や半導体製造の排出を大幅に減らすと指摘する。反対に、反対派は着脱構造が製品をかさばらせ耐水性を低下させる一方、工場の改修と長期的な予備部品在庫の維持が小売価格を押し上げかねないと警告している。",
+      "explanation": "【要約のポイント】第1段落の法制化議論と目的（電子廃棄物削減＋交換容易部品）を1文に集約。第2段落の3つの利点（家計節約・有害金属の埋立回避・採掘/製造の排出削減）を簡潔に言い換え。第3段落は Conversely でつなぎ、製品の大型化・耐水性低下と、工場改修・長期在庫による小売価格上昇を的確にまとめている（計66語）。本文の語句をそのまま抜き出さず、discarded smartphones → electronic waste、toxic heavy metals → hazardous metals、redesigning assembly lines → retooling factories のように高度にパラフレーズしている。",
+      "useful_expressions": [
+        {
+          "en": "Policymakers are considering rules requiring ... to ...",
+          "ja": "政策立案者たちは〜に…を義務づける規則を検討している"
+        },
+        {
+          "en": "Supporters point out that ... slashes emissions from ...",
+          "ja": "支持派は〜が…からの排出を大幅に減らすと指摘している"
+        },
+        {
+          "en": "Conversely, opponents warn that ...",
+          "ja": "反対に、反対派は〜であると警告している"
+        },
+        {
+          "en": "less resistant to moisture",
+          "ja": "湿気・水に対する耐性が低い"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments require companies to store citizens' personal data exclusively within national borders?",
+      "topic_ja": "政府は企業に対し、国民の個人データを自国の国境内のみで保管するよう義務づけるべきか。",
+      "points": [
+        "National security",
+        "Economic efficiency",
+        "Individual privacy",
+        "Scientific collaboration"
+      ],
+      "model_answer_agree": "I believe governments should require companies to store citizens' personal data exclusively within national borders. Doing so is vital for national security and individual privacy.\n\nFirst, domestic data storage strengthens national security. Sensitive records regarding healthcare, financial transactions, and energy grids can become prime targets during diplomatic crises. Keeping critical databases under domestic legal jurisdiction ensures that authorities can defend vital systems against foreign cyber intrusions.\n\nSecond, local storage better protects individual privacy. When personal information is transferred abroad, citizens often lose meaningful legal remedies if overseas firms misuse their records. Storing data domestically allows national regulators to audit companies promptly and enforce strict penalties for unauthorized disclosures.\n\nIn conclusion, mandating domestic storage safeguards sovereignty and strengthens privacy oversight, outweighing the administrative inconvenience for multinational enterprises.",
+      "model_answer_agree_ja": "私は、政府は企業に対し国民の個人データを国内のみに保管するよう義務づけるべきだと考える。そうすることは国家安全保障と個人のプライバシーにとって不可欠である。\n\n第一に、国内でのデータ保管は国家安全保障を強化する。医療、金融取引、電力網に関する機微な記録は外交危機の際に格好の標的となり得る。重要データベースを国内の法的管轄下に置くことで、当局は外国からのサイバー侵入に対し重要システムを防衛できる。\n\n第二に、国内保管は個人のプライバシーをよりよく保護する。個人情報が国外へ移転されると、海外企業が記録を悪用した際に市民が実効的な法的救済を失うことが多い。国内保管により、国内規制当局は企業を迅速に監査し、無断開示に厳格な罰則を科せる。\n\n結論として、国内保管の義務化は主権を守りプライバシー監視を強化するため、多国籍企業の事務的不便を上回る意義がある。",
+      "model_answer_disagree": "I do not think governments should require companies to store citizens' personal data exclusively within national borders. Such mandates would harm economic efficiency and scientific collaboration.\n\nFirst, strict data localization undermines economic efficiency. Forcing enterprises to construct separate server facilities in every country imposes heavy compliance costs, especially on small startups and exporters. These redundant expenses slow digital trade and ultimately lead to higher prices for everyday consumers.\n\nSecond, restricting cross-border data flows impedes international scientific collaboration. Medical researchers studying rare diseases and climate scientists analyzing global weather patterns depend on pooling anonymized datasets across continents. Erecting rigid national data barriers delays life-saving discoveries and weakens global crisis responses.\n\nTherefore, rather than mandating physical localization, governments should establish interoperable international privacy standards that protect citizens while keeping information flowing.",
+      "model_answer_disagree_ja": "私は、政府が企業に国民の個人データを国内のみに保管するよう義務づけるべきだとは思わない。そのような義務は経済効率と科学協力を損なうからである。\n\n第一に、厳格なデータローカライゼーションは経済効率を損なう。各国ごとに別々のサーバー設備の構築を企業に強制すれば、特に小規模スタートアップや輸出業者に重い法令遵守コストが課される。こうした重複支出はデジタル貿易を停滞させ、最終的に一般消費者の価格上昇につながる。\n\n第二に、越境データ流通の制限は国際的な科学協力を妨げる。希少疾患を研究する医学者や地球規模の気象パターンを分析する気候科学者は、大陸を越えて匿名化データセットを統合することに依存している。硬直的な国境データの壁を築けば、命を救う発見が遅れ世界的危機対応が弱まる。\n\nしたがって、物理的な国内保管を義務づけるのではなく、情報流通を保ちつつ市民を守る相互運用可能な国際プライバシー基準を確立すべきである。",
+      "explanation": "【エッセイ構成のコツ】4つのPOINTSから2つを選び、明確な立場表明＋2つの論拠＋結論の4段落構成で120〜150語に収める。賛成例では National security（重要インフラ・金融データのサイバー防衛）と Individual privacy（法的救済と国内規制当局の迅速監査）を論じ126語で構成。反対例では Economic efficiency（サーバー重複投資による中小企業の負担増）と Scientific collaboration（医療・気候研究での国際データ統合の阻害）を論じ129語で構成している。jurisdiction、anonymized datasets、interoperable などの学術語彙が説得力を高めている。",
+      "useful_expressions": [
+        {
+          "en": "keep critical databases under domestic legal jurisdiction",
+          "ja": "重要データベースを国内の法的管轄下に置く"
+        },
+        {
+          "en": "enforce strict penalties for unauthorized disclosures",
+          "ja": "無断開示に対して厳格な罰則を科す"
+        },
+        {
+          "en": "impose heavy compliance costs on ...",
+          "ja": "〜に重い法令遵守コストを課す"
+        },
+        {
+          "en": "outweigh the administrative inconvenience",
+          "ja": "事務的な不便さを上回る"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you get a chance to review the updated vendor quotes for our office printer lease?",
+            "ja": "オフィスのプリンターリースに関する更新見積書、目を通せた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes. Apex Imaging quoted twelve percent less per month, which looked tempting at first glance.",
+            "ja": "ええ。エイペックス・イメージング社が月額12％安い見積もりを出していて、一見魅力的だったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—I hear a 'but' coming. What's the catch?",
+            "ja": "待って、「でも」が来そうな口ぶりだね。何か裏があるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Their base contract excludes toner cartridges and on-site repairs, whereas our current provider bundles both. Once we factor in our monthly print volume, Apex actually ends up costing more.",
+            "ja": "基本契約にトナーカートリッジと出張修理が含まれていないのよ、現行業者は両方込みなのに。月間印刷枚数を織り込むと、エイペックス社の方が高くつくわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good thing you read the fine print. Let's renew with our existing vendor then.",
+            "ja": "細かい条項まで読んでくれてよかった。それなら現行業者と更新しよう。"
+          }
+        ],
+        "question": "Why do the speakers decide not to switch to Apex Imaging?",
+        "question_ja": "2人がエイペックス・イメージング社へ切り替えないことに決めたのはなぜですか。",
+        "choices": [
+          "Its total cost would be higher once supplies and repairs are included.",
+          "Its printers cannot handle the office's monthly print volume.",
+          "The existing vendor offered a twelve percent discount to retain them.",
+          "Apex Imaging requires a five-year minimum lease agreement."
+        ],
+        "choices_ja": [
+          "消耗品と修理費を含めると総額が高くなるから。",
+          "同社のプリンターはオフィスの月間印刷量に対応できないから。",
+          "現行業者が引き留めのために12％の割引を提示したから。",
+          "エイペックス社が最低5年のリース契約を要求するから。"
+        ],
+        "answer": 1,
+        "explanation": "エイペックス社の基本料金は12％安いがトナーと出張修理が別料金で、月間印刷量を考慮すると総額で高くつく（ends up costing more）ため現行業者と更新する。1が正解。",
+        "key_vocab": [
+          {
+            "en": "factor in",
+            "ja": "〜を計算に入れる、考慮する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "fine print",
+            "ja": "（契約書などの）細かい但し書き",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Klein, I'm worried my seminar presentation on classical Greek rhetoric ran too long during my rehearsal.",
+            "ja": "クライン教授、古典ギリシャ弁論術のゼミ発表がリハーサルで長くなりすぎたのではないかと心配しています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How long did it take, Hannah? Remember, each student has strictly fifteen minutes, including three minutes for questions.",
+            "ja": "どれくらいかかったんだい、ハンナ？質疑の3分を含めて1人厳密に15分だということを忘れずに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It took sixteen minutes just to get through my slides. Should I speak faster to squeeze everything in?",
+            "ja": "スライドを終えるだけで16分かかりました。全部詰め込むためにもっと早口で話すべきでしょうか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Definitely not—rushing weakens your delivery. Cut the biographical summary of Aristotle since everyone read that chapter, and focus closely on your two case studies instead.",
+            "ja": "絶対に駄目だ。急ぐと発表の説得力が落ちる。アリストテレスの経歴紹介は全員その章を読んでいるから削って、代わりに2つの事例研究に焦点を絞りなさい。"
+          }
+        ],
+        "question": "What does Professor Klein recommend Hannah do?",
+        "question_ja": "クライン教授はハンナに何をするよう勧めていますか。",
+        "choices": [
+          "Skip the question-and-answer segment to gain extra time",
+          "Deliver her opening remarks at a slightly brisker pace",
+          "Remove the background summary of Aristotle from her slides",
+          "Combine her two case studies into a single brief example"
+        ],
+        "choices_ja": [
+          "時間を稼ぐため質疑応答パートを省く",
+          "冒頭の挨拶をやや速めのペースで話す",
+          "アリストテレスの経歴要約をスライドから削除する",
+          "2つの事例研究を1つの短い例に統合する"
+        ],
+        "answer": 3,
+        "explanation": "教授は早口で話すのを止め、全員が既読のアリストテレスの経歴紹介を削って（Cut the biographical summary of Aristotle）2つの事例研究に絞るよう助言している。3が正解。",
+        "key_vocab": [
+          {
+            "en": "squeeze in",
+            "ja": "（時間などに）押し込む、詰め込む",
+            "pos": "句動詞"
+          },
+          {
+            "en": "delivery",
+            "ja": "話しぶり、プレゼン表現",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I ordered a refurbished espresso machine from your store last week, and the delivery tracking shows it was left at my front porch yesterday.",
+            "ja": "すみません、先週お店で整備済みエスプレッソマシンを注文したのですが、配送追跡では昨日玄関先に置き配されたことになっています。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me look up order number 4829, Mr. Lin. Did the package not arrive?",
+            "ja": "注文番号4829をお調べしますね、リン様。荷物が届いていないのでしょうか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Well, a box did arrive, but when I opened it, there was a ceramic coffee grinder inside instead of the espresso machine.",
+            "ja": "いえ、箱は届いたんですが、開けたらエスプレッソマシンではなくセラミック製コーヒーミルが入っていたんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm so sorry about that warehouse mix-up! We'll dispatch the correct espresso machine by express courier today and include a prepaid return slip so the driver can collect the grinder at your door.",
+            "ja": "倉庫での取り違え、大変申し訳ございません！本日急便で正しいエスプレッソマシンを発送し、玄関先で配達員がミルを回収できるよう着払い返送伝票を同梱いたします。"
+          }
+        ],
+        "question": "What problem is Mr. Lin reporting?",
+        "question_ja": "リンさんはどのような問題を報告していますか。",
+        "choices": [
+          "His espresso machine arrived with a cracked ceramic part.",
+          "He received a different item from the one he ordered.",
+          "The courier delivered his package to the wrong street address.",
+          "His order tracking page has not updated since last week."
+        ],
+        "choices_ja": [
+          "エスプレッソマシンのセラミック部品が割れて届いた。",
+          "注文したものとは別の商品が届いた。",
+          "配達員が誤った番地へ荷物を届けてしまった。",
+          "注文追跡ページが先週から更新されていない。"
+        ],
+        "answer": 2,
+        "explanation": "リンさんはエスプレッソマシンを注文したのに箱を開けたらコーヒーミルが入っていた（a ceramic coffee grinder inside instead of the espresso machine）と報告している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "refurbished",
+            "ja": "整備済みの、再生された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "mix-up",
+            "ja": "取り違え、手違い",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Owen, are you still considering transferring to the Zurich branch next spring?",
+            "ja": "オーウェン、来春チューリッヒ支店へ異動する件、まだ検討しているの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I was almost certain I'd apply, especially since the international logistics role sounded like a huge step up.",
+            "ja": "応募するのはほぼ確実だと思っていたんだ、国際物流のポジションは大きなキャリアアップに思えたからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "You're using the past tense—did something change your mind?",
+            "ja": "過去形を使っているわね――何か気が変わる出来事があったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "My division head just offered me the lead position on our upcoming Asia-Pacific supply-chain overhaul right here in Tokyo. Staying lets me manage a twelve-person team without uprooting my family.",
+            "ja": "本部長がちょうどここ東京で始まるアジア太平洋サプライチェーン刷新プロジェクトの責任者職を打診してくれたんだ。残れば家族を引っ越しさせずに12人のチームを率いられるからね。"
+          }
+        ],
+        "question": "Why has Owen decided to stay in Tokyo?",
+        "question_ja": "オーウェンが東京にとどまることに決めたのはなぜですか。",
+        "choices": [
+          "The Zurich branch postponed hiring for the logistics role.",
+          "His family preferred moving to another city in Asia-Pacific.",
+          "He did not meet the language requirement for the Zurich transfer.",
+          "He was offered a leadership role locally without relocating his family."
+        ],
+        "choices_ja": [
+          "チューリッヒ支店が物流職の採用を延期したから。",
+          "家族がアジア太平洋の別都市への移住を希望したから。",
+          "チューリッヒ異動の語学要件を満たさなかったから。",
+          "家族を転居させずに地元で責任者職の打診を受けたから。"
+        ],
+        "answer": 4,
+        "explanation": "本部長から東京でのプロジェクト責任者職を打診され、家族を転居させずに（without uprooting my family）12人のチームを率いられるため東京に残る決断をした。4が正解。",
+        "key_vocab": [
+          {
+            "en": "overhaul",
+            "ja": "全面的な見直し、刷新",
+            "pos": "名詞"
+          },
+          {
+            "en": "uproot",
+            "ja": "（家族などを）住み慣れた場所から移住させる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you noticed how few commuters are using the new bicycle-sharing racks outside North Station?",
+            "ja": "北口の外にできた新しいシェアサイクル駐輪場、利用している通勤客がずいぶん少ないのに気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I tried renting one Tuesday morning, and I can see why. The registration app rejected domestic transit cards and only accepted international credit cards.",
+            "ja": "火曜の朝に借りようとして理由が分かったわ。登録アプリが国内交通系ICカードを弾いて、国際クレジットカードしか受け付けなかったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Seriously? Half the high-school and college commuters here don't even carry credit cards.",
+            "ja": "本気で？ここの高校生や大学生の通学客の半分はクレジットカードすら持っていないのに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exactly. I emailed the city's mobility office, and they replied that a software update adding transit-card tap payment is scheduled for early next month.",
+            "ja": "その通り。市のモビリティ課にメールしたら、来月初めに交通系ICカードのタッチ決済を追加するソフト更新が予定されているって返信が来たわ。"
+          }
+        ],
+        "question": "According to the woman, what is discouraging commuters from using the shared bicycles?",
+        "question_ja": "女性によれば、通勤・通学客がシェアサイクルの利用をためらっている原因は何ですか。",
+        "choices": [
+          "The racks are located too far from North Station's main exit.",
+          "The rental app currently does not accept local transit cards.",
+          "The monthly subscription fee rose sharply last Tuesday.",
+          "Most bicycles at the station require mechanical repairs."
+        ],
+        "choices_ja": [
+          "駐輪場が北口のメイン出口から遠すぎるから。",
+          "レンタルアプリが現在、国内交通系ICカードに対応していないから。",
+          "月額利用料が先週火曜日に急騰したから。",
+          "駅の自転車の大半が機械修理を必要としているから。"
+        ],
+        "answer": 2,
+        "explanation": "女性が「登録アプリが国内交通系ICカードを弾いた（rejected domestic transit cards）」と利用低迷の原因を説明している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "transit card",
+            "ja": "交通系ICカード",
+            "pos": "名詞"
+          },
+          {
+            "en": "mobility office",
+            "ja": "交通・モビリティ担当課",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Dr. Sato, should we invite the local environmental journalists to tour our geothermal test well this Friday?",
+            "ja": "佐藤博士、今週金曜日に地元の環境担当記者たちを地熱試験井の見学に招待すべきでしょうか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'd love the publicity, Mei, especially before the regional council votes on phase two funding. However, our pressure-monitoring valves are still being calibrated this week.",
+            "ja": "広報効果はぜひ欲しいよ、メイ、特に地域議会が第2段階の予算を採決する前だからね。ただ今週はまだ圧力監視バルブの較正中なんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So if the gauges give erratic readings while reporters are filming, it could create unnecessary skepticism.",
+            "ja": "つまり記者が撮影している間に計器が不規則な数値を出したら、不要な懐疑論を生みかねないということですね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Precisely. Let's push the press tour back to next Wednesday once the final calibration certificates are signed off.",
+            "ja": "その通り。最終較正証明書が承認される来週水曜日まで記者見学を後ろ倒しにしよう。"
+          }
+        ],
+        "question": "Why does Dr. Sato want to postpone the press tour?",
+        "question_ja": "佐藤博士が記者見学を延期したいのはなぜですか。",
+        "choices": [
+          "The regional council has not yet scheduled its funding vote.",
+          "Environmental journalists are unavailable until next Wednesday.",
+          "Key monitoring equipment at the site is still undergoing calibration.",
+          "The test well has been temporarily closed due to excess pressure."
+        ],
+        "choices_ja": [
+          "地域議会がまだ予算採決の日程を決めていないから。",
+          "環境担当記者たちが来週水曜まで都合がつかないから。",
+          "現地の主要な監視機器がまだ較正作業中だから。",
+          "過剰な圧力のため試験井が一時閉鎖されているから。"
+        ],
+        "answer": 3,
+        "explanation": "圧力監視バルブの較正がまだ進行中で（still being calibrated）、不安定な計器表示を撮影されると不要な懐疑を招くため来週水曜に延期する。3が正解。",
+        "key_vocab": [
+          {
+            "en": "calibrate",
+            "ja": "較正する、目盛りを精密に調整する",
+            "pos": "動詞"
+          },
+          {
+            "en": "skepticism",
+            "ja": "懐疑論、疑念",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Rachel, did the museum board approve our request to borrow three woodblock prints from the Kyoto private collection?",
+            "ja": "レイチェル、京都の個人コレクションから木版画3点を借用する申請、美術館理事会は承認してくれた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They approved the loan in principle, but the collector's insurer insists on strict lighting limits—no more than fifty lux and a maximum display window of six weeks.",
+            "ja": "原則承認されたわ。ただ所蔵家の保険会社が厳格な照度制限を要求していて――50ルクス以下、展示期間は最長6週間までなの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait, our autumn exhibition runs for twelve weeks. How can we handle that?",
+            "ja": "ちょっと待って、うちの秋季展は12週間あるよ。どうやって対応しよう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The curator suggested rotating the prints halfway through: we'll show the three borrowed pieces during the first six weeks, then swap in three fragile scrolls from our own vault for the second half.",
+            "ja": "学芸員が中間で展示替えする案を出してくれたわ。前半6週間に借用作品3点を展示して、後半はうちの収蔵庫の繊細な巻物3点に入れ替えるの。"
+          }
+        ],
+        "question": "How will the museum comply with the insurer's condition?",
+        "question_ja": "美術館は保険会社の条件にどのように対応しますか。",
+        "choices": [
+          "By replacing the borrowed prints halfway through the exhibition",
+          "By shortening the autumn exhibition from twelve weeks to six",
+          "By purchasing separate lighting insurance from the Kyoto collector",
+          "By displaying digital reproductions instead of the original prints"
+        ],
+        "choices_ja": [
+          "展覧会の折り返し時点で借用木版画を別作品に入れ替えることで",
+          "秋季展の会期を12週間から6週間へ短縮することで",
+          "京都の所蔵家から別途照明保険を購入することで",
+          "原本の代わりにデジタル複製を展示することで"
+        ],
+        "answer": 1,
+        "explanation": "学芸員の提案で前半6週間のみ借用木版画を展示し、中間で自館の巻物に入れ替える（rotating the prints halfway through）ことで最長6週間制限を満たす。1が正解。",
+        "key_vocab": [
+          {
+            "en": "in principle",
+            "ja": "原則として",
+            "pos": "前置詞句"
+          },
+          {
+            "en": "rotate",
+            "ja": "（展示品などを）入れ替える",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "You've been staring at that spreadsheet for an hour, Tom. Still troubleshooting the quarterly inventory report?",
+            "ja": "トム、1時間もその表計算ソフトを見つめているわよ。まだ四半期在庫報告のトラブル対応中なの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, the warehouse totals keep coming up three hundred units higher than the accounting ledger, and I've checked every purchase order twice.",
+            "ja": "ああ、倉庫の合計が会計元帳より毎回300個多く出てしまって、発注書を全部2回見直したんだけどね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did you check whether the returned defective units from last month's recall were logged under regular stock by mistake?",
+            "ja": "先月のリコールで返品された不良品が、誤って通常在庫として登録されていないか確認した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh! Let me filter by return codes... sure enough, three hundred recalled thermostats sitting right in aisle four. You just saved my entire afternoon.",
+            "ja": "あっ！返品コードで絞り込んでみるよ……案の定、リコール対象のサーモスタット300個が4番通路に計上されていた。午後丸ごと救われたよ。"
+          }
+        ],
+        "question": "What caused the discrepancy in Tom's inventory report?",
+        "question_ja": "トムの在庫報告における食い違いの原因は何でしたか。",
+        "choices": [
+          "Two purchase orders were entered twice by the accounting team.",
+          "Three hundred thermostats were shipped to the wrong warehouse.",
+          "A formula error in the spreadsheet doubled aisle four's total.",
+          "Returned defective products were mistakenly counted as regular stock."
+        ],
+        "choices_ja": [
+          "経理チームが2件の発注書を二重入力していたから。",
+          "300個のサーモスタットが誤った倉庫へ発送されたから。",
+          "表計算の数式ミスで4番通路の合計が2倍になっていたから。",
+          "返品された不良品が誤って通常在庫として計上されていたから。"
+        ],
+        "answer": 4,
+        "explanation": "先月のリコールで返品された300個の不良品サーモスタットが誤って通常在庫に計上されていたことが原因だった。4が正解。",
+        "key_vocab": [
+          {
+            "en": "ledger",
+            "ja": "元帳、会計帳簿",
+            "pos": "名詞"
+          },
+          {
+            "en": "sure enough",
+            "ja": "案の定、予想通り",
+            "pos": "副詞句"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hi, I'm calling from Harborview Community Theater. We booked the outdoor amphitheater for our Saturday night jazz benefit, and the forecast now shows a seventy percent chance of rain.",
+            "ja": "こんにちは、ハーバービュー市民劇場の者です。土曜夜のチャリティージャズ公演で屋外円形劇場を予約しているのですが、予報が降水確率70％になりました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I see your reservation, sir. Under our park permit rules, you can move the performance into the adjacent Civic Pavilion at no additional fee if you notify us by noon on Friday.",
+            "ja": "ご予約を確認いたしました。公園使用規定により、金曜正午までにご連絡いただければ追加料金なしで隣接する市民パビリオンへ公演を移せます。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Does the Civic Pavilion hold the same crowd size? We've already sold three hundred eighty tickets.",
+            "ja": "市民パビリオンは同じ人数を収容できますか？すでに380枚チケットを売っているんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It seats four hundred twenty comfortably, and our technical crew can shift the sound mixer indoors in under an hour.",
+            "ja": "余裕をもって420席収容できますし、当方の技術班が1時間足らずで音響ミキサーを屋内へ移動できます。"
+          }
+        ],
+        "question": "What must the man do to relocate the concert indoors without paying extra?",
+        "question_ja": "男性が追加料金なしでコンサートを屋内へ移すには何をしなければなりませんか。",
+        "choices": [
+          "Limit ticket sales to fewer than three hundred eighty seats",
+          "Inform the park office before Friday at twelve noon",
+          "Hire an external technical crew to move the sound mixer",
+          "Reschedule the jazz benefit to Sunday afternoon instead"
+        ],
+        "choices_ja": [
+          "チケット販売数を380席未満に制限する",
+          "金曜日の正午前に公園事務所へ連絡する",
+          "音響ミキサーを運ぶ外部技術班を雇う",
+          "チャリティージャズ公演を日曜午後へ変更する"
+        ],
+        "answer": 2,
+        "explanation": "公園係員が「金曜正午までに連絡すれば（if you notify us by noon on Friday）追加料金なしで隣接パビリオンへ移せる」と案内している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "benefit",
+            "ja": "チャリティー公演、慈善催事",
+            "pos": "名詞"
+          },
+          {
+            "en": "adjacent",
+            "ja": "隣接した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you read the university's announcement about replacing printed course packs with an all-digital textbook subscription?",
+            "ja": "印刷教材パックを完全デジタル教科書サブスクリプションに置き換えるっていう大学の発表、読んだ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I saw that. Paying one flat fee per semester is definitely cheaper than buying five hardcover textbooks, especially for biology majors.",
+            "ja": "うん、見たよ。学期ごとに定額料金を払う方がハードカバー教科書5冊を買うより確実に安いよね、特に生物学専攻には。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "True, though I'm uneasy about the part saying students lose access to their highlighted notes once the semester ends unless they pay an extra archive fee.",
+            "ja": "そうね、でも追加のアーカイブ料を払わない限り、学期末にマーカーを引いたメモへのアクセスを失うって書いてある部分が気になるわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? I skimmed past that paragraph! That's a major drawback for seniors preparing for graduate entrance exams.",
+            "ja": "本当？その段落読み飛ばしていたよ！大学院入試の準備をする4年生には大きな欠点だね。"
+          }
+        ],
+        "question": "What reservation does the woman express about the digital textbook plan?",
+        "question_ja": "女性はデジタル教科書プランについてどのような懸念を述べていますか。",
+        "choices": [
+          "The flat semester fee is higher than buying printed biology books.",
+          "Students cannot highlight text or take notes inside the digital platform.",
+          "Access to personal study notes expires after the semester without an extra fee.",
+          "Seniors preparing for graduate exams are excluded from the subscription."
+        ],
+        "choices_ja": [
+          "学期定額料金が印刷版の生物学教科書を買うより高いこと。",
+          "デジタル基盤上で本文にマーカーを引いたりメモを取ったりできないこと。",
+          "追加料金なしでは学期終了後に個人の学習メモへアクセスできなくなること。",
+          "大学院入試を控える4年生がサブスクリプション対象外であること。"
+        ],
+        "answer": 3,
+        "explanation": "女性が「追加のアーカイブ料を払わない限り、学期末にマーカーを引いたメモへのアクセスを失う（lose access to their highlighted notes once the semester ends unless they pay an extra archive fee）」点を懸念している。3が正解。",
+        "key_vocab": [
+          {
+            "en": "flat fee",
+            "ja": "定額料金",
+            "pos": "名詞"
+          },
+          {
+            "en": "skim past",
+            "ja": "読み飛ばす",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Clara, how did the focus group react to our zero-sugar sparkling tea prototypes?",
+            "ja": "クララ、無糖スパークリングティー試作品に対するフォーカスグループの反応はどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Surprisingly well overall—the yuzu-ginger blend scored highest on flavor clarity. The peach-mint version, though, divided the room.",
+            "ja": "全体的に驚くほど好評だったわ。ゆずジンジャーブレンドが風味の明快さで最高点だったの。ただピーチミント版は意見が真っ二つに分かれたわね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Was the mint overpowering the peach aroma?",
+            "ja": "ミントがピーチの香りを圧倒していたのかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, testers liked the taste fine, but almost everyone remarked that the pale green aluminum can looked too much like a medicinal tonic rather than a refreshing drink.",
+            "ja": "いや、味は皆いいと言っていたんだけど、ほぼ全員が淡い緑色のアルミ缶が爽やかな飲料というより薬用強壮剤みたいに見えるって指摘したのよ。"
+          }
+        ],
+        "question": "What feedback did testers give about the peach-mint beverage?",
+        "question_ja": "試飲者たちはピーチミント飲料についてどのような意見を述べましたか。",
+        "choices": [
+          "Its packaging design gave an unappealing medicinal impression.",
+          "Its mint flavor completely masked the aroma of peach.",
+          "It scored higher on flavor clarity than the yuzu-ginger blend.",
+          "It tasted overly sweet despite being labeled zero-sugar."
+        ],
+        "choices_ja": [
+          "パッケージデザインが魅力に欠ける薬用的な印象を与えた。",
+          "ミントの風味がピーチの香りを完全に消してしまっていた。",
+          "風味の明快さでゆずジンジャーブレンドより高得点を取った。",
+          "無糖と表示されているのに甘すぎた。"
+        ],
+        "answer": 1,
+        "explanation": "味は好評だったが、淡い緑色の缶が爽やかな飲み物というより薬用強壮剤のように見える（looked too much like a medicinal tonic）というパッケージ面への指摘が集中した。1が正解。",
+        "key_vocab": [
+          {
+            "en": "prototype",
+            "ja": "試作品",
+            "pos": "名詞"
+          },
+          {
+            "en": "overpower",
+            "ja": "圧倒する、強すぎて打ち消す",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hi, I'd like to drop off two boxes of old hardcover novels and a desktop monitor for the city's autumn charity bazaar.",
+            "ja": "こんにちは、市の秋のチャリティーバザー用に古いハードカバー小説2箱とデスクトップモニターを1台持ち込みたいのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "We'd be delighted to take the novels—clean hardcovers always sell out quickly. I'm afraid we can't accept the computer monitor here, though.",
+            "ja": "小説は喜んでお預かりします――状態のよいハードカバーはいつもすぐ売り切れるんですよ。ただ申し訳ないのですが、ここではパソコンモニターはお受け取りできません。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, it still works perfectly! Is it because of electrical safety regulations?",
+            "ja": "あら、まだ完璧に動くんですよ！電気安全規制のせいですか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, our volunteers aren't certified to test electronics. However, the Civic Tech Reuse Center two blocks east refurbishes working monitors and donates them to local after-school programs.",
+            "ja": "ええ、当方のボランティアには電子機器の検査資格がないもので。ただ、2ブロック東の市民テック再利用センターなら動作するモニターを整備して地元の放課後学習支援に寄付してくれますよ。"
+          }
+        ],
+        "question": "What will the woman probably do with her desktop monitor?",
+        "question_ja": "女性はデスクトップモニターをどうすると思われますか。",
+        "choices": [
+          "Leave it at the bazaar after signing an electrical safety waiver",
+          "Sell it online and donate the proceeds to the charity bazaar",
+          "Deliver it directly to a local elementary school classroom",
+          "Take it to the Civic Tech Reuse Center two blocks away"
+        ],
+        "choices_ja": [
+          "電気安全免責同意書に署名したうえでバザーに置いていく",
+          "オンラインで売却し収益をチャリティーバザーに寄付する",
+          "地元の小学校の教室へ直接届ける",
+          "2ブロック先の市民テック再利用センターへ持っていく"
+        ],
+        "answer": 4,
+        "explanation": "係員が電子機器は受け取れないと断ったうえで、2ブロック東の市民テック再利用センターが動作するモニターを整備して放課後プログラムに寄付していると案内している。4が正解。",
+        "key_vocab": [
+          {
+            "en": "certified",
+            "ja": "資格認定された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "after-school program",
+            "ja": "放課後学習・児童支援プログラム",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Why Old-Growth Timber Outlasts Fast-Grown Wood",
+        "speaker_gender": "female",
+        "passage": "Architectural historians restoring centuries-old wooden temples and colonial farmhouses frequently marvel at how remarkably intact their original pine and cedar beams remain. By contrast, replacement lumber milled from modern commercial plantations sometimes warps or decays within just a few decades. Forestry scientists explain that this disparity stems directly from growth speed. In dense, shaded old-growth forests, young saplings compete intensely for scarce sunlight, growing slowly over two or three hundred years. Consequently, their trunks develop tightly packed annual growth rings containing dense, resin-rich heartwood that naturally resists moisture absorption and wood-boring insects. Plantation trees, bred for rapid harvest within thirty years and spaced widely in full sun, produce wide rings of porous, lower-density wood. Recognizing this structural difference, sustainable forestry initiatives now experiment with 'extended-rotation' logging to cultivate stronger timber without clearing remaining ancient woodlands.",
+        "passage_ja": "何世紀も前の木造寺院や植民地時代の農家を修復する建築史家たちは、当初のマツやスギの梁がいかに驚くほど無傷で残っているかにしばしば感嘆する。対照的に、現代の商業植林地から製材された交換用木材は、わずか数十年で反ったり腐朽したりすることがある。林学研究者によれば、この差は成長速度に直接起因する。鬱蒼とした日陰の原生林では、若い苗木が乏しい太陽光を激しく奪い合い、200〜300年かけてゆっくり成長する。その結果、幹には緻密に詰まった年輪が形成され、吸湿や穿孔虫に自然抵抗する高密度で樹脂に富んだ心材が生まれる。一方、30年以内の早期伐採向けに育種され日向に広く間隔を空けて植えられた植林木は、幅が広く多孔質で低密度の材を生み出す。この構造差を踏まえ、持続可能な林業の取り組みでは、残存する原生林を伐採せずに強度の高い木材を育てる「長伐期」施業が試行されている。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why is timber from old-growth forests naturally more durable than plantation lumber?",
+            "question_ja": "原生林の木材が商業植林地の木材より自然に耐久性が高いのはなぜか。",
+            "choices": [
+              "Ancient trees receive more direct sunlight throughout their early years.",
+              "Slow growth under dense canopies produces tight, dense, resin-rich rings.",
+              "Historical builders coated cedar beams with synthetic moisture sealants.",
+              "Modern plantations grow only softwood species vulnerable to fungal decay."
+            ],
+            "choices_ja": [
+              "古木は生育初期を通じてより多くの直射日光を浴びるから。",
+              "鬱蒼とした樹冠下での緩やかな成長が緻密で樹脂豊かな年輪を作るから。",
+              "昔の大工がスギの梁に合成防水塗料を塗っていたから。",
+              "現代の植林地は真菌腐朽に弱い針葉樹種しか育てていないから。"
+            ],
+            "answer": 2,
+            "explanation": "鬱蒼とした日陰で200〜300年かけてゆっくり成長することで緻密に詰まった年輪と樹脂豊かな高密度心材（tightly packed annual growth rings containing dense, resin-rich heartwood）が形成されるため。2が正解。",
+            "key_vocab": [
+              {
+                "en": "warp",
+                "ja": "反る、歪む",
+                "pos": "動詞"
+              },
+              {
+                "en": "porous",
+                "ja": "多孔質の、隙間が多い",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What is the goal of 'extended-rotation' logging?",
+            "question_ja": "「長伐期」施業（extended-rotation logging）の目的は何か。",
+            "choices": [
+              "To produce higher-strength wood without cutting down ancient forests",
+              "To shorten commercial harvest cycles to less than thirty years",
+              "To replace wooden building beams with recycled steel girders",
+              "To clear shaded undergrowth so saplings grow faster in full sun"
+            ],
+            "choices_ja": [
+              "原生林を伐採せずに強度の高い木材を生産すること",
+              "商業伐採周期を30年未満に短縮すること",
+              "木造建築の梁を再生鋼材に置き換えること",
+              "苗木が日向で速く育つよう日陰の下草を刈り払うこと"
+            ],
+            "answer": 1,
+            "explanation": "残存する原生林を伐採せずに強度の高い木材を育てる（cultivate stronger timber without clearing remaining ancient woodlands）ことが目的。1が正解。",
+            "key_vocab": [
+              {
+                "en": "heartwood",
+                "ja": "心材（樹幹中心部の堅い部分）",
+                "pos": "名詞"
+              },
+              {
+                "en": "extended-rotation",
+                "ja": "長伐期の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Economic History of Postal Codes",
+        "speaker_gender": "male",
+        "passage": "Today, typing a five- or seven-digit postal code into an online checkout form feels effortless, yet systematic numeric addressing is a surprisingly recent administrative invention. During the first half of the twentieth century, rising literacy and booming mail-order catalogs overwhelmed national postal bureaus, where clerks had to memorize thousands of town names and regional rail junctions to sort envelopes by hand. Germany pioneered two-digit regional numbers during the 1940s, and the United States introduced its five-digit ZIP code in 1963 specifically to pair with newly invented optical character-recognition sorting machines. Initially, many citizens grumbled that numeric codes made correspondence feel impersonal. Nevertheless, automated sorting cut delivery times sharply, and today those same geographic codes power far more than mail—underpinning emergency ambulance dispatch, insurance risk mapping, and demographic research worldwide.",
+        "passage_ja": "今日、オンライン決済画面に5桁や7桁の郵便番号を入力するのは何気ない作業だが、体系的な番号住所制度は驚くほど新しい行政発明である。20世紀前半、識字率の上昇と通信販売カタログの急拡大により各国の郵便局は業務過多に陥り、職員は手作業で封筒を仕分けるために何千もの町名や地方鉄道の分岐点を暗記しなければならなかった。ドイツは1940年代に2桁の地域番号を先駆けて導入し、米国は1963年に、新開発の光学式文字認識（OCR）仕分け機と組み合わせる目的で5桁のZIPコードを導入した。当初、多くの市民は番号コードによって手紙のやり取りが味気なくなると不満を漏らした。それでも自動仕分けは配達時間を大幅に短縮し、現在では同じ地理コードが郵便をはるかに超え、救急車出動指令、保険リスク地図作成、人口統計研究を世界中で支えている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why did the United States introduce five-digit ZIP codes in 1963?",
+            "question_ja": "米国が1963年に5桁のZIPコードを導入したのはなぜか。",
+            "choices": [
+              "To replace street names in rapidly expanding suburban neighborhoods",
+              "To enable new optical scanning machines to sort mail automatically",
+              "To standardize international parcel tariffs with European postal bureaus",
+              "To help ambulance dispatchers locate rural railway junctions faster"
+            ],
+            "choices_ja": [
+              "急速に拡大する郊外住宅地で通り名を置き換えるため",
+              "新型の光学読み取り機で郵便物を自動仕分けできるようにするため",
+              "欧州郵便局との国際小包料金を統一するため",
+              "救急出動指令員が農村部の鉄道分岐点を素早く特定できるようにするため"
+            ],
+            "answer": 2,
+            "explanation": "新開発の光学式文字認識（OCR）仕分け機と組み合わせる目的（specifically to pair with newly invented optical character-recognition sorting machines）で導入された。2が正解。",
+            "key_vocab": [
+              {
+                "en": "junction",
+                "ja": "分岐点、接続点",
+                "pos": "名詞"
+              },
+              {
+                "en": "dispatch",
+                "ja": "出動指令、急派",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "How did many citizens initially react to numeric postal codes?",
+            "question_ja": "多くの市民は当初、数値の郵便番号に対してどのような反応を示したか。",
+            "choices": [
+              "They welcomed the codes as a quick solution to catalog delivery delays.",
+              "They worried that the codes would expose personal insurance records.",
+              "They complained that numbers made personal mail feel cold and mechanical.",
+              "They protested because postal clerks lost their jobs to automation."
+            ],
+            "choices_ja": [
+              "カタログ配達遅延の迅速な解決策として歓迎した。",
+              "番号によって個人の保険記録が漏洩するのではないかと懸念した。",
+              "数字によって手紙のやり取りが冷たく味気なく感じられると不満を述べた。",
+              "郵便職員が自動化で職を失うことに抗議した。"
+            ],
+            "answer": 3,
+            "explanation": "当初、多くの市民は番号コードによって文通が味気ない（impersonal）ものになると不満を漏らした（grumbled）。3が正解。",
+            "key_vocab": [
+              {
+                "en": "grumble",
+                "ja": "ぶつぶつ不満を言う",
+                "pos": "動詞"
+              },
+              {
+                "en": "impersonal",
+                "ja": "人間味のない、事務的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Migratory Bats Navigate Using Sunset Polarized Light",
+        "speaker_gender": "female",
+        "passage": "While songbirds are famous for crossing entire continents each autumn, far fewer people realize that several species of insect-eating bats undertake equally arduous thousand-kilometer migrations. Because bats fly exclusively at night and use echolocation only for short-range obstacle detection—roughly ten to fifteen meters ahead—biologists long wondered how these tiny mammals hold a steady compass heading across unfamiliar landscapes. Field experiments conducted in Northern Europe uncovered an unexpected clue: bats calibrate their internal magnetic compass right at dusk by observing patterns of polarized sunlight scattered across the western horizon. When researchers exposed greater mouse-eared bats to artificially rotated polarization angles at sunset before releasing them, the bats flew off course by the exact angle of the manipulation. Once darkness fell, however, the bats relied on Earth's magnetic field rather than starlight to stay on track.",
+        "passage_ja": "鳴禽類が毎秋大陸を横断することはよく知られているが、数種の食虫性コウモリも同様に過酷な1000キロメートル規模の渡りを行っていることはあまり知られていない。コウモリは夜間のみ飛行し、反響定位（エコロケーション）はせいぜい前方10〜15メートル程度の近距離障害物検知にしか使えないため、生物学者たちはこの小さな哺乳類が未知の地形の上でいかにして一定の進行方位を保っているのか長年不思議に思っていた。北欧で行われた野外実験が意外な手がかりを明らかにした。コウモリは日没直後に西の地平線に散乱する偏光太陽光のパターンを観察することで、体内の磁気コンパスを較正していたのである。研究者たちが日没時に人為的に偏光角を回転させた光にオオホオヒゲコウモリをさらしてから放すと、コウモリは操作された角度と正確に同じだけ進路をずらして飛んだ。しかし完全に暗くなると、コウモリは星明かりではなく地球の磁場に頼って進路を維持した。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Why is echolocation insufficient for guiding bats during long-distance migration?",
+            "question_ja": "長距離の渡りにおいて反響定位（エコロケーション）だけではコウモリを導くのに不十分なのはなぜか。",
+            "choices": [
+              "It functions effectively only across very short distances.",
+              "It stops working whenever bats fly over open water.",
+              "It interferes with Earth's magnetic field after sunset.",
+              "It consumes too much energy during autumn cold fronts."
+            ],
+            "choices_ja": [
+              "ごく短い距離でしか有効に機能しないから。",
+              "外海の上を飛ぶたびに機能しなくなるから。",
+              "日没後に地球の磁場と干渉するから。",
+              "秋の寒冷前線の最中にエネルギーを消費しすぎるから。"
+            ],
+            "answer": 1,
+            "explanation": "反響定位は前方およそ10〜15メートルの近距離障害物検知にしか使えない（only for short-range obstacle detection）と述べられている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "arduous",
+                "ja": "骨の折れる、過酷な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "echolocation",
+                "ja": "反響定位",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What happened when researchers altered polarized light angles at sunset?",
+            "question_ja": "研究者たちが日没時の偏光角度を人為的に変化させたとき、何が起こったか。",
+            "choices": [
+              "The bats postponed their nightly departure until starlight appeared.",
+              "The bats ignored the light cue and followed their normal route.",
+              "The bats shifted their flight direction to match the altered angle.",
+              "The bats landed immediately to hunt insects near the horizon."
+            ],
+            "choices_ja": [
+              "コウモリは星明かりが現れるまで夜の出発を延期した。",
+              "コウモリは光の手がかりを無視して通常の経路をたどった。",
+              "コウモリは変化させられた角度に合わせて飛行方向をずらした。",
+              "コウモリは地平線付近で昆虫を捕るため直ちに着陸した。"
+            ],
+            "answer": 3,
+            "explanation": "人為的に偏光角を回転させると、コウモリは操作された角度と正確に同じだけ進路をずらして飛んだ（flew off course by the exact angle of the manipulation）。3が正解。",
+            "key_vocab": [
+              {
+                "en": "polarized light",
+                "ja": "偏光",
+                "pos": "名詞"
+              },
+              {
+                "en": "off course",
+                "ja": "進路を外れて",
+                "pos": "副詞句"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "The Rise of Public Libraries of Things",
+        "speaker_gender": "male",
+        "passage": "Most households own dozens of costly tools—from power drills and carpet steamers to camping tents—that sit idle in storage closets for ninety-nine percent of the year. To reduce needless consumer spending and curb resource extraction, hundreds of municipalities across Europe and North America have launched 'Libraries of Things.' Operating alongside traditional book collections or inside community workshops, these lending hubs allow residents to check out sewing machines, thermal leak detectors, and gardening equipment for a modest weekly fee or free with a library card. Beyond saving families money, sharing durable equipment lowers municipal waste because organizers purchase heavy-duty commercial models designed for easy repair rather than disposable budget gadgets. Early impact audits in London indicate that a single shared pressure washer can replace more than twenty privately owned units, fostering both neighborhood resilience and practical circular-economy habits.",
+        "passage_ja": "大半の家庭には、電動ドリルやカーペットスチーマーからキャンプ用テントに至るまで、1年の99％は押し入れで眠っている高価な道具が何十個もある。不要な消費支出を減らし資源採掘を抑えるため、欧米の何百もの自治体が「モノの図書館（Libraries of Things）」を立ち上げている。従来の蔵書と並んで、あるいは地域工房の中で運営されるこれらの貸出拠点では、住民が図書館カードで無料またはわずかな週間料金でミシン、断熱診断カメラ、園芸機器などを借りられる。家計を節約できるだけでなく、運営側が使い捨ての安価な製品ではなく修理しやすい業務用高耐久モデルを購入するため、自治体の廃棄物削減にもつながる。ロンドンでの初期効果監査によれば、共有高圧洗浄機1台で個人所有の20台以上を代替でき、地域の回復力と実践的な循環型経済の習慣の双方を育んでいる。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why do 'Libraries of Things' help reduce municipal waste compared with individual ownership?",
+            "question_ja": "「モノの図書館」が個人所有に比べて自治体の廃棄物削減に役立つのはなぜか。",
+            "choices": [
+              "Borrowers must donate an old appliance before receiving a library card.",
+              "The centers invest in sturdy, repairable commercial tools rather than cheap disposable ones.",
+              "Municipal workshops recycle broken plastic gadgets into library shelving.",
+              "Residents are prohibited from buying power tools at local hardware stores."
+            ],
+            "choices_ja": [
+              "利用者は図書館カードを受け取る前に古い家電を寄付しなければならないから。",
+              "運営拠点が安価な使い捨て品ではなく丈夫で修理可能な業務用工具を導入するから。",
+              "地域の工房が壊れたプラスチック製品を図書館の棚にリサイクルするから。",
+              "住民が地元の金物店で電動工具を買うことが禁じられているから。"
+            ],
+            "answer": 2,
+            "explanation": "運営側が安価な使い捨て品ではなく修理しやすい高耐久の業務用モデルを購入する（purchase heavy-duty commercial models designed for easy repair rather than disposable budget gadgets）ため廃棄物が減る。2が正解。",
+            "key_vocab": [
+              {
+                "en": "sit idle",
+                "ja": "使われずに眠っている",
+                "pos": "動詞句"
+              },
+              {
+                "en": "heavy-duty",
+                "ja": "高耐久の、業務用の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What did the London audit report about a shared pressure washer?",
+            "question_ja": "ロンドンの監査は共有の高圧洗浄機について何を報告したか。",
+            "choices": [
+              "It required costly repairs every two weeks due to heavy borrowing.",
+              "It generated enough weekly rental revenue to fund book purchases.",
+              "It remained borrowed for ninety-nine percent of the winter season.",
+              "One shared unit can eliminate the need for over twenty private ones."
+            ],
+            "choices_ja": [
+              "頻繁な貸出のため2週間ごとに高額な修理が必要だった。",
+              "書籍購入費を賄えるだけの週間レンタル収入を生み出した。",
+              "冬季の99％の期間中ずっと貸し出されていた。",
+              "1台の共有機で20台以上の個人所有機の必要性をなくせる。"
+            ],
+            "answer": 4,
+            "explanation": "共有の高圧洗浄機1台で20台以上の個人所有機を代替できる（replace more than twenty privately owned units）と報告されている。4が正解。",
+            "key_vocab": [
+              {
+                "en": "pressure washer",
+                "ja": "高圧洗浄機",
+                "pos": "名詞"
+              },
+              {
+                "en": "foster",
+                "ja": "育む、促進する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Why Handwriting Aids Conceptual Memory",
+        "speaker_gender": "female",
+        "passage": "In lecture halls around the world, the steady clatter of laptop keyboards has largely replaced the scratch of pens on notebooks. Because most university students type far faster than they write by hand, laptops allow them to record lectures almost word for word. Yet cognitive psychology experiments led by Pam Mueller and Daniel Oppenheimer revealed a counterintuitive trade-off. When students were tested on conceptual synthesis questions—requiring them to connect ideas rather than recall isolated dates—those who took handwritten notes consistently outperformed laptop users, even when both groups had time to review before the exam. Researchers concluded that typing encourages mindless verbatim transcription, whereas the slower physical pace of handwriting forces learners to listen selectively, compress complex explanations, and reframe arguments in their own words, deepening neural encoding.",
+        "passage_ja": "世界中の講義室で、ノートパソコンのキーボードを叩く絶え間ない音が、ノートにペンを走らせる音にほぼ取って代わった。大半の大学生は手書きよりはるかに速くタイプできるため、ノートパソコンを使えば講義を一語一句ほぼそのまま記録できる。しかしパム・ミュラーとダニエル・オッペンハイマーが率いた認知心理学実験は、直感に反するトレードオフを明らかにした。断片的な日付の暗記ではなく概念の統合を問う問題でテストしたところ、試験前に復習時間があった場合でも、手書きノートを取った学生の方が一貫してパソコン利用者より高得点を収めたのである。研究者らは、タイピングは思考を伴わない逐語的書き写しを促す一方、手書きの遅い物理的ペースは学習者に選択的に聴き、複雑な説明を圧縮し、自分の言葉で議論を再構成することを強いるため、神経的な記憶符号化が深まると結論づけた。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "On which type of test question did handwritten note-takers clearly surpass laptop users?",
+            "question_ja": "手書きでノートを取った学生がノートパソコン利用者を明確に上回ったのはどの種の試験問題だったか。",
+            "choices": [
+              "Questions requiring students to integrate and connect broader concepts",
+              "Multiple-choice quizzes focused strictly on historical dates and names",
+              "Speed-typing exercises administered immediately after a lecture",
+              "Open-book essays allowing students to search verbatim transcripts"
+            ],
+            "choices_ja": [
+              "より広い概念を統合し結びつけることを求める問題",
+              "歴史上の日付や人名のみに絞った多肢選択クイズ",
+              "講義直後に実施された速記タイピング演習",
+              "逐語記録を検索できる資料持ち込み可のエッセイ"
+            ],
+            "answer": 1,
+            "explanation": "断片的な日付の暗記ではなくアイデアを結びつける概念統合問題（conceptual synthesis questions）で手書き組が一貫して上回った。1が正解。",
+            "key_vocab": [
+              {
+                "en": "counterintuitive",
+                "ja": "直感に反する",
+                "pos": "形容詞"
+              },
+              {
+                "en": "verbatim",
+                "ja": "逐語的な、一字一句そのままの",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "According to the researchers, why does slower handwriting strengthen learning?",
+            "question_ja": "研究者らによれば、手書きの遅さが学習を強化するのはなぜか。",
+            "choices": [
+              "It prevents students from becoming distracted by online messages.",
+              "It lets learners copy professors' exact phrasing without missing words.",
+              "It compels students to summarize and rephrase ideas actively while listening.",
+              "It allows handwritten pages to be reviewed more rapidly before exams."
+            ],
+            "choices_ja": [
+              "オンラインメッセージに気を取られるのを防ぐから。",
+              "教授の正確な言い回しを漏らさず書き写せるから。",
+              "聴きながら考えを能動的に要約・言い換えすることを強いるから。",
+              "試験前に手書きのページをより速く見直せるから。"
+            ],
+            "answer": 3,
+            "explanation": "手書きの遅いペースが選択的傾聴、複雑な説明の圧縮、自分の言葉での再構成（compress complex explanations, and reframe arguments in their own words）を強いるためである。3が正解。",
+            "key_vocab": [
+              {
+                "en": "reframe",
+                "ja": "再構成する、言い換える",
+                "pos": "動詞"
+              },
+              {
+                "en": "encoding",
+                "ja": "（記憶の）符号化",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Restoring Peatlands to Slow Climate Change",
+        "speaker_gender": "male",
+        "passage": "Although soggy peat bogs occupy barely three percent of Earth's land surface, they store twice as much carbon as all the world's forests combined. This remarkable capacity occurs because waterlogged, oxygen-poor soils prevent dead mosses and reeds from decaying completely, locking carbon safely underground for millennia. Over the past century, however, millions of hectares of peatland across Northern Europe and Southeast Asia were drained through artificial ditches to create farmland and forestry plots. Once exposed to air, dry peat decomposes rapidly and releases massive plumes of carbon dioxide while becoming dangerously prone to smoldering underground wildfires. Today, ecological engineers are reversing this damage with a surprisingly low-tech remedy called rewetting: blocking drainage ditches with timber dams so water tables rise back to the surface, halting emissions and reviving rare wetland bird habitats.",
+        "passage_ja": "ぬかるんだ泥炭湿原（ピートランド）は地球の陸地面積のわずか3％を占めるにすぎないが、世界中のすべての森林を合わせた2倍もの炭素を貯蔵している。この驚異的な能力が生じるのは、水に浸かり酸素の乏しい土壌が枯れたコケやヨシの完全分解を防ぎ、何千年もの間炭素を地下に安全に閉じ込めるからである。しかし過去1世紀の間に、北欧や東南アジアの何百万ヘクタールもの泥炭地が農地や林業用地を造成するために人工排水溝で乾燥させられた。空気にさらされると乾いた泥炭は急速に分解して膨大な二酸化炭素を放出するとともに、くすぶり続ける地中火災を起こしやすい危険な状態になる。現在、生態工学技術者たちは「再湿潤化」と呼ばれる驚くほどローテクな手法でこの被害を逆転させつつある。木製堰で排水溝を塞いで地下水位を地表近くまで戻し、排出を止めて希少な湿地鳥類の生息地を復活させているのだ。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What enables natural peat bogs to store vast amounts of carbon for thousands of years?",
+            "question_ja": "自然の泥炭湿原が何千年もの間膨大な炭素を蓄えられる要因は何か。",
+            "choices": [
+              "Rapidly growing mosses absorb carbon twice as fast as tropical trees.",
+              "Waterlogged, low-oxygen soil stops dead plant matter from fully decomposing.",
+              "Underground mineral layers convert fallen reeds into solid limestone.",
+              "Frequent surface fires seal carbon deep beneath layers of volcanic ash."
+            ],
+            "choices_ja": [
+              "急速に成長するコケが熱帯樹木の2倍の速さで炭素を吸収するから。",
+              "水に浸かった低酸素土壌が枯死植物の完全分解を防ぐから。",
+              "地下の鉱物層が倒れたヨシを固体の石灰岩へ変換するから。",
+              "頻繁な地表火災が火山灰層の下深くに炭素を封じ込めるから。"
+            ],
+            "answer": 2,
+            "explanation": "水に浸かり酸素の乏しい土壌が枯れたコケやヨシの完全分解を防ぐ（waterlogged, oxygen-poor soils prevent dead mosses and reeds from decaying completely）ため炭素が長期貯蔵される。2が正解。",
+            "key_vocab": [
+              {
+                "en": "waterlogged",
+                "ja": "水に浸かった、浸水した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "smoldering",
+                "ja": "くすぶっている",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How does the restoration technique known as 'rewetting' work?",
+            "question_ja": "「再湿潤化（rewetting）」と呼ばれる再生手法はどのように機能するか。",
+            "choices": [
+              "By planting commercial timber trees along existing agricultural ditches",
+              "By pumping desalinated seawater into dry coastal forestry plots",
+              "By spraying flame-retardant foam over underground peat fires",
+              "By damming artificial drainage channels so groundwater returns to the surface"
+            ],
+            "choices_ja": [
+              "既存の農業排水溝に沿って商業用木材樹木を植えることで",
+              "乾燥した沿岸林業地へ淡水化海水を汲み上げることで",
+              "地下の泥炭火災の上から難燃性泡剤を散布することで",
+              "人工排水路を堰き止めて地下水位を地表近くまで戻すことで"
+            ],
+            "answer": 4,
+            "explanation": "木製堰で排水溝を塞いで地下水位を地表まで戻す（blocking drainage ditches with timber dams so water tables rise back to the surface）手法。4が正解。",
+            "key_vocab": [
+              {
+                "en": "water table",
+                "ja": "地下水面、地下水位",
+                "pos": "名詞"
+              },
+              {
+                "en": "remedy",
+                "ja": "解決策、修復法",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are flying home from a business trip with one carry-on suitcase and a laptop backpack. You also bought a large bottle of olive oil at a downtown market, which is over the liquid limit for cabin bags, so you must check your suitcase. You listen to the airport check-in announcement.",
+        "situation_ja": "あなたは出張からの帰国便に乗るところで、機内持ち込みサイズのスーツケース1個とノートパソコン用リュックを持っています。市内の市場で機内持ち込み液体制限を超える大きなオリーブオイル瓶を買ったため、スーツケースを預ける必要があります。空港チェックインエリアの放送を聞きます。",
+        "question": "What should you do first?",
+        "question_ja": "あなたは最初に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Attention, Pacific Air passengers departing from Terminal Two. Passengers traveling exclusively with carry-on baggage who already hold mobile boarding passes may proceed directly to Security Gate C. If you have any luggage to check—including bags containing liquids over one hundred milliliters—please first print a self-service bag tag at any blue kiosk in Zone B, attach it securely to your handle, and then drop your suitcase at Counter Twelve. Please remember to remove all lithium-ion power banks and laptop computers from checked luggage before tagging, as those items must stay with you in the cabin. Counter Twelve closes strictly forty-five minutes before departure.",
+        "announcement_ja": "第2ターミナルから出発されるパシフィック航空のお客様にお知らせいたします。モバイル搭乗券をすでにお持ちで機内持ち込み手荷物のみのお客様は、そのまま保安検査場Cへお進みください。100ミリリットルを超える液体物が入ったバッグを含めお預け手荷物があるお客様は、まずゾーンBの青いキオスク端末でセルフサービスの手荷物タグを印刷し、ハンドルにしっかり取り付けたうえで12番カウンターへお預けください。なお、リチウムイオンモバイルバッテリーやノートパソコンは機内にお持ち込みいただく必要があるため、タグ付け前にお預け荷物から必ず取り出してください。12番カウンターは出発45分前に厳密に締め切られます。",
+        "choices": [
+          "Go directly to Security Gate C with your mobile boarding pass",
+          "Print a self-service baggage tag at a blue kiosk in Zone B",
+          "Place your laptop backpack inside the suitcase at Counter Twelve",
+          "Pack the olive oil inside your backpack to carry into the cabin"
+        ],
+        "choices_ja": [
+          "モバイル搭乗券を持って直接保安検査場Cへ進む",
+          "ゾーンBの青いキオスク端末でセルフサービス手荷物タグを印刷する",
+          "12番カウンターでノートパソコン用リュックをスーツケースに入れる",
+          "オリーブオイルをリュックに詰めて機内へ持ち込む"
+        ],
+        "answer": 2,
+        "explanation": "100ml超の液体物入りのスーツケースを預ける必要があるため、まずゾーンBの青いキオスク端末で手荷物タグを印刷する（first print a self-service bag tag at any blue kiosk in Zone B）のが最初の行動。2が正解。",
+        "key_vocab": [
+          {
+            "en": "kiosk",
+            "ja": "自動手続き端末、キオスク",
+            "pos": "名詞"
+          },
+          {
+            "en": "cabin",
+            "ja": "客室、機内",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "Your smartphone battery drains rapidly, so you want to have it replaced under the city's subsidized repair-voucher program. You have already printed your resident voucher, and you call an authorized repair workshop to find out when to bring your phone.",
+        "situation_ja": "スマートフォンのバッテリー消耗が早いため、市の補助金付き修理バウチャー制度を利用して交換してもらいたいと考えています。住民向けバウチャーはすでに印刷済みで、いつ端末を持ち込めばよいか確認するため認定修理工房へ電話します。",
+        "question": "When is the earliest time you can get same-day battery replacement using your voucher?",
+        "question_ja": "バウチャーを使って即日バッテリー交換を受けられる最も早い時間帯はいつですか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling GreenFix Electronics Workshop. Walk-in screen and battery repairs are welcome Monday through Friday from nine a.m. to six p.m., and Saturday mornings until one p.m. However, please note that municipal repair vouchers require verification by our certified voucher administrator, who is on duty only Tuesday through Friday between ten a.m. and four p.m. Also, to qualify for same-day battery installation, devices must be checked in at least ninety minutes before the administrator finishes at four p.m. Be sure to back up your photos beforehand and bring photo identification matching the name on your printed voucher.",
+        "announcement_ja": "グリーンフィックス電子機器工房へお電話ありがとうございます。予約なしの画面およびバッテリー修理は月曜から金曜の午前9時から午後6時、土曜は午後1時まで受け付けています。ただし、市の修理バウチャーをご利用の場合は認定バウチャー管理者の確認が必要となり、管理者の勤務時間は火曜から金曜の午前10時から午後4時までのみとなっております。また、即日バッテリー交換の対象となるには、管理者の業務終了である午後4時の少なくとも90分前までに端末をお預けいただく必要があります。事前に写真をバックアップし、印刷したバウチャーの氏名と一致する顔写真付き身分証明書をご持参ください。",
+        "choices": [
+          "Monday morning at nine o'clock",
+          "Friday afternoon at three o'clock",
+          "Tuesday morning at ten o'clock",
+          "Saturday morning before one o'clock"
+        ],
+        "choices_ja": [
+          "月曜日の午前9時",
+          "金曜日の午後3時",
+          "火曜日の午前10時",
+          "土曜日の午後1時前"
+        ],
+        "answer": 3,
+        "explanation": "市の修理バウチャー処理を行う管理者は火曜〜金曜の午前10時〜午後4時のみ勤務（月・土は不可）。また金曜午後3時は午後4時の90分前（午後2時半）を過ぎているため即日不可。最も早いのは火曜午前10時。3が正解。",
+        "key_vocab": [
+          {
+            "en": "walk-in",
+            "ja": "予約なしの来店",
+            "pos": "形容詞"
+          },
+          {
+            "en": "subsidized",
+            "ja": "補助金付きの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are a citizen observer planning to speak during the public comment period at tonight's City Transportation Board meeting regarding a proposed downtown bus lane. You arrive at City Hall at six-fifteen and listen to the lobby announcement.",
+        "situation_ja": "あなたは今夜の市交通委員会で提案されている都心バス専用車線について、市民意見陳述枠で発言を予定している傍聴市民です。午後6時15分に市庁舎へ到着し、ロビーの案内放送を聞きます。",
+        "question": "What must you do before six-thirty?",
+        "question_ja": "午後6時30分までに何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Good evening, visitors to City Hall. Tonight's Transportation Board hearing will begin promptly at seven p.m. in Council Chamber B on the fourth floor. General spectators who only wish to observe may enter the gallery at any point without registering. However, residents planning to deliver a three-minute oral statement during the public comment period must sign the speaker roster at the second-floor clerk's window no later than six-thirty p.m. and indicate which agenda item they wish to address. Written comments may be deposited in the drop box outside Chamber B until nine p.m. Please remember that poster boards and banners are not permitted inside the chamber.",
+        "announcement_ja": "市庁舎へお越しの皆様、こんばんは。今夜の交通委員会公聴会は4階のB議場で午後7時ちょうどに開会いたします。傍聴のみを希望される一般見学者は登録なしでいつでも傍聴席へご入場いただけます。ただし、市民意見陳述枠で3分間の口頭発言を予定されている住民の方は、午後6時30分までに2階書記窓口で発言者名簿に署名し、どの議題について発言したいかを明記していただく必要があります。書面意見は午後9時までB議場外の投函箱に提出できます。なお、議場内へのプラカードや横断幕の持ち込みは禁止されております。",
+        "choices": [
+          "Sign the speaker list at the second-floor clerk's window",
+          "Deposit a written copy of your speech outside Chamber B",
+          "Take a seat in the fourth-floor spectator gallery",
+          "Submit your poster board for inspection at the lobby desk"
+        ],
+        "choices_ja": [
+          "2階の書記窓口で発言者名簿に署名する",
+          "B議場外の投函箱に演説の書面コピーを提出する",
+          "4階の傍聴席に着席する",
+          "ロビー受付でプラカードの事前検査を受ける"
+        ],
+        "answer": 1,
+        "explanation": "口頭発言を希望する住民は午後6時30分までに2階書記窓口で発言者名簿に署名し議題を指定する必要がある（sign the speaker roster at the second-floor clerk's window no later than six-thirty p.m.）。1が正解。",
+        "key_vocab": [
+          {
+            "en": "roster",
+            "ja": "名簿、登録表",
+            "pos": "名詞"
+          },
+          {
+            "en": "agenda item",
+            "ja": "議題項目",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a university student visiting a geological museum with your younger brother, who is twelve years old. You want to see both the permanent Volcanoes of the Pacific hall and the special Ice-Core Climate exhibition, and you want to pay the lowest total price. You listen to the ticket-booth recording.",
+        "situation_ja": "あなたは大学生で、12歳の弟と一緒に地質学博物館を訪れています。常設展「太平洋の火山」と特別展「氷床コアと気候」の両方を見たいと考えており、合計料金を最も安く抑えたいと思っています。チケット売り場の録音案内を聞きます。",
+        "question": "How can you minimize your admission cost today?",
+        "question_ja": "今日の入館料を最小限に抑えるにはどうすればよいですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the National Earth Science Museum. Admission to all permanent galleries, including Volcanoes of the Pacific, is sixteen dollars for adults, ten dollars for university students with valid ID, and free for visitors aged twelve and under. Tickets to the special Ice-Core Climate exhibition normally cost an extra twelve dollars for adults and students, and six dollars for children. However, every Thursday after three p.m., combo passes covering both permanent halls and the special exhibition are discounted to fourteen dollars for students, while visitors twelve and under enter the special exhibition completely free when accompanied by a ticketed adult or student. Audio guides are an optional four dollars.",
+        "announcement_ja": "国立地球科学博物館へようこそ。「太平洋の火山」を含む全常設展示室の入館料は大人16ドル、有効な学生証をお持ちの大学生10ドル、12歳以下は無料です。特別展「氷床コアと気候」のチケットは通常、大人・学生が追加12ドル、子ども6ドルです。ただし毎週木曜日の午後3時以降は、常設展と特別展の両方を含むコンボパスが学生14ドルに割引され、12歳以下の来館者はチケットを持つ大人または学生の同伴があれば特別展も完全無料となります。音声ガイドは任意で4ドルです。",
+        "choices": [
+          "Buy separate permanent and special-exhibition tickets before three p.m.",
+          "Purchase an adult ticket so your brother receives a free audio guide",
+          "Enter after three p.m. on Thursday with a student combo pass",
+          "Visit only the permanent hall today and return alone for the special exhibit"
+        ],
+        "choices_ja": [
+          "午後3時前に常設展と特別展のチケットを別々に買う",
+          "弟が無料音声ガイドをもらえるよう大人チケットを買う",
+          "木曜の午後3時以降に学生用コンボパスで入館する",
+          "今日は常設展だけを見て特別展には後日1人で戻る"
+        ],
+        "answer": 3,
+        "explanation": "木曜午後3時以降なら学生コンボパスが14ドル（通常22ドル）になり、さらに12歳の弟はチケットを持つ学生同伴で特別展も完全無料（通常6ドル）となるため合計14ドルで最安。3が正解。",
+        "key_vocab": [
+          {
+            "en": "combo pass",
+            "ja": "セット券、共通パス",
+            "pos": "名詞"
+          },
+          {
+            "en": "accompanied by",
+            "ja": "〜に同伴されて",
+            "pos": "過去分詞句"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "Your company is migrating all staff email accounts to a new encrypted server this weekend. You have already backed up your inbox, and you plan to work from home on Monday morning. You listen to an IT department voicemail sent to all employees.",
+        "situation_ja": "あなたの会社は今週末、全社員のメールアカウントを新しい暗号化サーバーへ移行します。受信トレイのバックアップはすでに済ませており、月曜朝は在宅勤務の予定です。IT部門から全社員宛てに届いた留守電メッセージを聞きます。",
+        "question": "What must you do on Monday morning to access your email from home?",
+        "question_ja": "月曜朝に自宅からメールへアクセスするには何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Hello everyone, this is Nadia from Corporate IT. Our encrypted mail migration begins Saturday at eight p.m. and concludes Sunday at six p.m. During that twenty-two-hour window, outgoing and incoming mail will pause automatically, though no messages will be lost. On Monday morning, employees logging in from office desktops will connect seamlessly without changing any settings. However, anyone working remotely on a laptop or smartphone must first uninstall the legacy mail client, download SecureMail version four from the company software portal, and enter a one-time six-digit verification code sent via text message. Help-desk engineers will be online from seven a.m. Monday if you run into trouble.",
+        "announcement_ja": "皆さんこんにちは、コーポレートIT部のナディアです。暗号化メール移行は土曜午後8時に始まり、日曜午後6時に完了します。この22時間の間、メール送受信は自動停止しますがメッセージが失われることはありません。月曜朝、オフィスのデスクトップPCからログインする社員は設定変更なしで円滑に接続できます。ただし、ノートパソコンやスマートフォンでリモート勤務する方は、まず旧メールクライアントをアンインストールし、社内ソフトウェアポータルからセキュアメール第4版をダウンロードして、SMSで届く6桁のワンタイム認証コードを入力する必要があります。問題があれば月曜午前7時からヘルプデスク担当者がオンライン待機しています。",
+        "choices": [
+          "Connect directly using your existing mail client without changing settings",
+          "Call the IT help desk on Sunday evening to restore paused messages",
+          "Back up your inbox a second time before seven a.m. on Monday",
+          "Replace the old mail app with SecureMail version four and enter a text code"
+        ],
+        "choices_ja": [
+          "設定を変更せずに既存のメールクライアントでそのまま接続する",
+          "停止中のメッセージを復元するため日曜夕方にITヘルプデスクへ電話する",
+          "月曜午前7時前に受信トレイを再度バックアップする",
+          "旧メールアプリをセキュアメール第4版に入れ替えSMSコードを入力する"
+        ],
+        "answer": 4,
+        "explanation": "リモート勤務者は月曜朝に旧メールクライアントをアンインストールし、SecureMail第4版をダウンロードしてSMSの6桁ワンタイム認証コードを入力する必要がある。4が正解。",
+        "key_vocab": [
+          {
+            "en": "legacy",
+            "ja": "旧式の、従来の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "verification code",
+            "ja": "認証コード",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

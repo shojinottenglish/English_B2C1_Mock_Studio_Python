@@ -1,0 +1,2334 @@
+{
+  "exam_id": "exam_23",
+  "exam_number": 23,
+  "title": "第23回 大学中級レベル英語 模擬試験",
+  "theme_tag": "エコツアーの功罪・中央銀行デジタル通貨（CBDC）・記憶の変容と目撃証言・極限環境微生物の産業応用",
+  "difficulty": "本番実戦",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Emergency coordinators warned that fallen power lines and washed-out mountain bridges would severely (   ) the delivery of medical supplies to isolated coastal towns.",
+        "choices": [
+          "impede",
+          "expedite",
+          "acclaim",
+          "subsidize"
+        ],
+        "answer": 1,
+        "translation": "緊急対策調整官たちは、倒れた送電線や流失した山間部の橋によって、孤立した沿岸の町への医療物資輸送が深刻に妨げられるだろうと警告した。",
+        "explanation": "impede は「〜を妨げる、遅らせる」。倒木や橋の流失で物資輸送が阻害される文脈に最適。expedite（促進する）は逆の意味、acclaim（称賛する）、subsidize（補助金を出す）は不適。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、遅らせる",
+            "pos": "動詞"
+          },
+          {
+            "en": "washed-out",
+            "ja": "洪水で流失した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "During the witness interview, the detective avoided asking leading questions that might inadvertently (   ) inaccurate memories from the startled bystander.",
+        "choices": [
+          "repel",
+          "elicit",
+          "dissolve",
+          "omit"
+        ],
+        "answer": 2,
+        "translation": "目撃者への聴取の際、刑事は驚いた居合わせ人から不正確な記憶をうっかり引き出しかねない誘導尋問を避けた。",
+        "explanation": "elicit は「（反応・情報・記憶・証言など）を引き出す」。目撃者から記憶を引き出す文脈にぴったり。repel（撃退する）、dissolve（溶かす、解散する）、omit（省略する）は不適。",
+        "key_vocab": [
+          {
+            "en": "elicit",
+            "ja": "引き出す",
+            "pos": "動詞"
+          },
+          {
+            "en": "leading question",
+            "ja": "誘導尋問",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "After consecutive droughts lowered reservoir levels to historic minimums, regional water authorities moved to (   ) daytime lawn irrigation and ornamental fountain operations.",
+        "choices": [
+          "amplify",
+          "prolong",
+          "curtail",
+          "revive"
+        ],
+        "answer": 3,
+        "translation": "連続する干ばつで貯水池の水位が過去最低まで下がったため、地域水道当局は日中の芝生散水と装飾用噴水の稼働を制限・削減する措置に出た。",
+        "explanation": "curtail は「（支出・権利・活動など）を削減する、制限する」。渇水時に不要不急の水利用を抑える文脈に最適。amplify（増幅する）、prolong（延長する）、revive（復活させる）は文意と逆。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "削減する、制限する",
+            "pos": "動詞"
+          },
+          {
+            "en": "ornamental",
+            "ja": "装飾用の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Before pharmaceutical regulators accept a breakthrough clinical study, independent laboratories must successfully (   ) the original team's findings under identical conditions.",
+        "choices": [
+          "fabricate",
+          "refute",
+          "relinquish",
+          "replicate"
+        ],
+        "answer": 4,
+        "translation": "医薬品規制当局が画期的な臨床研究を承認する前に、独立した研究所が同一条件下で元の研究チームの成果を再現できなければならない。",
+        "explanation": "replicate は「（実験・結果など）を再現する、複製する」。科学研究の再現性確認を表す定番動詞。fabricate（捏造する）、refute（論破する）、relinquish（放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "replicate",
+            "ja": "再現する、複製する",
+            "pos": "動詞"
+          },
+          {
+            "en": "clinical study",
+            "ja": "臨床研究",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "The investigative journalist gathered customs manifests and satellite images to (   ) her report alleging unlawful logging inside the protected rainforest.",
+        "choices": [
+          "substantiate",
+          "circumvent",
+          "jeopardize",
+          "alienate"
+        ],
+        "answer": 1,
+        "translation": "その調査報道記者は、保護熱帯雨林内での違法伐採を告発する記事を裏づけるため、税関積荷目録と衛星画像を収集した。",
+        "explanation": "substantiate は「（主張・報告・疑惑など）を証拠で裏づける、実証する」。記事の告発内容を客観資料で立証する文脈に最適。circumvent（回避する）、jeopardize（危険にさらす）、alienate（疎外する）は不適。",
+        "key_vocab": [
+          {
+            "en": "substantiate",
+            "ja": "実証する、証拠で裏づける",
+            "pos": "動詞"
+          },
+          {
+            "en": "manifest",
+            "ja": "積荷目録",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Many retail merchants remain reluctant to accept unbacked cryptocurrencies as payment because their extreme price (   ) can erase thin profit margins within hours.",
+        "choices": [
+          "tranquility",
+          "volatility",
+          "conformity",
+          "proximity"
+        ],
+        "answer": 2,
+        "translation": "多くの小売業者は、極端な価格変動性が数時間のうちに薄い利益率を消し去りかねないため、裏づけのない暗号資産を決済手段として受け入れることに依然消極的である。",
+        "explanation": "volatility は「変動の激しさ、不安定性」。金融・通貨分野で price volatility（価格変動性）として頻出。tranquility（静けさ）、conformity（順応）、proximity（近接）は不適。",
+        "key_vocab": [
+          {
+            "en": "volatility",
+            "ja": "変動性、不安定性",
+            "pos": "名詞"
+          },
+          {
+            "en": "profit margin",
+            "ja": "利益率",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "To safeguard the scientific (   ) of its peer-review process, the medical journal requires every contributor to disclose all corporate consulting ties.",
+        "choices": [
+          "ambiguity",
+          "scarcity",
+          "integrity",
+          "obsolescence"
+        ],
+        "answer": 3,
+        "translation": "査読プロセスの科学的誠実性を守るため、その医学誌はすべての寄稿者に対し企業とのコンサルティング関係をすべて開示することを義務づけている。",
+        "explanation": "integrity は「誠実さ、高潔さ、完全性」。scientific integrity（科学的公正性・誠実性）は学術倫理の重要表現。ambiguity（曖昧さ）、scarcity（不足）、obsolescence（陳腐化）は不適。",
+        "key_vocab": [
+          {
+            "en": "integrity",
+            "ja": "誠実性、完全性",
+            "pos": "名詞"
+          },
+          {
+            "en": "disclose",
+            "ja": "開示する、公表する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Engineers praised the microgrid's remarkable (   ) after it kept hospital generators online throughout a three-day coastal blizzard.",
+        "choices": [
+          "apathy",
+          "fragility",
+          "redundancy",
+          "resilience"
+        ],
+        "answer": 4,
+        "translation": "3日間の沿岸吹雪の間ずっと病院の発電機を稼働させ続けたことを受け、技術者たちはそのマイクログリッドの顕著な回復力・強靭さを称賛した。",
+        "explanation": "resilience は「回復力、強靭さ、しなやかな耐久力」。悪天候下でも機能を維持した電力網の強さを表すのに最適。apathy（無関心）、fragility（脆さ）は逆または不適、redundancy（冗長性）は文意がずれる。",
+        "key_vocab": [
+          {
+            "en": "resilience",
+            "ja": "回復力、強靭さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "microgrid",
+            "ja": "小規模分散型電力網",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "While calibrating the deep-ocean probe, oceanographers detected a surprising thermal (   ) that led them to discover an uncharted hydrothermal vent.",
+        "choices": [
+          "anomaly",
+          "doctrine",
+          "protocol",
+          "precedent"
+        ],
+        "answer": 1,
+        "translation": "深海探査機を較正している最中、海洋学者たちは驚くべき温度異常を検出し、それが未記録の熱水噴出孔の発見につながった。",
+        "explanation": "anomaly は「異常値、変則、異例」。通常の深海水温から外れた温度異常（thermal anomaly）が熱水噴出孔発見の端緒となった文脈に最適。doctrine（教義）、protocol（手順）、precedent（先例）は不適。",
+        "key_vocab": [
+          {
+            "en": "anomaly",
+            "ja": "異常、異例",
+            "pos": "名詞"
+          },
+          {
+            "en": "hydrothermal vent",
+            "ja": "熱水噴出孔",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "By sharing park entrance revenues directly with surrounding villages, conservationists created a strong financial (   ) for residents to deter illegal wildlife poaching.",
+        "choices": [
+          "deterrent",
+          "incentive",
+          "deficit",
+          "sanction"
+        ],
+        "answer": 2,
+        "translation": "国立公園の入園料収入を周辺村落と直接分け合うことで、保全活動家たちは住民が違法な野生動物密猟を抑止する強い経済的動機を生み出した。",
+        "explanation": "incentive は「動機づけ、報奨、インセンティブ」。financial incentive（経済的動機）は環境保全・経済政策の頻出表現。deterrent（抑止力）は「〜をする動機」には合わず、deficit（赤字）、sanction（制裁）も不適。",
+        "key_vocab": [
+          {
+            "en": "incentive",
+            "ja": "動機づけ、インセンティブ",
+            "pos": "名詞"
+          },
+          {
+            "en": "poaching",
+            "ja": "密猟",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Neuroscientists emphasize that human autobiographical memory is far more (   ) than people assume, often incorporating post-event suggestions without conscious awareness.",
+        "choices": [
+          "rigid",
+          "obsolete",
+          "malleable",
+          "unanimous"
+        ],
+        "answer": 3,
+        "translation": "神経科学者たちは、人間の自伝的記憶は人々が思うよりはるかに可変性が高く、意識しないうちに事後の示唆を取り込んでしまうことが多いと強調している。",
+        "explanation": "malleable は「変えやすい、影響を受けやすい、可塑的な」。事後の情報で容易に書き換わる記憶の性質を表すのに最適。rigid（硬直した）は正反対、obsolete（時代遅れの）、unanimous（満場一致の）は不適。",
+        "key_vocab": [
+          {
+            "en": "malleable",
+            "ja": "変えやすい、可塑的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "autobiographical",
+            "ja": "自伝的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Heat-stable enzymes isolated from hot-spring bacteria have become (   ) to modern forensic labs and medical clinics performing rapid DNA amplification.",
+        "choices": [
+          "negligible",
+          "redundant",
+          "arbitrary",
+          "indispensable"
+        ],
+        "answer": 4,
+        "translation": "温泉細菌から単離された耐熱性酵素は、迅速なDNA増幅を行う現代の法医学研究所や医療機関にとって不可欠な存在となっている。",
+        "explanation": "indispensable は「不可欠な、なくてはならない」（indispensable to ...）。PCR検査など現代DNA解析に欠かせない酵素を表す文脈にぴったり。negligible（取るに足らない）、redundant（余分な）、arbitrary（恣意的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "indispensable",
+            "ja": "不可欠な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "isolate",
+            "ja": "単離する、分離する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "The sudden collapse of the Arctic ice shelf triggered an (   ) surge in meltwater discharge that surpassed every historical benchmark on record.",
+        "choices": [
+          "unprecedented",
+          "imperceptible",
+          "intermittent",
+          "unwarranted"
+        ],
+        "answer": 1,
+        "translation": "北極棚氷の突然の崩壊は、記録上のあらゆる歴史的基準を上回る前例のない融解水流出の急増を引き起こした。",
+        "explanation": "unprecedented は「前例のない、空前の」。記録上のあらゆる基準を超えた（surpassed every historical benchmark on record）という後続説明に完全一致。imperceptible（知覚できない）、intermittent（断続的な）、unwarranted（不当な）は不適。",
+        "key_vocab": [
+          {
+            "en": "unprecedented",
+            "ja": "前例のない、空前の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "discharge",
+            "ja": "流出、排出",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "The coastal resort was (   ) marketed as an eco-friendly sanctuary, yet investigators discovered that its untreated wastewater drained straight into a coral lagoon.",
+        "choices": [
+          "reluctantly",
+          "ostensibly",
+          "scarcely",
+          "unanimously"
+        ],
+        "answer": 2,
+        "translation": "その沿岸リゾートは表向きには環境に優しい聖域として売り出されていたが、調査員らは未処理排水がサンゴ礁のラグーンへ直接流れ込んでいることを突き止めた。",
+        "explanation": "ostensibly は「表向きは、うわべは」。実態（未処理排水の垂れ流し）と宣伝文句の乖離を対比する yet 構文に最適。reluctantly（渋々）、scarcely（ほとんど〜ない）、unanimously（満場一致で）は不適。",
+        "key_vocab": [
+          {
+            "en": "ostensibly",
+            "ja": "表向きは、うわべでは",
+            "pos": "副詞"
+          },
+          {
+            "en": "sanctuary",
+            "ja": "保護区、聖域",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Pediatricians cautioned that chronic nighttime exposure to bright digital screens can have a (   ) effect on adolescent melatonin cycles and classroom concentration.",
+        "choices": [
+          "benevolent",
+          "lucrative",
+          "detrimental",
+          "compatible"
+        ],
+        "answer": 3,
+        "translation": "小児科医たちは、夜間に明るいデジタル画面へ慢性的にさらされることが思春期のメラトニン周期や授業中の集中力に有害な影響を及ぼしかねないと警告した。",
+        "explanation": "detrimental は「有害な、悪影響を及ぼす」（detrimental effect on ...）。睡眠ホルモンや集中力への悪影響を述べる文脈に最適。benevolent（慈悲深い）、lucrative（儲かる）、compatible（両立する）は不適。",
+        "key_vocab": [
+          {
+            "en": "detrimental",
+            "ja": "有害な、不利益な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "chronic",
+            "ja": "慢性的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Several Nordic central banks stressed that issuing a public digital currency is meant to complement physical banknotes rather than (   ) cash entirely.",
+        "choices": [
+          "put up with",
+          "catch up with",
+          "come up with",
+          "do away with"
+        ],
+        "answer": 4,
+        "translation": "北欧の複数の中央銀行は、公的デジタル通貨の発行は現金を完全に廃止するためではなく、物理的な紙幣を補完するためのものだと強調した。",
+        "explanation": "do away with ... は「〜を廃止する、なくす」。補完（complement）と対比される完全廃止の文脈に最適。put up with（我慢する）、catch up with（追いつく）、come up with（思いつく）は不適。",
+        "key_vocab": [
+          {
+            "en": "do away with",
+            "ja": "〜を廃止する、なくす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "banknote",
+            "ja": "紙幣",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Economists observed that the long-term success of rural ecotourism cooperatives will largely (   ) whether profits remain within local communities.",
+        "choices": [
+          "hinge on",
+          "ward off",
+          "gloss over",
+          "back down"
+        ],
+        "answer": 1,
+        "translation": "経済学者たちは、農村エコツーリズム協同組合の長期的成功は利益が地域社会内にとどまるかどうかに大きく懸かっていると指摘した。",
+        "explanation": "hinge on ... は「〜次第である、〜に懸かっている」。成功の決定要因（whether profits remain ...）を導く高度な表現。ward off（防ぐ）、gloss over（言い繕う）、back down（引き下がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜次第である、〜に懸かっている",
+            "pos": "句動詞"
+          },
+          {
+            "en": "cooperative",
+            "ja": "協同組合",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Biochemists predict that cold-adapted enzymes discovered in Antarctic microbes could (   ) a new generation of energy-saving industrial detergents.",
+        "choices": [
+          "taper off",
+          "usher in",
+          "fend off",
+          "narrow down"
+        ],
+        "answer": 2,
+        "translation": "生化学者たちは、南極の微生物から発見された低温適応酵素が省エネルギー型工業用洗剤の新時代を切り開く可能性があると予測している。",
+        "explanation": "usher in ... は「（新時代・変化・技術など）の到来を告げる、切り開く」。a new generation of ... との結びつきが極めて自然。taper off（次第に減る）、fend off（かわす）、narrow down（絞り込む）は不適。",
+        "key_vocab": [
+          {
+            "en": "usher in",
+            "ja": "〜の幕を開ける、もたらす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "detergent",
+            "ja": "洗剤",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "The Paradox of Ecotourism in Fragile Ecosystems",
+        "paragraphs": [
+          "Over the past three decades, ecotourism has emerged as one of the fastest-growing segments of the international travel industry. Promoted as a responsible alternative to mass beach resorts, nature-based excursions invite travelers to explore tropical cloud forests, volcanic archipelagos, and wildlife reserves while supporting conservation. In countries such as Costa Rica and Rwanda, carefully managed permit fees from gorilla trekking and canopy walks have funded anti-poaching patrols, financed reforestation, and convinced rural landowners that living ecosystems are far more profitable intact than cleared for pasture. Ideally, ecotourism aligns economic development with ecological stewardship, ( 19 ).",
+          "Yet field ecologists increasingly warn that unrestrained popularity can turn ecotourism into a victim of its own success. When viral social media posts funnel tens of thousands of visitors toward once-remote sanctuaries, even well-intentioned hikers trample delicate alpine flora, compact fragile soils, and disturb breeding birds during critical nesting windows. Moreover, luxury lodges built along park boundaries frequently consume vast quantities of scarce freshwater and rely on diesel generators for air conditioning. Worse still, critics point to widespread 'greenwashing,' in which conventional tour operators affix eco-friendly labels to standard sightseeing packages while ( 20 ).",
+          "Addressing this paradox requires moving beyond voluntary marketing pledges toward enforceable carrying-capacity limits and transparent certification. Several protected reserves—including the Galapagos Islands and parts of Patagonia—now cap daily visitor entries, mandate licensed local guides, and reinvest a fixed percentage of lodging taxes directly into habitat monitoring. Conservation planners emphasize that when local residents exercise genuine decision-making power over tourism revenues and ecological thresholds, nature travel can still ( 21 )."
+        ],
+        "paragraph_translations": [
+          "過去30年間、エコツーリズムは国際旅行産業の中で最も急成長している分野の一つとなった。大規模ビーチリゾートに代わる責任ある選択肢として推進され、自然体験ツアーは旅行者に熱帯雲霧林や火山群島、野生動物保護区を探索しつつ自然保全を支援する機会を提供している。コスタリカやルワンダなどの国々では、ゴリラトレッキングや樹冠ウォークの入域許可料が適切に管理され、密猟監視パトロールの資金源や再植林の財源となり、農村の土地所有者に生態系を牧草地として伐採するより手つかずのまま保つ方がはるかに利益になると納得させてきた。理想的には、エコツーリズムは経済発展と生態系管理を一致させ、（19）のである。",
+          "しかし現場の生態学者たちは、歯止めのない人気がエコツーリズムを自らの成功の犠牲者に変えかねないと警鐘を強めている。SNSの拡散投稿がかつて辺境だった保護区へ何万人もの観光客を送り込むと、善意のハイカーでさえ繊細な高山植物を踏み荒らし、脆い土壌を踏み固め、重要な営巣期の繁殖鳥類を攪乱してしまう。さらに、公園境界沿いに建てられた高級ロッジは乏しい淡水を大量に消費し、空調のためにディーゼル発電機に頼ることが多い。さらに悪いことに、批判派は広範な「グリーンウォッシング」を指摘している。従来の旅行業者が通常の観光パッケージに環境配慮のラベルを貼りながら、（20）のである。",
+          "この逆説に対処するには、自主的な宣伝公約を超えて、拘束力ある環境収容力の上限と透明な認証制度へ移行する必要がある。ガラパゴス諸島やパタゴニアの一部を含む複数の保護区では現在、1日の入域者数に上限を設け、資格を持つ地元ガイドの同行を義務づけ、宿泊税の一定割合を生息地監視に直接再投資している。保全計画担当者たちは、地元住民が観光収益と生態学的限界に対して実質的な意思決定権を行使するとき、自然旅行は依然として（21）と強調している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "turning biodiversity protection into a sustainable local livelihood",
+              "replacing national wildlife reserves with commercial farmland",
+              "discouraging rural landowners from participating in forestry",
+              "eliminating the need for anti-poaching patrols in rainforests"
+            ],
+            "choices_ja": [
+              "生物多様性の保護を持続可能な地域生計へと変えている",
+              "国立野生動物保護区を商業農地へと置き換えている",
+              "農村の土地所有者が林業に参加するのを妨げている",
+              "熱帯雨林における密猟監視パトロールの必要性をなくしている"
+            ],
+            "answer": 1,
+            "explanation": "直前で「経済発展と生態系管理を一致させる（aligns economic development with ecological stewardship）」と述べ、生態系を保った方が利益になる例を挙げているため、「生物多様性の保護を持続可能な地域生計へと変えている」が完全一致。",
+            "key_vocab": [
+              {
+                "en": "stewardship",
+                "ja": "管理責任、保全活動",
+                "pos": "名詞"
+              },
+              {
+                "en": "intact",
+                "ja": "手つかずの、損なわれていない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "funneling all ticket fees to local municipal conservation boards",
+              "refusing to advertise remote ecosystems on social media platforms",
+              "channeling minimal benefits back to either wildlife or local hosts",
+              "limiting group sizes strictly to protect delicate alpine flowers"
+            ],
+            "choices_ja": [
+              "すべての入場料収入を地域の自治体保全委員会へ流している",
+              "SNS上で辺境の生態系を宣伝することを拒否している",
+              "野生動物にも地元受け入れ側にもごくわずかな利益しか還元していない",
+              "繊細な高山植物を守るため団体規模を厳格に制限している"
+            ],
+            "answer": 3,
+            "explanation": "グリーンウォッシング（名ばかりの環境配慮）の実態を説明する箇所。通常ツアーに環境配慮ラベルだけを貼りつつ、「野生動物にも地元受け入れ側にもごくわずかな利益しか還元していない」が論理的に適合する。",
+            "key_vocab": [
+              {
+                "en": "greenwashing",
+                "ja": "見せかけの環境配慮宣伝",
+                "pos": "名詞"
+              },
+              {
+                "en": "trample",
+                "ja": "踏み荒らす",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "expand luxury hotel construction across fragile park interiors",
+              "fulfill its original promise without degrading the habitats it celebrates",
+              "remove visitor caps whenever regional travel demand declines",
+              "operate independently of scientific monitoring or guide licensing"
+            ],
+            "choices_ja": [
+              "脆弱な公園内部全体で高級ホテル建設を拡大する",
+              "称賛する生息地を劣化させることなく本来の約束を果たす",
+              "地域の旅行需要が落ち込むたびに訪問者上限を撤廃する",
+              "科学的監視やガイド資格制度から独立して運営される"
+            ],
+            "answer": 2,
+            "explanation": "入域制限・地元ガイド義務化・住民の意思決定権という解決策を示した結論部。「称賛する生息地を劣化させることなく本来の約束を果たす」が段落の締めくくりに最もふさわしい。",
+            "key_vocab": [
+              {
+                "en": "carrying capacity",
+                "ja": "環境収容力",
+                "pos": "名詞"
+              },
+              {
+                "en": "threshold",
+                "ja": "限界値、閾値（しきいち）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Central Bank Digital Currencies and Monetary Policy",
+        "paragraphs": [
+          "As cash usage declines steadily across advanced economies and private mobile payment networks consolidate market share, more than one hundred central banks worldwide are actively researching or piloting Central Bank Digital Currencies, commonly known as CBDCs. Unlike speculative cryptocurrencies such as Bitcoin, whose values fluctuate wildly without state backing, a retail CBDC represents a direct digital liability of a nation's central bank—essentially an electronic equivalent of sovereign paper currency. By maintaining a public digital payment rail alongside commercial options, monetary authorities hope to ( 22 ).",
+          "Proponents envision several transformative advantages for both everyday households and macroeconomic governance. In nations where millions of rural adults lack traditional checking accounts, smartphone-based central bank wallets could expand financial inclusion at virtually zero transaction cost. Furthermore, programmable settlement networks might allow governments to disburse emergency disaster relief directly to citizens within minutes rather than weeks, while dramatically lowering fees on cross-border remittances sent by migrant workers. Nevertheless, central bankers themselves acknowledge daunting structural risks. If depositors panic during a banking downturn and instantaneously shift savings from private commercial banks into risk-free central bank wallets, ( 23 ).",
+          "Equally contentious are civil-liberties concerns regarding financial surveillance. Physical cash leaves no automatic digital trail, whereas a centralized electronic ledger could theoretically allow state agencies to monitor citizens' everyday purchases or restrict specific transactions. To reconcile public trust with anti-money-laundering rules, pilot programs in Europe and Asia are testing tiered privacy architectures—granting cash-like anonymity for small offline retail payments while applying standard identity verification only to high-value transfers. Whether CBDCs achieve broad public acceptance will ultimately depend on how credibly authorities ( 24 )."
+        ],
+        "paragraph_translations": [
+          "先進国で現金利用が着実に減少し、民間モバイル決済網が市場シェアを集中させるなか、世界中の100以上の中央銀行が中央銀行デジタル通貨（通称CBDC）を積極的に研究または実証実験している。国家の裏づけなく価値が激しく変動するビットコインのような投機的暗号資産とは異なり、リテール型CBDCは国家の中央銀行が直接負うデジタル債務――事実上、法定紙幣の電子版――を意味する。民間決済手段と並んで公的デジタル決済基盤を維持することで、金融当局は（22）ことを望んでいる。",
+          "推進派は、一般家計とマクロ経済運営の双方に複数の革新的利点を見込んでいる。何百万人もの農村部成人が従来の当座預金口座を持たない国々では、スマートフォン基盤の中央銀行ウォレットがほぼ手数料ゼロで金融包摂を広げ得る。さらに、プログラム可能な決済網により、政府は緊急災害支援金を数週間ではなく数分以内に市民へ直接給付できるほか、出稼ぎ労働者が送る国際送金の手数料も劇的に引き下げられる。それにもかかわらず、中央銀行関係者自身も手強い構造的リスクを認めている。銀行危機の際に預金者がパニックを起こし、民間商業銀行から無リスクの中央銀行ウォレットへ瞬時に預金を移せば、（23）。",
+          "同様に議論を呼んでいるのが金融監視をめぐる市民的自由の懸念である。物理的な現金は自動的なデジタル履歴を残さないのに対し、中央集権型の電子台帳は理論上、国家機関が市民の日々の購買を監視したり特定取引を制限したりすることを可能にし得る。市民の信頼とマネーロンダリング対策規則を両立させるため、欧州やアジアの実証実験では段階的プライバシー設計が検証されている。小額のオフライン小売決済には現金同様の匿名性を認めつつ、高額送金にのみ通常の本人確認を適用する仕組みだ。CBDCが広く市民に受け入れられるかどうかは、当局がいかに説得力をもって（24）かに最終的に懸かっている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "preserve public access to sovereign money in an increasingly cashless era",
+              "replace domestic commercial banks with unregulated cryptocurrency exchanges",
+              "discourage mobile payment networks from lowering consumer checkout fees",
+              "eliminate all physical banknotes from circulation within twelve months"
+            ],
+            "choices_ja": [
+              "キャッシュレス化が進む時代でも法定通貨への公的アクセスを守る",
+              "国内の商業銀行を無規制の暗号資産取引所へ置き換える",
+              "モバイル決済網が消費者の決済手数料を引き下げるのを妨げる",
+              "12か月以内にすべての物理的紙幣を流通から排除する"
+            ],
+            "answer": 1,
+            "explanation": "現金利用が減り民間決済が寡占化するなかで公的デジタル決済基盤を維持する狙いは、「キャッシュレス化が進む時代でも法定通貨（sovereign money）への公的アクセスを守る」こと。1が最適。",
+            "key_vocab": [
+              {
+                "en": "sovereign",
+                "ja": "主権国家の、法定の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "consolidate",
+                "ja": "統合する、寡占化する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "commercial lenders could suffer sudden liquidity crises and curb lending",
+              "cross-border remittance fees would automatically fall to zero overnight",
+              "rural households would regain full confidence in private checking accounts",
+              "central banks would lose their authority to issue physical paper currency"
+            ],
+            "choices_ja": [
+              "民間金融機関が突然の流動性危機に陥り融資を絞りかねない",
+              "国際送金手数料が一晩で自動的にゼロへ下がるだろう",
+              "農村家計が民間の当座預金口座に対する完全な信頼を取り戻すだろう",
+              "中央銀行が物理的紙幣を発行する権限を失うだろう"
+            ],
+            "answer": 1,
+            "explanation": "銀行危機時に預金者が民間銀行から無リスクの中央銀行ウォレットへ一斉に資金を移す（デジタル取り付け騒ぎ）帰結として、「民間金融機関が突然の流動性危機に陥り融資を絞りかねない」が的確。",
+            "key_vocab": [
+              {
+                "en": "disburse",
+                "ja": "支給する、支払う",
+                "pos": "動詞"
+              },
+              {
+                "en": "liquidity",
+                "ja": "（金融の）流動性、資金繰り",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "abolish offline retail transactions across regional grocery markets",
+              "guarantee user privacy while protecting financial system stability",
+              "peg sovereign digital wallets directly to volatile cryptocurrency values",
+              "compel every citizen to abandon commercial savings accounts altogether"
+            ],
+            "choices_ja": [
+              "地域の食料品市場全体でオフライン小売取引を廃止する",
+              "金融システムの安定を守りながら利用者のプライバシーを保証する",
+              "法定デジタルウォレットを変動の激しい暗号資産価値に直接連動させる",
+              "すべての市民に民間預金口座の完全放棄を強制する"
+            ],
+            "answer": 2,
+            "explanation": "第2段落の金融システム安定リスクと第3段落のプライバシー懸念の双方を総括する最終文。「金融システムの安定を守りながら利用者のプライバシーを保証する」が文章全体の結論に完全一致。",
+            "key_vocab": [
+              {
+                "en": "tiered",
+                "ja": "段階的な、階層化された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "reconcile",
+                "ja": "両立させる、調和させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Memory Malleability and the Reliability of Eyewitness Testimony",
+        "paragraphs": [
+          "For centuries, courtroom trials treated confident eyewitness testimony as the gold standard of legal proof. Jurors intuitively assume that human memory functions much like a high-definition video recorder: when an observer witnesses a dramatic crime, the event is stored intact and replayed faithfully on the witness stand months later. Yet since the advent of forensic DNA testing in the late twentieth century, legal exonerations have shattered that comforting metaphor. Studies compiled by innocence advocacy projects reveal that mistaken eyewitness identification contributed to roughly seventy percent of wrongful convictions later overturned by genetic evidence.",
+          "Cognitive psychologists led by Elizabeth Loftus began unraveling why sincere, honest witnesses make glaring errors as early as the 1970s. In a classic laboratory experiment, participants watched brief films of automobile collisions before answering questions about vehicle speed. Those asked how fast the cars were traveling when they 'smashed' into each other estimated significantly higher speeds than participants asked how fast the cars moved when they 'hit' one another—and a week later, many in the first group falsely recalled seeing broken glass that never appeared in the footage. Subsequent studies confirmed this 'misinformation effect': every time a memory is retrieved, it becomes temporarily unstable and vulnerable to blending with subtle verbal cues, media reports, or comments from fellow witnesses.",
+          "Equally troubling for justice systems is the phenomenon of 'confidence inflation.' Research demonstrates that a witness's initial uncertainty at a police lineup frequently hardens into unwavering courtroom certainty if an officer inadvertently offers validating remarks such as 'Good, you picked the suspect.' By the time the trial opens, jurors observe an emphatic, composed witness and mistake that rehearsed confidence for objective accuracy—even though psychological data show that confidence measured months after an event correlates poorly with actual correctness.",
+          "Rather than abandoning eyewitness evidence altogether, progressive police departments and courts have adopted science-based procedural reforms. Key measures include conducting 'double-blind' lineups in which the administering officer does not know which individual is the suspect, instructing witnesses explicitly that the perpetrator may not be present, and recording the witness's exact confidence level at the very first identification. Treating human memory like trace physical evidence—valuable yet easily contaminated if mishandled—offers the surest path toward fairer verdicts."
+        ],
+        "paragraph_translations": [
+          "何世紀もの間、法廷審理では自信に満ちた目撃証言が法的証拠の最高基準として扱われてきた。陪審員は直感的に、人間の記憶は高精細ビデオレコーダーのように機能すると考えがちだ。すなわち、目撃者が劇的な犯罪を見た際、出来事はそのまますべて保存され、数か月後の証言台で忠実に再生されると思い込むのである。しかし20世紀後半の法医学DNA鑑定の登場以来、冤罪の無罪確定事例はその安心感のある比喩を打ち砕いた。冤罪救済団体がまとめた調査によれば、後に遺伝的証拠で覆された誤判の約70％に誤った目撃者識別が関与していた。",
+          "エリザベス・ロフタス率いる認知心理学者たちは、早くも1970年代から、誠実で正直な目撃者でさえ明白な誤りを犯す理由を解明し始めた。古典的な実験室実験で、被験者は自動車衝突の短い映像を見た後、車の速度に関する質問に答えた。車同士が「激突した（smashed）」ときの速度を尋ねられた群は、「接触した（hit）」と尋ねられた群より著しく高い速度を推定し、1週間後には前者の多くが映像には一度も映っていなかった割れたガラスを見たと誤って記憶していた。後続研究はこの「誤情報効果」を裏づけた。記憶は想起されるたびに一時的に不安定になり、微妙な言葉の手がかりや報道、他の目撃者の発言と混ざり合いやすくなるのである。",
+          "司法制度にとって同様に厄介なのが「確信度膨張」現象である。研究によれば、警察の面通し時点では曖昧だった目撃者の記憶も、担当官がうっかり「よく見つけました、容疑者を選びましたよ」などと肯定的な言葉をかければ、法廷での揺るぎない確信へと固まってしまうことが多い。公判が開かれる頃には、陪審員は堂々として落ち着いた目撃者を目の当たりにし、その予行演習された確信を客観的正確さと取り違える――出来事の数か月後に測られた確信度は実際の正確さとほとんど相関しないという心理学データがあるにもかかわらず。",
+          "目撃証言を全面的に放棄するのではなく、先進的な警察機関や裁判所は科学に基づく手続き改革を導入してきた。主な措置には、実施担当官自身が誰が容疑者かを知らない「二重盲検」面通しの実施、犯人が列の中にいない可能性を明確に告げること、そして最初の識別時点での目撃者の正確な確信度を記録することが含まれる。人間の記憶を微量物理証拠――貴重だが扱いを誤れば容易に汚染されるもの――のように扱うことこそ、より公正な評決への最も確実な道なのである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What did Elizabeth Loftus's automobile-collision experiment demonstrate?",
+            "question_ja": "エリザベス・ロフタスの自動車衝突実験は何を実証したか。",
+            "choices": [
+              "Witnesses intentionally exaggerate vehicle speeds to assist courtroom prosecutors.",
+              "Subtle wording in post-event questions can alter how people remember an incident.",
+              "High-definition video footage improves witnesses' recall of broken glass after a week.",
+              "Participants accurately remember dramatic accidents even when questioned repeatedly."
+            ],
+            "choices_ja": [
+              "目撃者は法廷の検察官を助けるため意図的に車速を誇張する。",
+              "事後の質問における微妙な言葉遣いが出来事の記憶を書き換え得る。",
+              "高精細映像は1週間後の割れたガラスの記憶精度を高める。",
+              "被験者は繰り返し質問されても劇的な事故を正確に記憶している。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Those asked how fast the cars were traveling when they \"smashed\"... falsely recalled seeing broken glass that never appeared in the footage.'",
+            "explanation": "第2段落のロフタス実験より、smashed か hit かという事後質問のわずかな言葉遣いの違いが推定速度だけでなく存在しない割れたガラスの偽記憶まで生み出した（misinformation effect）。2が正解。",
+            "key_vocab": [
+              {
+                "en": "exoneration",
+                "ja": "無罪確定、潔白の証明",
+                "pos": "名詞"
+              },
+              {
+                "en": "retrieve",
+                "ja": "（記憶を）想起する、取り出す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "According to the third paragraph, what causes 'confidence inflation'?",
+            "question_ja": "第3段落によれば、「確信度膨張」を引き起こす要因は何か。",
+            "choices": [
+              "Positive feedback from officers that reinforces an initially uncertain identification",
+              "Jurors asking detailed questions during the opening week of a criminal trial",
+              "Media reports that contradict a bystander's original description of a crime",
+              "Long intervals between witnessing a crime and seeing forensic DNA results"
+            ],
+            "choices_ja": [
+              "当初は不確かだった識別を強化してしまう担当官からの肯定的反応",
+              "刑事公判の初週に陪審員が詳細な質問をすること",
+              "目撃者の当初の証言と矛盾する報道記事",
+              "犯罪目撃からDNA鑑定結果を見るまでの長い期間"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'a witness's initial uncertainty at a police lineup frequently hardens into unwavering courtroom certainty if an officer inadvertently offers validating remarks'",
+            "explanation": "第3段落より、面通し時点で不確かだった目撃者に対し、担当官がうっかり肯定的な発言（validating remarks）をすることで法廷での揺るぎない確信へ固まってしまう現象。1が正確。",
+            "key_vocab": [
+              {
+                "en": "unwavering",
+                "ja": "揺るぎない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "emphatic",
+                "ja": "断固とした、強調した",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "Why does the author compare human memory to 'trace physical evidence' in the final paragraph?",
+            "question_ja": "最終段落で筆者が人間の記憶を「微量物理証拠」になぞらえているのはなぜか。",
+            "choices": [
+              "Both require advanced genetic laboratories before they can enter a courtroom.",
+              "Both steadily gain reliability when handled by experienced police officers.",
+              "Both are useful for investigations yet easily tainted if proper protocols are ignored.",
+              "Both have largely been replaced by automated surveillance recordings in modern trials."
+            ],
+            "choices_ja": [
+              "どちらも法廷提出前に高度な遺伝子研究所を必要とするから。",
+              "どちらも経験豊富な警察官が扱えば着実に信頼性が増すから。",
+              "どちらも捜査に有用だが適切な手順を怠れば容易に汚染されるから。",
+              "どちらも現代裁判では自動監視録画にほぼ置き換わったから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'Treating human memory like trace physical evidence—valuable yet easily contaminated if mishandled—offers the surest path toward fairer verdicts.'",
+            "explanation": "最終段落の明示的比喩に一致。「貴重だが扱いを誤れば容易に汚染される（valuable yet easily contaminated if mishandled）」点が共通している。3が正解。",
+            "key_vocab": [
+              {
+                "en": "double-blind",
+                "ja": "二重盲検の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "contaminate",
+                "ja": "汚染する、損なう",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Extremophiles and Industrial Biotechnology",
+        "paragraphs": [
+          "Until the late 1960s, biologists generally assumed that complex biochemistry could function only within a narrow envelope of moderate temperatures, neutral acidity, and mild atmospheric pressures. That consensus unraveled when microbiologist Thomas Brock sampled boiling geothermal pools in Yellowstone National Park and isolated Thermus aquaticus, a bacterium thriving cheerfully at seventy degrees Celsius. Since Brock's discovery, expeditions to deep-sea hydrothermal vents, subglacial Antarctic lakes, hypersaline desert flats, and acidic mine runoff have uncovered thousands of so-called extremophiles—microorganisms uniquely engineered by evolution to flourish under conditions immediately lethal to conventional life.",
+          "What allows these resilient microbes to survive where ordinary proteins would unravel or freeze solid? Molecular studies reveal specialized structural adaptations at every cellular level. Heat-loving thermophiles pack their enzymes tightly with extra ionic bonds and hydrophobic cores that prevent unfolding even near the boiling point of water. Conversely, cold-adapted psychrophiles dwelling in polar sea ice synthesize flexible enzymes with looser internal structures, allowing chemical reactions to proceed briskly at subzero temperatures where standard industrial catalysts stall completely. Meanwhile, salt-loving halophiles accumulate protective organic solutes inside their membranes to resist dehydration in saturated brine.",
+          "These evolutionary innovations proved nothing short of revolutionary for modern biotechnology. The most celebrated breakthrough emerged in the 1980s, when biochemists incorporated a heat-stable enzyme from Thermus aquaticus—known as Taq polymerase—into the polymerase chain reaction, or PCR. Because PCR requires repeated heating cycles near ninety-five degrees Celsius to separate DNA strands, earlier methods forced technicians to add fresh enzymes manually after every single cycle. Taq polymerase endured the heat unscathed, automating DNA amplification and enabling everything from rapid infectious-disease diagnostics and forensic profiling to ancestry sequencing.",
+          "Today, industrial engineers are tapping a much broader portfolio of extremophile enzymes—often called 'extremozymes'—to replace energy-intensive and toxic chemical manufacturing processes. Cold-active proteases and lipases harvested from polar marine bacteria now allow household and textile detergents to break down grease and protein stains in cold tap water, slashing laundry electricity consumption across millions of homes. In the mining and recycling sectors, acid-tolerant microbes known as acidophiles are deployed in 'bioleaching,' gently extracting copper, cobalt, and rare metals from low-grade ores and discarded circuit boards without high-temperature smelting or hazardous cyanide baths.",
+          "Despite their vast commercial promise, bringing extremozymes from remote ecosystems to factory floors remains technically challenging. Many newly identified extremophiles refuse to grow inside standard laboratory fermenters, compelling researchers to rely on metagenomics—extracting DNA fragments directly from environmental samples and inserting target enzyme genes into benign host bacteria such as E. coli. Equally pressing are international bioethics debates over benefit sharing: under the Nagoya Protocol, biotechnology firms harvesting genetic resources from geothermal springs or polar waters must ensure that source nations receive fair royalties and scientific partnerships. Handled responsibly, Earth's harshest corners may continue supplying the cleanest tools for twenty-first-century industry."
+        ],
+        "paragraph_translations": [
+          "1960年代後半まで、生物学者たちは複雑な生化学反応は穏やかな温度、中性の酸性度、緩やかな大気圧という狭い範囲内でしか機能しないと一般に考えていた。その通説は、微生物学者トーマス・ブロックがイエローストーン国立公園の沸騰する地熱泉から試料を採取し、摂氏70度で元気に繁殖する細菌「サーマス・アクアティカス」を単離したことで覆された。ブロックの発見以来、深海熱水噴出孔、南極氷底湖、高塩分砂漠平原、強酸性鉱山排水への探検により、従来の生命には即座に致死的な環境で繁栄するよう進化によって独自設計された微生物「極限環境微生物（エクストリーモファイル）」が何千種も見つかっている。",
+          "通常のタンパク質がほどけたり凍りついたりする環境で、これらの強靭な微生物が生存できるのはなぜか。分子研究により、あらゆる細胞レベルでの特殊な構造適応が明らかになっている。高温を好む好熱菌は、余分なイオン結合と疎水性コアで酵素を緻密に固め、水の沸点近くでも立体構造がほどけるのを防いでいる。反対に、極地の海氷に棲む低温適応の好冷菌は内部構造が緩やかで柔軟な酵素を合成し、通常の工業触媒が完全に停止する氷点下でも化学反応を活発に進められる。一方、高塩分を好む好塩菌は飽和塩水での脱水を防ぐため細胞膜内に保護的な有機溶質を蓄積する。",
+          "これらの進化的革新は、現代バイオテクノロジーにまさに革命をもたらした。最も有名な突破口は1980年代、生化学者たちがサーマス・アクアティカス由来の耐熱性酵素「Taqポリメラーゼ」をポリメラーゼ連鎖反応（PCR）に組み込んだことだった。PCRはDNA鎖を分離するため摂氏95度近い加熱サイクルを繰り返す必要があり、それ以前の手法では技術者が毎サイクルごとに新しい酵素を手作業で追加しなければならなかった。Taqポリメラーゼは高温に無傷で耐え、DNA増幅を自動化し、迅速な感染症診断や法医学鑑定から祖先ゲノム解析まであらゆる応用を可能にした。",
+          "今日、工業技術者たちはエネルギー多消費型で有害な化学製造工程を置き換えるため、はるかに幅広い極限環境酵素（しばしば「エクストリーモザイム」と呼ばれる）を活用している。極地海洋細菌から得られた低温活性プロテアーゼやリパーゼにより、家庭用・繊維用洗剤は冷たい水道水でも油脂やタンパク質の汚れを分解でき、何百万世帯もの洗濯電力消費を大幅に削減している。鉱業・リサイクル分野では、酸に強い「好酸菌」が「バイオリーチング」に導入され、高温精錬や有害なシアン化物浴を使わずに低品位鉱石や廃棄電子基板から銅やコバルト、希少金属を穏やかに抽出している。",
+          "その莫大な商業的将来性にもかかわらず、極限環境酵素を辺境生態系から工場現場へ移すことは依然として技術的に難しい。新たに同定された極限環境微生物の多くは標準的な実験室発酵槽では増殖しないため、研究者たちは「メタゲノミクス」――環境試料からDNA断片を直接抽出し、標的酵素の遺伝子を大腸菌のような無害な宿主細菌へ組み込む手法――に頼らざるを得ない。同様に差し迫っているのが利益配分をめぐる国際生命倫理の議論である。名古屋議定書のもと、地熱泉や極地海域から遺伝資源を採取するバイオ企業は、原産国が公正な特許使用料や科学連携を受けられるよう保証しなければならない。責任をもって扱えば、地球で最も過酷な辺境が21世紀産業に最もクリーンな道具を供給し続けるだろう。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "How do enzymes in cold-adapted psychrophiles differ structurally from those in heat-loving thermophiles?",
+            "question_ja": "低温適応の好冷菌の酵素は、高温を好む好熱菌の酵素と構造上どう異なるか。",
+            "choices": [
+              "Psychrophile enzymes are more loosely structured and flexible to stay active below freezing.",
+              "Psychrophile enzymes contain additional ionic bonds that keep them rigid in sea ice.",
+              "Thermophile enzymes dissolve in saturated brine to prevent cellular dehydration.",
+              "Thermophile enzymes rely on organic solutes rather than hydrophobic cores to resist heat."
+            ],
+            "choices_ja": [
+              "好冷菌の酵素は氷点下でも活性を保つため構造がより緩やかで柔軟である。",
+              "好冷菌の酵素は海氷中で硬さを保つため余分なイオン結合を含んでいる。",
+              "好熱菌の酵素は細胞脱水を防ぐため飽和塩水に溶け込む。",
+              "好熱菌の酵素は熱に耐えるため疎水性コアではなく有機溶質に依存している。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'cold-adapted psychrophiles dwelling in polar sea ice synthesize flexible enzymes with looser internal structures, allowing chemical reactions to proceed briskly at subzero temperatures'",
+            "explanation": "第2段落より、好熱菌が余分なイオン結合と疎水性コアで緻密に固めるのに対し、好冷菌は氷点下でも反応を進められるよう内部構造が緩やかで柔軟な酵素（flexible enzymes with looser internal structures）を合成する。1が正解。",
+            "key_vocab": [
+              {
+                "en": "hydrophobic",
+                "ja": "疎水性の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "stall",
+                "ja": "停止する、失速する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why did Taq polymerase transform PCR technology during the 1980s?",
+            "question_ja": "1980年代にTaqポリメラーゼがPCR技術を一変させたのはなぜか。",
+            "choices": [
+              "It allowed DNA strands to separate at cold tap-water temperatures.",
+              "It survived repeated high-heat cycles, eliminating manual replenishment of enzymes.",
+              "It was synthesized chemically without ever sampling hot-spring bacteria.",
+              "It removed the need for infectious-disease testing in forensic laboratories."
+            ],
+            "choices_ja": [
+              "冷たい水道水の温度でDNA鎖を分離できるようにしたから。",
+              "繰り返される高温サイクルに耐え、酵素の手動補充を不要にしたから。",
+              "温泉細菌を採取することなく化学的に合成されたから。",
+              "法医学研究所での感染症検査の必要性をなくしたから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'earlier methods forced technicians to add fresh enzymes manually after every single cycle. Taq polymerase endured the heat unscathed, automating DNA amplification'",
+            "explanation": "第3段落より、約95度の加熱サイクルに無傷で耐えたことで、毎サイクル手作業で新しい酵素を補充する必要をなくしDNA増幅を自動化した。2が正解。",
+            "key_vocab": [
+              {
+                "en": "replenishment",
+                "ja": "補充",
+                "pos": "名詞"
+              },
+              {
+                "en": "amplification",
+                "ja": "増幅",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "How are acidophiles currently utilized in mining and electronics recycling?",
+            "question_ja": "好酸菌（acidophiles）は現在、鉱業や電子機器リサイクルでどのように活用されているか。",
+            "choices": [
+              "To break down protein stains inside textile manufacturing plants",
+              "To cool high-temperature smelting furnaces using acidic runoff",
+              "To neutralize toxic cyanide baths around abandoned copper mines",
+              "To extract metals from low-grade ores and circuit boards without harsh smelting"
+            ],
+            "choices_ja": [
+              "繊維製造工場内でタンパク質汚れを分解するため",
+              "酸性排水を使って高温精錬炉を冷却するため",
+              "廃銅山周辺の有害なシアン化物浴を中和するため",
+              "苛酷な精錬を使わず低品位鉱石や電子基板から金属を抽出するため"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 4: 'acidophiles are deployed in \"bioleaching,\" gently extracting copper, cobalt, and rare metals from low-grade ores and discarded circuit boards without high-temperature smelting or hazardous cyanide baths.'",
+            "explanation": "第4段落のバイオリーチングの説明に一致。高温精錬や有害なシアン化物浴を使わずに低品位鉱石や廃棄電子基板から銅・コバルト・希少金属を抽出する。4が正解。",
+            "key_vocab": [
+              {
+                "en": "ore",
+                "ja": "鉱石",
+                "pos": "名詞"
+              },
+              {
+                "en": "hazardous",
+                "ja": "危険な、有害な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Why do researchers turn to metagenomics when developing new extremozymes?",
+            "question_ja": "研究者たちが新しい極限環境酵素を開発する際にメタゲノミクスを利用するのはなぜか。",
+            "choices": [
+              "To bypass international royalty requirements under the Nagoya Protocol",
+              "Because many newly discovered extremophiles will not grow in conventional lab fermenters",
+              "To prevent harmless host bacteria such as E. coli from mutating during factory runs",
+              "Because environmental samples contain higher concentrations of pure enzymes than lab cultures"
+            ],
+            "choices_ja": [
+              "名古屋議定書に基づく国際特許使用料の要件を回避するため",
+              "新発見の極限環境微生物の多くが従来の実験室発酵槽では増殖しないから",
+              "大腸菌などの無害な宿主細菌が工場稼働中に変異するのを防ぐため",
+              "環境試料の方が実験室培養より高濃度の純粋酵素を含むから"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 5: 'Many newly identified extremophiles refuse to grow inside standard laboratory fermenters, compelling researchers to rely on metagenomics'",
+            "explanation": "最終段落より、新発見の極限環境微生物の多くは標準的な実験室発酵槽で培養できないため、環境試料から直接DNA断片を抽出して大腸菌等に組み込むメタゲノミクスを用いる。2が正解。",
+            "key_vocab": [
+              {
+                "en": "fermenter",
+                "ja": "発酵槽、培養槽",
+                "pos": "名詞"
+              },
+              {
+                "en": "benign",
+                "ja": "無害な、良性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "As electronic transactions steadily displace physical cash across advanced and developing economies alike, numerous central banks are actively exploring the launch of Central Bank Digital Currencies, or CBDCs. Backed directly by national monetary authorities rather than private corporations, these sovereign digital tokens would function as an official electronic counterpart to paper bills and coins for everyday retail spending.",
+        "Advocates highlight major economic and social gains from adopting public digital money nationwide. Citizens in remote rural regions who lack access to conventional commercial bank branches could use basic mobile wallets to send and receive funds safely at virtually no charge. Additionally, governments could distribute emergency relief payments almost instantaneously during severe natural disasters, while international workers might save substantial transaction fees when transferring remittances home across borders.",
+        "Nonetheless, economists and privacy specialists raise serious cautions about widespread implementation. During financial downturns, worried savers might rapidly withdraw deposits from private commercial banks into risk-free central bank accounts, potentially drying up business loans and destabilizing credit markets. Critics also warn that centralized digital ledgers could enable intrusive state monitoring of personal purchases unless strict technical privacy safeguards are built in from the outset."
+      ],
+      "source_translations": [
+        "先進国と発展途上国の双方で電子取引が物理的現金に着実に取って代わるなか、数多くの中央銀行が中央銀行デジタル通貨（CBDC）の導入を積極的に検討している。民間企業ではなく国の金融当局が直接裏づけるこれらの法定デジタル通貨は、日常の小売決済における紙幣や硬貨の公的な電子版として機能する。",
+        "推進派は、全国的な公的デジタル通貨の採用による大きな経済的・社会的利益を強調する。従来の商業銀行支店へアクセスできない遠隔農村部の市民も、基本的なモバイルウォレットを使ってほぼ無料で安全に送受金できる。さらに、政府は深刻な自然災害時に緊急支援金をほぼ即座に給付でき、国際労働者も国境を越えて故郷へ送金する際の取引手数料を大幅に節約できる可能性がある。",
+        "それでもなお、経済学者やプライバシー専門家は広範な導入について深刻な懸念を示している。金融危機の際、不安を抱いた預金者が民間商業銀行から無リスクの中央銀行口座へ急速に預金を引き揚げれば、企業向け融資が枯渇し信用市場が不安定化しかねない。また批判派は、当初から厳格な技術的プライバシー保護装置を組み込まない限り、中央集権型デジタル台帳が個人の購買に対する過度な国家監視を可能にしかねないと警告している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：現金利用の減少を背景に、各国の中央銀行が法定紙幣・硬貨の公式電子版となるCBDCの導入を検討している。",
+          "keywords": [
+            "central banks",
+            "CBDC",
+            "digital currency",
+            "cash",
+            "official"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、遠隔地の銀行口座非保有者への低コスト金融包摂、災害支援金の迅速給付、国際送金手数料の大幅削減がある。",
+          "keywords": [
+            "mobile wallets",
+            "unbanked",
+            "disaster relief",
+            "remittances",
+            "lower fees"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：懸念点として、金融不安時に民間銀行から預金が流出して融資が細る恐れと、中央管理台帳による個人購買の過度な国家監視リスクがある。",
+          "keywords": [
+            "commercial banks",
+            "deposits",
+            "lending",
+            "privacy",
+            "surveillance"
+          ]
+        }
+      ],
+      "model_answer": "With cash use declining globally, central banks are evaluating state-backed digital currencies as official electronic alternatives to banknotes. Proponents emphasize that public digital wallets could bring low-cost banking to underserved communities, accelerate emergency aid distribution, and slash overseas transfer fees. However, skeptics warn that sudden deposit flight from commercial lenders during crises could weaken credit supply, while centralized records risk government surveillance without strong privacy protections.",
+      "model_answer_ja": "世界的に現金利用が減るなか、中央銀行は紙幣の公的な電子代替手段として国家裏づけデジタル通貨を評価している。推進派は、公的デジタルウォレットが金融サービスの乏しい地域に低コストの銀行機能をもたらし、緊急支援給付を加速させ、海外送金手数料を大幅削減できると強調する。しかし懐疑派は、危機時の商業銀行からの急速な預金流出が信用供給を弱めかねず、強力なプライバシー保護がなければ中央管理記録が政府監視のリスクを招くと警告している。",
+      "explanation": "【要約のポイント】第1段落の背景とCBDCの定義を1文に圧縮。第2段落の3つのメリット（遠隔地の金融アクセス、緊急支援の迅速化、海外送金手数料削減）を並列動詞句で簡潔に言い換え。第3段落は However でつなぎ、危機時の商業銀行からの預金流出による信用収縮と、プライバシー保護なき国家監視リスクを過不足なくまとめている（計66語）。本文の連続語句を避け、withdraw deposits → deposit flight、natural disasters → emergency aid distribution、intrusive state monitoring → government surveillance と的確にパラフレーズしている。",
+      "useful_expressions": [
+        {
+          "en": "state-backed digital currencies",
+          "ja": "国家の裏づけがあるデジタル通貨"
+        },
+        {
+          "en": "bring low-cost banking to underserved communities",
+          "ja": "金融サービスの乏しい地域に低コストの銀行機能をもたらす"
+        },
+        {
+          "en": "sudden deposit flight from commercial lenders",
+          "ja": "民間金融機関からの急速な預金流出"
+        },
+        {
+          "en": "risk government surveillance without strong privacy protections",
+          "ja": "強力なプライバシー保護がなければ政府監視のリスクを招く"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Strict visitor quotas should be enforced at all ecologically sensitive tourist destinations.",
+      "topic_ja": "賛成か反対か：生態学的に脆弱なすべての観光地において、厳格な訪問者数の上限規制を実施すべきである。",
+      "points": [
+        "Biodiversity conservation",
+        "Local livelihoods",
+        "Public education",
+        "Enforcement costs"
+      ],
+      "model_answer_agree": "I agree that strict visitor quotas should be enforced at all ecologically sensitive tourist destinations. Doing so is indispensable for biodiversity conservation and long-term local livelihoods.\n\nFirst, daily visitor caps directly support biodiversity conservation. Unchecked crowds erode delicate trails, pollute freshwater streams, and disturb endangered animals during breeding seasons. Limiting foot traffic allows native plants and wildlife populations to recover naturally while keeping fragile habitats intact.\n\nSecond, visitor limits actually safeguard local livelihoods over the long run. Although businesses may initially fear lower ticket volume, environmental degradation eventually destroys the very scenery that draws travelers. Capping attendance preserves a destination's natural appeal and enables communities to attract higher-spending, responsible visitors year after year.\n\nIn conclusion, enforcing strict visitor limits protects irreplaceable ecosystems and sustains tourism-dependent economies for future generations.",
+      "model_answer_agree_ja": "私は、生態学的に脆弱なすべての観光地で厳格な訪問者上限規制を実施すべきだという意見に賛成である。そうすることは生物多様性の保全と長期的な地域生計にとって不可欠である。\n\n第一に、1日の訪問者上限は生物多様性の保全を直接支える。無制限の人出は繊細な登山道を侵食し、淡水流を汚染し、繁殖期の絶滅危惧種を攪乱する。歩行者数を制限することで、脆弱な生息地を手つかずのまま保ちつつ在来植物や野生動物個体群の自然回復を可能にする。\n\n第二に、訪問者制限は長い目で見れば地域の生計を守ることにつながる。事業者は当初チケット枚数の減少を恐れるかもしれないが、環境劣化は最終的に旅行者を惹きつける景観そのものを破壊する。入場者数を制限することで観光地の自然的魅力を維持し、地域が毎年より付加価値の高い責任ある旅行者を呼び込み続けられる。\n\n結論として、厳格な訪問者制限の実施はかけがえのない生態系を守り、将来世代のために観光依存経済を持続させる。",
+      "model_answer_disagree": "I disagree with enforcing strict visitor quotas at every ecologically sensitive destination. Such blanket restrictions could harm local livelihoods and weaken public education.\n\nFirst, rigid caps can severely damage local livelihoods in rural regions with few alternative industries. Small guesthouses, guides, and craft vendors depend on peak-season tourism to survive the entire year. Sudden limits on visitor numbers may drive modest family enterprises out of business and deepen regional poverty.\n\nSecond, restricting access limits valuable public education. Experiencing wetlands, coral reefs, or mountain forests firsthand inspires citizens to support environmental policies and conservation funding. If quotas make nature sites accessible only to wealthy travelers who can afford scarce permits, broad public commitment to conservation may erode.\n\nTherefore, rather than imposing universal caps, authorities should invest in elevated boardwalks, timed entry, and visitor guidance to manage crowds responsibly.",
+      "model_answer_disagree_ja": "私は、生態学的に脆弱なすべての観光地で厳格な訪問者上限規制を一律に実施することには反対である。そのような一律制限は地域の生計を損ない、環境教育を弱めかねない。\n\n第一に、硬直的な上限は代替産業の乏しい農村地域において地域の生計に深刻な打撃を与え得る。小規模な民宿、ガイド、工芸品販売業者は1年を乗り切るために繁忙期の観光収入に頼っている。訪問者数の急な制限は零細な家族経営を廃業に追い込み、地域の貧困を深めかねない。\n\n第二に、アクセス制限は貴重な公教育の機会を狭める。湿地やサンゴ礁、山林を直接体験することは、市民が環境政策や保全資金を支持する動機を生む。上限規制によって希少な許可証を買える富裕層しか自然保護区へ行けなくなれば、保全に対する幅広い市民の関与が薄れる恐れがある。\n\nしたがって、一律の上限を課すのではなく、高床式木道や時間帯別入場、来訪者指導へ投資して責任をもって混雑を管理すべきである。",
+      "explanation": "【エッセイ構成のコツ】4つのPOINTSから2つを選び、序論・本論1・本論2・結論の4段落で120〜150語に収める。賛成例では Biodiversity conservation（侵食・繁殖攪乱の防止）と Local livelihoods（景観劣化を防ぎ長期的に持続可能な高付加価値観光へ転換）を結びつけて129語で構成。反対例では Local livelihoods（代替産業のない地域の小規模事業者への打撃）と Public education（自然体験を通じた市民の環境意識醸成の阻害）を取り上げ137語で構成している。blanket restrictions（一律規制）、timed entry（時間帯別入場）などの政策語彙が効果的。",
+      "useful_expressions": [
+        {
+          "en": "keep fragile habitats intact",
+          "ja": "脆弱な生息地を手つかずのまま保つ"
+        },
+        {
+          "en": "sustain tourism-dependent economies",
+          "ja": "観光依存経済を持続させる"
+        },
+        {
+          "en": "drive modest family enterprises out of business",
+          "ja": "零細な家族経営を廃業に追い込む"
+        },
+        {
+          "en": "broad public commitment to conservation",
+          "ja": "保全に対する幅広い市民の関与"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Martin, I noticed the conference registration website crashed twice this morning. Did the IT vendor find the bug?",
+            "ja": "マーティン、今朝カンファレンス登録サイトが2回落ちたのに気づいたわ。ITベンダーはバグを見つけたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They traced it to the payment gateway plug-in. Whenever more than fifty attendees submit forms simultaneously, the server times out.",
+            "ja": "決済ゲートウェイのプラグインが原因だったんだ。50人以上の参加者が同時にフォームを送るとサーバーがタイムアウトするんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "With the early-bird deadline tomorrow night, traffic is only going to spike higher. Can they patch it today?",
+            "ja": "明日の夜が早期割引の締切だから、アクセスはもっと急増するわよ。今日中に修正できるの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They need forty-eight hours to test a permanent fix, so the steering committee agreed to extend the early-bird rate through next Tuesday and switch to a backup reservation form in the meantime.",
+            "ja": "恒久修正のテストに48時間必要だから、運営委員会は早期割引を来週火曜まで延長して、その間バックアップ登録フォームに切り替えることに合意したんだ。"
+          }
+        ],
+        "question": "How is the steering committee handling the website problem?",
+        "question_ja": "運営委員会はウェブサイトの問題にどのように対処していますか。",
+        "choices": [
+          "By moving the early-bird deadline back and using a backup form",
+          "By canceling online credit card payments until next month",
+          "By limiting daily conference registrations to fifty attendees",
+          "By hiring a different IT vendor to rebuild the entire site today"
+        ],
+        "choices_ja": [
+          "早期割引の締切を延長しバックアップ登録フォームを使うことで",
+          "来月までオンラインクレジットカード決済を中止することで",
+          "1日の会議登録者数を50人に制限することで",
+          "今日中にサイト全体を作り直す別のITベンダーを雇うことで"
+        ],
+        "answer": 1,
+        "explanation": "恒久修正に48時間かかるため、運営委員会は早期割引を来週火曜まで延長しバックアップ登録フォームへ切り替える（extend the early-bird rate... and switch to a backup reservation form）と合意した。1が正解。",
+        "key_vocab": [
+          {
+            "en": "early-bird deadline",
+            "ja": "早期割引締切",
+            "pos": "名詞"
+          },
+          {
+            "en": "steering committee",
+            "ja": "運営委員会",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Evans, I finished transcribing the twelve interviews for our urban forestry paper. Should I upload the raw audio files to the shared university repository?",
+            "ja": "エヴァンス博士、都市林業論文の12件のインタビュー書き起こしが終わりました。生の音声ファイルを大学の共有リポジトリへアップロードすべきでしょうか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hold on—remember what our ethics review board stipulated last autumn?",
+            "ja": "ちょっと待って――昨秋、倫理審査委員会が何を規定したか覚えている？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right, we have to remove all participants' names and street addresses from the written transcripts before publishing.",
+            "ja": "はい、公開前に書き起こし原稿から参加者の氏名と番地をすべて削除しなければなりません。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "And even more importantly, the consent forms explicitly promised that voice recordings would stay encrypted on our lab drive and never be uploaded publicly, because voices themselves can identify people.",
+            "ja": "そしてさらに重要なことに、声そのものが個人を特定し得るため、同意書には音声録音は研究室ドライブに暗号化保存し公開アップロードは一切しないと明記してあるのよ。"
+          }
+        ],
+        "question": "Why does Dr. Evans tell the man not to upload the audio files?",
+        "question_ja": "エヴァンス博士が男性に音声ファイルをアップロードしないよう指示したのはなぜですか。",
+        "choices": [
+          "The shared university repository lacks space for large audio files.",
+          "The consent agreement forbids publicly sharing participants' voice recordings.",
+          "He has not finished removing street addresses from the audio tracks.",
+          "The ethics review board has not yet approved the urban forestry paper."
+        ],
+        "choices_ja": [
+          "大学の共有リポジトリに大容量音声ファイルの空きがないから。",
+          "同意書が参加者の音声録音の公開共有を禁じているから。",
+          "音声データから番地を削除する作業が終わっていないから。",
+          "倫理審査委員会が都市林業論文をまだ承認していないから。"
+        ],
+        "answer": 2,
+        "explanation": "同意書に音声録音は研究室ドライブで暗号化保管し公開アップロードしない（never be uploaded publicly）と明記されているため。2が正解。",
+        "key_vocab": [
+          {
+            "en": "stipulate",
+            "ja": "規定する、条件として明記する",
+            "pos": "動詞"
+          },
+          {
+            "en": "consent form",
+            "ja": "同意書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you try out that new coworking space near the harbor yesterday?",
+            "ja": "昨日、港の近くにできた新しいコワーキングスペースを試してみた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I spent the whole afternoon there. The fiber internet is blazing fast, and the view of the bay from the fourth-floor desk area is fantastic.",
+            "ja": "午後ずっとそこにいたよ。光回線はものすごく速いし、4階デスクエリアからの湾の眺めも最高だった。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Sounds ideal! Are you signing up for their monthly membership then?",
+            "ja": "理想的じゃない！じゃあ月額会員に申し込むの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm hesitating because they charge twenty dollars extra per hour to book a private call booth. Since I spend half my week on confidential client calls, that would double my monthly bill.",
+            "ja": "ためらっているんだ、個室通話ブースの予約に1時間20ドル追加料金がかかるからね。週の半分は機密性の高い顧客通話をするから、月額料金が倍になってしまうよ。"
+          }
+        ],
+        "question": "Why is the man reluctant to join the coworking space?",
+        "question_ja": "男性がコワーキングスペースの会員になるのをためらっているのはなぜですか。",
+        "choices": [
+          "The fourth-floor work area is too noisy for reading reports.",
+          "Its wireless internet slows down during busy afternoon hours.",
+          "Booking private phone booths carries steep hourly surcharges.",
+          "The harbor location is inconvenient for meeting local clients."
+        ],
+        "choices_ja": [
+          "4階の作業エリアが報告書を読むにはうるさすぎるから。",
+          "混雑する午後の時間帯に無線インターネットが遅くなるから。",
+          "個室電話ブースの予約に高額な時間単位の追加料金がかかるから。",
+          "港の立地が地元クライアントと会うのに不便だから。"
+        ],
+        "answer": 3,
+        "explanation": "男性は「個室通話ブース予約に1時間20ドルの追加料金（charge twenty dollars extra per hour）がかかり、月額料金が倍になる」点を理由にためらっている。3が正解。",
+        "key_vocab": [
+          {
+            "en": "blazing fast",
+            "ja": "驚くほど速い",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "surcharge",
+            "ja": "追加料金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hello, I'm calling about the ceramic glaze workshop advertised for next Sunday at the Cultural Center.",
+            "ja": "こんにちは、来週日曜日に文化センターで開催予定の陶芸釉薬ワークショップについてお電話しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check our enrollment roster... I'm sorry, sir, the Sunday morning section filled up yesterday afternoon.",
+            "ja": "登録名簿を確認いたします……申し訳ございません、日曜午前の回は昨日午後に満席となりました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, what a shame. I was really hoping to learn ash-glaze mixing before our kiln firing next month.",
+            "ja": "ああ、残念です。来月の窯焚きの前に灰釉の調合をぜひ学びたかったのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Because the waiting list already has ten people, the instructor just agreed to open an identical repeat session on Sunday afternoon from two to five. Would you like me to reserve a spot for you?",
+            "ja": "キャンセル待ちがすでに10名いらっしゃるため、講師が日曜午後の2時から5時に同内容の追加回を開くことに先ほど同意されました。お席をお取りしましょうか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, please! Afternoon actually suits my train schedule even better.",
+            "ja": "ぜひお願いします！午後の方が電車の時間にも合っていてむしろ好都合です。"
+          }
+        ],
+        "question": "What does the woman offer to do for the man?",
+        "question_ja": "女性は男性に何をしてあげると申し出ていますか。",
+        "choices": [
+          "Place his name tenth on the morning waiting list",
+          "Send him written instructions on ash-glaze mixing",
+          "Invite him to observe next month's kiln firing",
+          "Book him into a newly added Sunday afternoon class"
+        ],
+        "choices_ja": [
+          "午前のキャンセル待ちの10番目に名前を載せる",
+          "灰釉調合の書面説明書を郵送する",
+          "来月の窯焚きの見学に招待する",
+          "新設された日曜午後の回に席を予約する"
+        ],
+        "answer": 4,
+        "explanation": "キャンセル待ちが多いため講師が日曜午後2〜5時の追加回を開くことに同意し、係員がそこに席を予約するか（reserve a spot）申し出ている。4が正解。",
+        "key_vocab": [
+          {
+            "en": "kiln",
+            "ja": "（陶芸用の）窯",
+            "pos": "名詞"
+          },
+          {
+            "en": "enrollment roster",
+            "ja": "登録者名簿",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, have you seen the revised packaging prototype for our organic oat cereal?",
+            "ja": "ケン、オーガニックオーツシリアルの改訂パッケージ試作品を見た？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I did. Switching from laminated foil pouches to compostable paper liners is a great move for our sustainability pledge.",
+            "ja": "見たよ。ラミネート箔パウチから堆肥化可能な紙ライナーへ切り替えたのは、うちの持続可能性公約にとって素晴らしい一手だね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—did quality assurance finish the humidity shelf-life test yet?",
+            "ja": "待って――品質保証部は湿度保存期間テストをもう終えたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's the one catch. In tropical climates like Kuala Lumpur, the paper liner softens after four months instead of twelve, so we'll use compostable liners for northern markets first while testing a plant-wax coating for humid regions.",
+            "ja": "そこが唯一の難点なんだ。クアラルンプールのような熱帯気候では紙ライナーが12か月ではなく4か月で湿気て柔らかくなるから、まず北部市場から堆肥化ライナーを導入し、多湿地域向けには植物ワックス加工を試験する予定だよ。"
+          }
+        ],
+        "question": "Why will the company delay introducing the new paper liner in tropical markets?",
+        "question_ja": "会社が熱帯市場での新型紙ライナー導入を遅らせる理由はなぜですか。",
+        "choices": [
+          "It loses firmness too quickly under high humidity.",
+          "It costs significantly more than laminated foil pouches.",
+          "Retailers in Kuala Lumpur prefer transparent plastic bags.",
+          "Quality assurance has not received approval for plant wax."
+        ],
+        "choices_ja": [
+          "高湿度環境ではあまりにも早く柔らかくなってしまうから。",
+          "ラミネート箔パウチよりコストが大幅に高いから。",
+          "クアラルンプールの小売店が透明プラスチック袋を好むから。",
+          "品質保証部が植物ワックスの承認をまだ得ていないから。"
+        ],
+        "answer": 1,
+        "explanation": "多湿な熱帯気候では紙ライナーが12か月ではなく4か月で柔らかくなってしまう（softens after four months）ため、植物ワックス加工を試験する間は導入を見送る。1が正解。",
+        "key_vocab": [
+          {
+            "en": "compostable",
+            "ja": "堆肥化可能な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "shelf life",
+            "ja": "保存期間、賞味期限",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are we still taking the scenic ferry across the strait to Harbor Island tomorrow?",
+            "ja": "明日、海峡を渡ってハーバー島へ行く観光フェリーにまだ乗る予定？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I just checked the maritime weather bulletin. High swells are forecast all morning, so the fast passenger catamaran has been suspended until noon.",
+            "ja": "今ちょうど海上気象情報を確認したところよ。午前中ずっと高いうねりが予報されていて、高速旅客双胴船は正午まで運休になったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Uh-oh—our guided marine-reserve tour starts at eleven sharp. Should we cancel?",
+            "ja": "うわ、ガイド付き海洋保護区ツアーが11時ちょうどに始まるよ。キャンセルすべきかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, the larger vehicle ferry is still running on schedule because it handles rough waves easily. It takes twenty minutes longer, so if we catch the nine-fifteen boat, we'll still reach the pier in plenty of time.",
+            "ja": "実は大型カーフェリーは荒波に強いから定刻通り運航しているのよ。20分余計にかかるけど、9時15分発の船に乗れば余裕で桟橋に着くわ。"
+          }
+        ],
+        "question": "How do the speakers plan to reach Harbor Island in time for their tour?",
+        "question_ja": "2人はツアーに間に合うようどうやってハーバー島へ行く予定ですか。",
+        "choices": [
+          "By waiting until noon for the fast catamaran to resume",
+          "By boarding the larger vehicle ferry at nine-fifteen",
+          "By asking the tour operator to postpone the start until afternoon",
+          "By driving across the bridge connecting the mainland to the pier"
+        ],
+        "choices_ja": [
+          "高速双胴船が再開する正午まで待つことで",
+          "9時15分発の大型カーフェリーに乗ることで",
+          "ツアー会社に開始を午後へ延期するよう頼むことで",
+          "本土と桟橋を結ぶ橋を車で渡ることで"
+        ],
+        "answer": 2,
+        "explanation": "高速双胴船は正午まで運休だが、荒波に強い大型カーフェリー（larger vehicle ferry）が定刻運航しており、9時15分発に乗れば11時のツアーに十分間に合う。2が正解。",
+        "key_vocab": [
+          {
+            "en": "swell",
+            "ja": "（海の）うねり、大波",
+            "pos": "名詞"
+          },
+          {
+            "en": "suspend",
+            "ja": "一時運休する、中断する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Alex, did the city grant committee fund our neighborhood rooftop-garden proposal?",
+            "ja": "アレックス、市の助成金委員会は私たちの地域屋上菜園計画に資金を出してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Halfway—they awarded us twelve thousand dollars, which covers the soil beds, irrigation timers, and tool shed, but not the structural engineering assessment.",
+            "ja": "半分ね――1万2000ドルを交付してくれたから土壌ベッド、灌漑タイマー、道具小屋は賄えるけど、構造技術診断の費用は含まれていないんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Without that safety certificate, the building owner won't let us install a single planter box.",
+            "ja": "その安全証明書がなければ、ビルのオーナーはプランター1箱すら置かせてくれないわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Luckily, my neighbor's civil engineering firm offered to perform the roof-load inspection pro bono as part of their annual community service pledge.",
+            "ja": "幸運なことに、ご近所さんが勤める土木設計事務所が年次地域貢献の一環として無償で屋上荷重検査を引き受けてくれたんだ。"
+          }
+        ],
+        "question": "How will the group obtain the required roof safety certificate?",
+        "question_ja": "グループは必要な屋上安全証明書をどのように取得しますか。",
+        "choices": [
+          "By paying for an inspection out of the twelve-thousand-dollar grant",
+          "By submitting a revised application to the city grant committee",
+          "By having a local engineering firm conduct the inspection for free",
+          "By asking the building owner to waive the structural requirement"
+        ],
+        "choices_ja": [
+          "1万2000ドルの助成金から検査費を支払うことで",
+          "市の助成金委員会へ修正申請書を再提出することで",
+          "地元の設計事務所に無償で検査を実施してもらうことで",
+          "ビルオーナーに構造要件の免除を求めることで"
+        ],
+        "answer": 3,
+        "explanation": "近所の土木設計事務所が地域貢献として無償（pro bono）で屋上荷重検査を行ってくれることになった。3が正解。",
+        "key_vocab": [
+          {
+            "en": "pro bono",
+            "ja": "無償で、公益のための無料奉仕で",
+            "pos": "副詞句"
+          },
+          {
+            "en": "load inspection",
+            "ja": "荷重検査",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm trying to activate my new library e-book account, but the app keeps telling me my membership number is expired.",
+            "ja": "すみません、新しい図書館の電子書籍アカウントを有効化しようとしているのですが、会員番号が期限切れだとアプリに表示され続けます。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check your card on our terminal, Mr. Gomez. Ah—your physical borrowing card is active through December, so the card itself isn't expired.",
+            "ja": "端末でお調べしますね、ゴメス様。ああ、物理的な貸出カード自体は12月まで有効ですので、カードが期限切れというわけではありません。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Then why won't the digital portal let me sign in?",
+            "ja": "ではなぜデジタルポータルにログインできないのでしょうか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Because municipal residency verification for remote e-book licensing must be refreshed every two years in person. Since you have your utility bill or driver's license on you, I can update your residency flag right now and unlock the app in two minutes.",
+            "ja": "リモート電子書籍ライセンス用の市内在住確認は2年ごとに対面で更新する必要があるからです。公共料金領収書か運転免許証をお持ちでしたら、今すぐ在住フラグを更新して2分でアプリを使えるようにできますよ。"
+          }
+        ],
+        "question": "Why was Mr. Gomez blocked from activating the e-book app?",
+        "question_ja": "ゴメスさんが電子書籍アプリを有効化できなかった理由はなぜですか。",
+        "choices": [
+          "His regular physical library card expired last December.",
+          "He forgot to pay an overdue fine on an earlier digital loan.",
+          "The library stopped supporting e-book access on older smartphones.",
+          "His two-year in-person residency verification needed to be renewed."
+        ],
+        "choices_ja": [
+          "通常の物理図書館カードが昨年12月に失効していたから。",
+          "以前のデジタル貸出の延滞料を払い忘れていたから。",
+          "図書館が旧型スマートフォンでの電子書籍対応を終了したから。",
+          "2年ごとの対面での市内在住確認を更新する必要があったから。"
+        ],
+        "answer": 4,
+        "explanation": "カード自体は有効だが、電子書籍ライセンス用の2年ごとの対面在住確認（residency verification）を更新する必要があったため。4が正解。",
+        "key_vocab": [
+          {
+            "en": "residency verification",
+            "ja": "居住確認",
+            "pos": "名詞"
+          },
+          {
+            "en": "utility bill",
+            "ja": "公共料金の請求書・領収書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, did the editorial board like our cover story draft on deep-sea mineral microbes?",
+            "ja": "デビッド、編集委員会は深海鉱物微生物に関する巻頭特集の草稿を気に入ってくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They loved the field reporting from the research ship and approved it for the November issue.",
+            "ja": "調査船からの現地ルポを絶賛していて、11月号への掲載を承認してくれたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome! Do I need to trim the word count before layout starts?",
+            "ja": "やった！レイアウト作業の前に語数を削る必要はある？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The length is spot-on, actually. The managing editor just asked you to add a brief glossary box explaining three biochemical terms—thermophile, bioleaching, and metagenomics—so general readers don't stumble over the jargon.",
+            "ja": "長さはちょうどいいよ。ただ編集長が、一般読者が専門用語でつまずかないよう、好熱菌・バイオリーチング・メタゲノミクスの3つの生化学用語を説明する短い用語解説ボックスを足してほしいって。"
+          }
+        ],
+        "question": "What revision did the managing editor request?",
+        "question_ja": "編集長はどのような修正を依頼しましたか。",
+        "choices": [
+          "Add a short box defining three specialized scientific terms",
+          "Shorten the field report to fit the November cover layout",
+          "Replace technical jargon throughout the entire article",
+          "Include extra photographs taken aboard the research ship"
+        ],
+        "choices_ja": [
+          "3つの専門科学用語を定義する短い解説ボックスを追加すること",
+          "11月号の表紙レイアウトに合うよう現地ルポを短縮すること",
+          "記事全体を通して専門用語をすべて平易な語へ置き換えること",
+          "調査船上で撮影された写真を追加掲載すること"
+        ],
+        "answer": 1,
+        "explanation": "編集長は一般読者のために3つの生化学用語を説明する短い用語解説ボックス（brief glossary box explaining three biochemical terms）の追加を求めた。1が正解。",
+        "key_vocab": [
+          {
+            "en": "spot-on",
+            "ja": "ぴったりの、的確な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "glossary",
+            "ja": "用語集、用語解説",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sofia, I heard you're switching your graduate seminar from Friday afternoons to Tuesday mornings next semester.",
+            "ja": "ソフィア、来学期の大学院ゼミを金曜午後から火曜午前へ移すって聞いたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes—three of our partner hospital clinicians wanted to co-teach the diagnostic ethics sessions, and Tuesday morning is the only slot when none of them are on surgical rotation.",
+            "ja": "ええ、提携病院の臨床医3人が診断倫理セッションの共同指導を希望していて、誰も手術当番に当たらない枠が火曜午前しかなかったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Won't that clash with Professor Tanaka's biostatistics lecture?",
+            "ja": "田中教授の生物統計学の講義と重ならない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I checked with him first—biostatistics is moving to Wednesday afternoons because the computer lab is being upgraded on Tuesday mornings anyway.",
+            "ja": "先に先生に確認したわ――どのみち火曜午前はコンピューター室の改修工事が入るから、生物統計学は水曜午後へ移るのよ。"
+          }
+        ],
+        "question": "Why is Sofia moving her seminar to Tuesday mornings?",
+        "question_ja": "ソフィアがゼミを火曜午前へ移す理由はなぜですか。",
+        "choices": [
+          "To avoid a scheduling conflict with the upgraded computer lab",
+          "To allow guest hospital clinicians to co-teach the class",
+          "Because graduate students requested fewer Friday classes",
+          "Because Professor Tanaka asked to use her Friday lecture room"
+        ],
+        "choices_ja": [
+          "改修されるコンピューター室との日程重複を避けるため",
+          "提携病院の臨床医が共同指導できるようにするため",
+          "大学院生が金曜の授業を減らすよう要望したから",
+          "田中教授が彼女の金曜講義室を使いたいと頼んだから"
+        ],
+        "answer": 2,
+        "explanation": "提携病院の臨床医3人が共同指導を希望しており、手術当番と重ならない唯一の枠が火曜午前だった（Tuesday morning is the only slot when none of them are on surgical rotation）ため。2が正解。",
+        "key_vocab": [
+          {
+            "en": "clinician",
+            "ja": "臨床医",
+            "pos": "名詞"
+          },
+          {
+            "en": "clash with",
+            "ja": "（予定が）重なる、衝突する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I reserved an electric compact car under the name Priya Nair for pickup at ten o'clock.",
+            "ja": "すみません、午前10時受取でプリヤ・ナイールの名前で小型電気自動車を予約しているのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Welcome, Ms. Nair. I'm terribly sorry—the previous renter returned our last compact EV forty minutes late, so its battery is only at thirty-five percent charge right now.",
+            "ja": "いらっしゃいませ、ナイール様。大変申し訳ないのですが、前のご利用者様が最後の小型EVを40分遅れて返却されたため、現在バッテリー残量が35％しかございません。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I have to drive two hundred kilometers to a client plant today, so thirty-five percent won't get me halfway there.",
+            "ja": "今日クライアント工場まで200キロ運転しなければならないので、35％では半分も行けませんよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Understood. We can upgrade you immediately to a fully charged midsize hybrid SUV at your original compact rate, or if you prefer all-electric, fast-charging the compact to eighty percent will take twenty-five minutes.",
+            "ja": "承知いたしました。元の小型車料金のままで満充電の中型ハイブリッドSUVへ直ちにアップグレードできます。完全EVをご希望でしたら小型車を80％まで急速充電するのに25分かかります。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm already running tight on time, so I'll gladly take the hybrid SUV.",
+            "ja": "もう時間が押しているので、喜んでハイブリッドSUVにしますわ。"
+          }
+        ],
+        "question": "What will Ms. Nair do?",
+        "question_ja": "ナイールさんはどうしますか。",
+        "choices": [
+          "Wait twenty-five minutes while the compact EV fast-charges",
+          "Cancel her trip to the client plant two hundred kilometers away",
+          "Drive a midsize hybrid SUV for the price of her original booking",
+          "Take the compact EV now and recharge it halfway along the highway"
+        ],
+        "choices_ja": [
+          "小型EVの急速充電を25分間待つ",
+          "200キロ先のクライアント工場への出張を中止する",
+          "当初の予約料金で中型ハイブリッドSUVを運転していく",
+          "今のまま小型EVを借りて高速道路の途中で充電する"
+        ],
+        "answer": 3,
+        "explanation": "時間が押しているため、元の小型車料金のままで満充電の中型ハイブリッドSUVへアップグレードする提案を受け入れている（I'll gladly take the hybrid SUV）。3が正解。",
+        "key_vocab": [
+          {
+            "en": "run tight on time",
+            "ja": "時間に余裕がない、押している",
+            "pos": "動詞句"
+          },
+          {
+            "en": "midsize",
+            "ja": "中型の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Nina, why did our quarterly employee survey show lower satisfaction with the new flexible lunch policy?",
+            "ja": "ニナ、四半期従業員アンケートで新しいフレックスランチ制度の満足度が低かったのはどうしてだろう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I wondered the same thing at first—on paper, letting staff take lunch anytime between eleven and two sounds great.",
+            "ja": "最初は私も同じことを不思議に思ったわ。書類上は11時から2時のいつでも昼休みを取れるなんて素晴らしいものね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So what went wrong in practice?",
+            "ja": "じゃあ実際には何がうまくいかなかったんだい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Look at the open-ended comments: managers kept scheduling team syncs right at twelve-thirty, assuming people would just eat earlier or later, so many staff ended up eating at their desks between back-to-back calls.",
+            "ja": "自由記述欄を見てみて。管理職が「前後にずらして食べるだろう」と思い込んで12時半ちょうどにチーム会議を入れ続けたせいで、多くの社員が連続会議の合間に自席で食べる羽目になったのよ。"
+          }
+        ],
+        "question": "Why were employees dissatisfied with the flexible lunch policy?",
+        "question_ja": "従業員たちがフレックスランチ制度に不満を抱いたのはなぜですか。",
+        "choices": [
+          "The company cafeteria stopped serving hot meals after one o'clock.",
+          "Staff preferred taking a fixed lunch break together at noon.",
+          "Employees were prohibited from leaving their desks during calls.",
+          "Managers booked meetings during midday, preventing proper breaks."
+        ],
+        "choices_ja": [
+          "社員食堂が午後1時以降の温かい食事提供をやめたから。",
+          "社員たちは正午に一斉に固定の昼休みを取る方を好んだから。",
+          "通話中に自席を離れることが禁止されていたから。",
+          "管理職が昼時に会議を入れ続け、まともな休憩が取れなかったから。"
+        ],
+        "answer": 4,
+        "explanation": "管理職が12時半にチーム会議を入れ続けたため、多くの社員が連続会議の合間に自席で食べる羽目になった（ended up eating at their desks between back-to-back calls）ことが不満の原因。4が正解。",
+        "key_vocab": [
+          {
+            "en": "on paper",
+            "ja": "書類上は、理論上は",
+            "pos": "前置詞句"
+          },
+          {
+            "en": "back-to-back",
+            "ja": "立て続けの、連続した",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Why Whales Act as Ocean Ecosystem Engineers",
+        "speaker_gender": "female",
+        "passage": "For much of the twentieth century, commercial whaling nearly wiped out great whale populations, and many fisheries managers actually believed fewer whales would leave more fish for human fleets. Modern marine ecology has overturned that assumption completely. Deep-diving baleen and sperm whales feed on krill and squid hundreds of meters below the surface, yet they must return to sunlit surface waters to breathe and release nutrient-rich waste. Biologists call this vertical nutrient transport the 'whale pump.' Because open-ocean surface waters are chronically starved of iron and nitrogen, whale excrement fertilizes explosive blooms of microscopic phytoplankton. Those tiny marine plants form the base of the entire oceanic food web—supporting larger fish stocks—while simultaneously absorbing hundreds of thousands of metric tons of atmospheric carbon dioxide every year.",
+        "passage_ja": "20世紀の大半を通じて商業捕鯨が大型クジラの個体数をほぼ壊滅させ、多くの漁業管理者はクジラが減れば人間の漁船に残る魚が増えると実際に信じていた。現代の海洋生態学はその前提を完全に覆した。深く潜るヒゲクジラやマッコウクジラは海面下数百メートルでオキアミやイカを食べるが、呼吸と栄養豊富な排泄物の放出のために太陽光の届く表層へ戻らなければならない。生物学者たちはこの鉛直方向の栄養輸送を「クジラ・ポンプ」と呼ぶ。外洋の表層水は鉄分や窒素が慢性的に不足しているため、クジラの排泄物は微細な植物プランクトンの爆発的増殖を促す肥料となる。これらの微小海洋植物は海洋食物網全体の土台となって豊かな漁業資源を支えると同時に、毎年何十万トンもの大気中二酸化炭素を吸収している。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What mistakenly led twentieth-century fisheries managers to view whaling favorably?",
+            "question_ja": "20世紀の漁業管理者が捕鯨を肯定的に見なしていた誤った思い込みは何か。",
+            "choices": [
+              "They assumed eliminating whales would increase fish harvests for humans.",
+              "They believed deep-diving whales damaged coastal fishing nets.",
+              "They thought whale waste depleted oxygen levels near the ocean surface.",
+              "They expected phytoplankton blooms to decline without commercial whaling."
+            ],
+            "choices_ja": [
+              "クジラを減らせば人間が獲れる魚が増えると思い込んでいたから。",
+              "深く潜るクジラが沿岸の漁網を傷つけると信じていたから。",
+              "クジラの排泄物が海面付近の酸素濃度を下げると考えていたから。",
+              "商業捕鯨なしでは植物プランクトン増殖が止まると予想していたから。"
+            ],
+            "answer": 1,
+            "explanation": "多くの漁業管理者は「クジラが減れば人間の漁船に残る魚が増える（fewer whales would leave more fish for human fleets）」と誤解していた。1が正解。",
+            "key_vocab": [
+              {
+                "en": "overturn",
+                "ja": "覆す、ひっくり返す",
+                "pos": "動詞"
+              },
+              {
+                "en": "excrement",
+                "ja": "排泄物",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How does the 'whale pump' benefit marine food webs and the climate?",
+            "question_ja": "「クジラ・ポンプ」は海洋食物網と気候にどのような利益をもたらすか。",
+            "choices": [
+              "Whales carry warm surface water down to deep-sea krill habitats.",
+              "Whales bring deep-water nutrients to the surface, fueling carbon-absorbing plankton.",
+              "Whales consume excess phytoplankton that would otherwise choke fish stocks.",
+              "Whales trap atmospheric iron inside their bodies during polar migrations."
+            ],
+            "choices_ja": [
+              "クジラが暖かい表層水を深海のオキアミ生息地へ運ぶ。",
+              "クジラが深海の栄養分を表層へ運び、炭素を吸収するプランクトンを育てる。",
+              "クジラが漁業資源を脅かす過剰な植物プランクトンを消費する。",
+              "クジラが極地回遊中に大気中の鉄分を体内に閉じ込める。"
+            ],
+            "answer": 2,
+            "explanation": "深海で採餌したクジラが表層で鉄分・窒素豊富な排泄物を放出することで、食物網の土台となり大気中二酸化炭素も吸収する植物プランクトンの増殖を促す。2が正解。",
+            "key_vocab": [
+              {
+                "en": "chronically starved of",
+                "ja": "慢性的に〜が不足した",
+                "pos": "形容詞句"
+              },
+              {
+                "en": "food web",
+                "ja": "食物網",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Origins of Standardized Musical Pitch",
+        "speaker_gender": "male",
+        "passage": "When a modern symphony orchestra tunes before a concert, the oboist plays an A note vibrating at exactly 440 cycles per second—a universal benchmark known as concert pitch. Yet prior to the mid-nineteenth century, no such uniformity existed across Europe. Pipe organs and city orchestras in Vienna, Paris, and London tuned the same written note nearly a full semitone apart, forcing traveling opera singers to strain their voices whenever they crossed borders. Moreover, instrument makers gradually pushed pitch higher during the 1800s because tighter violin strings and brighter brass trumpets projected louder sound inside booming civic concert halls. Alarmed by rising vocal injuries among celebrated soloists, the French government intervened in 1859, legally establishing an official tuning fork at 435 hertz. Although international standards eventually settled at 440 hertz in 1939, historical-performance ensembles still tune lower today to recapture the warmer resonance composers originally heard.",
+        "passage_ja": "現代の交響楽団が演奏会前に調律するとき、オーボエ奏者は毎秒ちょうど440回振動する「ラ（A）」の音を奏でる――これはコンサートピッチとして知られる世界共通の基準である。しかし19世紀半ば以前、欧州全域にそのような統一基準は存在しなかった。ウィーン、パリ、ロンドンのパイプオルガンや都市楽団は、楽譜上同じ音符をほぼ半音も違う高さで調律しており、各地を旅するオペラ歌手は国境を越えるたびに喉に負担をかけることを強いられた。さらに1800年代、弦をきつく張ったバイオリンや明るい音の金管楽器の方が大型化する市民コンサートホールで大きく響くため、楽器製作者たちは徐々にピッチを引き上げていった。著名ソリストの声帯障害増加を憂慮したフランス政府は1859年に介入し、435ヘルツの公式音叉を法制化した。国際基準は最終的に1939年に440ヘルツに定まったが、古楽演奏団体は作曲家が当初聴いていた温かい響きを再現するため現在でも低めに調律している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why did nineteenth-century instrument makers keep raising musical pitch?",
+            "question_ja": "19世紀の楽器製作者たちが音楽のピッチ（音高）を引き上げ続けたのはなぜか。",
+            "choices": [
+              "Higher-tension strings and brighter brass produced louder sound in large halls.",
+              "Traveling opera singers requested brighter tones for outdoor performances.",
+              "The French government passed a law mandating higher tuning forks.",
+              "Pipe organs in Vienna naturally drifted upward in cold winter weather."
+            ],
+            "choices_ja": [
+              "張力の高い弦や明るい金管の方が大ホールでより大きな音を出せたから。",
+              "各地を旅するオペラ歌手が野外公演用に明るい音色を要望したから。",
+              "フランス政府がより高い音叉を義務づける法律を可決したから。",
+              "ウィーンのパイプオルガンが冬の寒さで自然に音高が上がったから。"
+            ],
+            "answer": 1,
+            "explanation": "弦をきつく張ったバイオリンや明るい金管楽器の方が大型市民ホールで大きく響く（projected louder sound inside booming civic concert halls）ため楽器製作者がピッチを押し上げた。1が正解。",
+            "key_vocab": [
+              {
+                "en": "semitone",
+                "ja": "半音",
+                "pos": "名詞"
+              },
+              {
+                "en": "resonance",
+                "ja": "響き、共鳴",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What prompted the French government to set an official pitch standard in 1859?",
+            "question_ja": "1859年にフランス政府が公式ピッチ基準を制定するきっかけとなったのは何か。",
+            "choices": [
+              "Complaints from violinists about snapping strings during rehearsals",
+              "A trade treaty synchronizing pipe-organ production with London",
+              "Concern over increasing vocal strain and injury among top singers",
+              "An international conference held in Vienna establishing 440 hertz"
+            ],
+            "choices_ja": [
+              "練習中に弦が切れるというバイオリニストたちの苦情",
+              "ロンドンとパイプオルガン製造規格を統一する通商条約",
+              "著名な歌手たちの間で増える声帯への負担と障害への懸念",
+              "440ヘルツを定めたウィーンでの国際会議"
+            ],
+            "answer": 3,
+            "explanation": "著名ソリストたちの声帯障害増加を憂慮した（Alarmed by rising vocal injuries among celebrated soloists）ことがフランス政府介入の契機だった。3が正解。",
+            "key_vocab": [
+              {
+                "en": "tuning fork",
+                "ja": "音叉（おんさ）",
+                "pos": "名詞"
+              },
+              {
+                "en": "intervene",
+                "ja": "介入する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Pavement Materials Affect Urban Stormwater Flooding",
+        "speaker_gender": "female",
+        "passage": "As cloudbursts grow more intense in densely built metropolitan regions, municipal stormwater pipes frequently overflow within minutes, flooding subway entrances and basement shops. Civil engineers note that conventional asphalt and poured concrete act like impermeable shields, preventing rainwater from soaking into underlying soil and funneling massive runoff surges into aging underground drains all at once. One rapidly expanding alternative is permeable pavement—porous concrete, interlocking stone pavers, or open-grid asphalt resting atop crushed gravel reservoirs. During heavy downpours, rainwater percolates straight through the surface into the stone bed below, where it filters out oil and heavy metals before slowly recharging local groundwater. Although permeable parking lots require periodic vacuum sweeping so trapped dust does not clog their pores, cities from Copenhagen to Portland report dramatic reductions in flash-flood damage and sewer overflows.",
+        "passage_ja": "高密度に開発された大都市圏で局地豪雨が激しくなるにつれ、自治体の雨水排水管は数分で溢れ、地下鉄入口や地下店舗を浸水させることが増えている。土木技師によれば、従来のアスファルトや流し込みコンクリートは不透水性の盾のように働き、雨水が地下土壌へ浸透するのを妨げ、老朽化した地下排水管へ膨大な流出水を一気に流し込んでしまう。急速に普及しつつある代替策の一つが透水性舗装――砕石貯留層の上に敷かれた多孔質コンクリート、インターロッキング石材、または開粒度アスファルト――である。豪雨の際、雨水は表面を通り抜けて下の砕石層へ直接浸透し、そこで油分や重金属が濾過されたのちゆっくりと地域の地下水を涵養する。透水性駐車場は目詰まりを防ぐため定期的な吸引清掃が必要だが、コペンハーゲンからポートランドまでの各都市が鉄砲水被害と下水溢水の劇的な減少を報告している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Besides reducing surface runoff, what environmental benefit does permeable pavement provide?",
+            "question_ja": "地表流出を減らすことに加え、透水性舗装はどのような環境上の利点をもたらすか。",
+            "choices": [
+              "It eliminates the need for crushed gravel beneath city parking lots.",
+              "It captures heat from summer downpours to warm subway stations.",
+              "It filters pollutants out of rainwater while replenishing groundwater.",
+              "It expands the capacity of aging municipal stormwater pipes directly."
+            ],
+            "choices_ja": [
+              "市の駐車場の下に砕石層を敷く必要性をなくす。",
+              "夏の豪雨から熱を回収して地下鉄駅を暖める。",
+              "雨水から汚染物質を濾過しつつ地下水を涵養する。",
+              "老朽化した自治体の雨水排水管の容量を直接拡大する。"
+            ],
+            "answer": 3,
+            "explanation": "雨水が下の砕石層を通過する際に油分や重金属を濾過し、ゆっくりと地域地下水を涵養する（filters out oil and heavy metals before slowly recharging local groundwater）。3が正解。",
+            "key_vocab": [
+              {
+                "en": "impermeable",
+                "ja": "不透水性の、水を通さない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "percolate",
+                "ja": "浸透する、濾過される",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What ongoing maintenance does permeable pavement require?",
+            "question_ja": "透水性舗装にはどのような継続的維持管理が必要か。",
+            "choices": [
+              "Repaving the top stone layer after every intense cloudburst",
+              "Spraying chemical sealants over parking spaces before winter",
+              "Replacing underground gravel beds with poured concrete every decade",
+              "Regular vacuum cleaning to prevent dust from blocking its pores"
+            ],
+            "choices_ja": [
+              "激しい局地豪雨のたびに表層の石材を舗装し直すこと",
+              "冬の前に駐車区画へ化学防水剤を散布すること",
+              "10年ごとに地下砕石層をコンクリートへ入れ替えること",
+              "ほこりで気孔が詰まらないよう定期的に吸引清掃を行うこと"
+            ],
+            "answer": 4,
+            "explanation": "気孔がほこりで目詰まりしないよう定期的な吸引清掃（periodic vacuum sweeping so trapped dust does not clog their pores）が必要。4が正解。",
+            "key_vocab": [
+              {
+                "en": "clog",
+                "ja": "詰まらせる",
+                "pos": "動詞"
+              },
+              {
+                "en": "recharge",
+                "ja": "（地下水を）涵養する、補充する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "The Psychology of the 'IKEA Effect' in Consumer Behavior",
+        "speaker_gender": "male",
+        "passage": "Why do people often cherish a slightly wobbly bookshelf they bolted together themselves far more than a sturdier factory-assembled cabinet? Behavioral economists Michael Norton, Daniel Mochon, and Dan Ariely investigated this quirk and named it the 'IKEA effect'—a cognitive bias in which individuals place disproportionately high value on items they partially create. In controlled experiments, participants who folded simple origami paper cranes were willing to bid nearly five times as much to keep their own creations as outside observers offered for the exact same cranes, valuing their amateur work almost on par with expert origami. Crucially, however, the effect vanished whenever builders were prevented from finishing a task or asked to dismantle their completed model afterward. Product designers now harness this insight by letting shoppers customize sneakers or meal kits, striking a careful balance between rewarding effort and frustrating difficulty.",
+        "passage_ja": "なぜ人々は、工場で組み立てられた頑丈なキャビネットよりも、自分でボルトを締めて組み立てた少しぐらつく本棚の方をはるかに大切にすることがあるのだろうか。行動経済学者のマイケル・ノートン、ダニエル・モション、ダン・アリエリーはこの心理傾向を調査し、「イケア効果」と名づけた――自ら部分的に作り上げた品に不均衡なほど高い価値を見いだす認知バイアスである。統制実験で、簡単な折り鶴を折った被験者は、自分の作品を手元に残すために、同じ折り鶴に対して外部観察者が提示した額のほぼ5倍を支払う意思を示し、素人作品を熟練者の折り紙とほぼ同等に評価した。しかし決定的なことに、制作途中で中断させられたり完成後に分解を求められたりすると、この効果は消滅した。現在、製品設計者たちはスニーカーやミールキットのカスタマイズ体験を提供し、達成感のある労力と苛立つ難しさの絶妙な均衡を図ってこの知見を活用している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Under what condition did the 'IKEA effect' disappear in the researchers' experiments?",
+            "question_ja": "研究者らの実験において、「イケア効果」が消滅したのはどのような条件下だったか。",
+            "choices": [
+              "When participants were shown expert-made origami models beforehand",
+              "When builders could not complete the object or had to take it apart",
+              "When outside observers praised the quality of factory-made goods",
+              "When the assembly instructions required more than five simple steps"
+            ],
+            "choices_ja": [
+              "被験者が事前に熟練者作の折り紙モデルを見せられたとき",
+              "制作者が作品を完成させられなかったか後で分解しなければならなかったとき",
+              "外部観察者が工場製品の品質を称賛したとき",
+              "組立手順が5つ以上の単純工程を要したとき"
+            ],
+            "answer": 2,
+            "explanation": "作業の完了を阻まれたり、完成後に分解を求められたりした場合（prevented from finishing a task or asked to dismantle their completed model）に効果は消滅した。2が正解。",
+            "key_vocab": [
+              {
+                "en": "quirk",
+                "ja": "奇妙な傾向、癖",
+                "pos": "名詞"
+              },
+              {
+                "en": "dismantle",
+                "ja": "分解する、解体する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How are modern product designers applying findings from the 'IKEA effect'?",
+            "question_ja": "現代の製品設計者たちは「イケア効果」の知見をどのように応用しているか。",
+            "choices": [
+              "By selling furniture without any printed assembly manuals",
+              "By eliminating meal kits that take less than thirty minutes to cook",
+              "By offering manageable customization that gives buyers a sense of creation",
+              "By raising retail prices on factory-assembled household cabinets"
+            ],
+            "choices_ja": [
+              "印刷された組立説明書を一切つけずに家具を販売することで",
+              "調理時間が30分未満のミールキットを廃止することで",
+              "購入者に創造感を与える適度なカスタマイズ体験を提供することで",
+              "工場組立済みの家庭用キャビネットの小売価格を引き上げることで"
+            ],
+            "answer": 3,
+            "explanation": "スニーカーやミールキットのカスタマイズを消費者に楽しませ、達成感のある労力と過度な難しさの均衡を図っている（letting shoppers customize... striking a careful balance）。3が正解。",
+            "key_vocab": [
+              {
+                "en": "on par with",
+                "ja": "〜と同等で",
+                "pos": "前置詞句"
+              },
+              {
+                "en": "harness",
+                "ja": "活用する、利用する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Deciphering Ancient Roman Glassmaking Trade",
+        "speaker_gender": "female",
+        "passage": "Excavations across Britain, Germany, and North Africa routinely unearth delicately blown Roman glass perfume bottles, dining bowls, and window panes—even in frontier military forts thousands of kilometers from the Mediterranean. For decades, archaeologists assumed that every provincial town melted its own raw glass locally from regional river sand. Recent trace-element chemical analysis, however, tells a dramatically different story of industrial specialization. By measuring minute ratios of strontium and neodymium locked inside ancient shards, scientists proved that nearly all raw glass across the Western Roman Empire originated from massive primary tank furnaces along the coasts of Egypt and the Levant, where uniquely pure coastal sands yielded clear, workable glass. Shipped westward in multi-ton raw chunks aboard merchant freighters, this primary glass was then reheated and blown into finished vessels by hundreds of local workshops across Europe.",
+        "passage_ja": "英国、ドイツ、北アフリカ各地の発掘現場からは、地中海から何千キロも離れた辺境の軍事砦からでさえ、精巧に吹き成形された古代ローマのガラス製香水瓶、食器、窓ガラスが日常的に出土する。何十年もの間、考古学者たちは各属州の町が地元の川砂から独自に原料ガラスを溶かしていたと思い込んでいた。しかし最近の微量元素化学分析は、高度な産業分業というまったく異なる実像を明らかにした。古代ガラス片に含まれる微量のストロンチウムとネオジムの比率を測定した結果、西ローマ帝国全域のほぼすべての原料ガラスが、極めて純度の高い沿岸砂から透明で加工しやすいガラスが得られたエジプトおよびレヴァント沿岸の巨大一次溶解炉で生産されていたことが実証されたのである。商船で何トンもの粗ガラス塊として西方へ輸送され、欧州各地の何百もの地元工房で再加熱して吹き成形されていたのだ。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What earlier assumption did trace-element analysis of Roman glass overturn?",
+            "question_ja": "ローマガラスの微量元素分析は、従来のどのような仮説を覆したか。",
+            "choices": [
+              "That glass window panes were used exclusively inside Mediterranean villas",
+              "That local towns throughout the empire produced their own raw glass from local sand",
+              "That Egyptian merchants imported finished perfume bottles from northern Britain",
+              "That frontier military forts lacked access to delicate blown-glass tableware"
+            ],
+            "choices_ja": [
+              "窓ガラスは地中海の別荘内だけで使われていたという仮説",
+              "帝国内の各地の町が地元の砂から独自に原料ガラスを作っていたという仮説",
+              "エジプト商人が英国北部から完成品の香水瓶を輸入していたという仮説",
+              "辺境の軍事砦では精巧な吹きガラス食器が手に入らなかったという仮説"
+            ],
+            "answer": 2,
+            "explanation": "各属州の町が地元の川砂から原料ガラスを溶かしていたという従来の仮説（every provincial town melted its own raw glass locally from regional river sand）を覆し、エジプト・レヴァントでの集中生産と分業を実証した。2が正解。",
+            "key_vocab": [
+              {
+                "en": "unearth",
+                "ja": "発掘する、掘り出す",
+                "pos": "動詞"
+              },
+              {
+                "en": "trace element",
+                "ja": "微量元素",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What role did local European workshops play in the Roman glass supply chain?",
+            "question_ja": "ローマのガラス供給網において、欧州各地の地元工房はどのような役割を果たしていたか。",
+            "choices": [
+              "They mined pure coastal sand for export back to Egypt and the Levant.",
+              "They built multi-ton primary tank furnaces inside frontier army forts.",
+              "They tested raw glass chunks for strontium and neodymium purity.",
+              "They remelted imported raw glass chunks and shaped them into final goods."
+            ],
+            "choices_ja": [
+              "エジプトとレヴァントへ逆輸出するための純粋な沿岸砂を採掘していた。",
+              "辺境軍事砦の内部に数トン規模の一次溶解炉を建設していた。",
+              "粗ガラス塊のストロンチウムとネオジムの純度を検査していた。",
+              "輸入された粗ガラス塊を再加熱して最終製品へ成形していた。"
+            ],
+            "answer": 4,
+            "explanation": "商船で西方へ運ばれた粗ガラス塊を、欧州各地の地元工房が再加熱して吹き成形し完成品を作っていた（reheated and blown into finished vessels by hundreds of local workshops）。4が正解。",
+            "key_vocab": [
+              {
+                "en": "chunk",
+                "ja": "大きな塊",
+                "pos": "名詞"
+              },
+              {
+                "en": "freighter",
+                "ja": "貨物船、商船",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Bioacoustic Monitoring of Tropical Forest Health",
+        "speaker_gender": "male",
+        "passage": "Measuring whether a reforested tropical valley is truly recovering its biodiversity has traditionally required teams of specialist ornithologists and entomologists to camp in dense jungle for months—an expensive effort that covers only tiny plots at a time. Today, conservation technologists are transforming ecological surveys through bioacoustics. Compact, weatherproof audio recorders strapped to tree trunks capture the continuous soundscape of frogs, cicadas, primates, and canopy birds day and night across vast landscapes. Machine-learning models then translate thousands of hours of recordings into visual spectrograms, automatically identifying dozens of indicator species by their distinct calls. Crucially, acoustic monitors can even alert park rangers in real time to the unmistakable whine of illegal chainsaws or gunshots, enabling rapid intervention before logging crews clear irreplaceable old-growth corridors.",
+        "passage_ja": "再植林された熱帯の谷が本当に生物多様性を回復しているかを測定するには、従来、鳥類学者や昆虫学者の専門チームが何か月も鬱蒼としたジャングルに野営する必要があり、費用がかかるうえ一度にごく狭い区画しか調査できなかった。今日、保全技術者たちは「生物音響学（バイオアコースティクス）」によって生態調査を一変させている。樹幹に固定された小型耐候性録音機が、広大な地域にわたってカエル、セミ、霊長類、樹冠の鳥類の音風景を昼夜を問わず継続録音する。続いて機械学習モデルが何千時間もの録音を視覚的なスペクトログラムへ変換し、特有の鳴き声から何十種もの指標種を自動識別する。さらに重要な点として、音響モニターは違法チェーンソーや銃声の紛れもない音さえ公園監視員へリアルタイムで警告でき、伐採団がかけがえのない原生林回廊を切り開く前に迅速な介入を可能にしている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What limitation of traditional tropical biodiversity surveys does bioacoustics overcome?",
+            "question_ja": "生物音響学は従来の熱帯生物多様性調査のどのような限界を克服しているか。",
+            "choices": [
+              "Specialists could previously monitor only small areas at high cost.",
+              "Canopy birds refused to sing whenever field researchers camped nearby.",
+              "Weatherproof audio recorders could not operate during rainy seasons.",
+              "Entomologists lacked visual charts to classify tropical insect species."
+            ],
+            "choices_ja": [
+              "従来は専門家が多額の費用をかけて狭い区画しか調査できなかった点。",
+              "野外研究者が近くに野営するたびに樹冠の鳥が鳴かなくなった点。",
+              "耐候性録音機が雨季には稼働できなかった点。",
+              "昆虫学者が熱帯昆虫を分類するための視覚図表を持っていなかった点。"
+            ],
+            "answer": 1,
+            "explanation": "従来は専門チームが何か月も野営して高額な費用がかかるうえ、ごく狭い区画しかカバーできなかった（an expensive effort that covers only tiny plots at a time）という限界を克服している。1が正解。",
+            "key_vocab": [
+              {
+                "en": "soundscape",
+                "ja": "音風景、環境音の全体像",
+                "pos": "名詞"
+              },
+              {
+                "en": "indicator species",
+                "ja": "指標種",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do acoustic monitors assist park rangers in protecting old-growth forests?",
+            "question_ja": "音響モニターは原生林保護において公園監視員をどのように支援しているか。",
+            "choices": [
+              "By broadcasting recorded primate calls to scare away logging crews",
+              "By replacing all human patrols inside newly reforested corridors",
+              "By tracking the migration routes of endangered frogs across valleys",
+              "By sending immediate alerts upon detecting chainsaws or gunfire"
+            ],
+            "choices_ja": [
+              "伐採団を追い払うため録音した霊長類の鳴き声を流すことで",
+              "新たに再植林された回廊内の人間パトロールを全廃することで",
+              "谷を越える絶滅危惧カエルの移動経路を追跡することで",
+              "チェーンソーや銃声を検知した際に即座に警報を送ることで"
+            ],
+            "answer": 4,
+            "explanation": "違法チェーンソーや銃声の音を検知した際にリアルタイムで監視員へ警告できる（alert park rangers in real time to the unmistakable whine of illegal chainsaws or gunshots）。4が正解。",
+            "key_vocab": [
+              {
+                "en": "whine",
+                "ja": "うなり音、甲高い機械音",
+                "pos": "名詞"
+              },
+              {
+                "en": "intervention",
+                "ja": "介入、対処",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are planning to hike the Alpine Ridge Trail in a national park this Saturday morning with two friends. You have not yet reserved a trail pass, and you want to make sure your group can enter without driving a private car. You listen to the park's recorded trail update.",
+        "situation_ja": "あなたは今週土曜日の朝、友人2人と国立公園のアルパイン・リッジ・トレイルをハイキングする予定です。まだ入山パスを予約しておらず、自家用車を使わずに3人で入山できるか確認したいと思っています。公園の録音案内を聞きます。",
+        "question": "How can your group secure entry to the Alpine Ridge Trail on Saturday morning?",
+        "question_ja": "あなたのグループが土曜朝にアルパイン・リッジ・トレイルへ確実に入山するにはどうすればよいですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling Cascade National Park Trail Information. To prevent alpine meadow erosion, the Alpine Ridge Trail enforces a daily limit of two hundred hikers on weekends from May through September. Standard online hiking permits for this Saturday have already sold out. However, fifty additional permits are reserved exclusively for visitors arriving aboard the electric Valley Express shuttle bus, which departs Riverdale Station every thirty minutes starting at six-thirty a.m. Shuttle-linked trail passes are issued directly by the bus driver upon boarding—no advance reservation is needed, though seats are first-come, first-served, and cash is not accepted on board. Please bring a transit card or contactless bank card.",
+        "announcement_ja": "カスケード国立公園トレイル案内へお電話ありがとうございます。高山草原の侵食を防ぐため、アルパイン・リッジ・トレイルでは5月から9月の週末に1日200人の入山上限を実施しています。今週土曜日の通常オンライン入山許可証はすでに完売いたしました。ただし、午前6時30分から30分間隔でリバーデール駅を出発する電気シャトルバス「バレー・エクスプレス」でご来園の方専用に、50人分の追加許可証が確保されています。シャトル連動入山パスは乗車時に運転手から直接発行されます。事前予約は不要ですが先着順で、車内での現金払いはできません。交通系ICカードかタッチ決済対応銀行カードをご持参ください。",
+        "choices": [
+          "Reserve three remaining online permits before six-thirty a.m. Saturday",
+          "Drive to the trailhead early and pay the ranger station in cash",
+          "Board the Valley Express shuttle at Riverdale Station with a payment card",
+          "Call the bus company on Friday to book three shuttle-linked passes"
+        ],
+        "choices_ja": [
+          "土曜午前6時半前に残りのオンライン許可証を3人分予約する",
+          "登山口まで早朝に車で行き監視所で現金払いする",
+          "カードを持ってリバーデール駅からバレー・エクスプレスに乗車する",
+          "金曜にバス会社へ電話してシャトル連動パス3枚を予約する"
+        ],
+        "answer": 3,
+        "explanation": "通常オンライン許可証は完売だが、リバーデール駅発の電気シャトルバス乗車者専用に50枠が確保され、事前予約不要・現金不可（カード必要）で乗車時に運転手から発行される。3が正解。",
+        "key_vocab": [
+          {
+            "en": "first-come, first-served",
+            "ja": "先着順の",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "contactless",
+            "ja": "非接触型（タッチ決済）の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You recently switched employers and want to enroll in the new city commuter-rail digital pass linked to your municipal e-wallet. You already have a verified e-wallet account, and you call the transit customer hotline to check how to activate the commuter discount.",
+        "situation_ja": "あなたは最近転職し、自治体の電子ウォレットと連動した新しい市営通勤鉄道デジタルパスに登録したいと考えています。本人確認済みの電子ウォレット口座はすでに持っており、通勤割引を有効化する方法を確認するため交通局の相談ダイヤルに電話します。",
+        "question": "What must you upload through the MetroConnect app to activate the discount?",
+        "question_ja": "割引を有効化するためにメトロコネクト・アプリから何をアップロードしなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to MetroConnect Digital Pass Support. Any resident with a verified municipal e-wallet can purchase single-ride QR tickets immediately inside the app. If you are applying for the thirty-percent monthly commuter discount—or updating your pass after changing workplaces—please open the Commuter Benefits tab and upload a PDF letter of employment confirmation issued within the past thirty days showing your new office postal code. You do not need to visit a ticket counter or submit bank statements. Once our staff verifies the postal code, which typically takes one business day, your discounted thirty-day pass will appear automatically in your wallet for activation.",
+        "announcement_ja": "メトロコネクト・デジタルパス・サポートへようこそ。本人確認済みの自治体電子ウォレットをお持ちの住民の方は、アプリ内で直ちに片道QR乗車券をご購入いただけます。30％割引の月間通勤パスを申請される方、または転職後にパスを更新される方は、「通勤特典」タブを開き、過去30日以内に発行された新しい勤務先の郵便番号が記載された在職証明書のPDFをアップロードしてください。切符売り場への来店や銀行明細の提出は不要です。係員が郵便番号を確認すると（通常1営業日）、割引適用の30日間パスが自動的にウォレットへ表示され有効化できます。",
+        "choices": [
+          "A recent employment confirmation PDF displaying your new workplace postal code",
+          "Your previous month's bank statement showing your e-wallet balance",
+          "A scanned photograph of a paper ticket purchased at the station counter",
+          "Your former employer's resignation certificate and residence card"
+        ],
+        "choices_ja": [
+          "新しい勤務先の郵便番号が記載された直近の在職証明書PDF",
+          "電子ウォレット残高を示す先月分の銀行取引明細",
+          "駅の窓口で購入した紙の定期券のスキャン写真",
+          "前職の退職証明書と住民カード"
+        ],
+        "answer": 1,
+        "explanation": "転職後の通勤割引登録には「過去30日以内に発行された新しい勤務先の郵便番号が記載された在職証明書PDF（a PDF letter of employment confirmation... showing your new office postal code）」のアップロードが必要。1が正解。",
+        "key_vocab": [
+          {
+            "en": "employment confirmation",
+            "ja": "在職証明書",
+            "pos": "名詞"
+          },
+          {
+            "en": "commuter benefits",
+            "ja": "通勤特典・割引",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You have been summoned to report for jury orientation at the District Courthouse tomorrow morning. You need to bring your mobile phone because you are expecting an urgent text from your child's school nurse, and you listen to the courthouse's pre-arrival voice guidance.",
+        "situation_ja": "あなたは明朝、地方裁判所の陪審員オリエンテーションへ出頭するよう召喚されています。子どもの学校の保健室から緊急の連絡が入る可能性があるため携帯電話を持参する必要があり、裁判所の来庁前音声案内を聞きます。",
+        "question": "What should you do with your phone when you arrive at the courthouse?",
+        "question_ja": "裁判所に到着したとき、携帯電話をどうすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Central District Courthouse Juror Line. Orientation check-in begins at eight-fifteen a.m. on the third floor. Please bring your printed summons and government-issued photo ID. Visitors are permitted to bring mobile phones through the main security screening, provided devices are switched to silent mode inside the jury assembly lounge. However, phones, smartwatches, and cameras are strictly prohibited inside active courtrooms. If you are called into a courtroom for juror selection, free coinless storage pouches with individual keys are available right outside every courtroom door—or if you anticipate an urgent family medical message, inform the jury clerk at check-in so staff can relay any emergency call to you immediately.",
+        "announcement_ja": "中央地方裁判所陪審員ダイヤルへお電話ありがとうございます。オリエンテーション受付は3階で午前8時15分から始まります。印刷された召喚状と公的顔写真付き身分証明書をご持参ください。来庁者は陪審員待合ラウンジ内でマナーモードにすることを条件に、メイン保安検査を通過して携帯電話を持ち込むことができます。ただし、審理中の法廷内では携帯電話、スマートウォッチ、カメラは厳禁です。陪審員選任のため法廷へ呼ばれた場合は、各法廷入口すぐ外に個別鍵付きの無料保管ポーチが用意されています。また緊急の家族医療連絡が見込まれる場合は、受付時に陪審書記へお知らせいただければ、係員が緊急連絡を直ちにお取り次ぎいたします。",
+        "choices": [
+          "Leave your phone at home because devices are banned at security",
+          "Keep it silent in the lounge and notify the jury clerk about possible urgent calls",
+          "Carry it inside the courtroom on vibrate mode during juror selection",
+          "Check it at the front security desk along with your printed summons"
+        ],
+        "choices_ja": [
+          "保安検査で禁止されているため携帯電話を自宅に置いていく",
+          "ラウンジではマナーモードにし、緊急連絡の可能性を陪審書記に伝える",
+          "陪審員選任中はバイブレーション設定のまま法廷内へ持ち込む",
+          "印刷された召喚状と一緒に正面保安検査デスクへ預ける"
+        ],
+        "answer": 2,
+        "explanation": "待合ラウンジ内はマナーモードで持ち込み可能であり、法廷内は厳禁だが緊急の家族医療連絡が見込まれる場合は受付時に陪審書記へ知らせれば緊急連絡を即座に取り次いでもらえる。2が正解。",
+        "key_vocab": [
+          {
+            "en": "summons",
+            "ja": "召喚状",
+            "pos": "名詞"
+          },
+          {
+            "en": "relay",
+            "ja": "取り次ぐ、中継する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a visiting biology researcher arriving at a university biotech institute for a two-week collaborative experiment on heat-stable enzymes. You have already completed the online biosafety quiz, and you listen to the lab manager's welcome voicemail.",
+        "situation_ja": "あなたは客員生物学研究者で、耐熱性酵素に関する2週間の共同実験のため大学バイオテクノロジー研究所へ到着したところです。オンラインのバイオセーフティ確認テストはすでに完了しており、研究室マネージャーからの歓迎留守電メッセージを聞きます。",
+        "question": "What must you do before entering Wet Lab 302 this afternoon?",
+        "question_ja": "今日の午後、ウェットラボ302に入る前に何をしなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "Hi, welcome to the Pacific Biotech Institute! This is Dr. Morales from Lab Operations. I see on the portal that you already passed our online biosafety quiz—thanks for handling that ahead of time. Before you can enter Wet Lab 302 to begin your enzyme assays this afternoon, please stop by the Security Office in Building A to pick up your temporary magnetic keycard, and then attend our brief fifteen-minute chemical-spill walkthrough in Room 108 at one-fifteen p.m. Lab coats and protective goggles are provided inside Lab 302, so there's no need to buy your own. Feel free to drop your luggage in the visiting-scholar lockers next to Room 108 beforehand.",
+        "announcement_ja": "こんにちは、パシフィック・バイオテック研究所へようこそ！ラボ運営部のモラレス博士です。ポータル上でオンライン・バイオセーフティテストにすでに合格されているのを確認しました――事前に済ませていただきありがとうございます。今日の午後ウェットラボ302に入って酵素分析を始める前に、A棟の警備室へ立ち寄って一時磁気キーカードを受け取り、その後午後1時15分に108号室で行われる15分間の薬品漏洩対応説明会へご参加ください。白衣と保護ゴーグルは302号室内に用意してありますので購入は不要です。事前に108号室隣の客員研究者ロッカーへお荷物を預けていただいて構いません。",
+        "choices": [
+          "Retake the online biosafety quiz inside Room 108",
+          "Purchase a lab coat and protective goggles at Building A",
+          "Store your enzyme samples in the visiting-scholar lockers",
+          "Collect a temporary keycard and join the one-fifteen safety walkthrough"
+        ],
+        "choices_ja": [
+          "108号室内でオンライン・バイオセーフティテストを再受験する",
+          "A棟で白衣と保護ゴーグルを購入する",
+          "客員研究者ロッカーに酵素サンプルを保管する",
+          "一時キーカードを受け取り1時15分の安全説明会に参加する"
+        ],
+        "answer": 4,
+        "explanation": "ウェットラボ302に入る前に、A棟警備室で一時磁気キーカードを受け取り、午後1時15分に108号室の15分間薬品漏洩対応説明会（chemical-spill walkthrough）へ参加する必要がある。4が正解。",
+        "key_vocab": [
+          {
+            "en": "assay",
+            "ja": "（生化学的な）分析、検定",
+            "pos": "名詞"
+          },
+          {
+            "en": "walkthrough",
+            "ja": "実地説明会、手順確認",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are staying at an eco-lodge on a volcanic island and want to join tomorrow morning's sunrise marine-biology boat excursion. You have a mild shellfish allergy and prefer a vegetarian breakfast box. You hear the evening briefing message over the lodge intercom.",
+        "situation_ja": "あなたは火山島のエコロッジに滞在しており、明朝の日の出海洋生物学ボートツアーに参加したいと考えています。軽い甲殻類アレルギーがあり、ベジタリアン朝食ボックスを希望しています。ロッジの館内放送で夕方のブリーフィングを聞きます。",
+        "question": "What should you do before eight o'clock tonight?",
+        "question_ja": "今夜午後8時までに何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Good evening, guests of Caldera Eco-Lodge. Tomorrow's sunrise marine-biology boat excursion will depart from the South Dock promptly at five-forty-five a.m., returning by ten o'clock. Snorkeling masks, reef-safe sunscreen, and waterproof binoculars will be distributed aboard the vessel, so please leave personal chemical sunscreens in your cabin to protect the coral lagoon. Complimentary breakfast boxes are packed overnight for all participants. Our standard box includes smoked salmon and shrimp rolls; therefore, guests needing vegetarian, vegan, or allergy-safe meals must write their cabin number and dietary notes on the kitchen clipboard at the front desk by eight p.m. tonight. Life-jacket fitting begins on the dock at five-thirty sharp.",
+        "announcement_ja": "カルデラ・エコロッジご宿泊の皆様、こんばんは。明朝の日の出海洋生物学ボートツアーは南桟橋を午前5時45分ちょうどに出航し、午前10時までに帰着いたします。シュノーケルマスク、サンゴに優しい日焼け止め、防水双眼鏡は船上で配布しますので、サンゴ礁ラグーン保護のため個人用の化学日焼け止めは客室に置いてお出かけください。参加者全員分の無料朝食ボックスは夜間に用意されます。通常ボックスにはスモークサーモンと海老ロールが含まれておりますので、ベジタリアン、ヴィーガン、またはアレルギー対応食が必要な方は、今夜午後8時までにフロントデスクの厨房用クリップボードへ客室番号と食事条件をご記入ください。救命胴衣の装着は桟橋で5時30分ちょうどに開始します。",
+        "choices": [
+          "Pick up reef-safe sunscreen and binoculars at the front desk",
+          "Go to the South Dock for an evening life-jacket fitting",
+          "Record your cabin number and dietary needs on the front-desk clipboard",
+          "Purchase a vegetarian breakfast box from the lodge kitchen"
+        ],
+        "choices_ja": [
+          "フロントデスクでサンゴに優しい日焼け止めと双眼鏡を受け取る",
+          "夜間の救命胴衣装着のため南桟橋へ行く",
+          "フロントデスクのクリップボードに客室番号と食事条件を記入する",
+          "ロッジの厨房からベジタリアン朝食ボックスを購入する"
+        ],
+        "answer": 3,
+        "explanation": "通常朝食ボックスに海老ロールが含まれるため、アレルギー対応やベジタリアン食を希望する場合は今夜午後8時までにフロントデスクの厨房用クリップボードへ客室番号と食事条件を記入する必要がある。3が正解。",
+        "key_vocab": [
+          {
+            "en": "reef-safe",
+            "ja": "サンゴ礁に無害な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "clipboard",
+            "ja": "クリップボード、記入板",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

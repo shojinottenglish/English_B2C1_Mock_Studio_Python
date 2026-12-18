@@ -1,0 +1,2326 @@
+{
+  "exam_id": "exam_09",
+  "exam_number": 9,
+  "title": "第9回 大学中級レベル英語 模擬試験",
+  "theme_tag": "炭素回収・貯留（CCS）・音楽療法の臨床効果・古代マヤの水利技術・シェアリングエコノミーと観光",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "During severe coastal storms, local radio stations remain vital because they can rapidly (   ) emergency evacuation notices even when mobile networks fail.",
+        "choices": [
+          "suppress",
+          "deteriorate",
+          "confiscate",
+          "disseminate"
+        ],
+        "answer": 4,
+        "translation": "激しい沿岸暴風雨の際、携帯電話網が途絶えても緊急避難情報を迅速に広められるため、地元のラジオ局は不可欠であり続けている。",
+        "explanation": "disseminate は「（情報・知識・思想などを）広く伝える、普及させる、配信する」。緊急避難情報を迅速に広める文脈に最適。suppress（抑え込む）、confiscate（没収する）、deteriorate（劣化する）は不適。",
+        "key_vocab": [
+          {
+            "en": "disseminate",
+            "ja": "広く伝える、配信する",
+            "pos": "動詞"
+          },
+          {
+            "en": "evacuation",
+            "ja": "避難",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Several mid-sized Japanese municipalities have sent urban planners to Denmark to (   ) Copenhagen's safe, year-round bicycle commuter network.",
+        "choices": [
+          "revise",
+          "evade",
+          "emulate",
+          "forfeit"
+        ],
+        "answer": 3,
+        "translation": "日本の中規模自治体のいくつかは、コペンハーゲンの安全で通年利用可能な自転車通勤網を見習うため、都市計画家をデンマークへ派遣した。",
+        "explanation": "emulate は「（優れた手本・成功例などを）見習う、模倣して追いつこうとする」。海外の先進事例を参考に導入しようとする文脈にぴったり。evade（回避する）、revise（修正する）、forfeit（喪失する）は不適。",
+        "key_vocab": [
+          {
+            "en": "emulate",
+            "ja": "見習う、模倣する",
+            "pos": "動詞"
+          },
+          {
+            "en": "year-round",
+            "ja": "通年の、一年中の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Heavy snowdrifts along the mountain railway tracks continued to (   ) relief supplies from reaching isolated villages for nearly forty-eight hours.",
+        "choices": [
+          "expedite",
+          "nurture",
+          "impede",
+          "endorse"
+        ],
+        "answer": 3,
+        "translation": "山岳鉄道路線沿いの深い吹きだまりが、ほぼ48時間にわたり孤立した村々への救援物資の到着を妨げ続けた。",
+        "explanation": "impede は「（進行・発展・移動などを）妨げる、遅らせる」。雪の吹きだまりが救援物資輸送を阻害する文脈に最適。expedite（迅速化する）、nurture（育てる）、endorse（支持する）は逆の意味または不適。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、阻害する",
+            "pos": "動詞"
+          },
+          {
+            "en": "relief supplies",
+            "ja": "救援物資",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Once the billing software error was discovered, the electric utility apologized publicly and promised to (   ) all overcharged customer accounts within five days.",
+        "choices": [
+          "aggravate",
+          "neglect",
+          "fabricate",
+          "rectify"
+        ],
+        "answer": 4,
+        "translation": "請求ソフトウェアの誤りが発覚すると、電力会社は公に謝罪し、過大請求されたすべての顧客口座を5日以内に是正すると約束した。",
+        "explanation": "rectify は「（誤り・不具合・不公正などを）正す、是正する、修正する」。過大請求のミスを正す文脈に最適。aggravate（悪化させる）、neglect（怠る）、fabricate（捏造する）は不適。",
+        "key_vocab": [
+          {
+            "en": "rectify",
+            "ja": "是正する、修正する",
+            "pos": "動詞"
+          },
+          {
+            "en": "overcharge",
+            "ja": "過大請求する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "To (   ) limited municipal funding for the botanical conservatory, the trustees launched an endowment campaign backed by local businesses.",
+        "choices": [
+          "suspend",
+          "curtail",
+          "augment",
+          "deplete"
+        ],
+        "answer": 3,
+        "translation": "植物園温室に対する限られた市の予算を増強するため、理事会は地元企業の支援を受けた基金募集キャンペーンを開始した。",
+        "explanation": "augment は「（資金・収入・規模などを）増やす、増強する、補う」。限られた公的予算を民間寄付で補い増やす文脈に最適。curtail（削減する）、suspend（一時停止する）、deplete（枯渇させる）は不適。",
+        "key_vocab": [
+          {
+            "en": "augment",
+            "ja": "増強する、増やす",
+            "pos": "動詞"
+          },
+          {
+            "en": "endowment",
+            "ja": "基本財産、寄付基金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Many historians regard the completion of the transcontinental telegraph line as a major (   ) for the rapid expansion of national news agencies.",
+        "choices": [
+          "remnant",
+          "obstacle",
+          "catalyst",
+          "burden"
+        ],
+        "answer": 3,
+        "translation": "多くの歴史家は、大陸横断電信線の完成を全国通信社の急速な拡大をもたらした大きな触媒（起爆剤）とみなしている。",
+        "explanation": "catalyst は「触媒、変化や発展を引き起こすきっかけ・原動力」。catalyst for ... の形で社会変化の引き金を表す定番語。remnant（残存物）、obstacle（障害）、burden（負担）は不適。",
+        "key_vocab": [
+          {
+            "en": "catalyst",
+            "ja": "触媒、起爆剤、きっかけ",
+            "pos": "名詞"
+          },
+          {
+            "en": "transcontinental",
+            "ja": "大陸横断の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Remote collaboration software has introduced a new workplace (   ) in which teams measure productivity by outcomes rather than hours spent at a desk.",
+        "choices": [
+          "paradigm",
+          "monopoly",
+          "verdict",
+          "deficit"
+        ],
+        "answer": 1,
+        "translation": "遠隔共同作業ソフトウェアは、チームがデスクに座った時間ではなく成果で生産性を測る新しい職場の枠組み（パラダイム）をもたらした。",
+        "explanation": "paradigm は「パラダイム、理論的枠組み、支配的な考え方・モデル」。働き方の根本的なモデル転換を表すのに最適。monopoly（独占）、verdict（評決）、deficit（赤字・不足）は不適。",
+        "key_vocab": [
+          {
+            "en": "paradigm",
+            "ja": "パラダイム、基本的枠組み",
+            "pos": "名詞"
+          },
+          {
+            "en": "outcome",
+            "ja": "成果、結果",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Decades of unregulated groundwater pumping across the arid plateau have led to the alarming (   ) of aquifers that once fed seasonal springs.",
+        "choices": [
+          "proliferation",
+          "depletion",
+          "restoration",
+          "elevation"
+        ],
+        "answer": 2,
+        "translation": "乾燥高原全域で何十年も無規制に地下水をくみ上げた結果、かつて季節の湧水を潤していた帯水層の憂慮すべき枯渇を招いた。",
+        "explanation": "depletion は「枯渇、消耗、激減」。資源や地下水を使い尽くして減る現象を表す最重要語。proliferation（急増）、restoration（回復）、elevation（上昇・標高）は不適。",
+        "key_vocab": [
+          {
+            "en": "depletion",
+            "ja": "枯渇、消耗",
+            "pos": "名詞"
+          },
+          {
+            "en": "aquifer",
+            "ja": "帯水層",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "When astronomers noticed a faint brightness (   ) in the distant star's light curve, they quickly suspected an orbiting rocky planet passing in front of it.",
+        "choices": [
+          "courtesy",
+          "liability",
+          "harmony",
+          "anomaly"
+        ],
+        "answer": 4,
+        "translation": "天文学者たちが遠方の恒星の光度曲線にかすかな明るさの異常（変則）に気づいたとき、手前を通過する周回岩石惑星の存在をすぐに疑った。",
+        "explanation": "anomaly は「異常、変則、予測からの逸脱」。科学観測データ上の特異な揺らぎを指す定番語。courtesy（礼儀）、liability（負債）、harmony（調和）は不適。",
+        "key_vocab": [
+          {
+            "en": "anomaly",
+            "ja": "異常、変則、特異点",
+            "pos": "名詞"
+          },
+          {
+            "en": "orbiting",
+            "ja": "軌道を周回する",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "To safeguard the scientific (   ) of clinical drug trials, independent statisticians review patient results without knowing which group received the placebo.",
+        "choices": [
+          "lenience",
+          "complacency",
+          "integrity",
+          "hostility"
+        ],
+        "answer": 3,
+        "translation": "臨床薬物試験の科学的誠実性（信頼性）を守るため、独立した統計学者がどの群に偽薬が投与されたか知らされない状態で患者データを精査する。",
+        "explanation": "integrity は「誠実さ、高潔さ、完全性・信頼性」。scientific integrity（研究の公正性・信頼性）は学術分野の頻出表現。lenience（寛大さ）、complacency（自己満足）、hostility（敵意）は不適。",
+        "key_vocab": [
+          {
+            "en": "integrity",
+            "ja": "誠実さ、公正性、完全性",
+            "pos": "名詞"
+          },
+          {
+            "en": "placebo",
+            "ja": "偽薬、プラセボ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Although tunneling beneath the harbor sounded appealing, engineering consultants concluded that a floating cable-stayed bridge was far more economically (   ).",
+        "choices": [
+          "feasible",
+          "arbitrary",
+          "trivial",
+          "erratic"
+        ],
+        "answer": 1,
+        "translation": "港の地下にトンネルを掘る案は魅力的に思えたが、土木コンサルタントは浮体式斜張橋の方が経済的にはるかに実現可能であると結論づけた。",
+        "explanation": "feasible は「実行可能な、実現可能な」。economically / technically feasible は政策・工学記事の定番表現。arbitrary（恣意的な）、trivial（些細な）、erratic（不規則な）は不適。",
+        "key_vocab": [
+          {
+            "en": "feasible",
+            "ja": "実行可能な、実現可能な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "cable-stayed bridge",
+            "ja": "斜張橋",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Despite decades of international clinical research, a universal vaccine effective against every mutated strain of influenza remains (   ).",
+        "choices": [
+          "abundant",
+          "elusive",
+          "compulsory",
+          "redundant"
+        ],
+        "answer": 2,
+        "translation": "何十年もの国際的な臨床研究にもかかわらず、インフルエンザのあらゆる変異株に有効な万能ワクチンは依然として達成困難（捉えどころのないもの）のままである。",
+        "explanation": "elusive は「捉えにくい、達成しにくい、なかなか手に入らない」。Despite decades of research（長年の研究にもかかわらず）と響き合い、目標がまだ遠いことを表す。abundant（豊富な）、compulsory（義務の）、redundant（冗長な）は不適。",
+        "key_vocab": [
+          {
+            "en": "elusive",
+            "ja": "捉えにくい、達成困難な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "strain",
+            "ja": "（ウイルスなどの）株、系統",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Accurate weather buoys drifting across the Pacific Ocean have become (   ) tools for forecasting El Nino rainfall shifts months in advance.",
+        "choices": [
+          "disposable",
+          "indifferent",
+          "precarious",
+          "indispensable"
+        ],
+        "answer": 4,
+        "translation": "太平洋を漂う高精度な気象ブイは、エルニーニョによる降雨変化を数か月前に予測するための不可欠な道具となっている。",
+        "explanation": "indispensable は「不可欠な、なくてはならない」。長期気象予測に欠かせない道具という文脈に最適。disposable（使い捨ての）、indifferent（無関心な）、precarious（不安定な）は不適。",
+        "key_vocab": [
+          {
+            "en": "indispensable",
+            "ja": "不可欠な、なくてはならない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "buoy",
+            "ja": "ブイ、浮標",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Recent labor studies show that rising downtown childcare costs fall (   ) on single-parent households and service-sector workers.",
+        "choices": [
+          "cordially",
+          "tentatively",
+          "disproportionately",
+          "sparsely"
+        ],
+        "answer": 3,
+        "translation": "最近の労働調査は、都心の保育料上昇がひとり親世帯やサービス業労働者に不釣り合いに重くのしかかっていることを示している。",
+        "explanation": "disproportionately は「不釣り合いに、偏って、過度に」。負担や影響が特定層に偏ることを表す社会科学の頻出副詞。cordially（丁重に）、tentatively（暫定的に）、sparsely（まばらに）は不適。",
+        "key_vocab": [
+          {
+            "en": "disproportionately",
+            "ja": "不釣り合いに、偏って",
+            "pos": "副詞"
+          },
+          {
+            "en": "service sector",
+            "ja": "サービス業部門",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "The new municipal parking fee was (   ) introduced to cut traffic exhaust, though critics suspect its true purpose is to patch a budget shortfall.",
+        "choices": [
+          "ostensibly",
+          "unequivocally",
+          "meticulously",
+          "perpetually"
+        ],
+        "answer": 1,
+        "translation": "新しい市の駐車料金は表向きは排気ガス削減のために導入されたが、批判派はその真の目的が予算不足の穴埋めにあると疑っている。",
+        "explanation": "ostensibly は「表向きは、うわべは」。though critics suspect its true purpose ...（しかし批判派は真の目的を疑っている）という対比に完璧に一致する。unequivocally（明確に）、meticulously（綿密に）、perpetually（永遠に）は不適。",
+        "key_vocab": [
+          {
+            "en": "ostensibly",
+            "ja": "表向きは、表面上は",
+            "pos": "副詞"
+          },
+          {
+            "en": "shortfall",
+            "ja": "不足額、赤字",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Regular moderate exercise and a balanced diet rich in leafy vegetables can help older adults (   ) cardiovascular decline.",
+        "choices": [
+          "give in to",
+          "ward off",
+          "step into",
+          "run out of"
+        ],
+        "answer": 2,
+        "translation": "定期的な適度な運動と葉物野菜が豊富なバランスの良い食事は、高齢者が心血管機能の低下を防ぐのに役立つ。",
+        "explanation": "ward off ... は「（病気・危険・攻撃などを）防ぐ、追い払う、未然に避ける」。健康維持の文脈で非常によく使われる句動詞。give in to（〜に屈する）、step into（〜に足を踏み入れる）、run out of（〜を切らす）は不適。",
+        "key_vocab": [
+          {
+            "en": "ward off",
+            "ja": "（病気・危機などを）防ぐ、かわす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "cardiovascular",
+            "ja": "心血管の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "The sudden discovery of silver ore in the remote valley quickly (   ) a bustling boomtown complete with banks, newspapers, and rail depots.",
+        "choices": [
+          "put an end to",
+          "fell short of",
+          "gave rise to",
+          "kept pace with"
+        ],
+        "answer": 3,
+        "translation": "人里離れた渓谷での銀鉱石の突然の発見は、銀行や新聞社、鉄道駅を備えた活気あるブームタウンを瞬く間に生み出した。",
+        "explanation": "give rise to ... は「〜を引き起こす、〜を生み出す、〜の起源となる」。ある出来事が新たな社会現象や町を生み出す文脈に最適。put an end to（〜を終わらせる）、fall short of（〜に届かない）、keep pace with（〜と歩調を合わせる）は不適。",
+        "key_vocab": [
+          {
+            "en": "give rise to",
+            "ja": "〜を生み出す、引き起こす",
+            "pos": "熟語"
+          },
+          {
+            "en": "ore",
+            "ja": "鉱石",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "In designing the earthquake-resistant wooden pavilion, the architect chose to (   ) centuries-old Japanese joinery methods alongside modern steel dampers.",
+        "choices": [
+          "refrain from",
+          "dispose of",
+          "back out of",
+          "draw on"
+        ],
+        "answer": 4,
+        "translation": "耐震木造パビリオンを設計するにあたり、その建築家は現代の鋼製ダンパーと並べて数世紀にわたる日本の伝統的な木組み技法を活用することを選んだ。",
+        "explanation": "draw on ... は「（経験・知識・伝統・資源など）を活用する、頼る、引き出す」。伝統技法を取り入れて設計する文脈にぴったり。refrain from（〜を控える）、dispose of（〜を処分する）、back out of（〜から手を引く）は不適。",
+        "key_vocab": [
+          {
+            "en": "draw on",
+            "ja": "〜を活用する、〜に依拠する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "joinery",
+            "ja": "木組み、指物技術",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Carbon Capture and Storage: Promise and Realities",
+        "paragraphs": [
+          "Even if nations rapidly expand solar, wind, and battery infrastructure over the next two decades, climate scientists acknowledge that certain heavy industries—most notably cement kilns, chemical refineries, and blast-furnace steelworks—cannot easily eliminate carbon dioxide through electrification alone. Chemical reactions inside cement manufacturing release carbon directly from heated limestone regardless of how clean the factory's power source is. To address these stubborn emissions, engineers have developed Carbon Capture and Storage, or CCS, a suite of technologies designed to ( 19 ) before it enters the atmosphere.",
+          "In point-source capture, chemical solvents scrub carbon dioxide from industrial smokestacks, compress the gas into a dense supercritical fluid, and pipe it deep underground into depleted oil fields or porous saline aquifers capped by impermeable shale. A newer approach, direct air capture, uses giant fan arrays and mineral filters to pull already dispersed carbon straight out of ambient air. ( 20 ), separating dilute carbon dioxide from ordinary air requires enormous electricity and heat, making current direct air capture facilities roughly five to ten times costlier per ton than capturing emissions directly at factory flues.",
+          "Beyond engineering costs, CCS has sparked fierce debate among environmental economists and policy analysts. Critics fear that generous public subsidies for carbon capture could create a 'moral hazard,' encouraging fossil-fuel producers to delay phasing out coal and oil under the assumption that future machines will clean up the sky. Proponents counter that transparent carbon pricing and strict lifecycle accounting can prevent misuse, ensuring CCS serves strictly as ( 21 ) rather than an excuse to postpone renewable transitions."
+        ],
+        "paragraph_translations": [
+          "仮に各国が今後20年間で太陽光・風力・蓄電池インフラを急速に拡充したとしても、気候科学者たちは一部の重工業――とりわけセメント窯、化学精製所、高炉製鉄所――は電化だけでは容易に二酸化炭素をゼロにできないと認めている。セメント製造内部の化学反応では、工場の電力源がいかにクリーンであっても加熱された石灰石から直接炭素が放出される。こうした削減困難な排出に対処するため、技術者たちは大気中へ放出される前に産業排ガスから二酸化炭素を分離し恒久的に隔離するよう設計された一連の技術「炭素回収・貯留（CCS）」を開発してきた。",
+          "排出源回収では、化学溶剤が工場の煙突から二酸化炭素を吸収し、ガスを高密度の超臨界流体へ圧縮した後、不透水性の頁岩層に蓋をされた枯渇油田や多孔質の塩水帯水層へ地下深く圧送する。より新しい手法である直接空気回収（DAC）は、巨大なファン列と鉱物フィルターを用いて、すでに大気中に拡散した炭素を周囲の空気から直接吸い取る。しかしながら、通常の空気から希薄な二酸化炭素を分離するには莫大な電力と熱を要するため、現行の直接空気回収施設は工場煙突での直接回収に比べ1トンあたり約5〜10倍ものコストがかかる。",
+          "技術コスト以外にも、CCSは環境経済学者や政策アナリストの間で激しい議論を呼んでいる。批判派は、炭素回収への手厚い公的補助金が「モラルハザード」を生み、将来の機械が空をきれいにしてくれるという前提のもとで化石燃料生産者が石炭や石油の段階的廃止を先延ばしにしかねないと懸念する。一方、推進派は透明なカーボンプライシングと厳格なライフサイクル算定によって悪用を防ぎ、CCSが再生可能エネルギー移行を遅らせる口実ではなく、脱炭素化が困難な部門向けの補完的ツールとして厳格に機能するようにできると反論している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "trap industrial carbon emissions and lock them underground",
+              "replace limestone in every global construction project",
+              "convert cement kilns into wind-powered electric plants",
+              "measure atmospheric temperatures around coastal refineries"
+            ],
+            "choices_ja": [
+              "産業由来の炭素排出を捕集して地下に封じ込めること",
+              "世界中の建設事業すべてから石灰石を置き換えること",
+              "セメント窯を風力発電所へ転換すること",
+              "沿岸の精製所周辺の大気温を測定すること"
+            ],
+            "answer": 1,
+            "explanation": "直前で電化だけでは削減困難な産業排出が述べられ、空所直後に before it enters the atmosphere（大気中に入る前に）と続くうえ、第2段落で煙突からの回収と地下貯留が説明されているため、選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "kiln",
+                "ja": "窯（かま）、焼成炉",
+                "pos": "名詞"
+              },
+              {
+                "en": "stubborn",
+                "ja": "頑固な、削減困難な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "In a similar manner",
+              "However",
+              "As a result of subsidies",
+              "For this geological reason"
+            ],
+            "choices_ja": [
+              "同様の方法で",
+              "しかしながら",
+              "補助金の結果として",
+              "この地質学的理由により"
+            ],
+            "answer": 2,
+            "explanation": "空所前で直接空気回収（DAC）という新手法を紹介し、空所後で「莫大な電力と熱を要し工場煙突回収の5〜10倍高価になる」という大きな課題へ転換している。逆接の However（選択肢2）が正解。",
+            "key_vocab": [
+              {
+                "en": "dilute",
+                "ja": "希薄な、薄い",
+                "pos": "形容詞"
+              },
+              {
+                "en": "flue",
+                "ja": "煙道、煙突",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "the primary revenue stream for coal mining firms",
+              "a full replacement for solar and wind electricity",
+              "a targeted backup for hard-to-abate industrial sectors",
+              "an unregulated alternative to international carbon pricing"
+            ],
+            "choices_ja": [
+              "石炭採掘企業にとっての主要な収益源",
+              "太陽光・風力発電の全面的な代替手段",
+              "削減困難な産業部門向けの狙いを定めた補完策",
+              "国際カーボンプライシングに代わる無規制の代替案"
+            ],
+            "answer": 3,
+            "explanation": "直後の rather than an excuse to postpone renewable transitions（再エネ移行を先延ばしにする口実ではなく）と対比され、第1段落の削減困難な重工業への適用という文脈にも呼応する選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "moral hazard",
+                "ja": "モラルハザード（規律の緩み）",
+                "pos": "名詞"
+              },
+              {
+                "en": "hard-to-abate",
+                "ja": "排出削減が困難な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Neurologic Music Therapy in Modern Clinical Care",
+        "paragraphs": [
+          "For centuries, physicians observed informally that soothing melodies could calm restless hospital patients, yet music was long regarded as a pleasant diversion rather than a formal medical treatment. Over the past twenty-five years, however, functional brain imaging has transformed that view by revealing how deeply musical processing engages neural circuits governing movement, speech, and emotion simultaneously. Building on these discoveries, researchers developed Neurologic Music Therapy—an evidence-based clinical discipline that uses standardized musical interventions to ( 22 ) caused by stroke, trauma, or neurodegenerative disease.",
+          "Two clinical protocols illustrate how remarkably music can bypass damaged brain regions. In Melodic Intonation Therapy, stroke survivors who have lost the ability to speak due to left-hemisphere injury learn to sing short everyday phrases while tapping rhythmic beats with their left hand. Because musical pitch and melody engage intact networks in the right hemisphere, patients gradually transfer sung phrases back into spoken conversation. ( 23 ), patients with Parkinson's disease often struggle with sudden 'freezing' episodes while walking; listening to a steady rhythmic metronome provides an external auditory timing cue that synchronizes motor cortex firing and immediately steadies their stride.",
+          "As randomized clinical trials continue documenting measurable gains in gait speed, speech fluency, and anxiety reduction, major rehabilitation hospitals are steadily integrating board-certified music therapists into multidisciplinary care teams alongside physical and speech therapists. Still, broader patient access remains uneven because many national health insurers classify musical rehabilitation as an optional wellness service rather than a reimbursable therapy. Advocates contend that establishing unified clinical licensing and cost-effectiveness data will help hospitals ( 24 ) across everyday public healthcare."
+        ],
+        "paragraph_translations": [
+          "何世紀もの間、医師たちは穏やかな旋律が落ち着かない入院患者を和らげることを非公式に観察してきたが、音楽は長らく正式な医療行為というより心地よい気晴らしとみなされていた。しかし過去25年間、機能的脳画像診断が、音楽処理が運動・言語・情動を司る神経回路を同時にどれほど深く活性化させるかを明らかにし、その見方を一変させた。これらの発見に基づき、研究者たちは脳卒中や外傷、神経変性疾患によって引き起こされた運動・言語・認知障害からの回復を助けるため標準化された音楽的介入を用いる科学的根拠に基づく臨床分野「神経学的音楽療法」を開発した。",
+          "2つの臨床プロトコルは、音楽が損傷した脳領域をいかに見事に迂回できるかを示している。メロディック・イントネーション療法では、左脳損傷により発話能力を失った脳卒中患者が、左手でリズムを刻みながら短い日常フレーズを歌う訓練を行う。音楽の音高や旋律は損傷していない右脳のネットワークを動員するため、患者は歌ったフレーズを次第に通常の話し言葉へと移行できる。同様に、パーキンソン病患者は歩行中に突然足がすくむ症状に悩まされることが多いが、一定のテンポのメトロノームを聴くことで外部の聴覚タイミング手がかりが得られ、運動野の発火が同期して歩幅が直ちに安定する。",
+          "無作為化臨床試験によって歩行速度、発話の流暢さ、不安軽減における目に見える改善が実証され続けるにつれ、大手リハビリ病院は理学療法士や言語聴覚士と並ぶ多職種ケアチームへ認定音楽療法士を着実に組み込んでいる。それでも多くの公的医療保険が音楽リハビリを保険適用対象ではなく任意のウェルネスサービスに分類しているため、患者のアクセスには依然として偏りがある。推進派は、統一された臨床資格制度と費用対効果データを整備することで、病院が日常の公的医療全体へこれらの療法を標準治療として組み込めるようになると主張している。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "replace diagnostic brain imaging in emergency rooms",
+              "retrain impaired motor, speech, and cognitive functions",
+              "entertain hospital visitors during long surgical waits",
+              "compose original symphonies for medical school lectures"
+            ],
+            "choices_ja": [
+              "救急室での診断用脳画像検査を置き換えること",
+              "損なわれた運動・言語・認知機能を再訓練すること",
+              "長い手術待ち時間の間に病院の面会客を楽しませること",
+              "医学部の講義向けにオリジナルの交響曲を作曲すること"
+            ],
+            "answer": 2,
+            "explanation": "直前で音楽処理が運動・言語・情動の神経回路を活性化すると述べられ、空所直後に caused by stroke, trauma, or neurodegenerative disease（脳卒中・外傷・神経変性疾患によって引き起こされた）と続くため、損なわれた運動・言語・認知機能の再訓練（選択肢2）が最適。",
+            "key_vocab": [
+              {
+                "en": "diversion",
+                "ja": "気晴らし、娯楽",
+                "pos": "名詞"
+              },
+              {
+                "en": "neurodegenerative",
+                "ja": "神経変性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "On the other hand",
+              "Consequently",
+              "Despite this limitation",
+              "Similarly"
+            ],
+            "choices_ja": [
+              "一方で",
+              "その結果として",
+              "この限界にもかかわらず",
+              "同様に"
+            ],
+            "answer": 4,
+            "explanation": "第2段落冒頭で Two clinical protocols（2つの臨床プロトコル）と予告しており、1つ目の脳卒中発話療法に続いて2つ目のパーキンソン病歩行支援を並列提示している。Similarly（選択肢4）が正解。",
+            "key_vocab": [
+              {
+                "en": "intact",
+                "ja": "損なわれていない、無傷の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "synchronize",
+                "ja": "同期させる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "eliminate physical therapists from stroke recovery units",
+              "restrict clinical trials to private luxury clinics",
+              "expand insurance coverage for evidence-based music therapies",
+              "prevent patients from listening to recorded songs at home"
+            ],
+            "choices_ja": [
+              "脳卒中回復病棟から理学療法士を排除すること",
+              "臨床試験を民間の高級診療所のみに限定すること",
+              "科学的根拠に基づく音楽療法の保険適用を拡大すること",
+              "患者が自宅で録音音楽を聴くのを防ぐこと"
+            ],
+            "answer": 3,
+            "explanation": "直前で多くの医療保険が音楽リハビリを保険適用外（not a reimbursable therapy）としているためアクセスに偏りがあると述べている。統一資格と費用対効果データで保険適用を広げる（選択肢3）が論理的につながる。",
+            "key_vocab": [
+              {
+                "en": "reimbursable",
+                "ja": "保険適用・償還対象の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "multidisciplinary",
+                "ja": "多職種の、学際的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Hydraulic Engineering of the Ancient Maya",
+        "paragraphs": [
+          "When archaeologists look at maps of the ancient Maya heartland—spanning modern-day Guatemala, Belize, and southern Mexico—they face a striking geographical puzzle. Unlike ancient Mesopotamia along the Tigris and Euphrates or Egypt beside the Nile, the central Maya lowlands lacked major permanent rivers and lakes. Sitting atop porous limestone bedrock, heavy tropical rain during the six-month wet season rapidly drained underground, leaving settlements parched during the harsh five-month dry season. Yet Classic Maya cities such as Tikal and Calakmul sustained tens of thousands of residents for more than a millennium.",
+          "Excavations and sediment analyses reveal that Maya rulers achieved this feat through remarkably sophisticated urban water management. Rather than treating paved ceremonial plazas and pyramid courtyards solely as monumental architecture, Maya engineers sloped entire city centers slightly inward and sealed the surfaces with waterproof lime plaster. During monsoon downpours, these broad stone catchments funneled millions of liters of rainwater through stone channels into massive sunken reservoirs carved out of quarries used to build the temples themselves. At Tikal alone, ten interconnected reservoirs stored enough drinking water to carry the urban population safely through seasonal droughts.",
+          "Even more astonishingly, recent mineralogical testing at Tikal's Corriental reservoir uncovered the oldest known water filtration system in the Western Hemisphere. Maya engineers lined intake channels with crystalline quartz sand and zeolite—a volcanic mineral naturally capable of trapping heavy metals, harmful microbes, and unpleasant odors—transported from rock formations nearly thirty kilometers away. Because standing tropical reservoirs otherwise breed toxic algae and waterborne parasites, this engineered filtration bed kept municipal drinking supplies remarkably clean for centuries.",
+          "Yet this finely tuned hydraulic system also reveals the fragile limits of infrastructure during extreme climate shifts. Paleoclimate records preserved in stalagmites and lake cores indicate that between roughly 800 and 1000 CE, the Maya lowlands suffered a series of severe, multi-decade megadroughts. When rainfall fell below levels needed to refill urban reservoirs year after year, agricultural surpluses shrank and political confidence in royal water guardians collapsed, contributing to the gradual abandonment of interior cities while coastal trade towns endured."
+        ],
+        "paragraph_translations": [
+          "考古学者が現在のグアテマラ、ベリーズ、メキシコ南部にまたがる古代マヤ中心地域の地図を見ると、際立った地理的な謎に直面する。チグリス・ユーフラテス川沿いの古代メソポタミアやナイル川沿いのエジプトとは異なり、マヤ中部低地には大規模な恒常河川や湖が存在しなかった。多孔質の石灰岩岩盤の上に位置するため、6か月間の雨季に降る激しい熱帯雨は急速に地下へ染み込み、厳しい5か月間の乾季には集落が干上がってしまった。それでもティカルやカラクムルといった古典期マヤ都市は、1,000年以上にわたり何万人もの住民を支え続けたのである。",
+          "発掘調査と堆積物分析により、マヤの統治者たちが極めて高度な都市水管理によってこの偉業を成し遂げたことが明らかになっている。舗装された祭祀広場やピラミッドの中庭を単なる記念建造物として扱うのではなく、マヤの技術者は都市中心部全体をわずかに内側へ傾斜させ、表面を防水性の石灰漆喰で密閉した。モンスーンの豪雨の際、これらの広大な石造集水面は何百万リットルもの雨水を石製水路経由で、神殿建設の採石場跡を掘り抜いた巨大な貯水池へと導いた。ティカルだけでも10基の連結貯水池が、乾季を安全に乗り切るのに十分な飲料水を蓄えていた。",
+          "さらに驚くべきことに、ティカルのコリエンタル貯水池で行われた最近の鉱物学的検査で、西半球最古の浄水ろ過システムが発見された。マヤの技術者は取水路に結晶石英砂とゼオライト――重金属や有害微生物、不快な臭いを自然に吸着できる火山性鉱物――を敷き詰めており、それらを約30キロも離れた岩層から運んでいた。熱帯の溜め池は放置すれば有毒な藻類や水系寄生虫が繁殖するため、この人工ろ過床は何世紀にもわたり都市の飲料水を驚くほど清潔に保っていた。",
+          "しかしこの緻密に調整された水利システムは、極端な気候変動下におけるインフラの脆い限界も示している。鍾乳石や湖底堆積物コアに記録された古気候データによれば、西暦800年から1000年頃にかけてマヤ低地は数十年規模の深刻な大干ばつに繰り返し見舞われた。年々都市貯水池を満たすのに必要な降雨量を下回る状態が続くと、農業余剰が縮小し、水の管理者であった王権への政治的信頼が崩壊し、沿岸交易都市が存続する一方で内陸都市の段階的な放棄へとつながった。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "How did Maya engineers collect rainwater inside cities like Tikal?",
+            "question_ja": "ティカルなどの都市内で、マヤの技術者たちはどのように雨水を集めましたか。",
+            "choices": [
+              "By pumping groundwater up from deep limestone wells using wooden wheels",
+              "By diverting large permanent rivers across porous mountain valleys",
+              "By sloping plastered plazas to channel rainfall into sunken reservoirs",
+              "By collecting morning fog on tall cloth nets atop stone pyramids"
+            ],
+            "choices_ja": [
+              "木製水車を使って深い石灰岩の井戸から地下水をくみ上げることによって",
+              "多孔質の山間渓谷を横切って大きな恒常河川を引水することによって",
+              "漆喰で防水した広場に傾斜を付け、雨水を掘り込み貯水池へ導くことによって",
+              "石造ピラミッド頂上の高い布製ネットで朝霧を集めることによって"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'Maya engineers sloped entire city centers slightly inward and sealed the surfaces with waterproof lime plaster... funneled millions of liters of rainwater through stone channels into massive sunken reservoirs'",
+            "explanation": "第2段落より、祭祀広場や都市中心部全体をわずかに内側へ傾けて防水性の石灰漆喰で覆い、石製水路経由で巨大な貯水池へ雨水を導いたと説明されている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "porous",
+                "ja": "多孔質の、水を通しやすい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "quarry",
+                "ja": "採石場",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why did Maya builders transport quartz sand and zeolite roughly thirty kilometers to Tikal?",
+            "question_ja": "マヤの建設者たちが約30キロ先からティカルへ石英砂とゼオライトを運んだのはなぜですか。",
+            "choices": [
+              "To build a filtration bed that kept reservoir drinking water clean",
+              "To strengthen waterproof plaster covering ceremonial pyramid roofs",
+              "To fertilize agricultural fields during the five-month dry season",
+              "To trade rare volcanic stones with coastal towns in Belize"
+            ],
+            "choices_ja": [
+              "貯水池の飲料水を清潔に保つろ過床を造るため",
+              "祭祀用ピラミッド屋根を覆う防水漆喰を強化するため",
+              "5か月間の乾季に農地へ肥料を与えるため",
+              "ベリーズの沿岸都市と希少な火山岩を交易するため"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'lined intake channels with crystalline quartz sand and zeolite—a volcanic mineral naturally capable of trapping heavy metals, harmful microbes, and unpleasant odors... this engineered filtration bed kept municipal drinking supplies remarkably clean'",
+            "explanation": "第3段落より、石英砂とゼオライトは重金属・微生物・悪臭を吸着して都市の貯水池飲料水を清潔に保つ人工ろ過床のために30キロ先から運ばれた。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "waterborne",
+                "ja": "水系の、水を媒介とする",
+                "pos": "形容詞"
+              },
+              {
+                "en": "intake channel",
+                "ja": "取水路",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to the final paragraph, how did severe multi-decade droughts affect interior Maya cities?",
+            "question_ja": "最終段落によると、数十年規模の深刻な大干ばつはマヤの内陸都市にどのような影響を与えましたか。",
+            "choices": [
+              "They prompted residents to build taller stone temples along the coast.",
+              "They prevented reservoirs from refilling, weakening agriculture and royal authority.",
+              "They turned porous limestone quarries into permanent freshwater lakes.",
+              "They destroyed all paleoclimate evidence inside regional caves."
+            ],
+            "choices_ja": [
+              "住民に海岸沿いへより高い石造神殿を建てさせた。",
+              "貯水池への再貯水を妨げ、農業と王権への信頼を弱体化させた。",
+              "多孔質の石灰岩採石場を恒久的な淡水湖に変えた。",
+              "地域の洞窟内にあった古気候の証拠をすべて破壊した。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'When rainfall fell below levels needed to refill urban reservoirs year after year, agricultural surpluses shrank and political confidence in royal water guardians collapsed, contributing to the gradual abandonment of interior cities'",
+            "explanation": "最終段落で、度重なる大干ばつで貯水池が満たされなくなり、農業余剰の縮小と王権への政治的信頼崩壊が内陸都市の放棄につながったと述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "stalagmite",
+                "ja": "石筍（せきじゅん）",
+                "pos": "名詞"
+              },
+              {
+                "en": "abandonment",
+                "ja": "放棄、見捨てられること",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Short-Term Rentals and the Reinvention of Urban Tourism",
+        "paragraphs": [
+          "When peer-to-peer home-sharing platforms first debuted in the late 2000s, they marketed an appealingly personal vision of modern travel: ordinary city residents could rent out a spare bedroom or empty apartment while away on holiday, earning supplemental household income while offering visitors authentic neighborhood stays. Within a single decade, digital lodging marketplaces expanded rapidly to millions of active listings across virtually every major destination on earth. Economists initially praised the peer-to-peer model for dispersing tourist spending beyond traditional downtown hotel corridors, channeling restaurant, grocery, and bakery revenue toward outer residential districts previously overlooked by conventional travel guides.",
+          "As international booking volumes skyrocketed, however, the composition of hosts shifted dramatically away from casual home sharers. Detailed market audits conducted in historic cities such as Barcelona, Lisbon, and Kyoto revealed that a growing proportion of active listings were operated year-round by commercial investment firms and multi-unit property management companies rather than individual homeowners. Because renting a central two-bedroom flat to rotating vacationers can yield twice the monthly revenue of a standard residential lease, profit-driven landlords increasingly converted long-term apartments into full-time tourist suites, removing thousands of livable units from already tight urban housing markets.",
+          "Housing economists studying longitudinal rent records across dozens of major metropolitan areas have documented a measurable upward push on residential rents and home purchase prices in neighborhoods with dense short-term rental clusters. Beyond housing affordability pressures, longtime tenants report subtle yet cumulative shifts in daily community fabric: quiet residential stairwells experience constant midnight luggage traffic, neighborhood hardware shops and local tailors gradually give way to souvenir cafes and automated luggage-storage lockers, and declining permanent residency weakens local elementary school enrollment. What began as 'living like a local' paradoxically risked pricing out the very locals who gave historic quarters their distinctive character.",
+          "In response, municipal governments worldwide have moved rapidly from permissive tolerance toward targeted regulatory frameworks. Cities such as Amsterdam and London cap entire-home rentals at thirty to ninety nights per calendar year to preserve casual home sharing while deterring full-time commercial conversions. Others, including New York City and Florence, require mandatory host registration numbers verified directly by online booking platforms, coupled with hefty administrative fines for unlisted advertisements or unregistered commercial operators. Meanwhile, smaller rural regions facing rapid depopulation take the opposite tack, actively encouraging renovated farmhouse rentals to revive struggling village economies.",
+          "Urban policy scholars emphasize that the sharp divergence between crowded historic capitals and shrinking rural towns proves that one-size-fits-all legislation rarely works. Effective municipal governance depends on transparent data-sharing agreements requiring platforms to disclose accurate listing counts, seasonal occupancy rates, and tax remittances to city authorities. When paired with sustained investments in public affordable housing and dedicated visitor taxes reinvested directly into neighborhood transit and sanitation, tailored short-term rental rules can help cities welcome international travelers without eroding the livability of residential communities."
+        ],
+        "paragraph_translations": [
+          "2000年代後半に個人間ホームシェアリング・プラットフォームが初登場した当初、それらは魅力的で個人的な現代旅行のビジョンを掲げていた。一般の都市住民が余った寝室や休暇で留守にする部屋を貸し出すことで家計の副収入を得つつ、旅行者に本物の地元暮らし体験を提供するというものだった。わずか10年以内に、デジタル民泊市場は地球上のほぼすべての主要観光地で数百万件の稼働物件へと急速拡大した。経済学者たちは当初、従来の都心ホテル街の外側へ観光消費を分散させ、従来の旅行ガイドに見過ごされてきた外縁住宅街の飲食店や食料品店、パン屋へ収益を流し込む点からこの個人間モデルを称賛していた。",
+          "しかし国際的な予約数が急増するにつれ、ホスト（貸主）の構成は気軽な自宅共有者から劇的に変化した。バルセロナ、リスボン、京都などの歴史都市で行われた詳細な市場監査では、個人の住宅所有者ではなく商業投資会社や複数物件管理会社が通年で運営する稼働物件の割合が増えていることが明らかになった。中心部の2ベッドルームの部屋を回転する観光客へ貸し出せば通常の賃貸契約の2倍の月額収益を得られるため、収益重視の家主は長期賃貸アパートを次々と通年観光用スイートへ転換し、すでに逼迫していた都市住宅市場から何千戸もの住居が失われた。",
+          "数十の主要都市圏の長期家賃記録を分析した住宅経済学者は、短期賃貸物件が密集する地区で居住用家賃や住宅購入価格に明確な押し上げ圧力が生じていることを実証している。住居費高騰に加え、長年の住民は地域社会の日常構造に生じた微妙かつ累積的な変化を訴えている。静かだった住宅の階段では深夜のスーツケースの行き来が絶えず、地元の金物店や仕立て屋は次第に土産物カフェや無人荷物預かりロッカーに取って代わられ、定住人口の減少は地元小学校の入学者数を弱めている。「地元の人のように暮らす」ことから始まった動きは、逆説的に歴史地区に独自の風情を与えていた地元住民自身を価格高騰で追い出す危険を招いた。",
+          "これを受け、世界中の自治体政府は放任的な寛容姿勢から的を絞った規制枠組みへと急速にかじを切った。アムステルダムやロンドンは、気軽なホームシェアを守りつつ通年商業転換を抑止するため、まるごと貸し出しに暦年30〜90泊の上限を設けている。ニューヨーク市やフィレンツェなどは、オンライン予約プラットフォーム側が直接照合するホスト登録番号の義務化と、無登録広告や無許可商業運営者への高額な行政罰金を組み合わせている。一方、急速な過疎化に直面する小規模な農村地域は逆の戦略をとり、衰退する村の経済を再生するため古民家改修型の民泊を積極的に奨励している。",
+          "都市政策学者は、過密な歴史的首都と人口減少に悩む地方の町の際立った対比こそ、画一的な法規制がめったに機能しない証拠だと強調する。実効ある自治体統治は、正確な掲載件数・季節別稼働率・納税額をプラットフォーム側が市当局へ開示する透明なデータ共有協定にかかっている。公的手頃住宅への継続的投資や、地域の交通・衛生環境へ直接再投資される宿泊税と組み合わせれば、地域実情に合わせた短期賃貸ルールによって都市は居住コミュニティの住みやすさを損なわずに海外旅行者を迎え入れられる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why did economists initially view peer-to-peer home-sharing platforms favorably in Paragraph 1?",
+            "question_ja": "第1段落で、経済学者が当初個人間ホームシェアリング・プラットフォームを好意的に評価した理由は何ですか。",
+            "choices": [
+              "They lowered room prices inside traditional downtown hotel chains.",
+              "They brought tourist spending into residential areas outside hotel districts.",
+              "They encouraged commercial investment firms to build new apartments.",
+              "They eliminated the need for printed travel guides in major cities."
+            ],
+            "choices_ja": [
+              "従来の都心ホテルチェーンの宿泊料金を引き下げたから。",
+              "ホテル街の外側にある住宅地域へ観光消費を広げたから。",
+              "商業投資会社に新しいアパート建設を促したから。",
+              "主要都市で印刷された旅行ガイドの必要性をなくしたから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 1: 'Economists initially praised the peer-to-peer model for dispersing tourist spending beyond traditional downtown hotel corridors, channeling restaurant, grocery, and bakery revenue toward outer residential districts'",
+            "explanation": "第1段落末尾より、従来の都心ホテル街の外側へ観光消費を分散させ、これまで見過ごされていた住宅街の飲食店やパン屋へ収益をもたらした点が当初評価された。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "disperse",
+                "ja": "分散させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "supplemental",
+                "ja": "補助的な、副次的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What major shift in host patterns did market audits in cities like Barcelona and Kyoto uncover?",
+            "question_ja": "バルセロナや京都などの市場監査では、ホスト構成におけるどのような大きな変化が明らかになりましたか。",
+            "choices": [
+              "Most individual homeowners stopped traveling during summer holidays.",
+              "Tourists increasingly preferred renting single spare bedrooms over full flats.",
+              "Commercial operators increasingly ran full-time tourist flats instead of casual sharers.",
+              "Landlords returned tourist suites to long-term leases due to falling profits."
+            ],
+            "choices_ja": [
+              "大半の個人住宅所有者が夏休みの旅行をやめたこと。",
+              "観光客がまるごと貸し部屋より余った寝室1室をますます好むようになったこと。",
+              "気軽な自宅共有者ではなく商業運営者が通年観光用物件を運営する割合が増えたこと。",
+              "収益低下のため家主が観光用スイートを長期賃貸に戻したこと。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'a growing proportion of active listings were operated year-round by commercial investment firms and multi-unit property management companies rather than individual homeowners.'",
+            "explanation": "第2段落より、個人所有者ではなく商業投資会社や複数物件管理会社が通年で運営する物件（full-time tourist suites）の割合が増え、長期賃貸住宅が市場から減少したことが判明した。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "audit",
+                "ja": "監査、実態調査",
+                "pos": "名詞"
+              },
+              {
+                "en": "yield",
+                "ja": "（収益などを）生み出す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "According to Paragraph 4, how do rural regions often approach short-term rentals differently from crowded capitals?",
+            "question_ja": "第4段落によると、農村地域は過密な首都圏と比べて短期賃貸にどのように異なる対応をとっていますか。",
+            "choices": [
+              "They promote renovated farmhouse rentals to help revitalize local village economies.",
+              "They enforce strict 30-night annual caps on every residential property.",
+              "They ban online booking platforms from listing historic countryside homes.",
+              "They impose higher fines on rural hosts than on urban commercial operators."
+            ],
+            "choices_ja": [
+              "地域の村経済を活性化させるため、改修した古民家民泊を積極的に推進している。",
+              "すべての住宅物件に年間30泊の厳格な上限を課している。",
+              "オンライン予約サイトが歴史的な田舎家を掲載することを禁止している。",
+              "都市の商業運営者より農村のホストに高額の罰金を科している。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'smaller rural regions facing rapid depopulation take the opposite tack, actively encouraging renovated farmhouse rentals to revive struggling village economies.'",
+            "explanation": "第4段落末尾より、過疎化に直面する地方・農村部は正反対の方針（opposite tack）をとり、村の経済活性化のため改修古民家の民泊を積極奨励している。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "permissive",
+                "ja": "寛容な、放任的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "tack",
+                "ja": "方針、進路、やり方",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What do urban policy scholars say is vital for effective governance of short-term rentals in Paragraph 5?",
+            "question_ja": "第5段落で、都市政策学者は短期賃貸の実効ある統治にとって何が不可欠だと述べていますか。",
+            "choices": [
+              "Passing a single uniform national law banning all peer-to-peer lodging",
+              "Replacing municipal visitor taxes with voluntary homeowner donations",
+              "Allowing platforms to keep listing counts confidential for business privacy",
+              "Combining transparent platform data sharing with tailored local housing investments"
+            ],
+            "choices_ja": [
+              "すべての個人間民泊を禁止する単一の全国一律法を制定すること",
+              "市の宿泊税を住宅所有者の任意寄付に置き換えること",
+              "企業の秘密保持のためプラットフォームが掲載件数を非公開にできるようにすること",
+              "プラットフォームの透明なデータ共有と地域に応じた住宅投資を組み合わせること"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'Effective municipal governance depends on transparent data-sharing agreements requiring platforms to disclose accurate listing counts... paired with sustained investments in public affordable housing and dedicated visitor taxes'",
+            "explanation": "最終段落では、画一的な規制ではなくプラットフォームの透明なデータ共有協定に、公的手頃住宅への投資や宿泊税の地域還元を組み合わせた実情即応型ルールが不可欠と論じている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "remittance",
+                "ja": "納付、送金",
+                "pos": "名詞"
+              },
+              {
+                "en": "livability",
+                "ja": "住みやすさ、居住性",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In recent years, an increasing number of public hospitals across developed countries have begun incorporating certified clinical music therapy into their inpatient wards and outpatient rehabilitation clinics. Unlike casual bedside concerts performed by community volunteers, clinical music therapy is delivered by licensed medical specialists who carefully tailor rhythmic exercises, structured singing, and instrumental play to each patient's documented medical goals.",
+        "Healthcare practitioners emphasize several clear therapeutic benefits of these structured clinical programs. First, guided musical sessions measurably lower preoperative anxiety and perceived chronic pain, allowing certain surgical and cancer patients to rely slightly less on strong sedatives or daily pain-relief drugs. Second, rhythmic and melodic exercises actively support neurological rehabilitation, helping stroke survivors regain verbal fluency and assisting elderly patients with mobility disorders in maintaining steadier walking balance.",
+        "Despite encouraging clinical outcomes, expanding hospital music therapy nationwide still faces serious practical obstacles. Training qualified therapists requires specialized university degrees and lengthy supervised clinical internships, resulting in a persistent shortage of certified professionals outside major metropolitan medical centers. Moreover, because many public health insurance systems still fail to reimburse music-based rehabilitation consistently, budget-constrained hospitals often depend on unstable charitable grants to keep these departments operating."
+      ],
+      "source_translations": [
+        "近年、先進国のますます多くの公立病院が入院病棟や外来リハビリ診療所へ公認の臨床音楽療法を取り入れ始めている。地域ボランティアが行う気軽なベッドサイド演奏会とは異なり、臨床音楽療法は資格を持つ医療専門家によって実施され、記録された各患者の医療目標に合わせてリズム訓練や体系的歌唱、楽器演奏を丁寧に個別設計する。",
+        "医療従事者はこれら体系的臨床プログラムの明確な治療上の利点をいくつか強調している。第一に、専門家主導の音楽セッションは術前の不安や慢性の自覚痛を目に見えて軽減し、一部の手術患者やがん患者が強い鎮静剤や日々の鎮痛薬への依存をわずかに減らせるようになる。第二に、リズムや旋律を用いた訓練は神経リハビリを積極的に支え、脳卒中患者の発話流暢性回復や運動障害のある高齢者の安定した歩行バランス維持を助ける。",
+        "有望な臨床成果にもかかわらず、病院での音楽療法を全国へ拡大することには依然として深刻な実務上の障壁がある。有資格療法士の育成には専門の大学学位と長期間の指導下臨床実習が必要なため、大都市圏の医療拠点以外では公認専門家の慢性的な不足が続いている。さらに多くの公的医療保険制度が音楽リハビリを一貫して償還対象としていないため、予算の厳しい病院は部門維持のために不安定な慈善助成金へ頼らざるを得ないことが多い。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：近年、多くの公立病院が有資格専門家による個別目標に応じた臨床音楽療法を病棟やリハビリへ導入している。",
+          "keywords": [
+            "public hospitals",
+            "music therapy",
+            "licensed specialists",
+            "medical goals"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、術前不安や慢性痛の軽減による投薬依存の低下と、脳卒中後の言語回復や高齢者の歩行安定といった神経リハビリ効果がある。",
+          "keywords": [
+            "anxiety",
+            "pain",
+            "medication",
+            "rehabilitation"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、高度な育成要件に伴う大都市圏以外での専門家不足と、公的保険適用の不十分さによる不安定な寄付・助成金依存がある。",
+          "keywords": [
+            "shortage",
+            "rural",
+            "insurance",
+            "grants"
+          ]
+        }
+      ],
+      "model_answer": "More public hospitals now offer clinical music therapy led by trained specialists targeting specific recovery objectives. Such tailored sessions ease patients' anxiety and pain, modestly reducing medication reliance while helping stroke and elderly patients improve speech and walking stability. However, rigorous qualification demands leave non-urban clinics short of therapists, and inconsistent public insurance coverage forces financially strained hospitals to rely on uncertain charitable funding.",
+      "model_answer_ja": "より多くの公立病院が現在、具体的な回復目標に向けた専門家の主導による臨床音楽療法を提供している。こうした個別調整されたセッションは患者の不安や痛みを和らげ、投薬依存を適度に減らしつつ脳卒中患者や高齢者の発話や歩行の安定性向上を助ける。しかし厳格な資格要件のため非都市部の診療所では療法士が不足しており、一貫しない公的保険適用が財政難の病院に不確かな慈善資金への依存を強いている。",
+      "explanation": "【要約のポイント】第1段落の「公立病院での専門家による臨床音楽療法の普及」を第1文に圧縮し、第2段落の2大効果（不安・痛みの軽減と投薬減＋言語・歩行リハビリ支援）を第2文に集約している。第3段落は However でつなぎ、「厳格な資格要件による地方での人材不足」と「保険適用の不備による慈善資金依存」を的確に言い換えている（licensed medical specialists → trained specialists、documented medical goals → specific recovery objectives、budget-constrained → financially strained）（64語）。",
+      "useful_expressions": [
+        {
+          "en": "targeting specific recovery objectives",
+          "ja": "具体的な回復目標に向けた"
+        },
+        {
+          "en": "modestly reducing ... reliance while helping ...",
+          "ja": "〜への依存を適度に減らしつつ…を助ける"
+        },
+        {
+          "en": "leave non-urban clinics short of ...",
+          "ja": "非都市部の診療所で〜を不足させたままにする"
+        },
+        {
+          "en": "rely on uncertain charitable funding",
+          "ja": "不確かな慈善資金に依存する"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Industrialized nations should prioritize carbon capture technologies over reducing fossil fuel consumption.",
+      "topic_ja": "賛成か反対か：先進国は化石燃料の消費削減よりも炭素回収技術を優先すべきである。",
+      "points": [
+        "Climate targets",
+        "Financial investment",
+        "Energy security",
+        "Long-term sustainability"
+      ],
+      "model_answer_agree": "I agree that industrialized nations should prioritize carbon capture technologies alongside their climate policies, especially because of energy security and climate targets.\n\nFirst, advancing carbon capture protects national energy security during the industrial transition. Heavy manufacturing sectors such as steel, chemicals, and cement depend on high-temperature heat that intermittent wind and solar power cannot reliably supply yet. Capturing emissions directly from existing plants prevents sudden power shortages and factory closures.\n\nSecond, carbon capture is indispensable for meeting ambitious international climate targets. Even with aggressive conservation, historic emissions already trapped in the atmosphere continue warming the planet. Investing in large-scale capture and storage provides a practical way to offset unavoidable industrial pollution.\n\nIn conclusion, prioritizing carbon capture safeguards stable energy supplies while offering a realistic tool to achieve binding global emissions goals.",
+      "model_answer_agree_ja": "私は、とりわけエネルギー安全保障と気候目標の観点から、先進国は気候政策において炭素回収技術を優先すべきだという意見に賛成である。\n\n第一に、炭素回収の推進は産業移行期における国のエネルギー安全保障を守る。鉄鋼・化学・セメントといった重工業は、変動の大きい風力・太陽光発電ではまだ安定供給できない高温熱に依存している。既存工場から直接排出ガスを回収すれば、急激な電力不足や工場閉鎖を防げる。\n\n第二に、野心的な国際気候目標を達成するには炭素回収が不可欠である。積極的な省エネを行っても、すでに大気中に蓄積した過去の排出が温暖化を進め続けている。大規模回収・貯留への投資は避けられない産業排出を相殺する現実的な手段をもたらす。\n\n結論として、炭素回収の優先は安定したエネルギー供給を守りつつ、拘束力ある世界の排出目標を達成する現実的手段を提供する。",
+      "model_answer_disagree": "I strongly disagree that industrialized nations should prioritize carbon capture technologies over reducing fossil fuel consumption. Both financial investment and long-term sustainability point toward cutting fuel use first.\n\nFirst, from a financial investment perspective, carbon capture remains extraordinarily costly and energy-intensive compared with renewable power and efficiency upgrades. Directing scarce public budgets primarily into unproven capture plants diverts funds away from affordable solar grids, public transit, and home insulation that deliver immediate emission cuts.\n\nSecond, relying mainly on capture undermines long-term sustainability. Extracting and burning coal, oil, and gas still causes air pollution, water contamination, and finite resource depletion regardless of whether some carbon is stored underground.\n\nIn conclusion, while carbon capture may serve a limited supplementary role, industrialized nations must prioritize directly phasing down fossil fuel consumption for an affordable and genuinely sustainable future.",
+      "model_answer_disagree_ja": "私は、先進国が化石燃料消費の削減より炭素回収技術を優先すべきだという意見に強く反対する。資金投資と長期的持続可能性の双方の観点から、燃料使用の削減を第一とすべきである。\n\n第一に、資金投資の観点では、炭素回収は再生可能電力や省エネ改修と比べて依然として極めて高コストかつ多エネルギー消費である。限られた公的予算を主に未実証の回収プラントへ振り向けると、即効性のある排出削減をもたらす手頃な太陽光電力網や公共交通、住宅断熱から資金が奪われてしまう。\n\n第二に、回収に主として頼る姿勢は長期的持続可能性を損なう。石炭・石油・ガスの採掘と燃焼は、炭素の一部を地下に貯留してもなお大気汚染、水質汚染、有限資源の枯渇を引き起こし続ける。\n\n結論として、炭素回収は限定的な補助役割を果たし得るものの、先進国は手頃で真に持続可能な未来のために化石燃料消費の直接削減を優先すべきである。",
+      "explanation": "【構成のコツ】4つのPOINTSから2つを序論で明確に提示し、4段落構成（120〜150語）で論理的に展開している。賛成例では Energy security（鉄鋼・セメント等の高温熱需要と供給安定）と Climate targets（大気中既存炭素と避けられない産業排出の相殺）を使用（131語）。反対例では Financial investment（再エネ・断熱改修との費用対効果比較と資金流出）と Long-term sustainability（化石燃料採掘・燃焼に伴う大気・水質汚染と資源枯渇）を使用（135語）。",
+      "useful_expressions": [
+        {
+          "en": "protects national energy security during the industrial transition",
+          "ja": "産業移行期における国のエネルギー安全保障を守る"
+        },
+        {
+          "en": "diverts funds away from ...",
+          "ja": "〜から資金を奪う・そらす"
+        },
+        {
+          "en": "deliver immediate emission cuts",
+          "ja": "即効性のある排出削減をもたらす"
+        },
+        {
+          "en": "serve a limited supplementary role",
+          "ja": "限定的な補助役割を果たす"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Claire, did our hospital's music therapy pilot get renewed for the autumn term?",
+            "ja": "クレア、うちの病院の音楽療法パイロット事業は秋期も継続が決まった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! The neurology department was thrilled with the stroke patients' speech progress, so they approved funding for another six months.",
+            "ja": "ええ！神経内科が脳卒中患者の発話改善に大喜びして、さらに6か月間の資金を承認してくれたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's fantastic. Are we expanding it to the pediatric wing too?",
+            "ja": "素晴らしいね。小児科病棟にも拡大するのかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We proposed that, actually, but we only have two board-certified therapists on staff right now. We'll stay focused on stroke recovery until we recruit a third therapist in winter.",
+            "ja": "実はそれも提案したんだけど、今は認定療法士が2人しか在籍していないの。冬に3人目を採用できるまでは脳卒中回復部門に集中することになったわ。"
+          }
+        ],
+        "question": "Why isn't the music therapy program expanding to the pediatric wing yet?",
+        "question_ja": "音楽療法プログラムがまだ小児科病棟へ拡大されないのはなぜですか。",
+        "choices": [
+          "The hospital lacks enough certified therapists until another is hired.",
+          "The neurology department did not approve the autumn budget.",
+          "Stroke patients showed little improvement in speech fluency.",
+          "Pediatric doctors prefer volunteer bedside concerts instead."
+        ],
+        "choices_ja": [
+          "もう1人採用するまで病院に認定療法士が十分にいないから。",
+          "神経内科が秋期の予算を承認しなかったから。",
+          "脳卒中患者の発話流暢性にほとんど改善が見られなかったから。",
+          "小児科医が代わりにボランティアのベッドサイド演奏会を好むから。"
+        ],
+        "answer": 1,
+        "explanation": "現在認定療法士が2人しかおらず、冬に3人目を採用するまで脳卒中回復に集中するため小児科へはまだ拡大しない。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "pediatric",
+            "ja": "小児科の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "recruit",
+            "ja": "採用する、募集する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I'm trying to submit my short-term rental permit renewal on the city housing portal, but the page won't let me advance past Step Three.",
+            "ja": "すみません、市の住宅ポータルで短期賃貸許可の更新申請を出そうとしているのですが、ステップ3から先に進めないんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me look up your property ID. Oh—I see what's holding it up. Our fire marshal's annual smoke-detector inspection certificate isn't attached yet.",
+            "ja": "物件IDを調べますね。ああ、止まっている理由がわかりました。消防検査官による年次煙感知器点検証明書がまだ添付されていません。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Really? The inspector visited my apartment last Tuesday and said he'd upload it directly.",
+            "ja": "本当ですか？先週火曜日に検査官が部屋へ来て、直接アップロードすると言っていたのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sometimes the fire department's database takes up to seven business days to sync with ours. If you scan the paper carbon copy he left with you and upload it under 'Supplemental Proof,' you can finish right away.",
+            "ja": "消防署のデータベースが当課と同期するのに最大7営業日かかることがあります。検査官が残していった紙の控えをスキャンして『補足証明』欄へアップロードすれば今すぐ完了できますよ。"
+          }
+        ],
+        "question": "What does the clerk suggest the woman do to complete her permit renewal today?",
+        "question_ja": "職員は今日中に許可更新を完了するため女性に何をするよう提案していますか。",
+        "choices": [
+          "Schedule a second inspection with the fire marshal next Tuesday",
+          "Upload a scan of the paper inspection copy under Supplemental Proof",
+          "Wait seven more business days before logging back into the portal",
+          "Bring her original property deed to the fire department office"
+        ],
+        "choices_ja": [
+          "来週火曜日に消防検査官と2度目の点検を予約すること",
+          "紙の点検控えのスキャンを『補足証明』欄にアップロードすること",
+          "再びポータルにログインするまであと7営業日待つこと",
+          "物件の権利証原本を消防署の窓口へ持参すること"
+        ],
+        "answer": 2,
+        "explanation": "消防署データベースとの同期に時間がかかるため、検査官が残した紙の控えをスキャンして「補足証明（Supplemental Proof）」へアップロードすればすぐ完了できると案内している。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "hold up",
+            "ja": "遅らせる、進行を止める",
+            "pos": "句動詞"
+          },
+          {
+            "en": "sync",
+            "ja": "同期する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Gomez, I'm preparing my slides on ancient Maya reservoirs for Friday's seminar, and I noticed two recent papers give different estimates for Tikal's peak population.",
+            "ja": "ゴメス教授、金曜ゼミの古代マヤ貯水池についてのスライドを作っているのですが、最近の2本の論文でティカルのピーク人口推計が異なっていることに気づきました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, that's a classic debate! Older surveys counted only visible stone house mounds in the urban core, whereas airborne laser scanning uncovered thousands of hidden foundations beneath the jungle canopy.",
+            "ja": "ええ、それは典型的な議論ですね！古い調査は都市中心部の目視できる石造住居跡だけを数えていましたが、航空レーザー測量で密林の樹冠の下に隠れた何千もの基礎が見つかったのです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Should I just cite the higher laser-scan figure and skip the older estimate to keep my slide clean?",
+            "ja": "スライドをすっきりさせるために、新しいレーザー測量の大きい数値だけ引用して古い推計は省いた方がいいでしょうか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, showing both side by side is much stronger academically—it lets you explain why new remote-sensing tools have reshaped our understanding of urban water demand.",
+            "ja": "むしろ両方を並べて示す方が学術的にはずっと説得力がありますよ。新しいリモートセンシング技術が都市の水需要理解をどう塗り替えたかを説明できますからね。"
+          }
+        ],
+        "question": "What does Professor Gomez advise the student to include on his seminar slide?",
+        "question_ja": "ゴメス教授は学生にゼミのスライドへ何を含めるよう助言していますか。",
+        "choices": [
+          "Only the older survey estimate from the urban core",
+          "A detailed diagram of modern laser-scanning aircraft",
+          "Both population estimates to highlight how new methods changed interpretations",
+          "A comparison between Tikal and ancient Egyptian Nile settlements"
+        ],
+        "choices_ja": [
+          "都市中心部における古い調査推計のみ",
+          "現代のレーザー測量航空機の詳細図",
+          "新手法が解釈をどう変えたかを示すため両方の人口推計",
+          "ティカルと古代エジプトのナイル川集落の比較"
+        ],
+        "answer": 3,
+        "explanation": "教授は「両方を並べて示す方が学術的にずっと強い（showing both side by side is much stronger academically）」と助言している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "mound",
+            "ja": "塚、土盛り跡",
+            "pos": "名詞"
+          },
+          {
+            "en": "remote sensing",
+            "ja": "リモートセンシング、遠隔探査",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ben, did the cement plant's carbon-capture trial hit its target capture rate during last month's audit?",
+            "ja": "ベン、セメント工場の炭素回収試験は先月の監査で目標回収率を達成した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Technically yes—the chemical scrubber captured ninety-one percent of smokestack CO2, slightly above our ninety percent benchmark.",
+            "ja": "技術的には達成したよ。化学吸収装置が煙突のCO2の91％を捕集して、目標の90％をわずかに上回ったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Whoa, congratulations! So the board will approve scaling it up to the main kiln?",
+            "ja": "わあ、おめでとう！じゃあ取締役会はメインの窯への本格導入を承認するわね？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not immediately. Running the steam boilers to regenerate the chemical solvent used far more electricity than projected, so our engineers have to redesign the heat-recovery loop first to bring operating expenses down.",
+            "ja": "すぐにはいかないよ。化学溶剤を再生する蒸気ボイラーの稼働に予想よりずっと多くの電力を食ってしまったから、まず技術陣が排熱回収ループを再設計して運転費を下げないといけないんだ。"
+          }
+        ],
+        "question": "Why is the company delaying full-scale installation of the carbon-capture system?",
+        "question_ja": "会社が炭素回収システムの本格導入を先送りしているのはなぜですか。",
+        "choices": [
+          "The chemical scrubber fell below the ninety percent capture benchmark.",
+          "The main cement kiln is being shut down for routine repairs.",
+          "Local regulators refused to certify the underground storage site.",
+          "High electricity use during solvent regeneration raised operating costs."
+        ],
+        "choices_ja": [
+          "化学吸収装置が90％の回収基準を下回ったから。",
+          "メインのセメント窯が定期補修のため停止中だから。",
+          "地元規制当局が地下貯留地の認証を拒んだから。",
+          "溶剤再生時の高い電力消費が運転コストを押し上げたから。"
+        ],
+        "answer": 4,
+        "explanation": "回収率は91％で達成したが、溶剤再生の蒸気ボイラーが予想以上の電力を消費して運転費が膨らんだため、排熱回収ループを再設計する必要がある。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "regenerate",
+            "ja": "再生する",
+            "pos": "動詞"
+          },
+          {
+            "en": "scale up",
+            "ja": "規模を拡大する、本格展開する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hi, I'd like to drop off this cordless hedge trimmer I borrowed from the neighborhood tool library on Saturday.",
+            "ja": "こんにちは、土曜日に地域の工具ライブラリーから借りたこのコードレス生垣バリカンを返却したいのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Sure thing! Let me check the blades and battery pack. Everything looks clean—thanks for wiping off the sap!",
+            "ja": "承知しました！刃とバッテリーパックを確認しますね。とてもきれいですね、樹液を拭き取ってくださりありがとうございます！"
+          },
+          {
+            "speaker": "Man",
+            "text": "No problem. By the way, I'd also like to reserve a pressure washer for next weekend to clean my patio stones.",
+            "ja": "どういたしまして。ところで来週末、パティオの敷石を洗うために高圧洗浄機も予約したいのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check our member calendar... Oh, your annual membership actually expires this Thursday, so the system won't let me book past Wednesday until you renew it. You can do that right here for twenty-five dollars.",
+            "ja": "会員カレンダーを確認しますね……あ、年間会員資格が今週木曜日に切れるため、更新しないと水曜以降の予約がシステム上で入れられません。今ここで25ドルで更新できますよ。"
+          }
+        ],
+        "question": "Why can't the clerk immediately book the pressure washer for next weekend?",
+        "question_ja": "係員が来週末の高圧洗浄機をすぐ予約できないのはなぜですか。",
+        "choices": [
+          "The man's annual membership expires before next weekend.",
+          "All pressure washers are already reserved by other members.",
+          "The man forgot to clean tree sap off the hedge trimmer blades.",
+          "Power tools cannot be booked more than three days in advance."
+        ],
+        "choices_ja": [
+          "男性の年間会員資格が来週末より前に期限切れになるから。",
+          "すべての高圧洗浄機がすでに他の会員に予約されているから。",
+          "男性が生垣バリカンの刃の樹液を拭き忘れたから。",
+          "電動工具は3日以上前には予約できないから。"
+        ],
+        "answer": 1,
+        "explanation": "年間会員資格が今週木曜日に切れる（expires this Thursday）ため、更新しない限りシステム上で水曜以降の予約ができない。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "sap",
+            "ja": "樹液",
+            "pos": "名詞"
+          },
+          {
+            "en": "pressure washer",
+            "ja": "高圧洗浄機",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, how was the chamber music concert at the newly restored Civic Hall last night?",
+            "ja": "ケンジ、昨夜新しく修復された市民ホールでの室内楽コンサートはどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The string quartet was phenomenal, and the sound clarity was night and day compared to the old hall—you could hear every quiet cello note from the back balcony.",
+            "ja": "弦楽四重奏が圧巻だったし、音の明瞭さが旧ホールとは雲泥の差だったよ。後ろのバルコニー席からでもチェロの静かな一音一音がくっきり聴こえたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm so glad those wooden acoustic diffusers worked! Did you grab a drink in the lobby during intermission?",
+            "ja": "木製の音響拡散パネルがうまく機能して本当によかったわ！休憩中にロビーで飲み物を買った？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I tried to, but they only opened one refreshment counter for eight hundred guests, so the line wrapped all the way up the stairs. I ended up skipping it so I wouldn't miss the second half.",
+            "ja": "そうしようとしたんだけど、800人の観客に対して売店カウンターを1か所しか開けていなかったから列が階段の上まで伸びていてね。後半に遅れないよう諦めたよ。"
+          }
+        ],
+        "question": "What disappointed Kenji about the restored Civic Hall?",
+        "question_ja": "ケンジは修復された市民ホールのどんな点にがっかりしましたか。",
+        "choices": [
+          "The quiet cello passages were hard to hear from the balcony.",
+          "A severe queue formed at the single open refreshment counter.",
+          "The wooden acoustic panels blocked part of his view of the stage.",
+          "The second half of the concert started late after intermission."
+        ],
+        "choices_ja": [
+          "バルコニー席からチェロの静かな箇所が聴き取りにくかったこと。",
+          "1か所しか開いていなかった売店カウンターにひどい行列ができたこと。",
+          "木製音響パネルがステージの視界の一部を遮っていたこと。",
+          "休憩後にコンサートの後半が予定より遅れて始まったこと。"
+        ],
+        "answer": 2,
+        "explanation": "800人の観客に対し売店カウンターが1か所しか開いておらず階段まで長い列ができたため飲み物を諦めたことが不満点。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "night and day",
+            "ja": "雲泥の差、まったくの別物",
+            "pos": "熟語"
+          },
+          {
+            "en": "intermission",
+            "ja": "（演奏会・演劇の）幕間、休憩時間",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good afternoon, Harbor Ferry Customer Service. How may I assist you?",
+            "ja": "こんにちは、ハーバーフェリーお客様相談室です。ご用件を伺います。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hi, I booked a round-trip ticket to Cedar Island for tomorrow, leaving at nine a.m., but my morning doctor's appointment got rescheduled to nine thirty.",
+            "ja": "こんにちは、明日の午前9時発シダー島行き往復券を予約しているのですが、朝の診察予約が9時半に変更になってしまったんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No problem at all. We have another ferry departing at eleven thirty a.m., and there are plenty of open seats.",
+            "ja": "全く問題ございません。午前11時30分発の別便があり、空席も十分ございます。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Great! Is there a change fee for switching to the eleven thirty sailing?",
+            "ja": "よかった！11時30分便へ変更するのに手数料はかかりますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Normally there's a ten-dollar fee for changes within twenty-four hours, but since you bought the Flexible Fare tier, one same-day departure change is completely free. I'll email your updated boarding pass now.",
+            "ja": "通常24時間以内の変更は10ドルかかりますが、フレキシブル運賃プランでご購入いただいておりますので当日1回の出発便変更は完全無料です。更新済みの乗船券を今メールでお送りします。"
+          }
+        ],
+        "question": "Why does the woman not have to pay a ticket-change fee?",
+        "question_ja": "女性がチケット変更手数料を払わなくて済むのはなぜですか。",
+        "choices": [
+          "She requested the schedule change more than 24 hours in advance.",
+          "Passengers changing trips for medical reasons are always exempt.",
+          "Her ticket type includes one free same-day departure change.",
+          "The 9:00 a.m. ferry to Cedar Island was delayed by maintenance."
+        ],
+        "choices_ja": [
+          "24時間以上前に予定変更を申し出たから。",
+          "医療上の理由で変更する乗客は常に免除されるから。",
+          "彼女のチケット種別に当日の無料便変更が1回含まれているから。",
+          "午前9時発シダー島行きフェリーが整備で遅延したから。"
+        ],
+        "answer": 3,
+        "explanation": "フレキシブル運賃プラン（Flexible Fare tier）を購入していたため、当日1回の出発便変更が完全無料になる。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "sailing",
+            "ja": "出航便、航海",
+            "pos": "名詞"
+          },
+          {
+            "en": "tier",
+            "ja": "等級、料金プラン階層",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Marcus, our regional tourism office wants us to design a printed walking map highlighting independent neighborhood cafes outside the old town.",
+            "ja": "マーカス、地域の観光局から、旧市街の外にある個人経営カフェを紹介する紙の散策マップを作ってほしいと依頼があったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, I love that idea—helping disperse visitors away from the overcrowded cathedral square is badly needed.",
+            "ja": "いいね、混雑しすぎた大聖堂広場から観光客を分散させるのは切実に必要だからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Right? They asked for fifteen thousand printed copies before the spring festival in April.",
+            "ja": "でしょう？4月の春祭りまでに1万5,000部印刷してほしいそうよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Before we print fifteen thousand copies, though, let's double-check opening hours with every single cafe owner. Last year two shops closed permanently a week after a brochure went to press.",
+            "ja": "ただ1万5,000部刷る前に、すべてのカフェのオーナーに営業時間を再確認しておこう。去年はパンフレットが印刷に回った1週間後に2軒が閉店しちゃったからね。"
+          }
+        ],
+        "question": "What precaution does Marcus want to take before printing the walking map?",
+        "question_ja": "マーカスは散策マップを印刷する前にどのような予防策をとりたいと考えていますか。",
+        "choices": [
+          "Reduce the print run from fifteen thousand copies to five thousand",
+          "Move the spring festival outside the overcrowded cathedral square",
+          "Include national coffee chains alongside independent local cafes",
+          "Verify current operating status and hours directly with each cafe"
+        ],
+        "choices_ja": [
+          "印刷部数を1万5,000部から5,000部へ減らすこと",
+          "春祭りを混雑した大聖堂広場の外へ移すこと",
+          "個人経営カフェと並べて全国コーヒーチェーンも載せること",
+          "各カフェに現在の営業状況と営業時間を直接確認すること"
+        ],
+        "answer": 4,
+        "explanation": "去年印刷直後に2軒が閉店した教訓から、印刷前に全カフェのオーナーへ営業時間・営業状況を再確認したい（double-check opening hours with every single cafe owner）と述べている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "go to press",
+            "ja": "印刷に回る、校了して印刷開始になる",
+            "pos": "熟語"
+          },
+          {
+            "en": "overcrowded",
+            "ja": "過度に混雑した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Nina, I noticed you stopped bringing your usual stainless-steel lunchbox this week. Did you switch to the campus cafeteria?",
+            "ja": "ニナ、今週いつものステンレス弁当箱を持ってきていないね。学食に切り替えたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not the main cafeteria—the culinary arts students just opened a student-run lunch counter in the West Annex on Tuesdays and Thursdays.",
+            "ja": "メインの学食じゃなくて、調理学科の学生たちが火曜と木曜に西別館で学生運営のランチカウンターを開いたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, I walked past that yesterday! Isn't it pricey compared to the regular dining hall?",
+            "ja": "ああ、昨日そこを通りかかったよ！普通の食堂より高くない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Surprisingly, it's only seven dollars for a seasonal soup, grain bowl, and fresh bread because the ingredients come from the university's experimental farm. You just have to get there before twelve fifteen before they sell out.",
+            "ja": "驚くことに、食材が大学の実験農場産だから季節のスープ、雑穀ボウル、焼きたてパンでたった7ドルなのよ。売り切れる前の12時15分前に行く必要はあるけどね。"
+          }
+        ],
+        "question": "Why are meals at the West Annex lunch counter relatively inexpensive?",
+        "question_ja": "西別館のランチカウンターの食事が比較的安いのはなぜですか。",
+        "choices": [
+          "The food is prepared using produce from the university's own farm.",
+          "The main campus cafeteria subsidizes student meal vouchers.",
+          "Customers who bring reusable containers receive a fifty percent discount.",
+          "It only serves leftover dishes after 12:15 p.m."
+        ],
+        "choices_ja": [
+          "大学自身の農場でとれた農産物を使って調理されているから。",
+          "メインの学食が学生の食事券を補助しているから。",
+          "再利用容器を持参した客に50％割引があるから。",
+          "午後12時15分以降に売れ残り料理だけを提供しているから。"
+        ],
+        "answer": 1,
+        "explanation": "食材が大学の実験農場産（the ingredients come from the university's experimental farm）であるためたった7ドルと安い。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "annex",
+            "ja": "別館、増築棟",
+            "pos": "名詞"
+          },
+          {
+            "en": "pricey",
+            "ja": "値が張る、高価な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "David, did the environmental review panel approve our proposal to restore the dried-up wetlands behind the industrial park?",
+            "ja": "デビッド、環境審査委員会は工業団地裏の干上がった湿地帯を修復する私たちの案を承認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They endorsed the ecological design wholeheartedly, especially our plan to replant native reeds to filter stormwater runoff.",
+            "ja": "生態学的設計は全面的に支持してくれたよ。特に雨水の流出をろ過するために在来のヨシを植え直す計画が好評だったんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Awesome! Then why didn't we receive the excavation permit yet?",
+            "ja": "すごいわ！じゃあどうしてまだ掘削許可証が届いていないの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Before anyone digs, the state archaeological office requires a quick two-day soil survey because an eighteenth-century timber mill once stood near the northern creek.",
+            "ja": "掘削を始める前に、北側の小川近くに18世紀の製材所がかつて建っていたため、州の考古学局が2日間の簡易土壌調査を義務付けているんだよ。"
+          }
+        ],
+        "question": "What must happen before wetland excavation work can begin?",
+        "question_ja": "湿地の掘削工事を始める前に何が行われなければなりませんか。",
+        "choices": [
+          "Native reeds must be imported from a neighboring state.",
+          "State archaeologists must perform a brief two-day soil survey.",
+          "The industrial park must revise its stormwater filtration plan.",
+          "The environmental review panel must hold a second vote."
+        ],
+        "choices_ja": [
+          "近隣の州から在来のヨシを輸入しなければならない。",
+          "州の考古学局が2日間の簡易土壌調査を実施しなければならない。",
+          "工業団地が雨水ろ過計画を修正しなければならない。",
+          "環境審査委員会が2度目の採決を行わなければならない。"
+        ],
+        "answer": 2,
+        "explanation": "18世紀の製材所跡が近くにあったため、掘削前に州の考古学局による2日間の簡易土壌調査（a quick two-day soil survey）が必要である。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "wholeheartedly",
+            "ja": "心から、全面的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "runoff",
+            "ja": "地表流出水、雨水排水",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Wait—I thought our quarterly sales meeting was taking place in Boardroom A on the ninth floor.",
+            "ja": "あれ、四半期営業会議は9階の会議室Aで行われるんじゃなかったっけ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It was supposed to, until the projector ceiling mount came loose during the morning tech check.",
+            "ja": "そのはずだったんだけど、朝の機材点検中に天井のプロジェクター金具が緩んでいるのが見つかったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yikes, good thing they spotted that before everyone walked in! Where did Facilities move us?",
+            "ja": "うわあ、みんなが入室する前に見つけてよかったね！総務課はどこへ移したの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "To the fourth-floor Training Center, Room 402. Just grab your laptop—the IT team already linked the dual wall monitors there, and coffee carts are rolling in now.",
+            "ja": "4階のトレーニングセンター402号室よ。ノートパソコンだけ持って行って。ITチームがそこの2面壁掛けモニターをもう接続してくれたし、コーヒーカートも今運ばれているわ。"
+          }
+        ],
+        "question": "Why was the quarterly sales meeting relocated to Room 402?",
+        "question_ja": "四半期営業会議が402号室へ移動されたのはなぜですか。",
+        "choices": [
+          "Boardroom A lacked dual wall monitors for laptop slides.",
+          "Another department accidentally double-booked the ninth floor.",
+          "A ceiling projector mount in Boardroom A was found to be loose.",
+          "The coffee catering carts could not fit inside the ninth-floor elevator."
+        ],
+        "choices_ja": [
+          "会議室AにノートPCスライド用の2面モニターがなかったから。",
+          "別の部署が誤って9階を二重予約してしまったから。",
+          "会議室Aの天井プロジェクター取付金具が緩んでいるのが見つかったから。",
+          "コーヒー配膳カートが9階行きエレベーターに入らなかったから。"
+        ],
+        "answer": 3,
+        "explanation": "朝の機材点検で会議室Aの天井プロジェクター金具が緩んでいる（came loose）のが見つかったため、安全上402号室へ移動した。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "mount",
+            "ja": "取付金具、台座",
+            "pos": "名詞"
+          },
+          {
+            "en": "come loose",
+            "ja": "緩む、外れかける",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hey Paul, did you end up buying that electric cargo bike we saw at the mobility expo?",
+            "ja": "ねえポール、モビリティ博覧会で見かけた電動カーゴバイク、結局買ったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost—I went back to the dealership for a test ride with two bags of groceries in the front basket, and it handled the steep hill to my house effortlessly.",
+            "ja": "もう少しで買うところだったんだ。前かごに食料品2袋を載せて販売店で試乗し直したら、自宅までの急坂も楽々上れたんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Sounds like a dream! Then what stopped you?",
+            "ja": "夢みたいね！じゃあ何がネックになったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "When I measured my apartment building's basement bike room door, the cargo frame was four inches too wide to squeeze through. I'm looking at a narrower long-tail model instead that fits right through standard doorways.",
+            "ja": "アパートの地下駐輪室の扉を測ったら、カーゴバイクの車体幅が4インチ広すぎて通らなかったんだ。代わりに標準ドアを通れるスリムなロングテール型を検討しているよ。"
+          }
+        ],
+        "question": "Why did Paul decide not to buy the cargo bike he test-rode?",
+        "question_ja": "ポールが試乗したカーゴバイクを買わないことに決めたのはなぜですか。",
+        "choices": [
+          "Its electric motor struggled to climb the steep hill to his house.",
+          "The front basket was too small to hold two bags of groceries.",
+          "The dealership ran out of stock after the mobility expo.",
+          "The bicycle was too wide to fit through his apartment's bike-room door."
+        ],
+        "choices_ja": [
+          "電動モーターが自宅への急坂を上るのに苦労したから。",
+          "前かごが小さすぎて食料品2袋が入らなかったから。",
+          "モビリティ博覧会の後に販売店の在庫が切れたから。",
+          "車体幅が広すぎてアパートの駐輪室の扉を通らなかったから。"
+        ],
+        "answer": 4,
+        "explanation": "アパート地下駐輪室の扉を測ったところ車体幅が4インチ広すぎて通らなかった（four inches too wide to squeeze through）ため購入を見送った。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "dealership",
+            "ja": "販売代理店",
+            "pos": "名詞"
+          },
+          {
+            "en": "effortlessly",
+            "ja": "楽々と、難なく",
+            "pos": "副詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Turning Captured Carbon into Stone in Iceland",
+        "speaker_gender": "female",
+        "passage": "One persistent worry surrounding underground carbon storage is the risk that pressurized carbon dioxide gas might eventually leak back to the surface through microscopic rock fractures. Scientists working beside a geothermal power station in southwestern Iceland have pioneered a dramatically more permanent alternative called carbon mineralization. Rather than injecting pure dry gas into old oil wells, engineers dissolve captured carbon dioxide into large volumes of water—essentially creating sparkling soda water—and pump the mixture several hundred meters down into porous volcanic basalt rock. Basalt is naturally rich in reactive calcium, magnesium, and iron. Within roughly two years, chemical reactions bind the dissolved carbon permanently with these metals to form solid white carbonate minerals inside the rock pores. Because rock cannot leak upward, mineralization eliminates long-term monitoring risks, though scaling it globally requires abundant fresh water or seawater compatibility.",
+        "passage_ja": "地下の炭素貯留をめぐる根強い懸念の1つは、加圧された二酸化炭素ガスがいずれ微細な岩石の亀裂から地表へ漏れ戻るのではないかというリスクである。アイスランド南西部の地熱発電所の隣で研究する科学者たちは、「炭素鉱物化」と呼ばれるはるかに恒久的な代替法を切り拓いた。古い油井へ乾燥ガスをそのまま圧入するのではなく、技術者は回収した二酸化炭素を大量の水に溶かして――いわば炭酸水を作り――その混合液を地下数百メートルの多孔質火山玄武岩へ圧送する。玄武岩は反応性の高いカルシウム、マグネシウム、鉄を豊富に含む。約2年以内に化学反応によって溶解炭素がこれら金属と恒久的に結合し、岩石の空隙内に固体の白い炭酸塩鉱物を形成する。岩石は上方へ漏れないため長期監視リスクをなくせるが、世界的拡大には豊富な淡水または海水への適合が課題となる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "How does the Icelandic carbon mineralization project prevent captured carbon from leaking back out?",
+            "question_ja": "アイスランドの炭素鉱物化プロジェクトは、回収した炭素の漏洩をどのように防いでいますか。",
+            "choices": [
+              "By reacting dissolved carbon with volcanic basalt to form solid minerals",
+              "By freezing pressurized carbon dioxide inside thick Arctic glaciers",
+              "By sealing depleted oil wells with waterproof volcanic cement",
+              "By converting geothermal steam directly into liquid limestone"
+            ],
+            "choices_ja": [
+              "水に溶かした炭素を火山玄武岩と反応させて固体鉱物に変えることによって",
+              "加圧二酸化炭素を厚い北極圏の氷河の中に凍結させることによって",
+              "枯渇油井を防水性の火山セメントで密閉することによって",
+              "地熱蒸気を直接液体の石灰岩へ変換することによって"
+            ],
+            "answer": 1,
+            "explanation": "水に溶かした二酸化炭素を火山玄武岩へ圧送し、約2年でカルシウム等と反応させて固体の炭酸塩鉱物（solid white carbonate minerals）へ変えることで漏洩リスクをなくしている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "mineralization",
+                "ja": "鉱物化",
+                "pos": "名詞"
+              },
+              {
+                "en": "basalt",
+                "ja": "玄武岩",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What practical requirement could limit expanding this mineralization method worldwide?",
+            "question_ja": "この鉱物化手法を世界規模で拡大するうえで制約となり得る実務上の要件は何ですか。",
+            "choices": [
+              "It takes over two centuries for dissolved carbon to turn solid.",
+              "It needs large water supplies or successful adaptation to seawater.",
+              "Volcanic basalt rock exists exclusively inside southwestern Iceland.",
+              "Solid carbonate minerals frequently dissolve again during earthquakes."
+            ],
+            "choices_ja": [
+              "溶解炭素が固体に変わるのに2世紀以上かかること。",
+              "大量の水供給、または海水での適用成功が必要であること。",
+              "火山玄武岩がアイスランド南西部にしか存在しないこと。",
+              "固体の炭酸塩鉱物が地震の際に頻繁に再溶解すること。"
+            ],
+            "answer": 2,
+            "explanation": "though scaling it globally requires abundant fresh water or seawater compatibility（世界的拡大には豊富な淡水または海水との適合性が必要）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "pore",
+                "ja": "（岩石などの）微細な空隙、気孔",
+                "pos": "名詞"
+              },
+              {
+                "en": "compatibility",
+                "ja": "適合性、互換性",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Why Rhythmic Cues Help Parkinson's Patients Walk",
+        "speaker_gender": "male",
+        "passage": "People living with Parkinson's disease often experience a distressing movement symptom called 'freezing of gait,' in which their feet suddenly feel glued to the floor when starting a walk or passing through a narrow doorway. Neurologists link this symptom to degeneration in the basal ganglia—a deep brain hub that normally acts as an internal pacemaker generating automatic rhythmic steps. Remarkably, even when this internal pacemaker falters, the brain's auditory-to-motor pathways remain largely intact. During Rhythmic Auditory Stimulation, therapists measure a patient's comfortable natural walking cadence and then play steady musical beats or metronome clicks set slightly faster. The auditory system feeds timing signals straight into premotor circuits, bypassing the impaired basal ganglia. Within minutes, many patients show longer strides, smoother turns, and significantly fewer balance falls during daily home walking.",
+        "passage_ja": "パーキンソン病を抱えて暮らす人々は、歩き出しや狭い出入り口を通過する際に足が突然床に貼り付いたように動けなくなる「すくみ足」というつらい運動症状をしばしば経験する。神経内科医はこの症状を、通常は自動的なリズミカル歩行を生み出す内部ペースメーカーとして働く脳深部の中枢「大脳基底核」の変性と結び付けている。驚くべきことに、この内部ペースメーカーが不調になっても、脳の聴覚から運動野への経路はほぼ無傷のまま保たれている。リズム聴覚刺激法では、療法士が患者の無理のない自然な歩行テンポを測定したうえで、わずかに速めに設定した一定の音楽ビートやメトロノーム音を流す。聴覚系が損傷した大脳基底核を迂回して運動前野回路へ直接タイミング信号を送り込むことで、多くの患者が数分以内に歩幅が伸び、方向転換が滑らかになり、日常の自宅歩行での転倒が大幅に減少する。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "According to neurologists, what causes 'freezing of gait' in Parkinson's patients?",
+            "question_ja": "神経内科医によると、パーキンソン病患者の「すくみ足」の原因は何ですか。",
+            "choices": [
+              "Severe weakness in the muscles surrounding the ankle joints",
+              "Damage to the auditory nerves that detect household sounds",
+              "Degeneration in a deep brain region that controls internal walking rhythm",
+              "Side effects from listening to excessively fast metronome clicks"
+            ],
+            "choices_ja": [
+              "足首の関節周辺の筋肉の著しい衰え",
+              "家庭内の音を感知する聴神経の損傷",
+              "内部の歩行リズムを制御する脳深部領域の変性",
+              "速すぎるメトロノーム音を聴くことによる副作用"
+            ],
+            "answer": 3,
+            "explanation": "degeneration in the basal ganglia—a deep brain hub that normally acts as an internal pacemaker generating automatic rhythmic steps（内部ペースメーカーとして働く脳深部・大脳基底核の変性）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "degeneration",
+                "ja": "変性、退化",
+                "pos": "名詞"
+              },
+              {
+                "en": "cadence",
+                "ja": "歩調、テンポ、リズム",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "Why does Rhythmic Auditory Stimulation work quickly for many patients?",
+            "question_ja": "リズム聴覚刺激法が多くの患者に素早く効果を発揮するのはなぜですか。",
+            "choices": [
+              "It permanently repairs damaged cells inside the basal ganglia.",
+              "It forces patients to walk silently without noticing narrow doorways.",
+              "It slows down natural walking speed until balance improves.",
+              "External audio beats route timing cues through undamaged brain pathways."
+            ],
+            "choices_ja": [
+              "大脳基底核内の損傷細胞を恒久的に修復するから。",
+              "狭い出入り口に気づかず静かに歩かせるから。",
+              "バランスが改善するまで自然な歩行速度を遅らせるから。",
+              "外部の音響ビートが損傷していない脳経路経由でタイミング信号を送るから。"
+            ],
+            "answer": 4,
+            "explanation": "the brain's auditory-to-motor pathways remain largely intact... bypassing the impaired basal ganglia（無傷の聴覚―運動経路を通じ、損傷した大脳基底核を迂回してタイミング信号を直接送る）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "falter",
+                "ja": "不調になる、よろめく",
+                "pos": "動詞"
+              },
+              {
+                "en": "stride",
+                "ja": "歩幅、大股の歩み",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Airborne LiDAR Transformed Maya Archaeology",
+        "speaker_gender": "female",
+        "passage": "For more than a century, archaeologists mapping ancient Maya settlements in Central America faced an exhausting physical barrier: thick, multi-layered rainforest canopy hid stone ruins just meters off jungle footpaths. Mapping a single square kilometer with handheld compasses and machetes could take an entire field season, leading scholars to assume Maya cities were isolated ceremonial centers surrounded by sparse villages. That picture changed overnight with airborne LiDAR—Light Detection and Ranging. Mounted beneath small aircraft, LiDAR sensors fire hundreds of thousands of laser pulses per second through tiny gaps between leaves, measuring exact ground elevations beneath the vegetation. Once software digitally strips away the trees, crisp three-dimensional terrain maps emerge, exposing tens of thousands of previously unseen house platforms, elevated stone highways called sacbeob, defensive ramparts, and vast irrigated wetland fields linking cities into an interconnected civilization.",
+        "passage_ja": "1世紀以上にわたり、中央アメリカで古代マヤ集落を地図化する考古学者は過酷な物理的障壁に直面していた。厚く多層な熱帯雨林の樹冠が、密林の小道からわずか数メートルの場所にある石造遺跡さえ覆い隠していたのだ。手持ちのコンパスと山刀でわずか1平方キロを測量するのに丸1調査シーズンかかることもあり、学者たちはマヤ都市をまばらな村に囲まれた孤立した祭祀中心地だと考えがちだった。その像は航空ライダー（LiDAR：光検出測距）によって一夜にして一変した。小型航空機の下面に搭載されたLiDARセンサーは葉のわずかな隙間を通して毎秒何十万発ものレーザーパルスを照射し、植生下の正確な地表標高を計測する。ソフトウェアで樹木をデジタル除去すると鮮明な3次元地形図が浮かび上がり、これまで未確認だった何万もの住居基壇、サクベと呼ばれる高架石道、防壁、広大な灌漑湿地畑が露わになり、都市同士が緊密に結ばれた文明像が明らかになった。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What mistaken assumption did early archaeologists often make before airborne LiDAR?",
+            "question_ja": "航空LiDAR以前、初期の考古学者たちはどのような誤った前提を抱きがちでしたか。",
+            "choices": [
+              "That Maya cities were isolated centers with only sparse nearby villages",
+              "That ancient Maya builders lacked stone tools for building roads",
+              "That Central American rainforests did not exist during the Classic era",
+              "That Maya temples were constructed entirely inside underground caves"
+            ],
+            "choices_ja": [
+              "マヤ都市は周囲にまばらな村しかない孤立した中心地だったということ",
+              "古代マヤの建設者には道路を造る石器がなかったということ",
+              "古典期に中央アメリカの熱帯雨林は存在しなかったということ",
+              "マヤ神殿が完全に地下洞窟の中に建設されていたということ"
+            ],
+            "answer": 1,
+            "explanation": "leading scholars to assume Maya cities were isolated ceremonial centers surrounded by sparse villages（マヤ都市をまばらな村に囲まれた孤立した祭祀中心地とみなしていた）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "strip away",
+                "ja": "取り除く、はぎ取る",
+                "pos": "句動詞"
+              },
+              {
+                "en": "rampart",
+                "ja": "防壁、城壁",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "How does airborne LiDAR map ruins hidden beneath dense rainforest trees?",
+            "question_ja": "航空LiDARはうっそうとした熱帯雨林の木々の下に隠れた遺跡をどのように地図化しますか。",
+            "choices": [
+              "By sending small wheeled robots along cleared jungle footpaths",
+              "By firing rapid laser pulses through leaf gaps to measure ground elevation",
+              "By photographing heat signatures rising through wet forest soil",
+              "By clearing thin strips of forest canopy before taking satellite photos"
+            ],
+            "choices_ja": [
+              "切り開いた密林の小道に小型車輪ロボットを走らせることによって",
+              "葉の隙間から高速レーザーパルスを照射して地表標高を測ることによって",
+              "湿った森林土壌から上がる熱反応を撮影することによって",
+              "衛星写真を撮る前に森林の樹冠を細長く伐採することによって"
+            ],
+            "answer": 2,
+            "explanation": "LiDAR sensors fire hundreds of thousands of laser pulses per second through tiny gaps between leaves, measuring exact ground elevations（葉の隙間を通して毎秒何十万発ものレーザーを照射し地表標高を計測する）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "elevation",
+                "ja": "標高、高さ",
+                "pos": "名詞"
+              },
+              {
+                "en": "interconnected",
+                "ja": "相互に結び付いた",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Why Cities Are Introducing Tourist Accommodation Caps",
+        "speaker_gender": "male",
+        "passage": "For decades, municipal tourism boards pursued one simple metric of success: attracting ever higher annual visitor counts. Recently, however, popular historic destinations across Europe and Asia have begun adopting 'carrying-capacity' policies aimed at balancing hospitality revenue with resident quality of life. Rather than targeting only online home-sharing hosts, cities such as Amsterdam have capped total annual overnight hotel stays as well, prohibiting construction of new downtown hotels unless an older property closes first. Meanwhile, Venice introduced a modest day-tripper access fee on peak spring and summer weekends, using dynamic pricing to nudge excursion groups toward quieter weekdays. City planners emphasize that the goal is never to close historic cities to outsiders, but to shift from high-volume, short-stay crowding toward slower, higher-value tourism that sustains local artisans and preserves fragile heritage architecture.",
+        "passage_ja": "何十年もの間、自治体の観光局は年間来訪者数をひたすら増やすという単一の成功指標を追い求めてきた。しかし近年、欧州やアジアの人気歴史観光地は、観光収益と住民の生活の質の均衡を図る「環境収容力（キャリング・キャパシティ）」政策を採用し始めている。オンライン民泊ホストだけを対象にするのではなく、アムステルダムなどの都市はホテルの年間総宿泊数にも上限を設け、既存施設が閉業しない限り都心の新規ホテル建設を禁じている。一方、ヴェネツィアは春夏の繁忙週末に少額の日帰り入域料を導入し、変動価格制で日帰り団体客をより静かな平日へ誘導している。都市計画家は、目的は歴史都市を外部に閉ざすことではなく、大量・短期滞在の過密から、地元の職人を支え繊細な歴史建築を守る、よりゆったりとした高付加価値観光へ転換することだと強調している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Under Amsterdam's hotel restriction policy, when can a new downtown hotel be constructed?",
+            "question_ja": "アムステルダムのホテル規制方針のもと、都心に新しいホテルを建設できるのはどのような場合ですか。",
+            "choices": [
+              "Whenever annual international flights exceed previous records",
+              "Only if the hotel uses solar electricity and zero plastic bottles",
+              "Only when an existing hotel closes down first",
+              "Whenever local artisans approve the exterior architectural design"
+            ],
+            "choices_ja": [
+              "年間の国際線航空便数が過去最高を上回ったとき",
+              "ホテルが太陽光発電を使用しプラスチック容器を使わない場合のみ",
+              "既存のホテルが先に閉業した場合のみ",
+              "地元の職人が外観の建築デザインを承認したとき"
+            ],
+            "answer": 3,
+            "explanation": "prohibiting construction of new downtown hotels unless an older property closes first（既存施設が先に閉業しない限り都心の新規ホテル建設を禁止）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "carrying capacity",
+                "ja": "環境収容力、受入許容限度",
+                "pos": "名詞"
+              },
+              {
+                "en": "nudge",
+                "ja": "そっと促す、誘導する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What is the main purpose of Venice's weekend access fee for day-trippers?",
+            "question_ja": "ヴェネツィアが導入した日帰り客向け週末入域料の主な目的は何ですか。",
+            "choices": [
+              "To ban all overnight tourists from staying inside historic quarters",
+              "To pay for constructing additional downtown cruise-ship terminals",
+              "To eliminate weekdays from the city's official museum calendar",
+              "To encourage day visitors to shift their trips to less crowded weekdays"
+            ],
+            "choices_ja": [
+              "歴史地区内での宿泊観光客をすべて禁止するため",
+              "都心のクルーズ船ターミナル増設費を賄うため",
+              "市の公式博物館カレンダーから平日を除外するため",
+              "日帰り客に混雑の少ない平日へ訪問をずらすよう促すため"
+            ],
+            "answer": 4,
+            "explanation": "using dynamic pricing to nudge excursion groups toward quieter weekdays（変動価格制で日帰り団体客をより静かな平日へ誘導する）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "day-tripper",
+                "ja": "日帰り旅行者",
+                "pos": "名詞"
+              },
+              {
+                "en": "excursion",
+                "ja": "小旅行、日帰りツアー",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Ancient Amazonian Dark Earth and Modern Biochar",
+        "speaker_gender": "female",
+        "passage": "Most soils across the Amazon Basin are naturally acidic and low in nutrients, because relentless tropical rains rapidly leach minerals away. Yet scattered near ancient river bluffs lie remarkable patches of deep, jet-black soil known as 'terra preta,' or Amazonian dark earth, which remains extraordinarily fertile centuries after indigenous farmers cultivated it. Soil scientists discovered that pre-Columbian communities created terra preta by smoldering crop residues, kitchen scraps, and pottery shards under low-oxygen conditions to produce fine charcoal. Unlike ordinary compost that decays quickly in humid climates, porous charcoal—known today as biochar—locks carbon inside the ground for hundreds of years while acting like a microscopic sponge for water and beneficial microbes. Inspired by this ancient practice, agronomists now convert forestry trimmings into modern biochar to enrich degraded farmland while simultaneously storing atmospheric carbon.",
+        "passage_ja": "アマゾン盆地全域の土壌の大半は、容赦ない熱帯雨がミネラルを急速に洗い流してしまうため本来酸性で養分に乏しい。しかし古代の川岸の崖付近には「テラ・プレタ（アマゾン黒土）」と呼ばれる深く漆黒の土壌が点在しており、先住民族の農民が耕作してから何世紀も経った今も驚くほど肥沃なままである。土壌科学者たちは、コロンブス以前のコミュニティが作物残渣や台所くず、土器片を低酸素条件下で燻し焼きにして微細な木炭を作ることでテラ・プレタを生み出したことを発見した。湿潤気候ですぐ分解される通常の堆肥とは異なり、今日「バイオ炭」と呼ばれる多孔質木炭は水分と有益な微生物を保持する微細なスポンジのように働きつつ、炭素を何百年も地中に固定する。この古代の知恵に着想を得て、農学者は現在、林業の剪定枝を現代型バイオ炭へ変換し、劣化した農地を肥沃化すると同時に大気中の炭素を貯留している。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why does 'terra preta' stay fertile far longer than soil treated with ordinary compost?",
+            "question_ja": "「テラ・プレタ」が通常の堆肥を施した土壌よりはるかに長く肥沃さを保つのはなぜですか。",
+            "choices": [
+              "Its porous charcoal resists rapid decay and retains water and helpful microbes.",
+              "Tropical rainfall never reaches the elevated river bluffs where it is found.",
+              "It contains synthetic mineral fertilizers buried by modern agronomists.",
+              "Pottery shards block plant roots from absorbing acidic rainwater."
+            ],
+            "choices_ja": [
+              "多孔質の木炭が急速な分解に耐え、水分と有益な微生物を保持するから。",
+              "それが見つかる高台の川岸の崖には熱帯雨が一切降らないから。",
+              "現代の農学者が埋めた合成ミネラル肥料を含んでいるから。",
+              "土器片が植物の根による酸性雨水の吸収を遮断するから。"
+            ],
+            "answer": 1,
+            "explanation": "Unlike ordinary compost that decays quickly in humid climates, porous charcoal... locks carbon inside the ground for hundreds of years while acting like a microscopic sponge for water and beneficial microbes（急速に分解されず、水分と有益な微生物を保持する）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "leach",
+                "ja": "（養分などを）溶脱させる、洗い流す",
+                "pos": "動詞"
+              },
+              {
+                "en": "smolder",
+                "ja": "くすぶらせる、低酸素で燻し焼きにする",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What dual benefit do modern agronomists seek by turning forestry trimmings into biochar?",
+            "question_ja": "現代の農学者が林業の剪定枝をバイオ炭に変えることで狙っている2つの利点は何ですか。",
+            "choices": [
+              "Replacing timber construction and producing smokeless cooking fuel",
+              "Improving depleted farm soils while sequestering carbon underground",
+              "Preventing river flooding and accelerating compost breakdown",
+              "Lowering tropical rainfall levels and neutralizing ocean acidity"
+            ],
+            "choices_ja": [
+              "木材建築の代替と無煙調理燃料の生産",
+              "劣化した農地土壌の改善と地下への炭素貯留",
+              "河川洪水の防止と堆肥分解の加速",
+              "熱帯雨量の低下と海洋酸性化の中和"
+            ],
+            "answer": 2,
+            "explanation": "to enrich degraded farmland while simultaneously storing atmospheric carbon（劣化した農地を肥沃化すると同時に大気中の炭素を貯留する）が選択肢2に正確に一致。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "crop residue",
+                "ja": "作物残渣（収穫後に残る茎や葉）",
+                "pos": "名詞"
+              },
+              {
+                "en": "degraded",
+                "ja": "劣化した、荒廃した",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Acoustic Science in Classic Shoebox Concert Halls",
+        "speaker_gender": "male",
+        "passage": "Ask symphony conductors to name the finest acoustic venues in the world, and most will list nineteenth-century 'shoebox' halls such as Vienna's Musikverein or Amsterdam's Concertgebouw. Surprisingly, these halls were built decades before modern acoustic physics even existed. Acoustical engineers who recently analyzed their sound fields with digital sensors uncovered why narrow rectangular halls sound so warm and enveloping. Because their side walls stand relatively close together and are richly adorned with plaster columns, statues, and recessed balconies, sound waves bounce laterally into listeners' ears milliseconds after the direct note arrives from the stage. Those early side reflections create a physiological sense of spaciousness that wide fan-shaped auditoriums built in the mid-twentieth century often lacked. Today, architects combine classic narrow proportions with computer-modeled sculpted wood panels to reproduce that enveloping warmth in modern performance centers.",
+        "passage_ja": "交響楽団の指揮者に世界で最も音響の優れた会場を挙げてもらうと、大半はウィーンの楽友協会ホールやアムステルダムのコンセルトヘボウといった19世紀の「シューボックス（靴箱）型」ホールを挙げる。驚くべきことに、これらのホールは現代音響物理学が存在する何十年も前に建てられた。近年デジタルセンサーで音場を解析した音響技術者たちは、なぜ細長い長方形ホールがこれほど温かく包み込む響きを生むのかを解明した。側壁同士が比較的近く、漆喰の柱や彫像、彫り込みバルコニーで豊かに装飾されているため、音波がステージからの直接音に数ミリ秒遅れて横方向から聴衆の耳へ反射するのだ。この初期側方反射音が、20世紀半ばに建てられた幅広の扇形講堂にはしばしば欠けていた生理的な広がり感を生み出す。今日、建築家は古典的な細長い比率にコンピュータ設計の彫刻木製パネルを組み合わせ、現代の劇場でもその包み込む温もりを再現している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why do nineteenth-century 'shoebox' concert halls produce such a warm, spacious sound?",
+            "question_ja": "19世紀の「シューボックス型」コンサートホールが温かく広がりのある響きを生むのはなぜですか。",
+            "choices": [
+              "Their wide fan-shaped ceilings absorb echoes from string instruments.",
+              "Nineteenth-century builders relied on early digital acoustic sensors.",
+              "Close, decorated side walls send early lateral reflections to listeners' ears.",
+              "All seats are positioned directly underneath wooden stage canopies."
+            ],
+            "choices_ja": [
+              "幅広の扇形天井が弦楽器の反響を吸収するから。",
+              "19世紀の建設者が初期のデジタル音響センサーに頼っていたから。",
+              "近接した装飾的な側壁が初期の側方反射音を聴衆の耳へ届けるから。",
+              "すべての座席が木製のステージ天蓋の真下に配置されているから。"
+            ],
+            "answer": 3,
+            "explanation": "Because their side walls stand relatively close together and are richly adorned... sound waves bounce laterally into listeners' ears milliseconds after the direct note（近接し装飾された側壁が初期側方反射音を届ける）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "enveloping",
+                "ja": "包み込むような",
+                "pos": "形容詞"
+              },
+              {
+                "en": "laterally",
+                "ja": "横方向に、側方から",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How do modern architects recreate this acoustic quality in new performance halls?",
+            "question_ja": "現代の建築家は新しい演奏会場でどのようにこの音響品質を再現していますか。",
+            "choices": [
+              "By placing loudspeakers along the recessed balconies of fan-shaped rooms",
+              "By replacing plaster walls with completely flat concrete surfaces",
+              "By eliminating balconies so sound travels only straight from the stage",
+              "By pairing narrow hall proportions with computer-designed wooden panels"
+            ],
+            "choices_ja": [
+              "扇形ホールの彫り込みバルコニー沿いにスピーカーを配置することによって",
+              "漆喰の壁を完全に平坦なコンクリート面に置き換えることによって",
+              "音がステージからまっすぐ届くだけにするためバルコニーを廃止することによって",
+              "細長いホールの比率にコンピュータ設計の木製パネルを組み合わせることによって"
+            ],
+            "answer": 4,
+            "explanation": "architects combine classic narrow proportions with computer-modeled sculpted wood panels to reproduce that enveloping warmth（古典的な細長い比率にコンピュータ設計の彫刻木製パネルを組み合わせる）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "recessed",
+                "ja": "奥まった、彫り込みになった",
+                "pos": "形容詞"
+              },
+              {
+                "en": "sculpted",
+                "ja": "立体的に彫刻・造形された",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "Your elderly father is recovering from a mild stroke at home, and you want to enroll him in Mercy Regional Hospital's Outpatient Neurologic Music Therapy Program. His family doctor has already sent a written referral to the hospital.",
+        "situation_ja": "あなたの高齢の父親は軽度の脳卒中から自宅で回復中であり、マーシー地域病院の外来神経学的音楽療法プログラムに登録させたいと考えています。かかりつけ医はすでに病院へ紹介状を送付済みです。",
+        "question": "What should you do next to get your father started in the program?",
+        "question_ja": "父親のプログラム開始に向けて、あなたは次に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling Mercy Regional Hospital's Neurologic Music Therapy Desk. All outpatient participants must first have a physician referral on file before scheduling any sessions. Once your doctor has submitted the referral, family members should call our Intake Coordinator on extension four-one-two between nine a.m. and three p.m. on weekdays to book an initial forty-five-minute clinical assessment. Please do not sign up directly for weekly group singing classes online, as every patient's rhythmic and speech plan is customized only after the individual assessment. Bring a list of current medications and comfortable walking shoes to that first visit.",
+        "announcement_ja": "マーシー地域病院の神経学的音楽療法窓口にお電話ありがとうございます。すべての外来参加者はセッションを予約する前に、まず医師の紹介状が登録されている必要があります。かかりつけ医が紹介状を提出済みであれば、ご家族は平日の午前9時から午後3時の間に内線412番のインテーク・コーディネーターへお電話いただき、初回45分間の臨床評価を予約してください。各患者のリズム・発話計画は個別評価の後にのみ作成されるため、オンラインで毎週のグループ歌唱クラスへ直接申し込まないでください。初回来院時は現在服用中の薬一覧と歩きやすい靴をご持参ください。",
+        "choices": [
+          "Register him online for the weekly group singing class before calling the hospital.",
+          "Call extension 412 on a weekday between 9:00 a.m. and 3:00 p.m. to book an individual assessment.",
+          "Ask his family doctor to send a second referral after attending a group trial.",
+          "Visit the clinic without an appointment so a therapist can check his walking shoes."
+        ],
+        "choices_ja": [
+          "病院へ電話する前にオンラインで毎週のグループ歌唱クラスへ登録する。",
+          "平日の午前9時から午後3時の間に内線412番へ電話して個別評価を予約する。",
+          "グループ体験に参加した後でかかりつけ医に2通目の紹介状を送ってもらう。",
+          "療法士に歩きやすい靴を確認してもらうため予約なしで診療所を訪れる。"
+        ],
+        "answer": 2,
+        "explanation": "紹介状はすでに送付済みのため、次の手順は平日午前9時〜午後3時に内線412番へ電話して初回45分間の臨床評価（individual assessment）を予約すること。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "referral",
+            "ja": "（医師の）紹介状",
+            "pos": "名詞"
+          },
+          {
+            "en": "outpatient",
+            "ja": "外来患者（の）",
+            "pos": "名詞・形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You live in your own apartment year-round and plan to rent out your spare bedroom to tourists for about forty nights next year. You call the city's Short-Term Rental Office to check what permit rules apply to you.",
+        "situation_ja": "あなたは自分のアパートに年間を通じて居住しており、来年およそ40泊ほど余った寝室を観光客に貸し出す予定です。自分にどの許可規則が適用されるか確認するため、市の短期賃貸課へ電話しました。",
+        "question": "What does the city office tell hosts in your situation?",
+        "question_ja": "市の窓口はあなたの状況のホストに何を伝えていますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Municipal Short-Term Rental Information Line. Under the revised housing ordinance effective January first, entire-unit rentals where the host is absent are strictly capped at sixty nights per calendar year and require a Commercial Class B permit. However, owner-occupied hosts who remain living on-site while renting out a spare room face no annual night cap, provided no more than two paying guests stay at once. All hosts—including spare-room hosts—must still obtain a free Resident Registration Number online before listing on any booking platform, and display that number visibly at the top of every advertisement.",
+        "announcement_ja": "市の短期賃貸案内ダイヤルへようこそ。1月1日施行の改正住宅条例のもと、ホスト不在のまるごと貸し出しは暦年60泊を上限とし、商業用クラスB許可証が必要です。しかし、自宅に居住したまま余った寝室を貸し出すオーナー同居型ホストは、一度に宿泊する有料客が2名以内である限り年間泊数上限の対象外となります。ただし余った寝室の貸主を含むすべてのホストは、予約プラットフォームへ掲載する前にオンラインで無料の住民登録番号を取得し、すべての広告の上部にその番号を見やすく表示する義務があります。",
+        "choices": [
+          "You must obtain a free online registration number and display it on your listing, with no night cap if hosting at most two guests.",
+          "You must apply for a Commercial Class B permit because you plan to host for forty nights.",
+          "You do not need any registration number because you live in the apartment year-round.",
+          "You may host up to four paying tourists at once as long as you stay under sixty nights."
+        ],
+        "choices_ja": [
+          "無料のオンライン登録番号を取得して広告に表示する必要があり、宿泊客が2名以内なら泊数上限はない。",
+          "40泊貸し出す予定のため商業用クラスB許可証を申請しなければならない。",
+          "アパートに年間居住しているため登録番号は一切不要である。",
+          "60泊未満であれば一度に最大4名の有料観光客を泊められる。"
+        ],
+        "answer": 1,
+        "explanation": "自宅居住のまま余った寝室を貸す場合（owner-occupied hosts）は一度に2名以内なら年間泊数上限は不要だが、掲載前に無料の住民登録番号（Resident Registration Number）をオンライン取得し広告上部に表示する必要がある。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "owner-occupied",
+            "ja": "所有者居住型の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "calendar year",
+            "ja": "暦年（1月1日〜12月31日）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You bought a 1:30 p.m. timed ticket for the Natural History Museum's special exhibition on Ancient Maya Water Engineering. You will be coming directly from work with a medium-sized backpack containing your laptop.",
+        "situation_ja": "あなたは自然史博物館の特別展『古代マヤの水利工学』の午後1時30分時間指定チケットを購入しました。仕事帰りに直接向かうため、ノートパソコンの入った中くらいのバックパックを持っています。",
+        "question": "What should you do when you arrive at the museum?",
+        "question_ja": "博物館に到着した際、あなたは何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Attention, visitors holding timed tickets for the Ancient Maya Water Engineering exhibition in Gallery Two. Ticket holders may enter the gallery anytime within fifteen minutes of their printed time slot; late arrivals must join the standby queue at the East Desk. Please remember that to protect delicate ceramic models and stone carvings, backpacks and bags larger than a small handbag are not permitted inside Gallery Two. Complimentary self-service lockers—including extra-wide compartments suitable for laptop bags—are located on the lower concourse near the cloakroom. Be sure to store your backpack downstairs before scanning your timed ticket at the gallery entrance.",
+        "announcement_ja": "第2ギャラリーで開催中の『古代マヤの水利工学』特別展の時間指定チケットをお持ちの皆様にご案内いたします。チケット保有者は印字された指定時刻から15分以内に入場できますが、遅刻された場合は東デスクのキャンセル待ち列へお並びいただきます。繊細な陶器模型や石彫を保護するため、小さなハンドバッグを超えるサイズのバックパックやバッグは第2ギャラリー内へ持ち込めません。ノートパソコン用バッグが入るワイド区画を含む無料セルフサービスロッカーが、下層コンコースのクローク近くにございます。ギャラリー入口で時間指定チケットをスキャンする前に、必ず下の階でバックパックをお預けください。",
+        "choices": [
+          "Carry your laptop backpack in front of you inside Gallery Two.",
+          "Wait in the standby queue at the East Desk even if you arrive at 1:30 p.m.",
+          "Store your backpack in a free lower-concourse locker before scanning in at Gallery Two.",
+          "Leave your laptop at the East Desk because the lockers cannot fit laptop bags."
+        ],
+        "choices_ja": [
+          "第2ギャラリー内ではノートPC入りバックパックを前に抱えて歩く。",
+          "午後1時30分に到着しても東デスクのキャンセル待ち列に並ぶ。",
+          "第2ギャラリーでチケットをスキャンする前に下層コンコースの無料ロッカーへバックパックを預ける。",
+          "ロッカーにノートPCバッグが入らないため東デスクにパソコンを預ける。"
+        ],
+        "answer": 3,
+        "explanation": "第2ギャラリー内はバックパック持ち込み不可で、チケットスキャン前に下層コンコースの無料ロッカー（パソコン用バッグ対応のワイド区画あり）へ預けるよう案内されている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "concourse",
+            "ja": "コンコース、中央通路ホール",
+            "pos": "名詞"
+          },
+          {
+            "en": "standby queue",
+            "ja": "当日キャンセル待ち・待機列",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are attending a Clean Energy Research Symposium and signed up for the afternoon guided bus tour of a pilot carbon-capture facility. You already picked up your symposium name badge this morning, and you are wearing casual business attire with leather dress shoes.",
+        "situation_ja": "あなたはクリーンエネルギー研究シンポジウムに参加しており、午後の炭素回収実証施設へのガイド付きバスツアーに申し込んでいます。今朝すでにシンポジウム名札を受け取っており、革のビジネスシューズにビジネスカジュアル姿です。",
+        "question": "What should you do before boarding the afternoon facility tour bus?",
+        "question_ja": "午後の施設見学バスに乗る前に、あなたは何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "May I have your attention, participants registered for the one thirty p.m. Carbon Capture Pilot Plant tour? Charter buses will depart promptly from the South Courtyard at one thirty—not the main hotel entrance. Please note that your regular conference name badge does not grant entry to the industrial plant. All tour guests must stop by the Safety Table beside the South Courtyard doors between one and one twenty to exchange their conference badge for a yellow security lanyard and pick up a mandatory hard hat and safety glasses. Closed-toe flat shoes like leather dress shoes or sneakers are fine, though high heels are prohibited on plant walkways.",
+        "announcement_ja": "午後1時30分発の炭素回収実証プラント見学ツアーにご登録の皆様にお知らせします。貸切バスはホテル正面玄関ではなく、南中庭より午後1時30分きっかりに出発します。通常の会議用名札では工業プラント内へ入場できませんのでご注意ください。ツアー参加者は全員、午後1時から1時20分の間に南中庭扉横の安全テーブルに立ち寄り、会議用名札を黄色のセキュリティストラップと交換し、必携のヘルメットと保護メガネを受け取ってください。革のビジネスシューズやスニーカーなどつま先の閉じた平底靴は問題ありませんが、プラント通路でのハイヒールは禁止されています。",
+        "choices": [
+          "Wait outside the main hotel entrance at 1:20 p.m. wearing your regular name badge.",
+          "Return to your hotel room to change out of your leather dress shoes into sneakers.",
+          "Go to the South Courtyard at 1:30 p.m. because safety gear is distributed inside the plant.",
+          "Visit the South Courtyard Safety Table between 1:00 and 1:20 p.m. to swap your badge and collect safety gear."
+        ],
+        "choices_ja": [
+          "通常の名札を付けたまま午後1時20分にホテル正面玄関前で待つ。",
+          "革のビジネスシューズからスニーカーへ履き替えるためホテルの部屋に戻る。",
+          "安全装備はプラント内で配られるため午後1時30分に南中庭へ行く。",
+          "午後1時から1時20分の間に南中庭の安全テーブルで名札を交換し安全装備を受け取る。"
+        ],
+        "answer": 4,
+        "explanation": "革のビジネスシューズはそのまま可。ただし通常の会議名札では入場できず、1:00〜1:20の間に南中庭扉横の安全テーブルで黄色ストラップに交換しヘルメット・保護メガネを受け取る必要がある。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "lanyard",
+            "ja": "首掛けストラップ",
+            "pos": "名詞"
+          },
+          {
+            "en": "hard hat",
+            "ja": "安全ヘルメット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You borrowed an electric sander from your neighborhood Sharing Shed on Friday, and it is due back by Sunday at 4:00 p.m. However, you still need a few extra hours to finish sanding your dining table and will not be able to return it until Monday afternoon.",
+        "situation_ja": "あなたは金曜日に地域のシェアリング小屋（工具貸出所）から電動やすりを借り、返却期限は日曜午後4時です。しかしダイニングテーブルのやすりがけを仕上げるのにあと数時間必要で、月曜午後まで返却できません。",
+        "question": "What should you do according to the Sharing Shed's voicemail message?",
+        "question_ja": "シェアリング小屋の留守電メッセージによると、あなたは何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "You've reached the Riverbend Sharing Shed weekend hotline. Our counter is open Saturday and Sunday from ten a.m. to four p.m. and closed on Mondays for equipment maintenance. If you need to extend a weekend tool loan, please log in to your member dashboard before two p.m. on Sunday and click 'Request Extension.' As long as no other member has reserved that tool for the following week, a three-day extension is granted automatically at no cost, moving your return date to Tuesday evening. Please do not leave power tools outside our locked doors on Monday, as unattended drop-offs incur a fifteen-dollar damage-risk fee.",
+        "announcement_ja": "リバーベンド・シェアリング小屋の週末ホットラインです。窓口は土曜・日曜の午前10時から午後4時まで営業し、月曜日は機材点検のため休館です。週末の工具貸出を延長したい場合は、日曜午後2時までに会員ダッシュボードへログインして『延長申請』をクリックしてください。翌週に他の会員からの予約が入っていない限り、無料で3日間の延長が自動承認され、返却日が火曜夜に変更されます。無人返却は15ドルの破損リスク手数料が発生するため、月曜日に施錠された扉の外へ電動工具を置かないでください。",
+        "choices": [
+          "Drop the electric sander neatly outside the locked door on Monday afternoon.",
+          "Call the hotline again on Monday morning when equipment maintenance ends.",
+          "Pay a fifteen-dollar late fee in person on Sunday at 4:00 p.m.",
+          "Request a free extension on your member dashboard before 2:00 p.m. on Sunday and return it Tuesday evening."
+        ],
+        "choices_ja": [
+          "月曜午後に施錠された扉の外へ電動やすりをきれいに置いて返却する。",
+          "機材点検が終わる月曜朝にもう一度ホットラインへ電話する。",
+          "日曜午後4時に窓口で15ドルの延滞料を対面で支払う。",
+          "日曜午後2時前に会員ダッシュボードで無料延長を申請し、火曜夜に返却する。"
+        ],
+        "answer": 4,
+        "explanation": "月曜は休館で扉外への置き返却は15ドルの罰金となるため、日曜午後2時前に会員ダッシュボードで延長申請すれば（次週予約がなければ）無料で火曜夜まで自動延長される。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "incur",
+            "ja": "（費用・罰金などを）被る、生じさせる",
+            "pos": "動詞"
+          },
+          {
+            "en": "dashboard",
+            "ja": "管理画面、ダッシュボード",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

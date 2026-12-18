@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_08",
+  "exam_number": 8,
+  "title": "第8回 大学中級レベル英語 模擬試験",
+  "theme_tag": "垂直農業（バーティカルファーミング）・オンライン高等教育・サンゴ礁修復技術・デジタルプライバシー規制",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Municipal housing grants and winter heating subsidies were expanded this year to (   ) living conditions for low-income senior citizens.",
+        "choices": [
+          "disintegrate",
+          "repudiate",
+          "instigate",
+          "ameliorate"
+        ],
+        "answer": 4,
+        "translation": "低所得の高齢者の生活環境を改善するため、市の住宅助成金と冬季暖房補助金が今年拡充された。",
+        "explanation": "ameliorate は「（劣悪な状態・状況などを）改善する、良くする」。生活環境を改善する文脈に最適。repudiate（拒絶する・否認する）、instigate（扇動する）、disintegrate（崩壊する）は不適。",
+        "key_vocab": [
+          {
+            "en": "ameliorate",
+            "ja": "改善する、良くする",
+            "pos": "動詞"
+          },
+          {
+            "en": "subsidy",
+            "ja": "補助金、助成金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Faced with shrinking municipal tax revenues, the library board was forced to (   ) evening operating hours at three suburban branches.",
+        "choices": [
+          "amplify",
+          "verify",
+          "emulate",
+          "curtail"
+        ],
+        "answer": 4,
+        "translation": "市の税収減少に直面し、図書館委員会は郊外の3分館で夜間の開館時間を短縮せざるを得なかった。",
+        "explanation": "curtail は「（時間・予算・活動・権利などを）短縮する、削減する、制限する」。税収減のため夜間開館時間を削る文脈に合致する。amplify（増幅する）、emulate（見習う・競う）、verify（検証する）は不適。",
+        "key_vocab": [
+          {
+            "en": "curtail",
+            "ja": "短縮する、削減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "revenue",
+            "ja": "歳入、収益",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Regulators updated the trade treaty to close loopholes that had allowed shipping brokers to (   ) environmental fuel inspections.",
+        "choices": [
+          "venerate",
+          "commemorate",
+          "circumvent",
+          "illuminate"
+        ],
+        "answer": 3,
+        "translation": "規制当局は、海運仲介業者が環境燃料検査を巧みに回避することを可能にしていた抜け穴を塞ぐため貿易条約を改定した。",
+        "explanation": "circumvent は「（規則・検査・障害などを）巧みに回避する、すり抜ける」。loopholes（抜け穴）と非常に相性が良い。venerate（崇敬する）、commemorate（記念する）、illuminate（照らす・解明する）は不適。",
+        "key_vocab": [
+          {
+            "en": "circumvent",
+            "ja": "回避する、すり抜ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "loophole",
+            "ja": "（法律などの）抜け穴",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "By shifting permit applications to an online portal, the city planning office managed to (   ) approval times for rooftop solar installations.",
+        "choices": [
+          "impede",
+          "forfeit",
+          "reproach",
+          "expedite"
+        ],
+        "answer": 4,
+        "translation": "許可申請をオンラインポータルへ移行したことで、市都市計画課は屋根置き太陽光発電設置の承認時間を短縮・迅速化することができた。",
+        "explanation": "expedite は「（手続き・処理などを）促進する、迅速化する」。オンライン化によって承認手続きを早める文脈に最適。impede（妨げる）、forfeit（喪失する）、reproach（非難する）は不適。",
+        "key_vocab": [
+          {
+            "en": "expedite",
+            "ja": "迅速化する、促進する",
+            "pos": "動詞"
+          },
+          {
+            "en": "installation",
+            "ja": "設置、設備",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "To eliminate overlapping administrative expenses, the university decided to (   ) four separate regional research offices into a single central hub.",
+        "choices": [
+          "disperse",
+          "procrastinate",
+          "alienate",
+          "consolidate"
+        ],
+        "answer": 4,
+        "translation": "重複する管理経費をなくすため、大学は4つの独立した地域研究事務所を1つの中央拠点へ統合することを決定した。",
+        "explanation": "consolidate は「（組織・部門・地位などを）統合する、強化する」。consolidate A into B の形でよく用いられる。disperse（分散させる）は反意語、alienate（疎外する）、procrastinate（先延ばしにする）も不適。",
+        "key_vocab": [
+          {
+            "en": "consolidate",
+            "ja": "統合する、強化する",
+            "pos": "動詞"
+          },
+          {
+            "en": "overlapping",
+            "ja": "重複する",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Public awareness campaigns have helped reduce the social (   ) once attached to seeking professional counseling for workplace stress.",
+        "choices": [
+          "stigma",
+          "surplus",
+          "syntax",
+          "summit"
+        ],
+        "answer": 1,
+        "translation": "啓発キャンペーンのおかげで、職場のストレスについて専門家のカウンセリングを受けることにかつて伴っていた社会的偏見（汚名）が減ってきた。",
+        "explanation": "stigma は「汚名、不名誉、社会的偏見」。reduce the social stigma attached to ... は医療・社会学分野の超頻出表現。surplus（余剰）、syntax（統語論）、summit（頂上・首脳会議）は不適。",
+        "key_vocab": [
+          {
+            "en": "stigma",
+            "ja": "汚名、社会的偏見",
+            "pos": "名詞"
+          },
+          {
+            "en": "counseling",
+            "ja": "カウンセリング、相談支援",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "The utility company offered a modest financial (   ) to households willing to run dishwashers and laundry machines during off-peak overnight hours.",
+        "choices": [
+          "grievance",
+          "dilemma",
+          "incentive",
+          "pretext"
+        ],
+        "answer": 3,
+        "translation": "電力会社は、需要の少ない夜間帯に食洗機や洗濯機を稼働させる家庭に対し、ささやかな金銭的インセンティブ（報奨）を提供した。",
+        "explanation": "incentive は「動機付け、報奨、インセンティブ」。行動変容を促すための金銭的優遇を表すのに最適。grievance（苦情・不満）、dilemma（ジレンマ）、pretext（口実）は不適。",
+        "key_vocab": [
+          {
+            "en": "incentive",
+            "ja": "動機付け、報奨金",
+            "pos": "名詞"
+          },
+          {
+            "en": "off-peak",
+            "ja": "ピーク時間帯以外の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Unexpected currency fluctuations threw regional bond markets into temporary (   ), prompting central bankers to issue a calming joint statement.",
+        "choices": [
+          "serenity",
+          "harmony",
+          "courtesy",
+          "turmoil"
+        ],
+        "answer": 4,
+        "translation": "予想外の為替変動が地域の債券市場を一時的な混乱に陥らせ、中央銀行総裁たちに市場を落ち着かせる共同声明を発表させた。",
+        "explanation": "turmoil は「大混乱、動揺」。throw ... into turmoil（〜を混乱に陥れる）は経済・報道英語の定番表現。serenity（静穏）、harmony（調和）、courtesy（礼儀）は逆の意味または不適。",
+        "key_vocab": [
+          {
+            "en": "turmoil",
+            "ja": "混乱、動揺",
+            "pos": "名詞"
+          },
+          {
+            "en": "fluctuation",
+            "ja": "変動、上下動",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Because the cyberattack originated from servers overseas, investigators had to coordinate across national borders where local police lacked legal (   ).",
+        "choices": [
+          "jurisdiction",
+          "inheritance",
+          "hospitality",
+          "melancholy"
+        ],
+        "answer": 1,
+        "translation": "そのサイバー攻撃は海外のサーバーから発信されたため、捜査官は地元警察に法的管轄権が及ばない国境を越えて連携しなければならなかった。",
+        "explanation": "jurisdiction は「管轄権、司法権、管轄区域」。国境をまたぐ犯罪捜査で地元警察の権限が及ばない文脈に最適。inheritance（遺産・継承）、hospitality（歓待）、melancholy（憂鬱）は不適。",
+        "key_vocab": [
+          {
+            "en": "jurisdiction",
+            "ja": "管轄権、司法権",
+            "pos": "名詞"
+          },
+          {
+            "en": "originate",
+            "ja": "発信される、由来する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Marine biologists warn that once coastal water temperatures cross a critical thermal (   ), coral colonies begin expelling their symbiotic algae.",
+        "choices": [
+          "metaphor",
+          "threshold",
+          "monologue",
+          "pedestal"
+        ],
+        "answer": 2,
+        "translation": "海洋生物学者は、沿岸の水温がいったん決定的な温度のしきい値を超えると、サンゴ群集は共生藻類を放出し始めると警告している。",
+        "explanation": "threshold は「しきい値、境界点、入り口」。cross a critical threshold（決定的な限界点を超える）は科学記事の頻出表現。metaphor（比喩）、monologue（独白）、pedestal（台座）は不適。",
+        "key_vocab": [
+          {
+            "en": "threshold",
+            "ja": "しきい値、限界点",
+            "pos": "名詞"
+          },
+          {
+            "en": "expel",
+            "ja": "追い出す、放出する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Although artisanal cheese production requires years of patience, specialty exports to gourmet restaurants have become surprisingly (   ) for small dairy farms.",
+        "choices": [
+          "tedious",
+          "fragile",
+          "lucrative",
+          "obscure"
+        ],
+        "answer": 3,
+        "translation": "職人によるチーズ製造には何年もの忍耐を要するが、高級レストラン向けの特産品輸出は小規模酪農家にとって驚くほど収益性の高い事業となっている。",
+        "explanation": "lucrative は「利益の上がる、儲かる、収益性の高い」。Although（忍耐を要するが）と対比して経済的成功を表すのに最適。tedious（退屈な）、fragile（脆い）、obscure（無名の・曖昧な）は不適。",
+        "key_vocab": [
+          {
+            "en": "lucrative",
+            "ja": "利益の上がる、収益性の高い",
+            "pos": "形容詞"
+          },
+          {
+            "en": "artisanal",
+            "ja": "職人技の、手作りの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Agricultural cooperatives often sign fixed-price supply contracts to shield grain farmers from highly (   ) international commodity markets.",
+        "choices": [
+          "volatile",
+          "placid",
+          "impartial",
+          "tactful"
+        ],
+        "answer": 1,
+        "translation": "農業協同組合は、変動の激しい国際商品市場から穀物農家を守るため、しばしば固定価格の供給契約を結ぶ。",
+        "explanation": "volatile は「（市場・価格・情勢が）変動しやすい、不安定な」。固定価格契約で守る対象として最適。placid（穏やかな）、impartial（公平な）、tactful（機転の利く）は不適。",
+        "key_vocab": [
+          {
+            "en": "volatile",
+            "ja": "変動しやすい、不安定な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "shield",
+            "ja": "保護する、守る",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Critics dismissed the documentary's conclusions, arguing that the link between the two historical events was based on (   ) circumstantial evidence.",
+        "choices": [
+          "robust",
+          "abundant",
+          "lucid",
+          "tenuous"
+        ],
+        "answer": 4,
+        "translation": "批評家たちは、2つの歴史的出来事の関連性は薄弱な状況証拠に基づいていると主張し、そのドキュメンタリーの結論を退けた。",
+        "explanation": "tenuous は「（根拠・つながりなどが）希薄な、薄弱な、かすかな」。結論を退ける理由として最適。robust（頑丈な・強固な）、abundant（豊富な）、lucid（明快な）は文意と逆になる。",
+        "key_vocab": [
+          {
+            "en": "tenuous",
+            "ja": "薄弱な、希薄な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "circumstantial evidence",
+            "ja": "状況証拠",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Seismologists emphasize that predicting the exact day of an earthquake remains (   ) uncertain because underground fault stresses interact in complex ways.",
+        "choices": [
+          "cordially",
+          "inherently",
+          "sparsely",
+          "nominally"
+        ],
+        "answer": 2,
+        "translation": "地震学者は、地下断層の応力が複雑に相互作用するため、地震の正確な発生日を予測することは本質的に不確実なままであると強調している。",
+        "explanation": "inherently は「本来的に、本質的に」。自然現象の性質上どうしても不確実であることを表す学術副詞。cordially（丁重に）、sparsely（まばらに）、nominally（名目上）は不適。",
+        "key_vocab": [
+          {
+            "en": "inherently",
+            "ja": "本質的に、本来的に",
+            "pos": "副詞"
+          },
+          {
+            "en": "fault",
+            "ja": "（地質学の）断層",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Before restoring the seventeenth-century oil portrait, the museum conservator (   ) cataloged every microscopic brushstroke and varnish layer.",
+        "choices": [
+          "haphazardly",
+          "reluctantly",
+          "meticulously",
+          "sporadically"
+        ],
+        "answer": 3,
+        "translation": "17世紀の油彩肖像画を修復する前に、博物館の保存修復士はすべての微細な筆致とニスの層を綿密に記録した。",
+        "explanation": "meticulously は「細心の注意を払って、綿密に、几帳面に」。歴史的絵画修復前の精密な記録作業にぴったり。haphazardly（無計画に・場当たり的に）、reluctantly（しぶしぶ）、sporadically（散発的に）は不適。",
+        "key_vocab": [
+          {
+            "en": "meticulously",
+            "ja": "綿密に、細心の注意を払って",
+            "pos": "副詞"
+          },
+          {
+            "en": "varnish",
+            "ja": "ニス、ワニス",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Historians note that the expansion of affordable public transit in the late nineteenth century helped (   ) dramatic changes in urban residential patterns.",
+        "choices": [
+          "ward off",
+          "step down",
+          "catch up",
+          "bring about"
+        ],
+        "answer": 4,
+        "translation": "歴史家たちは、19世紀後半の手頃な公共交通網の拡大が、都市の居住形態に劇的な変化をもたらす一助となったと指摘している。",
+        "explanation": "bring about ... は「（変化・結果など）をもたらす、引き起こす」。dramatic changes を目的語に取る最重要句動詞。ward off（防ぐ・追い払う）、step down（辞任する）、catch up（追いつく）は不適。",
+        "key_vocab": [
+          {
+            "en": "bring about",
+            "ja": "〜をもたらす、引き起こす",
+            "pos": "句動詞"
+          },
+          {
+            "en": "residential",
+            "ja": "居住の、住宅の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Whether the regional desalination plant proves financially sustainable will largely (   ) securing long-term contracts for low-cost renewable electricity.",
+        "choices": [
+          "hinge on",
+          "part with",
+          "gloss over",
+          "back down"
+        ],
+        "answer": 1,
+        "translation": "地域の海水淡水化プラントが財政的に持続可能となるかどうかは、安価な再生可能電力の長期契約を確保できるかどうかに大きくかかっている。",
+        "explanation": "hinge on ... は「〜次第である、〜にかかっている」（= depend crucially on）。Whether ... will largely hinge on ... はB2–C1で頻出の構文。part with（手放す）、gloss over（ごまかす）、back down（引き下がる）は不適。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜次第である、〜にかかっている",
+            "pos": "句動詞"
+          },
+          {
+            "en": "desalination",
+            "ja": "海水淡水化",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Several European rail operators plan to (   ) paper boarding passes entirely by next spring, transitioning exclusively to smartphone tickets and smart cards.",
+        "choices": [
+          "put up with",
+          "do away with",
+          "come down with",
+          "look forward to"
+        ],
+        "answer": 2,
+        "translation": "複数の欧州鉄道事業者は、来春までに紙の乗車券を完全に廃止し、スマホチケットとICカードへ全面移行する予定だ。",
+        "explanation": "do away with ... は「〜を廃止する、取り除く」。紙の切符を完全廃止してデジタル移行する文脈に最適。put up with（我慢する）、come down with（病気にかかる）、look forward to（楽しみにする）は不適。",
+        "key_vocab": [
+          {
+            "en": "do away with",
+            "ja": "〜を廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "transition",
+            "ja": "移行する",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Reassessing the Economics of Vertical Farming",
+        "paragraphs": [
+          "Over the past decade, controlled-environment vertical farms—tall indoor warehouses where crops grow in stacked vertical trays under precision LED lighting—attracted billions of dollars in venture capital. Proponents envisioned sleek urban towers supplying entire metropolises with pesticide-free produce regardless of drought or frost. By misting plant roots with nutrient-rich water through aeroponic systems, indoor operators can slash water consumption by more than ninety percent relative to open-field cultivation. Yet despite these impressive agronomic achievements, several high-profile vertical farming startups declared bankruptcy recently after failing to ( 19 ) in a competitive grocery market.",
+          "The underlying obstacle was not agricultural science, but basic energy economics. Sunlight falling on a conventional farm is free, whereas replicating photosynthesis across twenty stacked shelves demands huge amounts of electricity for both high-intensity lamps and continuous dehumidification. When wholesale power prices surged across Europe and North America, operating margins evaporated overnight. ( 20 ), because artificial light makes calorie-dense staple crops like wheat, potatoes, and rice prohibitively expensive to cultivate indoors, most commercial farms found themselves competing over the same narrow slice of supermarket demand: bagged salad greens and culinary herbs.",
+          "Rather than abandoning indoor farming altogether, surviving operators are adopting more disciplined business models. Engineers are now co-locating vertical greenhouses beside municipal data centers or food-processing plants so that surplus industrial waste heat can warm growing rooms during winter months. Others are fine-tuning narrow light spectra to cultivate high-margin specialty crops—such as pharmaceutical botanicals, saffron, and grafted tree seedlings—that field agriculture struggles to standardize. Industry analysts conclude that vertical farming will thrive not as a wholesale replacement for outdoor farmland, but as ( 21 ) within resilient regional food networks."
+        ],
+        "paragraph_translations": [
+          "過去10年間、管理環境型の垂直農場――精密なLED照明のもと多段トレイで作物を育てる背の高い屋内倉庫――は何十億ドルものベンチャー投資を集めてきた。推進派は、干ばつや霜にかかわらず無農薬農産物を大都市全体へ供給する洗練された都市型タワーを描いていた。エアロポニクス（噴霧耕）によって栄養豊富な水を植物の根に霧状に吹き付けることで、屋内事業者は露地栽培に比べ水消費量を90％以上削減できる。しかしこうした目覚ましい農学的成果にもかかわらず、競争の激しい食料品市場で持続可能な収益を上げられず、近年複数の著名な垂直農業スタートアップが経営破綻を宣言した。",
+          "根底にあった障壁は農学ではなく、基本的なエネルギー経済性であった。従来の農場に降り注ぐ太陽光は無料であるのに対し、20段の棚で光合成を再現するには高強度照明と連続除湿の双方に莫大な電力を要する。欧米で卸売電力価格が高騰すると、営業利益率は一夜にして吹き飛んだ。さらに人工照明では小麦やジャガイモ、米といったカロリー密度の高い主食作物を屋内栽培するには法外な費用がかかるため、商業農場の多くはスーパー需要のごく狭い領域――袋入りサラダ菜と料理用ハーブ――をめぐって潰し合うことになった。",
+          "屋内農業を全面放棄するのではなく、生き残った事業者はより規律あるビジネスモデルを採用している。技術者たちは現在、自治体のデータセンターや食品加工工場の隣に垂直温室を併設し、余剰の産業排熱を冬季の栽培室暖房に活用している。また狭い波長の光スペクトルを微調整し、露地農業では品質標準化が難しい薬用植物やサフラン、接ぎ木苗といった高付加価値の特殊作物を栽培する動きもある。業界アナリストは、垂直農業は屋外農地の全面的な代替ではなく、強靭な地域食料網の中での特化型補完手段として発展していくだろうと結論づけている。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "generate sustainable profits at commercial scale",
+              "obtain organic fertilizer from nearby farms",
+              "eliminate chemical pesticides from sealed rooms",
+              "reduce water usage below open-field levels"
+            ],
+            "choices_ja": [
+              "商業規模で持続可能な利益を生み出すこと",
+              "近隣の農場から有機肥料を入手すること",
+              "密閉室から化学農薬を排除すること",
+              "水使用量を露地栽培水準以下に減らすこと"
+            ],
+            "answer": 1,
+            "explanation": "直前で破産（declared bankruptcy）した理由が問われ、第2段落冒頭で「根底の障壁は農学ではなく基本的なエネルギー経済性（energy economics）だった」と続いているため、商業規模で持続可能な利益を出せなかったこと（選択肢1）が正解。",
+            "key_vocab": [
+              {
+                "en": "aeroponic",
+                "ja": "噴霧耕（エアロポニクス）の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "agronomic",
+                "ja": "農学の、作物栽培学の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "On the contrary",
+              "Furthermore",
+              "For this reason alone",
+              "In spite of high profits"
+            ],
+            "choices_ja": [
+              "それどころか、反対に",
+              "さらに、その上",
+              "この理由だけのために",
+              "高い利益にもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "空所前で「電力高騰で営業利益が吹き飛んだ」という経済上の問題が述べられ、空所後で「主食作物が育てられず葉物とハーブの狭い市場で競争する羽目になった」という第2の問題が追加されている。追加を表す Furthermore（選択肢2）が正解。",
+            "key_vocab": [
+              {
+                "en": "dehumidification",
+                "ja": "除湿",
+                "pos": "名詞"
+              },
+              {
+                "en": "operating margin",
+                "ja": "営業利益率",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "a temporary novelty restricted to space missions",
+              "the sole supplier of global wheat and rice",
+              "a specialized complement focused on high-value crops",
+              "an unregulated competitor to urban data centers"
+            ],
+            "choices_ja": [
+              "宇宙任務に限られた一時的な目新しさ",
+              "世界の小麦と米の唯一の供給源",
+              "高付加価値作物に特化した補完的な存在",
+              "都市データセンターに対する無規制の競合相手"
+            ],
+            "answer": 3,
+            "explanation": "直前で薬用植物・サフラン・苗など高付加価値作物への転換が述べられ、not as a wholesale replacement for outdoor farmland, but as ...（屋外農地の全面代替ではなく〜として）と対比されているため、選択肢3が論理的に完璧。",
+            "key_vocab": [
+              {
+                "en": "co-locate",
+                "ja": "併設する、同じ場所に配置する",
+                "pos": "動詞"
+              },
+              {
+                "en": "high-margin",
+                "ja": "利益率の高い",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Micro-Credentials and the Unbundling of Higher Education",
+        "paragraphs": [
+          "For generations, higher education followed a predictable blueprint: young adults spent four consecutive years on a residential campus earning a single comprehensive bachelor's degree before entering the labor market. Today, however, rapid technological turnover means that specialized software tools, regulatory standards, and analytical techniques can shift dramatically within five years of graduation. Leaving a full-time career to pursue another multi-year degree is financially unrealistic for most working adults. In response, universities and industry consortia are rapidly expanding online 'micro-credentials'—compact, verified digital certificates designed to ( 22 ) in weeks rather than years.",
+          "A defining appeal of micro-credentials is modularity. Instead of committing upfront to an expensive graduate curriculum, a mid-career nurse, logistics planner, or marketing analyst can enroll in a focused six-week course covering data visualization, clinical informatics, or sustainable supply-chain auditing. Many accredited universities now design these modules to be 'stackable,' meaning learners who complete a cluster of related certificates over several years can combine them toward a full master's degree. ( 23 ), because learners study asynchronously from home, micro-credentials open specialized university instruction to residents of rural towns far from major campuses.",
+          "Nevertheless, skeptics warn that the booming credential market still lacks consistent quality benchmarks. With thousands of short courses offered by universities, commercial platforms, and corporate academies alike, hiring managers often struggle to distinguish rigorous, project-assessed certificates from superficial video series requiring only multiple-choice quizzes. To earn lasting employer trust, education policymakers emphasize that institutions must establish transparent assessment standards and ensure digital badges link directly to ( 24 ) rather than merely recording course attendance."
+        ],
+        "paragraph_translations": [
+          "何世代もの間、高等教育は予測可能な設計図に従ってきた。すなわち若者が全寮制・通学制のキャンパスで4年間連続して学び、労働市場に出る前に単一の包括的な学士号を取得するという形である。しかし今日、技術の急速な入れ替わりにより、専門ソフトウェアや規制基準、分析手法は卒業後5年以内に劇的に変化し得る。フルタイムの仕事を辞めて再び数年がかりの学位を取り直すことは、大半の社会人にとって経済的に非現実的だ。これを受け、大学や産業連合はオンラインの「マイクロクレデンシャル」――数年ではなく数週間で特定の需要の高い技能を証明できるよう設計されたコンパクトな検証済みデジタル修了証――を急速に拡充している。",
+          "マイクロクレデンシャルの際立った魅力はモジュール性にある。高額な大学院課程へ最初から全面的にコミットする代わりに、中堅の看護師や物流計画担当、マーケティング分析官は、データ可視化や臨床情報学、持続可能サプライチェーン監査といったテーマを扱う6週間の集中講座を受講できる。多くの認可大学は現在、これらを「積み上げ可能（スタッカブル）」に設計しており、数年かけて関連する複数の修了証を取得すれば正規の修士号へ合算できる。さらに学習者は自宅から非同期で学べるため、マイクロクレデンシャルは大規模キャンパスから離れた地方の住民にも専門的な大学教育の扉を開いている。",
+          "それでも懐疑派は、活況を呈する修了証市場には依然として一貫した品質基準が欠けていると警告する。大学、営利プラットフォーム、企業内アカデミーなどが何千もの短期講座を提供する中、採用担当者は厳格な課題評価を伴う修了証と、選択式クイズだけで取得できる表面的な動画シリーズとを見分けるのに苦労している。雇用主の永続的な信頼を得るため、教育政策立案者は各機関が透明な評価基準を確立し、デジタルバッジが単なる受講出席記録ではなく、検証可能な実務能力や成果物に直接結び付くようにすべきだと強調している。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "replace compulsory primary schooling nationwide",
+              "document specific in-demand skills efficiently",
+              "eliminate written examinations from graduate schools",
+              "guarantee lifetime tenure at global corporations"
+            ],
+            "choices_ja": [
+              "全国の義務教育小学校を置き換えること",
+              "特定の需要の高い技能を効率的に証明すること",
+              "大学院から筆記試験を撤廃すること",
+              "世界企業での終身雇用を保証すること"
+            ],
+            "answer": 2,
+            "explanation": "直前で技術変化が速く社会人が数年かけて学位を取り直すのは非現実的と述べたうえで、in weeks rather than years（数年ではなく数週間で）と続くため、特定の需要の高い技能を効率的に証明すること（選択肢2）が最適。",
+            "key_vocab": [
+              {
+                "en": "turnover",
+                "ja": "入れ替わり、刷新サイクル",
+                "pos": "名詞"
+              },
+              {
+                "en": "consortium",
+                "ja": "連合体、コンソーシアム",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "By contrast",
+              "Even so",
+              "Moreover",
+              "Otherwise"
+            ],
+            "choices_ja": [
+              "対照的に",
+              "それでもなお",
+              "さらに、その上",
+              "そうでなければ"
+            ],
+            "answer": 3,
+            "explanation": "第2段落はマイクロクレデンシャルの利点（モジュール性・積み上げ可能）を述べており、空所後では「自宅から非同期で学べるため地方住民にも専門教育が開かれる」というさらなる利点が付け加えられている。Moreover（選択肢3）が正解。",
+            "key_vocab": [
+              {
+                "en": "asynchronously",
+                "ja": "非同期で（好きな時間帯に）",
+                "pos": "副詞"
+              },
+              {
+                "en": "accredited",
+                "ja": "公認・認証を受けた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "student tuition receipts and campus rankings",
+              "automated advertisements from commercial platforms",
+              "personal social media profiles of instructors",
+              "verifiable portfolios of demonstrated competence"
+            ],
+            "choices_ja": [
+              "学生の授業料領収書と大学ランキング",
+              "営利プラットフォームからの自動広告",
+              "講師個人のソーシャルメディアプロフィール",
+              "実証された実務能力を示す検証可能な成果物一覧"
+            ],
+            "answer": 4,
+            "explanation": "直前に「厳格な課題評価と単なる選択式クイズの見分けがつかない」という課題があり、直後に rather than merely recording course attendance（単なる受講出席を記録するのではなく）と対比されているため、「実証された能力を示す検証可能なポートフォリオ」（選択肢4）が完璧につながる。",
+            "key_vocab": [
+              {
+                "en": "superficial",
+                "ja": "表面的な、浅い",
+                "pos": "形容詞"
+              },
+              {
+                "en": "benchmark",
+                "ja": "基準、評価指標",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Rebuilding the Reef: Microfragmentation and Assisted Evolution",
+        "paragraphs": [
+          "Although tropical coral reefs cover less than one percent of the ocean floor, they shelter roughly a quarter of all known marine species and shield coastal towns from storm surges. Over the past three decades, however, intensifying marine heat waves have triggered repeated mass bleaching events. When ocean temperatures stay elevated by even one to two degrees Celsius for several weeks, stressed coral polyps expel the microscopic symbiotic algae living within their tissues—leaving behind pale skeletons that starve unless waters cool swiftly. With large stretches of reef degraded worldwide, marine scientists are moving beyond passive protection toward active ecological restoration.",
+          "One breakthrough technique accelerating reef repair is microfragmentation, discovered unexpectedly in a Florida marine laboratory in 2006. Historically, massive boulder corals grew painfully slowly—often expanding by less than a centimeter per year—making replanting efforts impractical. Researchers found, however, that slicing a single coral colony with a fine diamond saw into tiny one-centimeter pieces stimulates a rapid wound-healing response. Kept in clean seawater tanks, these microfragments grow twenty to forty times faster than intact colonies. Even more remarkably, when genetically identical fragments are glued close together onto dead reef limestone, they recognize one another and fuse seamlessly into a mature, reproducing coral head within two years instead of half a century.",
+          "Yet replanting corals that remain vulnerable to heat waves solves only part of the crisis. Consequently, teams in Australia and Hawaii are pioneering 'assisted evolution'—accelerating natural adaptation through selective breeding and heat conditioning. By cross-breeding coral specimens that survived severe bleaching episodes and inoculating juvenile corals with more heat-tolerant strains of symbiotic algae, biologists aim to raise the thermal tolerance of restored reefs by one to two degrees Celsius. Early field outplantings show encouraging survival rates during mild summer warming.",
+          "Still, reef ecologists unanimously stress that restoration technology is a bridge, not a permanent cure. Hand-planting millions of coral fragments across thousands of square kilometers remains labor-intensive and costly, and even heat-hardened corals cannot survive unchecked ocean warming and acidification indefinitely. Active reef restoration, scientists conclude, buys crucial ecological time for marine biodiversity—provided global societies simultaneously curb greenhouse gas emissions."
+        ],
+        "paragraph_translations": [
+          "熱帯のサンゴ礁が海底に占める面積は1％未満であるにもかかわらず、既知の海洋生物のおよそ4分の1の棲み処となり、沿岸の町を高潮から守っている。しかし過去30年間、激化する海洋熱波が繰り返し大規模な白化現象を引き起こしてきた。海水温がわずか摂氏1〜2度高い状態が数週間続いただけで、ストレスを受けたサンゴのポリプは組織内に暮らす微細な共生藻類を放出してしまい、海水が速やかに冷えなければ餓死する白い骨格だけが残る。世界中の広大なサンゴ礁が劣化する中、海洋科学者たちは受動的な保護を超え、能動的な生態系修復へと踏み出している。",
+          "サンゴ礁修復を加速させている画期的手法の1つが、2006年に米フロリダ州の海洋研究所で偶然発見された「マイクロフラグメンテーション（微細断片化）」である。これまで巨大な塊状サンゴは成長が極めて遅く――しばしば年間1センチ未満しか広がらず――再植付け作業は非現実的だった。しかし研究者たちは、1つのサンゴ群体を精密なダイヤモンドのこぎりで1センチほどの小片に切り分けると、急速な創傷治癒反応が促されることを発見した。清浄な海水槽で育てると、これらの微小断片は元の群体の20〜40倍の速さで成長する。さらに驚くべきことに、遺伝的に同一の断片同士を枯死したサンゴ礁石灰岩の上へ近接させて接着すると、互いを認識して継ぎ目なく融合し、半世紀ではなくわずか2年で成熟し繁殖可能なサンゴ群体となる。",
+          "しかし熱波に弱いままのサンゴを植え直しても危機の一部しか解決しない。そのためオーストラリアやハワイの研究チームは、選択交配や高温順化によって自然適応を加速させる「支援進化（アシステッド・エボリューション）」を切り拓いている。激しい白化現象を生き延びたサンゴ個体を交配し、より耐熱性の高い共生藻類の系統を幼生サンゴへ接種することで、生物学者は修復サンゴ礁の温度耐性を摂氏1〜2度引き上げることを目指している。初期の野外移植試験では、軽度の夏季水温上昇下での有望な生存率が示されている。",
+          "それでもサンゴ礁生態学者たちは、修復技術はあくまで「橋渡し」であり恒久的な治療法ではないと口を揃えて強調する。何千平方キロもの海域に何百万ものサンゴ断片を手作業で植え付けるのは依然として労力とコストがかかり、耐熱性を高めたサンゴであっても歯止めのない海洋温暖化と酸性化のもとでは永遠に生き延びられない。能動的なサンゴ礁修復は、国際社会が同時に温室効果ガス排出を抑えることを条件に、海洋生物多様性のための貴重な猶予時間を稼ぐ手段なのだと科学者たちは結論づけている。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "Why does microfragmentation enable boulder corals to rebuild reefs much faster than before?",
+            "question_ja": "マイクロフラグメンテーションによって、塊状サンゴが以前よりはるかに速くサンゴ礁を再建できるのはなぜですか。",
+            "choices": [
+              "Cutting coral into tiny pieces triggers rapid healing growth, and identical pieces fuse together.",
+              "Diamond saws remove harmful algae before the corals are moved to warm water.",
+              "Microfragments do not require clean seawater or limestone surfaces to survive.",
+              "Splitting colonies prevents corals from needing symbiotic algae for nutrition."
+            ],
+            "choices_ja": [
+              "サンゴを小片に切ることで急速な治癒成長が促され、同一遺伝子の断片同士が融合するから。",
+              "ダイヤモンドのこぎりが温水へ移す前に有害な藻類を取り除くから。",
+              "微小断片は生存するために清浄な海水も石灰岩の土台も必要としないから。",
+              "群体を分割することでサンゴが栄養のために共生藻類を必要としなくなるから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'slicing a single coral colony... into tiny one-centimeter pieces stimulates a rapid wound-healing response... when genetically identical fragments are glued close together... they recognize one another and fuse seamlessly'",
+            "explanation": "第2段落より、1センチ小片への切断が急速な治癒成長反応を引き起こし、さらに遺伝的に同一の断片同士を近づけて固定すると継ぎ目なく融合して2年で成熟群体になることが高速化の理由。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "symbiotic",
+                "ja": "共生の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "fuse",
+                "ja": "融合する、一体化する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "What is the main goal of the 'assisted evolution' programs in Australia and Hawaii?",
+            "question_ja": "オーストラリアとハワイにおける「支援進化」プログラムの主な目的は何ですか。",
+            "choices": [
+              "To replace natural tropical corals with artificial concrete sculptures",
+              "To increase restored corals' resistance to warmer ocean temperatures",
+              "To relocate juvenile coral colonies into colder deep-sea trenches",
+              "To slow down the reproduction rate of rapidly growing algae"
+            ],
+            "choices_ja": [
+              "自然の熱帯サンゴを人工のコンクリート彫刻に置き換えること",
+              "修復するサンゴの海水温上昇への耐性を高めること",
+              "サンゴの幼生群体をより冷たい深海溝へ移住させること",
+              "急速に増える藻類の繁殖速度を遅らせること"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'biologists aim to raise the thermal tolerance of restored reefs by one to two degrees Celsius.'",
+            "explanation": "第3段落に、白化を生き延びた個体の交配と耐熱性共生藻類の接種によって「修復サンゴ礁の耐熱性（thermal tolerance）を摂氏1〜2度引き上げる」ことが目的と明記されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "inoculate",
+                "ja": "接種する",
+                "pos": "動詞"
+              },
+              {
+                "en": "thermal tolerance",
+                "ja": "耐熱性、温度耐性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What caution do coral reef ecologists express in the final paragraph?",
+            "question_ja": "最終段落でサンゴ礁生態学者たちはどのような注意を述べていますか。",
+            "choices": [
+              "Microfragmentation harms marine biodiversity by crowding out native fish.",
+              "Heat-hardened corals cannot reproduce once they are outplanted onto reefs.",
+              "Reef restoration only buys time and cannot substitute for reducing carbon emissions.",
+              "Passive reef protection should be completely discontinued in favor of breeding labs."
+            ],
+            "choices_ja": [
+              "マイクロフラグメンテーションは在来魚を追い出し海洋生物多様性を損なう。",
+              "耐熱性を高めたサンゴはサンゴ礁へ移植されると繁殖できなくなる。",
+              "サンゴ礁修復は時間を稼ぐに過ぎず、温室効果ガス排出削減の代わりにはならない。",
+              "繁殖研究所を優先して受動的なサンゴ礁保護は完全に廃止すべきである。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'restoration technology is a bridge, not a permanent cure... Active reef restoration, scientists conclude, buys crucial ecological time... provided global societies simultaneously curb greenhouse gas emissions.'",
+            "explanation": "最終段落は修復技術が恒久策ではなく、世界的な温室効果ガス排出削減と同時に進めて初めて貴重な時間を稼げる「橋渡し（bridge）」であると警鐘を鳴らしている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "acidification",
+                "ja": "酸性化",
+                "pos": "名詞"
+              },
+              {
+                "en": "unchecked",
+                "ja": "歯止めのない、抑制されない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Digital Privacy in a Data-Driven Economy",
+        "paragraphs": [
+          "Whenever a smartphone user checks the weather, taps a fitness tracker, or browses an online pharmacy, invisible background scripts routinely log location coordinates, device identifiers, and browsing habits. Over the past two decades, the collection and resale of such personal behavioral profiles evolved into a multi-billion-dollar global data brokerage industry. While targeted analytics enable convenient navigation apps, fraud detection, and free digital services, repeated high-profile data breaches and opaque profiling practices have alarmed lawmakers. Consequently, digital privacy has shifted from a niche concern for computer security specialists into a major pillar of international economic regulation.",
+          "A watershed moment arrived in 2018 when the European Union enacted the General Data Protection Regulation, widely known as the GDPR. Rather than relying on voluntary corporate pledges, the law established enforceable legal rights for individuals—including the right to know how personal data is processed, the right to transfer records between competing providers, and the right to request deletion under specific circumstances. Backed by fines reaching up to four percent of a company's global annual turnover, the framework quickly influenced legislation from Brazil and Japan to California, creating a sweeping 'Brussels effect' across multinational software design.",
+          "Despite these legal milestones, consumer advocates argue that current privacy laws suffer from an unintended practical flaw: 'consent fatigue.' To demonstrate legal compliance, websites now greet visitors with dense pop-up cookie banners filled with technical jargon and dozens of nested vendor toggles. Behavioral studies confirm that the vast majority of users click 'Accept All' within seconds simply to read an article, without understanding what tracking they have authorized. Worse still, some companies deploy manipulative interface tricks—known as 'dark patterns'—that highlight tracking approval in bright colors while hiding opt-out buttons behind confusing multi-step menus.",
+          "At the same time, business economists point out that fragmented national privacy statutes impose steep compliance burdens, particularly on small and medium-sized startups. While multinational technology giants maintain hundreds of specialized privacy lawyers capable of navigating divergent rules on data storage and cross-border transfers, a twenty-person software firm operating across three continents may spend a substantial share of its engineering budget merely adapting to overlapping paperwork. Critics warn that overly rigid, poorly harmonized rules can inadvertently entrench the very market giants they were meant to restrain.",
+          "Looking ahead, both technologists and regulators are exploring a promising shift from endless user-consent pop-ups toward 'privacy by design'—embedding technical safeguards directly into software architecture. Emerging privacy-enhancing technologies, such as on-device artificial intelligence that processes voice commands locally without uploading audio to distant servers, and differential privacy methods that add controlled mathematical noise to public datasets, allow useful statistical insights without exposing individual identities. Combined with clearer bans on manipulative dark patterns and stronger international standards for cross-border data flows, such architectural tools may offer a more balanced path between personal autonomy and digital innovation."
+        ],
+        "paragraph_translations": [
+          "スマートフォン利用者が天気を確認したり、フィットネス端末をタップしたり、オンライン薬局を閲覧したりするたび、目に見えない裏側のスクリプトが位置座標や端末識別子、閲覧習慣を日常的に記録している。過去20年間で、こうした個人行動プロファイルの収集と転売は数十億ドル規模の世界的なデータ仲介産業へと発展した。ターゲティング分析は便利なナビアプリや不正検知、無料デジタルサービスを支える一方、繰り返される大規模な情報漏洩や不透明なプロファイリング慣行は立法者に警鐘を鳴らしてきた。その結果、デジタルプライバシーはコンピュータ保安専門家のニッチな関心事から、国際経済規制の主要な柱へと移行している。",
+          "転機となったのは2018年、欧州連合（EU）が一般にGDPRとして知られる一般データ保護規則を施行した時である。企業の自主的な誓約に頼るのではなく、同法は個人に対し――個人データの処理方法を知る権利、競合事業者間で記録を移行する権利、特定条件下で削除を求める権利など――法的強制力のある権利を確立した。企業の全世界年間売上高の最大4％に達する制裁金を背景に、この枠組みはブラジルや日本、カリフォルニア州に至る法整備へ急速に影響を与え、多国籍ソフトウェア設計全体に広範な「ブリュッセル効果」を生み出した。",
+          "こうした法的節目にもかかわらず、消費者擁護団体は現行のプライバシー法に意図せざる実務上の欠陥、すなわち「同意疲れ（コンセント・ファティーグ）」があると主張している。法令順守を示すため、ウェブサイトは現在、専門用語と何十もの階層化された業者スイッチで埋め尽くされた高密度なCookie同意バナーで訪問者を迎える。行動研究によれば、圧倒的多数の利用者は自分がどんな追跡を許可したか理解しないまま、単に記事を読むため数秒で「すべて同意」をクリックしてしまう。さらに悪いことに、一部企業は「ダークパターン」と呼ばれる操作的な画面設計を用い、追跡許可を明るい色で強調する一方、拒否ボタンを分かりにくい複数段階メニューの奥に隠している。",
+          "同時にビジネス経済学者は、国ごとに分断されたプライバシー法制がとりわけ中小規模スタートアップに重い法令順守負担を課していると指摘する。多国籍の巨大IT企業は何百人もの専門プライバシー弁護士を擁してデータ保管や越境移転に関する異なる規則に対応できるが、3大陸で事業展開する20人規模のソフトウェア企業は、重複する書類手続きへの対応だけで開発予算のかなりの部分を費やしかねない。批判派は、過度に硬直的で国際調和の欠けた規則は、本来規制するはずだった巨大企業の市場支配を意図せず固定化し得ると警告している。",
+          "今後を見据え、技術者と規制当局の双方は、際限のない同意ポップアップから「プライバシー・バイ・デザイン」――ソフトウェア構造そのものに技術的保護を組み込む発想――への有望な転換を模索している。音声コマンドを遠隔サーバーへ送らず端末内で処理するオンデバイスAIや、公開データセットに制御された数学的ノイズを加えて個人特定を防ぐ差分プライバシーといった新興のプライバシー強化技術（PETs）は、個人の身元をさらさずに有益な統計的知見を得ることを可能にする。操作的なダークパターンの明確な禁止や越境データ流通に関する国際基準の整備と組み合わせれば、こうした設計上のツールは個人の自律とデジタル革新のより均衡の取れた道を開くかもしれない。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "What made the European Union's 2018 GDPR a turning point in digital privacy?",
+            "question_ja": "2018年のEUによるGDPRがデジタルプライバシーの転機となった理由は何ですか。",
+            "choices": [
+              "It banned all online navigation apps from collecting location data.",
+              "It replaced voluntary corporate promises with enforceable rights and steep fines.",
+              "It eliminated the need for websites to display cookie consent banners.",
+              "It restricted multinational software companies to operating inside Europe only."
+            ],
+            "choices_ja": [
+              "すべてのオンラインナビアプリによる位置情報収集を禁止したから。",
+              "企業の自主的な約束を、法的強制力のある権利と高額な制裁金に置き換えたから。",
+              "ウェブサイトがCookie同意バナーを表示する必要をなくしたから。",
+              "多国籍ソフトウェア企業の事業展開を欧州域内のみに制限したから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Rather than relying on voluntary corporate pledges, the law established enforceable legal rights for individuals... Backed by fines reaching up to four percent of a company's global annual turnover'",
+            "explanation": "第2段落より、GDPRは企業の自主誓約ではなく個人に法的強制力のある権利を与え、世界年間売上高の最大4％という重い制裁金で裏付けた点が転機となり、世界各地の法整備に影響を与えた。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "watershed",
+                "ja": "転機、分水嶺",
+                "pos": "名詞"
+              },
+              {
+                "en": "turnover",
+                "ja": "売上高、総取引高",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why do consumer advocates criticize current cookie consent banners in Paragraph 3?",
+            "question_ja": "第3段落で消費者擁護団体が現行のCookie同意バナーを批判しているのはなぜですか。",
+            "choices": [
+              "Most users click 'Accept All' quickly without understanding, and some designs hide opt-outs.",
+              "Websites charge subscription fees whenever visitors refuse tracking cookies.",
+              "Banner pop-ups permanently slow down smartphone navigation apps.",
+              "Privacy laws forbid websites from offering more than two vendor toggles."
+            ],
+            "choices_ja": [
+              "大半の利用者が理解せず素早く「すべて同意」を押し、拒否を隠す設計もあるから。",
+              "訪問者が追跡Cookieを拒否するたびにサイトが購読料を請求するから。",
+              "バナーのポップアップがスマホのナビアプリを恒久的に遅くするから。",
+              "プライバシー法がサイトに2つ以上の業者スイッチ提供を禁じているから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'the vast majority of users click \"Accept All\" within seconds simply to read an article, without understanding... some companies deploy manipulative interface tricks—known as \"dark patterns\"... hiding opt-out buttons'",
+            "explanation": "第3段落では「同意疲れ」により大半の利用者が理解せず「すべて同意」を押し、さらに「ダークパターン」で拒否ボタンが隠されている問題が批判されている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "jargon",
+                "ja": "専門用語",
+                "pos": "名詞"
+              },
+              {
+                "en": "opt-out",
+                "ja": "拒否選択、オプトアウト",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What unintended economic effect of fragmented privacy rules do critics warn about in Paragraph 4?",
+            "question_ja": "第4段落で批判派は、分断されたプライバシー規則のどのような意図せざる経済効果を警告していますか。",
+            "choices": [
+              "Multinational technology giants will relocate their headquarters out of Europe.",
+              "Small startups will abandon software engineering in favor of data brokerage.",
+              "High compliance costs for small firms could end up strengthening giant tech companies.",
+              "Consumers will stop using free digital services across all three continents."
+            ],
+            "choices_ja": [
+              "多国籍の巨大IT企業が本社を欧州外へ移転させること。",
+              "小規模スタートアップがソフトウェア開発をやめてデータ仲介業へ転向すること。",
+              "小規模企業への高い法令順守負担が結果的に巨大IT企業の支配を強めかねないこと。",
+              "3大陸すべてで消費者が無料デジタルサービスの利用をやめること。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'overly rigid, poorly harmonized rules can inadvertently entrench the very market giants they were meant to restrain.'",
+            "explanation": "第4段落より、大企業は多数の専門弁護士で対応できる一方、中小スタートアップには書類対応の負担が重く、結果的に規制対象だった巨大企業の市場支配を固定化（entrench）しかねないと警告されている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "divergent",
+                "ja": "互いに異なる、分岐した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "entrench",
+                "ja": "固定化する、根付かせる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "How do 'privacy-enhancing technologies' described in the final paragraph protect users?",
+            "question_ja": "最終段落で述べられている「プライバシー強化技術」はどのように利用者を保護しますか。",
+            "choices": [
+              "By deleting every statistical dataset after twenty-four hours",
+              "By requiring users to approve each voice command through a pop-up menu",
+              "By blocking all cross-border data transfers between international servers",
+              "By keeping processing on users' own devices or masking identities mathematically"
+            ],
+            "choices_ja": [
+              "すべての統計データセットを24時間後に削除することによって",
+              "ポップアップメニューで音声コマンドごとに利用者承認を求めることによって",
+              "国際サーバー間の越境データ移転をすべて遮断することによって",
+              "処理を利用者自身の端末内に留めたり数学的に個人特定を防いだりすることによって"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'on-device artificial intelligence that processes voice commands locally without uploading audio to distant servers, and differential privacy methods that add controlled mathematical noise to public datasets'",
+            "explanation": "最終段落では、端末内でローカル処理を行うオンデバイスAIと、統計データに制御された数学的ノイズを加えて個人特定を防ぐ差分プライバシーが紹介されている。選択肢4が正確に一致。",
+            "key_vocab": [
+              {
+                "en": "safeguard",
+                "ja": "保護措置、安全策",
+                "pos": "名詞"
+              },
+              {
+                "en": "differential privacy",
+                "ja": "差分プライバシー",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Over the past decade, traditional universities worldwide have dramatically expanded fully online undergraduate and graduate degree programs across a wide variety of academic disciplines. Driven by reliable high-speed broadband and increasingly interactive digital learning platforms, these remote programs allow enrolled students to attend video lectures, participate in discussion boards, submit written assignments, and complete full academic qualifications without relocating to a physical university campus.",
+        "Proponents strongly emphasize that online higher education removes persistent structural barriers to university access. First, asynchronous recorded lectures and flexible deadlines enable working adults, parents, and family caregivers to balance rigorous coursework around demanding employment or household schedules. Second, studying from home eliminates daily commuting expenses and costly residential dormitory fees, making accredited higher education considerably more affordable for learners living in isolated rural towns or economically disadvantaged regions.",
+        "However, education researchers point to significant challenges that still limit the effectiveness of wholly online degrees. Without regular face-to-face interaction with professors and classmates in shared lecture halls, many remote students experience academic isolation and struggle to maintain consistent self-discipline, resulting in noticeably higher dropout rates than in traditional campus-based cohorts. Furthermore, technical disciplines requiring hands-on laboratory equipment, direct clinical supervision, or spontaneous studio collaboration remain difficult to replicate effectively through computer screens alone."
+      ],
+      "source_translations": [
+        "過去10年間、世界中の伝統的な大学が幅広い学問分野にわたって完全オンラインの学部および大学院学位プログラムを劇的に拡充してきた。信頼性の高い高速ブロードバンドとますます双方向化したデジタル学習プラットフォームに支えられ、これらの遠隔プログラムにより学生は物理的な大学キャンパスへ転居することなく、動画講義の受講、掲示板での議論、課題提出、正規の学位取得を完結できる。",
+        "推進派は、オンライン高等教育が大学アクセスを阻んできた長年の構造的障壁を取り除くと強く強調する。第一に、非同期の録画講義と柔軟な提出期限によって社会人や子育て中の親、家族の介護者が多忙な仕事や家庭の予定と厳格な学業を両立できる。第二に、自宅学習により日々の通学費や高額な学生寮費が不要となり、孤立した地方の町や経済的に恵まれない地域の学習者にとって公認高等教育が格段に手頃になる。",
+        "しかし教育研究者は、完全オンライン学位の有効性を依然として制約する重大な課題を指摘している。共有の講義室で教授や同級生と定期的に対面交流する機会がないため、多くの遠隔学生は学習上の孤立を経験し一貫した自己管理の維持に苦しみ、従来の通学制学生群より顕著に高い中退率につながっている。さらに実験機器の実技、直接の臨床指導、自発的なスタジオ共同制作を要する専門分野は、パソコン画面越しだけでは効果的に再現しにくいままである。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：高速通信と学習プラットフォームの発達により、世界中の大学がキャンパスに通わず学位を取得できる完全オンライン課程を拡充している。",
+          "keywords": [
+            "universities",
+            "online degrees",
+            "remote",
+            "campus"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、録画講義による社会人・子育て世代の仕事や家庭との両立、および通学費・居住費削減による地方・低所得層への機会拡大がある。",
+          "keywords": [
+            "flexible",
+            "working adults",
+            "affordable",
+            "rural"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、対面交流不足による孤立や自己管理の難しさに起因する高い中退率と、実験や臨床など実技分野の再現困難さがある。",
+          "keywords": [
+            "isolation",
+            "dropout rates",
+            "practical",
+            "laboratories"
+          ]
+        }
+      ],
+      "model_answer": "Universities globally have rapidly grown fully remote degree programs, letting learners earn qualifications without moving near campuses. Recorded classes give busy workers and parents scheduling flexibility, while studying at home cuts travel and housing expenses, widening access for rural or lower-income students. Yet lacking direct contact often causes loneliness and higher withdrawal rates, and fields needing physical labs or clinical training remain hard to teach online.",
+      "model_answer_ja": "世界中の大学が完全遠隔の学位プログラムを急速に拡大し、学習者がキャンパス近くへ転居せずに資格を得られるようにしている。録画授業は多忙な社会人や親に柔軟な日程をもたらし、自宅学習は移動費や住居費を抑えて地方や低所得の学生へ機会を広げる。しかし直接交流の欠如は孤独感と高い中退率を招きやすく、実地実験や臨床訓練を要する分野はオンライン指導が依然として難しい。",
+      "explanation": "【要約のポイント】第1段落の背景（大学による遠隔学位課程の拡大）を1文に収め、第2段落の2つのメリット（録画授業による柔軟性＋費用削減による機会拡大）を第2文に集約している。第3段落は Yet でつなぎ、対面不足による孤立・中退率上昇と、実験・臨床など実技分野の難しさを簡潔に言い換えている（relocating → moving、commuting expenses and dormitory fees → travel and housing expenses、dropout rates → withdrawal rates）（66語）。",
+      "useful_expressions": [
+        {
+          "en": "widening access for ... students",
+          "ja": "〜の学生に対する機会・アクセスを広げる"
+        },
+        {
+          "en": "give busy workers scheduling flexibility",
+          "ja": "多忙な社会人に柔軟なスケジュールをもたらす"
+        },
+        {
+          "en": "Yet lacking direct contact often causes ...",
+          "ja": "しかし直接の交流を欠くことはしばしば〜を引き起こす"
+        },
+        {
+          "en": "fields needing ... remain hard to teach online",
+          "ja": "〜を要する分野はオンラインで教えにくいままである"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should enforce stricter regulations on how technology companies collect and use personal data.",
+      "topic_ja": "賛成か反対か：政府はテクノロジー企業による個人データの収集・利用方法に対し、より厳格な規制を施行すべきである。",
+      "points": [
+        "Consumer privacy",
+        "Technological innovation",
+        "Economic growth",
+        "Law enforcement"
+      ],
+      "model_answer_agree": "I agree that governments should enforce stricter regulations on how technology companies collect and use personal data. This view is supported by concerns over consumer privacy and law enforcement.\n\nFirst, stronger rules are essential to protect consumer privacy. Today, apps and data brokers track citizens' locations, health searches, and financial habits without genuine informed consent. Clear legal limits and meaningful penalties ensure that individuals retain control over their own sensitive information.\n\nSecond, firm data regulations actually aid law enforcement in combating cybercrime and identity theft. When corporations are legally required to minimize stored records, encrypt databases, and report breaches promptly, criminal networks have far fewer exposed targets to exploit.\n\nIn conclusion, stricter data protection safeguards individual dignity while strengthening digital security, making stronger government oversight both timely and indispensable.",
+      "model_answer_agree_ja": "私は、政府はテクノロジー企業による個人データの収集・利用方法に対してより厳格な規制を施行すべきだという意見に賛成である。この見解は、消費者のプライバシーと法執行に関する観点から支持される。\n\n第一に、消費者のプライバシーを守るために強い規則が不可欠である。今日、アプリやデータ仲介業者は真の十分な説明に基づく同意なしに市民の位置情報、健康検索、金融習慣を追跡している。明確な法的上限と実効ある罰則は、個人が自身の機微情報の管理権を保持することを保証する。\n\n第二に、厳格なデータ規制はサイバー犯罪やなりすまし詐欺と闘う法執行の助けにもなる。企業に保管記録の最小化、データベース暗号化、漏洩時の迅速な報告を法的に義務付ければ、犯罪組織が悪用できる脆弱な標的が大幅に減る。\n\n結論として、より厳格なデータ保護は個人の尊厳を守ると同時にデジタルの安全性を高めるため、政府の監督強化は時宜にかなっており不可欠である。",
+      "model_answer_disagree": "I disagree that governments should impose even stricter regulations on how technology companies collect and use personal data. Excessive restrictions could harm technological innovation and economic growth.\n\nFirst, overly rigid data rules can slow down technological innovation. Modern breakthroughs in medical diagnostics, traffic optimization, and translation software rely on analyzing large, diverse user datasets. If companies face complex legal barriers before testing new algorithms, society may miss out on valuable digital tools.\n\nSecond, heavy regulatory burdens threaten broader economic growth. While global corporations can afford specialized legal teams to navigate strict compliance rules, smaller domestic startups often lack the funds to do so, discouraging entrepreneurship and reducing healthy competition.\n\nIn conclusion, rather than enacting ever stricter mandates that stifle innovation and small businesses, governments should promote balanced industry standards alongside better user privacy controls.",
+      "model_answer_disagree_ja": "私は、政府がテクノロジー企業による個人データの収集・利用方法に今以上厳格な規制を課すべきだという意見に反対である。過度な制限は技術革新と経済成長を損ないかねない。\n\n第一に、過度に硬直的なデータ規則は技術革新を遅らせ得る。医療診断、交通最適化、翻訳ソフトにおける現代の革新は、大規模で多様な利用者データセットの分析に依存している。企業が新アルゴリズムの試験前に複雑な法的障壁に直面すれば、社会は有益なデジタルツールを逃す恐れがある。\n\n第二に、重い規制負担は幅広い経済成長を脅かす。世界的企業は厳格な法令順守に対応する専門法務チームを雇えても、国内の小規模スタートアップにはその資金が乏しく、起業意欲を削ぎ健全な競争を減らしてしまう。\n\n結論として、革新と中小企業を萎縮させるさらなる厳格化ではなく、政府は利用者のプライバシー管理機能向上と両立する均衡の取れた業界基準を推進すべきである。",
+      "explanation": "【構成のコツ】4つのPOINTSのうち2つを序論で明示し、本論2段落で具体例を挙げて説得力を高めている。賛成例では Consumer privacy（同意なき追跡からの保護）と Law enforcement（データ最小化・暗号化によるサイバー犯罪抑止）を使用（129語）。反対例では Technological innovation（医療診断や翻訳AIの大規模データ活用）と Economic growth（中小スタートアップの法務負担と競争力低下）を使用（134語）。",
+      "useful_expressions": [
+        {
+          "en": "retain control over their own sensitive information",
+          "ja": "自身の機微情報の管理権を保持する"
+        },
+        {
+          "en": "rely on analyzing large, diverse datasets",
+          "ja": "大規模で多様なデータセットの分析に依存している"
+        },
+        {
+          "en": "discouraging entrepreneurship and reducing healthy competition",
+          "ja": "起業意欲を削ぎ健全な競争を減らす"
+        },
+        {
+          "en": "promote balanced industry standards",
+          "ja": "均衡の取れた業界基準を推進する"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Owen, did the university IT desk fix the video upload error on our online statistics course page?",
+            "ja": "オーウェン、大学のIT窓口はオンライン統計学講座ページの動画アップロードエラーを直してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, they upgraded the server bandwidth this morning, so my Week Four lecture finally went through.",
+            "ja": "うん、今朝サーバーの帯域幅を拡張してくれて、第4週の講義動画がようやくアップロードできたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Thank goodness! Have you posted the downloadable worksheet and practice quiz yet?",
+            "ja": "よかったわ！ダウンロード用のワークシートと練習クイズはもう掲載した？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The worksheet is live, but I'm holding off on the quiz until tonight because I caught two calculation typos in the answer key.",
+            "ja": "ワークシートは公開済みだけど、解答キーに計算ミスを2か所見つけたから、クイズは今夜まで公開を控えているんだ。"
+          }
+        ],
+        "question": "Why hasn't the man posted the practice quiz yet?",
+        "question_ja": "男性がまだ練習クイズを掲載していないのはなぜですか。",
+        "choices": [
+          "He needs to correct two mistakes in its answer key.",
+          "The university server bandwidth is still too slow.",
+          "His Week Four lecture video failed to upload.",
+          "He is waiting for the woman to write the worksheet."
+        ],
+        "choices_ja": [
+          "解答キーの2つの誤りを修正する必要があるから。",
+          "大学のサーバー帯域幅がまだ遅すぎるから。",
+          "第4週の講義動画のアップロードに失敗したから。",
+          "女性がワークシートを書き終えるのを待っているから。"
+        ],
+        "answer": 1,
+        "explanation": "男性が「解答キーに計算ミスを2か所見つけたので今夜までクイズ公開を控えている（caught two calculation typos in the answer key）」と述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "hold off on",
+            "ja": "〜を延期する、控える",
+            "pos": "句動詞"
+          },
+          {
+            "en": "bandwidth",
+            "ja": "通信帯域幅",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm interested in signing up for your evening data-analytics certificate, but I'll be away on a business trip during the third week of October.",
+            "ja": "すみません、夜間のデータ分析修了証コースに申し込みたいのですが、10月の第3週に出張で不在になるんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No need to worry. Every live workshop is recorded and posted to the student portal within two hours, so you can catch up asynchronously.",
+            "ja": "ご心配はいりません。すべてのライブ演習は録画され2時間以内に学生ポータルへ掲載されますので、後から非同期で追いつけますよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's super convenient. What about the midterm group project? Isn't that scheduled for October as well?",
+            "ja": "とても便利ですね。中間のグループ課題はどうでしょう？それも10月の予定ではありませんか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Group presentations take place in the final week of October, so you'll be back in time. You'll just need to check in with your teammates via the course chat while you travel.",
+            "ja": "グループ発表は10月の最終週なので帰国に間に合います。出張中はコースのチャットでチームメイトと連絡を取っていただければ大丈夫です。"
+          }
+        ],
+        "question": "What does the woman reassure the man about his October trip?",
+        "question_ja": "女性は10月の出張について男性にどのような安心材料を伝えていますか。",
+        "choices": [
+          "The midterm group project has been canceled for this term.",
+          "He can watch recorded classes and will return before presentations.",
+          "He can postpone the entire course to November without penalty.",
+          "Live workshops are not held during the third week of October."
+        ],
+        "choices_ja": [
+          "今学期は中間グループ課題が中止になっていること。",
+          "録画授業を視聴でき、グループ発表の前には戻れること。",
+          "違約金なしでコース全体を11月に延期できること。",
+          "10月の第3週にはライブ演習が開催されないこと。"
+        ],
+        "answer": 2,
+        "explanation": "ライブ演習は録画されてポータルに載るため後から視聴でき、グループ発表は10月最終週なので帰国に間に合うと女性は説明している。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "catch up",
+            "ja": "遅れを取り戻す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "check in with",
+            "ja": "〜と連絡を取り合う、確認する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Leo, did you notice the basil from our new local vertical farm tastes much stronger than the supermarket herbs we used to buy?",
+            "ja": "レオ、新しく取引を始めた地元の垂直農場のバジル、以前スーパーで買っていたハーブよりずっと香りが強いのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Absolutely—our pasta chef was raving about it this morning. Because their facility is only twenty minutes away, the leaves arrive within hours of harvest.",
+            "ja": "本当にそうだね、今朝パスタ担当のシェフも絶賛していたよ。施設がここから車で20分だから、収穫後数時間で葉が届くんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Should we switch our entire salad-greens order to them next month?",
+            "ja": "来月からサラダ用葉物野菜の注文も全部そこへ切り替えようか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I asked, and they can supply all our basil and arugula, though their romaine lettuce output is still maxed out by two hotel chains. We'll keep our regional farm for romaine until winter.",
+            "ja": "尋ねたんだけど、バジルとルッコラは全量供給できるそうだが、ロメインレタスの生産量はホテルチェーン2社分で手一杯なんだって。冬まではロメインだけ地域の農家との取引を続けるよ。"
+          }
+        ],
+        "question": "Why will the restaurant keep ordering romaine lettuce from its regional farm?",
+        "question_ja": "レストランがロメインレタスだけ地域の農家へ発注し続けるのはなぜですか。",
+        "choices": [
+          "The vertical farm's romaine lettuce lacked strong flavor.",
+          "The regional farm lowered its prices for winter deliveries.",
+          "The vertical farm's romaine supply is already committed to hotels.",
+          "The pasta chef prefers field-grown lettuce for pasta dishes."
+        ],
+        "choices_ja": [
+          "垂直農場のロメインレタスは風味が弱かったから。",
+          "地域の農家が冬季配送の価格を引き下げたから。",
+          "垂直農場のロメイン供給はすでにホテル向けで手一杯だから。",
+          "パスタ担当シェフがパスタ料理に露地栽培レタスを好むから。"
+        ],
+        "answer": 3,
+        "explanation": "男性が「垂直農場のロメインレタスの生産量はホテルチェーン2社分で手一杯（maxed out by two hotel chains）だから冬まで地域農家から買う」と述べている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "rave about",
+            "ja": "〜を絶賛する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "maxed out",
+            "ja": "上限に達している、手一杯の",
+            "pos": "形容詞句"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Rachel, have you reviewed the legal team's feedback on our new customer loyalty app?",
+            "ja": "レイチェル、新しい顧客ポイントアプリに対する法務チームのフィードバックは確認した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, they approved our payment encryption, which is great. However, they flagged our sign-up screen as non-compliant with the updated privacy rules.",
+            "ja": "ええ、決済の暗号化は承認されたからそれは良かったわ。ただ登録画面が改正プライバシー規則に違反していると指摘されたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "What's wrong with the sign-up screen? We included a link to our privacy policy at the bottom.",
+            "ja": "登録画面のどこがいけないんだい？下部にプライバシーポリシーへのリンクを入れたのに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The box for promotional email tracking is checked by default. Under the new law, customers have to actively opt in themselves, and the decline button must be equally prominent.",
+            "ja": "宣伝メール追跡のチェックボックスが初期状態でオンになっているのよ。新法では顧客が自ら能動的に同意する必要があって、拒否ボタンも同じくらい目立つ配置にしないといけないの。"
+          }
+        ],
+        "question": "What change must the team make to the app's sign-up screen?",
+        "question_ja": "チームはアプリの登録画面にどのような変更を加える必要がありますか。",
+        "choices": [
+          "Upgrade the payment encryption software before launch",
+          "Move the privacy policy link to the top of the screen",
+          "Remove promotional emails from the loyalty program entirely",
+          "Leave the tracking box unchecked by default and make declining clear"
+        ],
+        "choices_ja": [
+          "公開前に決済暗号化ソフトウェアをアップグレードすること",
+          "プライバシーポリシーへのリンクを画面上部に移動すること",
+          "ポイントプログラムから宣伝メールを完全に廃止すること",
+          "追跡のチェックを初期状態で外し、拒否ボタンを分かりやすくすること"
+        ],
+        "answer": 4,
+        "explanation": "女性が「宣伝メール追跡のチェックが初期状態でオンになっており、新法では顧客が能動的にオプトインし拒否ボタンも同等に目立つ必要がある」と説明している。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "by default",
+            "ja": "初期設定で、デフォルトで",
+            "pos": "熟語"
+          },
+          {
+            "en": "opt in",
+            "ja": "自ら参加・同意を選択する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hi, Dr. Patel! How did the coral outplanting expedition go near the southern islands last week?",
+            "ja": "こんにちは、パテル博士！先週の南の島々近くでのサンゴ移植調査はどうでしたか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "We secured nearly six hundred nursery-grown fragments onto the damaged reef shelf—our largest batch yet.",
+            "ja": "損傷したサンゴ礁棚に育成所育ちの断片をほぼ600個固定できました。過去最大規模です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's incredible! Did the calm weather hold up for all four diving days?",
+            "ja": "素晴らしいですね！潜水した4日間ずっと穏やかな天気が続きましたか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, strong swells forced us back to harbor early on Thursday, so we couldn't install the two underwater temperature loggers. A local dive club offered to mount them for us tomorrow.",
+            "ja": "実は木曜日に強い高波が出て早めに帰港せざるを得ず、水中温度記録計2台を設置できませんでした。明日、地元のダイビングクラブが代わりに設置してくれることになっています。"
+          }
+        ],
+        "question": "What task was left unfinished during Dr. Patel's expedition?",
+        "question_ja": "パテル博士の調査で未完了に終わった作業は何ですか。",
+        "choices": [
+          "Mounting two underwater temperature-recording devices",
+          "Attaching the six hundred coral fragments to the reef",
+          "Contacting a local dive club near the southern islands",
+          "Collecting nursery-grown samples from the harbor lab"
+        ],
+        "choices_ja": [
+          "水中温度記録装置2台を設置すること",
+          "600個のサンゴ断片をサンゴ礁に固定すること",
+          "南の島々近くの地元ダイビングクラブへ連絡すること",
+          "港の研究所から育成所の標本を回収すること"
+        ],
+        "answer": 1,
+        "explanation": "木曜日の高波で早めの帰港を余儀なくされ、「水中温度記録計2台を設置できなかった（couldn't install the two underwater temperature loggers）」と述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "swell",
+            "ja": "うねり、高波",
+            "pos": "名詞"
+          },
+          {
+            "en": "mount",
+            "ja": "取り付ける、据え付ける",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Emily, you look exhausted. Were you up late finishing the quarterly audit report?",
+            "ja": "エミリー、すごく疲れているね。四半期監査報告書を仕上げるために夜更かししたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I actually wrapped up the report at six yesterday. The problem was my neighbor's smoke alarm—its low-battery chirp went off every thirty seconds from midnight until dawn.",
+            "ja": "実は報告書は昨日6時に終えたのよ。問題は隣の部屋の火災報知器で、電池切れの警告音が真夜中から明け方まで30秒おきに鳴り続けたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, that's maddening! Why didn't your neighbor replace the battery?",
+            "ja": "うわあ、それは気が狂いそうだね！どうして隣人は電池を替えなかったんだい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "He's out of town visiting family in Montreal all week. I finally called the building superintendent at seven this morning, and he's going in with a spare key right now.",
+            "ja": "今週ずっとモントリオールの家族を訪ねて留守なの。今朝7時にようやく管理人さんに電話して、ちょうど今合鍵で中に入ってくれているところよ。"
+          }
+        ],
+        "question": "Why did Emily get very little sleep last night?",
+        "question_ja": "エミリーが昨夜ほとんど眠れなかったのはなぜですか。",
+        "choices": [
+          "She stayed up late completing her quarterly audit report.",
+          "A low-battery alarm beeped repeatedly in her absent neighbor's apartment.",
+          "The building superintendent repaired hallways during the night.",
+          "Her neighbor hosted a noisy family gathering until dawn."
+        ],
+        "choices_ja": [
+          "四半期監査報告書を完成させるために夜更かししたから。",
+          "留守中の隣人の部屋で電池切れの警告音が繰り返し鳴っていたから。",
+          "管理人が夜間に廊下の修理作業をしていたから。",
+          "隣人が明け方まで騒がしい家族の集まりを開いていたから。"
+        ],
+        "answer": 2,
+        "explanation": "留守中の隣人の部屋の火災報知器が電池切れで真夜中から明け方まで30秒ごとに鳴り続けていたため。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "chirp",
+            "ja": "（警報器などの）ピッという短い警告音",
+            "pos": "名詞"
+          },
+          {
+            "en": "superintendent",
+            "ja": "建物の管理人",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Good afternoon! I'm calling to ask whether the downtown coworking lounge offers day passes for non-members.",
+            "ja": "こんにちは！ダウンタウンのコワーキングラウンジでは非会員向けの1日利用パスを販売していますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "We do—day passes are thirty dollars and include high-speed Wi-Fi, coffee, and open-desk seating from eight a.m. to seven p.m.",
+            "ja": "はい、1日パスは30ドルで、午前8時から午後7時まで高速Wi-Fi、コーヒー、フリーアドレス席をご利用いただけます。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Perfect. I have two confidential client video calls tomorrow afternoon, so would a day pass let me use one of your private phone booths?",
+            "ja": "いいですね。明日の午後に機密性の高い顧客ビデオ通話が2件あるのですが、1日パスで個室電話ブースも使えますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Phone booths are complimentary for everyone, but you can only book them in advance if you're a monthly member. For day-pass visitors, they're first-come, first-served, and afternoons get quite busy—so you might consider reserving a small meeting pod for fifteen dollars an hour instead.",
+            "ja": "電話ブースはどなたでも無料ですが、事前予約は月額会員限定です。1日パスの方は先着順で、午後はかなり混み合いますので、代わりに1時間15ドルの小型ミーティングポッドを予約されるのがおすすめです。"
+          }
+        ],
+        "question": "Why does the man suggest booking a small meeting pod?",
+        "question_ja": "男性が小型ミーティングポッドの予約を勧めるのはなぜですか。",
+        "choices": [
+          "Non-members are not allowed to use the free phone booths at all.",
+          "Open-desk seating does not include high-speed Wi-Fi access.",
+          "Day-pass guests cannot reserve phone booths ahead of time, and afternoons are busy.",
+          "Meeting pods are completely free for first-time visitors."
+        ],
+        "choices_ja": [
+          "非会員は無料の電話ブースを一切利用できないから。",
+          "フリーアドレス席には高速Wi-Fiが含まれていないから。",
+          "1日パス利用者は電話ブースを事前予約できず、午後は混雑するから。",
+          "初回利用者はミーティングポッドが完全無料だから。"
+        ],
+        "answer": 3,
+        "explanation": "1日パス利用者は電話ブースの事前予約ができず先着順で午後は混み合うため、重要なビデオ通話には小型ミーティングポッドの予約を勧めている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "confidential",
+            "ja": "機密の、内密の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "complimentary",
+            "ja": "無料の、サービスの",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sophia, our engineering club's greenhouse prototype won second place at the regional sustainability showcase! Aren't you thrilled?",
+            "ja": "ソフィア、僕たちの工学クラブの温室試作機が地域サステナビリティ発表会で2位に入ったよ！ワクワクしない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm proud of the team, definitely! Honestly, though, I was even more excited about the feedback from the commercial growers who visited our booth.",
+            "ja": "チームのことを誇りに思うわ、間違いなく！でも正直、ブースを訪ねてくれた商業農家の方々からのフィードバックの方がもっと嬉しかったの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, right—the two owners from Greenfield Nurseries? What did they say after I stepped away?",
+            "ja": "ああ、グリーンフィールド農園のオーナー2人だね？僕が席を外した後、何と言っていたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They loved our low-cost humidity sensor and asked if we'd partner with them this summer to test it inside one of their real commercial tomato greenhouses.",
+            "ja": "私たちの低コスト湿度センサーをすごく気に入ってくれて、この夏、実際の商業用トマト温室の中で実証実験を一緒にやらないかと打診されたのよ。"
+          }
+        ],
+        "question": "What made Sophia especially excited after the showcase?",
+        "question_ja": "発表会の後、ソフィアを特に喜ばせたことは何ですか。",
+        "choices": [
+          "Her team received a cash grant for winning first place.",
+          "The university agreed to build a larger campus greenhouse.",
+          "She was offered a permanent job designing solar panels.",
+          "Local growers invited her team to test their sensor in a real greenhouse."
+        ],
+        "choices_ja": [
+          "チームが1位入賞で現金助成金を受け取ったこと。",
+          "大学がキャンパスにより大きな温室を建てることに同意したこと。",
+          "太陽光パネル設計の正社員職のオファーを受けたこと。",
+          "地元の農家が実際の温室でセンサーを試験するようチームを誘ってくれたこと。"
+        ],
+        "answer": 4,
+        "explanation": "商業用トマト温室で自分たちの低コスト湿度センサーを実証実験しようと地元農家から協力を打診されたことをソフィアが最も喜んでいる。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "prototype",
+            "ja": "試作機、プロトタイプ",
+            "pos": "名詞"
+          },
+          {
+            "en": "step away",
+            "ja": "少し席を外す",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, could I return these two reference books and renew this marine biology textbook for another two weeks?",
+            "ja": "すみません、こちらの参考書2冊を返却して、この海洋生物学の教科書をもう2週間延長できますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sure, I've checked in the two reference books. Let me scan the textbook... Hmm, it looks like another student placed a hold request on it yesterday.",
+            "ja": "承知しました、参考書2冊は返却処理しました。教科書をスキャンしますね……うーん、昨日別の学生から予約が入っていますね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh no—my lab report is due this Friday, and I still need Chapter Eight's species tables.",
+            "ja": "まあ大変、実験レポートの締切が今週金曜で、まだ第8章の種別表が必要なんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Because of the hold, I can't renew the physical copy past tomorrow. However, the library recently subscribed to the digital e-book edition, so you can read Chapter Eight online with your student login right away.",
+            "ja": "予約が入っているため紙の本は明日以降へ延長できません。ですが図書館が最近電子書籍版を契約したので、学生ログインですぐオンラインから第8章を読めますよ。"
+          }
+        ],
+        "question": "How can the woman finish her lab report despite not renewing the textbook?",
+        "question_ja": "教科書を延長できないにもかかわらず、女性はどうすれば実験レポートを仕上げられますか。",
+        "choices": [
+          "By accessing the library's online e-book version of the textbook",
+          "By borrowing a spare physical copy from the reference desk",
+          "By asking the student who placed the hold to share the book",
+          "By extending her lab report deadline until next Monday"
+        ],
+        "choices_ja": [
+          "図書館のオンライン電子書籍版の教科書にアクセスすることによって",
+          "レファレンスデスクから予備の紙の本を借りることによって",
+          "予約を入れた学生に本を共有するよう頼むことによって",
+          "実験レポートの締切を来週月曜まで延長することによって"
+        ],
+        "answer": 1,
+        "explanation": "紙の本は別学生の予約があるため延長不可だが、図書館が電子書籍版を契約しており学生ログインですぐ第8章をオンライン閲覧できると案内されている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "place a hold on",
+            "ja": "（図書館の本などに）予約を入れる",
+            "pos": "熟語"
+          },
+          {
+            "en": "check in",
+            "ja": "（本の）返却処理をする",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you hear that our city's annual jazz-in-the-park series is switching to battery-powered stage generators this summer?",
+            "ja": "うちの市の恒例『ジャズ・イン・ザ・パーク』シリーズが、この夏からバッテリー式のステージ発電機へ切り替わるって聞いた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! As someone who lives two blocks from the amphitheater, I couldn't be happier. Those old diesel generators hummed louder than the acoustic bass.",
+            "ja": "ええ！野外劇場の2ブロック先に住む身としてはこれ以上ないほど嬉しいわ。古いディーゼル発電機はアコースティックベースより大きなうなり音を立てていたもの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "True, plus no exhaust fumes drifting across the picnic lawn. I wonder how long the batteries last for an entire weekend festival, though.",
+            "ja": "確かに、それに芝生のピクニックエリアに排気ガスも流れてこないね。ただ週末フェスティバル全体でバッテリーがどれくらい持つのか気になるな。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "The organizers said each battery unit runs eight hours continuously, and they swap in freshly charged packs from a solar trailer overnight.",
+            "ja": "主催者によると、各バッテリーユニットは8時間連続稼働できて、夜間にソーラートレーラーから満充電パックと交換する仕組みなんだって。"
+          }
+        ],
+        "question": "What benefit of the new battery generators does the woman especially appreciate?",
+        "question_ja": "女性が新型バッテリー発電機のどんな利点を特に喜んでいますか。",
+        "choices": [
+          "They lower ticket prices for residents living near the park.",
+          "They eliminate the loud humming noise caused by old diesel units.",
+          "They allow jazz concerts to continue past midnight.",
+          "They power free smartphone charging booths on the lawn."
+        ],
+        "choices_ja": [
+          "公園近くに住む住民のチケット代が安くなること。",
+          "古いディーゼル機が発していた大きいうなり音がなくなること。",
+          "ジャズコンサートを深夜過ぎまで続けられるようになること。",
+          "芝生上の無料スマホ充電ブースに電力を供給できること。"
+        ],
+        "answer": 2,
+        "explanation": "女性が「古いディーゼル発電機はアコースティックベースより大きなうなり音を立てていた（hummed louder than the acoustic bass）からこれ以上なく嬉しい」と述べている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "amphitheater",
+            "ja": "円形野外劇場",
+            "pos": "名詞"
+          },
+          {
+            "en": "swap in",
+            "ja": "〜を差し替える、交換投入する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Carlos, are you joining the staff photography hike up Cedar Ridge on Sunday morning?",
+            "ja": "カルロス、日曜朝の社員向けシーダーリッジ写真撮影ハイキングに参加する？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'd love to, especially since the autumn foliage is peaking right now, but my camera lens is still at the repair shop waiting for a replacement autofocus motor.",
+            "ja": "ぜひ行きたいよ、ちょうど紅葉が見頃だしね。でも僕のカメラレンズがオートフォーカスモーターの交換待ちでまだ修理屋にあるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Don't let that stop you! I'm bringing my spare 50-millimeter manual lens—same camera mount as yours—and you're welcome to borrow it for the day.",
+            "ja": "そんなことで諦めないで！あなたと同じマウントの予備50ミリ手動レンズを持っていくから、その日1日貸してあげるわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Seriously? That's amazingly generous of you. Count me in—I'll bring a thermos of hot cider for the summit.",
+            "ja": "本当に？すごく親切だね。ぜひ参加するよ、山頂用に温かいアップルサイダーを水筒で持っていくね。"
+          }
+        ],
+        "question": "Why does Carlos decide to join the Sunday hike after all?",
+        "question_ja": "カルロスが結局日曜日のハイキングに参加することにしたのはなぜですか。",
+        "choices": [
+          "The repair shop promised to return his lens by Saturday night.",
+          "He decided to shoot autumn photos using only his smartphone.",
+          "The woman offered to lend him a compatible spare camera lens.",
+          "The hike was postponed until the following weekend."
+        ],
+        "choices_ja": [
+          "修理店が土曜の夜までにレンズを返却すると約束したから。",
+          "スマホだけで紅葉写真を撮ることに決めたから。",
+          "女性が互換性のある予備カメラレンズを貸してくれると申し出たから。",
+          "ハイキングが翌週末へ延期されたから。"
+        ],
+        "answer": 3,
+        "explanation": "女性が同じカメラマウントの予備50ミリレンズを貸すと申し出た（same camera mount as yours—and you're welcome to borrow it）ため、カルロスが参加を決めた。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "foliage",
+            "ja": "木の葉、紅葉",
+            "pos": "名詞"
+          },
+          {
+            "en": "count me in",
+            "ja": "私も参加させて、仲間に加えて",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Wait—didn't the neighborhood bakery on Elm Street used to stay open until seven on weekdays? The shutters are already down.",
+            "ja": "あれ、エルム通りの地元パン屋って平日は7時まで開いてなかったっけ？もうシャッターが下りているよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They changed their schedule last month. Now they close at five, or earlier if their sourdough loaves sell out.",
+            "ja": "先月営業時間を変えたのよ。今は5時閉店か、サワードウパンが売り切れたらもっと早く閉まるの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a shame. I was hoping to pick up fresh rolls for tonight's dinner party. Are they having trouble hiring evening clerks?",
+            "ja": "残念だな。今夜の夕食会用に焼きたてロールパンを買いたかったんだ。夕方スタッフの採用に苦労しているのかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, they opened a wholesale baking kitchen in the industrial park to supply local cafes, so the bakers spend late afternoons prepping tomorrow's wholesale dough instead.",
+            "ja": "実は工業団地に地元カフェへ卸す専用の製パンキッチンを開いたから、パン職人さんたちは夕方遅くは翌日の卸売り用生地の仕込みに時間を充てているのよ。"
+          }
+        ],
+        "question": "Why does the bakery now close earlier in the afternoon?",
+        "question_ja": "パン屋が以前より午後の早い時間に閉店するようになったのはなぜですか。",
+        "choices": [
+          "It could not find enough clerks to work weekday evenings.",
+          "Customer foot traffic on Elm Street dropped sharply last month.",
+          "The owner plans to close the retail storefront permanently.",
+          "The bakers now use late afternoons to prepare wholesale orders for cafes."
+        ],
+        "choices_ja": [
+          "平日夕方に働く店員を十分確保できなかったから。",
+          "先月エルム通りの来客数が急減したから。",
+          "店主が小売店舗を恒久的に閉店する予定だから。",
+          "パン職人たちが夕方遅くにカフェ向け卸注文の仕込みをするようになったから。"
+        ],
+        "answer": 4,
+        "explanation": "地元カフェ向けの卸売り専用キッチンを開き、夕方遅くは翌日の卸用生地の仕込み（prepping tomorrow's wholesale dough）に充てているため早く閉まるようになった。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "wholesale",
+            "ja": "卸売りの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "dough",
+            "ja": "（パンや菓子の）生地",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Hydroponics Versus Aeroponics in Indoor Agriculture",
+        "speaker_gender": "female",
+        "passage": "Soil-free indoor farms rely primarily on two irrigation methods: hydroponics and aeroponics. In a standard hydroponic setup, plant roots hang submerged in shallow troughs of oxygenated mineral water that circulates continuously past them. Hydroponics is mechanically straightforward and forgiving; if a circulation pump pauses briefly during maintenance, roots remain damp inside the water channels for hours without wilting. Aeroponics takes water efficiency a step further by suspending roots in enclosed dark chambers and spraying them intermittently with an ultra-fine nutrient mist. Because suspended roots absorb abundant oxygen directly from surrounding air, aeroponic plants often grow noticeably faster while using even less water. However, microscopic mist nozzles clog easily with mineral deposits, and any power outage lasting more than thirty minutes can dry out exposed roots rapidly—requiring costly backup generators and vigilant sensor monitoring.",
+        "passage_ja": "土を使わない屋内農場は主に水耕栽培（ハイドロポニクス）と噴霧耕（エアロポニクス）という2つの給水方式に依存している。標準的な水耕栽培では、植物の根が酸素を含んだ養液の浅い水路に浸され、水が絶えず循環する。水耕栽培は機械構造が単純で余裕があり、保守中に循環ポンプが一時停止しても、根は水路内で何時間も湿ったまましおれずに済む。噴霧耕はさらに節水効率を高め、密閉された暗い空間に根を宙吊りにし、超微細な養液ミストを間欠的に吹き付ける。宙吊りの根は周囲の空気から豊富な酸素を直接吸収できるため、噴霧耕の植物はより少ない水量で目に見えて速く育つことが多い。しかし微細な噴霧ノズルはミネラル沈着物で詰まりやすく、30分を超える停電が起きれば露出した根が急速に乾燥するため、高価な予備発電機と厳重なセンサー監視が求められる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why do aeroponic plants often grow faster than conventionally irrigated crops?",
+            "question_ja": "噴霧耕の植物がより速く育つことが多いのはなぜですか。",
+            "choices": [
+              "Their suspended roots can take in plentiful oxygen directly from the air.",
+              "They remain submerged in deep heated water tanks all day.",
+              "They require no mineral nutrients once placed inside dark chambers.",
+              "Their mist nozzles automatically sterilize nearby leaf surfaces."
+            ],
+            "choices_ja": [
+              "宙吊りの根が空気中から豊富な酸素を直接吸収できるから。",
+              "一日中深い温水タンクに浸されているから。",
+              "暗い空間に置けばミネラル栄養素を一切必要としないから。",
+              "噴霧ノズルが近くの葉面を自動的に殺菌してくれるから。"
+            ],
+            "answer": 1,
+            "explanation": "Because suspended roots absorb abundant oxygen directly from surrounding air, aeroponic plants often grow noticeably faster（宙吊りの根が周囲の空気から豊富な酸素を直接吸収できるため速く育つ）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "submerged",
+                "ja": "水中に浸された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "intermittently",
+                "ja": "間欠的に、断続的に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What major operational risk is associated with aeroponic systems?",
+            "question_ja": "噴霧耕システムに伴う大きな運用上のリスクは何ですか。",
+            "choices": [
+              "Excess water floods the dark root chambers during maintenance.",
+              "Nozzles clog easily and brief power outages can quickly dry out roots.",
+              "Plants absorb too much oxygen and stop producing edible leaves.",
+              "Circulation pumps consume ten times more water than open-field farms."
+            ],
+            "choices_ja": [
+              "保守作業中に余剰水が暗い根室に溢れ出すこと。",
+              "ノズルが詰まりやすく、短時間の停電で根が急速に乾いてしまうこと。",
+              "植物が酸素を吸収しすぎて可食葉を作らなくなること。",
+              "循環ポンプが露地農場の10倍の水を消費すること。"
+            ],
+            "answer": 2,
+            "explanation": "microscopic mist nozzles clog easily with mineral deposits, and any power outage lasting more than thirty minutes can dry out exposed roots rapidly（ノズルが詰まりやすく、30分超の停電で露出した根が急速に乾燥する）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "clog",
+                "ja": "詰まる、塞ぐ",
+                "pos": "動詞"
+              },
+              {
+                "en": "vigilant",
+                "ja": "油断のない、厳重に警戒した",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Acoustic Enrichment for Degraded Coral Reefs",
+        "speaker_gender": "male",
+        "passage": "Healthy coral reefs are surprisingly noisy underwater neighborhoods. Snapping shrimp crackle continuously, damselfish chirp territorial warnings, and parrotfish scrape loudly across algae-covered rock. Marine biologists discovered that microscopic fish larvae and free-swimming coral larvae drifting in the open ocean actually listen for this lively reef chorus to navigate toward safe habitats where they can settle. When a reef dies after severe bleaching, however, it falls eerily silent, causing passing larvae to swim right past without colonizing the bare limestone. In recent field experiments along Australia's Great Barrier Reef, scientists anchored underwater loudspeakers to dead reef patches and broadcast recordings of thriving reefs. Within six weeks, acoustically enriched patches attracted twice as many juvenile fish—including vital algae-eating species that clean the rock surface and prepare it for new coral growth.",
+        "passage_ja": "健全なサンゴ礁は驚くほど賑やかな水中世界である。テッポウエビが絶えずパチパチと音を立て、スズメダイが縄張り警告を鳴らし、ブダイが藻に覆われた岩を大きな音でかじる。海洋生物学者は、外洋を漂う微細な魚の幼生や浮遊サンゴ幼生が実はこの活気あるサンゴ礁の合唱を聴き取り、定着できる安全な生息地へ進路を定めていることを発見した。しかし激しい白化でサンゴ礁が死滅すると不気味なほど静まり返り、通りすがりの幼生はむき出しの石灰岩へ定着せず素通りしてしまう。オーストラリアのグレートバリアリーフでの最近の実地実験では、科学者が死滅したサンゴ礁区画に水中スピーカーを固定し、繁栄するサンゴ礁の録音音声を流した。6週間以内に、音響強化された区画には2倍もの稚魚――岩面を掃除して新サンゴの成長を助ける重要な藻食魚を含む――が集まった。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why do drifting coral and fish larvae often bypass bleached, dead reefs?",
+            "question_ja": "漂流するサンゴや魚の幼生が白化して死滅したサンゴ礁を素通りしてしまうことが多いのはなぜですか。",
+            "choices": [
+              "Dead reefs release toxic chemical compounds that repel young fish.",
+              "Loud parrotfish chase away newly arriving larvae from bare rock.",
+              "Dead reefs become silent and lack the biological sounds larvae follow.",
+              "Ocean currents reverse direction around severely bleached reef shelves."
+            ],
+            "choices_ja": [
+              "死滅したサンゴ礁が稚魚を追い払う有毒化合物を放出するから。",
+              "うるさいブダイが新しく来た幼生をむき出しの岩から追い払うから。",
+              "死滅したサンゴ礁は静まり返り、幼生が頼りにする生物音が欠けているから。",
+              "深刻に白化したサンゴ礁棚の周囲では海流の向きが逆転するから。"
+            ],
+            "answer": 3,
+            "explanation": "幼生は健全なサンゴ礁の賑やかな音を頼りに生息地を探すが、死滅したサンゴ礁は不気味に静まり返る（falls eerily silent）ため素通りしてしまう。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "larvae",
+                "ja": "幼生、稚魚（larvaの複数形）",
+                "pos": "名詞"
+              },
+              {
+                "en": "eerily",
+                "ja": "不気味に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "How did the algae-eating fish attracted by underwater loudspeakers aid reef recovery?",
+            "question_ja": "水中スピーカーに引き寄せられた藻食魚はサンゴ礁の回復をどのように助けましたか。",
+            "choices": [
+              "By building limestone shelters around the underwater speakers",
+              "By hunting snapping shrimp that damage young coral fragments",
+              "By producing loud vocalizations that lasted for six full years",
+              "By grazing away algae so new corals could settle on clean rock"
+            ],
+            "choices_ja": [
+              "水中スピーカーの周りに石灰岩の隠れ家を作ることによって",
+              "若いサンゴ断片を傷つけるテッポウエビを捕食することによって",
+              "丸6年間続く大きな鳴き声を発することによって",
+              "藻を食べて取り除き、新しいサンゴがきれいな岩に定着できるようにすることによって"
+            ],
+            "answer": 4,
+            "explanation": "vital algae-eating species that clean the rock surface and prepare it for new coral growth（岩面を掃除し新しいサンゴの成長に備える重要な藻食魚）が選択肢4に対応。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "colonize",
+                "ja": "定着する、群生する",
+                "pos": "動詞"
+              },
+              {
+                "en": "thriving",
+                "ja": "繁栄している、活気ある",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Open Educational Resources in Modern Universities",
+        "speaker_gender": "female",
+        "passage": "Over the past thirty years, commercial university textbook prices in many countries rose far faster than general inflation, prompting a significant share of undergraduates to skip purchasing required readings altogether. To tackle this affordability barrier, a growing coalition of universities and philanthropic foundations now funds Open Educational Resources—peer-reviewed digital textbooks published under open licenses that permit free downloading, printing, and classroom adaptation. Instructors appreciate that open textbooks can be customized to include local case studies or newly discovered research findings without waiting for a publisher's next print edition. Large multi-campus analyses indicate that students in courses adopting open textbooks earn equal or slightly higher grades while dropping courses less frequently, saving millions of dollars collectively each semester. Still, universities must compensate faculty for authoring and updating open materials so quality remains consistently rigorous.",
+        "passage_ja": "過去30年間、多くの国で商業的な大学教科書の価格は一般インフレ率をはるかに上回る速度で上昇し、かなりの割合の学部生が指定図書の購入そのものを見送る事態を招いてきた。この経済的障壁に取り組むため、大学や慈善財団の連合体が現在「オープン教育リソース（OER）」――無料ダウンロード・印刷・授業向け改変を認めるオープンライセンス下で公開される査読付きデジタル教科書――への資金提供を拡大している。教員側は、出版社の次期改訂版を待たずに地元の事例研究や最新研究成果を取り入れて教科書を独自調整できる点を評価している。複数キャンパスにわたる大規模分析では、オープン教科書を採用した授業の学生は同等以上の成績を収めつつ履修中止率が低下し、毎学期全体で数百万ドルを節約している。ただし品質を一貫して厳格に保つには、執筆・更新を担う教員へ大学が適切に報いる必要がある。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What feature of open textbooks do university instructors especially value?",
+            "question_ja": "大学教員がオープン教科書のどの特徴を特に評価していますか。",
+            "choices": [
+              "They can adapt the texts with local examples and recent findings.",
+              "They are automatically updated by commercial publishers every month.",
+              "They include built-in automated grading for all essay exams.",
+              "They prevent students from printing paper copies of chapters."
+            ],
+            "choices_ja": [
+              "地元の事例や最新研究成果を取り入れて教材を独自に改変できること。",
+              "商業出版社によって毎月自動更新されること。",
+              "すべてのエッセイ試験向けの自動採点機能が内蔵されていること。",
+              "学生が各章を紙に印刷するのを防げること。"
+            ],
+            "answer": 1,
+            "explanation": "Instructors appreciate that open textbooks can be customized to include local case studies or newly discovered research findings（地元の事例研究や最新研究成果を含めてカスタマイズできる点を評価している）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "philanthropic",
+                "ja": "慈善の、博愛の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "peer-reviewed",
+                "ja": "査読付きの",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What does the speaker say universities must do to maintain the quality of open textbooks?",
+            "question_ja": "話し手は、オープン教科書の品質を維持するために大学が何をする必要があると言っていますか。",
+            "choices": [
+              "Charge students a small licensing fee at the start of each term",
+              "Reward and compensate faculty members who write and revise them",
+              "Limit open textbooks strictly to introductory science lectures",
+              "Require students to pass an entrance quiz before downloading files"
+            ],
+            "choices_ja": [
+              "各学期初めに学生から少額のライセンス料を徴収すること",
+              "執筆や改訂を行う教員に適切な報酬・評価を与えること",
+              "オープン教科書を入門科学講義のみに厳格に限定すること",
+              "ファイルダウンロード前に学生に入門クイズ合格を求めること"
+            ],
+            "answer": 2,
+            "explanation": "universities must compensate faculty for authoring and updating open materials so quality remains consistently rigorous（執筆・更新を担う教員へ適切に報いる必要がある）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "compensate",
+                "ja": "報酬を支払う、報いる",
+                "pos": "動詞"
+              },
+              {
+                "en": "rigorous",
+                "ja": "厳格な、厳密な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "The Return of Contextual Online Advertising",
+        "speaker_gender": "male",
+        "passage": "For years, digital advertising relied overwhelmingly on third-party tracking cookies—tiny snippets of code that followed internet users from news articles to shopping carts to assemble detailed personal profiles. As stricter privacy laws and browser tracking blockers erode the reliability of third-party cookies, marketers are reviving a classic, privacy-friendly strategy called contextual advertising. Instead of guessing who a reader is based on months of browsing history, contextual systems analyze the actual subject matter of the webpage currently being viewed—placing running-shoe ads beside marathon training guides, for instance. Modern natural-language algorithms have elevated this approach dramatically, distinguishing nuanced sentiment so that travel promotions do not appear awkwardly next to articles about airline strikes. Early campaign metrics show contextual ads can match behavioral targeting's engagement rates while respecting user anonymity.",
+        "passage_ja": "何年もの間、デジタル広告はサードパーティ追跡Cookie――ニュース記事からショッピングカートまでインターネット利用者を追跡して詳細な個人プロファイルを構築する小さなコード片――に圧倒的に依存してきた。より厳格なプライバシー法やブラウザの追跡遮断機能によってサードパーティCookieの信頼性が低下する中、マーケターは「コンテキスト広告（文脈連動型広告）」という古典的でプライバシーに優しい戦略を復活させている。何カ月もの閲覧履歴から読者が誰かを推測するのではなく、コンテキスト方式は現在閲覧中のウェブページ自体の主題を分析し、例えばマラソン練習ガイドの横にランニングシューズ広告を配置する。現代の自然言語アルゴリズムはこの手法を劇的に進化させ、繊細な論調を見分けることで航空会社ストライキの記事の横に旅行宣伝が不自然に出ないよう制御できる。初期の広告効果指標では、コンテキスト広告が利用者の匿名性を尊重しつつ行動ターゲティングと同等の反応率を達成できることが示されている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "How does contextual advertising differ from cookie-based behavioral targeting?",
+            "question_ja": "コンテキスト広告はCookieに基づく行動ターゲティングとどのように異なりますか。",
+            "choices": [
+              "It tracks users' smartphone locations instead of browser cookies.",
+              "It relies on monthly subscriber surveys filled out by website visitors.",
+              "It matches ads to the topic of the current page rather than personal history.",
+              "It displays identical general advertisements on every news article."
+            ],
+            "choices_ja": [
+              "ブラウザCookieの代わりに利用者のスマホ位置情報を追跡する。",
+              "サイト訪問者が記入する毎月の購読者アンケートに依存する。",
+              "個人履歴ではなく現在閲覧中ページの話題に広告を合わせる。",
+              "すべてのニュース記事に同一の一般広告を表示する。"
+            ],
+            "answer": 3,
+            "explanation": "Instead of guessing who a reader is based on months of browsing history, contextual systems analyze the actual subject matter of the webpage currently being viewed（閲覧履歴ではなく現在見ているページの主題を分析する）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "erode",
+                "ja": "徐々に損なう、侵食する",
+                "pos": "動詞"
+              },
+              {
+                "en": "anonymity",
+                "ja": "匿名性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How have modern natural-language algorithms improved contextual advertising?",
+            "question_ja": "現代の自然言語アルゴリズムはコンテキスト広告をどのように改善しましたか。",
+            "choices": [
+              "By automatically rewriting news headlines to mention sponsor brands",
+              "By bypassing browser tracking blockers on mobile devices",
+              "By storing readers' shopping cart histories inside encrypted cookies",
+              "By detecting article tone to avoid mismatched ad placements"
+            ],
+            "choices_ja": [
+              "スポンサー企業名が出るようにニュース見出しを自動書き換えすることによって",
+              "モバイル端末上のブラウザ追跡遮断機能を回避することによって",
+              "暗号化Cookie内に読者の買い物かご履歴を保存することによって",
+              "記事の論調を判別して不適切な広告配置を避けることによって"
+            ],
+            "answer": 4,
+            "explanation": "distinguishing nuanced sentiment so that travel promotions do not appear awkwardly next to articles about airline strikes（繊細な論調を見分け、ストライキ記事の横に旅行広告が出ないよう避ける）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "sentiment",
+                "ja": "論調、感情傾向",
+                "pos": "名詞"
+              },
+              {
+                "en": "metrics",
+                "ja": "測定指標、評価データ",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Submarine Fiber-Optic Cables Beneath the Ocean Floor",
+        "speaker_gender": "female",
+        "passage": "When people think of global internet traffic, many picture satellites orbiting overhead. In reality, over ninety-eight percent of intercontinental data—from video calls and online university exams to international banking transfers—travels as pulses of laser light through submarine fiber-optic cables resting on the deep seabed. Remarkably, in open ocean depths exceeding two thousand meters, these transoceanic cables are no thicker than a garden hose, wrapped in copper conductors and waterproof polyethylene insulation. Near shallow continental shelves, however, cables require heavy steel armoring and are plowed beneath the seafloor to guard against their greatest everyday threat: commercial fishing trawlers and dragging ship anchors. Whenever a break occurs thousands of kilometers from shore, specialized repair vessels spend weeks locating the severed ends with underwater robots, hauling them aboard to splice hair-thin glass fibers by hand.",
+        "passage_ja": "世界的なインターネット通信と聞いて、多くの人は頭上を周回する人工衛星を思い浮かべる。しかし実際には、ビデオ通話やオンライン大学試験、国際銀行送金に至る大陸間データの98％以上が、深海底に敷設された海底光ファイバーケーブルの中をレーザー光パルスとして伝わっている。驚くべきことに、水深2,000メートルを超える外洋深海では、これらの大洋横断ケーブルの太さは庭用ホースほどしかなく、銅導体と防水ポリエチレン絶縁体で包まれている。一方、浅い大陸棚付近では、最大の日常的脅威である商業底引き網漁船や引きずられる船の錨から守るため、厚い鋼鉄装甲を施して海底下に埋設される。沖合数千キロで断線が起きると、専用のケーブル敷設修理船が何週間もかけて水中ロボットで切断端を見つけ出し、船上へ引き上げて髪の毛ほど細いガラス繊維を手作業で接続する。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What is the primary everyday threat to submarine cables in shallow coastal waters?",
+            "question_ja": "浅い沿岸海域において海底ケーブルにとって最大の日常的脅威は何ですか。",
+            "choices": [
+              "Fishing trawlers and ships dragging heavy anchors",
+              "Extreme water pressure crushing polyethylene insulation",
+              "Deep-sea earthquakes snapping thin glass fibers",
+              "Satellite interference weakening laser light signals"
+            ],
+            "choices_ja": [
+              "底引き網漁船や重い錨を引きずる船舶",
+              "ポリエチレン絶縁体を押し潰す極端な水圧",
+              "細いガラス繊維を切断する深海地震",
+              "レーザー光信号を弱める人工衛星の干渉"
+            ],
+            "answer": 1,
+            "explanation": "guard against their greatest everyday threat: commercial fishing trawlers and dragging ship anchors（最大の日常的脅威である商業底引き網漁船と引きずられる船の錨）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "trawler",
+                "ja": "底引き網漁船",
+                "pos": "名詞"
+              },
+              {
+                "en": "splice",
+                "ja": "（ケーブルや繊維を）接続する、つなぎ合わせる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "How are severed submarine cables repaired far out at sea?",
+            "question_ja": "遠く離れた沖合で切断された海底ケーブルはどのように修理されますか。",
+            "choices": [
+              "Divers swim down two thousand meters to weld steel sleeves underwater.",
+              "Repair ships retrieve the cut ends with robots and splice the fibers on deck.",
+              "Engineers abandon broken lines and reroute all data permanently via satellites.",
+              "Autonomous submarines melt copper conductors together on the ocean floor."
+            ],
+            "choices_ja": [
+              "ダイバーが水深2,000メートルまで潜り水中で鋼鉄スリーブを溶接する。",
+              "修理船がロボットで切断端を回収し、船上で光ファイバーを接続する。",
+              "技術者は断線ケーブルを放棄し、すべての通信を恒久的に衛星へ迂回させる。",
+              "自律型潜水艇が海底で銅導体同士を溶着する。"
+            ],
+            "answer": 2,
+            "explanation": "locating the severed ends with underwater robots, hauling them aboard to splice hair-thin glass fibers by hand（水中ロボットで切断端を見つけ、船上へ引き上げて手作業で繊維を接続する）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "severed",
+                "ja": "切断された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "haul",
+                "ja": "引き上げる、引っ張る",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Seed Lending Libraries Inside Public Book Branches",
+        "speaker_gender": "male",
+        "passage": "In hundreds of towns across North America and Europe, public libraries now lend out something unexpected alongside novels and reference volumes: packets of heirloom vegetable and flower seeds. Often housed inside repurposed wooden card-catalog drawers, community seed libraries allow cardholders to 'check out' several seed packets each spring at no cost. Rather than charging late fines, these programs operate on an honor system: after growing tomatoes, beans, or marigolds in backyard plots or balcony pots, gardeners are encouraged to harvest, dry, and return fresh seeds from their healthiest plants in the autumn. Because returned seeds come from plants that thrived in the town's exact soil and rainfall conditions, the shared collection gradually adapts to local microclimates while introducing beginners to sustainable home gardening and neighborhood food sharing.",
+        "passage_ja": "北米や欧州の何百もの町で、公共図書館が小説や参考書と並んで意外なものを貸し出している。在来種（エアルーム）の野菜や花の種袋である。多くの場合、再利用された木製の図書カード目録引き出しに収められた地域シードライブラリーでは、利用カード保有者が毎年春に無料で数袋の種を「借り出す」ことができる。延滞料を課す代わりに、これらの仕組みは信頼に基づく自主返却制で運営されている。庭やベランダの鉢でトマトや豆、マリーゴールドを育てた後、秋に最も丈夫に育った株から新しい種を採取・乾燥させて返却することが奨励されるのだ。返却される種はその町特有の土壌と降雨条件でよく育った株に由来するため、共有コレクションは次第に地域の微気候に適応していき、初心者にも持続可能な家庭菜園や地域の食の共有を広めている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How are borrowers expected to 'return' items to a community seed library?",
+            "question_ja": "利用者は地域のシードライブラリーへどのように「返却」することが期待されていますか。",
+            "choices": [
+              "By paying a small deposit before planting the seeds in spring",
+              "By bringing freshly harvested vegetables to the library desk",
+              "By collecting and drying new seeds from healthy plants in autumn",
+              "By donating unused commercial seed packets from garden stores"
+            ],
+            "choices_ja": [
+              "春に種をまく前に少額の保証金を支払うことによって",
+              "収穫したばかりの新鮮な野菜を図書館の受付へ持参することによって",
+              "秋に丈夫な株から新しい種を採取し乾燥させて返却することによって",
+              "園芸店の未使用の市販種袋を寄付することによって"
+            ],
+            "answer": 3,
+            "explanation": "gardeners are encouraged to harvest, dry, and return fresh seeds from their healthiest plants in the autumn（秋に最も丈夫な株から新しい種を採取・乾燥させて返却することが奨励されている）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "heirloom",
+                "ja": "在来種の、代々受け継がれた",
+                "pos": "形容詞"
+              },
+              {
+                "en": "honor system",
+                "ja": "（監視や罰則のない）良心・信頼に基づく制度",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What ecological benefit occurs over time as local gardeners return seeds?",
+            "question_ja": "地元の園芸愛好家が種を返却し続けることで、時間の経過とともにどのような生態学的利点が生じますか。",
+            "choices": [
+              "The library can stop using wooden card-catalog cabinets.",
+              "Balcony flower pots no longer require spring watering.",
+              "Library patrons earn discounts at commercial farm markets.",
+              "The shared seed stock becomes increasingly adapted to local climate and soil."
+            ],
+            "choices_ja": [
+              "図書館が木製カード目録キャビネットを使わずに済むようになる。",
+              "ベランダの花鉢に春の水やりが不要になる。",
+              "図書館利用者が商業ファーマーズマーケットで割引を受けられる。",
+              "共有される種の系統が地域の気候や土壌にますます適応していく。"
+            ],
+            "answer": 4,
+            "explanation": "the shared collection gradually adapts to local microclimates（共有コレクションがその町の土壌・降雨条件に由来する種によって地域の微気候に次第に適応していく）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "repurposed",
+                "ja": "別用途に再利用された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "backyard plot",
+                "ja": "裏庭の菜園区画",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are enrolled in an online university micro-credential course and need to take your final proctored exam from home this Saturday at 10:00 a.m. You have already installed the secure exam browser on your laptop, and you want to make sure your check-in goes smoothly.",
+        "situation_ja": "あなたは大学のオンライン・マイクロクレデンシャル講座を受講しており、今週土曜日の午前10時から自宅で監督付き最終試験を受ける必要があります。ノートパソコンには専用試験ブラウザをすでにインストール済みで、当日の受付をスムーズに済ませたいと考えています。",
+        "question": "What must you do before Saturday morning according to the message?",
+        "question_ja": "メッセージによると、土曜日の朝までにあなたは何をしておく必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, online learners! Here is an important reminder regarding Saturday's ten a.m. proctored exam. Students who have not yet downloaded our secure exam browser must do so before Wednesday evening. Even if you already installed the browser, all test-takers are required to run the five-minute webcam and microphone compatibility check inside the student portal no later than Friday at five p.m. On Saturday morning, log in fifteen minutes early with a clear desk and your government-issued photo ID. Please note that scratch paper is not permitted; an onscreen calculator and digital notepad are built into the exam window.",
+        "announcement_ja": "オンライン受講生の皆さんこんにちは。土曜日午前10時開始の監督付き試験に関する重要なお知らせです。専用試験ブラウザをまだダウンロードしていない学生は、水曜夜までに済ませてください。すでにブラウザをインストール済みであっても、すべての受験者は遅くとも金曜日午後5時までに学生ポータル内で5分間のウェブカメラ・マイク動作確認テストを完了する必要があります。土曜朝は机の上を片付け、公的顔写真付き身分証を用意して15分前にログインしてください。メモ用紙の使用は禁止されており、画面上の電卓とデジタルメモ帳が試験画面に内蔵されています。",
+        "choices": [
+          "Download the secure exam browser before Wednesday evening.",
+          "Complete the 5-minute webcam and microphone check by Friday at 5:00 p.m.",
+          "Prepare blank scratch paper and a handheld calculator for Saturday morning.",
+          "Log in to the student portal at 10:00 a.m. sharp to begin compatibility checks."
+        ],
+        "choices_ja": [
+          "水曜日の夜までに専用試験ブラウザをダウンロードする。",
+          "金曜日の午後5時までに5分間のウェブカメラ・マイク動作確認を完了する。",
+          "土曜朝に向けて白紙のメモ用紙と電卓を用意する。",
+          "動作確認を始めるため午前10時きっかりに学生ポータルへログインする。"
+        ],
+        "answer": 2,
+        "explanation": "専用ブラウザはすでにインストール済みだが、全受験者が金曜午後5時までに5分間のウェブカメラ・マイク動作確認テスト（compatibility check）を完了する必要がある。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "proctored",
+            "ja": "試験監督付きの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "scratch paper",
+            "ja": "計算用紙、メモ用紙",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a certified open-water scuba diver signing up to help clean algae off underwater coral nursery trees at the Coastal Reef Institute next Sunday. You own your own mask and fins, and you want to know what you need to bring or pay.",
+        "situation_ja": "あなたはオープンウォーター・スキューバダイビングの資格を持っており、来週日曜日に沿岸サンゴ礁研究所で水中サンゴ育成ツリーの藻清掃を手伝う申し込みをしています。自分のマスクとフィンは所有しており、何を持参し何を支払う必要があるか知りたいと考えています。",
+        "question": "What does the coordinator tell certified volunteer divers to do?",
+        "question_ja": "コーディネーターは資格保有ボランティアダイバーに何をするよう伝えていますか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for volunteering with the Coastal Reef Institute's Sunday nursery cleanup! Land-based volunteers sorting coral tags should arrive at the pier office at nine a.m. Certified underwater divers need to check in at the boat dock by eight fifteen with their physical diving certification card—photos on a phone cannot be accepted by coast guard inspectors. The institute supplies air tanks, weights, and cleaning brushes free of charge, so bring only your personal mask, fins, and reef-safe sunscreen. Please note that regular chemical sunscreen is strictly banned aboard our vessel to protect fragile coral larvae.",
+        "announcement_ja": "沿岸サンゴ礁研究所の日曜育成所清掃へのボランティア応募ありがとうございます。サンゴのタグ仕分けを行う陸上ボランティアは午前9時に桟橋事務所へ集合してください。資格保有の水中ダイバーは、午前8時15分までにボート桟橋で受付を済ませ、実物のダイビング認定証をご提示ください――沿岸警備隊の査察規定によりスマホ画面の写真は不可となります。空気タンク、ウェイト、清掃ブラシは研究所が無料支給しますので、ご自身のマスク、フィン、およびサンゴに安全な日焼け止めのみをご持参ください。繊細なサンゴ幼生を守るため、通常の化学日焼け止めは船内持ち込み厳禁です。",
+        "choices": [
+          "Check in at the boat dock by 8:15 a.m. with a physical dive card and reef-safe sunscreen.",
+          "Arrive at the pier office at 9:00 a.m. and pay a rental fee for air tanks and weights.",
+          "Show a smartphone photo of your certification card before boarding the vessel.",
+          "Bring your own underwater cleaning brushes along with regular waterproof sunscreen."
+        ],
+        "choices_ja": [
+          "実物の認定証とサンゴに安全な日焼け止めを持ち、午前8時15分までにボート桟橋で受付する。",
+          "午前9時に桟橋事務所へ到着し、空気タンクとウェイトのレンタル料を支払う。",
+          "乗船前に認定証のスマートフォン写真を提示する。",
+          "通常の耐水性日焼け止めと一緒に自分の水中清掃ブラシを持参する。"
+        ],
+        "answer": 1,
+        "explanation": "資格保有ダイバーは午前8時15分までにボート桟橋で受付し、実物の認定証（physical diving certification card）、自前のマスク・フィン、サンゴに安全な日焼け止め（reef-safe sunscreen）を持参する必要がある（タンク・ウェイト・ブラシは無料支給）。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "reef-safe",
+            "ja": "サンゴ礁に無害な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "coast guard",
+            "ja": "沿岸警備隊",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You booked a guided Saturday afternoon tour at a commercial vertical farm downtown. You are excited to sample freshly harvested herbs, and you are planning to bring your seven-year-old daughter along.",
+        "situation_ja": "あなたはダウンタウンの商業用垂直農場で土曜午後のガイド付き見学ツアーを予約しました。収穫したてのハーブを試食できるのを楽しみにしており、7歳の娘さんも一緒に連れて行く予定です。",
+        "question": "What problem does the recorded message raise about your plan?",
+        "question_ja": "自動音声メッセージはあなたの計画についてどのような問題点を挙げていますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to SkyHarvest Vertical Farms visitor information. Our Saturday afternoon tours include a thirty-minute walk through our climate-controlled hydroponic grow rooms followed by a complimentary herb-tasting session in the lobby cafe. Because our grow rooms maintain strict food-safety biosecurity standards, all guests must put on disposable hairnets and shoe covers provided at check-in, and jewelry must be removed. Please note that for safety around automated tray lifts, children under ten years old are not permitted inside the grow rooms. Families with younger children are warmly invited to book our Sunday morning Family Discovery Hour in the ground-floor glass observation gallery instead.",
+        "announcement_ja": "スカイハーベスト垂直農場の見学案内へようこそ。土曜午後のツアーには、空調管理された水耕栽培室での30分間の見学と、その後のロビーカフェでの無料ハーブ試食会が含まれます。栽培室では厳格な食品安全バイオセキュリティ基準を維持しているため、全来場者は受付で配布される使い捨てヘアネットと靴カバーを着用し、アクセサリーを外す必要があります。なお自動トレイ昇降機周辺の安全確保のため、10歳未満のお子様は栽培室内への立ち入りができません。小さなお子様連れのご家族は、代わりに日曜朝の1階ガラス展望ギャラリーで開催される『ファミリー・ディスカバリー・アワー』をご予約ください。",
+        "choices": [
+          "The Saturday herb-tasting session requires an additional ticket fee.",
+          "Visitors must purchase their own reusable shoe covers before arrival.",
+          "Children under ten cannot enter the grow rooms on the Saturday tour.",
+          "The glass observation gallery is closed on Saturday and Sunday mornings."
+        ],
+        "choices_ja": [
+          "土曜日のハーブ試食会には追加のチケット料金が必要である。",
+          "来場者は到着前に自分で再利用可能な靴カバーを購入しなければならない。",
+          "10歳未満の子どもは土曜ツアーの栽培室内に入ることができない。",
+          "ガラス展望ギャラリーは土曜日と日曜日の午前中は閉鎖されている。"
+        ],
+        "answer": 3,
+        "explanation": "状況文で7歳の娘を土曜午後のツアーに連れて行く予定だが、案内では「10歳未満の子どもは安全上栽培室へ入れない（children under ten years old are not permitted inside the grow rooms）」ため日曜朝のファミリー枠を案内している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "biosecurity",
+            "ja": "バイオセキュリティ、衛生防疫管理",
+            "pos": "名詞"
+          },
+          {
+            "en": "disposable",
+            "ja": "使い捨ての",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You want to attend the city library's free Digital Privacy Clinic this Thursday evening to have a volunteer help review the privacy permissions on your smartphone. You are currently busy at work until 5:30 p.m. and live fifteen minutes from the Main Branch.",
+        "situation_ja": "あなたは今週木曜日の夜に市立図書館の無料デジタルプライバシー相談会へ参加し、ボランティアにスマホのプライバシー権限設定を見直してもらいたいと考えています。当日は午後5時30分まで仕事があり、本館までは15分かかります。",
+        "question": "What should you do if you want one-on-one help with your smartphone?",
+        "question_ja": "スマホの個別相談を受けたい場合、あなたは何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello! You've reached the Oakridge Public Library Digital Privacy Clinic update. This Thursday's program begins at five thirty p.m. in the Main Branch auditorium with a thirty-minute general lecture on avoiding phishing scams, which requires no registration. Immediately following the talk, from six to seven thirty, trained tech volunteers will offer fifteen-minute one-on-one smartphone and laptop privacy checkups in Study Room C. Because demand is high, individual checkup slots cannot be walked into; please reserve a time slot on the library's events webpage by noon on Thursday, and make sure your device software is updated before you arrive.",
+        "announcement_ja": "こんにちは、オークリッジ公共図書館デジタルプライバシー相談会のご案内です。今週木曜日のプログラムは本館講堂にて午後5時30分からフィッシング詐欺対策の30分間一般講義で始まり、こちらは予約不要です。講義直後の午後6時から7時30分まで、訓練を受けたITボランティアが第C学習室で15分間のスマホ・パソコン個別プライバシー診断を行います。希望者が多いため、個別診断枠は飛び込み利用ができません。木曜正午までに図書館のイベントウェブページで時間枠を予約し、ご来館前に端末のソフトウェアを最新状態へ更新しておいてください。",
+        "choices": [
+          "Leave work early because attending the 5:30 p.m. lecture is mandatory for checkups.",
+          "Walk directly into Study Room C at 6:00 p.m. without registering online.",
+          "Wait until Thursday evening to update your smartphone software at the library.",
+          "Book a 15-minute checkup slot online by noon on Thursday and update your phone beforehand."
+        ],
+        "choices_ja": [
+          "個別診断を受けるには午後5時30分の講義出席が必須なので仕事を早退する。",
+          "オンライン登録せずに午後6時に直接第C学習室へ入る。",
+          "木曜の夜まで待ってから図書館でスマホのソフトウェアを更新する。",
+          "木曜正午までにオンラインで15分の診断枠を予約し、事前にスマホを更新しておく。"
+        ],
+        "answer": 4,
+        "explanation": "個別診断は午後6時〜7時30分（5:30仕事終了＋移動15分で十分間に合う）だが飛び込み不可のため、木曜正午までにイベントページで予約し、来館前に端末ソフトを更新しておく必要がある。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "phishing scam",
+            "ja": "フィッシング詐欺",
+            "pos": "名詞"
+          },
+          {
+            "en": "walk into",
+            "ja": "予約なしで飛び込み参加する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are presenting a digital research poster remotely at an international education symposium next Friday. Your poster PDF is finalized, and you want to make sure your slides appear correctly and that you join the live question-and-answer session smoothly.",
+        "situation_ja": "あなたは来週金曜日の国際教育シンポジウムで、遠隔でデジタル研究ポスターを発表します。ポスターのPDFは完成しており、スライドが正しく表示され、ライブ質疑応答セッションへスムーズに参加したいと考えています。",
+        "question": "What does the symposium organizer instruct remote poster presenters to do?",
+        "question_ja": "シンポジウム主催者は遠隔ポスター発表者に何をするよう指示していますか。",
+        "speaker_gender": "female",
+        "announcement": "Greetings, remote poster presenters for next Friday's Education Innovation Symposium! While in-person presenters may bring printed boards on the morning of the event, all virtual presenters must upload their single-page horizontal PDF poster to the conference portal by Tuesday at midnight, accompanied by a three-minute prerecorded audio summary in MP3 format. Please do not email files to the committee inbox, as attachments over five megabytes are automatically rejected. On Friday, virtual presenters do not need to stay logged in all day; simply join your assigned breakout video room ten minutes before your scheduled one-hour live Q&A block.",
+        "announcement_ja": "来週金曜日の教育革新シンポジウムの遠隔ポスター発表者の皆様、こんにちは。現地参加の発表者は当日朝に印刷パネルを持参できますが、すべてのオンライン発表者は火曜日の深夜0時までに、1ページ横長のポスターPDFと3分間の事前録音MP3音声要約を会議ポータルへアップロードしてください。5メガバイト超の添付ファイルは自動拒否されるため、委員会のメール受信箱には送らないでください。金曜当日は一日中ログインしている必要はなく、割り当てられた1時間のライブ質疑応答枠の10分前に指定のブレイクアウト・ビデオルームへ入室してください。",
+        "choices": [
+          "Upload your PDF and a 3-minute MP3 summary to the portal by Tuesday midnight, then join 10 minutes before your Q&A.",
+          "Email your horizontal PDF poster directly to the symposium committee inbox by Friday morning.",
+          "Stay logged in to the main video room all day Friday even outside your Q&A session.",
+          "Mail a printed poster board to the venue in case your PDF exceeds five megabytes."
+        ],
+        "choices_ja": [
+          "火曜深夜までにPDFと3分間のMP3要約をポータルへアップロードし、質疑応答の10分前に入室する。",
+          "金曜朝までに横長PDFポスターを委員会のメール受信箱へ直接送る。",
+          "質疑応答枠以外の時間帯も金曜日は一日中メインビデオルームへログインし続ける。",
+          "PDFが5メガバイトを超えた場合に備えて印刷パネルを会場へ郵送する。"
+        ],
+        "answer": 1,
+        "explanation": "オンライン発表者は火曜深夜0時までにポータルへ横長PDFと3分間のMP3音声要約をアップロードし、当日はライブ質疑応答枠の10分前に指定ブレイクアウトルームへ参加するよう指示されている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "horizontal",
+            "ja": "横長の、水平の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "breakout room",
+            "ja": "分科会用オンライン小会議室",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

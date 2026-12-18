@@ -1,0 +1,2318 @@
+{
+  "exam_id": "exam_11",
+  "exam_number": 11,
+  "title": "第11回 大学中級レベル英語 模擬試験",
+  "theme_tag": "森林再生とドローン植林・ギグエコノミーと労働保護・初期印刷術と科学革命・光害が生態系に与える影響",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Municipal planners planted thousands of drought-resistant trees along the hillside to (   ) the risk of landslides during the autumn typhoon season.",
+        "choices": [
+          "mitigate",
+          "fabricate",
+          "provoke",
+          "confiscate"
+        ],
+        "answer": 1,
+        "translation": "市の都市計画担当者たちは、秋の台風シーズンにおける土砂崩れのリスクを軽減するため、丘陵地に数千本の耐乾性樹木を植えた。",
+        "explanation": "mitigate は「（被害・リスク・苦痛など）を軽減する、緩和する」。土砂崩れのリスクを和らげる文脈に最適。fabricate（捏造する）、provoke（挑発する・引き起こす）、confiscate（没収する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "軽減する、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "drought-resistant",
+            "ja": "耐乾性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Before approving the merger, financial regulators spent three months carefully trying to (   ) the two corporations' tax records and debt obligations.",
+        "choices": [
+          "flatter",
+          "postpone",
+          "evacuate",
+          "scrutinize"
+        ],
+        "answer": 4,
+        "translation": "合併を承認する前に、金融規制当局は両社の税務記録と債務義務を綿密に精査するため3か月を費やした。",
+        "explanation": "scrutinize は「〜を綿密に調べる、精査する」。規制当局が合併前に財務記録を精査する場面に合致する。flatter（お世辞を言う）、evacuate（避難させる）、postpone（延期する）は不適。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "綿密に調べる、精査する",
+            "pos": "動詞"
+          },
+          {
+            "en": "obligation",
+            "ja": "義務、債務",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Expanding subsidized childcare facilities across metropolitan districts was designed to (   ) the financial strain on working parents.",
+        "choices": [
+          "intensify",
+          "imitate",
+          "alleviate",
+          "withhold"
+        ],
+        "answer": 3,
+        "translation": "都市圏全体で補助金付きの保育施設を拡充する施策は、働く親の経済的負担を和らげることを目的としていた。",
+        "explanation": "alleviate は「（苦痛・負担・問題など）を和らげる、軽減する」。alleviate financial strain（経済的負担を和らげる）は自然なコロケーション。intensify（激化させる）、imitate（模倣する）、withhold（差し控える・隠す）は不適。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "和らげる、軽減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "subsidized",
+            "ja": "補助金が出ている",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Satellite telemetry data collected over five winters helped (   ) the biologists' hypothesis that nocturnal insects avoid brightly lit highways.",
+        "choices": [
+          "detest",
+          "reprimand",
+          "disperse",
+          "corroborate"
+        ],
+        "answer": 4,
+        "translation": "5冬にわたって収集された衛星テレメトリデータは、夜行性昆虫が明るく照らされた高速道路を避けるという生物学者たちの仮説を裏付けるのに役立った。",
+        "explanation": "corroborate は「（証言・仮説・理論など）を裏付ける、確証する」。科学データで仮説を裏付ける学術文脈にぴったり。detest（ひどく嫌う）、reprimand（叱責する）、disperse（分散させる）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏付ける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "nocturnal",
+            "ja": "夜行性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Because the provincial budget shrank this fiscal year, the ministry must (   ) limited research grants primarily to projects addressing coastal erosion.",
+        "choices": [
+          "allocate",
+          "violate",
+          "congest",
+          "deteriorate"
+        ],
+        "answer": 1,
+        "translation": "今会計年度に州の予算が縮小したため、同省は限られた研究助成金を主に海岸侵食に取り組むプロジェクトに配分しなければならない。",
+        "explanation": "allocate は「（予算・資源など）を割り当てる、配分する」で allocate A to B の形をとる。violate（違反する）、congest（混雑させる）、deteriorate（悪化する）は不適。",
+        "key_vocab": [
+          {
+            "en": "allocate",
+            "ja": "配分する、割り当てる",
+            "pos": "動詞"
+          },
+          {
+            "en": "erosion",
+            "ja": "侵食",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Auditors noticed a sharp (   ) between the number of shipments logged at the warehouse and the revenue reported on the quarterly balance sheet.",
+        "choices": [
+          "serenity",
+          "discrepancy",
+          "courtesy",
+          "hospitality"
+        ],
+        "answer": 2,
+        "translation": "監査人たちは、倉庫で記録された出荷数と四半期貸借対照表で報告された収益との間に大きな食い違いがあることに気づいた。",
+        "explanation": "discrepancy は「（数値・証言などの）食い違い、不一致」。between A and B と共に使う定番の大学中級語彙。serenity（静穏）、courtesy（礼儀）、hospitality（歓待）は不適。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "auditor",
+            "ja": "監査人",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Diverse native forests exhibit far greater ecological (   ) against sudden pest outbreaks than monoculture timber plantations do.",
+        "choices": [
+          "apathy",
+          "negligence",
+          "resilience",
+          "arrogance"
+        ],
+        "answer": 3,
+        "translation": "多様な在来林は、単一樹種の商業用植林地よりも、突発的な害虫発生に対してはるかに高い生態学的回復力を示す。",
+        "explanation": "resilience は「回復力、強靭さ」。生態系や社会が衝撃から立ち直る力を指す重要語。apathy（無関心）、negligence（怠慢）、arrogance（傲慢）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "resilience",
+            "ja": "回復力、強靭さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "monoculture",
+            "ja": "単一栽培",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Without a clear financial (   ) such as tax credits, few private landlords are willing to retrofit older apartment buildings with shielded outdoor lamps.",
+        "choices": [
+          "handicap",
+          "grievance",
+          "symptom",
+          "incentive"
+        ],
+        "answer": 4,
+        "translation": "税額控除のような明確な経済的誘因がなければ、古いアパートに遮光型屋外照明を後付け改修しようとする民間大家はほとんどいない。",
+        "explanation": "incentive は「動機付け、誘因、奨励策」。tax credits（税額控除）を具体例とする経済的インセンティブの文脈に最適。handicap（ハンデ）、grievance（不満・苦情）、symptom（症状）は不適。",
+        "key_vocab": [
+          {
+            "en": "incentive",
+            "ja": "誘因、奨励策",
+            "pos": "名詞"
+          },
+          {
+            "en": "retrofit",
+            "ja": "後付け改修する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "The dispute grew complicated because the delivery platform operated across national borders, raising questions over which labor court held legal (   ).",
+        "choices": [
+          "jurisdiction",
+          "superstition",
+          "tuition",
+          "nutrition"
+        ],
+        "answer": 1,
+        "translation": "その配達プラットフォームが国境を越えて事業を展開していたため紛争は複雑化し、どの労働裁判所が法的管轄権を持つのかという疑問が生じた。",
+        "explanation": "jurisdiction は「管轄権、司法権」。越境企業に対してどの裁判所が管轄権を持つかを問う法務・社会文脈に合致する。superstition（迷信）、tuition（授業料）、nutrition（栄養）は不適。",
+        "key_vocab": [
+          {
+            "en": "jurisdiction",
+            "ja": "管轄権、司法権",
+            "pos": "名詞"
+          },
+          {
+            "en": "dispute",
+            "ja": "紛争、論争",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Legal scholars noted that the supreme court's ruling on algorithmic wage deductions could set a far-reaching (   ) for platform workers nationwide.",
+        "choices": [
+          "commodity",
+          "ingredient",
+          "souvenir",
+          "precedent"
+        ],
+        "answer": 4,
+        "translation": "法学者たちは、アルゴリズムによる賃金控除に関する最高裁の判決が、全国のプラットフォーム労働者にとって広範な影響を持つ前例となり得ると指摘した。",
+        "explanation": "precedent は「前例、判例」。set a precedent（前例を作る）は法律・報道英語の頻出コロケーション。commodity（日用品・商品）、souvenir（土産）、ingredient（材料）は不適。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "前例、判例",
+            "pos": "名詞"
+          },
+          {
+            "en": "far-reaching",
+            "ja": "広範囲に及ぶ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Once considered a luxury for large logistics firms, GPS fleet tracking has become virtually (   ) across even the smallest regional courier services.",
+        "choices": [
+          "fragile",
+          "reluctant",
+          "ubiquitous",
+          "trivial"
+        ],
+        "answer": 3,
+        "translation": "かつては大手物流企業だけの贅沢品とみなされていたGPS車両追跡は、今や最小規模の地域配送業者に至るまで事実上どこにでも見られるものとなった。",
+        "explanation": "ubiquitous は「至る所にある、遍在する」。かつての贅沢品が今では広く普及した対比にぴったり。fragile（壊れやすい）、reluctant（気乗りのしない）、trivial（些細な）は不適。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、遍在する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "courier",
+            "ja": "宅配業者、急使",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than insisting on an idealistic overhaul of urban zoning laws, the committee proposed a (   ) compromise that both developers and residents could accept.",
+        "choices": [
+          "reckless",
+          "cynical",
+          "ornamental",
+          "pragmatic"
+        ],
+        "answer": 4,
+        "translation": "都市区画法の理想主義的な全面改正に固執するのではなく、委員会は開発業者と住民の双方が受け入れられる現実的な妥協案を提示した。",
+        "explanation": "pragmatic は「実用的な、現実的な」。idealistic（理想主義的な）との対比で、双方に受け入れられる現実的妥協案を表すのに最適。reckless（無謀な）、cynical（冷笑的な）、ornamental（装飾的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "現実的な、実用的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "overhaul",
+            "ja": "全面的な見直し・刷新",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Because freelance couriers receive no paid sick leave, a single bicycle accident can place their household finances in a (   ) position.",
+        "choices": [
+          "precarious",
+          "lavish",
+          "harmonious",
+          "courteous"
+        ],
+        "answer": 1,
+        "translation": "フリーランスの配達員には有給の病気休暇がないため、一度の自転車事故だけで家計が不安定で危うい状況に陥ることがある。",
+        "explanation": "precarious は「不安定な、危うい、不確かな」。a precarious position（危うい立場・状況）は定番表現。lavish（気前のよい・豪華な）、harmonious（調和の取れた）、courteous（礼儀正しい）は不適。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "sick leave",
+            "ja": "病気休暇",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While updating the online archive of Renaissance manuscripts, the technician (   ) deleted several catalog tags, temporarily hiding forty scanned pages from search results.",
+        "choices": [
+          "triumphantly",
+          "generously",
+          "eloquently",
+          "inadvertently"
+        ],
+        "answer": 4,
+        "translation": "ルネサンス期写本のオンラインアーカイブを更新している最中、技術者はうっかりいくつかの目録タグを削除してしまい、40ページ分のスキャン画像が一時的に検索結果から見えなくなった。",
+        "explanation": "inadvertently は「うっかり、不注意にも、意図せず」。意図せずタグを削除した文脈に合う。triumphantly（意気揚々と）、eloquently（雄弁に）、generously（気前よく）は不適。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "不注意にも、うっかり",
+            "pos": "副詞"
+          },
+          {
+            "en": "manuscript",
+            "ja": "写本、原稿",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "To safeguard endangered seabirds nesting along the cliffs, the coastal town enacted (   ) regulations limiting bright signage after 9:00 p.m.",
+        "choices": [
+          "lenient",
+          "ambiguous",
+          "stringent",
+          "redundant"
+        ],
+        "answer": 3,
+        "translation": "崖沿いに営巣する絶滅危惧の海鳥を守るため、その沿岸の町は午後9時以降の明るい看板照明を制限する厳格な規制を制定した。",
+        "explanation": "stringent は「（規則・基準が）厳格な、厳しい」。stringent regulations（厳格な規制）は頻出表現。lenient（寛大な）、ambiguous（曖昧な）、redundant（余分な・冗長な）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "stringent",
+            "ja": "厳格な、厳しい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "enact",
+            "ja": "（法律・規則を）制定する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Over the next five years, the utility company plans to (   ) unshielded mercury-vapor streetlamps in favor of downward-facing amber LEDs.",
+        "choices": [
+          "keep up with",
+          "fall back on",
+          "look down on",
+          "phase out"
+        ],
+        "answer": 4,
+        "translation": "今後5年間で、その電力会社は遮光のない水銀灯の街路灯を段階的に廃止し、下向きの琥珀色LEDへ切り替える計画だ。",
+        "explanation": "phase out は「〜を段階的に廃止する」。旧式設備を徐々に撤去して新方式へ移行する文脈に最適。keep up with（遅れずについていく）、fall back on（〜を頼りにする）、look down on（〜を見下す）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "〜を段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "in favor of",
+            "ja": "〜に賛成して、〜を優先して",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Historians argue that many breakthroughs in seventeenth-century astronomy did not appear in isolation but rather (   ) the rapid circulation of printed star charts.",
+        "choices": [
+          "stemmed from",
+          "brushed off",
+          "gave away",
+          "turned down"
+        ],
+        "answer": 1,
+        "translation": "歴史家たちは、17世紀天文学の多くの画期的発見は孤立して現れたのではなく、むしろ印刷された星図の急速な流通に起因していたと主張している。",
+        "explanation": "stem from は「〜に由来する、〜から生じる」。科学的進展の原因・起源を述べる学術文脈の必須表現。brush off（あしらう）、give away（無料で配る・漏らす）、turn down（断る）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に由来する、〜に起因する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "circulation",
+            "ja": "流通、発行部数",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Following complaints from drivers about unpaid waiting hours, labor inspectors announced a new initiative to (   ) companies that misclassify full-time staff as independent contractors.",
+        "choices": [
+          "put up with",
+          "crack down on",
+          "catch up on",
+          "do without"
+        ],
+        "answer": 2,
+        "translation": "無給の待機時間に関する運転手たちからの苦情を受け、労働監督官は常勤スタッフを個人事業主と誤分類する企業を取り締まる新たな取り組みを発表した。",
+        "explanation": "crack down on は「〜を厳しく取り締まる」。不正な雇用分類を行う企業への取り締まりを表すのに最適。put up with（〜を我慢する）、catch up on（遅れを取り戻す）、do without（〜なしで済ます）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "misclassify",
+            "ja": "誤分類する",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Replanting Forests from the Sky",
+        "paragraphs": [
+          "Deforestation and severe wildfires have stripped millions of hectares of woodland across the globe in recent decades. Traditional hand-planting remains the gold standard for restoring degraded slopes because trained crews can carefully match saplings to local soil conditions. Yet manual reforestation is slow, physically demanding, and prohibitively expensive in remote or mountainous terrain. Seeking a faster alternative, forestry startups and conservation agencies have begun deploying autonomous drones capable of dispersing tens of thousands of seed pods in a single day. Before takeoff, mapping drones scan the landscape with high-resolution cameras to create three-dimensional terrain models, ensuring that planting flights ( 19 ) rather than scattering seeds blindly onto bare rock.",
+          "Dropping bare seeds from the air rarely produces healthy trees, since exposed kernels are quickly eaten by rodents or washed away by heavy rain. To improve germination rates, engineers encase each native seed inside a biodegradable pod packed with nutrients, moisture-retaining hydrogels, and beneficial soil fungi. Once fired into damp earth at controlled speeds, the capsule shields the sprouting root during its most fragile weeks. Early trials in wildfire-scarred parts of Australia and Canada have shown encouraging results, especially when technicians blend diverse shrub and tree species. ( 20 ), aerial seeding still struggles in areas overrun by aggressive invasive grasses that suffocate young seedlings before they reach sunlight.",
+          "Consequently, most ecologists emphasize that drone reforestation should complement, not replace, ground-based stewardship. Drones excel at rapidly reintroducing pioneer vegetation across steep valleys that human planters cannot safely reach after catastrophic fires. Still, long-term forest recovery requires years of follow-up monitoring, weed management, and engagement with local communities who depend on healthy watersheds. When paired with transparent survival audits and careful native seed collection, aerial technology can significantly accelerate early-stage restoration. Without such sustained human oversight, however, impressive launch figures risk ( 21 ) instead of resilient, self-sustaining ecosystems."
+        ],
+        "paragraph_translations": [
+          "近年の森林伐採と深刻な山火事により、世界中で何百万ヘクタールもの森林が失われてきた。熟練作業員が地域の土壌条件に合わせて苗木を丁寧に植えられるため、従来の手植えは荒廃した斜面を再生するうえでの最良基準であり続けている。しかし手作業の植林は時間がかかり、肉体的負荷が大きく、遠隔地や山岳地形では法外な費用がかかる。より迅速な代替策を求め、林業系スタートアップや保全機関は1日に数万個の種子ポッドを散布できる自律型ドローンの導入を始めた。離陸前、マッピング用ドローンが高解像度カメラで地形を走査して3次元地形モデルを作成し、むき出しの岩場に無作為に種子をまくのではなく、植林飛行が適切な微環境を確実に狙えるようにする。",
+          "むき出しの種子を空中から落としても健康な木が育つことはめったにない。露出した種子はすぐにげっ歯類に食べられたり大雨で流されたりするからだ。発芽率を高めるため、技術者たちは在来種の種子をそれぞれ栄養分、保水性ハイドロゲル、有益な土壌菌類を詰めた生分解性ポッドに封入する。制御された速度で湿った地面に撃ち込まれると、カプセルは最も脆弱な数週間の間、発芽した根を保護する。オーストラリアやカナダの山火事跡地での初期試験では、特に技術者が多様な低木と高木を配合した場合に有望な結果が出ている。こうした工学的進歩にもかかわらず、若い芽が日光に届く前に窒息させてしまう繁殖力の強い外来草本に覆われた地域では、空中播種は依然として苦戦している。",
+          "したがって、多くの生態学者はドローン植林が地上での管理に取って代わるのではなく、それを補完すべきだと強調する。ドローンは大規模火災後に人間の作業員が安全に立ち入れない急峻な谷間へ先駆植生を迅速に再導入する点で優れている。それでも長期的な森林回復には、何年もの追跡監視、除草管理、そして健全な流域に依存する地域住民との協働が必要である。透明性の高い生存監査や慎重な在来種子採取と組み合わせれば、空中技術は初期段階の再生を大幅に加速できる。しかし、そうした継続的な人間の監督がなければ、見栄えのする散布実績の数字は、回復力のある自立した生態系ではなく、定着に失敗した苗床を生み出すだけに終わる恐れがある。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "target hospitable microsites with high precision",
+              "replace existing satellite weather networks",
+              "harvest mature timber without heavy machinery",
+              "prevent wildfires from igniting in dry seasons"
+            ],
+            "choices_ja": [
+              "生育に適した微小環境を高精度に狙うこと",
+              "既存の気象衛星ネットワークを置き換えること",
+              "重機を使わずに成熟した木材を伐採すること",
+              "乾季に山火事が発生するのを防ぐこと"
+            ],
+            "answer": 1,
+            "explanation": "直後の rather than scattering seeds blindly onto bare rock（むき出しの岩場に無作為に種をまくのではなく）と対比される内容が入る。3D地形モデルを作る目的は「生育に適した微小環境（microsites）を高精度に狙うこと」であるため1が正解。2・3・4は植林ドローンの機能・文脈から外れている。",
+            "key_vocab": [
+              {
+                "en": "hospitable",
+                "ja": "（環境が）生育に適した、快適な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "terrain",
+                "ja": "地形、地勢",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "As a direct consequence of these breakthroughs",
+              "For similar economic reasons in coastal cities",
+              "Despite these engineering refinements",
+              "In addition to lowering seed storage costs"
+            ],
+            "choices_ja": [
+              "これらの画期的進歩の直接的な結果として",
+              "沿岸都市における同様の経済的理由により",
+              "こうした工学的改良にもかかわらず",
+              "種子保管コストを下げることに加えて"
+            ],
+            "answer": 3,
+            "explanation": "前文では生分解性ポッドや種子の配合による「有望な結果（encouraging results）」を述べているが、空所後では still struggles（依然として苦戦している）と逆接・制約が述べられている。よって逆接を表す3「Despite these engineering refinements」が適切。",
+            "key_vocab": [
+              {
+                "en": "germination",
+                "ja": "発芽",
+                "pos": "名詞"
+              },
+              {
+                "en": "invasive",
+                "ja": "侵略的な、外来性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "attracting excessive funding from aviation firms",
+              "producing short-lived sprouts that fail to mature",
+              "eliminating the demand for native seed banks",
+              "speeding up soil erosion on flat farmland"
+            ],
+            "choices_ja": [
+              "航空会社から過剰な資金を引き寄せること",
+              "成木に育たない短命の芽を生み出すこと",
+              "在来種子バンクの需要をなくしてしまうこと",
+              "平坦な農地での土壌侵食を加速させること"
+            ],
+            "answer": 2,
+            "explanation": "直後の instead of resilient, self-sustaining ecosystems（回復力のある自立した生態系ではなく）と対比される内容が入る。人間の継続的管理がない場合、散布数だけ立派でも「成熟せずに終わる短命の芽しか生まない」リスクがあるという2が論理的に一致する。",
+            "key_vocab": [
+              {
+                "en": "stewardship",
+                "ja": "責任ある管理、保全活動",
+                "pos": "名詞"
+              },
+              {
+                "en": "watershed",
+                "ja": "流域、分水嶺",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "The Hidden Ecological Toll of Artificial Light",
+        "paragraphs": [
+          "For billions of years, life on Earth evolved under a predictable rhythm of bright days and dark nights. Over the past century, however, streetlamps, illuminated billboards, and glass office towers have bathed vast stretches of the planet in artificial glow. Ecologists call this phenomenon skyglow, and recent satellite measurements indicate that the night sky has grown roughly ten percent brighter each year across populated regions. Because human eyes adapt effortlessly to well-lit streets, urban residents rarely notice how profoundly artificial lighting ( 22 ) for wildlife living nearby.",
+          "One of the most striking disruptions occurs among nocturnal pollinators such as moths and beetles. Field experiments in Europe found that flowering meadows illuminated by overhead streetlamps experienced over sixty percent fewer nocturnal pollinator visits than dark control plots. That decline did not remain confined to nighttime hours: because night-blooming plants produced fewer seeds, daytime bees and hoverflies also faced reduced nectar supplies the following season. Migratory songbirds suffer as well. Navigating partly by starlight and geomagnetic cues, millions of birds become disoriented by illuminated skyscrapers during spring and autumn crossings, circling brightly lit facades until they collapse from exhaustion or collide with glass windows. ( 23 ), coastal hatchling sea turtles mistakenly crawl inland toward beachfront hotels instead of heading toward the moonlit ocean horizon.",
+          "Fortunately, unlike long-lived greenhouse gases or persistent chemical pollutants, light pollution disappears the instant unnecessary fixtures are switched off or redesigned. Municipalities across North America and Europe have begun adopting dark-sky ordinances that mandate fully shielded streetlamps, motion sensors in low-traffic parks, and warmer amber bulbs that emit less short-wavelength blue light. Switching from harsh blue-white LEDs to shielded warm lighting reduces ecological disruption while maintaining pedestrian visibility and lowering municipal energy bills. Conservationists hope that treating darkness as a shared natural resource will gradually ( 24 ) without sacrificing public safety."
+        ],
+        "paragraph_translations": [
+          "何十億年もの間、地球上の生命は明るい昼と暗い夜の予測可能なリズムのもとで進化してきた。しかし過去1世紀の間に、街路灯、電光掲示板、ガラス張りのオフィスビルが地球の広大な地域を人工的な光で包み込んできた。生態学者はこの現象をスカイグロー（空の明るみ）と呼んでおり、最近の衛星計測によると、人口密集地域では夜空が毎年およそ10％ずつ明るくなっている。人間の目は明るく照らされた通りに難なく順応するため、都市住民は人工照明が近くに住む野生生物にとってどれほど深刻に自然な生物学的合図を乱しているかにめったに気づかない。",
+          "最も顕著な撹乱の一つは、ガや甲虫といった夜行性送粉者の間で起きている。ヨーロッパでの野外実験では、頭上の街路灯に照らされた花畑は暗い対照区に比べて夜行性送粉者の訪問が60％以上も少なかった。その減少は夜間だけにとどまらなかった。夜間に受粉する植物の種子生産が減った結果、翌シーズンには昼行性のハチやハナアブも花蜜の供給減少に直面したのだ。渡り鳥の鳴禽類も被害を受ける。星明かりと地磁気の手がかりを頼りに移動する何百万羽もの鳥が、春と秋の渡りの際に照らされた高層ビルに方向感覚を奪われ、疲労困憊で力尽きるかガラス窓に衝突するまで明るい壁面の周囲を旋回し続ける。同様に、沿岸で孵化したウミガメの幼体は、月明かりに照らされた海の水平線ではなく、海辺のホテルの方へ誤って内陸へ這って行ってしまう。",
+          "幸いなことに、長期間残留する温室効果ガスや難分解性の化学汚染物質とは異なり、光害は不要な照明器具を消灯または再設計した瞬間に消え去る。北米やヨーロッパの自治体は、完全遮光型の街路灯、交通量の少ない公園での人感センサー、短波長の青色光を抑えた暖色系の琥珀色電球を義務付けるダークスカイ条例を導入し始めている。強い青白いLEDから遮光された暖色照明へ切り替えることで、歩行者の視認性を保ちつつ自治体の電気代を下げながら生態系への悪影響を軽減できる。自然保護活動家たちは、暗闇を共有の天然資源として扱うことが、公共の安全を犠牲にすることなく都市近郊の夜間生息環境を徐々に回復させることを願っている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "improves hunting visibility for all mammals",
+              "scrambles vital biological cues",
+              "accelerates photosynthesis in urban parks",
+              "reduces seasonal temperature fluctuations"
+            ],
+            "choices_ja": [
+              "すべての哺乳類の狩猟視界を改善する",
+              "不可欠な生物学的合図を混乱させる",
+              "都市公園での光合成を加速させる",
+              "季節ごとの気温変動を小さくする"
+            ],
+            "answer": 2,
+            "explanation": "第2段落で夜行性送粉者の行動減少や渡り鳥の方向感覚喪失、ウミガメの誤進など、生き物の行動指針が狂う事例が続く。よって「不可欠な生物学的合図を混乱させる（scrambles vital biological cues）」が第1段落の結びとして最適。",
+            "key_vocab": [
+              {
+                "en": "scramble",
+                "ja": "〜を混乱させる、かき乱す",
+                "pos": "動詞"
+              },
+              {
+                "en": "profoundly",
+                "ja": "深く、深刻に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "By the same token",
+              "On the contrary",
+              "Even so",
+              "Instead of migrating"
+            ],
+            "choices_ja": [
+              "同様に、同じ理由で",
+              "それどころか反対に",
+              "それでもなお",
+              "渡りをする代わりに"
+            ],
+            "answer": 1,
+            "explanation": "前文では渡り鳥が人工光によって方向感覚を失う例を述べ、空所後ではウミガメの幼体が海辺のホテルの光に誘引される同様の方向喪失の例を挙げている。並列・類似を示す1「By the same token（同様に）」が正解。",
+            "key_vocab": [
+              {
+                "en": "disoriented",
+                "ja": "方向感覚を失った",
+                "pos": "形容詞"
+              },
+              {
+                "en": "hatchling",
+                "ja": "孵化したばかりの幼体",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "eliminate the need for streetlights entirely",
+              "increase electricity consumption in commercial zones",
+              "expand glass skyscraper construction along coasts",
+              "restore healthier nocturnal habitats around cities"
+            ],
+            "choices_ja": [
+              "街路灯の必要性を完全になくすこと",
+              "商業地域での電力消費を増やすこと",
+              "沿岸部でのガラス張り高層ビル建設を拡大すること",
+              "都市周辺のより健全な夜間生息環境を回復させること"
+            ],
+            "answer": 4,
+            "explanation": "第3段落全体が遮光型・暖色照明による光害対策の利点を述べており、暗闇を共有資源として扱うことで「公共の安全を犠牲にせず都市周辺の夜間生息環境を回復させる」という4が最も自然に結ぶ。",
+            "key_vocab": [
+              {
+                "en": "ordinance",
+                "ja": "条例、法令",
+                "pos": "名詞"
+              },
+              {
+                "en": "fixture",
+                "ja": "備え付け器具、照明器具",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Rethinking Labor Protections in the Gig Economy",
+        "paragraphs": [
+          "Over the past decade, smartphone-based platforms connecting riders, couriers, and freelance specialists with on-demand customers have reshaped urban labor markets. Proponents of this gig economy celebrate its low barriers to entry and unmatched scheduling freedom. Students, caregivers, and part-time earners can log into an app for a few hours between other obligations and withdraw earnings almost immediately. For platforms, classifying workers as independent contractors rather than salaried employees keeps fixed payroll expenses low and allows fleets to expand or shrink effortlessly as customer demand fluctuates throughout the day.",
+          "Yet beneath the rhetoric of entrepreneurial autonomy lies a growing policy dilemma. Because independent contractors fall outside traditional employment statutes in most jurisdictions, gig workers rarely receive minimum-wage guarantees, paid sick leave, unemployment insurance, or employer-funded injury coverage. Even the promise of flexibility can prove illusory in practice. Many apps rely on opaque algorithmic dispatch systems that reward drivers who accept consecutive peak-hour orders while penalizing those who decline low-paying trips. When waiting times, fuel expenses, and vehicle maintenance are deducted, a substantial share of full-time couriers earn less than the statutory hourly minimum.",
+          "Governments and courts have responded with sharply divergent regulatory models. In several European countries, legislators have introduced a rebuttable presumption of employment: if a platform dictates routes, sets prices, and disciplines workers through automated deactivation, it must treat them as employees unless it proves otherwise. Critics from the tech sector warn that strict reclassification could force companies to cap flexible shifts, hike delivery fees, and cut overall headcount. Meanwhile, jurisdictions such as the United Kingdom and parts of Canada have experimented with an intermediate 'dependent contractor' tier that preserves flexible scheduling while guaranteeing base hourly pay during active work and modest benefit contributions.",
+          "Labor economists increasingly agree that binary twentieth-century categories—either rigid nine-to-five employment or fully autonomous self-employment—no longer capture modern work realities. Whatever legal framework prevails, advocates argue that portable benefits accounts tied to individual workers rather than single employers, combined with mandatory transparency in algorithmic management, will be essential to ensure that digital convenience does not come at the expense of basic economic security."
+        ],
+        "paragraph_translations": [
+          "過去10年間で、運転手、配達員、フリーランス専門家をオンデマンドの顧客と結ぶスマートフォン基盤のプラットフォームは、都市部の労働市場を一変させた。このギグエコノミーの擁護者たちは、参入障壁の低さと比類ないスケジュール調整の自由を高く評価している。学生、介護者、副業希望者は他の用事の合間に数時間だけアプリにログインし、ほぼ即座に報酬を引き出すことができる。プラットフォーム側にとっても、労働者を給与従業員ではなく個人事業主として分類することで固定人件費を抑え、1日の需要変動に応じて稼働人数を自在に増減させることが可能になる。",
+          "しかし、起業家的自律性という美辞麗句の背後には、深刻化する政策的ジレンマが潜んでいる。ほとんどの法域で個人事業主は従来の雇用法規の対象外であるため、ギグ労働者が最低賃金保証、有給病気休暇、失業保険、あるいは企業負担の労災補償を受けられることはめったにない。柔軟性という約束さえ実際には幻想に終わることがある。多くのアプリは不透明なアルゴリズム配車システムに依存しており、ピーク時間帯の連続受注を受け入れる運転手を優遇する一方、単価の低い案件を断る者にペナルティを課す。待機時間、燃料費、車両整備費を差し引くと、専業配達員の相当数が法定最低時給を下回る収入しか得ていない。",
+          "政府や裁判所は大きく異なる規制モデルで対応してきた。ヨーロッパの複数国では、立法府が「雇用関係の反証可能推定」を導入している。すなわち、プラットフォームがルートを指定し、価格を設定し、自動アカウント停止によって労働者を懲戒している場合、反証しない限り従業員として扱わねばならないというものだ。テクノロジー業界の批判派は、厳格な再分類が企業に柔軟なシフトの上限設定、配達料の値上げ、全体人数の削減を強いる可能性があると警告する。一方、英国やカナダの一部などの法域では、柔軟なスケジュールを維持しつつ、実稼働時間中の最低時給と一定の福利厚生拠出を保証する中間的な「従属的請負業者」区分を試行している。",
+          "労働経済学者の間では、硬直的な9時5時雇用か完全自律の自営業かという20世紀型の二項対立では、現代の労働実態をもはや捉えきれないという見解が広がっている。どのような法的枠組みが主流になろうとも、単一企業ではなく労働者個人に紐づくポータブル給付口座と、アルゴリズム管理の透明性義務付けを組み合わせることが、デジタルの利便性が基本的な経済的安心を犠牲にしないために不可欠だと提唱者たちは主張している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "According to the second paragraph, why can scheduling flexibility on gig platforms be misleading?",
+            "question_ja": "第2段落によると、ギグプラットフォーム上のスケジュール柔軟性が誤解を招き得るのはなぜですか。",
+            "choices": [
+              "Platforms require all couriers to work identical eight-hour shifts.",
+              "Algorithms often penalize workers who refuse unprofitable assignments.",
+              "Local governments prohibit drivers from working on multiple apps.",
+              "Customers refuse to tip couriers who operate outside peak hours."
+            ],
+            "choices_ja": [
+              "プラットフォームがすべての配達員に一律8時間シフトを義務付けているから。",
+              "アルゴリズムが割に合わない案件を断る労働者にペナルティを課すことが多いから。",
+              "地方自治体が運転手に複数アプリでの稼働を禁じているから。",
+              "ピーク時間外に稼働する配達員に顧客がチップを払わないから。"
+            ],
+            "answer": 2,
+            "explanation": "第2段落の 'Even the promise of flexibility can prove illusory in practice. Many apps rely on opaque algorithmic dispatch systems that reward drivers who accept consecutive peak-hour orders while penalizing those who decline low-paying trips.' が直接の根拠。",
+            "evidence": "Paragraph 2: 'Many apps rely on opaque algorithmic dispatch systems that reward drivers who accept consecutive peak-hour orders while penalizing those who decline low-paying trips.'",
+            "key_vocab": [
+              {
+                "en": "illusory",
+                "ja": "幻想的な、実体のない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "opaque",
+                "ja": "不透明な、分かりにくい",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "How does the 'dependent contractor' tier described in the third paragraph differ from strict reclassification?",
+            "question_ja": "第3段落で述べられている「従属的請負業者」区分は、厳格な再分類とどのように異なりますか。",
+            "choices": [
+              "It abolishes all algorithmic dispatch tools used by delivery apps.",
+              "It eliminates base hourly pay in exchange for lower consumer fees.",
+              "It retains flexible hours while adding baseline pay and partial benefits.",
+              "It applies exclusively to software engineers rather than couriers."
+            ],
+            "choices_ja": [
+              "配達アプリが使うすべてのアルゴリズム配車ツールを廃止する。",
+              "消費者手数料を下げる代わりに最低時給を撤廃する。",
+              "柔軟な勤務時間を維持しつつ基本時給と一部の福利厚生を加える。",
+              "配達員ではなくソフトウェア技術者のみに適用される。"
+            ],
+            "answer": 3,
+            "explanation": "第3段落末尾に 'an intermediate \"dependent contractor\" tier that preserves flexible scheduling while guaranteeing base hourly pay during active work and modest benefit contributions' と明記されている。",
+            "evidence": "Paragraph 3: 'preserves flexible scheduling while guaranteeing base hourly pay during active work and modest benefit contributions.'",
+            "key_vocab": [
+              {
+                "en": "reclassification",
+                "ja": "再分類",
+                "pos": "名詞"
+              },
+              {
+                "en": "intermediate",
+                "ja": "中間の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What do advocates in the final paragraph suggest is needed alongside clearer algorithmic rules?",
+            "question_ja": "最終段落の提唱者たちは、アルゴリズム規則の明確化に加えて何が必要だと示唆していますか。",
+            "choices": [
+              "Returning every urban workforce to traditional nine-to-five contracts",
+              "Banning on-demand delivery platforms in densely populated cities",
+              "Transferring all vehicle maintenance costs directly to customers",
+              "Creating portable benefit accounts attached to individual workers"
+            ],
+            "choices_ja": [
+              "すべての都市労働力を従来の9時5時契約に戻すこと",
+              "人口密集都市でオンデマンド配達プラットフォームを禁止すること",
+              "すべての車両整備費を顧客に直接転嫁すること",
+              "労働者個人に紐づくポータブル給付口座を設けること"
+            ],
+            "answer": 4,
+            "explanation": "第4段落に 'portable benefits accounts tied to individual workers rather than single employers, combined with mandatory transparency in algorithmic management' とある。",
+            "evidence": "Paragraph 4: 'portable benefits accounts tied to individual workers rather than single employers, combined with mandatory transparency in algorithmic management'",
+            "key_vocab": [
+              {
+                "en": "portable",
+                "ja": "持ち運び可能な、職場を超えて引き継げる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "prevail",
+                "ja": "主流になる、普及する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Movable Type and the Engine of the Scientific Revolution",
+        "paragraphs": [
+          "When Johannes Gutenberg assembled his mechanical movable-type printing press in Mainz around 1450, few contemporaries imagined that a workshop designed to reproduce Latin Bibles would fundamentally transform how humanity investigated nature. Prior to printing, scholarly treatises survived only through painstaking manual transcription by scribes. Every copied manuscript inevitably accumulated fresh errors: transposed numerals in astronomical tables, blurred botanical sketches, and omitted lines of geometric proof. Because scholars rarely possessed identical copies of a foundational text, verifying an observation made two hundred miles away was slow and fraught with misunderstanding. Knowledge advanced in fragile local pockets, always vulnerable to fire, war, or simple neglect.",
+          "The printing press altered this intellectual landscape not merely by lowering the price of books, but by introducing standardization on an unprecedented scale. Once an astronomer or anatomist corrected proofs with a master printer, hundreds of virtually identical copies could circulate simultaneously from Venice to Krakow. Historians of science emphasize that this textual stability enabled cumulative critique. For the first time, researchers across Europe could consult the exact same diagram of human circulation or the same planetary table, spot anomalies against their own telescope measurements, and publish annotated refutations within a few years. Error correction shifted from a solitary struggle into a collective, self-refining enterprise.",
+          "Equally transformative was the technical evolution of visual printing. Early woodcuts, carved in relief on wooden blocks, often lacked the fine lines required for intricate anatomical structures or mechanical gears. By the sixteenth century, copperplate engraving allowed artisans to etch razor-sharp cross-sections of organs, botanical specimens, and star charts directly alongside explanatory prose. Andreas Vesalius's 1543 anatomical atlas, *De humani corporis fabrica*, famously demonstrated how precise printed illustrations could overturn centuries-old medical orthodoxy derived from ancient Roman texts that had rarely been checked against direct dissection. Visual evidence could now travel intact across borders without degrading at every copyist's desk.",
+          "Printing also fostered an unexpected alliance between university scholars and practical craftsmen. Printers were commercial entrepreneurs who needed reliable paper mills, metal-alloy founders, lensmakers, and ink chemists to stay solvent. Their workshops became bustling crossroads where Latin-reading professors mingled with instrument makers, navigators, and apothecaries. Publishing vernacular manuals in German, Italian, English, and French opened technical knowledge—from metallurgy to surveying—to literate artisans who had never attended a university. This cross-pollination encouraged thinkers like Galileo Galilei to treat workshop experiments with glass lenses and inclined planes as legitimate sources of universal physical law.",
+          "Of course, historians caution against crediting printing alone with sparking modern science. Print shops circulated astrological almanacs, polemical pamphlets, and fraudulent medical cures just as eagerly as rigorous treatises; cheap reproduction amplified misinformation alongside empirical discovery. Yet by creating a durable, widely shared archive where claims could be compared, tested, and replicated, the early press supplied the communicative infrastructure without which the Scientific Revolution could scarcely have gathered momentum."
+        ],
+        "paragraph_translations": [
+          "1450年頃にヨハネス・グーテンベルクがマインツで機械式の活版印刷機を組み立てたとき、ラテン語聖書を複製するための工房が人類の自然探究の方法を根本から変えるとは、当時の人々はほとんど想像しなかった。印刷術以前、学術論文は写字生による骨の折れる手書き筆写によってのみ存続していた。筆写される写本はどれも必然的に新たな誤りを蓄積した。天文表の数字の入れ違い、不鮮明な植物スケッチ、幾何学証明の行の脱落などである。学者たちが基礎文献の同一の写本を持つことはめったになかったため、200マイル離れた場所で行われた観測を検証するのは遅く、誤解に満ちていた。知識は脆弱な局地的領域で進歩するだけで、火災や戦争、単なる放置に対して常に無防備だった。",
+          "印刷機がこの知的景観を変えたのは、単に本の価格を下げたからではなく、前例のない規模で標準化をもたらしたからである。天文学者や解剖学者が熟練印刷工と校正刷りを修正すれば、事実上同一の数百部がヴェネツィアからクラクフまで同時に流通できた。科学史家たちは、このテクストの安定性こそが累積的な批評を可能にしたと強調する。ヨーロッパ各地の研究者は初めて、人体循環のまったく同じ図版や同一の惑星表を参照し、自らの望遠鏡観測と照らし合わせて異常を発見し、数年以内に注釈付きの反論を出版できるようになった。誤りの修正は孤独な格闘から、集団的で自己洗練する営みへと変化したのだ。",
+          "同様に革新的だったのが、視覚的印刷の技術的進化である。木版に浮き彫りされた初期の木版画は、複雑な解剖学的構造や機械歯車に必要な繊細な線を欠くことが多かった。16世紀までには銅版彫刻によって、職人は臓器の精密な断面図、植物標本、星図を解説文のすぐ隣に極めて鮮明に彫り込めるようになった。アンドレアス・ヴェサリウスの1543年の解剖学図譜『人体の構造について』は、精密な印刷図版がいかに、直接解剖による検証をほとんど経ていなかった古代ローマ文献由来の数世紀にわたる医学的正統説を覆し得るかを鮮やかに示した。視覚的証拠は、写字生の机を経るたびに劣化することなく、そのままの形で国境を越えて運ばれるようになったのである。",
+          "印刷はまた、大学学者と実務的な職人との思いがけない協働を育んだ。印刷業者は経営を維持するために信頼できる製紙工場、金属合金の鋳造工、レンズ職人、インク化学者を必要とする商業起業家だった。彼らの工房は、ラテン語を読む教授陣が観測機器職人、航海士、薬剤師と交流する活気ある交差点となった。ドイツ語、イタリア語、英語、フランス語といった俗語による手引書の出版は、冶金術から測量術に至る技術知識を、大学に通ったことのない識字層の職人へと開いた。こうした異分野の交配が、ガリレオ・ガリレイのような思想家に、ガラスレンズや斜面を用いた工房実験を普遍的物理法則の正当な源泉として扱うことを促した。",
+          "もちろん、歴史家たちは近代科学の勃興を印刷術だけの功績とすることには慎重である。印刷工房は厳密な学術論文と同じくらい熱心に、占星術の暦、論争的パンフレット、いかがわしい治療法も流通させた。安価な複製は実証的発見と並んで誤情報も増幅させたのである。それでも、主張を比較・検証・再現できる永続的で広く共有されたアーカイブを創出したことで、初期印刷術は、それなくしては科学革命がほとんど勢いを得られなかったであろう伝達基盤を提供したのだ。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the first and second paragraphs, what was a major advantage of printed standardization for European scientists?",
+            "question_ja": "第1・第2段落によると、印刷による標準化がヨーロッパの科学者にもたらした大きな利点は何でしたか。",
+            "choices": [
+              "It allowed scholars in different regions to examine and test the exact same data.",
+              "It ensured that all scientific treatises were written exclusively in Latin.",
+              "It prevented royal governments from taxing astronomical observatories.",
+              "It replaced the need for direct telescope observations across Europe."
+            ],
+            "choices_ja": [
+              "異なる地域の学者たちがまったく同じデータを検討・検証できるようになったこと。",
+              "すべての科学論文がラテン語のみで書かれることを保証したこと。",
+              "王室政府が天文台に課税するのを防いだこと。",
+              "ヨーロッパ各地での直接の望遠鏡観測の必要性をなくしたこと。"
+            ],
+            "answer": 1,
+            "explanation": "第2段落に 'researchers across Europe could consult the exact same diagram of human circulation or the same planetary table, spot anomalies against their own telescope measurements, and publish annotated refutations' とある。",
+            "evidence": "Paragraph 2: 'researchers across Europe could consult the exact same diagram... spot anomalies against their own telescope measurements'",
+            "key_vocab": [
+              {
+                "en": "cumulative",
+                "ja": "累積的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "refutation",
+                "ja": "反論、論駁",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "Why does the author mention Andreas Vesalius's 1543 anatomical atlas?",
+            "question_ja": "筆者がアンドレアス・ヴェサリウスの1543年の解剖学図譜に言及しているのはなぜですか。",
+            "choices": [
+              "To show that wooden blocks produced clearer anatomical drawings than copper plates",
+              "To illustrate how accurate printed visuals helped challenge long-standing ancient theories",
+              "To argue that ancient Roman physicians performed more dissections than Renaissance doctors",
+              "To explain why university professors initially refused to collaborate with engravers"
+            ],
+            "choices_ja": [
+              "木版画の方が銅版より鮮明な解剖図を作れたことを示すため",
+              "精密な印刷図版がいかに長年の古代学説に挑む助けとなったかを例示するため",
+              "古代ローマの医師の方がルネサンス期の医師より多くの解剖を行ったと主張するため",
+              "大学教授が当初彫刻師との協働を拒んだ理由を説明するため"
+            ],
+            "answer": 2,
+            "explanation": "第3段落で銅版彫刻による精密な図版の例としてヴェサリウスの図譜を挙げ、'demonstrated how precise printed illustrations could overturn centuries-old medical orthodoxy derived from ancient Roman texts' と説明している。",
+            "evidence": "Paragraph 3: 'demonstrated how precise printed illustrations could overturn centuries-old medical orthodoxy derived from ancient Roman texts'",
+            "key_vocab": [
+              {
+                "en": "orthodoxy",
+                "ja": "正統説、通説",
+                "pos": "名詞"
+              },
+              {
+                "en": "dissection",
+                "ja": "解剖",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "How did print workshops influence the relationship between academics and skilled artisans?",
+            "question_ja": "印刷工房は、学者と熟練職人の関係にどのような影響を与えましたか。",
+            "choices": [
+              "They separated theoretical Latin texts from practical commercial trades.",
+              "They required artisans to earn university degrees before buying manuals.",
+              "They served as meeting hubs that encouraged exchange between theory and hands-on craft.",
+              "They drove instrument makers and lensmakers out of major European cities."
+            ],
+            "choices_ja": [
+              "理論的なラテン語文献を実務的な商業技能から切り離した。",
+              "職人が手引書を買う前に大学学位を取得することを義務付けた。",
+              "理論と実地技能の交流を促す出会いの拠点として機能した。",
+              "観測機器職人やレンズ職人をヨーロッパ主要都市から追い出した。"
+            ],
+            "answer": 3,
+            "explanation": "第4段落に 'Their workshops became bustling crossroads where Latin-reading professors mingled with instrument makers, navigators, and apothecaries.' および俗語手引書による異分野交流（cross-pollination）が述べられている。",
+            "evidence": "Paragraph 4: 'Their workshops became bustling crossroads where Latin-reading professors mingled with instrument makers, navigators, and apothecaries.'",
+            "key_vocab": [
+              {
+                "en": "vernacular",
+                "ja": "自国語の、俗語の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "cross-pollination",
+                "ja": "異分野交流、相互刺激",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What reservation do historians express in the final paragraph?",
+            "question_ja": "最終段落で歴史家たちはどのような留保（注意点）を示していますか。",
+            "choices": [
+              "Early printing presses were too expensive to distribute books outside Germany.",
+              "Most Renaissance readers preferred handwritten manuscripts to printed books.",
+              "Scientific societies banned print shops from publishing vernacular manuals.",
+              "Printing spread dubious claims alongside valid science and was not the sole cause of progress."
+            ],
+            "choices_ja": [
+              "初期印刷機は高価すぎてドイツ国外へ本を流通させられなかった。",
+              "ルネサンス期の大半の読者は印刷本より手書き写本を好んだ。",
+              "学会は印刷工房が俗語の手引書を出版することを禁じた。",
+              "印刷は妥当な科学と並んで怪しい主張も広め、進歩の唯一の原因ではなかった。"
+            ],
+            "answer": 4,
+            "explanation": "最終段落に 'historians caution against crediting printing alone with sparking modern science... cheap reproduction amplified misinformation alongside empirical discovery' と明記されている。",
+            "evidence": "Paragraph 5: 'historians caution against crediting printing alone... cheap reproduction amplified misinformation alongside empirical discovery.'",
+            "key_vocab": [
+              {
+                "en": "empirical",
+                "ja": "実証的な、経験に基づく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "fraudulent",
+                "ja": "詐欺的な、いかがわしい",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Many metropolitan governments are turning to community-managed urban forests—compact pockets of native woodland planted and tended jointly by local residents and city forestry agencies. Unlike conventional ornamental parks filled with manicured lawns and solitary shade trees, these dense mini-forests mimic natural multi-layered ecosystems and are increasingly established on vacant lots, schoolyards, and narrow strips beside railways across crowded districts.",
+        "Advocates highlight multiple ecological and social rewards. Because closely spaced native saplings compete naturally for light, they grow remarkably fast, cooling overheated concrete neighborhoods by several degrees during summer heatwaves while absorbing heavy stormwater that would otherwise overwhelm aging municipal drains. In addition, involving residents in seasonal planting, mulching, and wildlife surveys deepens neighborhood ties and offers children direct everyday contact with native birds, pollinators, and insects without leaving the city.",
+        "Nevertheless, maintaining these green spaces presents notable practical hurdles. Volunteer groups frequently turn over as residents relocate, retire, or face demanding work schedules, leaving young trees vulnerable to summer drought and aggressive invasive weeds whenever municipal oversight weakens. Furthermore, because urban land is scarce and expensive, housing developers and some councilors argue that vacant municipal parcels would better serve growing cities as affordable apartments rather than wooded plots."
+      ],
+      "source_translations": [
+        "多くの大都市自治体が、地域住民と市の林務機関が共同で植樹・管理する小規模な在来林である「市民管理型都市林」に注目している。整えられた芝生と点在する日陰樹が広がる従来の観賞用公園とは異なり、これらの高密度ミニ森林は自然の多層生態系を模倣しており、過密地区の空き地や校庭、線路沿いの狭い区画などに次々と整備されている。",
+        "推進派は多様な生態学的・社会的恩恵を強調する。密集して植えられた在来種の苗木は自然に日光を競い合うため驚くほど速く成長し、夏の熱波時に過熱したコンクリート住宅街を数度冷やすとともに、老朽化した市の排水設備を圧迫しかねない大量の雨水を吸収する。さらに、季節の植樹やマルチング、生き物調査に住民を巻き込むことで地域の結びつきが深まり、子どもたちは都市を離れずに身近な在来の鳥や送粉者、昆虫と日常的に直接触れ合える。",
+        "それにもかかわらず、こうした緑地の維持には顕著な実務的障壁がある。住民の転居や退職、多忙な勤務予定によってボランティア団体は頻繁に入れ替わり、自治体の監督が弱まると若い木々が夏の干ばつや繁殖力の強い外来雑草にさらされやすくなる。さらに、都市の土地は希少で高価なため、住宅開発業者や一部議員の中には、市の空き区画は樹林地よりも手頃な集合住宅にした方が成長する都市のためになると主張する者もいる。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "都市自治体は住民と協働で空き地などに在来種の高密度な都市林を整備している。",
+          "keywords": [
+            "community-managed",
+            "urban forests",
+            "native"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "酷暑の緩和や雨水吸収といった環境効果に加え、地域交流や子どもの自然体験という社会的利点がある。",
+          "keywords": [
+            "cool",
+            "stormwater",
+            "community ties"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "ボランティアの定着難による管理不足や、手頃な住宅用地との土地利用の競合が課題となっている。",
+          "keywords": [
+            "volunteers",
+            "maintenance",
+            "housing"
+          ]
+        }
+      ],
+      "model_answer": "Cities are increasingly partnering with residents to plant dense native mini-forests on unused urban land. Proponents note that these woodlands reduce summer heat, capture excess rainwater, strengthen neighborhood bonds, and expose young people to wildlife. However, sustaining them proves challenging because volunteer participation often fluctuates, leaving saplings poorly cared for. Additionally, high real estate costs spark debate over whether scarce sites should prioritize affordable housing instead.",
+      "model_answer_ja": "都市は未使用の都市用地に高密度な在来ミニ森林を植えるため、住民との連携を強めている。推進派は、こうした樹林が夏の暑さを和らげ、余剰雨水を吸収し、地域の絆を強め、若者を野生生物に触れさせると指摘する。しかし、ボランティアの参加は変動しやすく苗木の手入れが不十分になりがちなため維持は難しい。さらに高い不動産コストにより、希少な用地は手頃な住宅を優先すべきかという議論も起きている。",
+      "explanation": "【要約の構成ポイント】第1段落（導入：住民連携の都市林整備）→第2段落（環境面：暑さ緩和・雨水吸収、社会面：地域交流・自然体験）→第3段落（課題：ボランティア変動による手入れ不足・住宅用地との競合）の3要素を65語前後で圧縮した。原文の 'cooling overheated neighborhoods' を 'reduce summer heat' に、'absorbing stormwater' を 'capture excess rainwater' に、'vacant parcels would better serve cities as affordable apartments' を 'scarce sites should prioritize affordable housing' に言い換え、5語以上の原文コピーを避けている。",
+      "useful_expressions": [
+        {
+          "en": "partner with ... to do",
+          "ja": "〜と連携して…する"
+        },
+        {
+          "en": "Proponents note that ...",
+          "ja": "推進派は〜と指摘している"
+        },
+        {
+          "en": "However, sustaining them proves challenging because ...",
+          "ja": "しかし、〜のためそれらを維持することは困難である"
+        },
+        {
+          "en": "spark debate over whether ...",
+          "ja": "〜かどうかをめぐる議論を引き起こす"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should governments require digital platforms to classify gig workers as regular employees?",
+      "topic_ja": "政府はデジタルプラットフォームに対し、ギグ労働者を正規従業員として分類することを義務付けるべきか。",
+      "points": [
+        "Income stability",
+        "Flexibility",
+        "Business costs",
+        "Social security"
+      ],
+      "model_answer_agree": "I believe governments should require digital platforms to classify gig workers as regular employees. Doing so is necessary to protect vulnerable workers in a rapidly changing labor market.\n\nFirst, formal employment status greatly improves income stability. Currently, many couriers and drivers face unpredictable earnings because waiting periods and fuel costs cut deeply into their pay. Guaranteeing a statutory minimum wage would allow full-time platform workers to meet basic living expenses reliably.\n\nSecond, reclassification strengthens social security. Independent contractors rarely receive paid sick leave, injury compensation, or employer pension contributions. Without these safeguards, a minor accident can quickly push a household into severe debt, shifting financial burdens onto public welfare systems.\n\nIn conclusion, requiring platforms to recognize gig workers as employees ensures fair wages and vital social protections, creating a more sustainable digital economy.",
+      "model_answer_agree_ja": "私は、政府はデジタルプラットフォームに対し、ギグ労働者を正規従業員として分類することを義務付けるべきだと考えます。そうすることは、急速に変化する労働市場で弱い立場の労働者を守るために必要です。\n\n第一に、正式な雇用身分は収入の安定性を大きく高めます。現在、多くの配達員や運転手は待機時間や燃料費が報酬を大きく削るため、予測不能な収入に直面しています。法定最低賃金を保証すれば、専業プラットフォーム労働者が基本的な生活費を確実に賄えるようになります。\n\n第二に、再分類は社会保障を強化します。個人事業主は有給病気休暇や労災補償、企業負担の年金拠出をほとんど受けられません。こうした安全網がなければ、軽微な事故でも家計が深刻な負債に陥り、財政負担が公的福祉制度へ転嫁されてしまいます。\n\n結論として、プラットフォームにギグ労働者を従業員として認めさせることは、公正な賃金と不可欠な社会保護を保証し、より持続可能なデジタル経済を築くことにつながります。",
+      "model_answer_disagree": "I do not think governments should require digital platforms to classify gig workers as regular employees. While better protections are desirable, strict reclassification could harm both workers and consumers.\n\nFirst, mandatory employee status would severely restrict flexibility. Many students, parents, and part-time earners choose gig apps precisely because they can log in whenever their schedules allow. If platforms must assign fixed shifts to manage payroll, thousands of people could lose a convenient way to supplement their income.\n\nSecond, higher business costs would reduce job opportunities. Paying full benefits and administrative overhead for every driver would force companies to raise delivery fees, cut overall headcount, or withdraw from smaller cities entirely.\n\nTherefore, rather than imposing rigid employee classification, policymakers should introduce portable benefits that protect gig workers without destroying flexible earning options.",
+      "model_answer_disagree_ja": "私は、政府がデジタルプラットフォームに対し、ギグ労働者を正規従業員として分類することを義務付けるべきだとは思いません。より手厚い保護は望ましいものの、厳格な再分類は労働者と消費者の双方に不利益をもたらしかねません。\n\n第一に、従業員身分の義務化は柔軟性を大きく制限します。多くの学生や子育て世代、副業希望者がギグアプリを選ぶのは、まさに自分の予定に合うときにいつでも稼働できるからです。プラットフォームが人件費管理のために固定シフトを割り当てざるを得なくなれば、何千人もの人々が収入を補う便利な手段を失いかねません。\n\n第二に、事業コストの上昇が雇用機会を減らします。すべての運転手に完全な福利厚生と管理費を支払えば、企業は配達料の値上げ、全体人数の削減、あるいは地方都市からの撤退を余儀なくされるでしょう。\n\nしたがって、硬直的な従業員分類を課すのではなく、政策立案者は柔軟な収入機会を損なわずにギグ労働者を守るポータブル給付制度を導入すべきです。",
+      "explanation": "【構成と論点のコツ】序論（立場表明）→本論1（POINT 1）→本論2（POINT 2）→結論（まとめ・提言）の4段落構成で120〜150語にまとめる。賛成派は Income stability（最低賃金と待機・燃料費問題）と Social security（労災・傷病休暇・公的福祉への転嫁）を組み合わせ、反対派は Flexibility（学生や育児層の柔軟稼働喪失）と Business costs（コスト増による人員削減・料金高騰）を対置している。",
+      "useful_expressions": [
+        {
+          "en": "Doing so is necessary to protect ...",
+          "ja": "そうすることは〜を守るために必要である"
+        },
+        {
+          "en": "Guaranteeing ... would allow workers to ...",
+          "ja": "〜を保証することで労働者は…できるようになる"
+        },
+        {
+          "en": "While ... are desirable, strict ... could harm ...",
+          "ja": "〜は望ましいものの、厳格な…は〜を損ねかねない"
+        },
+        {
+          "en": "rather than imposing ..., policymakers should ...",
+          "ja": "〜を課すのではなく、政策立案者は…すべきである"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Mark, did the forestry office approve our permit to test the mapping drone in Cedar Valley this weekend?",
+            "ja": "マーク、林務局は今週末シーダー渓谷でマッピングドローンを試験飛行する許可を出してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They approved the flight zone, but they pushed the window back to next Tuesday because a trail-clearing crew is working near the ridge on Saturday.",
+            "ja": "飛行区域は承認されたけど、土曜日に尾根の近くで登山道整備班が作業しているから、枠を来週の火曜日にずらされたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's actually a relief. Our battery supplier just emailed to say the spare packs won't arrive until Monday afternoon.",
+            "ja": "実はそれで助かったわ。バッテリー業者から予備パックが月曜の午後まで届かないって今メールが来たところなの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Perfect timing, then. Let's use Saturday to recalibrate the camera sensors in the lab instead.",
+            "ja": "じゃあちょうどよかったね。代わりに土曜日は研究室でカメラセンサーの再調整をしよう。"
+          }
+        ],
+        "question": "Why is the woman relieved about the schedule change?",
+        "question_ja": "女性はなぜ予定変更にほっとしていますか。",
+        "choices": [
+          "The trail-clearing crew offered to carry the heavy drone gear.",
+          "Extra batteries for the drone will not be delivered until Monday.",
+          "The weather forecast predicts heavy rain in Cedar Valley on Saturday.",
+          "She wanted to attend a forestry seminar on Tuesday instead."
+        ],
+        "choices_ja": [
+          "登山道整備班が重いドローン機材を運ぶと申し出てくれたから。",
+          "ドローン用の予備バッテリーが月曜日まで届かないから。",
+          "天気予報で土曜日のシーダー渓谷は大雨と予報されているから。",
+          "代わりに火曜日の林業セミナーに出席したかったから。"
+        ],
+        "answer": 2,
+        "explanation": "女性は 'the spare packs won't arrive until Monday afternoon'（予備バッテリーパックが月曜午後まで届かない）と述べており、火曜への延期に安堵している。",
+        "key_vocab": [
+          {
+            "en": "push back",
+            "ja": "（予定を）後ろ倒しにする",
+            "pos": "句動詞"
+          },
+          {
+            "en": "recalibrate",
+            "ja": "再調整する、再較正する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I just read the draft report on the city's new streetlamp proposal. Did you notice how much the amber LEDs cost upfront?",
+            "ja": "市の新しい街路灯案の報告書草稿を読んだよ。琥珀色LEDの初期費用がどれくらいかかるか気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I did, and I knew the finance committee would raise eyebrows at that figure. Still, the maintenance section shows they last twice as long as our current bulbs.",
+            "ja": "気づいたわ。財務委員会がその数字に難色を示すのも分かっていたの。それでも維持管理の章を見ると、今の電球の2倍長持ちするって書いてあるわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "True, and cutting upward glare cuts power usage by almost a third. We should move that ten-year savings table right onto page one.",
+            "ja": "確かに、上方へのまぶしさを抑えれば消費電力も約3分の1減るね。その10年間の節約試算表を1ページ目に移すべきだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good call. If council members see the payback period first, they'll be far more receptive.",
+            "ja": "いい考えね。議員が最初に投資回収期間を目にすれば、ずっと受け入れやすくなるはずよ。"
+          }
+        ],
+        "question": "What do the speakers decide to do with the draft report?",
+        "question_ja": "話し手たちは報告書の草稿をどうすることに決めましたか。",
+        "choices": [
+          "Place the long-term cost savings chart at the beginning",
+          "Remove the section about upward glare and electricity use",
+          "Ask the finance committee to fund cheaper current bulbs",
+          "Delay submitting the proposal until next fiscal year"
+        ],
+        "choices_ja": [
+          "長期的な費用節約の表を冒頭に配置する",
+          "上方へのまぶしさと電力消費に関する章を削除する",
+          "財務委員会により安価な現行電球への資金提供を頼む",
+          "提案書の提出を来会計年度まで延期する"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'move that ten-year savings table right onto page one' と提案し、女性も 'Good call' と賛成している。",
+        "key_vocab": [
+          {
+            "en": "raise eyebrows",
+            "ja": "驚かせる、難色を示させる",
+            "pos": "熟語"
+          },
+          {
+            "en": "payback period",
+            "ja": "投資回収期間",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Lin, I'm trying to narrow down my paper on sixteenth-century European printing, and I feel overwhelmed by the material.",
+            "ja": "リン教授、16世紀ヨーロッパの印刷術についての論文テーマを絞り込もうとしているのですが、資料が多すぎて圧倒されています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's common. Trying to cover literacy, religion, and science in twelve pages usually ends up sounding superficial.",
+            "ja": "よくあることだよ。12ページで識字率、宗教、科学すべてを扱おうとすると、たいてい表面的な内容になってしまう。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I was especially fascinated by how botanical woodcuts helped physicians identify medicinal herbs accurately across different countries.",
+            "ja": "特に植物の木版画が、異なる国の医師たちが薬草を正確に識別するのにどう役立ったかにとても惹かれました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Focus squarely on that. Comparing two herbal encyclopedias from that era will give your argument real analytical depth.",
+            "ja": "まさにそこに集中しなさい。当時の薬草図鑑を2冊比較すれば、君の議論に確かな分析の深みが出るよ。"
+          }
+        ],
+        "question": "What does the professor advise the student to do?",
+        "question_ja": "教授は学生に何をするよう助言していますか。",
+        "choices": [
+          "Extend her research paper beyond twelve pages",
+          "Include additional chapters on literacy and religion",
+          "Concentrate specifically on printed botanical illustrations",
+          "Switch her topic to nineteenth-century newspaper printing"
+        ],
+        "choices_ja": [
+          "研究論文を12ページ以上に延ばすこと",
+          "識字率と宗教に関する章を追加すること",
+          "印刷された植物図版に的を絞ること",
+          "テーマを19世紀の新聞印刷に変更すること"
+        ],
+        "answer": 3,
+        "explanation": "植物木版画と薬草識別への関心に対し、教授が 'Focus squarely on that. Comparing two herbal encyclopedias...' と助言している。",
+        "key_vocab": [
+          {
+            "en": "superficial",
+            "ja": "表面的な、浅薄な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "squarely",
+            "ja": "まっすぐ、的確に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you still driving part-time for QuickDrop on weekends, Hannah?",
+            "ja": "ハンナ、今でも週末にクイックドロップのパートタイム運転手をしてるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I stopped last month. After they changed the bonus structure, I had to accept nearly every rush-hour order just to break even on gas.",
+            "ja": "先月やめたわ。ボーナス体系が変わってから、ガソリン代で収支トントンにするだけでもラッシュ時の注文をほぼ全部受けなきゃならなくなって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That sounds rough. Did you find something else to cover your tuition?",
+            "ja": "それは大変だったね。学費を賄う別の仕事は見つかった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, a local bookstore hired me to manage its online inventory fifteen hours a week. The pay is steady, and I don't wear out my car.",
+            "ja": "ええ、地元の書店が週15時間のオンライン在庫管理で雇ってくれたの。給与は安定してるし、車も傷まないわ。"
+          }
+        ],
+        "question": "Why did the woman quit working for QuickDrop?",
+        "question_ja": "女性はなぜクイックドロップの仕事を辞めましたか。",
+        "choices": [
+          "Her car broke down permanently during rush hour.",
+          "She wanted to work longer hours on weekday mornings.",
+          "The local bookstore offered her a full-time management contract.",
+          "New bonus rules made it hard to earn enough after fuel expenses."
+        ],
+        "choices_ja": [
+          "ラッシュ時に車が完全に故障したから。",
+          "平日の午前中にもっと長時間働きたかったから。",
+          "地元の書店から正社員の管理職契約を提示されたから。",
+          "新しいボーナス規定により燃料費を差し引いて十分稼ぐのが難しくなったから。"
+        ],
+        "answer": 4,
+        "explanation": "女性は 'After they changed the bonus structure, I had to accept nearly every rush-hour order just to break even on gas.' と述べている。",
+        "key_vocab": [
+          {
+            "en": "break even",
+            "ja": "収支トントンになる",
+            "pos": "熟語"
+          },
+          {
+            "en": "wear out",
+            "ja": "〜を消耗させる、使い古す",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I reserved the archival reading room for 2:00 p.m. to inspect the 1610 star atlas, but the door is locked.",
+            "ja": "すみません、1610年の星図を閲覧するために午後2時に貴重書閲覧室を予約したのですが、ドアに鍵がかかっています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check the log—ah, Ms. Sato? Our humidity control unit in Room 3B started acting up around noon, so we relocated afternoon appointments to the West Wing Seminar Room.",
+            "ja": "記録を確認しますね……ああ、サトウ様ですね。3B室の湿度管理装置が正午頃から不調になりまして、午後の予約は西棟セミナー室へ移しました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, I'm glad the atlas wasn't damaged. Do I need to submit a new request slip?",
+            "ja": "ああ、星図が無事でよかったです。新しい閲覧申請書を出し直す必要がありますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No need. The curator already brought your volume over there, so you can head straight up to the second floor.",
+            "ja": "不要です。学芸員がすでにそちらへ資料を運んでおりますので、そのまま2階へお上がりください。"
+          }
+        ],
+        "question": "Why was the woman's reading appointment moved?",
+        "question_ja": "女性の閲覧予約はなぜ移動されましたか。",
+        "choices": [
+          "The climate equipment in the original room malfunctioned.",
+          "Another scholar requested the star atlas earlier in the day.",
+          "The woman submitted her request slip to the wrong wing.",
+          "The curator needed to repair damaged pages in the atlas."
+        ],
+        "choices_ja": [
+          "元の部屋の空調・湿度設備が不調になったから。",
+          "別の研究者がその日の早い時間に星図を申請したから。",
+          "女性が閲覧申請書を間違った棟に提出したから。",
+          "学芸員が星図の破損ページを修復する必要があったから。"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'Our humidity control unit in Room 3B started acting up around noon'（3B室の湿度管理装置が不調になった）と説明している。",
+        "key_vocab": [
+          {
+            "en": "act up",
+            "ja": "（機械などが）調子が悪くなる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "curator",
+            "ja": "学芸員、館長",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Sarah, our volunteer turnout for the neighborhood tree-planting day looks pretty slim—only eleven people signed up so far.",
+            "ja": "サラ、地域の植樹デーのボランティア参加予定がかなり少ないよ。今のところ11人しか登録していない。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, we only posted flyers at the community center, and most young families barely go in there during the week.",
+            "ja": "だってコミュニティセンターにしかチラシを貼ってないし、若い家族のほとんどは平日にそこへ行かないもの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Should we postpone the event until next month?",
+            "ja": "イベントを来月まで延期すべきかな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No, the saplings will dry out if we wait. Let's ask the two local elementary schools to share our signup link in their Friday parent newsletters.",
+            "ja": "だめ、待ったら苗木が枯れちゃうわ。地元の小学校2校に、金曜日の保護者向けお便りで申込リンクを共有してもらえるか頼んでみましょう。"
+          }
+        ],
+        "question": "What does the woman suggest doing to increase volunteer numbers?",
+        "question_ja": "女性はボランティア数を増やすために何をするよう提案していますか。",
+        "choices": [
+          "Postponing the planting day until next month",
+          "Distributing the registration link through local schools",
+          "Printing additional flyers for the community center",
+          "Buying hardier saplings from a commercial nursery"
+        ],
+        "choices_ja": [
+          "植樹デーを来月まで延期すること",
+          "地元の学校を通じて登録リンクを配布してもらうこと",
+          "コミュニティセンター用にチラシを追加印刷すること",
+          "商業苗木園からより丈夫な苗木を購入すること"
+        ],
+        "answer": 2,
+        "explanation": "女性は 'ask the two local elementary schools to share our signup link in their Friday parent newsletters' と提案している。",
+        "key_vocab": [
+          {
+            "en": "turnout",
+            "ja": "参加者数、投票率",
+            "pos": "名詞"
+          },
+          {
+            "en": "slim",
+            "ja": "（数や見込みが）少ない、乏しい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed how few fireflies we saw along the creek this June compared to five years ago?",
+            "ja": "5年前と比べて、今年の6月は小川沿いでホタルをほとんど見かけなかったのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, I thought maybe the dry spring reduced their population.",
+            "ja": "うん、春の乾燥で数が減ったのかなと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Partly, maybe, but the naturalist at the park said the floodlights from the new parking garage across the road interfere with their mating flashes.",
+            "ja": "一部はそうかもしれないけど、公園の自然解説員によると、道路向かいの新しい立体駐車場の投光器が繁殖時の発光信号を妨害しているんだって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Makes sense. Maybe the neighborhood association can ask the garage owners to install downward shields.",
+            "ja": "なるほどね。町内会から駐車場の所有者に下向きの遮光カバーを付けてもらえるか頼めるかもね。"
+          }
+        ],
+        "question": "According to the park naturalist, what is affecting the fireflies?",
+        "question_ja": "公園の自然解説員によると、ホタルに影響を与えているのは何ですか。",
+        "choices": [
+          "Water pollution draining from the nearby road",
+          "Unusually cold temperatures throughout June",
+          "Bright lights shining from a newly built parking structure",
+          "Visitors catching insects along the creek at night"
+        ],
+        "choices_ja": [
+          "近くの道路から流れ込む水質汚染",
+          "6月を通じての異常な低温",
+          "新設された立体駐車場から差し込む強い光",
+          "夜間に小川沿いで昆虫を捕まえる訪問者"
+        ],
+        "answer": 3,
+        "explanation": "女性の 'the floodlights from the new parking garage across the road interfere with their mating flashes' が直接の根拠。",
+        "key_vocab": [
+          {
+            "en": "floodlight",
+            "ja": "投光器、強い照明",
+            "pos": "名詞"
+          },
+          {
+            "en": "interfere with",
+            "ja": "〜を妨害する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, did the client approve our revised freelance contract for the translation project?",
+            "ja": "エレナ、翻訳プロジェクトの修正版フリーランス契約書はクライアントの承認が下りた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They agreed to our higher per-word rate right away, which surprised me. The sticking point was the payment deadline—they want sixty days instead of thirty.",
+            "ja": "単語単価の引き上げはすぐに合意してくれたの、意外だったわ。引っかかっているのは支払期限で、30日ではなく60日を希望しているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sixty days is tough when we have to pay two editors upfront. Did you propose a compromise?",
+            "ja": "編集者2人に前払いしなきゃいけないのに60日は厳しいね。妥協案は出した？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I asked for half upon delivery and the remainder within forty-five days. I'm waiting for their accounting team to sign off.",
+            "ja": "納品時に半額、残りを45日以内でと頼んだわ。先方の経理部門の承認待ちなの。"
+          }
+        ],
+        "question": "What issue still needs to be resolved with the client?",
+        "question_ja": "クライアントとの間でまだ解決が必要な問題は何ですか。",
+        "choices": [
+          "The per-word translation rate for the project",
+          "The number of editors assigned to the manuscript",
+          "The final delivery date of the translated text",
+          "The schedule for receiving payment from the client"
+        ],
+        "choices_ja": [
+          "プロジェクトの1語あたり翻訳単価",
+          "原稿に割り当てる編集者の人数",
+          "翻訳テキストの最終納品日",
+          "クライアントからの支払い受け取りスケジュール"
+        ],
+        "answer": 4,
+        "explanation": "単語単価は合意済みで、'The sticking point was the payment deadline'（引っかかっているのは支払期限）であり、現在その妥協案の承認待ちである。",
+        "key_vocab": [
+          {
+            "en": "sticking point",
+            "ja": "（交渉の）難点、行き詰まりの原因",
+            "pos": "名詞"
+          },
+          {
+            "en": "sign off",
+            "ja": "最終承認する",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, how did the community consultation on the hillside reforestation go last night?",
+            "ja": "ケンジ、昨夜の丘陵地再植林に関する住民説明会はどうだった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Better than expected. At first, several orchard owners worried that tall pines would block afternoon sunlight from their apple trees.",
+            "ja": "予想以上によかったよ。最初は果樹園の所有者数人が、背の高い松がリンゴの木への午後の日差しを遮るんじゃないかと心配していたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "How did you address that?",
+            "ja": "それにどう対応したの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We showed them the revised planting map with low native shrubs along the southern border. Once they saw the shade simulation, everyone backed the plan.",
+            "ja": "南側の境界沿いに背の低い在来低木を配置した修正植栽図を見せたんだ。日照シミュレーションを見たら、全員が計画を支持してくれたよ。"
+          }
+        ],
+        "question": "What persuaded the orchard owners to support the planting plan?",
+        "question_ja": "果樹園の所有者たちが植林計画を支持する決め手となったのは何ですか。",
+        "choices": [
+          "Adjusting the southern edge to use shorter native bushes",
+          "Offering financial compensation for any lost apple harvest",
+          "Moving the entire reforestation site to another valley",
+          "Agreeing to plant apple trees instead of forest species"
+        ],
+        "choices_ja": [
+          "南側の境界をより背の低い在来低木に変更したこと",
+          "リンゴ収穫減に対する金銭的補償を提示したこと",
+          "植林地全体を別の渓谷へ移したこと",
+          "森林樹種の代わりにリンゴの木を植えることに合意したこと"
+        ],
+        "answer": 1,
+        "explanation": "男性が 'revised planting map with low native shrubs along the southern border' と日照シミュレーションを示したことで全員が支持した。",
+        "key_vocab": [
+          {
+            "en": "consultation",
+            "ja": "協議、意見聴取会",
+            "pos": "名詞"
+          },
+          {
+            "en": "back",
+            "ja": "（計画などを）支持する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I thought the city museum's special exhibit on Gutenberg's press closed this Sunday.",
+            "ja": "市立博物館のグーテンベルク印刷機特別展は今週日曜で終わりだと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It was supposed to, but weekend ticket sales were so strong that the board extended it for three more weeks.",
+            "ja": "その予定だったんだけど、週末のチケット売れ行きがとても好調だったから、理事会がさらに3週間延長したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, great! I was worried I'd miss the live letterpress demonstration.",
+            "ja": "おお、よかった！活版印刷の実演を見逃すんじゃないかと心配していたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Just keep in mind that the master printer who runs the press is only scheduled through next Wednesday; after that, it's just the display cases.",
+            "ja": "ただ、印刷機を動かす熟練印刷工は来週の水曜までの予定だから気をつけてね。それ以降は展示ケースだけになるわ。"
+          }
+        ],
+        "question": "What does the woman warn the man about?",
+        "question_ja": "女性は男性に何について注意を促していますか。",
+        "choices": [
+          "Weekend tickets are already sold out for the rest of the month.",
+          "The live printing demonstrations will end before the exhibit closes.",
+          "The museum board may shorten the exhibit by three weeks.",
+          "Photography is prohibited near the letterpress display cases."
+        ],
+        "choices_ja": [
+          "今月残りの週末チケットはすでに完売していること。",
+          "活版印刷の実演は特別展の閉幕より前に終わること。",
+          "博物館理事会が特別展を3週間短縮する可能性があること。",
+          "活版印刷の展示ケース付近では写真撮影が禁止されていること。"
+        ],
+        "answer": 2,
+        "explanation": "特別展は3週間延長されたが、熟練印刷工による実演は来週水曜まで（after that, it's just the display cases）と女性が注意している。",
+        "key_vocab": [
+          {
+            "en": "letterpress",
+            "ja": "活版印刷",
+            "pos": "名詞"
+          },
+          {
+            "en": "be supposed to",
+            "ja": "〜する予定だった",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Tom, have you had a chance to look at the portable benefits proposal that the union circulated?",
+            "ja": "トム、組合が回覧したポータブル給付の提案書に目を通す時間はあった？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I skimmed it over lunch. The idea of letting gig workers carry health credits across multiple apps makes total sense.",
+            "ja": "昼食中にざっと読んだよ。ギグ労働者が複数のアプリ間で医療クレジットを持ち運べる仕組みは完全に理にかなっているね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I agree, though I'm skeptical about whether smaller local delivery startups can afford the administrative software required to track every hour.",
+            "ja": "同感よ。ただ、小規模な地域配達スタートアップが全稼働時間を追跡する管理ソフトの費用を負担できるかは懐疑的なの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, page nine mentions a shared public clearinghouse run by the labor ministry so smaller firms wouldn't have to build their own system.",
+            "ja": "実は9ページに、中小企業が自前でシステムを作らなくて済むよう、労働省が運営する共同公的清算機関のことが書いてあるよ。"
+          }
+        ],
+        "question": "How does the proposal address the woman's concern?",
+        "question_ja": "提案書は女性の懸念にどのように対応していますか。",
+        "choices": [
+          "By exempting small startups from contributing any health credits",
+          "By requiring workers to track their own hours on paper forms",
+          "By providing a government-operated central tracking platform",
+          "By merging local delivery startups into a single national app"
+        ],
+        "choices_ja": [
+          "小規模スタートアップに医療クレジット拠出を免除することによって",
+          "労働者自身に紙の用紙で稼働時間を記録させることによって",
+          "政府運営の中央追跡プラットフォームを提供することによって",
+          "地域の配達スタートアップを単一の全国アプリに統合することによって"
+        ],
+        "answer": 3,
+        "explanation": "女性の「小規模企業は管理ソフトを賄えないのでは」という懸念に対し、男性が 'a shared public clearinghouse run by the labor ministry'（労働省が運営する共同公的清算機関）があると答えている。",
+        "key_vocab": [
+          {
+            "en": "skeptical",
+            "ja": "懐疑的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "clearinghouse",
+            "ja": "（情報・決済の）中央処理機関",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you get good shots of the meteor shower from Pine Ridge Observatory last night?",
+            "ja": "昨夜パインリッジ天文台から流星群のいい写真は撮れた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not really. The sky was cloudless, which I was thrilled about, but a highway construction crew set up temporary spotlights two miles below the ridge.",
+            "ja": "あまりうまくいかなかったわ。雲一つない空で大喜びしていたのに、尾根から2マイル下の高速道路工事班が仮設スポットライトを設置していて。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh no—that must have washed out the fainter meteors.",
+            "ja": "うわあ、それで暗い流星がかき消されちゃったんだね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Completely. Next month I'm driving thirty minutes farther west into the state forest where there's a ridge blocking the valley glow.",
+            "ja": "完全にね。来月はさらに西へ30分走って、渓谷の光を尾根が遮ってくれる州立森林公園まで行くつもりよ。"
+          }
+        ],
+        "question": "Why was the woman disappointed with her photography trip?",
+        "question_ja": "女性はなぜ写真撮影の遠出に失望しましたか。",
+        "choices": [
+          "Thick clouds rolled in shortly after midnight.",
+          "The road to Pine Ridge Observatory was closed for construction.",
+          "Her camera tripod failed in the cold mountain air.",
+          "Temporary roadwork lighting ruined the darkness of the night sky."
+        ],
+        "choices_ja": [
+          "真夜中過ぎに厚い雲が広がってきたから。",
+          "パインリッジ天文台への道路が工事で通行止めだったから。",
+          "冷たい山の空気の中でカメラの三脚が故障したから。",
+          "仮設の道路工事照明が夜空の暗さを台無しにしたから。"
+        ],
+        "answer": 4,
+        "explanation": "空は快晴だったが 'a highway construction crew set up temporary spotlights two miles below the ridge' により暗い流星がかき消されたと述べている。",
+        "key_vocab": [
+          {
+            "en": "wash out",
+            "ja": "（光などが色・像を）かき消す、白飛びさせる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "faint",
+            "ja": "かすかな、暗い",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "The Svalbard Global Seed Vault",
+        "speaker_gender": "female",
+        "passage": "Deep inside a frozen sandstone mountain on a remote Norwegian Arctic island sits the Svalbard Global Seed Vault. Opened in 2008, the facility functions as an emergency backup for more than a thousand regional gene banks worldwide. Because wars, equipment failures, or extreme weather can wipe out local seed collections, national institutions deposit duplicate samples of staple crops such as wheat, rice, and sorghum in Svalbard's permafrost-cooled chambers, kept at minus eighteen degrees Celsius. Crucially, the vault operates like a safe-deposit box: Norway owns the building, yet depositing countries retain sole legal ownership of their seeds. In 2015, when conflict disrupted an agricultural research center in Syria, scientists successfully withdrew backup grains from Svalbard to rebuild breeding programs in neighboring Lebanon and Morocco.",
+        "passage_ja": "ノルウェー北極圏の辺鄙な島にある凍てついた砂岩の山の奥深くに、スヴァールバル世界種子貯蔵庫がある。2008年に開設されたこの施設は、世界中の1,000以上の地域ジーンバンクの緊急バックアップとして機能している。戦争、設備の故障、異常気象によって地域の種子コレクションが失われる恐れがあるため、各国の機関は小麦、米、ソルガムといった主要作物の複製サンプルを、永久凍土で冷却され摂氏マイナス18度に保たれたスヴァールバルの保管庫に預託している。重要な点として、この貯蔵庫は貸金庫のように運営されている。建物はノルウェーが所有するが、預託国が自国の種子に対する独占的な法的所有権を保持するのだ。2015年に紛争でシリアの農業研究センターが機能不全に陥った際、科学者たちはスヴァールバルからバックアップ種子を無事に引き出し、隣国のレバノンとモロッコで育種計画を再建した。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Who holds legal ownership of the seeds stored in the Svalbard vault?",
+            "question_ja": "スヴァールバル貯蔵庫に保管されている種子の法的所有権は誰が持っていますか。",
+            "choices": [
+              "The institutions or countries that deposited them",
+              "The Norwegian government that built the facility",
+              "A private consortium of European seed companies",
+              "The United Nations agricultural committee"
+            ],
+            "choices_ja": [
+              "それらを預託した機関または国",
+              "施設を建設したノルウェー政府",
+              "ヨーロッパの種子企業の民間コンソーシアム",
+              "国連の農業委員会"
+            ],
+            "answer": 1,
+            "explanation": "'Norway owns the building, yet depositing countries retain sole legal ownership of their seeds.' と明言されている。",
+            "key_vocab": [
+              {
+                "en": "permafrost",
+                "ja": "永久凍土",
+                "pos": "名詞"
+              },
+              {
+                "en": "retain",
+                "ja": "保持する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "Why is the 2015 Syria case mentioned?",
+            "question_ja": "2015年のシリアの事例が言及されているのはなぜですか。",
+            "choices": [
+              "To show that permafrost cooling failed during warm Arctic winters",
+              "To demonstrate that the vault has already fulfilled its backup role",
+              "To explain why Norway stopped accepting wheat samples",
+              "To highlight a dispute over legal seed ownership"
+            ],
+            "choices_ja": [
+              "北極の暖冬時に永久凍土冷却が機能しなかったことを示すため",
+              "貯蔵庫がすでにバックアップとしての役割を果たしたことを実証するため",
+              "ノルウェーが小麦サンプルの受け入れを停止した理由を説明するため",
+              "種子の法的所有権をめぐる紛争を強調するため"
+            ],
+            "answer": 2,
+            "explanation": "紛争でシリアの研究センターが影響を受けた際、スヴァールバルからバックアップ種子を引き出して育種計画を再建できた成功例として挙げられている。",
+            "key_vocab": [
+              {
+                "en": "withdraw",
+                "ja": "引き出す",
+                "pos": "動詞"
+              },
+              {
+                "en": "breeding program",
+                "ja": "育種計画",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Movable Metal Type in Medieval Korea",
+        "speaker_gender": "male",
+        "passage": "While textbooks often treat fifteenth-century Germany as the birthplace of movable metal printing, Korean artisans had pioneered bronze movable type more than two centuries earlier. During the Goryeo Dynasty, scholars sought a durable way to reproduce Buddhist scriptures and government records after repeated invasions destroyed precious wooden printing blocks. Casting individual characters in bronze required enormous upfront skill, yet metal letters resisted warping and could be rearranged repeatedly for new texts. The oldest surviving book printed with movable metal type, an anthology of Zen teachings known as *Jikji*, was produced in Cheongju in 1377—roughly seventy years before Gutenberg's Bible. Because classical Chinese script used by Korean scholars contained tens of thousands of distinct characters, however, movable type never completely displaced carved woodblocks for high-volume editions in East Asia.",
+        "passage_ja": "教科書では15世紀のドイツが金属活版印刷の発祥地として扱われることが多いが、朝鮮半島の職人はそれより2世紀以上も前に青銅の金属活字を先駆的に開発していた。高麗王朝時代、相次ぐ侵攻で貴重な木版が焼失した後、学者たちは仏典や行政記録を複製する耐久性のある方法を求めた。青銅で一文字ずつ鋳造するには莫大な初期技術が必要だったが、金属活字は反りに強く、新しい書物のために何度も組み直すことができた。金属活字で印刷された現存最古の書物『直指』として知られる禅の教えのアンソロジーは、グーテンベルク聖書よりおよそ70年早い1377年に清州で制作された。しかし、当時の学者が用いた漢文には数万もの異なる文字があったため、東アジアでは大量印刷において金属活字が木版印刷を完全に置き換えることはなかった。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What motivated Goryeo scholars to develop bronze movable type?",
+            "question_ja": "高麗の学者たちが青銅活字を開発する動機となったのは何ですか。",
+            "choices": [
+              "A severe shortage of paper mills across the Korean peninsula",
+              "Competition with European merchants importing Latin books",
+              "The loss of wooden printing blocks during military invasions",
+              "A royal decree banning the carving of wooden scriptures"
+            ],
+            "choices_ja": [
+              "朝鮮半島全体での深刻な製紙工場不足",
+              "ラテン語書籍を輸入するヨーロッパ商人との競争",
+              "軍事侵攻による木版の喪失",
+              "木版での経典彫刻を禁じる勅令"
+            ],
+            "answer": 3,
+            "explanation": "'after repeated invasions destroyed precious wooden printing blocks' が直接の動機として述べられている。",
+            "key_vocab": [
+              {
+                "en": "scripture",
+                "ja": "経典、聖典",
+                "pos": "名詞"
+              },
+              {
+                "en": "warp",
+                "ja": "反る、ゆがむ",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "Why did carved woodblocks remain widely used in East Asia for large print runs?",
+            "question_ja": "東アジアの大量印刷で木版印刷が広く使われ続けたのはなぜですか。",
+            "choices": [
+              "Bronze characters melted easily in humid summer climates.",
+              "Metal type was banned outside Cheongju monasteries.",
+              "Woodblocks produced sharper lines than bronze letters.",
+              "The writing system required tens of thousands of separate characters."
+            ],
+            "choices_ja": [
+              "湿度の高い夏の気候で青銅活字が溶けやすかったから。",
+              "金属活字は清州の寺院以外では禁止されていたから。",
+              "木版の方が青銅活字より鮮明な線を出せたから。",
+              "文字体系が数万種類もの個別の文字を必要としたから。"
+            ],
+            "answer": 4,
+            "explanation": "'Because classical Chinese script used by Korean scholars contained tens of thousands of distinct characters' が理由。",
+            "key_vocab": [
+              {
+                "en": "anthology",
+                "ja": "選集、アンソロジー",
+                "pos": "名詞"
+              },
+              {
+                "en": "displace",
+                "ja": "〜に取って代わる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Worker-Owned Platform Cooperatives",
+        "speaker_gender": "female",
+        "passage": "Frustrated by high commission fees and unpredictable pay cuts on mainstream gig apps, groups of couriers, cleaners, and taxi drivers in several cities have launched platform cooperatives. Unlike venture-backed tech companies that answer primarily to outside shareholders, a platform cooperative is jointly owned and democratically governed by the people who perform the work. Members vote on commission rates, transparent dispatch rules, and how annual surpluses are reinvested into shared health funds or bike repair stipends. In Barcelona and Berlin, cooperative bike-courier collectives have partnered with local bakeries and pharmacies seeking ethical delivery options. Even so, scaling up remains difficult. Without massive venture capital to subsidize customer discounts or splashy advertising campaigns, cooperatives often struggle to match the instant brand recognition of global apps.",
+        "passage_ja": "大手ギグアプリの高い手数料や予測不能な報酬引き下げに不満を抱き、いくつかの都市で配達員、清掃員、タクシー運転手のグループが「プラットフォーム協同組合」を立ち上げている。主に外部株主に応えるベンチャー出資のテクノロジー企業とは異なり、プラットフォーム協同組合は実際に働く人々によって共同所有され民主的に運営される。組合員は手数料率、透明な配車ルール、そして年間剰余金を共同医療基金や自転車修理手当にどう再投資するかを投票で決める。バルセロナやベルリンでは、協同組合型の自転車配達集団が倫理的な配送手段を求める地元のパン屋や薬局と提携している。それでも規模拡大は依然として難しい。顧客割引や派手な広告キャンペーンを補助する巨額のベンチャー資金がないため、協同組合は世界的大手アプリの即座のブランド認知度に太刀打ちするのに苦労することが多い。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How is a platform cooperative governed differently from a typical gig company?",
+            "question_ja": "プラットフォーム協同組合の運営は一般的なギグ企業とどう異なりますか。",
+            "choices": [
+              "Workers themselves own the platform and vote on key policies.",
+              "Municipal mayors appoint its board of directors every year.",
+              "Customers decide commission rates through an online poll.",
+              "Outside venture investors guarantee fixed hourly wages."
+            ],
+            "choices_ja": [
+              "労働者自身がプラットフォームを所有し重要方針に投票する。",
+              "市長が毎年理事会を任命する。",
+              "顧客がオンライン投票で手数料率を決定する。",
+              "外部のベンチャー投資家が固定時給を保証する。"
+            ],
+            "answer": 1,
+            "explanation": "'jointly owned and democratically governed by the people who perform the work. Members vote on commission rates, transparent dispatch rules...' が根拠。",
+            "key_vocab": [
+              {
+                "en": "cooperative",
+                "ja": "協同組合",
+                "pos": "名詞"
+              },
+              {
+                "en": "stipend",
+                "ja": "手当、給付金",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What major obstacle do platform cooperatives face when trying to expand?",
+            "question_ja": "プラットフォーム協同組合が拡大しようとする際に直面する大きな障壁は何ですか。",
+            "choices": [
+              "Local bakeries and pharmacies refuse to work with bike couriers.",
+              "They lack large external funding for marketing and customer subsidies.",
+              "European cities prohibit workers from owning digital software.",
+              "Members frequently vote to eliminate transparent dispatch rules."
+            ],
+            "choices_ja": [
+              "地元のパン屋や薬局が自転車配達員との協働を拒むこと。",
+              "マーケティングや顧客向け割引に充てる多額の外部資金が不足していること。",
+              "ヨーロッパの都市が労働者によるデジタルソフト所有を禁じていること。",
+              "組合員が透明な配車ルールの廃止を頻繁に可決すること。"
+            ],
+            "answer": 2,
+            "explanation": "'Without massive venture capital to subsidize customer discounts or splashy advertising campaigns, cooperatives often struggle...' が根拠。",
+            "key_vocab": [
+              {
+                "en": "subsidize",
+                "ja": "補助金を出して安くする、助成する",
+                "pos": "動詞"
+              },
+              {
+                "en": "splashy",
+                "ja": "派手な、人目を引く",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Restoring Peatlands for Carbon Storage",
+        "speaker_gender": "male",
+        "passage": "When people picture carbon-storing landscapes, towering tropical rainforests usually come to mind first. Yet humble peatlands—waterlogged bogs and marshes covering just three percent of Earth's land surface—actually store twice as much carbon as all the world's forests combined. Over millennia, acidic, oxygen-poor water slows the decay of dead mosses, locking organic carbon underground. Unfortunately, for generations, landowners drained vast peatlands to create farmland, pastures, and commercial timber plantations. Once exposed to air, dry peat decomposes rapidly and releases massive volumes of carbon dioxide, while becoming dangerously prone to smoldering underground fires. Across Scotland and Indonesia, restoration teams are now blocking old drainage ditches to raise water tables again, reviving native sphagnum moss and turning damaged bogs back into reliable carbon sinks.",
+        "passage_ja": "炭素を貯蔵する景観を思い浮かべるとき、通常はそびえ立つ熱帯雨林が真っ先に頭に浮かぶ。しかし、地表のわずか3％を占めるにすぎない地味な泥炭地――水に浸かった湿原や沼地――は、実は世界中の全森林を合わせた2倍もの炭素を貯蔵している。何千年もの間、酸性で酸素の乏しい水が枯れたコケの分解を遅らせ、有機炭素を地下に閉じ込めてきたのだ。残念ながら何世代にもわたり、土地所有者は農地や牧草地、商業林を作るために広大な泥炭地を排水してきた。空気にさらされると乾燥した泥炭は急速に分解して大量の二酸化炭素を放出するとともに、くすぶり続ける地中火災を起こしやすい危険な状態になる。スコットランドやインドネシアでは現在、再生チームが古い排水溝をせき止めて地下水位を再び上げ、在来のミズゴケを復活させて荒廃した湿原を信頼できる炭素吸収源へと戻しつつある。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why are intact peatlands able to store such large amounts of carbon?",
+            "question_ja": "手つかずの泥炭地がこれほど大量の炭素を貯蔵できるのはなぜですか。",
+            "choices": [
+              "Fast-growing timber trees cover most peatland surfaces.",
+              "Peatlands occupy more than half of Earth's total land area.",
+              "Waterlogged, low-oxygen conditions prevent dead plants from fully decaying.",
+              "High underground temperatures fuse moss into solid limestone."
+            ],
+            "choices_ja": [
+              "成長の早い商業用樹木が泥炭地の大部分を覆っているから。",
+              "泥炭地が地球の総陸地面積の半分以上を占めているから。",
+              "水浸しで低酸素の状態が枯れた植物の完全分解を防ぐから。",
+              "高い地中温度がコケを硬い石灰岩に変えるから。"
+            ],
+            "answer": 3,
+            "explanation": "'acidic, oxygen-poor water slows the decay of dead mosses, locking organic carbon underground.' が直接の理由。",
+            "key_vocab": [
+              {
+                "en": "waterlogged",
+                "ja": "水浸しの、飽水した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "carbon sink",
+                "ja": "炭素吸収源",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How are restoration teams reviving damaged peatlands?",
+            "question_ja": "再生チームは荒廃した泥炭地をどのように復活させていますか。",
+            "choices": [
+              "By digging deeper channels to drain excess rainwater",
+              "By replacing native mosses with drought-resistant crops",
+              "By burning dry surface layers in controlled winter fires",
+              "By blocking drainage ditches to restore high water levels"
+            ],
+            "choices_ja": [
+              "余分な雨水を排出するためにより深い水路を掘ることによって",
+              "在来コケを耐乾性作物に置き換えることによって",
+              "制御された冬の野焼きで乾燥表層を燃やすことによって",
+              "排水溝をせき止めて高い地下水位を取り戻すことによって"
+            ],
+            "answer": 4,
+            "explanation": "'blocking old drainage ditches to raise water tables again, reviving native sphagnum moss' と明記されている。",
+            "key_vocab": [
+              {
+                "en": "smoldering",
+                "ja": "くすぶる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "water table",
+                "ja": "地下水面",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Acoustic Monitoring in Tropical Forests",
+        "speaker_gender": "female",
+        "passage": "Measuring whether a replanted forest is genuinely recovering its biodiversity used to require teams of specialists hiking dense trails for weeks to count elusive birds and amphibians. Today, conservationists increasingly rely on ecoacoustics—attaching rugged, solar-powered audio recorders to tree trunks to capture the forest soundscape around the clock. Healthy old-growth woodlands produce a layered symphony in which insects, frogs, and songbirds occupy distinct frequency bands without drowning one another out. Degraded or newly planted sites, by contrast, sound sparse and monotonous. Using machine-learning software trained on thousands of verified calls, researchers can now automatically track returning endangered species across vast reserves at a fraction of the previous cost. The same microphones also alert rangers in near real time when chainsaws or illegal logging trucks enter protected zones.",
+        "passage_ja": "再植林された森林が本当に生物多様性を回復しているかどうかを測るには、かつては専門家のチームが何週間も鬱蒼とした小道を歩いて姿を見せにくい鳥や両生類を数える必要があった。今日、自然保護専門家はエコ・アコースティクス（生態音響学）――頑丈な太陽光発電式録音機を木の幹に取り付け、24時間体制で森の音景を収録する手法――への依存を強めている。健全な原生林は、昆虫、カエル、鳴禽類が互いの声をかき消すことなく別々の周波数帯を占める重層的な交響曲を生み出す。対照的に、荒廃地や植林直後の場所は音がまばらで単調である。検証済みの数千件の鳴き声で訓練された機械学習ソフトを使えば、研究者は広大な保護区全体で絶滅危惧種の帰還を従来の何分の一かのコストで自動追跡できる。同じマイクは、チェーンソーや違法伐採トラックが保護区に侵入した際にもほぼリアルタイムで監視員へ警報を送る。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "How does the soundscape of a healthy mature forest differ from that of a degraded site?",
+            "question_ja": "健全な成熟林の音景は荒廃地とどのように異なりますか。",
+            "choices": [
+              "Multiple species fill separate acoustic frequency bands cleanly.",
+              "Birds sing at much louder volumes to drown out insects.",
+              "Only nocturnal amphibians make audible calls after sunset.",
+              "Wind noise dominates the recordings throughout the day."
+            ],
+            "choices_ja": [
+              "複数の種が別々の音響周波数帯をきれいに埋めている。",
+              "鳥が昆虫の声をかき消すためにずっと大きな音量で鳴く。",
+              "日没後は夜行性の両生類だけが聞こえる鳴き声を出す。",
+              "一日中風の音が録音の大部分を占める。"
+            ],
+            "answer": 1,
+            "explanation": "'insects, frogs, and songbirds occupy distinct frequency bands without drowning one another out' が正解の根拠。",
+            "key_vocab": [
+              {
+                "en": "soundscape",
+                "ja": "音景、音の環境",
+                "pos": "名詞"
+              },
+              {
+                "en": "elusive",
+                "ja": "捉えにくい、姿を見せにくい",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What secondary benefit do the forest audio recorders provide?",
+            "question_ja": "森林録音機がもたらす副次的な利点は何ですか。",
+            "choices": [
+              "They broadcast recorded calls to attract migratory songbirds.",
+              "They help rangers detect unauthorized logging activity quickly.",
+              "They measure soil moisture around newly planted saplings.",
+              "They generate surplus solar power for nearby villages."
+            ],
+            "choices_ja": [
+              "録音した鳴き声を流して渡り鳥を呼び寄せること。",
+              "監視員が無許可の伐採活動を迅速に検知するのを助けること。",
+              "新しく植えた苗木周辺の土壌水分を測定すること。",
+              "近隣の村のために余剰太陽光電力を発電すること。"
+            ],
+            "answer": 2,
+            "explanation": "'alert rangers in near real time when chainsaws or illegal logging trucks enter protected zones' とある。",
+            "key_vocab": [
+              {
+                "en": "monotonous",
+                "ja": "単調な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "illegal logging",
+                "ja": "違法伐採",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Dark-Sky Reserves and Astrotourism",
+        "speaker_gender": "male",
+        "passage": "For rural towns struggling with shrinking populations and declining agricultural income, an unexpected economic lifeline has emerged overhead: genuinely dark night skies. International Dark-Sky Reserves are certified regions where local governments and residents commit to strict outdoor lighting controls so that the Milky Way remains vividly visible to the naked eye. Far from hurting local businesses, certification has fueled a booming niche known as astrotourism. Visitors from light-polluted megacities book multi-night stays in off-peak winter months—when skies are clearest and longest—attending guided telescope tours, night-sky photography workshops, and cultural storytelling sessions. In Chile's Elqui Valley and New Zealand's Aoraki Mackenzie Basin, stargazing hospitality has generated year-round employment for guides and guesthouses while giving communities a strong financial motive to keep skyglow at bay.",
+        "passage_ja": "人口減少と農業収入の落ち込みに苦しむ地方の町にとって、頭上に思いがけない経済の命綱が現れている。真に暗い夜空である。国際ダークスカイ保護区（星空保護区）は、肉眼で天の川が鮮やかに見えるよう自治体と住民が厳格な屋外照明管理に取り組む認定地域だ。地域ビジネスを損なうどころか、認定は「アストロツーリズム（星空観光）」として知られる活況のニッチ市場を生み出した。光害の激しい大都市からの訪問者は、空が最も澄んで夜が長いオフシーズンの冬期に連泊予約を入れ、ガイド付き望遠鏡ツアー、星空写真ワークショップ、文化的な語り部イベントに参加する。チリのエルキ渓谷やニュージーランドのアオラキ・マッケンジー盆地では、星空観光のホスピタリティ産業がガイドや宿に年間を通じた雇用をもたらし、地域社会に光害を抑え続ける強い経済的動機を与えている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "Why is astrotourism particularly helpful for rural economies in winter?",
+            "question_ja": "アストロツーリズムが冬期の地方経済にとって特に有益なのはなぜですか。",
+            "choices": [
+              "Winter festivals exempt towns from dark-sky lighting rules.",
+              "Ski resorts subsidize telescope workshops for farmers.",
+              "Clear, long winter nights attract visitors during the usual off-season.",
+              "Agricultural workers can sell surplus produce directly at observatories."
+            ],
+            "choices_ja": [
+              "冬祭りの期間中は町が星空保護の照明規則を免除されるから。",
+              "スキー場が農家のために望遠鏡ワークショップを助成するから。",
+              "澄んで長い冬の夜が通常の閑散期に訪問客を呼び込むから。",
+              "農業従事者が天文台で直接余剰農産物を販売できるから。"
+            ],
+            "answer": 3,
+            "explanation": "'book multi-night stays in off-peak winter months—when skies are clearest and longest' が直接の根拠。",
+            "key_vocab": [
+              {
+                "en": "off-peak",
+                "ja": "閑散期の、ピーク外の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "keep ... at bay",
+                "ja": "〜を寄せ付けない、抑え込む",
+                "pos": "熟語"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What long-term effect has dark-sky certification had in regions like Chile's Elqui Valley?",
+            "question_ja": "チリのエルキ渓谷のような地域で、星空保護区認定はどのような長期的効果をもたらしましたか。",
+            "choices": [
+              "It forced guesthouses to close during summer months.",
+              "It eliminated the need for agricultural production entirely.",
+              "It increased skyglow due to highway expansion.",
+              "It created steady jobs and an economic incentive to limit light pollution."
+            ],
+            "choices_ja": [
+              "夏期の間、宿泊施設を閉鎖せざるを得なくした。",
+              "農業生産の必要性を完全になくした。",
+              "高速道路拡張により空の明るみ（スカイグロー）を増やした。",
+              "安定した雇用と光害を制限する経済的動機を生み出した。"
+            ],
+            "answer": 4,
+            "explanation": "'generated year-round employment for guides and guesthouses while giving communities a strong financial motive to keep skyglow at bay.' とある。",
+            "key_vocab": [
+              {
+                "en": "lifeline",
+                "ja": "命綱",
+                "pos": "名詞"
+              },
+              {
+                "en": "vividly",
+                "ja": "鮮やかに",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a university student who signed up for Saturday's coastal reforestation volunteer trip. You do not own hiking boots and need to borrow a pair from the campus outdoor club. Listen to the trip coordinator's voicemail.",
+        "situation_ja": "あなたは土曜日の沿岸再植林ボランティア旅行に申し込んだ大学生です。ハイキングブーツを持っておらず、大学のアウトドアサークルから借りる必要があります。引率担当者の留守番電話を聞きなさい。",
+        "question": "What should you do before Saturday morning?",
+        "question_ja": "土曜日の朝までに何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hi, this is Maya from the Sustainability Office calling about Saturday's coastal tree-planting trip. First, because the main campus gate is under roadwork, our charter bus will now depart from the South Parking Lot at 7:15 a.m. instead of 7:30. Heavy rain is forecast for Friday night, so the planting slope will be very muddy. Sneakers will not be permitted on the trail. If you still need to borrow waterproof boots or rain jackets, the outdoor club gear locker will open for a special fitting session tomorrow—Friday—between 3:00 and 5:30 p.m. Please note you cannot borrow gear on the bus Saturday morning, and bring your student ID to check out any items.",
+        "announcement_ja": "こんにちは、サステナビリティ推進室のマイヤです。土曜日の沿岸植樹ボランティア旅行についてお電話しました。まず、大学正門が道路工事中のため、チャーターバスは午前7時30分ではなく7時15分に南駐車場から出発することになりました。金曜夜に大雨予報が出ているため、植樹斜面はかなりぬかるみます。スニーカーでの入山は許可されません。防水ブーツやレインジャケットを借りる必要がある方は、アウトドアサークルの備品庫が明日金曜日の午後3時から5時30分まで特別試着貸出時間として開きます。土曜朝のバス車内では備品を借りられませんのでご注意ください。また、貸出には学生証をご持参ください。",
+        "choices": [
+          "Visit the outdoor club locker Friday afternoon with your student ID",
+          "Arrive at the main campus gate by 7:30 a.m. to pick up boots",
+          "Email the Sustainability Office to request sneakers for muddy trails",
+          "Reserve waterproof boots directly from the bus driver Saturday morning"
+        ],
+        "choices_ja": [
+          "金曜日の午後に学生証を持ってアウトドアサークルの備品庫へ行く",
+          "ブーツを受け取るため午前7時30分までに大学正門へ行く",
+          "ぬかるんだ道用のスニーカーをサステナビリティ室へメール申請する",
+          "土曜朝にバスの運転手から直接防水ブーツを予約する"
+        ],
+        "answer": 1,
+        "explanation": "ブーツは土曜朝のバスでは借りられず、金曜午後3:00〜5:30に学生証を持ってアウトドアサークルの備品庫（gear locker）へ行く必要がある。",
+        "key_vocab": [
+          {
+            "en": "waterproof",
+            "ja": "防水の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "check out",
+            "ja": "（備品などを）借り出す",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You work as an independent bicycle courier and want to enroll in the city's new voluntary injury-insurance pool. You earn income across three different delivery apps. Listen to the recorded helpline message.",
+        "situation_ja": "あなたは個人事業主の自転車配達員で、市の新しい任意労災保険制度に加入したいと考えています。3つの異なる配達アプリから収入を得ています。案内ダイヤルの録音メッセージを聞きなさい。",
+        "question": "What documents must you upload to complete your enrollment?",
+        "question_ja": "登録を完了するためにどの書類をアップロードする必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Thank you for calling the Municipal Gig Worker Protection Helpline. Our voluntary injury-insurance pool is open to couriers who complete at least forty deliveries per month across one or more registered platforms. If you work for only a single platform, you may authorize automatic verification directly through that app. However, couriers combining trips across multiple apps must create an account on our city portal and upload monthly earnings summaries from each platform for the past two months, along with a photo of a government-issued ID. Applications submitted by the twentieth of the month take effect on the first day of the following month.",
+        "announcement_ja": "市ギグ労働者保護ヘルプラインにお電話いただきありがとうございます。任意労災保険制度は、1つ以上の登録プラットフォームで月間40回以上の配達を行う配達員が加入対象です。単一プラットフォームのみで稼働している場合は、そのアプリから直接自動認証を承認できます。ただし、複数アプリにまたがって配達を合算する配達員は、市ポータルサイトでアカウントを作成し、過去2か月分の各プラットフォームの月次収入明細書と、公的身分証明書の写真をアップロードする必要があります。毎月20日までに提出された申請は翌月1日から有効になります。",
+        "choices": [
+          "Automatic verification codes from only your main delivery app",
+          "Two months of earnings summaries from every app you use plus a photo ID",
+          "Annual tax returns and a bicycle registration certificate",
+          "Signed letters from each platform manager before the first of the month"
+        ],
+        "choices_ja": [
+          "メインの配達アプリ1つだけの自動認証コード",
+          "利用する全アプリの2か月分の収入明細書と公的身分証の写真",
+          "年次確定申告書と自転車登録証明書",
+          "月初より前に各プラットフォーム管理者から署名された書簡"
+        ],
+        "answer": 2,
+        "explanation": "状況文より3つのアプリで稼いでいるため複数アプリ枠に該当し、過去2か月分の各プラットフォームの月次収入明細書と公的身分証の写真（monthly earnings summaries from each platform for the past two months, along with a photo of a government-issued ID）が必要。",
+        "key_vocab": [
+          {
+            "en": "voluntary",
+            "ja": "任意の、自発的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "take effect",
+            "ja": "発効する、有効になる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are visiting a historical museum with your sister to see an exhibition on early European printing. You want to join the curator's lecture at 1:30 p.m. and also take close-up photos of a 1543 medical book. Listen to the visitor desk announcement.",
+        "situation_ja": "あなたは姉と歴史博物館を訪れ、初期ヨーロッパ印刷術の展示を見に来ています。午後1時30分の学芸員講演に参加し、さらに1543年の医学書の接写写真も撮りたいと考えています。案内デスクのアナウンスを聞きなさい。",
+        "question": "Which rule applies to your plan?",
+        "question_ja": "あなたの計画に当てはまる規則はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Heritage Print Gallery. Please note two updates for today's visitors. First, our 1:30 p.m. curator lecture on Renaissance science has moved from the ground-floor theater to Auditorium B on the third floor due to high attendance; free seating wristbands are distributed at the north kiosk starting thirty minutes beforehand. Second, while non-flash photography is permitted in the modern printing press hall, cameras and smartphones may not be used at all inside the Rare Books Room—which houses our sixteenth-century anatomical atlases and star charts—to protect fragile pigments from light exposure.",
+        "announcement_ja": "ヘリテージ印刷ギャラリーへようこそ。本日の来館者の皆様へ2点お知らせいたします。第1に、午後1時30分からのルネサンス科学に関する学芸員講演は、多数の参加が見込まれるため1階シアターから3階の講堂Bへ変更となりました。無料の座席リストバンドは開始30分前から北キオスクで配布します。第2に、近代印刷機ホールではフラッシュなしの写真撮影が許可されていますが、16世紀の解剖学図譜や星図を収蔵する貴重書室内では、繊細な顔料を光照射から守るため、カメラおよびスマートフォンの使用は一切禁止されています。",
+        "choices": [
+          "You may photograph the 1543 medical book if your flash is turned off.",
+          "You should go to the ground-floor theater thirty minutes before the lecture.",
+          "You cannot take photos of the 1543 book, and must pick up a wristband for Auditorium B.",
+          "You need to pay an extra fee at the north kiosk to enter the Rare Books Room."
+        ],
+        "choices_ja": [
+          "フラッシュをオフにすれば1543年の医学書を撮影してもよい。",
+          "講演の30分前に1階シアターへ向かうべきである。",
+          "1543年の本は撮影できず、講堂Bの講演用にリストバンドを受け取る必要がある。",
+          "貴重書室に入るには北キオスクで追加料金を払う必要がある。"
+        ],
+        "answer": 3,
+        "explanation": "1543年（16世紀）の医学書は貴重書室にあり撮影一切禁止。また1:30の講演は3階講堂Bへ移動し30分前から北キオスクで無料リストバンド配布。",
+        "key_vocab": [
+          {
+            "en": "pigment",
+            "ja": "顔料、絵具",
+            "pos": "名詞"
+          },
+          {
+            "en": "wristband",
+            "ja": "リストバンド",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You own a small café in a town that recently adopted a Dark-Sky Ordinance. Your café has an unshielded white porch light that stays on until 11:00 p.m., and you want to qualify for the town's rebate program. Listen to the municipal briefing.",
+        "situation_ja": "あなたは最近ダークスカイ条例を採択した町で小さなカフェを経営しています。店には午後11時まで点灯する遮光なしの白いポーチ照明があり、町の補助金制度の対象になりたいと考えています。市の説明会音声を聞きなさい。",
+        "question": "What must you do to receive the lighting rebate?",
+        "question_ja": "照明補助金を受け取るために何をする必要がありますか。",
+        "speaker_gender": "male",
+        "announcement": "Good evening, business owners. Under our town's Dark-Sky Ordinance, commercial properties have until October 31 to upgrade exterior fixtures that operate past 9:00 p.m. To help offset costs, the town offers a fifty-percent rebate—up to four hundred dollars—when you replace bright white bulbs with fully shielded amber fixtures rated at 2,700 Kelvin or lower. Please remember that decorative string lights are not eligible for rebates, and fixtures must be purchased from an approved supplier list on the town website. After installation, simply submit your itemized receipt along with a nighttime photograph of the new fixture within thirty days.",
+        "announcement_ja": "事業主の皆様、こんばんは。本町のダークスカイ条例に基づき、午後9時以降に稼働する商業施設の屋外照明は10月31日までに改修する必要があります。費用負担を和らげるため、明るい白色電球を色温度2,700ケルビン以下の完全遮光型琥珀色器具へ交換する場合、上限400ドルまで50％の補助金を支給します。装飾用ストリングライトは補助対象外であり、器具は町のウェブサイト記載の認定業者リストから購入する必要がある点にご注意ください。設置後30日以内に明細付き領収書と新器具の夜間写真を提出するだけです。",
+        "choices": [
+          "Turn off the porch light at 9:00 p.m. without changing the fixture",
+          "Replace the porch light with decorative string lights before October 31",
+          "Buy any warm bulb from a local supermarket and submit a daytime photo",
+          "Install an approved shielded amber fixture and submit the receipt and night photo"
+        ],
+        "choices_ja": [
+          "器具を変えずに午後9時にポーチ照明を消灯する",
+          "10月31日までにポーチ照明を装飾用ストリングライトに替える",
+          "地元スーパーで任意の暖色電球を買い昼間の写真を提出する",
+          "認定業者の遮光型琥珀色器具を設置し領収書と夜間写真を提出する"
+        ],
+        "answer": 4,
+        "explanation": "午後11時まで点灯する店が補助金を得るには、認定業者リストから2,700K以下の完全遮光型琥珀色器具を購入・設置し、30日以内に明細領収書と夜間写真を提出する必要がある。",
+        "key_vocab": [
+          {
+            "en": "rebate",
+            "ja": "払い戻し、補助金",
+            "pos": "名詞"
+          },
+          {
+            "en": "itemized receipt",
+            "ja": "明細付き領収書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You are a graduate researcher booking a stay at a mountain field station to record nocturnal bird calls next week. You plan to arrive on Tuesday evening and need access to the solar charging bench. Listen to the station manager's message.",
+        "situation_ja": "あなたは来週、夜行性鳥類の鳴き声を録音するために山岳フィールドステーションの滞在を予約している大学院研究者です。火曜日の夕方に到着予定で、ソーラー充電台を利用する必要があります。施設管理人のメッセージを聞きなさい。",
+        "question": "What should you do when you arrive on Tuesday evening?",
+        "question_ja": "火曜日の夕方に到着したら何をする必要がありますか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, this is Claire at Birchwood Field Station confirming your booking for next Tuesday through Friday. Since the main reception desk closes promptly at 5:00 p.m., late arrivals after five must retrieve their cabin key from the keypad lockbox beside the north entrance—I'll text you the four-digit code Tuesday morning. Regarding equipment, the outdoor solar charging bench is currently being rewired and won't be ready until Thursday noon. In the meantime, all researchers are welcome to plug audio recorders into the surge-protected power strip inside the wet lab, which stays unlocked twenty-four hours a day. Just label your batteries with your surname.",
+        "announcement_ja": "こんにちは、バーチウッド・フィールドステーションのクレアです。来週火曜から金曜までのご予約確認のご連絡です。メイン受付は午後5時きっかりに閉まるため、5時以降の遅い到着の方は北側入口横の暗証番号キーボックスからキャビンの鍵を取り出してください。4桁の暗証番号は火曜の朝にSMSでお送りします。機材についてですが、屋外のソーラー充電台は現在配線工事中で木曜正午まで使えません。それまでの間、研究者の皆様は24時間施錠されていないウェットラボ内のサージ保護電源タップに録音機を接続していただけます。バッテリーに姓を記名するのをお忘れなく。",
+        "choices": [
+          "Collect your key from the north lockbox and charge recorders inside the wet lab",
+          "Wait at the main reception desk until staff reopen the solar charging bench",
+          "Delay your arrival until Thursday noon so the outdoor bench is operational",
+          "Ask the manager to unlock the wet lab before 5:00 p.m. on Tuesday"
+        ],
+        "choices_ja": [
+          "北側のキーボックスから鍵を取り出し、ウェットラボ内で録音機を充電する",
+          "スタッフがソーラー充電台を再開するまでメイン受付で待つ",
+          "屋外充電台が使えるようになる木曜正午まで到着を遅らせる",
+          "火曜午後5時前に管理人へウェットラボの解錠を頼む"
+        ],
+        "answer": 1,
+        "explanation": "火曜夕方の到着なので5時以降対応の北側キーボックスから鍵を取り、屋外ソーラー充電台は木曜正午まで工事中のため24時間開いているウェットラボ内の電源タップで充電する。",
+        "key_vocab": [
+          {
+            "en": "retrieve",
+            "ja": "取り出す、回収する",
+            "pos": "動詞"
+          },
+          {
+            "en": "rewire",
+            "ja": "配線をし直す",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ]
+  }
+}

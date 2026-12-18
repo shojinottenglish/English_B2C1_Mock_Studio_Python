@@ -1,0 +1,23 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime user data & TTS audio cache
+user_data/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Protected build outputs, encrypted asset vault & local admin logs
+dist_release/
+build/
+dist/
+*.spec
+assets.ep2
+admin_tools/issued_licenses_log.jsonl
+*.ico

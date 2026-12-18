@@ -1,0 +1,2339 @@
+{
+  "exam_id": "exam_21",
+  "exam_number": 21,
+  "title": "第21回 大学中級レベル英語 模擬試験",
+  "theme_tag": "遺伝子編集（CRISPR）と農業・国際課税とデジタル企業・産業革命期の公衆衛生・サンゴと共生藻類の適応",
+  "difficulty": "やや難",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Coastal municipalities are investing heavily in mangrove restoration to (   ) the destructive impact of storm surges caused by intensifying typhoons.",
+        "choices": [
+          "mitigate",
+          "fabricate",
+          "instigate",
+          "speculate"
+        ],
+        "answer": 1,
+        "translation": "沿岸部の自治体は、激甚化する台風によって引き起こされる高潮の破壊的な影響を緩和するため、マングローブの再生に多額の投資を行っている。",
+        "explanation": "mitigate は「（被害・苦痛・リスクなど）を緩和する、軽減する」。高潮の破壊的影響を和らげる文脈に最適。fabricate（でっち上げる）、instigate（扇動する、引き起こす）、speculate（推測する、投機する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "緩和する、軽減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "storm surge",
+            "ja": "高潮",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Before approving the pharmaceutical merger, antitrust regulators pledged to (   ) every clause of the acquisition contract for potential market abuses.",
+        "choices": [
+          "fluctuate",
+          "deteriorate",
+          "scrutinize",
+          "reimburse"
+        ],
+        "answer": 3,
+        "translation": "製薬会社の合併を承認する前に、独占禁止当局は市場の濫用につながる恐れがないか、買収契約のあらゆる条項を精査すると約束した。",
+        "explanation": "scrutinize は「〜を綿密に調べる、精査する」。規制当局が契約条項を厳しく点検する文脈に合致する。fluctuate（変動する）、deteriorate（悪化する）は自動詞的用法が中心で不適、reimburse（払い戻す）は意味が合わない。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "精査する、綿密に調べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "antitrust",
+            "ja": "独占禁止の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Independent ice-core samples extracted from Antarctica helped (   ) the climatologist's hypothesis regarding abrupt atmospheric warming twelve millennia ago.",
+        "choices": [
+          "alienate",
+          "confiscate",
+          "corroborate",
+          "stagnate"
+        ],
+        "answer": 3,
+        "translation": "南極から採取された独立した氷床コアの試料は、1万2000年前の急激な大気温暖化に関する気候学者の仮説を裏づけるのに役立った。",
+        "explanation": "corroborate は「（証言・仮説・理論など）を裏づける、確証する」。独立した試料が仮説の正しさを補強する学術的文脈にぴったり。alienate（疎外する）、confiscate（没収する）、stagnate（停滞する）は不適。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏づける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "abrupt",
+            "ja": "突然の、急激な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Tax authorities closed several legal loopholes that multinational corporations had exploited for decades to (   ) domestic corporate tax obligations.",
+        "choices": [
+          "nurture",
+          "consolidate",
+          "emulate",
+          "circumvent"
+        ],
+        "answer": 4,
+        "translation": "税務当局は、多国籍企業が国内の法人税義務を回避するために何十年も悪用してきた法的抜け穴をいくつも塞いだ。",
+        "explanation": "circumvent は「（規則・法律・義務など）を巧みに回避する、くぐり抜ける」。法的抜け穴を使って納税義務を逃れる文脈に最適。nurture（育む）、consolidate（統合する、強化する）、emulate（見習う、競争して模倣する）は不適。",
+        "key_vocab": [
+          {
+            "en": "circumvent",
+            "ja": "回避する、くぐり抜ける",
+            "pos": "動詞"
+          },
+          {
+            "en": "loophole",
+            "ja": "（法律などの）抜け穴",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Although the new express bus lane cannot solve urban gridlock entirely, city planners expect it to (   ) peak-hour congestion along the central corridor.",
+        "choices": [
+          "alleviate",
+          "provoke",
+          "relinquish",
+          "aggravate"
+        ],
+        "answer": 1,
+        "translation": "新しい急行バス専用車線は都市部の交通麻痺を完全に解決することはできないが、都市計画担当者たちは中心幹線道路のラッシュ時の渋滞を和らげると見込んでいる。",
+        "explanation": "alleviate は「（苦痛・問題・混雑など）を和らげる、軽減する」。完全解決はできなくても渋滞を軽減するという対比構造に合致する。aggravate（悪化させる）と provoke（引き起こす、挑発する）は逆の意味、relinquish（放棄する）は不適。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "和らげる、軽減する",
+            "pos": "動詞"
+          },
+          {
+            "en": "gridlock",
+            "ja": "交通麻痺、膠着状態",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "During the annual audit, accountants uncovered a glaring (   ) between the warehouse's reported inventory figures and the actual stock on the shelves.",
+        "choices": [
+          "solidarity",
+          "chronology",
+          "discrepancy",
+          "proximity"
+        ],
+        "answer": 3,
+        "translation": "年次監査の際、会計士たちは倉庫の報告在庫数と実際の棚在庫との間に明白な食い違いがあることを発見した。",
+        "explanation": "discrepancy は「（数値・報告などの）食い違い、不一致」。between A and B と結びつき、報告値と実在庫のズレを指す。solidarity（連帯）、chronology（年代記、時系列）、proximity（近接）は不適。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "glaring",
+            "ja": "明白な、目にあまる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Epidemiologists warned that declining infection rates should not breed (   ), as vaccination coverage must remain high to prevent a winter resurgence.",
+        "choices": [
+          "eloquence",
+          "adversity",
+          "complacency",
+          "trajectory"
+        ],
+        "answer": 3,
+        "translation": "疫学者たちは、冬の再流行を防ぐにはワクチン接種率を高く維持しなければならないため、感染率の低下が油断を生んではならないと警告した。",
+        "explanation": "complacency は「自己満足、慢心、油断」。breed complacency（油断・慢心を生む）は頻出コロケーション。eloquence（雄弁）、adversity（逆境）、trajectory（軌道、推移）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "慢心、油断、自己満足",
+            "pos": "名詞"
+          },
+          {
+            "en": "resurgence",
+            "ja": "再流行、復活",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Legal scholars noted that the Supreme Court's ruling on algorithmic liability would set an influential (   ) for future technology lawsuits nationwide.",
+        "choices": [
+          "remnant",
+          "artifact",
+          "doctrine",
+          "precedent"
+        ],
+        "answer": 4,
+        "translation": "法学者たちは、アルゴリズムの法的責任に関する最高裁判所の判決は、全国の今後のテクノロジー関連訴訟にとって影響力のある先例になるだろうと指摘した。",
+        "explanation": "precedent は「先例、判例」。set a precedent for ...（〜の先例を作る）は法律・政策分野の定番表現。remnant（残り、遺物）、artifact（人工遺物）、doctrine（教義、原則）は set an influential ... との結びつきで不自然。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "先例、判例",
+            "pos": "名詞"
+          },
+          {
+            "en": "liability",
+            "ja": "法的責任、負債",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Economists cautioned that abruptly raising import tariffs on raw semiconductors could have far-reaching (   ) for domestic appliance manufacturers.",
+        "choices": [
+          "ramifications",
+          "commodities",
+          "prerequisites",
+          "testimonials"
+        ],
+        "answer": 1,
+        "translation": "経済学者たちは、半導体原材料への輸入関税を急激に引き上げれば、国内の家電メーカーに広範な波及効果をもたらしかねないと警告した。",
+        "explanation": "ramification（通例複数形 ramifications）は「（行為・決定の）波及効果、重大な結果」。far-reaching ramifications（広範な影響）が自然な語法。commodities（一次産品・商品）、prerequisites（前提条件）、testimonials（推薦状・証言）は不適。",
+        "key_vocab": [
+          {
+            "en": "ramification",
+            "ja": "波及効果、派生的な結果",
+            "pos": "名詞"
+          },
+          {
+            "en": "far-reaching",
+            "ja": "広範に及ぶ、影響力の大きい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Before committing venture capital to the offshore wind project, analysts rigorously assessed the long-term commercial (   ) of floating turbine platforms.",
+        "choices": [
+          "notoriety",
+          "austerity",
+          "viability",
+          "immunity"
+        ],
+        "answer": 3,
+        "translation": "洋上風力発電プロジェクトにベンチャー資本を投じる前に、アナリストたちは浮体式タービン基盤の長期的な商業的実現可能性を厳密に評価した。",
+        "explanation": "viability は「実行可能性、採算性、存続能力」。commercial viability（商業的実現可能性）はビジネス・環境技術分野で頻出。notoriety（悪名）、austerity（緊縮財政）、immunity（免疫、免除）は不適。",
+        "key_vocab": [
+          {
+            "en": "viability",
+            "ja": "実行可能性、存続能力",
+            "pos": "名詞"
+          },
+          {
+            "en": "rigorously",
+            "ja": "厳密に、厳格に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because the mountain village relies on a single unpaved highway for food shipments, its winter supply chain remains extremely (   ) whenever blizzards strike.",
+        "choices": [
+          "lucrative",
+          "courteous",
+          "precarious",
+          "unanimous"
+        ],
+        "answer": 3,
+        "translation": "その山村は食料輸送を1本の未舗装道路に依存しているため、吹雪が襲うたびに冬の供給網は極めて不安定な状態にとどまる。",
+        "explanation": "precarious は「不安定な、危うい、当てにならない」。単一の未舗装道路に頼る供給網の脆さを表すのに最適。lucrative（儲かる）、courteous（礼儀正しい）、unanimous（満場一致の）は不適。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "shipment",
+            "ja": "輸送、積荷",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Many residents remain (   ) about the proposed high-speed rail station, welcoming improved regional access while fearing rising property taxes and noise.",
+        "choices": [
+          "oblivious",
+          "adamant",
+          "indignant",
+          "ambivalent"
+        ],
+        "answer": 4,
+        "translation": "多くの住民は提案されている高速鉄道駅に対して相反する感情を抱いたままであり、地域アクセスの向上を歓迎する一方で固定資産税の上昇や騒音を懸念している。",
+        "explanation": "ambivalent は「相反する感情を抱いた、態度を決めかねている」。歓迎（welcoming）と懸念（fearing）の両面がある文脈に一致する。oblivious（気づかない）、adamant（断固とした）、indignant（憤慨した）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambivalent",
+            "ja": "相反する感情を抱いた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "property tax",
+            "ja": "固定資産税",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Once regarded as a luxury reserved for corporate executives, portable wireless computing has become so (   ) that even remote classrooms depend on it daily.",
+        "choices": [
+          "ubiquitous",
+          "obsolete",
+          "clandestine",
+          "sporadic"
+        ],
+        "answer": 1,
+        "translation": "かつては企業幹部専用の贅沢品と見なされていた携帯型無線コンピューティングは、今やどこにでも存在するようになり、僻地の教室でさえ日常的にそれに依存している。",
+        "explanation": "ubiquitous は「至る所にある、遍在する」。かつての贅沢品が僻地の教室にまで広く普及した文脈にぴったり。obsolete（時代遅れの）、clandestine（秘密の）、sporadic（散発的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "ubiquitous",
+            "ja": "至る所にある、遍在する",
+            "pos": "形容詞"
+          },
+          {
+            "en": "corporate executive",
+            "ja": "企業幹部",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While migrating customer records to the cloud server, a junior technician (   ) deleted an archived billing folder that took three days to recover.",
+        "choices": [
+          "deliberately",
+          "inadvertently",
+          "eloquently",
+          "mutually"
+        ],
+        "answer": 2,
+        "translation": "顧客記録をクラウドサーバーへ移行している最中、若手技術者が誤ってアーカイブ済みの請求フォルダを削除してしまい、復旧に3日間を要した。",
+        "explanation": "inadvertently は「うっかり、意図せずに、誤って」。作業中に誤って削除した文脈に最適。deliberately（意図的に）は文意と逆になり、eloquently（雄弁に）、mutually（相互に）は不適。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "うっかり、意図せずに",
+            "pos": "副詞"
+          },
+          {
+            "en": "migrate",
+            "ja": "（データなどを）移行する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Following the chemical spill, environmental agencies introduced far more (   ) inspection standards for factories operating near freshwater reservoirs.",
+        "choices": [
+          "lenient",
+          "superficial",
+          "stringent",
+          "redundant"
+        ],
+        "answer": 3,
+        "translation": "化学物質の流出事故を受け、環境当局は淡水貯水池の近くで操業する工場に対してはるかに厳格な検査基準を導入した。",
+        "explanation": "stringent は「（規則・基準などが）厳格な、厳しい」。流出事故後に規制を強化する文脈に最適。lenient（甘い、寛大な）は逆の意味、superficial（表面的な）、redundant（冗長な、余分な）は不適。",
+        "key_vocab": [
+          {
+            "en": "stringent",
+            "ja": "厳格な、厳しい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "reservoir",
+            "ja": "貯水池",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Under the updated clean-air directive, municipal transit authorities will gradually (   ) diesel-powered buses over the next decade in favor of electric fleets.",
+        "choices": [
+          "gloss over",
+          "dwell on",
+          "ward off",
+          "phase out"
+        ],
+        "answer": 4,
+        "translation": "改定された大気浄化指令のもと、市営交通局は今後10年間でディーゼルバスを段階的に廃止し、電気バス車両群へと移行する予定だ。",
+        "explanation": "phase out は「〜を段階的に廃止する」。gradually や over the next decade との相性が抜群。gloss over（言い繕う、ごまかす）、dwell on（くよくよ考える）、ward off（撃退する、防ぐ）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "directive",
+            "ja": "指令、指針",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Historians argue that many contemporary border disputes in the region (   ) arbitrary colonial treaties drafted without consulting local populations.",
+        "choices": [
+          "stem from",
+          "comply with",
+          "fend off",
+          "cater to"
+        ],
+        "answer": 1,
+        "translation": "歴史家たちは、その地域における現代の国境紛争の多くは、地元住民に相談することなく起草された恣意的な植民地条約に起因していると主張している。",
+        "explanation": "stem from ... は「〜に起因する、〜から生じる」。現代の紛争の根源を過去の条約に求める文脈に最適。comply with（〜に従う）、fend off（かわす、撃退する）、cater to（〜の要求に応じる）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に起因する、〜に由来する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "arbitrary",
+            "ja": "恣意的な、独断的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Consumer protection agencies have vowed to (   ) fraudulent online retailers that fabricate customer reviews to mislead holiday shoppers.",
+        "choices": [
+          "fall back on",
+          "crack down on",
+          "catch up on",
+          "look back on"
+        ],
+        "answer": 2,
+        "translation": "消費者保護機関は、ホリデーシーズンの買い物客を欺くために顧客レビューを捏造する悪質なオンライン小売業者を厳しく取り締まると誓った。",
+        "explanation": "crack down on ... は「〜を厳しく取り締まる」。悪質業者への規制強化を表す頻出句動詞。fall back on（〜に頼る）、catch up on（遅れを取り戻す）、look back on（〜を振り返る）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "fraudulent",
+            "ja": "詐欺的な、不正な",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "CRISPR Gene Editing and Climate-Resilient Agriculture",
+        "paragraphs": [
+          "As global temperatures climb and rainfall patterns grow increasingly erratic, plant breeders face mounting pressure to cultivate staple crops capable of enduring prolonged droughts and extreme heat. Traditional crossbreeding has improved agricultural yields for centuries, yet developing a single stress-tolerant variety through conventional hybridization often requires a decade of painstaking selection. In recent years, however, CRISPR gene-editing technology has transformed plant science. Rather than inserting foreign DNA from unrelated organisms, CRISPR allows researchers to deactivate or fine-tune specific genes already present within a crop's own genome, ( 19 ).",
+          "Field trials conducted across several continents have already yielded promising results. Agronomists have edited rice varieties to conserve water by slightly narrowing microscopic leaf pores, while other teams have modified wheat strains to resist destructive fungal blights without relying heavily on synthetic fungicides. Because these genetic adjustments mimic mutations that could theoretically occur in nature, several countries have exempted certain gene-edited crops from the lengthy safety reviews originally designed for transgenic organisms. Nevertheless, ( 20 ). Regulatory frameworks still vary sharply across major trading blocs, creating uncertainty for exporters whose shipments may be welcomed in one market yet restricted in another.",
+          "Beyond legal harmonization, scientists emphasize that public trust will ultimately decide how widely gene-edited crops are adopted. Consumer advocacy groups frequently point out that patenting edited seed traits could concentrate control of the global food supply in the hands of a few agribusiness conglomerates, raising costs for smallholder farmers. To address such concerns, university consortiums and public research institutes are increasingly developing open-source edited seeds tailored to regional staples such as cassava and millet. Ensuring transparent labeling and equitable access, researchers contend, will be indispensable if biotechnology is to ( 21 )."
+        ],
+        "paragraph_translations": [
+          "地球の気温が上昇し降雨パターンがいっそう不規則になるにつれ、植物育種家たちは長期の干ばつや極端な猛暑に耐えうる主要作物を育成するよう高まる圧力に直面している。伝統的な交配育種は何世紀にもわたって農業収量を改善してきたが、従来の交雑によって単一のストレス耐性品種を開発するには、しばしば10年もの地道な選抜を要する。しかし近年、CRISPR遺伝子編集技術が植物科学を一変させた。無関係な生物から外来DNAを挿入するのではなく、CRISPRは作物が本来持つゲノム内にすでに存在する特定遺伝子を不活性化したり微調整したりすることを可能にし、（19）のである。",
+          "複数の大陸で実施された圃場試験はすでに有望な成果を生み出している。農学者たちは葉の微細な気孔をわずかに狭めることで水分を節約するイネ品種を編集し、別の研究チームは合成殺菌剤に過度に依存せずに破壊的な真菌病に抵抗できるコムギ系統を改変した。こうした遺伝的調整は理論上自然界でも起こり得る突然変異を模倣しているため、いくつかの国は特定の遺伝子編集作物を、もともと遺伝子組換え生物向けに設計された長期の安全審査から免除している。それにもかかわらず、（20）。規制の枠組みは主要貿易圏の間で依然として大きく異なっており、ある市場では歓迎されても別の市場では制限されかねない輸出業者に不確実性をもたらしている。",
+          "法制度の調和以上に、科学者たちは市民の信頼こそが遺伝子編集作物の普及度を最終的に左右すると強調している。消費者擁護団体は、編集された種子の形質に特許が認められれば、世界的な食料供給の支配権が一部のアグリビジネス大企業に集中し、小規模農家のコストを押し上げる可能性があるとたびたび指摘する。こうした懸念に対処するため、大学コンソーシアムや公的研究機関は、キャッサバやキビといった地域の主食作物に合わせたオープンソースの編集種子の開発を進めている。バイオテクノロジーが（21）ためには、透明性のある表示と公正なアクセスの確保が不可欠だと研究者たちは主張している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "dramatically accelerating the pace of crop improvement",
+              "gradually eliminating the need for arable farmland",
+              "preventing native plants from reproducing naturally",
+              "requiring larger quantities of chemical fertilizers"
+            ],
+            "choices_ja": [
+              "作物改良のペースを劇的に加速させている",
+              "耕作可能な農地の必要性を徐々に排除している",
+              "在来植物が自然に繁殖するのを防いでいる",
+              "より大量の化学肥料を必要としている"
+            ],
+            "answer": 1,
+            "explanation": "直前で従来の交配育種には10年もの歳月がかかる（requires a decade）と述べ、However 以下でCRISPRの利点を対比しているため、「作物改良のペースを劇的に加速させている」が論理的に最も自然につながる。",
+            "key_vocab": [
+              {
+                "en": "erratic",
+                "ja": "不規則な、予測できない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "painstaking",
+                "ja": "骨の折れる、入念な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "most farmers have abandoned conventional irrigation systems",
+              "scientific consensus on plant genetics remains absent",
+              "commercial deployment still faces formidable policy hurdles",
+              "laboratory trials have failed to reproduce natural traits"
+            ],
+            "choices_ja": [
+              "大半の農家は従来の灌漑システムを放棄した",
+              "植物遺伝学に関する科学的合意は依然として存在しない",
+              "商業展開は依然として手強い政策上の障壁に直面している",
+              "実験室試験は自然の形質の再現に失敗した"
+            ],
+            "answer": 3,
+            "explanation": "Nevertheless（それにもかかわらず）で前文の規制免除の動きから逆接につなぎ、直後の文で「主要貿易圏の間で規制枠組みが大きく異なり輸出業者に不確実性を生んでいる」と具体化しているため、「商業展開は依然として手強い政策上の障壁に直面している」が最適。",
+            "key_vocab": [
+              {
+                "en": "exempt",
+                "ja": "免除する",
+                "pos": "動詞"
+              },
+              {
+                "en": "formidable",
+                "ja": "手強い、非常に大きな",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "replace traditional culinary practices across rural regions",
+              "deliver lasting food security for vulnerable communities",
+              "maximize short-term export tariffs for wealthy nations",
+              "discourage public universities from sharing research data"
+            ],
+            "choices_ja": [
+              "農村地域の伝統的な食文化を置き換える",
+              "脆弱な地域社会に持続的な食料安全保障をもたらす",
+              "富裕国の短期的な輸出関税を最大化する",
+              "公立大学が研究データを共有するのを思いとどまらせる"
+            ],
+            "answer": 2,
+            "explanation": "第3段落では小規模農家のコスト懸念に対し、地域の主食（キャッサバやキビ）向けのオープンソース種子や公正なアクセスが語られている。したがって「脆弱な地域社会に持続的な食料安全保障をもたらす」が段落の結論に一致する。",
+            "key_vocab": [
+              {
+                "en": "conglomerate",
+                "ja": "複合企業、大企業集団",
+                "pos": "名詞"
+              },
+              {
+                "en": "equitable",
+                "ja": "公正な、公平な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Global Minimum Taxation and Multinational Digital Platforms",
+        "paragraphs": [
+          "For most of the twentieth century, international corporate taxation rested on a straightforward principle: a company owed income taxes wherever it maintained physical factories, warehouses, or retail storefronts. The rise of borderless digital platforms, however, has rendered that traditional rule increasingly outdated and difficult to enforce. Today, a technology enterprise can generate billions in advertising, cloud computing, and subscription revenue from users in dozens of nations without establishing a single local office. Consequently, many firms have legally shifted intangible assets such as software patents and brand trademarks to low-tax jurisdictions, ( 22 ).",
+          "Frustrated by eroding fiscal bases, several European and Asian governments unilaterally introduced national digital services taxes targeting gross online revenues rather than net profits. While these measures quickly raised public funds for strained domestic budgets, they also sparked sharp diplomatic friction, with major trading partners threatening retaliatory tariffs on unrelated manufactured goods. Recognizing that a fragmented patchwork of national levies risked disrupting global commerce, more than 130 countries negotiated a landmark multilateral accord under the Organization for Economic Co-operation and Development. Its centerpiece—a global minimum corporate tax rate of fifteen percent—was designed to ( 23 ).",
+          "Implementing this ambitious framework, however, has proven considerably more complex than signing it. Developing economies argue that the profit-reallocation formula still favors wealthy nations where corporate headquarters are located, leaving smaller consumer markets with only modest revenue gains. Meanwhile, tax specialists warn that certain jurisdictions may compensate for higher statutory tax rates by offering generous cash subsidies or refundable research credits to retain foreign investment. Unless participating states establish transparent auditing mechanisms and binding compliance reviews to curb disguised incentives, ( 24 )."
+        ],
+        "paragraph_translations": [
+          "20世紀の大半を通じて、国際法人課税は明快な原則に基づいていた。すなわち、企業は物理的な工場や倉庫、小売店舗を構えている場所で所得税を納めるというものである。しかし、国境を越えたデジタルプラットフォームの台頭により、その伝統的ルールはますます時代遅れで執行困難なものとなった。今日、テクノロジー企業は現地オフィスを1つも設けずに、数十か国の利用者から広告、クラウド計算、サブスクリプション収益で何十億ドルも稼ぎ出すことができる。その結果、多くの企業はソフトウェア特許やブランド商標といった無形資産を低税率国・地域へ合法的に移転し、（22）のである。",
+          "税収基盤の浸食に不満を抱いた欧州やアジアのいくつかの政府は、純利益ではなくオンライン総収益を対象とする独自のデジタルサービス税を一方的に導入した。これらの措置は逼迫した国内予算向けに迅速に公的財源を確保したものの、主要貿易相手国が無関係な工業製品への報復関税をちらつかせるなど、深刻な外交摩擦を引き起こした。各国の課税がばらばらに乱立すれば世界貿易を混乱させかねないと認識し、130か国以上が経済協力開発機構（OECD）のもとで画期的な多国間合意を交渉した。その柱である15％のグローバル最低法人税率は、（23）よう設計された。",
+          "しかし、この野心的な枠組みの実施は、署名することよりもはるかに複雑であることが明らかになっている。発展途上国は、利益再配分の計算式が依然として本社が所在する富裕国に有利であり、小規模な消費市場にはわずかな歳入増しかもたらさないと主張している。一方で税務専門家は、一部の国・地域が外国投資を引き留めるために、法定税率の引き上げを寛大な現金補助金や還付可能な研究開発税額控除で埋め合わせる可能性があると警告している。参加国が隠れた優遇措置を抑える透明な監査体制と拘束力ある遵守審査を確立しない限り、（24）。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "substantially lowering their overall tax burdens worldwide",
+              "rapidly expanding their physical retail operations abroad",
+              "voluntarily funding public infrastructure in host nations",
+              "simplifying accounting rules for domestic small businesses"
+            ],
+            "choices_ja": [
+              "世界全体での税負担を大幅に引き下げている",
+              "海外での実店舗小売事業を急速に拡大している",
+              "進出先国の公共インフラに自発的に資金提供している",
+              "国内の中小企業向けに会計規則を簡素化している"
+            ],
+            "answer": 1,
+            "explanation": "無形資産を低税率国・地域（low-tax jurisdictions）へ移転する目的と結果を表す分詞構文であり、次段落冒頭の「税収基盤の浸食（eroding fiscal bases）」にもつながる「世界全体での税負担を大幅に引き下げている」が正解。",
+            "key_vocab": [
+              {
+                "en": "intangible asset",
+                "ja": "無形資産",
+                "pos": "名詞"
+              },
+              {
+                "en": "jurisdiction",
+                "ja": "管轄区域、法域",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "eliminate corporate income taxation for emerging startups",
+              "encourage nations to impose unilateral retaliatory tariffs",
+              "curb destructive tax competition among sovereign states",
+              "force digital enterprises to relocate their headquarters"
+            ],
+            "choices_ja": [
+              "新興スタートアップ企業の法人所得税を撤廃する",
+              "各国に一方的な報復関税の賦課を奨励する",
+              "主権国家間の破壊的な税率引き下げ競争を抑える",
+              "デジタル企業に本社の移転を強制する"
+            ],
+            "answer": 3,
+            "explanation": "15％のグローバル最低法人税率の狙いは、各国が法人税率を下げて企業を誘致し合う「底辺への競争」を止めること。「主権国家間の破壊的な税率引き下げ競争を抑える」が文脈に完全一致。",
+            "key_vocab": [
+              {
+                "en": "retaliatory",
+                "ja": "報復的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "multilateral",
+                "ja": "多国間の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "multinational corporations will stop using digital advertising",
+              "the accord could merely shift fiscal rivalry into new forms",
+              "developing economies will automatically receive larger shares",
+              "international trade agreements will become legally unnecessary"
+            ],
+            "choices_ja": [
+              "多国籍企業はデジタル広告の利用を停止するだろう",
+              "合意は財政競争を新たな形へ移行させるだけに終わりかねない",
+              "発展途上国は自動的に大きな取り分を受け取るだろう",
+              "国際貿易協定は法的に不要になるだろう"
+            ],
+            "answer": 2,
+            "explanation": "直前で「法定税率の引き上げを現金補助金や研究開発控除などの隠れた優遇措置で相殺しかねない」と警告している。したがって、透明な監査体制がなければ「合意は財政競争を新たな形へ移行させるだけに終わりかねない」が的確な帰結となる。",
+            "key_vocab": [
+              {
+                "en": "statutory",
+                "ja": "法定の、法令に基づく",
+                "pos": "形容詞"
+              },
+              {
+                "en": "subsidy",
+                "ja": "補助金",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Sanitation Reform and Public Health in Industrial Britain",
+        "paragraphs": [
+          "During the early nineteenth century, Britain's rapid industrialization drew millions of rural laborers into overcrowded manufacturing centers such as Manchester, Birmingham, and London. Housing construction failed to keep pace with this sudden demographic surge, leaving working-class families packed into poorly ventilated tenements lacking running water, indoor toilets, or reliable drainage. Raw sewage accumulated in open backyard cesspools and seeped directly into shallow neighborhood wells as well as the River Thames, turning booming commercial cities into breeding grounds for typhoid and cholera. By the 1840s, average life expectancy in parts of industrial Liverpool had plunged below twenty years.",
+          "At the time, most physicians subscribed to the miasma theory, which attributed epidemic disease to foul odors rising from rotting organic matter rather than microscopic pathogens. Although scientifically flawed, this belief inadvertently catalyzed one of the earliest modern public health campaigns. In 1842, the civil servant Edwin Chadwick published a landmark statistical report demonstrating that preventable illness among factory laborers imposed staggering financial burdens on municipal poor-relief funds. Arguing from economic pragmatism as much as humanitarian concern, Chadwick lobbied Parliament for centralized water mains, paved streets, and enclosed underground sewers.",
+          "A decisive turning point arrived during London's 1854 cholera outbreak in Soho, when physician John Snow meticulously mapped every fatality and traced the cluster of deaths to a single contaminated public water pump on Broad Street. After local officials removed the pump handle at Snow's urging, new infections in the district subsided sharply. Snow's epidemiological detective work challenged the prevailing miasma orthodoxy, though medical authorities remained skeptical until four years later. In the scorching summer of 1858, the stench of untreated sewage from the Thames—dubbed the 'Great Stink'—became so unbearable inside the Houses of Parliament that lawmakers finally authorized massive funding for civil engineer Joseph Bazalgette's intercepting sewer network.",
+          "Completed over the following decade, Bazalgette's brick-lined tunnels diverted wastewater miles downstream away from drinking intakes, virtually eliminating cholera epidemics from central London. Beyond its immediate demographic impact, Britain's Victorian sanitation movement established a lasting principle of urban governance: safeguarding collective health required proactive public infrastructure investment rather than leaving basic municipal hygiene to unregulated private markets."
+        ],
+        "paragraph_translations": [
+          "19世紀初頭、英国の急速な工業化は、マンチェスター、バーミンガム、ロンドンといった過密な製造業都市へ何百万人もの農村労働者を引き寄せた。住宅建設はこの急激な人口急増に追いつかず、労働者階級の家族は水道も屋内トイレも信頼できる排水設備もない換気不良の集合住宅に押し込められた。未処理の汚水が裏庭の屋外汚水溜めに蓄積し、近隣の浅井戸やテムズ川へ直接しみ込んだ結果、活況を呈する商業都市は腸チフスやコレラの温床と化した。1840年代までに、工業都市リヴァプールの一部では平均寿命が20歳未満にまで急落していた。",
+          "当時、大半の医師は「瘴気説（ミアズマ説）」を信奉していた。これは、伝染病の原因を微生物の病原体ではなく、腐敗した有機物から立ち上る悪臭に求める理論であった。科学的には誤っていたものの、この信念は図らずも近代最初期の公衆衛生運動の一つを触発した。1842年、官僚のエドウィン・チャドウィックは画期的な統計報告書を公表し、工場労働者の予防可能な疾病が自治体の救貧財政に莫大な負担を強いていることを実証した。人道的配慮と同じくらい経済的実利から議論を展開し、チャドウィックは中央管理の上水道管、舗装道路、密閉式地下下水道の整備を議会に働きかけた。",
+          "決定的な転機は1854年のロンドン・ソーホー地区でのコレラ流行時に訪れた。医師ジョン・スノウはすべての死亡例を丹念に地図上に記録し、死者の集中がブロード街にある1基の汚染された共同給水ポンプに起因することを突き止めた。スノウの要請で地元当局がポンプのハンドルを取り外すと、地区の新規感染は急減した。スノウの疫学的調査は支配的だった瘴気説の通説に疑問を投げかけたが、医療当局は4年後まで懐疑的なままだった。1858年の猛暑の夏、テムズ川の未処理汚水から放たれる悪臭――「大悪臭」と呼ばれた――が国会議事堂内でも耐えがたいほど激しくなり、ついに議員たちは土木技師ジョセフ・バザルジェットの幹線下水道網に巨額の予算を承認した。",
+          "その後10年間かけて完成したバザルジェットの煉瓦造りトンネルは、汚水を飲料水取水口から何マイルも下流へと迂回させ、ロンドン中心部からコレラ流行を事実上一掃した。即座の人口統計上の効果を超え、英国ヴィクトリア朝の衛生改革運動は永続的な都市統治の原則を確立した。すなわち、集団の健康を守るには、基本的な都市衛生を無規制の民間市場に委ねるのではなく、先見的な公共インフラ投資が必要だということである。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What does the author imply about the miasma theory in the second paragraph?",
+            "question_ja": "第2段落で筆者は瘴気説（ミアズマ説）について何を示唆しているか。",
+            "choices": [
+              "It delayed the construction of underground sewers across Manchester.",
+              "It unintentionally helped motivate early urban sanitation reforms.",
+              "It was originally proposed by Edwin Chadwick to reduce poor-relief costs.",
+              "It accurately identified how microscopic pathogens spread through wells."
+            ],
+            "choices_ja": [
+              "マンチェスター全域での地下下水道建設を遅らせた。",
+              "意図せず初期の都市衛生改革を後押しすることになった。",
+              "救貧費削減のためエドウィン・チャドウィックが最初に提唱した。",
+              "微生物の病原体が井戸を通じて広がる仕組みを正確に特定した。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Although scientifically flawed, this belief inadvertently catalyzed one of the earliest modern public health campaigns.'",
+            "explanation": "第2段落に「科学的には誤っていたものの、この信念は図らずも近代最初期の公衆衛生運動の一つを触発した（inadvertently catalyzed）」とあり、2が正確に言い換えられている。1・3・4はいずれも本文と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "pathogen",
+                "ja": "病原体",
+                "pos": "名詞"
+              },
+              {
+                "en": "catalyze",
+                "ja": "触発する、促進する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why did British lawmakers finally approve major funding for Bazalgette's sewer network in 1858?",
+            "question_ja": "英国の議員たちが1858年についにバザルジェットの下水道網への巨額予算を承認したのはなぜか。",
+            "choices": [
+              "John Snow convinced medical authorities to endorse his Soho map immediately.",
+              "Private water companies volunteered to finance the brick tunnels themselves.",
+              "Severe foul odors from the Thames directly disrupted Parliament itself.",
+              "Rural laborers refused to migrate to London without clean running water."
+            ],
+            "choices_ja": [
+              "ジョン・スノウが直ちに医療当局にソーホーの地図を承認させたから。",
+              "民間水道会社が自ら煉瓦トンネルの建設費を負担すると申し出たから。",
+              "テムズ川からの激しい悪臭が議会そのものを直接悩ませたから。",
+              "農村労働者が清潔な水道なしではロンドンへ移住することを拒んだから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'the stench of untreated sewage from the Thames... became so unbearable inside the Houses of Parliament that lawmakers finally authorized massive funding'",
+            "explanation": "第3段落より、1858年の猛暑でテムズ川からの「大悪臭」が国会議事堂内でも耐えがたくなったことが議会の予算承認の直接の引き金になった。1は「4年後まで懐疑的だった」と矛盾、2・4は本文に記述なし。",
+            "key_vocab": [
+              {
+                "en": "meticulously",
+                "ja": "丹念に、綿密に",
+                "pos": "副詞"
+              },
+              {
+                "en": "orthodoxy",
+                "ja": "正統説、通説",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to the final paragraph, what enduring legacy did the Victorian sanitation movement leave?",
+            "question_ja": "最終段落によれば、ヴィクトリア朝の衛生改革運動はどのような永続的遺産を残したか。",
+            "choices": [
+              "The understanding that public health depends on deliberate state infrastructure investment",
+              "A requirement that private landlords design neighborhood drainage tunnels independently",
+              "The realization that industrial cities cannot sustain populations over one million",
+              "A shift away from centralized municipal water mains toward neighborhood wells"
+            ],
+            "choices_ja": [
+              "公衆衛生は計画的な公共インフラ投資に依存するという認識",
+              "民間家主が独自に近隣の排水トンネルを設計するという要件",
+              "工業都市は100万人以上の人口を維持できないという気づき",
+              "中央管理の上水道管から近隣の井戸への回帰"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 4: 'safeguarding collective health required proactive public infrastructure investment rather than leaving basic municipal hygiene to unregulated private markets.'",
+            "explanation": "最終段落では、集団の健康保護には無規制の民間市場任せではなく「先見的な公共インフラ投資（proactive public infrastructure investment）」が必要だという統治原則を確立したと述べている。1が正答。",
+            "key_vocab": [
+              {
+                "en": "divert",
+                "ja": "迂回させる、そらす",
+                "pos": "動詞"
+              },
+              {
+                "en": "proactive",
+                "ja": "先見的な、主体的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Coral Bleaching and Symbiotic Algae Adaptation",
+        "paragraphs": [
+          "Coral reefs cover less than one percent of the ocean floor, yet they shelter roughly a quarter of all marine species and shield coastal communities from destructive wave erosion. At the heart of this vibrant ecosystem lies an ancient biological partnership between stony coral polyps and microscopic photosynthetic algae known as Symbiodiniaceae. Residing safely inside coral tissues, the algae harness sunlight to produce sugars, lipids, and amino acids, supplying up to ninety percent of their host's metabolic energy. In exchange, the coral provides inorganic nutrients, carbon dioxide, and a sheltered calcium structure near sunlit surface waters.",
+          "When ocean temperatures rise even one or two degrees Celsius above seasonal norms for several consecutive weeks, however, this finely balanced symbiosis breaks down. Persistent heat stress disrupts the algae's photosynthetic machinery, causing them to generate excessive reactive oxygen molecules that severely damage coral cells. To avoid lethal toxicity, the coral expels its algal partners into the surrounding water, revealing the stark white calcium carbonate skeleton underneath—a phenomenon termed coral bleaching. Although a bleached coral is not immediately dead, it loses its primary food source and faces rapid starvation unless water temperatures subside quickly enough for algae to recolonize its tissues.",
+          "Over the past two decades, recurrent marine heatwaves have triggered mass bleaching across the Great Barrier Reef and the Caribbean, prompting dire predictions about the near-term collapse of tropical reef ecosystems. Yet marine biologists surveying devastated sites have noticed an intriguing anomaly: certain coral colonies survive extreme thermal spikes almost unscathed alongside severely bleached neighbors of the very same species. Advanced genetic sequencing has revealed that much of this striking variation stems not only from the coral host's own DNA, but from physiological differences among the distinct lineages of symbiotic algae living inside them.",
+          "Specifically, some algal strains—particularly those belonging to the genus Durusdinium—exhibit remarkable thermal tolerance. Corals that shift their internal algal communities toward these heat-hardy symbionts, a dynamic process researchers call 'symbiont shuffling,' can endure temperatures up to 1.5 degrees Celsius higher than colonies hosting heat-sensitive strains. Nonetheless, this adaptive strategy carries measurable physiological trade-offs. Heat-tolerant algae generally transfer less fixed carbon and energy to their coral hosts under normal ambient temperatures, resulting in slower skeletal growth and reduced reproductive output during cooler years.",
+          "Encouraged by these discoveries, conservation laboratories in Australia and Hawaii are experimenting with 'assisted evolution'—cultivating heat-tolerant algal strains across multiple generations in elevated-temperature tanks and introducing them to young coral larvae before transplanting them onto degraded reefs. Still, marine ecologists strongly caution against treating microbial interventions as a substitute for rapid global emissions reductions. Even the hardiest symbiotic partnerships have strict upper thermal limits; if ocean warming continues unchecked, symbiont shuffling may buy vulnerable reefs valuable decades of resilience, but it cannot indefinitely outpace relentless planetary heating."
+        ],
+        "paragraph_translations": [
+          "サンゴ礁は海底面積の1％未満しか占めていないにもかかわらず、全海洋生物種の約4分の1に生息地を提供し、沿岸地域を破壊的な波の侵食から守っている。この生命力あふれる生態系の中核には、イシサンゴのポリプと「褐虫藻類（Symbiodiniaceae）」として知られる微細な光合成藻類との太古の生物学的共生関係がある。サンゴの組織内に安全に棲み着いた藻類は太陽光を利用して糖、脂質、アミノ酸を生成し、宿主の代謝エネルギーの最大90％を供給する。その見返りとして、サンゴは無機栄養塩や二酸化炭素、太陽光の届く表層近くの保護されたカルシウム構造を提供している。",
+          "しかし、海水温が数週間連続で季節平均をわずか摂氏1〜2度上回っただけでも、この精巧に釣り合った共生関係は崩壊する。持続的な熱ストレスが藻類の光合成機構を乱し、サンゴの細胞を深刻に傷つける過剰な活性酸素分子を発生させてしまうのだ。致命的な毒性を避けるため、サンゴは共生相手である藻類を周囲の海水中へ放出し、その下にある真っ白な炭酸カルシウムの骨格が露わになる――これがサンゴの白化現象である。白化したサンゴは即座に死滅するわけではないが、主要な栄養源を失い、藻類が組織に再定着できるほど速やかに水温が下がらなければ急速な餓死に直面する。",
+          "過去20年間、繰り返し発生する海洋熱波がグレート・バリア・リーフやカリブ海全域で大規模白化を引き起こし、熱帯サンゴ礁生態系の近い将来の崩壊を予測する悲観的な見通しが相次いだ。しかし、壊滅的被害を受けた海域を調査する海洋生物学者たちは興味深い異変に気づいた。まったく同じ種の深刻に白化したサンゴのすぐ隣で、極端な高温スパイクをほぼ無傷で生き延びる群体が存在するのである。高度な遺伝子配列解析により、この顕著な違いの多くはサンゴ宿主自身のDNAだけでなく、体内に棲む共生藻類の異なる系統間の生理学的差異に由来することが明らかになった。",
+          "具体的には、一部の藻類系統――特にドゥルスディニウム属（Durusdinium）に属するもの――は顕著な耐熱性を示す。体内の藻類群集をこうした耐熱性の高い共生体へと切り替える「共生体シャッフリング」と呼ばれる動的な過程を経たサンゴは、熱に弱い系統を宿す群体よりも最大で摂氏1.5度高い水温に耐えることができる。それでもなお、この適応戦略には明確な生理学的トレードオフが伴う。耐熱性藻類は通常の環境水温下では宿主への固定炭素とエネルギーの供給量が少ない傾向があり、比較的涼しい年には骨格成長の鈍化や繁殖力の低下を招くのである。",
+          "これらの発見に勇気づけられ、オーストラリアやハワイの保全研究所では「人為的進化支援」の実験が進められている。高温水槽で耐熱性藻類を何世代にもわたって培養し、劣化したサンゴ礁へ移植する前の若いサンゴ幼生に導入する試みだ。それでも海洋生態学者たちは、微生物を用いた介入を急速な世界的排出削減の代替手段と見なすべきではないと強く警鐘を鳴らす。最も強靭な共生関係にも厳格な耐熱上限があり、海洋温暖化が歯止めなく続けば、共生体シャッフリングは脆弱なサンゴ礁に貴重な数十年間の回復猶予をもたらしはしても、容赦ない地球規模の温暖化を無期限に上回り続けることはできないのである。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why do heat-stressed corals expel their symbiotic algae during bleaching?",
+            "question_ja": "白化現象の際、熱ストレスを受けたサンゴが共生藻類を放出するのはなぜか。",
+            "choices": [
+              "The algae stop receiving sufficient sunlight near the ocean surface.",
+              "The algae consume the coral's calcium carbonate skeleton for nutrients.",
+              "Malfunctioning algae produce harmful molecules that injure coral cells.",
+              "Warmer water allows coral polyps to obtain energy without photosynthesis."
+            ],
+            "choices_ja": [
+              "藻類が海面付近で十分な太陽光を受け取れなくなるから。",
+              "藻類が栄養のためにサンゴの炭酸カルシウム骨格を消費するから。",
+              "機能不全を起こした藻類がサンゴ細胞を傷つける有害分子を生成するから。",
+              "水温上昇によりサンゴポリプが光合成なしでエネルギーを得られるようになるから。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 2: 'Heat stress disrupts the algae's photosynthetic machinery, causing them to generate excessive reactive oxygen molecules that damage coral cells. To avoid lethal toxicity, the coral expels its algal partners'",
+            "explanation": "第2段落より、熱ストレスで藻類の光合成機構が乱れ、サンゴ細胞を傷つける過剰な活性酸素分子を生み出すため、致命的な毒性を避けようと藻類を放出する。3が正確。",
+            "key_vocab": [
+              {
+                "en": "expel",
+                "ja": "追い出す、放出する",
+                "pos": "動詞"
+              },
+              {
+                "en": "toxicity",
+                "ja": "毒性",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What puzzled marine biologists who inspected reefs damaged by marine heatwaves?",
+            "question_ja": "海洋熱波で被害を受けたサンゴ礁を調査した海洋生物学者たちが興味深い異変として注目したのは何か。",
+            "choices": [
+              "Some coral colonies survived intact right next to severely bleached members of the same species.",
+              "Bleached corals recovered more rapidly in the Caribbean than in the Great Barrier Reef.",
+              "Coral hosts altered their own DNA within a single week of rising ocean temperatures.",
+              "Photosynthetic algae migrated completely out of tropical waters toward polar seas."
+            ],
+            "choices_ja": [
+              "同種の深刻に白化した個体のすぐ隣で、ほぼ無傷で生き残るサンゴ群体があったこと。",
+              "白化したサンゴがグレート・バリア・リーフよりカリブ海で速く回復したこと。",
+              "サンゴ宿主が海水温上昇からわずか1週間以内に自身のDNAを変化させたこと。",
+              "光合成藻類が熱帯海域から極地海域へ完全に移動したこと。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'certain coral colonies survive extreme thermal spikes almost unscathed alongside bleached neighbors of the very same species.'",
+            "explanation": "第3段落に「まったく同じ種の白化したサンゴのすぐ隣で、極端な高温スパイクをほぼ無傷で生き延びる群体がある（survive extreme thermal spikes almost unscathed）」と述べられている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "unscathed",
+                "ja": "無傷の、損害を受けない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "lineage",
+                "ja": "系統、血統",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What drawback is associated with corals adopting heat-tolerant Durusdinium algae?",
+            "question_ja": "サンゴが耐熱性の高いドゥルスディニウム属の藻類を採用することには、どのような欠点が伴うか。",
+            "choices": [
+              "The corals lose their ability to absorb inorganic nutrients from seawater.",
+              "The corals grow more slowly and reproduce less during normal cooler periods.",
+              "The algae trigger immediate bleaching whenever water temperatures drop.",
+              "The corals become unusually vulnerable to wave erosion during mild winters."
+            ],
+            "choices_ja": [
+              "サンゴが海水から無機栄養塩を吸収する能力を失う。",
+              "通常の涼しい時期にサンゴの成長が遅くなり繁殖力も低下する。",
+              "水温が下がるたびに藻類が即座に白化を引き起こす。",
+              "穏やかな冬にサンゴが波の侵食に対して異常に弱くなる。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'Heat-tolerant algae generally transfer less energy to their coral hosts under normal temperatures, resulting in slower skeletal growth and reduced reproductive output during cooler years.'",
+            "explanation": "第4段落のトレードオフの記述に一致。耐熱性藻類は通常水温下でのエネルギー供給量が少ないため、涼しい年には骨格成長の鈍化（slower skeletal growth）と繁殖力低下（reduced reproductive output）を招く。",
+            "key_vocab": [
+              {
+                "en": "trade-off",
+                "ja": "トレードオフ、二律背反",
+                "pos": "名詞"
+              },
+              {
+                "en": "physiological",
+                "ja": "生理学的な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What is the marine ecologists' overall view of 'assisted evolution' in the final paragraph?",
+            "question_ja": "最終段落における「人為的進化支援」に対する海洋生態学者たちの全体的な見解はどれか。",
+            "choices": [
+              "It has already proven completely ineffective in Australian and Hawaiian laboratories.",
+              "It will soon make international carbon-reduction treaties unnecessary for reef survival.",
+              "It should be banned until heat-tolerant algae match the growth rates of native strains.",
+              "It can offer temporary resilience, yet curbing global warming remains essential."
+            ],
+            "choices_ja": [
+              "オーストラリアとハワイの研究所ですでに完全に無効だと証明されている。",
+              "サンゴ礁の存続にとって国際的な炭素削減条約をまもなく不要にするだろう。",
+              "耐熱性藻類が在来系統の成長率に並ぶまで禁止されるべきである。",
+              "一時的な回復猶予をもたらし得るが、地球温暖化の抑制が依然不可欠である。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'symbiont shuffling may buy reefs valuable decades of resilience, but it cannot indefinitely outpace relentless planetary heating.'",
+            "explanation": "最終段落では、微生物介入は排出削減の代替にはならず、貴重な数十年間の回復猶予（temporary resilience）は稼げても、地球温暖化そのものを抑えることが不可欠であると結論づけている。4が最適。",
+            "key_vocab": [
+              {
+                "en": "degraded",
+                "ja": "劣化した、荒廃した",
+                "pos": "形容詞"
+              },
+              {
+                "en": "relentless",
+                "ja": "容赦ない、絶え間ない",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In recent years, agricultural scientists have increasingly turned to genome editing to develop resilient crops that can better withstand erratic weather and destructive plant diseases. Unlike older genetic modification techniques that transfer foreign DNA between unrelated species, genome editing precisely alters a plant's own existing genetic sequence. Because these targeted changes closely resemble natural variations, several nations have relaxed approval procedures to bring edited produce to market more rapidly.",
+        "Supporters emphasize that genome-edited crops offer substantial environmental and nutritional advantages for growing populations. By creating staple grains that thrive with less irrigation and fewer synthetic pesticides, farmers can reduce chemical runoff into nearby rivers while stabilizing harvests during severe heatwaves. Furthermore, researchers have already engineered everyday vegetables containing elevated levels of essential vitamins and heart-healthy compounds, potentially strengthening public health in regions facing chronic micronutrient deficiencies.",
+        "Nevertheless, critics highlight persistent economic and regulatory obstacles that could undermine those gains. Seed corporations hold broad patents on many advanced editing tools, raising fears that small-scale growers could face steeper seed prices and narrower planting choices. In addition, inconsistent labeling rules across international markets confuse consumers and complicate agricultural trade. Without transparent oversight and fair licensing policies, skeptics warn that genome editing may widen inequalities within the global food system."
+      ],
+      "source_translations": [
+        "近年、農学研究者たちは不規則な天候や破壊的な植物の病害によりよく耐えられる強靭な作物を開発するため、ゲノム編集への依存を強めている。無関係な種間で外来DNAを移植する従来の遺伝子組換え技術とは異なり、ゲノム編集は植物が本来持つ既存の遺伝子配列を精密に改変する。こうした標的を絞った変化は自然変異に酷似しているため、複数の国々が編集済み農産物をより迅速に市場へ届けるべく承認手続きを緩和している。",
+        "支持派は、ゲノム編集作物が拡大する人口に対して環境面および栄養面で大きな利点をもたらすと強調する。より少ない灌漑用水や合成農薬で育つ主要穀物を作り出すことで、農家は厳しい熱波の際にも収穫を安定させつつ近隣河川への化学物質の流出を減らせる。さらに研究者らは、必須ビタミンや心臓に良い成分を豊富に含む日常的な野菜をすでに開発しており、慢性的な微量栄養素不足に直面する地域の公衆衛生を高める可能性がある。",
+        "それでもなお、批判派はそうした成果を損ねかねない根強い経済的・規制上の障壁を指摘している。種子大企業が多くの先端編集ツールに広範な特許を保有しているため、小規模農家が種子価格の高騰や作付け選択肢の狭まりに直面しかねないとの懸念が生じている。さらに、国際市場ごとに表示規則が統一されていないことが消費者を混乱させ、農産物貿易を複雑にしている。透明な監督と公正なライセンス政策がなければ、ゲノム編集は世界の食料システム内の格差を広げかねないと懐疑派は警告している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：気候変動や病害に強い作物づくりのため、種本来の遺伝子を精密に改変するゲノム編集が普及し、一部で規制緩和も進んでいる。",
+          "keywords": [
+            "genome editing",
+            "crops",
+            "alter",
+            "approval",
+            "regulations"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、水・農薬の使用削減による環境負荷低減と収穫安定、さらに栄養価向上による公衆衛生の改善がある。",
+          "keywords": [
+            "water",
+            "pesticides",
+            "harvests",
+            "nutritional",
+            "health"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、企業特許による小規模農家の負担増や、国際的な表示規制の不統一による消費者混乱・貿易障壁がある。",
+          "keywords": [
+            "patents",
+            "small farmers",
+            "labeling",
+            "trade",
+            "inequality"
+          ]
+        }
+      ],
+      "model_answer": "Precision gene editing is gaining momentum in agriculture as countries ease rules for modifying plants' native DNA to resist climate stress. Proponents note that such crops conserve water, curb pesticide pollution, ensure steadier yields, and deliver richer nutrition. Conversely, critics caution that corporate patents could burden smallholder farmers, while conflicting global labeling standards bewilder shoppers and hinder exports unless equitable governance is established.",
+      "model_answer_ja": "気候ストレスに耐えるため植物本来のDNAを改変する規制を各国が緩和するなか、精密な遺伝子編集が農業分野で勢いを増している。推進派は、こうした作物が節水や農薬汚染の抑制、収量の安定化に加え、より豊かな栄養供給を実現すると指摘する。一方、批判派は公正な統治が確立されなければ、企業特許が小規模農家の負担となり、矛盾する国際表示基準が消費者を惑わせ輸出を妨げかねないと警鐘を鳴らしている。",
+      "explanation": "【要約のポイント】第1段落の「種固有のDNA改変＋承認緩和」を1文に圧縮。第2段落の利点（節水・農薬流出抑制・収量安定・栄養強化）を並列構造で簡潔に言い換え。第3段落は Conversely で対比し、特許による小規模農家負担と表示基準不統一による混乱・輸出阻害をまとめている（計63語）。本文の連続語句をコピーせず、relaxed approval procedures → ease rules、synthetic pesticides → pesticide pollution、small-scale growers → smallholder farmers のように高度に言い換えている点が高評価につながる。",
+      "useful_expressions": [
+        {
+          "en": "... is gaining momentum in ...",
+          "ja": "〜は…の分野で勢いを増している"
+        },
+        {
+          "en": "Proponents note that ...",
+          "ja": "推進派は〜であると指摘している"
+        },
+        {
+          "en": "Conversely, critics caution that ...",
+          "ja": "反対に、批判派は〜であると警告している"
+        },
+        {
+          "en": "unless equitable governance is established",
+          "ja": "公正な統治体制が確立されない限り"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Governments should impose higher digital service taxes on multinational technology corporations.",
+      "topic_ja": "賛成か反対か：政府は多国籍テクノロジー企業に対してより高いデジタルサービス税を課すべきである。",
+      "points": [
+        "Economic fairness",
+        "Innovation",
+        "Public revenue",
+        "Consumer prices"
+      ],
+      "model_answer_agree": "I agree that governments should levy higher digital service taxes on multinational technology corporations. This policy is essential for economic fairness and public revenue.\n\nFirst, raising digital taxes promotes economic fairness between global tech giants and local enterprises. Many multinational platforms generate massive profits from domestic users while routing earnings through low-tax jurisdictions. Requiring them to pay taxes where their revenues actually originate creates a more level playing field for regional businesses.\n\nSecond, stronger taxation generates vital public revenue. Governments face growing financial demands to maintain infrastructure, healthcare, and education. Additional funds collected from highly profitable technology firms can ease fiscal deficits without placing heavier tax burdens on ordinary households.\n\nIn conclusion, increasing digital service taxes ensures fairer market competition and strengthens national budgets, making it a justified policy in the modern economy.",
+      "model_answer_agree_ja": "私は、政府は多国籍テクノロジー企業により高いデジタルサービス税を課すべきだという意見に賛成である。この政策は経済的公平性と公的財源の確保にとって不可欠である。\n\n第一に、デジタル課税の引き上げは巨大IT企業と地元企業との間の経済的公平性を促進する。多くの多国籍プラットフォームは国内利用者から巨額の利益を上げながら、収益を低税率国経由で処理している。収益が実際に生じた場所での納税を求めることは、地域企業にとってより公正な競争条件を生み出す。\n\n第二に、課税強化は不可欠な公的財源を生み出す。政府はインフラ、医療、教育を維持するため増大する財政需要に直面している。高収益のテクノロジー企業から徴収される追加財源は、一般家計の税負担を増やさずに財政赤字を緩和できる。\n\n結論として、デジタルサービス税の引き上げは公正な市場競争を確保し国家財政を強化するため、現代経済において正当な政策である。",
+      "model_answer_disagree": "I disagree with the idea that governments should impose higher digital service taxes on multinational technology corporations. Doing so could hinder innovation and raise consumer prices.\n\nFirst, heavier taxation may discourage technological innovation. Leading digital enterprises reinvest substantial portions of their earnings into artificial intelligence, cloud infrastructure, and cybersecurity research. If excessive taxes erode their capital, these firms might scale back risky research projects that ultimately benefit society as a whole.\n\nSecond, higher digital levies are often passed directly onto consumers. When platforms face steeper operating expenses, they frequently increase subscription fees, advertising rates, and marketplace commissions. Small online merchants and everyday households would therefore bear the hidden financial cost of the policy.\n\nFor these reasons, rather than imposing punitive digital taxes, governments should pursue balanced international frameworks that protect consumers and sustain innovation.",
+      "model_answer_disagree_ja": "私は、政府が多国籍テクノロジー企業により高いデジタルサービス税を課すべきだという意見に反対である。そうすることはイノベーションを阻害し、消費者物価を引き上げかねない。\n\n第一に、課税強化は技術革新を萎縮させる恐れがある。主要デジタル企業は収益の相当部分を人工知能、クラウド基盤、サイバーセキュリティ研究に再投資している。過度な課税で資本が削られれば、最終的に社会全体の利益となるリスクの高い研究計画を縮小しかねない。\n\n第二に、より高いデジタル課税はしばしば消費者へ直接転嫁される。プラットフォーム企業は運営コストが上がると、サブスクリプション料金や広告費、販売手数料を引き上げることが多い。その結果、小規模オンライン事業者や一般家計が政策の隠れた経済的負担を負うことになる。\n\nこれらの理由から、懲罰的なデジタル課税ではなく、消費者を保護し革新を維持する均衡の取れた国際枠組みを追求すべきである。",
+      "explanation": "【エッセイ構成のコツ】4つのPOINTSから2つを明確に選び、序論・本論1・本論2・結論の4段落で120〜150語にまとめる。賛成例では Economic fairness（地元企業との公正な競争条件）と Public revenue（公共インフラ・医療・教育財源の確保）を選択し133語で構成。反対例では Innovation（研究開発投資の萎縮）と Consumer prices（料金・手数料へのコスト転嫁）を選び134語で構成している。levy taxes（課税する）、a level playing field（公正な競争条件）、erode capital（資本を削る）などB2–C1水準の語彙を自然に織り込むと高得点が狙える。",
+      "useful_expressions": [
+        {
+          "en": "create a more level playing field for ...",
+          "ja": "〜にとってより公正な競争条件を生み出す"
+        },
+        {
+          "en": "place heavier burdens on ordinary households",
+          "ja": "一般家計により重い負担を課す"
+        },
+        {
+          "en": "be passed directly onto consumers",
+          "ja": "消費者へ直接転嫁される"
+        },
+        {
+          "en": "scale back risky research projects",
+          "ja": "リスクの高い研究計画を縮小する"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did the procurement team approve our request for the upgraded laboratory microscope?",
+            "ja": "調達チームは私たちのアップグレード版顕微鏡の申請を承認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not quite. They said the optical model we picked exceeds this quarter's equipment cap by four thousand dollars.",
+            "ja": "完全にはね。私たちが選んだ光学モデルは今四半期の備品上限を4000ドル超えているって言われたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's frustrating, especially with the grant review next month. Did they suggest waiting until October?",
+            "ja": "それは困ったわね、来月助成金審査があるのに。10月まで待つよう提案されたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, they offered to split the purchase with the biochemistry department if we agree to share access two days a week.",
+            "ja": "いや、週2日共同利用することに同意すれば、生化学部と購入費を折半できるって提案してくれたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Our team mostly runs assays Monday through Wednesday, so sharing on Thursdays and Fridays wouldn't slow us down at all.",
+            "ja": "うちのチームはだいたい月曜から水曜に分析を行うから、木曜と金曜に共有するなら全然支障ないわ。"
+          }
+        ],
+        "question": "What will the woman probably agree to do?",
+        "question_ja": "女性はおそらく何に同意すると思われますか。",
+        "choices": [
+          "Co-fund and share the microscope with another department",
+          "Postpone buying the microscope until October",
+          "Select a less expensive optical model for the review",
+          "Cancel the biochemistry assays scheduled for Thursday"
+        ],
+        "choices_ja": [
+          "他部署と費用を折半して顕微鏡を共有する",
+          "顕微鏡の購入を10月まで延期する",
+          "審査のためにより安価な光学モデルを選ぶ",
+          "木曜に予定されている生化学分析を中止する"
+        ],
+        "answer": 1,
+        "explanation": "男性が「週2日共同利用する条件で生化学部と購入費を折半する案」を伝え、女性が「木・金に共有するなら全く支障ない（wouldn't slow us down at all）」と肯定的に応じているため、1が正解。",
+        "key_vocab": [
+          {
+            "en": "procurement",
+            "ja": "調達、購買",
+            "pos": "名詞"
+          },
+          {
+            "en": "cap",
+            "ja": "上限、限度額",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Professor Patel, I noticed my draft thesis still has several comments about the literature review section.",
+            "ja": "パテル教授、私の論文草稿の先行研究レビュー部分にまだいくつかコメントが残っているのに気づきました。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, Daniel. Your statistical analysis is solid, but you summarized earlier studies one by one without comparing their methodologies.",
+            "ja": "ええ、ダニエル。統計分析は堅実ですが、先行研究の手法を比較せずに一つずつ要約しただけになっています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So instead of listing them chronologically, I should group them by the research frameworks they used?",
+            "ja": "では時系列に並べるのではなく、使われている研究枠組みごとに分類すべきでしょうか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Exactly. That will show the committee clearly where your own experiment fills a gap.",
+            "ja": "その通りです。そうすればあなたの実験がどの空白を埋めるのかが審査委員会に明確に伝わります。"
+          }
+        ],
+        "question": "What does Professor Patel advise Daniel to revise?",
+        "question_ja": "パテル教授はダニエルに何を修正するよう助言していますか。",
+        "choices": [
+          "Recalculate the statistical results in his main experiment",
+          "Reorganize the literature review around research methods",
+          "Remove studies published before the previous decade",
+          "Shorten the thesis introduction for the committee"
+        ],
+        "choices_ja": [
+          "主実験の統計結果を再計算する",
+          "先行研究レビューを研究手法別に再構成する",
+          "過去10年より前に発表された研究を削除する",
+          "審査委員会向けに論文の序論を短縮する"
+        ],
+        "answer": 2,
+        "explanation": "教授は先行研究を手法比較せずに並べるのではなく、研究枠組みごとに整理すべき（group them by the research frameworks）と指導している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "literature review",
+            "ja": "先行研究レビュー",
+            "pos": "名詞"
+          },
+          {
+            "en": "chronologically",
+            "ja": "時系列に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you checked the hotel reservations for our regional sales summit in Osaka?",
+            "ja": "大阪での地域営業サミットのホテル予約は確認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I just called them. Because the convention center moved our keynote speech to nine in the morning, we'll need to arrive Sunday evening instead of Monday.",
+            "ja": "ちょうど電話したよ。会場側が基調講演を午前9時に移したから、月曜ではなく日曜の夕方に到着する必要があるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did they have rooms available for the extra night?",
+            "ja": "追加の1泊分の部屋は空いていた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Only at their sister hotel two blocks away, unless we downgrade from suites to standard single rooms at the main venue.",
+            "ja": "本館でスイートから標準シングルにグレードダウンしない限り、2ブロック先の姉妹ホテルしか空きがないって。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let's stay right at the main venue. Walking across town with presentation gear in the rain would be a nightmare.",
+            "ja": "本館に泊まりましょう。雨の中プレゼン機材を持って街を歩くのは悪夢だわ。"
+          }
+        ],
+        "question": "What do the speakers decide to do about their accommodations?",
+        "question_ja": "2人は宿泊について何を決めますか。",
+        "choices": [
+          "Book rooms at the sister hotel two blocks away",
+          "Keep their original Monday morning arrival schedule",
+          "Switch to standard rooms inside the main hotel",
+          "Move the keynote speech to an afternoon session"
+        ],
+        "choices_ja": [
+          "2ブロック先の姉妹ホテルの部屋を予約する",
+          "当初の月曜朝到着の予定を維持する",
+          "本館ホテル内の標準客室に切り替える",
+          "基調講演を午後のセッションへ移す"
+        ],
+        "answer": 3,
+        "explanation": "男性が「本館の標準シングルへグレードダウンすれば泊まれる」と伝え、女性が「本館に泊まりましょう（Let's stay right at the main venue）」と決断しているため、3が正解。",
+        "key_vocab": [
+          {
+            "en": "keynote speech",
+            "ja": "基調講演",
+            "pos": "名詞"
+          },
+          {
+            "en": "downgrade",
+            "ja": "格下げする、グレードを下げる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Clara, I heard the city council rejected the proposal to turn the abandoned rail yard into a shopping complex.",
+            "ja": "クララ、市議会が旧鉄道操車場をショッピング複合施設にする計画を否決したって聞いたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, they didn't reject it outright—they deferred the vote until the developer submits an independent traffic-impact study.",
+            "ja": "ううん、完全に否決したわけじゃないの。開発業者が独立機関の交通影響調査を提出するまで採決を延期したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I suppose local shopkeepers are relieved either way.",
+            "ja": "どちらにせよ地元の商店主たちはほっとしているだろうね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, quite a few business owners along Main Street want the redevelopment because foot traffic has fallen thirty percent since the department store closed.",
+            "ja": "実はメイン通りの商店主の多くは再開発を望んでいるのよ。百貨店が閉店してから人通りが30％も減っているからね。"
+          }
+        ],
+        "question": "What does Clara say about the local business owners?",
+        "question_ja": "クララは地元の商店主たちについて何と言っていますか。",
+        "choices": [
+          "They organized a petition to block the rail yard proposal.",
+          "Most of them plan to relocate into the new shopping complex.",
+          "They funded an independent traffic study for the city council.",
+          "Many of them support the project to revive customer traffic."
+        ],
+        "choices_ja": [
+          "操車場計画を阻止するための署名運動を組織した。",
+          "大半が新しいショッピング複合施設へ移転する予定だ。",
+          "市議会向けに独立交通調査の資金を提供した。",
+          "客足を回復させるため多くが再開発計画を支持している。"
+        ],
+        "answer": 4,
+        "explanation": "クララは「メイン通りの商店主の多くは、人通り（foot traffic）が30％減ったので再開発を望んでいる」と述べている。4が正解。",
+        "key_vocab": [
+          {
+            "en": "defer",
+            "ja": "延期する、先送りする",
+            "pos": "動詞"
+          },
+          {
+            "en": "foot traffic",
+            "ja": "歩行者数、客足",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Hi, I'm calling to check why my annual membership renewal for the botanical garden was charged twice on my credit card statement.",
+            "ja": "こんにちは、植物園の年間会員更新料がクレジットカード明細に二重請求されている理由を確認したくてお電話しました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me pull up your account, Ms. Takahashi. Oh, I see what happened—you enrolled in auto-renewal last April, and then submitted a manual renewal online yesterday.",
+            "ja": "アカウントを確認いたします、高橋様。ああ、原因が分かりました。昨年4月に自動更新に登録されており、昨日オンラインで手動更新も行われたようです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I completely forgot about the auto-renewal! Can you refund the duplicate payment?",
+            "ja": "自動更新のことをすっかり忘れていました！重複分の支払いを返金していただけますか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Certainly. I'll void yesterday's transaction right now, and the credit should appear on your card within five business days.",
+            "ja": "もちろんです。昨日の取引をただちに取り消しますので、5営業日以内にカードへ返金が反映されます。"
+          }
+        ],
+        "question": "Why was the woman billed twice?",
+        "question_ja": "女性が二重に請求されたのはなぜですか。",
+        "choices": [
+          "The garden's billing software experienced a technical outage.",
+          "She accidentally upgraded to a family membership tier.",
+          "She manually renewed despite already having automatic renewal.",
+          "Her bank processed last April's charge a second time."
+        ],
+        "choices_ja": [
+          "植物園の請求ソフトに技術的障害が起きたから。",
+          "誤って家族会員プランへアップグレードしたから。",
+          "自動更新に登録済みにもかかわらず手動更新したから。",
+          "銀行が昨年4月の請求を再度処理したから。"
+        ],
+        "answer": 3,
+        "explanation": "係員の説明より、自動更新（auto-renewal）に登録されていたにもかかわらず昨日手動更新（manual renewal）を行ったことが原因。3が正解。",
+        "key_vocab": [
+          {
+            "en": "duplicate",
+            "ja": "重複した、複製の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "void",
+            "ja": "（取引などを）無効にする、取り消す",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Are you joining the volunteer coastal cleanup this Saturday morning?",
+            "ja": "今週土曜朝の海岸清掃ボランティアに参加する？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I really wanted to, especially after seeing how much plastic washed ashore after last week's storm. Unfortunately, my sister is moving apartments and asked me to help drive the van.",
+            "ja": "本当は参加したかったの、先週の嵐のあとどれほどプラスチックが打ち上げられたか見てなおさら。でもあいにく妹が引っ越しでバンの運転を手伝ってほしいって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "No worries. Our marine club is hosting a second sweep at North Harbor next Sunday afternoon, too.",
+            "ja": "気にしないで。うちの海洋クラブは来週日曜の午後にもノースハーバーで2回目の清掃をやるんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That works much better. Put my name down for North Harbor, and I'll bring extra sorting gloves.",
+            "ja": "その方がずっと都合がいいわ。ノースハーバーの方に私の名前を入れておいて、予備の分別用手袋を持っていくわね。"
+          }
+        ],
+        "question": "What does the woman plan to do?",
+        "question_ja": "女性は何をする予定ですか。",
+        "choices": [
+          "Participate in next Sunday's harbor cleanup",
+          "Help her sister move on Sunday afternoon",
+          "Organize a plastic recycling drive on Saturday",
+          "Rent a van to transport cleanup volunteers"
+        ],
+        "choices_ja": [
+          "来週日曜の港の清掃活動に参加する",
+          "日曜の午後に妹の引っ越しを手伝う",
+          "土曜日にプラスチック回収運動を主催する",
+          "清掃ボランティア輸送用のバンを借りる"
+        ],
+        "answer": 1,
+        "explanation": "今週土曜は妹の引っ越しで無理だが、来週日曜午後のノースハーバー清掃に名前を入れてほしい（Put my name down for North Harbor）と言っている。1が正解。",
+        "key_vocab": [
+          {
+            "en": "wash ashore",
+            "ja": "岸に打ち上げられる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "sweep",
+            "ja": "一斉清掃、掃討",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, how is the new onboarding software working out for the customer support hires?",
+            "ja": "ケンジ、新しい研修ソフトはカスタマーサポートの新人たちにどう作用している？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The interactive troubleshooting modules are great—trainees are solving ticket simulations twice as fast as before.",
+            "ja": "対話型のトラブル対応モジュールは素晴らしいよ。研修生たちが以前の2倍の速さで問い合わせ演習を解いているんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Sounds like it was worth the licensing fee then.",
+            "ja": "それならライセンス料を払った甲斐があったみたいね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Mostly, yes. One minor snag is that the audio captions lag behind the video narration, which slows down non-native speakers during the timed quizzes.",
+            "ja": "おおむねね。一つ小さな難点は、音声字幕が動画のナレーションより遅れることで、時間制限付きクイズで非ネイティブ話者のペースが落ちてしまうんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let's flag that with the vendor before we roll it out to our Singapore branch.",
+            "ja": "シンガポール支店に展開する前にベンダーへその点を指摘しておきましょう。"
+          }
+        ],
+        "question": "What problem with the software does Kenji mention?",
+        "question_ja": "ケンジはソフトウェアのどのような問題点を挙げていますか。",
+        "choices": [
+          "The ticket simulations are too difficult for new hires.",
+          "Its annual licensing fee exceeds the department's budget.",
+          "The subtitles are out of sync with the spoken narration.",
+          "It cannot be installed on computers at the Singapore branch."
+        ],
+        "choices_ja": [
+          "問い合わせ演習が新人には難しすぎる。",
+          "年間ライセンス料が部署の予算を超えている。",
+          "字幕が音声ナレーションとずれている。",
+          "シンガポール支店のパソコンにインストールできない。"
+        ],
+        "answer": 3,
+        "explanation": "ケンジは「音声字幕が動画のナレーションより遅れる（the audio captions lag behind the video narration）」と述べており、3（out of sync）に正確に一致する。",
+        "key_vocab": [
+          {
+            "en": "onboarding",
+            "ja": "新人研修・受け入れ導入",
+            "pos": "名詞"
+          },
+          {
+            "en": "snag",
+            "ja": "ちょっとした支障、難点",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you manage to get tickets for the philharmonic orchestra's Mahler performance?",
+            "ja": "フィルハーモニー管弦楽団のマーラー公演のチケット、取れた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I logged in five minutes after sales opened, and the entire main floor was already sold out.",
+            "ja": "販売開始から5分後にログインしたんだけど、1階席全体がもう完売していたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Don't tell me you missed out completely.",
+            "ja": "まさか完全に逃したわけじゃないよね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not quite. I grabbed two seats in the upper choir balcony behind the orchestra. You don't see the soloists' faces well, but watching the conductor straight on is supposed to be thrilling.",
+            "ja": "完全にはね。オーケストラ後方の2階合唱席を2枚押さえたわ。ソリストの顔はよく見えないけど、指揮者を真正面から見られるのは迫力があるんですって。"
+          }
+        ],
+        "question": "What does the woman say about the seats she bought?",
+        "question_ja": "女性は購入した座席について何と言っていますか。",
+        "choices": [
+          "They offer a direct front view of the conductor.",
+          "They are located near the front of the main floor.",
+          "They provide the clearest view of the soloists' faces.",
+          "They were purchased at a discount from a resale site."
+        ],
+        "choices_ja": [
+          "指揮者を真正面から見ることができる。",
+          "1階席の前方付近に位置している。",
+          "ソリストの顔が最もよく見える。",
+          "転売サイトから割引価格で購入した。"
+        ],
+        "answer": 1,
+        "explanation": "女性が「オーケストラ後方の合唱席で、指揮者を真正面から見られる（watching the conductor straight on）」と述べている。1が正解。",
+        "key_vocab": [
+          {
+            "en": "miss out",
+            "ja": "機会を逃す",
+            "pos": "句動詞"
+          },
+          {
+            "en": "straight on",
+            "ja": "真正面から",
+            "pos": "副詞句"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Mark, why are there stacks of cardboard boxes piled up in the archive room?",
+            "ja": "マーク、資料室に段ボール箱が山積みになっているのはどうして？"
+          },
+          {
+            "speaker": "Man",
+            "text": "The municipal library is renovating its basement storage, so they asked our historical society to house their nineteenth-century newspaper microfilms temporarily.",
+            "ja": "市立図書館が地下書庫を改装していて、19世紀の新聞マイクロフィルムを一時的にうちの歴史協会で預かってほしいって頼まれたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—isn't our archive room humidity control acting up again? Microfilm degrades quickly if the air gets damp.",
+            "ja": "ちょっと待って、うちの資料室の湿度調整装置、また調子が悪くなってなかった？空気が湿るとマイクロフィルムはすぐ劣化するわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Good catch. I'll call the maintenance crew immediately and keep the boxes sealed in the climate-controlled vault until the repair is finished.",
+            "ja": "よく気づいてくれた。すぐ保守班に電話して、修理が終わるまで箱を密封したまま空調管理保管庫に入れておくよ。"
+          }
+        ],
+        "question": "Why is the woman concerned about storing the microfilms in the archive room?",
+        "question_ja": "女性はなぜ資料室にマイクロフィルムを保管することを懸念していますか。",
+        "choices": [
+          "The boxes block the emergency exit to the basement.",
+          "The room's humidity system may not be working properly.",
+          "The historical society lacks permission from the library.",
+          "The microfilms need to be digitized before being moved."
+        ],
+        "choices_ja": [
+          "箱が地下への非常口を塞いでいるから。",
+          "部屋の湿度管理装置が正常に機能していないかもしれないから。",
+          "歴史協会が図書館から許可を得ていないから。",
+          "移動前にマイクロフィルムをデジタル化する必要があるから。"
+        ],
+        "answer": 2,
+        "explanation": "女性が「資料室の湿度調整装置（humidity control）の調子が悪く、湿気でマイクロフィルムが劣化する」と指摘している。2が正解。",
+        "key_vocab": [
+          {
+            "en": "act up",
+            "ja": "調子が悪くなる、故障する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "degrade",
+            "ja": "劣化する、品質が落ちる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "I thought we were launching the redesigned mobile banking app on June first.",
+            "ja": "刷新したモバイルバンキングアプリは6月1日に公開する予定だったと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We were, until external penetration testers uncovered a minor flaw in the biometric login screen.",
+            "ja": "その予定だったのよ、外部の侵入テスト担当者が生体認証ログイン画面に小さな欠陥を見つけるまではね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "How serious is it? Will we have to push the release back by a month?",
+            "ja": "どれくらい深刻なんだい？公開を1か月遅らせないといけない？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Fortunately, the engineers already patched the code. We just need ten extra days for regulatory sign-off before pushing it to the app stores.",
+            "ja": "幸いエンジニアがすでにコードを修正したわ。アプリストアに公開する前に規制当局の承認を得るのにあと10日必要なだけよ。"
+          }
+        ],
+        "question": "Why was the app launch delayed?",
+        "question_ja": "アプリの公開が延期されたのはなぜですか。",
+        "choices": [
+          "App store reviewers rejected the redesigned interface.",
+          "The engineering team needed a full month to rewrite the code.",
+          "Customers complained about the biometric login layout.",
+          "Outside security testers detected a login vulnerability."
+        ],
+        "choices_ja": [
+          "アプリストアの審査担当が刷新デザインを却下したから。",
+          "エンジニアチームがコード書き直しに丸1か月必要だったから。",
+          "顧客が生体認証ログインの配置に苦情を言ったから。",
+          "外部のセキュリティ検査員がログインの脆弱性を発見したから。"
+        ],
+        "answer": 4,
+        "explanation": "女性が「外部の侵入テスト担当者が生体認証ログイン画面に小さな欠陥を見つけた（external penetration testers uncovered a minor flaw in the biometric login screen）」と説明している。4が正解。",
+        "key_vocab": [
+          {
+            "en": "penetration tester",
+            "ja": "侵入テスト担当者",
+            "pos": "名詞"
+          },
+          {
+            "en": "sign-off",
+            "ja": "最終承認",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, you look exhausted. Were you up late editing the documentary footage again?",
+            "ja": "サム、くたくたに見えるわよ。またドキュメンタリー映像の編集で夜更かししたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Actually, the editing is done. I spent four hours trying to clear music rights for a two-minute jazz clip we used in the opening scene.",
+            "ja": "実は編集は終わってるんだ。冒頭シーンで使った2分間のジャズ音源の著作権処理に4時間もかかってしまってね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Did the record label quote an outrageous licensing fee?",
+            "ja": "レコード会社が法外な使用料を提示してきたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Worse—the original publisher went bankrupt years ago, so nobody knows who owns the master recording. I finally asked a conservatory student to compose an original track instead.",
+            "ja": "もっと厄介でね、元の出版社が何年も前に倒産していて、原盤権を誰が持っているのか誰も分からないんだ。結局、音楽院の学生にオリジナル曲を作ってもらうことにしたよ。"
+          }
+        ],
+        "question": "How did Sam resolve the music issue?",
+        "question_ja": "サムは音楽の問題をどのように解決しましたか。",
+        "choices": [
+          "He paid a high licensing fee to the original record label.",
+          "He cut the two-minute opening scene from the documentary.",
+          "He located the current owner of the bankrupt publisher.",
+          "He commissioned a student musician to write a new piece."
+        ],
+        "choices_ja": [
+          "元のレコード会社に高額な使用料を支払った。",
+          "ドキュメンタリーから2分間の冒頭シーンをカットした。",
+          "倒産した出版社の現在の権利所有者を探し出した。",
+          "音楽学生に新しい楽曲の制作を依頼した。"
+        ],
+        "answer": 4,
+        "explanation": "サムは「結局、音楽院の学生にオリジナル曲を作ってもらうことにした（asked a conservatory student to compose an original track instead）」と述べている。4が正解。",
+        "key_vocab": [
+          {
+            "en": "clear rights",
+            "ja": "権利処理を済ませる",
+            "pos": "動詞句"
+          },
+          {
+            "en": "conservatory",
+            "ja": "音楽院",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, does this regional express stop at Greenbridge University?",
+            "ja": "すみません、この地域急行はグリーンブリッジ大学駅に停まりますか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Normally it does, sir, but track resurfacing is underway between Westgate and the university until four o'clock.",
+            "ja": "通常は停車するのですが、午後4時までウェストゲートと大学の区間で線路の舗装改修が行われております。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh, I have a lecture to attend at two-thirty. What's the fastest alternative?",
+            "ja": "ああ、2時半に出席すべき講義があるんです。一番速い代替手段は何でしょう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Stay on this train until Westgate—that's two stops ahead—then catch the free rail-replacement shuttle right outside Exit B. It runs every ten minutes directly to campus.",
+            "ja": "2駅先のウェストゲートまでこのままご乗車になり、B出口を出てすぐの無料代行シャトルにお乗りください。10分間隔でキャンパスへ直行します。"
+          }
+        ],
+        "question": "What should the man do to reach the university?",
+        "question_ja": "男性は大学へ行くために何をすべきですか。",
+        "choices": [
+          "Transfer to a free shuttle bus at Westgate Station",
+          "Wait on the platform until four o'clock for the next train",
+          "Get off at the next stop and take a municipal taxi",
+          "Board a local train from Exit B to Greenbridge"
+        ],
+        "choices_ja": [
+          "ウェストゲート駅で無料シャトルバスに乗り換える",
+          "次の列車を午後4時までホームで待つ",
+          "次の駅で降りて市営タクシーに乗る",
+          "B出口からグリーンブリッジ行きの各駅停車に乗る"
+        ],
+        "answer": 1,
+        "explanation": "係員が「2駅先のウェストゲートまで乗り、B出口すぐの無料代行シャトルに乗るように」と案内している。1が正解。",
+        "key_vocab": [
+          {
+            "en": "underway",
+            "ja": "進行中で、実施中で",
+            "pos": "形容詞"
+          },
+          {
+            "en": "rail-replacement shuttle",
+            "ja": "鉄道代行シャトルバス",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Salt-Tolerant Seagrass Restoration",
+        "speaker_gender": "female",
+        "passage": "Along shallow coastlines worldwide, underwater seagrass meadows perform ecological services comparable to tropical rainforests, trapping suspended sediment and absorbing carbon up to thirty times faster per hectare than terrestrial forests. Yet industrial dredging, agricultural runoff, and warming waters have destroyed nearly a third of global seagrass beds since the late nineteenth century. Early restoration projects struggled because divers transplanted mature shoots individually by hand, a painstaking technique with low survival rates. Recently, however, marine ecologists in Virginia achieved remarkable success by harvesting millions of floating seagrass seeds and broadcasting them evenly across bare sandy seabeds during autumn. Within a decade, more than three thousand hectares regenerated naturally, reviving commercial scallop populations and improving water clarity across the entire bay.",
+        "passage_ja": "世界中の浅い沿岸域では、海草藻場が熱帯雨林に匹敵する生態系サービスを果たしており、浮遊堆積物を捕捉し、1ヘクタール当たり陸上森林の最大30倍の速さで炭素を吸収する。しかし、工業用浚渫、農業排水、海水温上昇により、19世紀後半以降、世界の海草藻場の約3分の1が失われた。初期の再生事業は、ダイバーが成熟した株を1本ずつ手作業で移植していたため、手間がかかる割に生存率が低く難航した。ところが近年、バージニア州の海洋生態学者たちは、浮遊する海草の種子を何百万粒も採取し、秋に裸の砂地海底へ均等にまく手法で目覚ましい成果を上げた。10年以内に3000ヘクタール以上が自然再生し、商業用ホタテ資源が復活したほか、湾全体の水質透明度も向上した。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why did early seagrass restoration efforts often fail?",
+            "question_ja": "初期の海草再生の取り組みがしばしば失敗したのはなぜか。",
+            "choices": [
+              "Hand-planting mature shoots was slow and yielded poor survival.",
+              "Scallop harvesting boats repeatedly damaged newly seeded areas.",
+              "Autumn storms swept freshly broadcast seeds out to deep water.",
+              "Seagrass beds absorbed far less carbon than scientists expected."
+            ],
+            "choices_ja": [
+              "成熟株の手植えは手間がかかり生存率も低かったから。",
+              "ホタテ漁船が種をまいたばかりの区域を繰り返し損壊したから。",
+              "秋の嵐がまかれたばかりの種子を沖合へ流してしまったから。",
+              "海草藻場の炭素吸収量が科学者の予想をはるかに下回ったから。"
+            ],
+            "answer": 1,
+            "explanation": "初期の試みはダイバーが成熟株を手作業で1本ずつ移植しており、手間がかかるうえ生存率が低かった（a painstaking technique with low survival rates）と説明されている。1が正解。",
+            "key_vocab": [
+              {
+                "en": "sediment",
+                "ja": "堆積物",
+                "pos": "名詞"
+              },
+              {
+                "en": "dredging",
+                "ja": "浚渫（しゅんせつ）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "What happened after ecologists in Virginia scattered seagrass seeds across the seabed?",
+            "question_ja": "バージニア州の生態学者たちが海底に海草の種子をまいた後、何が起こったか。",
+            "choices": [
+              "Water clarity declined temporarily due to dense vegetation.",
+              "Only a few hundred hectares survived past the first winter.",
+              "Expansive meadows regrew and boosted local scallop stocks.",
+              "Industrial dredging resumed along the regenerated coastline."
+            ],
+            "choices_ja": [
+              "密集した植生のため水質透明度が一次的に低下した。",
+              "最初の冬を越えて生き残ったのは数百ヘクタールだけだった。",
+              "広大な藻場が再生し地元のホタテ資源が回復した。",
+              "再生した沿岸域で工業用浚渫が再開された。"
+            ],
+            "answer": 3,
+            "explanation": "10年以内に3000ヘクタール以上が自然再生し、商業用ホタテ資源の復活と湾全体の水質透明度向上をもたらした（reviving commercial scallop populations）。3が正解。",
+            "key_vocab": [
+              {
+                "en": "broadcast",
+                "ja": "（種子を）ばらまく",
+                "pos": "動詞"
+              },
+              {
+                "en": "regenerate",
+                "ja": "再生する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The Invention of Standardized Shipping Containers",
+        "speaker_gender": "male",
+        "passage": "Prior to the mid-twentieth century, loading a cargo vessel was an extraordinarily slow and costly ordeal. Dockworkers had to lift individual crates, barrels, and sacks by hand—a method known as break-bulk shipping—meaning ships often spent more time idle in port than sailing across oceans. In 1956, American trucking entrepreneur Malcolm McLean revolutionized global logistics by detaching steel trailer boxes from trucks and hoisting them directly onto a converted oil tanker. Because the sealed metal units could move seamlessly between ships, trains, and lorries without unpacking their contents, loading expenses plunged by more than ninety percent. Once international committees agreed on uniform dimensions and corner-locking fittings in the 1960s, containerization reshaped world trade, enabling manufacturers to disperse factories across continents while drastically lowering consumer retail prices.",
+        "passage_ja": "20世紀半ば以前、貨物船への積載は極めて時間がかかり高額な苦行だった。港湾労働者が木箱や樽、袋を一つひとつ手作業で運ぶ「バラ積み輸送」が行われており、船は航海している時間よりも港で停泊している時間の方が長いこともしばしばだった。1956年、米国のトラック運送起業家マルコム・マクリーンは、鋼鉄製のトレーラー箱をトラックから切り離し、改造タンカーへ直接吊り上げることで世界物流に革命を起こした。密閉金属ユニットは中身を開封せずに船・鉄道・トラック間を途切れなく移動できたため、荷役費用は90％以上急落した。1960年代に国際委員会が統一規格寸法と隅の固定金具で合意すると、コンテナ化は世界貿易を一変させ、製造業者が工場を大陸間に分散させつつ小売価格を大幅に引き下げることを可能にした。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "What was a major inefficiency of break-bulk shipping before 1956?",
+            "question_ja": "1956年以前のバラ積み輸送の大きな非効率性は何だったか。",
+            "choices": [
+              "Cargo ships were too small to carry heavy steel trailers.",
+              "International committees imposed strict limits on crate sizes.",
+              "Railroad companies refused to transport wooden barrels.",
+              "Manual loading kept vessels waiting in ports for long periods."
+            ],
+            "choices_ja": [
+              "貨物船が小さすぎて重い鋼鉄製トレーラーを積めなかった。",
+              "国際委員会が木箱の大きさに厳しい制限を課していた。",
+              "鉄道会社が木樽の輸送を拒否していた。",
+              "手作業の積載により船が長期間港に停泊したままになった。"
+            ],
+            "answer": 4,
+            "explanation": "手作業での積載のため、船は航海時間より港で停泊している時間の方が長かった（spent more time idle in port than sailing）と述べられている。4が正解。",
+            "key_vocab": [
+              {
+                "en": "ordeal",
+                "ja": "苦行、試練",
+                "pos": "名詞"
+              },
+              {
+                "en": "hoist",
+                "ja": "吊り上げる",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What made global containerization possible during the 1960s?",
+            "question_ja": "1960年代に世界的なコンテナ化を可能にした要因は何か。",
+            "choices": [
+              "The construction of wider oil tankers in European shipyards",
+              "Government subsidies for traditional dockworker unions",
+              "International agreement on standard container sizes and locks",
+              "A sharp decline in the cost of manufacturing steel lorries"
+            ],
+            "choices_ja": [
+              "欧州造船所でのより幅広な石油タンカーの建造",
+              "伝統的な港湾労働組合に対する政府補助金",
+              "コンテナの標準寸法と固定金具に関する国際合意",
+              "鋼鉄製トラック製造コストの急激な低下"
+            ],
+            "answer": 3,
+            "explanation": "1960年代に国際委員会が統一規格寸法と隅の固定金具（uniform dimensions and corner-locking fittings）で合意したことが契機となった。3が正解。",
+            "key_vocab": [
+              {
+                "en": "seamlessly",
+                "ja": "途切れなく、円滑に",
+                "pos": "副詞"
+              },
+              {
+                "en": "disperse",
+                "ja": "分散させる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Urban Trees Cool City Microclimates",
+        "speaker_gender": "female",
+        "passage": "Urban planners have long promoted street trees to beautify neighborhoods, yet recent atmospheric monitoring demonstrates that urban canopies also act as powerful natural air conditioners. Asphalt roadways and concrete rooftops absorb solar radiation throughout the afternoon and release trapped heat well into the night, making dense downtown districts several degrees warmer than surrounding rural areas. Trees counteract this heat-island effect through two distinct mechanisms: their foliage casts direct shade that prevents pavement from overheating, and their leaves release water vapor through transpiration, absorbing thermal energy from surrounding air. However, a study of twelve North American cities found that planting isolated saplings along narrow sidewalks produces negligible cooling. Significant temperature reductions occur only when canopy coverage exceeds forty percent of a neighborhood's surface area, underscoring the value of connected parks and shaded boulevards.",
+        "passage_ja": "都市計画担当者たちは長年、街並みを美しくするために街路樹を推進してきたが、最近の大気観測により、都市の樹冠は強力な天然エアコンとしても機能することが実証されている。アスファルト道路やコンクリート屋根は午後を通じて太陽放射を吸収し、蓄えた熱を夜間まで放出するため、高密度の都心部は周辺の農村地域より数度高くなる。樹木は2つの異なる仕組みでこのヒートアイランド現象を抑える。すなわち、葉が直接日陰を作って舗装の過熱を防ぎ、さらに蒸散によって葉から水蒸気を放出して周囲の空気から熱エネルギーを奪うのである。しかし、北米12都市の調査によれば、狭い歩道沿いに苗木を孤立して植えても冷却効果は微々たるものだった。顕著な気温低下は樹冠被覆率が地区面積の40％を超えた場合にのみ生じており、連続した公園や並木道の価値が浮き彫りになっている。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "Besides providing shade, how do trees lower surrounding air temperatures?",
+            "question_ja": "日陰を作ること以外に、樹木はどのようにして周囲の気温を下げるか。",
+            "choices": [
+              "By reflecting solar radiation off their bark into space",
+              "By trapping carbon dioxide inside asphalt pavement cracks",
+              "By blocking warm rural winds from entering downtown areas",
+              "By absorbing heat as their leaves release water vapor"
+            ],
+            "choices_ja": [
+              "樹皮で太陽放射を宇宙へ反射させることで",
+              "アスファルト舗装の割れ目に二酸化炭素を閉じ込めることで",
+              "農村からの暖かい風が都心に入るのを遮ることで",
+              "葉が水蒸気を放出する際に熱を吸収することで"
+            ],
+            "answer": 4,
+            "explanation": "蒸散（transpiration）によって葉から水蒸気を放出し、周囲の空気から熱エネルギーを奪う（absorbing thermal energy from surrounding air）と述べられている。4が正解。",
+            "key_vocab": [
+              {
+                "en": "foliage",
+                "ja": "葉、群葉",
+                "pos": "名詞"
+              },
+              {
+                "en": "transpiration",
+                "ja": "（植物の）蒸散",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What did the study of twelve North American cities reveal?",
+            "question_ja": "北米12都市の調査は何を明らかにしたか。",
+            "choices": [
+              "Isolated street saplings offer minimal cooling on their own.",
+              "Concrete rooftops cool faster than shaded neighborhood parks.",
+              "Urban trees lose their cooling effect when coverage tops forty percent.",
+              "Narrow sidewalks are the ideal sites for rapid tree growth."
+            ],
+            "choices_ja": [
+              "孤立した街路の苗木だけでは冷却効果がほとんどない。",
+              "コンクリート屋根は日陰のある近隣公園より速く冷える。",
+              "樹冠被覆率が40％を超えると都市樹木の冷却効果は失われる。",
+              "狭い歩道は樹木の急速な成長にとって理想的な場所である。"
+            ],
+            "answer": 1,
+            "explanation": "狭い歩道沿いに孤立した苗木を植えても冷却効果は微々たるもの（produces negligible cooling）で、40％以上の被覆率が必要だと判明した。1が正解。",
+            "key_vocab": [
+              {
+                "en": "sapling",
+                "ja": "苗木、若木",
+                "pos": "名詞"
+              },
+              {
+                "en": "negligible",
+                "ja": "ごくわずかな、無視できるほどの",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Acoustic Architecture of Ancient Amphitheaters",
+        "speaker_gender": "male",
+        "passage": "Visitors to the fourth-century B.C.E. theater of Epidaurus in Greece are often astonished to hear an actor's whisper clearly from the topmost stone row, nearly sixty meters away. For generations, guides attributed this extraordinary acoustic clarity solely to prevailing breezes or carved masks worn by performers. In 2007, however, physicists from Georgia Tech conducted precise sound-wave measurements and uncovered a far subtler explanation. The stepped limestone benches act as an acoustic filter, selectively suppressing low-frequency background noise such as wind rustling and crowd murmurs. Because human vocal tones fall mainly in higher frequencies, actors' voices pass unimpeded over the audience while ambient rumble fades away. Modern stadium designers now study Epidaurus's seat spacing to enhance speech intelligibility in open-air venues without relying exclusively on electronic loudspeakers.",
+        "passage_ja": "紀元前4世紀に造られたギリシャのエピダウロス劇場を訪れる人々は、約60メートル離れた最上段の石席からでも役者のささやき声が明瞭に聞こえることにしばしば驚嘆する。何世代もの間、ガイドたちはこの驚異的な音響の明瞭さを、もっぱら卓越風や演者が着けた彫刻仮面のおかげだと説明してきた。しかし2007年、ジョージア工科大学の物理学者らが精密な音波測定を行い、はるかに巧みな仕組みを解明した。段状の石灰岩ベンチが音響フィルターとして機能し、風のざわめきや観客のざわつきといった低周波の背景騒音を選択的に抑えていたのである。人間の声は主に高い周波数帯にあるため、周囲の低い雑音が消える一方で役者の声は妨げられずに客席へ届く。現代のスタジアム設計者たちは現在、電子スピーカーだけに頼らず屋外会場での音声の聞き取りやすさを高めるため、エピダウロスの座席間隔を研究している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "According to the 2007 physics study, what accounts for the clear acoustics at Epidaurus?",
+            "question_ja": "2007年の物理学研究によれば、エピダウロス劇場の明瞭な音響の原因は何か。",
+            "choices": [
+              "Carved theatrical masks that amplified actors' voices",
+              "Strong hillside winds blowing directly toward the top rows",
+              "Limestone seating rows that filter out low-frequency noise",
+              "Hidden underground chambers constructed beneath the stage"
+            ],
+            "choices_ja": [
+              "役者の声量を増幅する彫刻された演劇仮面",
+              "最上段に向かって直接吹く丘陵の強風",
+              "低周波騒音を遮断する石灰岩の段状座席",
+              "舞台の下に造られた隠れた地下空間"
+            ],
+            "answer": 3,
+            "explanation": "ジョージア工科大学の研究で、段状の石灰岩ベンチが音響フィルターとして低周波の背景騒音を選択的に抑えている（selectively suppressing low-frequency background noise）ことが判明した。3が正解。",
+            "key_vocab": [
+              {
+                "en": "unimpeded",
+                "ja": "妨げられない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "intelligibility",
+                "ja": "明瞭さ、理解しやすさ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "Why are contemporary architects examining Epidaurus's seat geometry?",
+            "question_ja": "現代の建築家たちがエピダウロスの座席配置を研究しているのはなぜか。",
+            "choices": [
+              "To reduce the cost of quarrying limestone for indoor halls",
+              "To improve natural voice clarity in outdoor arenas",
+              "To eliminate the need for roof structures over sports fields",
+              "To recreate ancient Greek plays with historical accuracy"
+            ],
+            "choices_ja": [
+              "屋内ホール用の石灰岩採掘コストを削減するため",
+              "屋外競技場での自然な音声の明瞭さを向上させるため",
+              "競技場の上の屋根構造を不要にするため",
+              "古代ギリシャ劇を歴史的に忠実に再現するため"
+            ],
+            "answer": 2,
+            "explanation": "電子スピーカーだけに頼らず屋外会場での音声の聞き取りやすさを高めるため（enhance speech intelligibility in open-air venues）と述べられている。2が正解。",
+            "key_vocab": [
+              {
+                "en": "ambient",
+                "ja": "周囲の、環境の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "prevailing",
+                "ja": "支配的な、一般的な",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "The Psychology of Choice Overload",
+        "speaker_gender": "female",
+        "passage": "Classical economic theory assumes that offering consumers more options always increases their satisfaction, since every buyer is more likely to locate an exact match. Yet a famous field experiment by psychologists Sheena Iyengar and Mark Lepper challenged this assumption. Inside an upscale California grocery store, researchers set up a jam-tasting booth that displayed twenty-four varieties on some days and only six on others. Although the larger assortment attracted significantly more passersby to stop and sample, only three percent of those visitors actually purchased a jar. By contrast, thirty percent of shoppers who encountered the smaller six-jam display made a purchase. Psychologists attribute this gap to 'choice overload': when confronted with excessive alternatives, individuals fear making a suboptimal decision and frequently choose to walk away empty-handed instead.",
+        "passage_ja": "古典派経済学の理論では、消費者に多くの選択肢を提供すればするほど、各購入者が自分の好みに完全に合う商品を見つけやすくなるため、満足度は常に高まると想定されている。しかし、心理学者シーナ・アイエンガーとマーク・レッパーによる有名な現場実験はこの前提に疑問を投げかけた。カリフォルニア州の高級食料品店で、研究者らは24種類のジャムを並べる日と6種類だけを並べる日を設けて試食ブースを設置した。種類が多い陳列の方がはるかに多くの通行人を引きつけて試食させたにもかかわらず、実際に瓶を購入したのは訪問者のわずか3％だった。対照的に、6種類の小さな陳列を見た買い物客の30％が購入した。心理学者らはこの差を「選択の過負荷」に帰している。過度な選択肢を前にすると、人は最適ではない判断を下すことを恐れ、手ぶらで立ち去る選択をしがちなのである。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "What was the outcome when twenty-four jam varieties were displayed?",
+            "question_ja": "24種類のジャムが陳列されたとき、どのような結果になったか。",
+            "choices": [
+              "More people tasted jams, yet very few completed a purchase.",
+              "Fewer shoppers stopped to sample than on six-jam days.",
+              "Thirty percent of tasters bought at least one jar.",
+              "Shoppers spent more money per jar than with six options."
+            ],
+            "choices_ja": [
+              "より多くの人が試食したものの、購入に至ったのはごくわずかだった。",
+              "6種類の陳列日よりも試食に立ち止まる客が少なかった。",
+              "試食者の30％が少なくとも1瓶購入した。",
+              "6種類のときより1瓶当たり多くの金額を費やした。"
+            ],
+            "answer": 1,
+            "explanation": "24種類の陳列はより多くの通行人を引きつけて試食させたが、実際に購入したのはわずか3％だった（attracted significantly more passersby... only three percent actually purchased）。1が正解。",
+            "key_vocab": [
+              {
+                "en": "assortment",
+                "ja": "品揃え、盛り合わせ",
+                "pos": "名詞"
+              },
+              {
+                "en": "suboptimal",
+                "ja": "最適ではない、次善の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Why do consumers often refrain from buying when facing too many choices?",
+            "question_ja": "選択肢が多すぎるとき消費者がしばしば購入を控えるのはなぜか。",
+            "choices": [
+              "They assume larger displays contain lower-quality goods.",
+              "They worry about picking an option that is not the best.",
+              "They dislike waiting in long lines at crowded tasting booths.",
+              "They prefer purchasing products online rather than in stores."
+            ],
+            "choices_ja": [
+              "大きな陳列には低品質な商品が含まれていると思い込むから。",
+              "最善ではない選択肢を選んでしまうことを恐れるから。",
+              "混雑した試食ブースで長い列に並ぶのを嫌うから。",
+              "店頭よりもオンラインでの購入を好むから。"
+            ],
+            "answer": 2,
+            "explanation": "過度な選択肢を前にすると、最適ではない判断を下すことを恐れて（fear making a suboptimal decision）何も買わずに立ち去りがちだと説明されている。2が正解。",
+            "key_vocab": [
+              {
+                "en": "empty-handed",
+                "ja": "手ぶらで",
+                "pos": "形容詞"
+              },
+              {
+                "en": "refrain from",
+                "ja": "〜を控える",
+                "pos": "句動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Satellite Tracking of Illegal Fishing",
+        "speaker_gender": "male",
+        "passage": "Monitoring unlawful fishing across the open ocean has historically been nearly impossible because patrol vessels can cover only tiny fractions of international waters. Over the past decade, however, maritime conservation groups have paired satellite imagery with machine-learning algorithms to expose hidden fleets. Large commercial ships are required to broadcast their location continuously through an Automatic Identification System, yet vessels operating illegally frequently disable their transponders before entering protected marine reserves. By analyzing radar reflections and nighttime deck-light emissions from orbit, analysts can now detect 'dark vessels' even through dense cloud cover. Several coastal nations have already integrated these satellite alerts into port inspection protocols, barring suspected ships from unloading catches and sharply reducing unauthorized harvesting in distant tuna grounds.",
+        "passage_ja": "公海全体で違法漁業を監視することは、巡視船が国際水域のごく一部しかカバーできないため、歴史的にほぼ不可能であった。しかし過去10年間で、海洋保全団体は衛星画像と機械学習アルゴリズムを組み合わせ、隠れた漁船団を暴き出してきた。大型商業船は自動船舶識別装置（AIS）を通じて現在地を継続的に発信する義務があるが、違法操業する船は保護海域に入る前に発信機を切ることが多い。軌道上からのレーダー反射波や夜間の甲板照明光を解析することで、分析官たちは厚い雲に覆われていても「ダーク船」を検出できるようになった。すでに複数の沿岸国がこうした衛星警報を港湾検査手順に組み込んでおり、疑わしい船の漁獲物陸揚げを禁止することで、遠洋マグロ漁場での無許可漁獲を大幅に減らしている。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How do analysts detect vessels that switch off their location transponders?",
+            "question_ja": "位置発信機を切った船舶を分析官たちはどのように検出しているか。",
+            "choices": [
+              "By deploying underwater acoustic sensors across tuna grounds",
+              "By tracking orbital radar signals and nighttime deck lights",
+              "By intercepting private radio messages between fishing crews",
+              "By requiring coastal patrol boats to inspect every passing vessel"
+            ],
+            "choices_ja": [
+              "マグロ漁場全域に水中音響センサーを配備することで",
+              "軌道上からのレーダー信号と夜間の甲板照明光を追跡することで",
+              "漁船員間の私的無線通信を傍受することで",
+              "沿岸巡視船に通過するすべての船の検査を義務づけることで"
+            ],
+            "answer": 2,
+            "explanation": "軌道上からのレーダー反射波と夜間の甲板照明光を解析することで（analyzing radar reflections and nighttime deck-light emissions）発信機を切った船を検出できる。2が正解。",
+            "key_vocab": [
+              {
+                "en": "transponder",
+                "ja": "応答発信機、トランスポンダー",
+                "pos": "名詞"
+              },
+              {
+                "en": "unauthorized",
+                "ja": "無許可の、不正な",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "How have several coastal countries used the satellite alerts?",
+            "question_ja": "複数の沿岸国は衛星警報をどのように活用しているか。",
+            "choices": [
+              "To direct commercial tuna fleets toward denser fish schools",
+              "To calculate annual fuel taxes for international cargo ships",
+              "To forecast dense cloud cover over protected marine reserves",
+              "To prohibit suspected illegal vessels from landing their catches"
+            ],
+            "choices_ja": [
+              "商業マグロ船団をより密集した魚群へ誘導するため",
+              "国際貨物船の年間燃料税を算出するため",
+              "保護海域上空の厚い雲量を予測するため",
+              "違法容疑のある船舶による漁獲物の陸揚げを禁止するため"
+            ],
+            "answer": 4,
+            "explanation": "衛星警報を港湾検査手順に組み込み、疑わしい船の漁獲物陸揚げを禁止している（barring suspected ships from unloading catches）。4が正解。",
+            "key_vocab": [
+              {
+                "en": "bar",
+                "ja": "〜を禁止する、締め出す",
+                "pos": "動詞"
+              },
+              {
+                "en": "protocol",
+                "ja": "手順、規定",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a graduate student who wants to borrow an archival manuscript from the university library's Special Collections Room next Tuesday morning. You call the library's recorded information line to check the procedure.",
+        "situation_ja": "あなたは大学院生で、来週火曜日の午前中に大学図書館の特別資料室から古文書を閲覧・利用したいと考えています。手続きを確認するため図書館の録音案内電話にかけます。",
+        "question": "What must you do by this Friday?",
+        "question_ja": "今週金曜日までに何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the University Special Collections information line. Our reading room is open Tuesday through Saturday from ten a.m. to five p.m. Please note that archival manuscripts are stored in our off-site vault and cannot be fetched on the same day. To view any manuscript, patrons must submit a digital call slip through the library portal at least two business days in advance; requests for Tuesday mornings therefore close at four p.m. on Friday. First-time visitors must also attend a ten-minute handling orientation upon arrival, though you do not need to reserve that separately. Personal laptops are welcome, provided all pens and coats are left in the hallway lockers.",
+        "announcement_ja": "大学特別資料室の案内電話をご利用いただきありがとうございます。閲覧室は火曜から土曜の午前10時から午後5時まで開室しています。なお、古文書は学外保管庫に収蔵されており、当日の取り出しはできません。古文書を閲覧するには、少なくとも2営業日前までに図書館ポータルからデジタル請求票を提出する必要があります。したがって火曜午前の閲覧申請は金曜午後4時に締め切られます。初回利用者は来館時に10分間の取り扱いオリエンテーションへの参加も必要ですが、別途予約は不要です。ペンやコートを廊下のロッカーに預けていただければ、個人のノートパソコンの持ち込みは可能です。",
+        "choices": [
+          "Reserve a spot for the handling orientation by phone",
+          "Register your personal laptop at the hallway locker desk",
+          "Pick up the manuscript from the off-site storage vault",
+          "Submit an online request form through the library portal"
+        ],
+        "choices_ja": [
+          "電話で取り扱いオリエンテーションの枠を予約する",
+          "廊下のロッカー受付で個人用ノートパソコンを登録する",
+          "学外保管庫から古文書を直接受け取る",
+          "図書館ポータルからオンライン請求フォームを提出する"
+        ],
+        "answer": 4,
+        "explanation": "火曜午前の古文書閲覧には2営業日前（金曜午後4時）までに図書館ポータルからデジタル請求票（digital call slip）を提出する必要があると明言されている。オリエンテーションは事前予約不要。4が正解。",
+        "key_vocab": [
+          {
+            "en": "call slip",
+            "ja": "（図書館の）図書請求票",
+            "pos": "名詞"
+          },
+          {
+            "en": "off-site",
+            "ja": "施設外の、別拠点の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You bought a waterproof hiking jacket online three weeks ago, and its main zipper broke during your first trip. You still have the digital receipt, and you want a replacement rather than a refund. You listen to the retailer's warranty message.",
+        "situation_ja": "あなたは3週間前にオンラインで防水ハイキングジャケットを購入しましたが、最初の旅行中にメインジッパーが壊れてしまいました。デジタル領収書は手元にあり、返金ではなく交換を希望しています。販売店の保証案内を聞きます。",
+        "question": "What should you do next?",
+        "question_ja": "あなたは次に何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to Summit Gear Customer Support. For standard returns of unused items within thirty days, please print a prepaid shipping label directly from your order history page. However, if an item has developed a manufacturing defect after use, do not mail it back immediately. Instead, log into our Warranty Claims Center, upload two clear photos of the damaged area along with your digital receipt, and indicate whether you prefer store credit or an identical replacement. Our quality team reviews claims within forty-eight hours. Once approved, we will email you a free return barcode if inspection is needed, or ship a replacement right away for verified zipper and seam failures.",
+        "announcement_ja": "サミットギア・カスタマーサポートへようこそ。30日以内の未使用品の通常返品は、注文履歴ページから着払い配送ラベルを直接印刷してください。ただし、使用後に製造上の欠陥が生じた商品については、すぐには返送しないでください。代わりに保証申請センターにログインし、破損箇所の鮮明な写真2枚とデジタル領収書をアップロードのうえ、ストアクレジットと同等品交換のどちらを希望するか指定してください。品質チームが48時間以内に審査します。承認後、検査が必要な場合は無料返送用バーコードをメールでお送りし、ジッパーや縫い目の不具合が確認された場合は直ちに交換品を発送いたします。",
+        "choices": [
+          "Print a prepaid shipping label and mail the jacket back immediately",
+          "Wait forty-eight hours for a free return barcode before logging in",
+          "Upload photos of the broken zipper and the receipt to the claims site",
+          "Take the jacket to a local Summit Gear shop for seam repair"
+        ],
+        "choices_ja": [
+          "着払いラベルを印刷してジャケットを直ちに返送する",
+          "ログインする前に無料返送バーコードを48時間待つ",
+          "壊れたジッパーの写真と領収書を保証申請サイトへアップロードする",
+          "縫い目修理のため最寄りのサミットギア店舗へジャケットを持ち込む"
+        ],
+        "answer": 3,
+        "explanation": "使用後の欠陥品はすぐ返送せず、保証申請センターにログインして破損箇所の写真2枚とデジタル領収書をアップロードし交換希望を指定する（upload two clear photos... along with your digital receipt）必要がある。3が正解。",
+        "key_vocab": [
+          {
+            "en": "manufacturing defect",
+            "ja": "製造上の欠陥",
+            "pos": "名詞"
+          },
+          {
+            "en": "seam",
+            "ja": "縫い目",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are attending an international renewable-energy conference. You want to attend the afternoon panel on offshore wind storage and also pick up a certificate of attendance before your flight leaves at six o'clock. You hear an announcement in the lobby.",
+        "situation_ja": "あなたは再生可能エネルギーの国際会議に参加しています。午後の洋上風力蓄電パネルに参加し、午後6時のフライト前に参加証明書も受け取りたいと思っています。ロビーで案内放送を聞きます。",
+        "question": "Where should you go right after lunch?",
+        "question_ja": "昼食後すぐ、あなたはどこへ行くべきですか。",
+        "speaker_gender": "female",
+        "announcement": "May I have your attention, conference delegates. Due to an unexpectedly large turnout, the one-thirty afternoon panel on offshore wind storage has been relocated from Seminar Room 204 to the Grand Auditorium on the third floor. Please note that the solar-grid workshop will remain in Room 204 as originally printed. Also, delegates departing early who require a printed certificate of attendance should visit the West Wing Registration Desk before four p.m., as the main lobby booth closes for badge collection at two-thirty. Electronic certificates will still be emailed to all registered attendees next Monday.",
+        "announcement_ja": "会議参加者の皆様にお知らせいたします。予想を上回る多数のご参加のため、午後1時30分からの洋上風力蓄電パネルは、204号セミナー室から3階グランドオーディトリアムへ会場が変更されました。なお、太陽光グリッドのワークショップは当初の印刷案内の通り204号室で開催されます。また、早めにご出発で印刷版の参加証明書が必要な方は、メインロビーの受付が午後2時30分で名札回収のため閉鎖されますので、午後4時までに西棟登録デスクへお越しください。電子証明書は登録参加者全員へ来週月曜日にメール送付されます。",
+        "choices": [
+          "Seminar Room 204 for the offshore wind panel",
+          "The West Wing desk for the solar-grid workshop",
+          "The main lobby booth after four o'clock",
+          "The Grand Auditorium on the third floor"
+        ],
+        "choices_ja": [
+          "洋上風力パネルのため204号セミナー室",
+          "太陽光グリッド・ワークショップのため西棟デスク",
+          "午後4時以降のメインロビー受付",
+          "3階のグランドオーディトリアム"
+        ],
+        "answer": 4,
+        "explanation": "午後1時30分（昼食後すぐ）の洋上風力蓄電パネルは204号室から3階グランドオーディトリアムへ変更された。参加証明書は午後4時までに西棟登録デスクへ行けば間に合うので、まず向かうのは4が正解。",
+        "key_vocab": [
+          {
+            "en": "turnout",
+            "ja": "参加者数、来場者数",
+            "pos": "名詞"
+          },
+          {
+            "en": "relocate",
+            "ja": "場所を移す、移転する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You work for a consulting firm and need to drive a company hybrid car to a client office tomorrow morning. You have never booked a fleet vehicle before, and you listen to the office manager's voicemail instructions.",
+        "situation_ja": "あなたはコンサルティング会社に勤務しており、明朝クライアント企業へ社用のハイブリッド車を運転して行く必要があります。社用車を予約するのは初めてで、総務担当者の留守電メッセージの指示を聞きます。",
+        "question": "What must you complete before picking up the car keys?",
+        "question_ja": "車の鍵を受け取る前に何を完了しなければなりませんか。",
+        "speaker_gender": "male",
+        "announcement": "Hi, this is Greg from Operations returning your call about tomorrow's fleet car. I checked the calendar, and Hybrid Sedan Four is free from eight a.m. to four p.m., so I put a provisional hold under your name. Since this is your first time using a company vehicle, our insurance policy requires you to upload a scan of your driver's license and sign the one-page safety acknowledgment on the staff intranet before keys can be released. You don't need to submit a mileage log until you return. Once the intranet form shows approved, just stop by the basement security desk after seven-thirty tomorrow morning with your employee ID.",
+        "announcement_ja": "こんにちは、オペレーション部のグレッグです。明日の社用車の件で折り返しました。予定表を確認したところ、ハイブリッドセダン4号車が午前8時から午後4時まで空いていましたので、あなたのお名前で仮押さえしておきました。社用車のご利用は初めてですので、保険規定上、鍵をお渡しする前に社内イントラネットで運転免許証のスキャンをアップロードし、1ページの安全確認書に署名していただく必要があります。走行距離記録は返却後まで提出不要です。イントラネットの書類が承認済みになったら、明朝7時半以降に社員証を持って地下警備室へお立ち寄りください。",
+        "choices": [
+          "Submit an estimated mileage log to Operations",
+          "Call the basement security desk to reserve Sedan Four",
+          "Upload your license scan and sign the intranet safety form",
+          "Pay a temporary insurance deposit using your employee ID"
+        ],
+        "choices_ja": [
+          "予想走行距離記録をオペレーション部へ提出する",
+          "地下警備室へ電話してセダン4号車を予約する",
+          "免許証スキャンをアップロードしイントラネットの安全確認書に署名する",
+          "社員証を使って一時的な保険保証金を支払う"
+        ],
+        "answer": 3,
+        "explanation": "初回利用者は保険規定により鍵を受け取る前に、社内イントラネットで免許証スキャンのアップロードと1ページの安全確認書への署名が必要（upload a scan of your driver's license and sign the one-page safety acknowledgment）。3が正解。",
+        "key_vocab": [
+          {
+            "en": "provisional hold",
+            "ja": "仮押さえ、仮予約",
+            "pos": "名詞"
+          },
+          {
+            "en": "mileage log",
+            "ja": "走行距離記録",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You live in an apartment building that is upgrading its heating pipes this week. You work remotely on Wednesday afternoon and need quiet, reliable Wi-Fi for a client video call at two o'clock. You listen to the property manager's voice announcement.",
+        "situation_ja": "あなたは今週暖房配管の改修工事が行われているマンションに住んでいます。水曜午後は在宅勤務で、午後2時のクライアントとのビデオ会議のため静かで安定したWi-Fi環境が必要です。管理会社からの音声案内を聞きます。",
+        "question": "Where is the best place for you to hold your two o'clock meeting?",
+        "question_ja": "午後2時の会議を行うのに最適な場所はどこですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, Riverview Residence tenants. This is a reminder about Wednesday's heating-pipe upgrade. Water and heating will be shut off between nine a.m. and noon, while heavy drilling along the residential corridors will take place from one p.m. to four p.m. Although building electricity and apartment Wi-Fi will remain active throughout the afternoon, noise levels inside units may interfere with phone calls. The second-floor lounge will also be closed for contractor storage. However, residents may use the soundproof study booths in the Annex Business Center across the courtyard free of charge until six p.m.—simply swipe your apartment key fob at the glass entrance.",
+        "announcement_ja": "リバービュー・レジデンスご入居の皆様、水曜日の暖房配管改修工事のリマインダーです。午前9時から正午まで水道と暖房が停止され、午後1時から午後4時までは居住階廊下で大きな掘削作業が行われます。午後の間も建物の電力と各室のWi-Fiは稼働しますが、室内では騒音が通話の妨げになる可能性があります。2階ラウンジも工事業者の資材置き場として閉鎖されます。ただし、中庭を挟んだ別館ビジネスセンターの防音スタディブースは午後6時まで無料でご利用いただけます。ガラス入口でマンションのキーフォブをかざすだけで入室できます。",
+        "choices": [
+          "At a soundproof booth in the Annex Business Center",
+          "In the second-floor resident lounge",
+          "Inside your own apartment unit",
+          "In the residential corridor near the courtyard"
+        ],
+        "choices_ja": [
+          "別館ビジネスセンターの防音ブース",
+          "2階の入居者用ラウンジ",
+          "自分のマンションの自室内",
+          "中庭近くの居住階廊下"
+        ],
+        "answer": 1,
+        "explanation": "午後1〜4時は掘削作業で室内はうるさく、2階ラウンジも閉鎖中だが、中庭の向かいの別館ビジネスセンターにある防音スタディブース（soundproof study booths in the Annex Business Center）が午後6時まで無料利用できる。1が正解。",
+        "key_vocab": [
+          {
+            "en": "soundproof",
+            "ja": "防音の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "key fob",
+            "ja": "電子キー、キーフォブ",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

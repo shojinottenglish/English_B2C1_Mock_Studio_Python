@@ -1,0 +1,2321 @@
+{
+  "exam_id": "exam_10",
+  "exam_number": 10,
+  "title": "第10回 大学中級レベル英語 模擬試験",
+  "theme_tag": "代替タンパク質（培養肉）・気候難民と国際協調・神経可塑性と生涯学習・地方鉄道と地域再生",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "After twenty years as chief conductor, Maestro Sato announced he would (   ) artistic control of the orchestra to focus on mentoring young composers.",
+        "choices": [
+          "relinquish",
+          "distinguish",
+          "flourish",
+          "replenish"
+        ],
+        "answer": 1,
+        "translation": "20年間首席指揮者を務めた後、佐藤マエストロは若手作曲家の指導に専念するためオーケストラの芸術監督権限を手放すと発表した。",
+        "explanation": "relinquish は「（権利・地位・支配権などを）手放す、放棄する、譲る」。relinquish control はB2–C1の定番表現。distinguish（区別する）、flourish（繁栄する）、replenish（補充する）は不適。",
+        "key_vocab": [
+          {
+            "en": "relinquish",
+            "ja": "手放す、放棄する",
+            "pos": "動詞"
+          },
+          {
+            "en": "mentor",
+            "ja": "指導する、助言する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "The university redesigned its engineering library with shared whiteboard lounges to (   ) spontaneous collaboration among students from different departments.",
+        "choices": [
+          "hinder",
+          "evade",
+          "withhold",
+          "foster"
+        ],
+        "answer": 4,
+        "translation": "大学は異なる学科の学生間での自発的な協働を育むため、共有ホワイトボード付きラウンジを備えた工学図書館へ改装した。",
+        "explanation": "foster は「（協力・信頼・発展・才能などを）育む、促進する」。foster collaboration は学術・ビジネス英語で極めて頻出。hinder（妨げる）、withhold（差し控える）、evade（回避する）は不適。",
+        "key_vocab": [
+          {
+            "en": "foster",
+            "ja": "育む、促進する",
+            "pos": "動詞"
+          },
+          {
+            "en": "spontaneous",
+            "ja": "自発的な、自然な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Following the coastal flood, the regional assembly voted to (   ) forty million dollars specifically for reinforcing river levees and emergency shelters.",
+        "choices": [
+          "confiscate",
+          "fabricate",
+          "allocate",
+          "fluctuate"
+        ],
+        "answer": 3,
+        "translation": "沿岸洪水の後、地域議会は河川堤防と緊急避難所の補強専用に4,000万ドルを配分することを可決した。",
+        "explanation": "allocate は「（資金・予算・資源などを）配分する、割り当てる」で allocate A for / to B の形をとる。confiscate（没収する）、fabricate（捏造する）、fluctuate（変動する）は不適。",
+        "key_vocab": [
+          {
+            "en": "allocate",
+            "ja": "割り当てる、配分する",
+            "pos": "動詞"
+          },
+          {
+            "en": "levee",
+            "ja": "堤防",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "Several maritime historians (   ) that medieval Arab navigators reached the southern tip of Africa decades earlier than previously recorded in European chronicles.",
+        "choices": [
+          "postpone",
+          "subside",
+          "descend",
+          "contend"
+        ],
+        "answer": 4,
+        "translation": "複数の海洋歴史家は、中世アラブの航海者たちが欧州の年代記に以前記録されていたより数十年早くアフリカ南端に到達していたと主張している。",
+        "explanation": "contend は「（説・意見などを）主張する、論じる」で contend that ... の形をとる学術動詞。postpone（延期する）、subside（収まる）、descend（降下する）は that節を取らず文意にも合わない。",
+        "key_vocab": [
+          {
+            "en": "contend",
+            "ja": "主張する、論じる",
+            "pos": "動詞"
+          },
+          {
+            "en": "navigator",
+            "ja": "航海者、航海士",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Municipal leaders hope that converting the abandoned silk warehouse into a craft market and cinema will (   ) the quiet historic waterfront district.",
+        "choices": [
+          "alienate",
+          "neutralize",
+          "jeopardize",
+          "revitalize"
+        ],
+        "answer": 4,
+        "translation": "市の指導者たちは、放置された絹倉庫を工芸市場と映画館へ改装することが静かな歴史的港湾地区を活性化させることを期待している。",
+        "explanation": "revitalize は「（地域・経済・文化などを）活性化する、再生する」。放置倉庫の再利用で地域を蘇らせる文脈に最適。alienate（疎外する）、jeopardize（危険にさらす）、neutralize（中和する・無力化する）は不適。",
+        "key_vocab": [
+          {
+            "en": "revitalize",
+            "ja": "活性化する、再生させる",
+            "pos": "動詞"
+          },
+          {
+            "en": "waterfront",
+            "ja": "港湾地区、水辺地区",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Rather than laying off workers abruptly, the postal service reduced its workforce gradually through natural (   ) as older employees retired.",
+        "choices": [
+          "ambition",
+          "tuition",
+          "attrition",
+          "intuition"
+        ],
+        "answer": 3,
+        "translation": "職員を突然解雇するのではなく、郵便公社は高齢職員の退職に伴う自然減を通じて徐々に人員規模を縮小した。",
+        "explanation": "attrition は「自然減（退職・離職による人員減少）、消耗」。natural attrition は人事・経済記事の重要語。tuition（授業料）、ambition（野心）、intuition（直感）は不適。",
+        "key_vocab": [
+          {
+            "en": "attrition",
+            "ja": "自然減、消耗",
+            "pos": "名詞"
+          },
+          {
+            "en": "abruptly",
+            "ja": "突然に、唐突に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Having won sixty-five percent of the vote on a platform of transit reform, the newly elected governor claimed a clear public (   ) to modernize regional trains.",
+        "choices": [
+          "verdict",
+          "pretext",
+          "mandate",
+          "deficit"
+        ],
+        "answer": 3,
+        "translation": "交通改革を公約に掲げて65％の得票で当選した新知事は、地方鉄道を近代化する明確な国民の負託（権限）を得たと主張した。",
+        "explanation": "mandate は「（選挙による）負託、公式権限、義務付け」。a clear public mandate（明確な民意による負託）は政治・社会記事の頻出表現。verdict（評決）、pretext（口実）、deficit（赤字）は不適。",
+        "key_vocab": [
+          {
+            "en": "mandate",
+            "ja": "負託、権限、義務",
+            "pos": "名詞"
+          },
+          {
+            "en": "platform",
+            "ja": "（政党や候補者の）公約、綱領",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Analysts warned that abruptly canceling the cross-border trade agreement could have unintended economic (   ) for small agricultural exporters.",
+        "choices": [
+          "courtesies",
+          "repercussions",
+          "sanctuaries",
+          "commissions"
+        ],
+        "answer": 2,
+        "translation": "アナリストたちは、国境を越えた貿易協定を突然破棄すれば、小規模な農産物輸出業者に意図せざる経済的悪影響（波及効果）をもたらしかねないと警告した。",
+        "explanation": "repercussion は「（出来事・決定の）波及効果、思わぬ悪影響、余波」（多く複数形 repercussions で使用）。unintended economic repercussions は定番表現。courtesy（礼儀）、sanctuary（保護区）、commission（手数料・委員会）は不適。",
+        "key_vocab": [
+          {
+            "en": "repercussion",
+            "ja": "波及効果、悪影響、余波",
+            "pos": "名詞"
+          },
+          {
+            "en": "unintended",
+            "ja": "意図せざる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "During the cherry blossom season, the small mountain town experienced a sudden (   ) of weekend visitors that overwhelmed local shuttle buses.",
+        "choices": [
+          "drought",
+          "remnant",
+          "shortage",
+          "influx"
+        ],
+        "answer": 4,
+        "translation": "桜の季節になると、その小さな山あいの町には週末観光客の急激な流入が起こり、地元のシャトルバスは対応しきれなくなった。",
+        "explanation": "influx は「（人・資金・物資などの）大量流入、殺到」。a sudden influx of visitors はニュース・社会分野の頻出表現。drought（干ばつ）、remnant（残り物）、shortage（不足）は不適。",
+        "key_vocab": [
+          {
+            "en": "influx",
+            "ja": "大量流入、殺到",
+            "pos": "名詞"
+          },
+          {
+            "en": "overwhelm",
+            "ja": "圧倒する、対応不能にする",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Diplomatic negotiators reaffirmed that any international maritime conservation treaty must respect the territorial (   ) of small island nations.",
+        "choices": [
+          "sovereignty",
+          "fragility",
+          "anonymity",
+          "hostility"
+        ],
+        "answer": 1,
+        "translation": "外交交渉官たちは、いかなる国際海洋保全条約も小島嶼国の領土主権を尊重しなければならないことを再確認した。",
+        "explanation": "sovereignty は「主権、統治権」。territorial sovereignty（領土主権）は国際法・外交分野の最重要語。fragility（脆さ）、anonymity（匿名性）、hostility（敵意）は不適。",
+        "key_vocab": [
+          {
+            "en": "sovereignty",
+            "ja": "主権、統治権",
+            "pos": "名詞"
+          },
+          {
+            "en": "reaffirm",
+            "ja": "再確認する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "This spring's alpine wildfire burned across an (   ) area of high-altitude forest, surpassing every historical record since measurements began in 1890.",
+        "choices": [
+          "indifferent",
+          "unprecedented",
+          "obsolete",
+          "ambivalent"
+        ],
+        "answer": 2,
+        "translation": "今春の高山山火事は前例のない規模の高地森林を焼き尽くし、1890年の観測開始以来のあらゆる歴史的記録を上回った。",
+        "explanation": "unprecedented は「前例のない、空前の」。surpassing every historical record（あらゆる歴史的記録を上回る）と呼応する。indifferent（無関心な）、obsolete（時代遅れの）、ambivalent（相反する感情の）は不適。",
+        "key_vocab": [
+          {
+            "en": "unprecedented",
+            "ja": "前例のない、かつてない",
+            "pos": "形容詞"
+          },
+          {
+            "en": "alpine",
+            "ja": "高山の、アルプス性の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Donors asked the non-profit literacy program to present (   ) evidence of improved reading scores rather than vague anecdotal testimonials.",
+        "choices": [
+          "trivial",
+          "erratic",
+          "tangible",
+          "elusive"
+        ],
+        "answer": 3,
+        "translation": "寄付者たちは、その非営利識字プログラムに対し、曖昧な逸話的感想ではなく読解スコア改善の具体的・明確な証拠を示すよう求めた。",
+        "explanation": "tangible は「実体のある、具体的な、明確に触知できる」。vague anecdotal testimonials（曖昧な逸話的証言）と対比される語として最適。trivial（些細な）、erratic（不規則な）、elusive（捉えにくい）は不適。",
+        "key_vocab": [
+          {
+            "en": "tangible",
+            "ja": "具体的な、明確な、有形の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "anecdotal",
+            "ja": "逸話的な、個人体験に基づく",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Sociologists noted a (   ) sense of burnout across both healthcare and education sectors following three years of chronic understaffing.",
+        "choices": [
+          "lenient",
+          "spacious",
+          "cordial",
+          "pervasive"
+        ],
+        "answer": 4,
+        "translation": "社会学者たちは、3年間の慢性的な人手不足を経て、医療と教育の両分野全体に広がる蔓延した燃え尽き感に言及した。",
+        "explanation": "pervasive は「広く行き渡った、蔓延した、浸透している」。医療と教育の両分野全体（across both sectors）に広がる状態を表すのに最適。lenient（寛大な）、spacious（広々とした）、cordial（温厚な・丁重な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pervasive",
+            "ja": "広く行き渡った、蔓延した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "understaffing",
+            "ja": "人員不足",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Prolonged nocturnal highway noise can (   ) affect sleep architecture and blood pressure even among residents who believe they have grown accustomed to traffic.",
+        "choices": [
+          "adversely",
+          "promptly",
+          "cordially",
+          "nominally"
+        ],
+        "answer": 1,
+        "translation": "長引く夜間の高速道路騒音は、交通音に慣れたと思っている住民であっても睡眠構造や血圧に悪影響を及ぼし得る。",
+        "explanation": "adversely は「悪く、不利に」。adversely affect ...（〜に悪影響を与える）は学術・医学記事の超定番コロケーション。promptly（迅速に）、cordially（丁重に）、nominally（名目上）は不適。",
+        "key_vocab": [
+          {
+            "en": "adversely",
+            "ja": "不利に、悪く",
+            "pos": "副詞"
+          },
+          {
+            "en": "prolonged",
+            "ja": "長引く、長期にわたる",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "To minimize disruption to commuters, civil engineers repaired the subway drainage tunnels (   ) with overnight track resurfacing.",
+        "choices": [
+          "scarcely",
+          "tentatively",
+          "concurrently",
+          "reluctantly"
+        ],
+        "answer": 3,
+        "translation": "通勤客への支障を最小限に抑えるため、土木技術者たちは夜間の線路再舗装作業と同時に地下鉄排水トンネルの補修を行った。",
+        "explanation": "concurrently は「同時に、並行して」で concurrently with ... の形をとる。支障を減らすため2つの工事を同時並行で進める文脈にぴったり。scarcely（ほとんど〜ない）、tentatively（暫定的に）、reluctantly（しぶしぶ）は不適。",
+        "key_vocab": [
+          {
+            "en": "concurrently",
+            "ja": "同時に、並行して",
+            "pos": "副詞"
+          },
+          {
+            "en": "disruption",
+            "ja": "混乱、支障",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Coastal municipalities worldwide must increasingly (   ) rising flood insurance premiums and aging seawall infrastructure.",
+        "choices": [
+          "live up to",
+          "grapple with",
+          "do away with",
+          "settle into"
+        ],
+        "answer": 2,
+        "translation": "世界中の沿岸自治体は、上昇する洪水保険料と老朽化する防潮堤インフラにますます取り組まなければならなくなっている。",
+        "explanation": "grapple with ... は「（困難な問題・課題）に必死に取り組む、格闘する」。自治体が高騰する保険料や老朽インフラと向き合う文脈に最適。live up to（期待に応える）、do away with（廃止する）、settle into（落ち着く・馴染む）は不適。",
+        "key_vocab": [
+          {
+            "en": "grapple with",
+            "ja": "（難題）に取り組む、格闘する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "premium",
+            "ja": "保険料",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Museum directors predict that portable ultraviolet scanners will (   ) a new era of non-invasive art authentication for regional galleries.",
+        "choices": [
+          "usher in",
+          "rule out",
+          "ward off",
+          "gloss over"
+        ],
+        "answer": 1,
+        "translation": "美術館長たちは、携帯型紫外線スキャナーが地方美術館にとって非破壊的な美術品真贋鑑定の新時代を切り開く（到来させる）だろうと予測している。",
+        "explanation": "usher in ... は「（新時代・変革など）を到来させる、切り開く」。usher in a new era はB2–C1の定番イディオム。rule out（排除する）、ward off（防ぐ）、gloss over（ごまかす）は不適。",
+        "key_vocab": [
+          {
+            "en": "usher in",
+            "ja": "（新時代など）を到来させる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "non-invasive",
+            "ja": "非破壊的な、非侵襲的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Approving a massive coal-fired industrial plant today would directly (   ) the government's pledged commitment to achieving net-zero carbon emissions by 2050.",
+        "choices": [
+          "pave the way for",
+          "give rise to",
+          "keep pace with",
+          "run counter to"
+        ],
+        "answer": 4,
+        "translation": "今日、大規模な石炭火力産業プラントを承認することは、2050年までに炭素排出実質ゼロを達成するという政府の公約に真っ向から反することになる。",
+        "explanation": "run counter to ... は「〜に反する、逆行する」。石炭火力承認がネットゼロ公約と矛盾する文脈に最適。pave the way for（道を開く）、give rise to（生み出す）、keep pace with（歩調を合わせる）は不適。",
+        "key_vocab": [
+          {
+            "en": "run counter to",
+            "ja": "〜に反する、逆行する",
+            "pos": "熟語"
+          },
+          {
+            "en": "pledged",
+            "ja": "誓約された、公約された",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Cellular Agriculture: Scaling Cultivated Meat Beyond the Lab",
+        "paragraphs": [
+          "Global meat demand is projected to climb substantially over the next three decades as world populations expand and household incomes rise across emerging economies. Yet conventional livestock farming already occupies nearly eighty percent of agricultural land worldwide, drives tropical deforestation, and generates significant methane emissions. Seeking a lower-impact protein source that still satisfies consumers' culinary preferences, food scientists are developing cultivated meat—genuine animal muscle and fat tissue grown inside stainless-steel bioreactors rather than on pastures. By collecting a tiny, harmless sample of stem cells from a live cow, chicken, or fish, researchers aim to ( 19 ) without raising or slaughtering billions of animals.",
+          "Despite early regulatory approvals for restaurant tastings in Singapore and the United States, moving cultivated meat from boutique laboratories to everyday supermarket shelves remains technically daunting. Living animal cells are far more delicate than yeast or brewing bacteria; even a trace of airborne contamination can ruin an entire multi-ton batch, forcing facilities to maintain costly pharmaceutical-grade sterility. ( 20 ), historically cell cultures depended on expensive growth proteins derived from animals, though startups are steadily replacing them with plant-based amino-acid broths and precision-fermented nutrients to cut production costs.",
+          "To bridge the price gap in the near term, several food-technology firms are pivoting toward hybrid products that blend ten to twenty percent cultivated animal fat—which carries meat's signature aroma and juiciness—with affordable textured soy, pea, or mushroom proteins. Food economists suggest that while pure lab-grown steaks may remain luxury items for years to come, these hybrid patties and sausages could ( 21 ) as bioreactor efficiency improves."
+        ],
+        "paragraph_translations": [
+          "世界人口の増加と新興国での家計所得向上に伴い、世界の食肉需要は今後30年間で大幅に伸びると予測されている。しかし従来の畜産農業はすでに世界の農地のほぼ80％を占有し、熱帯林破壊を招き、大量のメタンガスを排出している。消費者の食の好みを満たしつつ環境負荷の低いタンパク源を求め、食品科学者は「培養肉」――牧草地ではなくステンレス製バイオリアクター内で育てる本物の動物の筋肉・脂肪組織――を開発している。生きた牛や鶏、魚からごく微小で無害な幹細胞標本を採取することで、研究者たちは何十億もの動物を飼育・屠殺することなく本物の肉を生産することを目指している。",
+          "シンガポールや米国でレストラン試食向けの初期規制承認が下りたものの、培養肉を小規模実験室から日常のスーパーの棚へ移すことは技術的に極めて手強い。生きた動物細胞は酵母や醸造細菌よりはるかに繊細であり、わずかな空気中の雑菌混入でも数トン規模の生産バッチ全体が台無しになるため、施設は高コストな医薬品級の無菌環境を維持せざるを得ない。さらにこれまで細胞培養は動物由来の高価な成長タンパク質に依存してきたが、スタートアップ各社は生産費を下げるため植物由来アミノ酸培養液や精密発酵栄養素への置き換えを着実に進めている。",
+          "当面の価格差を埋めるため、複数のフードテック企業は、肉特有の香りやジューシーさを担う培養動物脂肪を10〜20％配合し、手頃な大豆・エンドウ豆・キノコ由来タンパク質と組み合わせたハイブリッド製品へ軸足を移している。食品経済学者たちは、純粋な培養ステーキは今後何年も高級品のままかもしれないが、バイオリアクターの効率が高まるにつれ、こうしたハイブリッド型のパティやソーセージがより早く主流消費者の手に届く価格帯に達する可能性があると示唆している。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "produce real meat with a smaller environmental footprint",
+              "replace stainless-steel tanks with outdoor grazing pastures",
+              "ban traditional fish and poultry from supermarket shelves",
+              "increase global methane emissions from agricultural land"
+            ],
+            "choices_ja": [
+              "より小さな環境負荷で本物の肉を生産すること",
+              "ステンレスタンクを屋外の放牧地へ置き換えること",
+              "従来の魚や鶏肉をスーパーの棚から禁止すること",
+              "農地からの世界のメタン排出量を増やすこと"
+            ],
+            "answer": 1,
+            "explanation": "直前で従来の畜産の高い環境負荷を挙げ、「消費者の好みを満たしつつ環境負荷の低い本物の肉（genuine animal muscle and fat tissue）」を幹細胞から育て、屠殺なしで生産する狙いが述べられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "bioreactor",
+                "ja": "バイオリアクター、生物培養槽",
+                "pos": "名詞"
+              },
+              {
+                "en": "slaughter",
+                "ja": "屠殺する、食肉処理する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "On the other hand",
+              "In addition",
+              "For this financial reason alone",
+              "Despite these low costs"
+            ],
+            "choices_ja": [
+              "一方で",
+              "さらに、加えて",
+              "この財政的理由だけのために",
+              "これらの低コストにもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "空所前で「無菌環境維持の高コスト」という技術・経済上の難点を述べ、空所後で「これまで動物由来の高価な成長タンパク質に依存してきた」という2つ目の難点を追加している。In addition（選択肢2）が正解。",
+            "key_vocab": [
+              {
+                "en": "sterility",
+                "ja": "無菌状態、滅菌性",
+                "pos": "名詞"
+              },
+              {
+                "en": "contamination",
+                "ja": "汚染、雑菌混入",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "eliminate plant-based proteins from the food industry",
+              "require strict pharmaceutical prescriptions for diners",
+              "achieve price parity for mainstream shoppers much sooner",
+              "prevent regulatory agencies from inspecting hybrid foods"
+            ],
+            "choices_ja": [
+              "食品業界から植物由来タンパク質を排除する",
+              "食事客に厳格な医薬品処方箋を要求する",
+              "一般消費者にとっての手頃な価格水準をずっと早く達成する",
+              "規制当局がハイブリッド食品を検査するのを妨げる"
+            ],
+            "answer": 3,
+            "explanation": "直前で「価格差を埋めるためハイブリッド製品へ軸足を移している」「純粋培養ステーキは長年高級品のままかもしれないが（while ...）」と対比しているため、「一般消費者にとって価格の同等性（手頃な価格）をずっと早く達成し得る」（選択肢3）が完璧につながる。",
+            "key_vocab": [
+              {
+                "en": "pivot",
+                "ja": "方向転換する、軸足を移す",
+                "pos": "動詞"
+              },
+              {
+                "en": "price parity",
+                "ja": "価格の同等性（既存品と同水準の価格）",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Climate-Induced Displacement and International Law",
+        "paragraphs": [
+          "Every year, intensifying cyclones, prolonged multi-year droughts, and encroaching sea levels force millions of people across the globe to leave their homes. Although most displaced families initially relocate to safer towns within their own borders, a growing number—particularly from low-lying Pacific atolls and severely desertified borderlands—face the grim prospect of permanent cross-border migration. Despite the media's frequent use of the phrase 'climate refugees,' legal scholars emphasize that existing international refugee treaties were never crafted to ( 22 ) fleeing environmental collapse.",
+          "Under the landmark 1951 Refugee Convention, formal refugee status applies strictly to individuals who cross an international border owing to a well-founded fear of persecution based on race, religion, nationality, political opinion, or membership in a particular social group. Because rising ocean tides and failing monsoons do not constitute targeted human persecution under that legal definition, citizens whose island homelands become uninhabitable due to saltwater intrusion currently fall into a troubling legal gray zone. ( 23 ), many diplomats remain reluctant to reopen the 1951 Convention itself, fearing that contentious negotiations could inadvertently weaken existing protections for war and political refugees.",
+          "Rather than waiting for a single global treaty overhaul, forward-looking nations are pioneering practical regional arrangements. In 2023, Australia and the Pacific nation of Tuvalu signed a historic bilateral pact granting hundreds of Tuvaluan citizens annual permanent residency pathways with full work and education rights while pledging to recognize Tuvalu's maritime sovereignty even if sea levels rise. International policy experts argue that pairing such dignified labor-mobility visas with upfront climate-adaptation funding will enable vulnerable nations to ( 24 ) rather than reacting chaotically after disasters strike."
+        ],
+        "paragraph_translations": [
+          "毎年、激化するサイクロン、複数年に及ぶ長期干ばつ、迫り来る海面上昇により、世界中の何百万人もの人々が故郷を離れることを強いられている。避難家族の大半は当初自国内のより安全な町へ移住するが、とりわけ低地の太平洋環礁や深刻に砂漠化した国境地帯を中心に、恒久的な越境移住という厳しい見通しに直面する人々が増えている。メディアでは「気候難民」という言葉が頻繁に使われるものの、法学者たちは既存の国際難民条約が環境崩壊から逃れる人々に法的保護を与えるようには決して設計されていなかったと強調している。",
+          "画期的な1951年難民条約のもと、正式な難民認定は人種・宗教・国籍・政治的意見・特定社会集団への帰属を理由とする迫害の十分な根拠ある恐れによって国境を越えた個人に厳格に限られる。その法的定義のもとでは海面上昇やモンスーンの不順は意図的な人的迫害に該当しないため、塩水侵入で島の故郷が居住不能になった市民は現在、深刻な法的グレーゾーンに置かれている。さらに多くの外交官は、紛糾する交渉によって戦争・政治難民に対する現行保護が意図せず弱体化する恐れを懸念し、1951年条約そのものの改定交渉を開くことに消極的である。",
+          "単一の国際条約全面改定を待つのではなく、先見的な国々は現実的な地域協定を切り拓いている。2023年、オーストラリアと太平洋の島国ツバルは歴史的な二国間協定に署名し、毎年数百人のツバル国民に就労・教育権付きの永住経路を付与すると同時に、海面が上昇してもツバルの海洋主権を認め続けると誓約した。国際政策専門家は、こうした尊厳ある労働移動ビザと事前の気候適応資金を組み合わせることで、脆弱な国々が災害発生後に混乱して対応するのではなく、計画的かつ段階的な移住を選択できるようになると論じている。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "provide formal legal protection for populations",
+              "finance coastal seawalls for wealthy port cities",
+              "restrict domestic travel within sovereign island states",
+              "replace bilateral trade agreements with climate tariffs"
+            ],
+            "choices_ja": [
+              "人々に対して正式な法的保護を提供すること",
+              "裕福な港湾都市のために沿岸防潮堤へ資金提供すること",
+              "主権を持つ島嶼国内での国内移動を制限すること",
+              "二国間貿易協定を気候関税に置き換えること"
+            ],
+            "answer": 1,
+            "explanation": "第2段落で1951年難民条約の法的定義が迫害に限られ、環境崩壊で避難する人々が法的グレーゾーンに置かれていると詳述されているため、「環境崩壊から逃れる人々へ正式な法的保護を与える」（選択肢1）が最適。",
+            "key_vocab": [
+              {
+                "en": "atoll",
+                "ja": "環礁",
+                "pos": "名詞"
+              },
+              {
+                "en": "encroaching",
+                "ja": "迫り来る、侵食する",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "In contrast",
+              "Moreover",
+              "Consequently",
+              "Otherwise"
+            ],
+            "choices_ja": [
+              "対照的に",
+              "さらに、その上",
+              "その結果として",
+              "そうでなければ"
+            ],
+            "answer": 2,
+            "explanation": "空所前で「現行条約の定義上、気候避難民は法的グレーゾーンにある」という問題を示し、空所後で「外交官は現行難民保護の弱体化を恐れて条約改定に消極的だ」という2つ目の障害を重ねている。Moreover（選択肢2）が正解。",
+            "key_vocab": [
+              {
+                "en": "persecution",
+                "ja": "迫害",
+                "pos": "名詞"
+              },
+              {
+                "en": "contentious",
+                "ja": "議論を呼ぶ、紛糾しがちな",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "abandon their maritime rights before sea levels change",
+              "cancel all bilateral educational exchanges with neighbors",
+              "rely solely on emergency shelters after cyclones hit",
+              "plan voluntary, orderly relocation on their own terms"
+            ],
+            "choices_ja": [
+              "海面が変化する前に海洋権益を放棄する",
+              "近隣諸国とのすべての二国間教育交流を中止する",
+              "サイクロン襲来後の緊急避難所のみに頼る",
+              "自らの主体的条件で自発的かつ秩序ある移住を計画する"
+            ],
+            "answer": 4,
+            "explanation": "直後の rather than reacting chaotically after disasters strike（災害発生後に混乱して対応するのではなく）と対比されるため、「自らの条件で自発的・秩序ある移住を計画する」（選択肢4）が完璧に呼応する。",
+            "key_vocab": [
+              {
+                "en": "overhaul",
+                "ja": "全面見直し、抜本的改定",
+                "pos": "名詞"
+              },
+              {
+                "en": "bilateral",
+                "ja": "二国間の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Adult Neuroplasticity: How Lifelong Learning Reshapes the Brain",
+        "paragraphs": [
+          "For much of the twentieth century, mainstream neuroscience operated under a rigid assumption: once human beings reached their mid-twenties, the physical architecture of the brain became essentially fixed, followed only by gradual decline. Learning a complex skill in middle or old age was viewed as swimming against an immovable biological tide. Over the past two decades, however, high-resolution magnetic resonance imaging has decisively dismantled that dogma. Neuroscientists now confirm that the adult brain retains remarkable neuroplasticity—the capacity to reorganize synaptic connections, strengthen neural pathways, and even adjust the thickness of insulating myelin sheaths well into a person's seventies and eighties.",
+          "Yet not every mentally engaging activity stimulates adult brain remodeling equally. In a landmark cognitive intervention study known as the Synapse Project, researchers assigned over two hundred older adults to spend fifteen hours a week for three months on different pursuits. One group practiced familiar, low-demand hobbies such as solving routine crossword puzzles, listening to classical music, or socializing in casual clubs. Another group tackled genuinely unfamiliar, cognitively demanding skills—specifically digital photography editing or complex geometric quilting—that required mastering new rules and continuous troubleshooting. Only the participants learning difficult, novel skills achieved significant, lasting improvements in episodic memory and processing speed.",
+          "Brain scientists explain this contrast through the biology of challenge and error correction. When an adult repeats a well-rehearsed habit like an easy word puzzle, the brain runs efficiently along already established neural highways without needing to build fresh connections. By contrast, struggling clumsily with an unfamiliar musical instrument, computer language, or ballroom dance routine triggers the release of neuromodulators such as dopamine and acetylcholine, which chemically flag active circuits for structural reinforcement. Crucially, mild frustration followed by gradual mastery is not a sign of failing intelligence—it is the biological signal that drives plasticity.",
+          "Researchers also emphasize that cognitive effort works best when paired with physical care. Regular aerobic exercise elevates brain-derived neurotrophic factor, a protein that nourishes new synaptic growth, while deep restorative sleep replays and stabilizes newly practiced circuits overnight. Rather than relying on expensive commercial 'brain-training' smartphone games that often improve only narrow test scores, neuroscientists recommend cultivating varied, socially meaningful real-world skills throughout adulthood."
+        ],
+        "paragraph_translations": [
+          "20世紀の大部分において、主流の神経科学は硬直した前提のもとで機能していた。すなわち、人間は20代半ばに達すると脳の物理的構造が本質的に固定され、その後は緩やかな衰えしかないという考えである。中年期や高齢期に複雑な技能を学ぶことは、抗えない生物学的潮流に逆らって泳ぐようなものとみなされていた。しかし過去20年間、高解像度MRIがその通説を決定的に覆した。神経科学者は現在、成人の脳が70代・80代になってもシナプス結合を再編成し、神経経路を強化し、さらには絶縁体であるミエリン鞘の厚ささえ調整できる驚くべき神経可塑性を保持していることを確認している。",
+          "しかし、頭を使うすべての活動が成人の脳の再構築を等しく刺激するわけではない。「シナプス・プロジェクト」として知られる画期的な認知介入研究では、研究者らが200人以上の高齢者を3か月間、週15時間ずつ異なる活動へ割り当てた。ある群は定番のクロスワードパズル、クラシック音楽鑑賞、気楽な社交クラブといった馴染み深く負荷の低い趣味を行った。別の群はデジタル写真編集や複雑な幾何学キルト制作といった、新ルールの習得と絶え間ない試行錯誤を要する、真に未経験で認知的負荷の高い技能に取り組んだ。結果、エピソード記憶と処理速度において顕著かつ持続的な向上を達成したのは、難しく目新しい技能を学んだ参加者だけであった。",
+          "脳科学者たちはこの対比を「挑戦と誤り修正の生物学」によって説明している。大人が簡単な言葉パズルのような慣れた習慣を繰り返すとき、脳は新たな結合を作る必要なく既存の神経ハイウェイを効率よく走るだけである。対照的に、不慣れな楽器、プログラミング言語、社交ダンスのステップに不器用に苦戦すると、ドーパミンやアセチルコリンといった神経調節物質が分泌され、活動中の回路に構造強化の化学的目印が付けられる。重要なのは、適度なもどかしさの後に徐々に上達する過程は知能低下の兆しではなく、可塑性を駆動する生物学的合図そのものだという点だ。",
+          "研究者たちはまた、認知的努力は身体的ケアと組み合わせたときに最もよく機能すると強調する。定期的な有酸素運動は新たなシナプス成長を育むタンパク質である脳由来神経栄養因子（BDNF）を高め、深く回復的な睡眠は新たに練習した回路を夜間に再生・定着させる。狭いテスト得点しか上げないことが多い高価な市販の「脳トレ」スマホゲームに頼るより、成人期を通じて多様で社会的に意義ある現実世界の技能を育むことを神経科学者は勧めている。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What was the key finding of the Synapse Project described in Paragraph 2?",
+            "question_ja": "第2段落で述べられたシナプス・プロジェクトの重要な発見は何でしたか。",
+            "choices": [
+              "Older adults who solved daily crossword puzzles improved memory fastest.",
+              "Only participants who mastered demanding, unfamiliar skills showed lasting memory gains.",
+              "Socializing in casual clubs produced the exact same brain changes as photography.",
+              "Three months of weekly practice was too short to affect processing speed."
+            ],
+            "choices_ja": [
+              "毎日クロスワードパズルを解いた高齢者が最も速く記憶力を高めた。",
+              "負荷が高く未経験の技能を習得した参加者だけが持続的な記憶力向上を示した。",
+              "気楽な社交クラブでの交流が写真編集とまったく同じ脳変化を生んだ。",
+              "3か月間の毎週の練習は処理速度に影響するには短すぎた。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Only the participants learning difficult, novel skills achieved significant, lasting improvements in episodic memory and processing speed.'",
+            "explanation": "第2段落最終文より、エピソード記憶と処理速度で顕著かつ持続的な改善を達成したのは、難しく目新しい技能を学んだ群だけであった。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "dismantle",
+                "ja": "解体する、覆す",
+                "pos": "動詞"
+              },
+              {
+                "en": "episodic memory",
+                "ja": "エピソード記憶（体験の記憶）",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why does struggling with a brand-new skill promote neuroplasticity according to Paragraph 3?",
+            "question_ja": "第3段落によると、まったく新しい技能に苦戦することが神経可塑性を促すのはなぜですか。",
+            "choices": [
+              "It releases chemical messengers that signal active brain circuits to reinforce themselves.",
+              "It slows down dopamine production so older neural highways can rest.",
+              "It eliminates all feelings of frustration during adult learning.",
+              "It allows the brain to rely strictly on well-rehearsed automatic routines."
+            ],
+            "choices_ja": [
+              "活動中の脳回路に自己強化の合図を送る化学伝達物質を分泌させるから。",
+              "古い神経ハイウェイが休めるようにドーパミン生成を抑えるから。",
+              "成人学習中のもどかしさをすべて取り除くから。",
+              "脳が慣れた自動ルーチンのみに頼れるようにするから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'struggling clumsily with an unfamiliar musical instrument... triggers the release of neuromodulators such as dopamine and acetylcholine, which chemically flag active circuits for structural reinforcement.'",
+            "explanation": "第3段落より、不慣れな技能に苦戦することでドーパミンやアセチルコリン等の神経調節物質が分泌され、活動中の回路へ構造強化の化学的目印を付けるためと説明されている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "neuromodulator",
+                "ja": "神経調節物質",
+                "pos": "名詞"
+              },
+              {
+                "en": "reinforcement",
+                "ja": "強化、補強",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "What do neuroscientists advise adults to do in the final paragraph?",
+            "question_ja": "最終段落で神経科学者たちは大人に何をするよう助言していますか。",
+            "choices": [
+              "Subscribe to commercial smartphone brain-training apps for fifteen hours weekly",
+              "Avoid aerobic exercise immediately before practicing new musical pieces",
+              "Combine varied real-world skill learning with regular exercise and good sleep",
+              "Focus exclusively on solitary memory drills rather than social hobbies"
+            ],
+            "choices_ja": [
+              "週15時間、市販のスマホ脳トレアプリを定期購読する",
+              "新しい楽器の練習直前の有酸素運動を避ける",
+              "多様な現実世界の技能習得を定期的な運動や良質な睡眠と組み合わせる",
+              "社交的な趣味より単独の記憶ドリルのみに集中する"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'Regular aerobic exercise elevates... while deep restorative sleep replays and stabilizes... neuroscientists recommend cultivating varied, socially meaningful real-world skills throughout adulthood.'",
+            "explanation": "最終段落では、市販の脳トレゲームより多様な現実世界の技能習得を勧め、さらに有酸素運動と深い睡眠を組み合わせる重要性を説いている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "restorative",
+                "ja": "回復を促す、元気を取り戻させる",
+                "pos": "形容詞"
+              },
+              {
+                "en": "cultivate",
+                "ja": "培う、育む",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Revitalizing Regional Rail: Rethinking Value Beyond the Farebox",
+        "paragraphs": [
+          "Across rural Japan, northern Europe, and regional North America, branch railway lines that once stitched productive agricultural valleys to bustling industrial ports have spent decades fighting declining passenger ridership. Post-war highway expansion, widespread private automobile ownership, and the steady migration of young university graduates toward major capital cities drained traditional commuter traffic from country stations. Judged strictly by daily ticket revenue against steep track maintenance expenses, hundreds of local rail lines operate at chronic financial deficits, prompting repeated policy debates over whether aging tracks should be dismantled and replaced with infrequent municipal bus routes.",
+          "Yet transport economists and rural sociologists increasingly argue that evaluating regional railways solely through narrow farebox accounting overlooks their broader social and economic value. In rapidly aging rural districts where growing numbers of elderly residents are voluntarily surrendering their driver's licenses for medical or safety reasons, dependable trains remain an irreplaceable lifeline connecting seniors to regional hospitals, pharmacies, and town markets. High school students likewise rely on reliable morning rail schedules to reach specialized secondary schools without forcing entire families to relocate to crowded prefectural capitals. When a rail line closes, documented experience in both Europe and Japan shows that replacement buses often attract far fewer riders, accelerating property-value declines and hastening population outflow.",
+          "Rather than accepting inevitable closure, several creative regional operators have pioneered practical new ways to diversify station and train revenues. In Japan, local third-sector lines such as the Isumi Railway and coastal scenic routes in Kyushu have transformed vintage carriages into rolling culinary and sightseeing experiences, attracting weekend urban visitors willing to pay premium fares for regional seafood, craft beverages, and unobstructed ocean views. Similarly, rural lines in Switzerland and Austria synchronize local train departures tightly with regional hiking shuttles and mountain ski lifts, turning secondary railways into the dependable backbone of low-carbon rural tourism.",
+          "Equally transformative is the reinvention of underused rural train stations as multi-purpose community mobility hubs. Instead of leaving quiet concrete platforms unstaffed and dark, progressive municipalities are leasing empty station buildings to local artisan bakeries, farm-produce stands, remote-work coworking lounges, and municipal service counters where residents can renew official documents while waiting for a train. In several pilot regions, national transport agencies have also adopted 'vertical separation,' in which public authorities own and maintain the physical rails and bridges while independent operators focus purely on running efficient, punctual train services.",
+          "Ultimately, transport planners recognize that not every sparsely used track can or should be preserved indefinitely; where daily ridership has fallen to a mere handful of passengers, on-demand electric minivans may serve residents more flexibly and affordably. Nevertheless, for strategic corridors linking mid-sized towns, schools, and scenic tourist landscapes, treating regional railways as vital public infrastructure—comparable to highways, flood barriers, or broadband networks—offers a compelling foundation for balanced national development and lasting rural regeneration."
+        ],
+        "paragraph_translations": [
+          "日本の地方部、北欧、北米の地方全域で、かつて豊かな農村の渓谷と活気ある工業港を結んでいたローカル鉄道路線は、何十年にもわたり乗客数の減少と闘い続けてきた。戦後の高速道路網拡大、自家用車の広範な普及、若年大卒者の大都市圏への絶え間ない流出により、地方駅から従来の通勤需要が奪われた。日々の運賃収入と高額な線路維持費の対比だけで厳密に判断すれば、何百もの地方路線が慢性的な赤字で運行されており、老朽化した線路を撤去して本数の少ない自治体バス路線へ置き換えるべきかという政策議論が繰り返されている。",
+          "しかし交通経済学者や農村社会学者は、狭い運賃箱収支だけで地方鉄道を評価することは、そのより広い社会的・経済的価値を見落とすものだとますます主張している。医療上または安全上の理由から運転免許を自主返納する高齢住民が増え続ける急速な高齢化地域において、信頼できる鉄道は高齢者を地域病院や薬局、町の市場と結ぶかけがえのない生命線であり続けている。高校生もまた、家族全員が過密な県庁所在地へ転居せずに専門的な高校へ通うため信頼性の高い朝の列車ダイヤに頼っている。欧州と日本の双方で記録された経験から、鉄道路線が廃止されると代替バスは乗客数が大幅に減ることが多く、地価下落や人口流出を加速させることが示されている。",
+          "避けられない廃線を受け入れる代わりに、複数の独創的な地域事業者が駅や列車の収益を多角化する実践的な新手法を切り拓いている。日本ではいすみ鉄道や九州の沿岸観光路線などの第三セクター鉄道が、旧型車両を走る美食・観光体験空間へと変貌させ、地元の海産物や地酒、遮るもののない海の景色にプレミアム運賃を払う週末の都市観光客を惹きつけている。同様にスイスやオーストリアの地方路線では、ローカル列車の時刻を地域のハイキングシャトルや山岳スキーリフトと綿密に連携させ、支線鉄道を低炭素地方観光の頼もしい屋台骨へと育てている。",
+          "同様に革新的であるのが、利用の少ない地方駅を多目的の地域モビリティ拠点へと生まれ変わらせる動きだ。静かなコンクリートホームを無人で暗いまま放置するのではなく、先進的な自治体は空き駅舎を地元の手作りパン屋、農産物直売所、リモートワーク用コワーキングラウンジ、列車待ちの間に公的書類を更新できる市役所出張所などへ賃貸している。複数の実証地域では、線路や橋梁など物理的インフラを公的機関が所有・維持し、民間事業者が効率的で定時性の高い運行に専念する「上下分離方式」も導入されている。",
+          "結局のところ交通計画家たちは、利用の極めて少ないすべての線路を無期限に維持できるわけでもすべきでもないことも認識している。1日の乗客がほんの数人にまで落ち込んだ区間では、デマンド型電動ミニバンの方が住民へより柔軟かつ手頃にサービスを提供できるかもしれない。それでも中規模都市、学校、風光明媚な観光景観を結ぶ戦略的回廊においては、地方鉄道を高速道路や防潮堤、ブロードバンド網に匹敵する不可欠な公共インフラと捉えることが、均衡ある国土発展と持続的な地域再生の強固な土台となる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to Paragraph 2, what often happens after a regional railway is replaced by bus routes?",
+            "question_ja": "第2段落によると、地方鉄道がバス路線に置き換えられた後、しばしば何が起きますか。",
+            "choices": [
+              "Ridership frequently falls further, speeding up population loss and falling property values.",
+              "Elderly residents regain their driver's licenses to travel to regional hospitals.",
+              "High school enrollment increases as families move closer to rural bus stops.",
+              "Local town markets become more profitable due to lower transport subsidies."
+            ],
+            "choices_ja": [
+              "利用者数がさらに減ることが多く、人口流出と地価下落を加速させる。",
+              "高齢住民が地域病院へ通うため運転免許を再取得する。",
+              "家族が農村のバス停近くへ引っ越すため高校の入学者数が増える。",
+              "交通補助金の削減により地元の市場の収益性が高まる。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 2: 'When a rail line closes, documented experience in both Europe and Japan shows that replacement buses often attract far fewer riders, accelerating property-value declines and hastening population outflow.'",
+            "explanation": "第2段落末尾に、廃線後の代替バスは乗客数が大幅に減ることが多く、地価下落と人口流出を加速させる（accelerating property-value declines and hastening population outflow）と述べられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "farebox",
+                "ja": "運賃収入、運賃箱収支",
+                "pos": "名詞"
+              },
+              {
+                "en": "surrender",
+                "ja": "（免許などを）返納する、引き渡す",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "How have regional rail operators in Japan, Switzerland, and Austria boosted passenger revenue in Paragraph 3?",
+            "question_ja": "第3段落で、日本・スイス・オーストリアの地方鉄道事業者はどのように旅客収益を押し上げていますか。",
+            "choices": [
+              "By replacing all vintage carriages with high-speed freight locomotives",
+              "By offering dining sightseeing trains and coordinating schedules with outdoor tourism",
+              "By doubling commuter ticket prices for rural high school students",
+              "By closing coastal routes during winter to save track maintenance funds"
+            ],
+            "choices_ja": [
+              "旧型車両をすべて高速貨物機関車に置き換えることによって",
+              "食事付き観光列車を提供したり屋外観光と時刻を連携させたりすることによって",
+              "地方の高校生の通学定期代を2倍に引き上げることによって",
+              "線路維持費を節約するため冬季に沿岸路線を運休することによって"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'transformed vintage carriages into rolling culinary and sightseeing experiences... synchronize local train departures tightly with regional hiking shuttles and mountain ski lifts'",
+            "explanation": "第3段落では、日本の美食・観光列車やスイス・オーストリアのハイキングシャトル・スキーリフトとの時刻連携など、観光体験との結び付けによる収益多角化が紹介されている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "culinary",
+                "ja": "料理の、美食の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "unobstructed",
+                "ja": "遮るもののない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "What does 'vertical separation' mean as described in Paragraph 4?",
+            "question_ja": "第4段落で述べられている「上下分離（vertical separation）」とは何を意味しますか。",
+            "choices": [
+              "Building two-story train stations with bakeries above coworking offices",
+              "Dividing passenger coaches into quiet commuter zones and tourist lounges",
+              "Separating public ownership of tracks from independent operation of train services",
+              "Moving municipal service counters out of town halls into highway rest areas"
+            ],
+            "choices_ja": [
+              "コワーキングオフィスの上にパン屋を置く2階建て駅舎を建てること",
+              "客車を静かな通勤区域と観光ラウンジに分けること",
+              "線路の公的所有・維持と、独立事業者による列車運行を分離すること",
+              "市役所の窓口を庁舎から高速道路のサービスエリアへ移すこと"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: '\"vertical separation,\" in which public authorities own and maintain the physical rails and bridges while independent operators focus purely on running efficient, punctual train services.'",
+            "explanation": "第4段落末尾で、公的機関が線路や橋などの物理インフラを所有・維持し、独立事業者が効率的な列車運行に専念する仕組みと明記されている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "underused",
+                "ja": "十分に活用されていない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "mobility hub",
+                "ja": "モビリティ拠点、交通結節点",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What balanced perspective do planners take in the final paragraph?",
+            "question_ja": "最終段落で計画家たちはどのような均衡の取れた見解をとっていますか。",
+            "choices": [
+              "Every historic rural rail track must be preserved regardless of passenger numbers.",
+              "All regional railways should eventually be replaced by electric highway minivans.",
+              "National broadband networks are more useful for tourism than regional trains.",
+              "Extremely low-demand lines may suit electric minivans, while key corridors merit public infrastructure support."
+            ],
+            "choices_ja": [
+              "歴史ある地方鉄道路線は乗客数にかかわらずすべて保存しなければならない。",
+              "すべての地方鉄道はいずれ高速道路の電動ミニバンへ置き換えるべきだ。",
+              "全国ブロードバンド網の方が地方鉄道より観光にとって有用である。",
+              "極端に需要が少ない路線は電動ミニバンが適する一方、主要回廊は公共インフラ支援に値する。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'where daily ridership has fallen to a mere handful of passengers, on-demand electric minivans may serve residents more flexibly... Nevertheless, for strategic corridors linking mid-sized towns... treating regional railways as vital public infrastructure'",
+            "explanation": "最終段落では、乗客が数人しかいない極端な閑散区間にはデマンド電動ミニバンが柔軟・手頃である一方、中規模都市・学校・観光地を結ぶ主要回廊は公共インフラとして位置付けるべきだという均衡の取れた結論を述べている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "sparsely",
+                "ja": "まばらに、希薄に",
+                "pos": "副詞"
+              },
+              {
+                "en": "regeneration",
+                "ja": "再生、復興",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Over the past decade, innovative food-technology companies across North America, Europe, and Asia have invested billions of dollars in developing cultivated meat produced directly from living animal cells inside carefully controlled fermentation tanks. As global environmental concerns over traditional livestock agriculture intensify, entrepreneurs promote cellular meat as a transformative addition to future supermarket shelves.",
+        "Advocates emphasize compelling ecological and ethical advantages associated with commercial cultivated meat production. First, growing genuine muscle tissue indoors without maintaining vast cattle herds could dramatically reduce agricultural land clearance, freshwater consumption, and agricultural methane emissions worldwide. Second, because production requires only an initial harmless cell biopsy rather than raising animals inside crowded barns, cultivated meat promises to curb antibiotic overuse and spare billions of livestock from industrial slaughter.",
+        "Nevertheless, bringing cellular meat into mainstream grocery aisles still confronts formidable economic and social barriers. Operating sterile, temperature-controlled bioreactors continuously demands enormous amounts of clean electricity and specialized nutrient broths, keeping retail prices far higher than conventional beef or chicken. In addition, consumer surveys indicate persistent psychological hesitation toward laboratory-grown food, while traditional agricultural lobbies in several nations have pushed for restrictive labeling laws or outright sales bans."
+      ],
+      "source_translations": [
+        "過去10年間、北米・欧州・アジア全域の革新的なフードテック企業は、精密に管理された培養タンク内で生きた動物細胞から直接生産する培養肉の開発に何十億ドルもの投資を行ってきた。従来の畜産農業に対する世界的な環境懸念が高まる中、起業家たちは細胞培養肉を将来のスーパーの棚に加わる変革的な選択肢として売り込んでいる。",
+        "推進派は商業用培養肉生産に伴う魅力的な生態学的・倫理的利点を強調する。第一に、広大な牛群を飼育せず屋内で本物の筋肉組織を育てることで、世界規模で農地開墾や淡水消費、農業由来メタン排出を劇的に削減できる可能性がある。第二に、過密な畜舎で動物を育てる代わりに最初の無害な細胞採取しか要さないため、培養肉は抗生物質の過剰使用を抑え、何十億頭もの家畜を工業的屠殺から救うことが期待される。",
+        "それでも細胞培養肉を一般の食料品店へ普及させるには、依然として手強い経済的・社会的障壁がある。無菌で温度管理されたバイオリアクターを連続稼働させるには膨大なクリーン電力と専用培養液が必要であり、小売価格は従来の牛肉や鶏肉よりはるかに高止まりしている。加えて消費者調査では実験室で育てた食品への根強い心理的ためらいが示されており、複数の国で従来の農業ロビーが厳しい表示規制や販売禁止を求めている。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：従来の畜産への環境懸念の高まりを受け、世界各地のフードテック企業が動物細胞から育てる培養肉の開発に多額を投じている。",
+          "keywords": [
+            "food-tech",
+            "cultivated meat",
+            "animal cells",
+            "livestock"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、土地・水・メタン排出の大幅削減という環境面と、抗生物質過剰使用の抑制および家畜屠殺の回避という倫理面がある。",
+          "keywords": [
+            "land",
+            "water",
+            "methane",
+            "slaughter"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、無菌培養設備の電力・培養液コストによる高価格と、消費者の心理的抵抗および既存畜産団体による規制・禁止の動きがある。",
+          "keywords": [
+            "expensive",
+            "electricity",
+            "consumer hesitation",
+            "bans"
+          ]
+        }
+      ],
+      "model_answer": "Food startups worldwide are heavily funding lab-grown meat made from animal cells to address concerns surrounding conventional ranching. Supporters note that indoor cell cultivation could slash land, water, and methane impacts while curbing antibiotic use and avoiding animal slaughter. Yet high energy and nutrient costs keep retail prices steep, and mainstream adoption is further slowed by public skepticism and political pushback from traditional farming groups.",
+      "model_answer_ja": "世界中のフードスタートアップが従来の畜産をめぐる懸念に対処するため、動物細胞から作る培養肉に多額の資金を投じている。支持者は、屋内細胞培養によって土地・水・メタン負荷を大幅に減らしつつ抗生物質使用を抑え、動物の屠殺も避けられると指摘する。しかし高いエネルギー・栄養液コストが小売価格を高止まりさせており、世間の懐疑心や従来の農業団体からの政治的反発が一般普及をさらに遅らせている。",
+      "explanation": "【要約のポイント】第1段落の背景（food-technology companies → food startups、traditional livestock agriculture → conventional ranching）を1文で簡潔にまとめ、第2段落の環境・倫理の利点（土地・水・メタン削減＋抗生物質抑制と屠殺回避）を第2文に凝縮している。第3段落は Yet で展開し、エネルギー・栄養液コストによる高価格と、消費者の懐疑心・既存農業団体の政治的反発（psychological hesitation → public skepticism、agricultural lobbies → traditional farming groups）を的確に言い換えている（65語）。",
+      "useful_expressions": [
+        {
+          "en": "address concerns surrounding ...",
+          "ja": "〜をめぐる懸念に対処する"
+        },
+        {
+          "en": "slash land, water, and methane impacts",
+          "ja": "土地・水・メタンへの環境負荷を大幅に削減する"
+        },
+        {
+          "en": "keep retail prices steep",
+          "ja": "小売価格を高止まりさせる"
+        },
+        {
+          "en": "further slowed by public skepticism and political pushback",
+          "ja": "世間の懐疑心と政治的反発によってさらに遅らされる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should national governments continue to subsidize unprofitable rural railway networks?",
+      "topic_ja": "国の政府は採算のとれない地方鉄道網への補助金を継続すべきでしょうか。",
+      "points": [
+        "Regional economies",
+        "Public budgets",
+        "Aging populations",
+        "Environmental impact"
+      ],
+      "model_answer_agree": "I believe national governments should continue subsidizing unprofitable rural railway networks, primarily because of aging populations and regional economies.\n\nFirst, rural railways are indispensable for aging populations. In many countryside towns, older residents gradually stop driving for medical or safety reasons. Reliable trains allow seniors to visit regional hospitals, buy groceries, and remain socially active without depending entirely on relatives or expensive taxis.\n\nSecond, rail connections help sustain regional economies. Local lines link smaller towns to schools, workplaces, and scenic tourist attractions, encouraging young families and weekend visitors to spend money in local shops. Once a railway closes, businesses often lose customers and depopulation accelerates further.\n\nIn conclusion, although rural trains rarely generate direct profits, their vital support for elderly mobility and regional vitality justifies ongoing public subsidies.",
+      "model_answer_agree_ja": "私は、主として高齢化する人口と地域経済の観点から、国は採算のとれない地方鉄道網への補助金を継続すべきだと考える。\n\n第一に、地方鉄道は高齢化社会にとって不可欠である。多くの地方の町では、高齢住民が医療上または安全上の理由から次第に運転をやめる。信頼できる鉄道があれば、高齢者は親族や高額なタクシーに全面依存せずに地域病院へ通い、買い物をして社会的に活動し続けられる。\n\n第二に、鉄道のつながりは地域経済の維持を助ける。ローカル線は小さな町を学校や職場、風光明媚な観光地と結び、若い家族や週末観光客が地元の店で消費するよう促す。一度廃線になると商店は客を失い、過疎化がさらに加速する。\n\n結論として、地方鉄道が直接利益を生むことは稀だが、高齢者の移動と地域活力への不可欠な支えは継続的な公的補助を正当化する。",
+      "model_answer_disagree": "I do not think national governments should indefinitely subsidize heavily unprofitable rural railway networks. Concerns over public budgets and environmental impact suggest better mobility alternatives exist.\n\nFirst, maintaining rarely used railways places an unsustainable burden on public budgets. Repairing aging bridges, signals, and mountain tracks costs taxpayers millions every year even when trains carry only a handful of passengers. Redirecting those funds toward flexible, on-demand community shuttle vans would serve more residents door to door at a fraction of the expense.\n\nSecond, nearly empty diesel trains actually perform poorly in environmental impact. Running heavy railcars for five riders consumes far more fuel per passenger than compact electric minibuses tailored to actual daily demand.\n\nIn conclusion, transitioning ultra-low-ridership rail lines to modern electric community shuttles protects public finances while delivering cleaner, more convenient rural transportation.",
+      "model_answer_disagree_ja": "私は、国が大幅な赤字を抱える地方鉄道網へ無期限に補助金を出し続けるべきだとは思わない。公的予算と環境への影響に関する懸念は、より良い移動手段が存在することを示している。\n\n第一に、ほとんど利用されない鉄道の維持は公的予算に維持不可能な負担をかける。乗客がほんの数人しかいない場合でも、老朽化した橋梁や信号、山間線路の補修に毎年多額の税金がかかる。その資金を柔軟なデマンド型地域シャトルバンへ振り向ければ、はるかに少ない費用でより多くの住民を戸口から戸口へ運べる。\n\n第二に、ほぼ空のディーゼル列車は環境面でも実は効率が悪い。5人の乗客のために重い鉄道車両を走らせることは、実際の需要に合わせた小型電動ミニバスより1人あたりはるかに多くの燃料を消費する。\n\n結論として、極端に利用の少ない路線を現代的な電動地域シャトルへ移行することは、公的財政を守りつつよりクリーンで便利な地方交通を実現する。",
+      "explanation": "【構成のコツ】4つのPOINTSから2つを選び、4段落（120〜150語）で論理的に展開している。賛成例では Aging populations（高齢者の免許返納後の通院・買い物支援）と Regional economies（通学・通勤・観光による地域消費と過疎抑止）を使用（128語）。反対例では Public budgets（老朽線路の巨額維持費とデマンド型バンへの転換効率）と Environmental impact（乗客の少ない重いディーゼル列車と小型電動ミニバスの1人あたり燃料効率比較）を使用（134語）。",
+      "useful_expressions": [
+        {
+          "en": "remain socially active without depending entirely on ...",
+          "ja": "〜に全面依存せず社会的に活動し続ける"
+        },
+        {
+          "en": "justifies ongoing public subsidies",
+          "ja": "継続的な公的補助を正当化する"
+        },
+        {
+          "en": "serve more residents door to door at a fraction of the expense",
+          "ja": "はるかに少ない費用でより多くの住民を戸口から戸口へ運ぶ"
+        },
+        {
+          "en": "tailored to actual daily demand",
+          "ja": "実際の日々の需要に合わせて調整された"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Julian, did you taste the prototype hybrid burger our food-science lab grilled for the tasting panel today?",
+            "ja": "ジュリアン、今日うちの食品科学ラボが試食パネル用に焼いたハイブリッドバーガー試作品を食べてみた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I did! Honestly, blending fifteen percent cultivated beef fat into the pea-protein patty completely fixed the dry texture we had last month.",
+            "ja": "食べたよ！正直、エンドウ豆タンパクのパティに15％の培養牛脂を混ぜたことで、先月あったパサパサした食感が完全に解消されていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's huge! So the tasting panel gave us the green light for next month's culinary showcase?",
+            "ja": "すごい進歩ね！じゃあ試食パネルは来月の料理発表会へのゴーサインを出してくれたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Almost—several panelists felt the smokiness was slightly overpowering and masked the natural meat aroma, so we're dialing back the smoked paprika by half in Monday's batch.",
+            "ja": "もう少しだよ。数名のパネリストが燻製風味が少し強すぎて自然な肉の香りを隠していると感じたから、月曜の試作ではスモークパプリカを半分に減らすことになったんだ。"
+          }
+        ],
+        "question": "What adjustment will the lab make before Monday's next test batch?",
+        "question_ja": "月曜日の次回試作に向けて、研究所はどのような調整を行いますか。",
+        "choices": [
+          "Cut the amount of smoked paprika in half",
+          "Increase the cultivated beef fat from 15 to 30 percent",
+          "Replace the pea protein with mushroom powder",
+          "Postpone next month's culinary showcase until winter"
+        ],
+        "choices_ja": [
+          "スモークパプリカの量を半分に減らすこと",
+          "培養牛脂の割合を15％から30％へ増やすこと",
+          "エンドウ豆タンパクをキノコ粉末に置き換えること",
+          "来月の料理発表会を冬まで延期すること"
+        ],
+        "answer": 1,
+        "explanation": "燻製風味が強すぎて肉の香りを隠しているという指摘を受け、「月曜の試作でスモークパプリカを半分に減らす（dialing back the smoked paprika by half）」と述べている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "overpowering",
+            "ja": "圧倒するほど強い、強すぎる",
+            "pos": "形容詞"
+          },
+          {
+            "en": "dial back",
+            "ja": "〜を抑える、減らす",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Mom, I heard you signed up for an evening woodworking class at the adult learning center! I thought you were going to take intermediate watercolor painting.",
+            "ja": "母さん、生涯学習センターの夜間木工教室に申し込んだんだって？中級水彩画を取るのかと思っていたよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I almost did, since I've painted watercolors on and off for twenty years. Then I read a fascinating lecture summary about how tackling a totally unfamiliar skill keeps the brain sharper.",
+            "ja": "ほとんどそうするところだったのよ、水彩画は20年ほど断続的に描いてきたから。でもその後、まったく未経験の技能に挑戦する方が脳をより活性化させるという興味深い講演要旨を読んだの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's awesome! Have you ever used hand planes or wood chisels before?",
+            "ja": "すごいね！かんなやノミを使ったことはあるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not once in my life—I'll probably build a very lopsided footstool at first, and I'm weirdly excited about being a complete beginner again.",
+            "ja": "人生で一度もないわ。最初はすごく歪んだ踏み台を作っちゃうでしょうけど、また完全な初心者になれるのが不思議なくらい楽しみなのよ。"
+          }
+        ],
+        "question": "Why did the woman choose woodworking instead of watercolor painting?",
+        "question_ja": "女性が水彩画ではなく木工を選んだのはなぜですか。",
+        "choices": [
+          "The intermediate watercolor class was already full.",
+          "She wanted the mental benefit of learning a brand-new skill.",
+          "She needed to build a custom footstool for her living room.",
+          "Woodworking tools were cheaper than watercolor supplies."
+        ],
+        "choices_ja": [
+          "中級水彩画クラスがすでに満席だったから。",
+          "まったく新しい技能を学ぶことによる脳への効果を得たかったから。",
+          "リビング用の特注踏み台を作る必要があったから。",
+          "木工道具の方が水彩画材より安かったから。"
+        ],
+        "answer": 2,
+        "explanation": "水彩画は20年経験があるが、まったく未経験の技能に挑戦する方が脳をより活性化させるという講演要旨を読んで木工を選んだ。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "on and off",
+            "ja": "断続的に、時々",
+            "pos": "熟語"
+          },
+          {
+            "en": "lopsided",
+            "ja": "傾いた、歪んだ、左右不均衡な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Good morning! Could I buy two tickets for the 10:40 scenic coastal train to Pine Harbor?",
+            "ja": "おはようございます！午前10時40分発パインハーバー行き観光沿岸列車の切符を2枚買えますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check seat availability... We have plenty of standard commuter coach seats left, though the panoramic observation car with the ocean-view dining tables is completely booked out.",
+            "ja": "空席を確認しますね……通常の普通客車席には十分空きがございますが、海が見える食事テーブル付きのパノラマ展望車は満席となっております。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, my parents were hoping to sit in the observation car for their anniversary. Is there any chance of getting seats on the afternoon train instead?",
+            "ja": "あら、両親が結婚記念日に展望車へ座りたがっていたんです。代わりに午後の便なら席が取れる可能性はありますか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes! The 1:50 p.m. coastal train still has four ocean-facing seats open in the observation car. Plus, the local seafood bento can still be pre-ordered if you book before eleven.",
+            "ja": "はい！午後1時50分発の沿岸列車なら展望車の海側席がまだ4席空いています。さらに11時前にご予約いただければ地元の海鮮弁当も事前注文できますよ。"
+          }
+        ],
+        "question": "What will the woman most likely do?",
+        "question_ja": "女性は次に何をする可能性が最も高いですか。",
+        "choices": [
+          "Take the 10:40 a.m. train in the standard commuter coach",
+          "Cancel the coastal trip and drive her parents to Pine Harbor",
+          "Book observation-car seats on the 1:50 p.m. train before 11:00 a.m.",
+          "Wait at the station platform in case morning passengers cancel"
+        ],
+        "choices_ja": [
+          "午前10時40分発の列車の通常客車に乗る",
+          "沿岸旅行をキャンセルして両親を車でパインハーバーへ連れて行く",
+          "午前11時前に午後1時50分発の展望車席を予約する",
+          "朝の乗客がキャンセルする場合に備えて駅ホームで待つ"
+        ],
+        "answer": 3,
+        "explanation": "両親が展望車を希望しており、1:50発なら展望車の海側席が空きあり・11時前予約で海鮮弁当も事前注文できると案内されているため、選択肢3が最も自然な行動。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "booked out",
+            "ja": "満席で予約がいっぱいの",
+            "pos": "形容詞句"
+          },
+          {
+            "en": "panoramic",
+            "ja": "パノラマの、見晴らしのよい",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you read the municipal planner's proposal to convert our unused train station waiting room into a coworking lounge?",
+            "ja": "エレナ、使われていない駅の待合室をコワーキングラウンジへ改装するという市の都市計画課の提案、読んだ？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, I went to the town hall hearing last night! Most commuters loved the idea of adding high-speed Wi-Fi and a coffee counter right beside the platform.",
+            "ja": "ええ、昨夜の住民説明会に行ったわよ！ほとんどの通勤客はホームのすぐ横に高速Wi-Fiとコーヒーカウンターができる案を大歓迎していたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Did anyone raise objections during the Q&A session?",
+            "ja": "質疑応答で反対意見は出なかったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only one sensible concern from senior residents: they worried the whole waiting room would become paid-only workspace, leaving nowhere free and heated to sit during winter delays. The planner promised to keep half the benches open to the public for free.",
+            "ja": "高齢住民からもっともな懸念が1つだけ出たわ。待合室全体が有料ワークスペースになって、冬の遅延時に無料で座れる暖かい場所がなくなるのではって。担当者はベンチの半分を無料で一般開放し続けると約束したわよ。"
+          }
+        ],
+        "question": "What concern did senior residents raise at the town hall hearing?",
+        "question_ja": "住民説明会で高齢住民が提起した懸念は何でしたか。",
+        "choices": [
+          "The coffee counter would create too much noise near the platform.",
+          "Installing high-speed Wi-Fi would raise municipal property taxes.",
+          "Train departures would become less frequent during winter renovations.",
+          "Converting the waiting room might eliminate free heated seating for passengers."
+        ],
+        "choices_ja": [
+          "コーヒーカウンターがホーム付近で騒音を生みすぎること。",
+          "高速Wi-Fiの設置で市の固定資産税が上がること。",
+          "冬季の改修工事中に列車本数が減ること。",
+          "待合室の改装によって乗客向けの無料暖房付き座席がなくなるかもしれないこと。"
+        ],
+        "answer": 4,
+        "explanation": "高齢住民は「待合室全体が有料ワークスペースになり、冬の遅延時に無料で座れる暖かい場所がなくなるのでは（leaving nowhere free and heated to sit）」と懸念した。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "hearing",
+            "ja": "公聴会、住民説明会",
+            "pos": "名詞"
+          },
+          {
+            "en": "objection",
+            "ja": "異議、反対意見",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Lin, I'm organizing the International Climate Law panel next Thursday, and I just heard that Ambassador Reyes's flight from Geneva was delayed overnight.",
+            "ja": "リン教授、来週木曜の国際気候法パネルを企画しているのですが、レイエス大使のジュネーブからの便が一晩遅れたと今連絡が入りました。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Oh dear—will she still land in time for our ten a.m. opening panel?",
+            "ja": "おや大変、午前10時の開会パネルにはまだ間に合うのでしょうか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Her plane doesn't touch down until eleven fifteen, so she'll miss the morning session entirely. She offered to join via video link from the airport lounge, or we could swap her into the two p.m. keynote slot.",
+            "ja": "飛行機の到着が11時15分なので午前の部には完全に間に合いません。空港ラウンジからビデオ参加するか、午後2時の基調講演枠と入れ替えるか提案してくださっています。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Swapping slots is far better—airport Wi-Fi drops constantly, and students really want to meet her in person. I'll call our afternoon speaker right now; he lives ten minutes away and won't mind going first.",
+            "ja": "枠の入れ替えの方がずっと良いですよ。空港のWi-Fiは頻繁に切れますし、学生も直接お会いしたいはずです。午後の講演者に今すぐ電話します。彼は10分の距離に住んでいるので先に出ても構わないでしょう。"
+          }
+        ],
+        "question": "How will the organizers handle Ambassador Reyes's flight delay?",
+        "question_ja": "主催者たちはレイエス大使のフライト遅延にどう対処しますか。",
+        "choices": [
+          "By moving her talk to the 2:00 p.m. slot and having the local speaker go at 10:00 a.m.",
+          "By asking her to deliver the 10:00 a.m. talk via video from the airport lounge",
+          "By delaying the entire conference opening until 11:15 a.m.",
+          "By canceling the afternoon keynote session so students can meet her privately"
+        ],
+        "choices_ja": [
+          "大使の講演を午後2時枠へ移し、地元在住の講演者に午前10時枠を担当してもらう。",
+          "空港ラウンジからビデオ中継で午前10時の講演を行ってもらう。",
+          "会議全体の開会を午前11時15分まで遅らせる。",
+          "学生が個別に面会できるよう午後の基調講演を中止する。"
+        ],
+        "answer": 1,
+        "explanation": "教授が「空港Wi-Fiは切れやすいし学生も対面で会いたいから、枠の入れ替え（swapping slots）の方がずっと良い。10分先に住む午後の講演者へ先に出てもらうよう電話する」と決めている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "touch down",
+            "ja": "（飛行機が）着陸する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "in person",
+            "ja": "直接会って、対面で",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, I'm trying to reserve a seat on the town's new on-demand electric minibus to the county hospital tomorrow morning, but the smartphone app keeps saying my street is outside the pickup zone.",
+            "ja": "すみません、明朝、郡立病院行きの町の新しいデマンド型電動ミニバスを予約しようとしているのですが、スマホアプリが私の通りは乗車エリア外だと表示し続けるんです。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check your address on our dispatch map. Ah—you live on Cedar Lane, right across the creek? That street sits just two hundred meters past the boundary of Phase One service.",
+            "ja": "配車マップでご住所を確認しますね。ああ、小川を渡ったすぐ先のシダー通りにお住まいですね？その通りは第1期運行区域の境界からわずか200メートル外側なんです。"
+          },
+          {
+            "speaker": "Man",
+            "text": "So I can't use the shuttle at all until Phase Two launches?",
+            "ja": "じゃあ第2期が始まるまでシャトルは一切使えないんですか？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, you can! Just set your pickup pin at the Maple Creek Pharmacy right on the corner—that's inside the zone and only a three-minute walk from your house.",
+            "ja": "いえ、使えますよ！角にあるメープルクリーク薬局に乗車ピンを立てていただければ区域内ですし、ご自宅から徒歩たった3分です。"
+          }
+        ],
+        "question": "How can the man use the on-demand minibus tomorrow morning?",
+        "question_ja": "男性が明朝デマンド型ミニバスを利用するにはどうすればよいですか。",
+        "choices": [
+          "Wait until the town expands service under Phase Two next year",
+          "Set his pickup location at the nearby pharmacy inside the service zone",
+          "Call the county hospital to request a private medical taxi",
+          "Reinstall the smartphone app to update the boundary map"
+        ],
+        "choices_ja": [
+          "来年の第2期で町が運行区域を拡大するまで待つ",
+          "運行区域内にある近くの薬局を乗車場所に設定する",
+          "郡立病院へ電話して専用の医療タクシーを頼む",
+          "境界マップを更新するためスマホアプリを再インストールする"
+        ],
+        "answer": 2,
+        "explanation": "自宅は区域の200メートル外だが、徒歩3分の角にあるメープルクリーク薬局（Maple Creek Pharmacy）は区域内なのでそこに乗車ピンを設定すれば利用できると案内されている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "dispatch",
+            "ja": "配車、急派",
+            "pos": "名詞"
+          },
+          {
+            "en": "boundary",
+            "ja": "境界線",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Liam, our packaging supplier just sent samples of molded mushroom-mycelium inserts to replace the foam corners inside our ceramic shipping boxes.",
+            "ja": "リアム、包装資材業者から、陶器配送箱のウレタン角材の代わりになるキノコ菌糸体成形クッションの試作品が届いたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Nice! I've heard mycelium packaging composts in garden soil in about six weeks. Did it survive our drop-test in the warehouse?",
+            "ja": "いいね！菌糸体パッケージは庭の土なら6週間ほどで堆肥化するって聞いたよ。倉庫での落下試験には耐えたの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Passed with flying colors—not a single plate cracked from a two-meter drop. The catch is that minimum orders are five thousand units, which is double what we ship in a quarter.",
+            "ja": "見事に合格よ、2メートル落下でも皿は1枚も割れなかったわ。難点は最低発注数が5,000個で、うちの四半期出荷量の2倍もあることなの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—doesn't Riverside Pottery next door use the exact same box size as us? If we split a joint order with them, we'd both hit the minimum easily.",
+            "ja": "待って、隣のリバーサイド陶芸工房もうちとまったく同じ箱サイズを使ってなかったっけ？あそこと共同発注で分け合えば、両方とも簡単に最低ロットを満たせるよ。"
+          }
+        ],
+        "question": "How does Liam suggest overcoming the supplier's high minimum order requirement?",
+        "question_ja": "リアムは業者の高い最低発注数の壁をどのように乗り越えることを提案していますか。",
+        "choices": [
+          "By switching back to foam corners for smaller ceramic plates",
+          "By storing extra mycelium inserts in the warehouse for two years",
+          "By placing a shared order with a neighboring pottery business",
+          "By asking the supplier to run a second two-meter drop test"
+        ],
+        "choices_ja": [
+          "小さめの陶器皿についてはウレタン角材へ戻すことによって",
+          "余剰の菌糸体クッションを倉庫に2年間保管することによって",
+          "隣の陶芸事業者と共同発注を行うことによって",
+          "業者にもう一度2メートル落下試験を依頼することによって"
+        ],
+        "answer": 3,
+        "explanation": "同じ箱サイズを使う隣のリバーサイド陶芸工房と共同発注を分け合おう（split a joint order with them）とリアムが提案している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "with flying colors",
+            "ja": "見事に、大成功で",
+            "pos": "熟語"
+          },
+          {
+            "en": "compost",
+            "ja": "堆肥になる、生分解する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hi, Mia! Are you still staying up past midnight every night practicing those Chopin piano pieces for next month's recital?",
+            "ja": "やあミア！来月の発表会に向けて、まだ毎晩深夜過ぎまでショパンのピアノ曲を練習しているの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, I stopped doing late-night marathon sessions two weeks ago, and weirdly enough, my tricky left-hand passages improved twice as fast.",
+            "ja": "実は2週間前に深夜の長時間練習をやめたの。そしたら不思議なことに、難しい左手のフレーズが2倍の速さで上達したのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—practicing less made you play better? How does that work?",
+            "ja": "えっ、練習を減らしたのに上手くなったの？どういう仕組み？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "My piano teacher told me motor skills actually get cemented in the brain during deep sleep, not while your fingers are exhausted at one a.m. Now I do forty focused minutes after dinner and get a solid eight hours of sleep.",
+            "ja": "ピアノの先生に教わったんだけど、運動技能は午前1時に指がくたくたのときではなく、深い睡眠中に脳へ定着するんだって。今は夕食後に集中して40分練習して、しっかり8時間寝ているわ。"
+          }
+        ],
+        "question": "Why did Mia's piano playing improve faster after she changed her routine?",
+        "question_ja": "習慣を変えた後、ミアのピアノ演奏がより速く上達したのはなぜですか。",
+        "choices": [
+          "She hired a new piano teacher who simplified the Chopin pieces.",
+          "She switched from practicing Chopin to easier beginner scales.",
+          "She doubled her daily practice length to three hours after dinner.",
+          "Getting adequate deep sleep helped her brain consolidate the motor skills."
+        ],
+        "choices_ja": [
+          "ショパンの曲を簡単にしてくれる新しいピアノ講師を雇ったから。",
+          "ショパンの練習からより簡単な入門音階へ切り替えたから。",
+          "夕食後の毎日の練習時間を3時間へと倍増させたから。",
+          "十分な深い睡眠をとることで脳が運動技能を定着させやすくなったから。"
+        ],
+        "answer": 4,
+        "explanation": "深夜練習をやめ、夕食後に集中して40分練習し8時間の深い睡眠をとるようにしたことで、運動技能が脳に定着（cemented in the brain during deep sleep）しやすくなった。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "cement",
+            "ja": "定着させる、強固にする",
+            "pos": "動詞"
+          },
+          {
+            "en": "marathon session",
+            "ja": "長時間の連続作業・練習",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Excuse me, I registered for Saturday's coastal wetland clean-up, and the confirmation email said to park at North Pier. Is parking free for volunteers?",
+            "ja": "すみません、土曜日の沿岸湿地清掃に登録したのですが、確認メールには北桟橋に駐車するよう書かれていました。ボランティアは駐車無料ですか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, as long as you pick up a green volunteer dashboard pass at our check-in tent before nine thirty a.m.",
+            "ja": "はい、午前9時30分前に受付テントで緑色のボランティア用ダッシュボード駐車証を受け取っていただければ無料です。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Got it. Also, should I bring my own rubber boots and heavy work gloves?",
+            "ja": "わかりました。それと、長靴と厚手の作業手袋は自分で持参すべきでしょうか。"
+          },
+          {
+            "speaker": "Man",
+            "text": "We provide canvas gloves, trash grabbers, and reusable collection sacks for everyone, though we don't stock loaner boots—so definitely wear waterproof boots or old sneakers you don't mind getting muddy.",
+            "ja": "軍手、ゴミ拾いトング、再利用回収袋は全員分ご用意していますが、貸し出し用長靴の在庫はありません。ですので防水長靴か泥汚れを気にしない古いスニーカーを必ず履いてお越しください。"
+          }
+        ],
+        "question": "What does the man advise the woman to bring herself?",
+        "question_ja": "男性は女性に自分で何を用意するよう助言していますか。",
+        "choices": [
+          "Waterproof boots or old sneakers that can get muddy",
+          "Canvas work gloves and metal trash grabbers",
+          "Reusable sacks for sorting coastal plastic waste",
+          "Cash to pay for parking at the North Pier lot"
+        ],
+        "choices_ja": [
+          "防水長靴、または泥汚れしても構わない古いスニーカー",
+          "厚手の作業用手袋と金属製のゴミ拾いトング",
+          "沿岸プラスチックごみを分別するための再利用袋",
+          "北桟橋駐車場の駐車料金を支払うための現金"
+        ],
+        "answer": 1,
+        "explanation": "手袋・トング・回収袋は支給され駐車も無料証で無料になるが、貸出長靴はないため「防水長靴か泥汚れしてよい古いスニーカーを必ず履いてくるように」と助言している。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "loaner",
+            "ja": "貸し出し用の品",
+            "pos": "名詞・形容詞"
+          },
+          {
+            "en": "grabber",
+            "ja": "ゴミ拾い用トング",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Tessa, I saw that our local dairy cooperative started selling ice cream made with animal-free whey protein. Have customers been buying it?",
+            "ja": "テッサ、地元の酪農協同組合が動物を使わないホエイタンパクで作ったアイスクリームを売り始めたのを見たよ。お客さんは買っている？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "It actually sold out twice this week! Customers who avoid conventional dairy for environmental reasons—or because of lactose intolerance—say it scoops and melts just like classic cream.",
+            "ja": "実は今週2回も売り切れたのよ！環境上の理由や乳糖不耐症で普通の乳製品を避けているお客さんたちが、従来のクリームとまったく同じすくい心地と口溶けだって言っているわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait—if it uses identical milk proteins made by yeast, is it safe for someone with a milk protein allergy?",
+            "ja": "待って、酵母が作ったまったく同じ乳タンパク質を使っているなら、乳タンパク質アレルギーの人には安全なの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Crucial distinction—no! It's lactose-free, not dairy-allergen-free, which is why we put bright bold allergen warnings right on the freezer glass as well as on every lid.",
+            "ja": "そこが重要な違いなの、安全ではないわ！乳糖不使用だけど乳アレルゲン不使用ではないから、すべての蓋だけでなく冷凍ケースのガラス面にも目立つ太字でアレルギー警告を貼っているのよ。"
+          }
+        ],
+        "question": "Why did the store place bold warning signs on the freezer glass?",
+        "question_ja": "店が冷凍ケースのガラス面に目立つ警告表示を貼ったのはなぜですか。",
+        "choices": [
+          "The ice cream melts much faster than conventional dairy cream.",
+          "The product still contains milk proteins unsafe for dairy-allergy shoppers.",
+          "Stock is limited to two pints per customer due to high demand.",
+          "The yeast used in fermentation gives the ice cream an unusual flavor."
+        ],
+        "choices_ja": [
+          "通常の乳製品クリームよりアイスクリームがずっと早く溶けるから。",
+          "乳アレルギーの購入者には危険な乳タンパク質が依然として含まれているから。",
+          "人気が高いため1人2パイントまでの購入制限があるから。",
+          "発酵に使う酵母がアイスクリームに独特の風味を与えているから。"
+        ],
+        "answer": 2,
+        "explanation": "乳糖不使用（lactose-free）ではあるが同一の乳タンパク質を含むため乳アレルゲン不使用ではなく（not dairy-allergen-free）、乳アレルギー客への注意喚起として警告を貼っている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "lactose intolerance",
+            "ja": "乳糖不耐症",
+            "pos": "名詞"
+          },
+          {
+            "en": "allergen",
+            "ja": "アレルゲン、アレルギー原因物質",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Ken, our university's alumni magazine wants to interview you about your study on coastal town relocation in the Pacific.",
+            "ja": "ケン、大学の同窓会誌が太平洋における沿岸の町の移転研究についてあなたにインタビューしたいそうよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'd be happy to speak with them! Do they want to do it this week? My calendar is packed with thesis defenses until Thursday.",
+            "ja": "喜んでお受けするよ！今週中がいいのかな？木曜まで論文審査会で予定がびっしりなんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Their editor said anytime next Tuesday or Wednesday afternoon works, either in your campus office or by phone.",
+            "ja": "編集長は来週の火曜か水曜の午後ならいつでも良く、あなたの学内研究室でも電話でも構わないと言っていたわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let's invite her to the lab on Tuesday afternoon—I have printed aerial maps on the wall that will help her photographer get much better shots for the article.",
+            "ja": "火曜の午後に研究室へお招きしよう。壁に印刷した航空地図があるから、カメラマンが記事用のずっと良い写真を撮れるはずだよ。"
+          }
+        ],
+        "question": "Why does Ken prefer an in-person interview in his lab on Tuesday afternoon?",
+        "question_ja": "ケンが火曜午後に研究室での対面インタビューを好むのはなぜですか。",
+        "choices": [
+          "His telephone line in the campus office is currently out of service.",
+          "He wants to introduce the editor to students defending their theses.",
+          "The wall maps in his lab will provide good visual material for photos.",
+          "The alumni magazine editor lives in the same building as his lab."
+        ],
+        "choices_ja": [
+          "学内研究室の電話回線が現在故障しているから。",
+          "論文審査を行う学生たちを編集長に紹介したいから。",
+          "研究室の壁掛け地図が記事写真の優れた視覚素材になるから。",
+          "同窓会誌の編集長が彼の研究室と同じ建物にいるから。"
+        ],
+        "answer": 3,
+        "explanation": "ケンは「壁に印刷した航空地図があり、カメラマンが記事用のずっと良い写真を撮れる（help her photographer get much better shots）」ため研究室での対面取材を希望している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "thesis defense",
+            "ja": "学位論文の口頭試問・審査会",
+            "pos": "名詞"
+          },
+          {
+            "en": "aerial map",
+            "ja": "航空地図、空中写真地図",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you notice the downtown cinema is installing solar canopies over its entire outdoor parking lot?",
+            "ja": "ダウンタウンの映画館が屋外駐車場全体にソーラー屋根（カーポート）を設置しているのに気づいた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! I talked to the theater manager yesterday—she said the panels will supply nearly seventy percent of the electricity needed for their projectors and summer air conditioning.",
+            "ja": "ええ！昨日劇場の支配人と話したんだけど、パネルで映写機と夏の冷房に必要な電力のほぼ70％を賄えるんだって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Smart investment, and drivers get shaded parking spaces during July heat waves as a bonus.",
+            "ja": "賢い投資だね。おまけにドライバーは7月の猛暑日に日陰の駐車スペースも手に入るし。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Just a heads-up if you're going to Friday night's film festival: the eastern half of the lot is fenced off for crane work until Sunday, so park in the municipal garage across Oak Avenue instead.",
+            "ja": "金曜夜の映画祭に行くなら念のため伝えておくね。日曜までクレーン作業で駐車場の東半分が柵で封鎖されているから、代わりにオーク通り向かいの市営立体駐車場に停めた方がいいわよ。"
+          }
+        ],
+        "question": "What does the woman advise the man to do on Friday night?",
+        "question_ja": "女性は金曜の夜に男性へ何をするよう助言していますか。",
+        "choices": [
+          "Arrive early to claim a shaded spot under the new solar panels",
+          "Ask the theater manager for a free parking pass for the film festival",
+          "Walk to the cinema because Oak Avenue is closed for crane work",
+          "Use the municipal parking garage across Oak Avenue instead"
+        ],
+        "choices_ja": [
+          "新しいソーラーパネル下の日陰スペースを確保するため早めに到着する",
+          "映画祭用の無料駐車券を劇場支配人に頼む",
+          "オーク通りがクレーン工事で通行止めなので映画館まで歩く",
+          "代わりにオーク通り向かいの市営立体駐車場を利用する"
+        ],
+        "answer": 4,
+        "explanation": "日曜までクレーン作業で駐車場の東半分が封鎖されているため、「代わりにオーク通り向かいの市営立体駐車場に停めるように（park in the municipal garage across Oak Avenue instead）」と助言している。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "canopy",
+            "ja": "天蓋、屋根（カーポート）",
+            "pos": "名詞"
+          },
+          {
+            "en": "heads-up",
+            "ja": "事前の注意喚起、ちょっとした知らせ",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Precision Fermentation for Animal-Free Dairy Proteins",
+        "speaker_gender": "female",
+        "passage": "Plant-based milks made from oats, almonds, or soybeans have captured a sizable share of supermarket refrigerator space, yet replicating the stretch of melted mozzarella or the velvety texture of aged cheddar without cows has long proved frustratingly difficult. The secret behind real cheese lies in two specialized milk proteins—casein and whey—whose molecular shapes lock together into elastic networks when heated. Today, food biotechnologists are producing genuine casein and whey without livestock through precision fermentation. Scientists insert the genetic blueprint for dairy proteins into harmless food-grade yeast or fungi, which then multiply inside warm brewing tanks fed simple plant sugars. Once the brewed proteins are filtered and purified, cheesemakers can combine them with vegetable oils and water to craft lactose-free cheeses indistinguishable from farm dairy, using a fraction of the land and greenhouse emissions.",
+        "passage_ja": "オーツ麦、アーモンド、大豆から作られる植物性ミルクはスーパーの冷蔵棚でかなりの割合を占めるようになったが、牛を使わずに溶けたモッツァレラの伸びや熟成チェダーの滑らかな食感を再現することは長らくもどかしいほど困難であった。本物のチーズの秘密はカゼインとホエイという2種類の特殊な乳タンパク質にあり、加熱時にそれらの分子構造が弾力ある網目状に結び付く。今日、食品バイオ技術者は「精密発酵」によって家畜を使わずに本物のカゼインとホエイを生産している。科学者は乳タンパク質の遺伝子設計図を無害な食品用酵母や糸状菌に組み込み、植物由来の単糖を与えた温かい醸造タンク内で増殖させる。抽出・精製したタンパク質に植物油と水を合わせれば、わずかな土地と温室効果ガス排出で、牧場乳製品と見分けがつかない乳糖不使用チーズを作れる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "Why have traditional plant-based milks struggled to mimic melted dairy cheese?",
+            "question_ja": "従来の植物性ミルクが溶けた乳製チーズを模倣するのに苦戦してきたのはなぜですか。",
+            "choices": [
+              "They lack casein and whey proteins that form elastic structures when heated.",
+              "Oats and almonds cannot be grown in warm fermentation tanks.",
+              "Supermarket refrigerators are too cold for plant-based oils to melt.",
+              "Plant sugars prevent harmless yeast from multiplying during cheesemaking."
+            ],
+            "choices_ja": [
+              "加熱時に弾力ある網目構造を作るカゼインやホエイタンパク質を欠いているから。",
+              "オーツ麦やアーモンドは温かい発酵タンクで育てられないから。",
+              "スーパーの冷蔵棚は植物油が溶けるには冷たすぎるから。",
+              "チーズ製造中に植物糖が無害な酵母の増殖を妨げるから。"
+            ],
+            "answer": 1,
+            "explanation": "本物のチーズの伸びや食感の秘密は加熱時に弾力網目構造を作るカゼインとホエイという特殊乳タンパク質にある（lies in two specialized milk proteins—casein and whey—whose molecular shapes lock together into elastic networks when heated）。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "velvety",
+                "ja": "ビロードのように滑らかな",
+                "pos": "形容詞"
+              },
+              {
+                "en": "indistinguishable",
+                "ja": "見分けがつかない",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "How do biotechnologists produce dairy proteins through precision fermentation?",
+            "question_ja": "バイオ技術者は精密発酵によってどのように乳タンパク質を生産していますか。",
+            "choices": [
+              "By extracting small muscle samples directly from live dairy cows",
+              "By programming yeast or fungi with milk-protein blueprints in brewing tanks",
+              "By mixing concentrated almond flour with aged cheddar bacteria",
+              "By freezing soybean juice under high pressure to separate lactose"
+            ],
+            "choices_ja": [
+              "生きた乳牛から直接微小な筋肉標本を採取することによって",
+              "醸造タンク内で乳タンパク質の設計図を組み込んだ酵母や菌類を培養することによって",
+              "濃縮アーモンド粉に熟成チェダー菌を混ぜ合わせることによって",
+              "豆乳を高圧下で凍結して乳糖を分離することによって"
+            ],
+            "answer": 2,
+            "explanation": "insert the genetic blueprint for dairy proteins into harmless food-grade yeast or fungi, which then multiply inside warm brewing tanks（無害な酵母や菌類に乳タンパク質の遺伝子設計図を組み込み温かいタンク内で増殖させる）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "fermentation",
+                "ja": "発酵",
+                "pos": "名詞"
+              },
+              {
+                "en": "purify",
+                "ja": "精製する、純化する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "How London Taxi Drivers Reshaped Neuroscience",
+        "speaker_gender": "male",
+        "passage": "To earn a license to drive one of London's iconic black cabs, trainees must pass an extraordinary memory examination known simply as 'The Knowledge.' Over three to four years of intensive study, applicants memorize roughly twenty-five thousand irregular streets, one-way junctions, landmarks, and hospitals across central London without relying on digital navigation. In a famous neuroimaging study led by neuroscientist Eleanor Maguire, researchers scanned the brains of licensed London taxi drivers and compared them against bus drivers who drove identical routes daily along fixed lines. Strikingly, the taxi drivers possessed significantly larger posterior hippocampi—the brain structure specialized for spatial memory—and the volume increased proportionally with years on the job. Even more remarkably, follow-up scans of trainees before and after passing the exam proved that adult learning physically grew this brain region, rather than taxi drivers simply being born with larger hippocampi.",
+        "passage_ja": "ロンドンの象徴的なブラックキャブの運転免許を得るため、訓練生は単に「ザ・ナレッジ」と呼ばれる驚異的な記憶試験に合格しなければならない。3〜4年にわたる集中的学習を通じ、受験者はデジタルナビに頼らずロンドン中心部の約2万5,000本の不規則な通り、一方通行交差点、名所、病院を暗記する。神経科学者エレノア・マグワイア率いる有名な脳画像研究では、免許を持つロンドンタクシー運転手の脳をスキャンし、決まった路線を毎日走るバス運転手と比較した。驚くべきことに、タクシー運転手は空間記憶を専門とする脳部位である海馬後部が著しく大きく、その容積は勤続年数に比例して増えていた。さらに注目すべきことに、訓練生の試験前後の追跡スキャンにより、タクシー運転手が生まれつき大きな海馬を持っていたのではなく、成人後の学習がこの脳領域を物理的に成長させたことが証明された。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why did researchers compare London taxi drivers specifically with London bus drivers?",
+            "question_ja": "研究者たちがロンドンのタクシー運転手を特にロンドンのバス運転手と比較したのはなぜですか。",
+            "choices": [
+              "Bus drivers had to pass a more difficult spatial memory test.",
+              "Both groups used identical digital navigation tablets every day.",
+              "Bus drivers drove similar streets but followed fixed routes without navigating freely.",
+              "Taxi drivers spent fewer years driving through central London."
+            ],
+            "choices_ja": [
+              "バス運転手の方がより難しい空間記憶試験に合格しなければならなかったから。",
+              "両グループとも毎日同じデジタルナビゲーション端末を使っていたから。",
+              "バス運転手は同じ街を走るが自由な経路探索をせず固定路線を走っていたから。",
+              "タクシー運転手の方がロンドン中心部を運転する年数が短かったから。"
+            ],
+            "answer": 3,
+            "explanation": "バス運転手も同様に街を運転するが固定路線（identical routes daily along fixed lines）を走るだけなので、複雑な空間ナビゲーション自体の影響を検証する対照群として比較された。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "hippocampus",
+                "ja": "海馬（複数形 hippocampi）",
+                "pos": "名詞"
+              },
+              {
+                "en": "proportionally",
+                "ja": "比例して",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What did follow-up scans of taxi trainees before and after the exam prove?",
+            "question_ja": "試験前後に行われたタクシー訓練生の追跡スキャンは何を証明しましたか。",
+            "choices": [
+              "Only people born with unusually large hippocampi can pass the exam.",
+              "Memorizing maps shrinks other areas of the brain responsible for language.",
+              "Spatial memory stops expanding once a driver completes three years of study.",
+              "Intensive adult spatial learning physically enlarged the posterior hippocampus."
+            ],
+            "choices_ja": [
+              "生まれつき並外れて大きな海馬を持つ人しか試験に合格できないこと。",
+              "地図の暗記が言語を司る他の脳領域を縮小させること。",
+              "運転手が3年の学習を終えると空間記憶の拡大が止まること。",
+              "成人後の集中的な空間学習が海馬後部を物理的に大きくさせたこと。"
+            ],
+            "answer": 4,
+            "explanation": "follow-up scans of trainees before and after passing the exam proved that adult learning physically grew this brain region（成人後の学習がこの脳領域を物理的に成長させたことを証明した）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "spatial",
+                "ja": "空間の、空間的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "junction",
+                "ja": "交差点、合流点",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Managed Retreat in Vulnerable Coastal Communities",
+        "speaker_gender": "female",
+        "passage": "Historically, when ocean tides and storm surges threatened coastal towns, engineers responded by building higher concrete seawalls and pumping millions of tons of dredged sand onto eroding beaches. As sea-level rise accelerates, however, many smaller municipalities recognize that defending every low-lying shoreline forever is both financially ruinous and ecologically destructive. Consequently, urban planners are turning to 'managed retreat'—the voluntary, planned relocation of homes, roads, and public utilities away from chronic flood zones onto higher ground. In successful voluntary buyout programs in New Zealand and parts of the eastern United States, governments purchase flood-prone properties at fair market value and convert the vacated waterfront back into natural salt marshes that absorb future storm waves. Yet researchers emphasize that managed retreat succeeds only when entire communities co-design their new inland neighborhoods together so cultural ties and social support networks remain intact.",
+        "passage_ja": "歴史的に、高潮や暴風高波が沿岸の町を脅かすと、技術者はより高いコンクリート防潮堤を築き、侵食される砂浜へ何百万トンもの浚渫砂を投入することで対応してきた。しかし海面上昇が加速する中、多くの小規模自治体は低地の海岸線すべてを永遠に守り続けることは財政的に破綻を招き、生態学的にも破壊的であると認識しつつある。そこで都市計画家は「計画的撤退（マネージド・リトリート）」――慢性的な浸水区域から高台へと住宅や道路、公共インフラを自発的かつ計画的に移転させる手法――に注目している。ニュージーランドや米国東部の一部で成功した任意買い取り事業では、政府が浸水しやすい不動産を公正市場価格で買い取り、空いた水辺を将来の高波を吸収する自然の塩性湿地へ戻している。ただし研究者は、文化的絆や社会的支え合いを保つため住民全体が新しい内陸地区を共同設計して初めて成功すると強調している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "What do governments typically do with flood-prone coastal land after buying out homes in successful retreat programs?",
+            "question_ja": "成功した撤退事業で政府が浸水しやすい沿岸住宅を買い取った後、その土地は通常どう活用されますか。",
+            "choices": [
+              "Restore it into natural wetlands that buffer future storm surges",
+              "Sell it to private hotel developers who can afford concrete seawalls",
+              "Build taller paved parking lots to protect inland highways",
+              "Pump dredged sand onto the empty lots for seasonal festivals"
+            ],
+            "choices_ja": [
+              "将来の高波を緩和する自然の湿地帯へと復元する",
+              "コンクリート防潮堤を建てられる民間ホテル開発業者へ売却する",
+              "内陸の高速道路を守るためより高い舗装駐車場を建設する",
+              "季節祭りのため空き地に浚渫砂を敷き詰める"
+            ],
+            "answer": 1,
+            "explanation": "convert the vacated waterfront back into natural salt marshes that absorb future storm waves（空いた水辺を将来の高波を吸収する自然の塩性湿地へ戻す）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "buyout",
+                "ja": "買い取り、買収",
+                "pos": "名詞"
+              },
+              {
+                "en": "salt marsh",
+                "ja": "塩性湿地",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "According to researchers, what is essential for managed retreat to succeed socially?",
+            "question_ja": "研究者によると、計画的撤退が社会的に成功するために不可欠なことは何ですか。",
+            "choices": [
+              "Forcing individual homeowners to relocate immediately without compensation",
+              "Letting residents help design their new inland community together to keep social ties",
+              "Building concrete walls around both the old shoreline and new inland towns",
+              "Moving only public utilities while leaving residential houses on the coast"
+            ],
+            "choices_ja": [
+              "個々の住宅所有者に補償なしで即時移転を強制すること",
+              "社会的絆を保つため住民が新しい内陸コミュニティの設計に共同参加できるようにすること",
+              "旧海岸線と新しい内陸の町の双方の周囲にコンクリート壁を築くこと",
+              "住宅は沿岸に残したまま公共インフラだけを移転すること"
+            ],
+            "answer": 2,
+            "explanation": "succeeds only when entire communities co-design their new inland neighborhoods together so cultural ties and social support networks remain intact（文化的絆や社会的支え合いを保つため地域全体で新しい内陸地区を共同設計して初めて成功する）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "ruinous",
+                "ja": "破滅的な、破産を招く",
+                "pos": "形容詞"
+              },
+              {
+                "en": "co-design",
+                "ja": "共同設計する",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Giving Historic Rural Train Stations a Second Life",
+        "speaker_gender": "male",
+        "passage": "When passenger trains stop calling at small countryside stations—or switch to automated ticketing—charming century-old brick and timber depots are frequently boarded up and left to decay. Across Britain, Japan, and Canada, however, community preservation trusts are proving that historic rural stations can become vibrant local anchors even after ticket windows close. Because stations sit naturally at the geographic heart of towns alongside parking areas and bus stops, they make ideal sites for mixed-use civic spaces. In rural England, the 'Adopt a Station' network pairs volunteer groups with regional rail firms to transform idle waiting rooms into community bookshops, bicycle repair workshops, and neighborhood art galleries. In Hokkaido and Kyushu, small wooden stations have found renewed popularity as specialty coffee roasteries and local craft shops, drawing passing road-trippers while keeping platforms bright, tidy, and welcoming for daily train riders.",
+        "passage_ja": "旅客列車が小さな田舎駅への停車をやめたり自動券売へ移行したりすると、築100年の趣あるレンガ造りや木造の駅舎は板で塞がれ朽ちるに任されることが多い。しかし英国・日本・カナダ全域で、地域の保存トラストは切符売り場が閉じた後も歴史的な地方駅が活気ある地域の核になり得ることを証明している。駅は駐車場やバス停と並んで町の地理的中心に自然に位置しているため、複合的な市民空間に理想的な立地なのだ。英国の地方部では「アドプト・ア・ステーション（駅里親）」運動がボランティア団体と地域鉄道会社を結び付け、遊休待合室を地域書店や自転車修理工房、地元アートギャラリーへ生まれ変わらせている。北海道や九州でも、小さな木造駅舎が自家焙煎カフェや地元工芸店として新たな人気を集め、通りすがりのドライブ客を呼び込みつつ日々の鉄道利用者にとっても明るく清潔で心地よいホームを維持している。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why are rural train stations particularly well suited to becoming community civic spaces?",
+            "question_ja": "地方の鉄道駅が地域の市民空間になるのに特に適しているのはなぜですか。",
+            "choices": [
+              "Regional rail firms provide free construction labor for every local trust.",
+              "Automatic ticket machines require heated art galleries beside them.",
+              "They are centrally located in towns right next to buses and parking.",
+              "Brick depots are legally protected from opening commercial coffee shops."
+            ],
+            "choices_ja": [
+              "地域鉄道会社がすべての地元トラストに無料建設労働力を提供するから。",
+              "自動券売機には隣に暖房付きのアートギャラリーが必要だから。",
+              "バス停や駐車場のすぐ横という町の地理的中心に位置しているから。",
+              "レンガ造り駅舎は商業カフェ開業から法的に保護されているから。"
+            ],
+            "answer": 3,
+            "explanation": "Because stations sit naturally at the geographic heart of towns alongside parking areas and bus stops, they make ideal sites for mixed-use civic spaces（駐車場やバス停と並んで町の地理的中心に位置するから）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "board up",
+                "ja": "（窓や入口を）板で塞ぐ",
+                "pos": "句動詞"
+              },
+              {
+                "en": "anchor",
+                "ja": "拠点、支えとなる中核施設",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How do station coffee roasteries and craft shops benefit regular daily rail commuters?",
+            "question_ja": "駅舎の自家焙煎カフェや工芸店は日々の定期鉄道利用者にどのような恩恵をもたらしますか。",
+            "choices": [
+              "They replace train tickets with free coffee loyalty cards.",
+              "They allow passing road-trippers to ride local trains for free.",
+              "They lower annual property taxes for homeowners across the province.",
+              "They keep station platforms well-lit, clean, and welcoming."
+            ],
+            "choices_ja": [
+              "鉄道切符を無料のコーヒーポイントカードに置き換える。",
+              "通りすがりのドライブ客がローカル線に無料で乗れるようにする。",
+              "州内の住宅所有者の年間固定資産税を引き下げる。",
+              "駅のホームを明るく清潔で心地よい状態に保ってくれる。"
+            ],
+            "answer": 4,
+            "explanation": "while keeping platforms bright, tidy, and welcoming for daily train riders（日々の鉄道利用者にとってホームを明るく清潔で心地よい状態に保つ）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "idle",
+                "ja": "遊休の、使われていない",
+                "pos": "形容詞"
+              },
+              {
+                "en": "roastery",
+                "ja": "コーヒー焙煎店",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Mycelium Fungi as Sustainable Packaging Material",
+        "speaker_gender": "female",
+        "passage": "Expanded polystyrene foam—widely used to cushion electronics, wine bottles, and household appliances during shipping—is cheap and lightweight, yet it takes centuries to break down and frequently shatters into tiny pellets that pollute waterways. Seeking a genuinely biodegradable substitute, materials scientists have harnessed mycelium, the dense underground root-like web of fine threads grown by mushrooms. Manufacturers begin with agricultural leftovers such as hemp husks, sawdust, or corn stalks, sterilize them, and inoculate the damp mix with living mycelium spores inside custom-shaped molds. Over just five to seven days in dark, humid rooms, the fungal threads weave tightly around the farm fibers, binding them into a firm, shock-absorbing solid. Gentle heat-baking then deactivates the fungus permanently. Once a customer unpacks their appliance, the finished mycelium corner can be crumbled into a backyard garden, decomposing completely into nutrient-rich humus within weeks.",
+        "passage_ja": "電子機器やワインボトル、家電製品の配送時の緩衝材として広く使われる発泡スチロールは安価で軽量だが、分解に何世紀もかかり、しばしば微細な粒に砕けて河川を汚染する。真に生分解性のある代替素材を求め、材料科学者たちはキノコが育てる地下の繊細な糸状ネットワークである「菌糸体（マイセリウム）」を活用している。製造業者は麻殻、おがくず、トウモロコシの茎といった農業残渣を殺菌し、専用成形型の中で湿った原料へ生きた菌糸胞子を接種する。暗く湿潤な部屋でわずか5〜7日置くと、菌糸が農産繊維の周囲へ密に絡み付き、丈夫で衝撃吸収性のある固体へと結合させる。その後穏やかな加熱乾燥で菌の活動を恒久的に止める。顧客が家電を開封した後は、完成した菌糸体緩衝材を裏庭に砕いて撒けば数週間で栄養豊富な腐葉土へ完全分解される。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "How is mycelium packaging formed into the exact shape needed to protect a product?",
+            "question_ja": "菌糸体パッケージは製品を守るのに必要な正確な形状にどのように成形されますか。",
+            "choices": [
+              "Fungal threads grow around farm fibers inside custom molds for about a week.",
+              "Melted corn stalks are poured into hot metal presses under vacuum pressure.",
+              "Dried mushrooms are ground into powder and glued onto cardboard corners.",
+              "Living fungi are sprayed onto polystyrene foam to make it decompose faster."
+            ],
+            "choices_ja": [
+              "専用型の中で約1週間、菌糸が農産繊維の周囲へ絡み付きながら成長する。",
+              "溶かしたトウモロコシの茎を真空圧力下で高温金属プレスへ流し込む。",
+              "乾燥キノコを粉末に挽いて段ボールの角へ接着する。",
+              "分解を早めるため生きた菌類を発泡スチロールへ吹き付ける。"
+            ],
+            "answer": 1,
+            "explanation": "inoculate the damp mix with living mycelium spores inside custom-shaped molds. Over just five to seven days... the fungal threads weave tightly around the farm fibers（専用型の中で5〜7日かけて菌糸が農産繊維を結合させる）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "husk",
+                "ja": "殻、もみ殻・外皮",
+                "pos": "名詞"
+              },
+              {
+                "en": "shock-absorbing",
+                "ja": "衝撃吸収性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "Why are finished mycelium molds gently baked before being shipped to manufacturers?",
+            "question_ja": "完成した菌糸体成形品をメーカーへ出荷する前に穏やかに加熱乾燥するのはなぜですか。",
+            "choices": [
+              "To make the packaging waterproof for ocean container travel",
+              "To permanently stop the fungus from continuing to grow",
+              "To give shipping boxes a pleasant roasted aroma",
+              "To prevent the packaging from decomposing inside backyard soil"
+            ],
+            "choices_ja": [
+              "海上コンテナ輸送向けにパッケージを防水仕様にするため",
+              "菌類がそれ以上成長し続けないよう恒久的に活動を止めるため",
+              "配送箱に心地よい焙煎の香りを付けるため",
+              "裏庭の土の中でパッケージが分解されないようにするため"
+            ],
+            "answer": 2,
+            "explanation": "Gentle heat-baking then deactivates the fungus permanently.（穏やかな加熱乾燥によって菌の活動を恒久的に止める）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "deactivate",
+                "ja": "不活性化する、活動を止める",
+                "pos": "動詞"
+              },
+              {
+                "en": "humus",
+                "ja": "腐葉土、腐植土",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Sleep Spindles and Overnight Skill Consolidation",
+        "speaker_gender": "male",
+        "passage": "Have you ever struggled repeatedly with a complicated piano chord or tennis serve during an afternoon practice, only to find it feels surprisingly smooth the very next morning? Sleep neuroscientists attribute this overnight leap to active memory consolidation occurring during Stage Two non-REM sleep. Using electroencephalogram sensors to monitor sleeping volunteers, researchers observe brief, rapid bursts of electrical brain waves lasting about one second each, known as 'sleep spindles.' During these bursts, the hippocampus rapidly replays neural firing patterns recorded during daytime practice—at roughly ten times normal waking speed—transferring fragile short-term motor traces into long-term storage across the neocortex. Studies show that volunteers who experience denser sleep spindle activity after learning a finger-tapping sequence improve accuracy by up to twenty percent overnight, whereas sleep-deprived learners show virtually zero gain despite logging identical practice hours.",
+        "passage_ja": "午後の練習では複雑なピアノの和音やテニスのサーブに何度も苦戦したのに、翌朝になると驚くほど滑らかにできたという経験はないだろうか。睡眠神経科学者たちはこの一晩の飛躍を、ノンレム睡眠第2段階で起こる能動的な記憶定着に帰している。脳波センサーで睡眠中の被験者を監視すると、それぞれ約1秒間続く素早い電気的脳波バースト――「睡眠紡錘波（スリープ・スピンドル）」――が観察される。このバーストの間、海馬は日中の練習中に記録された神経発火パターンを覚醒時の約10倍の速度で高速再生し、脆い短期的な運動痕跡を大脳新皮質の長期記憶貯蔵へと転送する。研究によると、指タッピング手順を学んだ後に睡眠紡錘波の活動密度が高い被験者は一晩で正確性が最大20％向上する一方、同じ練習時間をこなしても睡眠不足の学習者はほとんど向上を示さない。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "What happens in the brain during 'sleep spindles' in Stage Two non-REM sleep?",
+            "question_ja": "ノンレム睡眠第2段階の「睡眠紡錘波」の間、脳内では何が起きていますか。",
+            "choices": [
+              "The brain erases daytime physical errors to reduce morning fatigue.",
+              "Waking muscles twitch continuously at ten times normal daylight speed.",
+              "The hippocampus rapidly replays daytime practice to store skills long-term.",
+              "The neocortex shuts down electrical activity to conserve glucose overnight."
+            ],
+            "choices_ja": [
+              "朝の疲労を減らすため脳が日中の身体的ミスを消去する。",
+              "覚醒時の筋肉が日中の10倍の速さで絶えずけいれんする。",
+              "海馬が日中の練習を高速再生し、技能を長期記憶へ転送・保存する。",
+              "夜間にブドウ糖を節約するため大脳新皮質が電気活動を停止する。"
+            ],
+            "answer": 3,
+            "explanation": "the hippocampus rapidly replays neural firing patterns recorded during daytime practice... transferring fragile short-term motor traces into long-term storage across the neocortex（海馬が日中の練習パターンを高速再生し大脳新皮質の長期記憶へ転送する）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "consolidation",
+                "ja": "定着、固定化",
+                "pos": "名詞"
+              },
+              {
+                "en": "burst",
+                "ja": "（波形・活動の）急発、バースト",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What did finger-tapping studies reveal about sleep-deprived learners?",
+            "question_ja": "指タッピング研究では睡眠不足の学習者について何が明らかになりましたか。",
+            "choices": [
+              "They improved accuracy by twenty percent during afternoon sessions.",
+              "They produced denser sleep spindles the following afternoon.",
+              "They outperformed well-rested volunteers on speed but not accuracy.",
+              "They showed almost no overnight improvement despite equal practice time."
+            ],
+            "choices_ja": [
+              "午後の練習中に正確性が20％向上した。",
+              "翌日の午後により高密度の睡眠紡錘波を発生させた。",
+              "正確性では劣ったが速度では十分休んだ被験者を上回った。",
+              "同じ練習時間を費やしたにもかかわらず一晩の向上がほとんど見られなかった。"
+            ],
+            "answer": 4,
+            "explanation": "whereas sleep-deprived learners show virtually zero gain despite logging identical practice hours（同じ練習時間を費やしたにもかかわらず睡眠不足の学習者はほとんど向上を示さない）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "sleep-deprived",
+                "ja": "睡眠不足の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "log",
+                "ja": "（時間・距離を）記録する、費やす",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You bought a two-day Regional Autumn Rail Pass for a weekend trip through the mountain valley. You plan to board the Saturday 9:15 a.m. express train with your collapsible travel bike and want to sit in the reserved scenic car.",
+        "situation_ja": "あなたは週末の山間渓谷旅行のために2日間の地方秋鉄道パスを購入しました。折りたたみ旅行用自転車を持って土曜午前9時15分発の急行列車に乗り、指定席の展望車両に座りたいと考えています。",
+        "question": "What must you do before boarding Saturday's 9:15 a.m. express train?",
+        "question_ja": "土曜午前9時15分発の急行列車に乗車する前に、あなたは何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling Valley Line Regional Railways. Your two-day Autumn Rail Pass covers unlimited rides on all local commuter trains without seat reservations. However, passengers riding the nine fifteen a.m. Weekend Scenic Express in the panoramic car must reserve a free seat assignment online or at any ticket counter by eight p.m. on Friday, as standing is not permitted in that coach. Travelers bringing collapsible bicycles do not need to pay the ten-dollar full-size bike rack fee, provided the folded bicycle is completely enclosed inside a zippered carrying bag before entering the station platform.",
+        "announcement_ja": "バレーライン地方鉄道にお電話ありがとうございます。2日間秋鉄道パスでは座席予約なしで全普通列車に乗り放題となります。ただし、午前9時15分発『週末シーニック急行』のパノラマ展望車にご乗車のお客様は、同車両での立席が禁止されているため、金曜日の午後8時までにオンラインまたは切符窓口で無料の座席指定をお取りいただく必要があります。折りたたみ自転車をお持ちの方は、駅ホームへ入る前に完全にファスナー付き収納袋へ収めていただければ、通常自転車ラック料金10ドルは不要です。",
+        "choices": [
+          "Pay a ten-dollar bicycle rack fee at the station counter on Saturday morning.",
+          "Reserve a free seat by Friday at 8:00 p.m. and enclose your folded bike in a zippered bag.",
+          "Board the panoramic car without a reservation and stand near the luggage rack.",
+          "Exchange your two-day Autumn Rail Pass for a single-ride commuter ticket."
+        ],
+        "choices_ja": [
+          "土曜朝に駅窓口で10ドルの自転車ラック料金を支払う。",
+          "金曜午後8時までに無料座席指定を予約し、折りたたんだ自転車をファスナー付き袋へ入れる。",
+          "予約なしでパノラマ車へ乗車し荷物棚の近くに立つ。",
+          "2日間秋鉄道パスを片道普通乗車券へ交換する。"
+        ],
+        "answer": 2,
+        "explanation": "展望車は金曜午後8時までに無料の座席指定予約が必要で、折りたたみ自転車はホーム入場前にファスナー付き収納袋へ完全に収めれば10ドル料金不要。選択肢2がすべての条件に一致。",
+        "key_vocab": [
+          {
+            "en": "collapsible",
+            "ja": "折りたたみ式の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "seat assignment",
+            "ja": "座席指定",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are hoping to join the Tuesday evening beginner pottery course at the Civic Lifelong Learning Center next month. When you checked online yesterday, the class was full, so you placed your name on the electronic waitlist.",
+        "situation_ja": "あなたは来月から市民生涯学習センターの火曜夜・初級陶芸講座に参加したいと考えています。昨日オンラインで確認したところ満席だったため、電子キャンセル待ちリストに名前を登録しました。",
+        "question": "What should you watch for if a seat opens up in the pottery course?",
+        "question_ja": "陶芸講座に空きが出た場合、あなたは何に注意すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello! This is an automated update from the Civic Lifelong Learning Center Registrar. For waitlisted applicants in our popular evening pottery and woodworking classes, please do not come to the first session unannounced hoping for an empty wheel—instructors cannot enroll walk-in students on-site. Whenever an enrolled student drops out, our system sends an automated text and email alert to the next person on the waitlist. You will then have exactly twenty-four hours to click the confirmation link and pay the sixty-dollar clay-materials fee online; if you miss that window, the spot automatically passes to the next waitlisted resident.",
+        "announcement_ja": "こんにちは、市民生涯学習センター教務窓口からの自動案内です。人気の夜間陶芸・木工講座のキャンセル待ちの皆様は、ろくろの空きを期待して初回授業へ無断来場なさらないようお願いいたします。講師は現地での飛び込み登録を行えません。受講者がキャンセルすると、システムからキャンセル待ちの次順位の方へ自動SMSとメール通知が送信されます。通知からちょうど24時間以内に確認リンクをクリックして60ドルの粘土材料費をオンライン決済してください。期限を過ぎると枠は自動的に次の待機住民へ移ります。",
+        "choices": [
+          "Watch for an email or text alert and pay the $60 materials fee online within 24 hours.",
+          "Arrive early at the first Tuesday evening class so the instructor can enroll you on-site.",
+          "Pay the $60 clay-materials fee right now to move ahead on the electronic waitlist.",
+          "Call the registrar every Monday morning to confirm whether any student dropped out."
+        ],
+        "choices_ja": [
+          "メールまたはSMS通知に注意し、24時間以内に60ドルの材料費をオンライン決済する。",
+          "講師に現地登録してもらえるよう火曜夜の初回授業へ早めに到着する。",
+          "電子キャンセル待ちの順位を上げるため今すぐ60ドルの粘土材料費を支払う。",
+          "キャンセルが出たか確認するため毎週月曜朝に教務窓口へ電話する。"
+        ],
+        "answer": 1,
+        "explanation": "初回授業への飛び込みは不可で、空きが出るとSMS・メール通知が届き、ちょうど24時間以内に確認リンクから60ドルの材料費をオンライン決済する必要がある。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "unannounced",
+            "ja": "予告なしに、無断で",
+            "pos": "副詞・形容詞"
+          },
+          {
+            "en": "window",
+            "ja": "有効期間、受付時間帯",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are visiting the Future Food Innovation Expo tomorrow afternoon and want to try cultivated-chicken bites at the Cellular Kitchen Pavilion. You have a mild peanut allergy and want to make sure you can join the tasting safely.",
+        "situation_ja": "あなたは明日の午後『未来食品イノベーション博覧会』を訪れ、セルラー・キッチン・パビリオンで培養チキンの試食をしたいと考えています。あなたには軽度のピーナッツアレルギーがあり、安全に試食へ参加できるか確認したいと思っています。",
+        "question": "What does the expo hotline tell visitors who want to sample at the Cellular Kitchen Pavilion?",
+        "question_ja": "博覧会ホットラインはセルラー・キッチン・パビリオンで試食を希望する来場者に何を伝えていますか。",
+        "speaker_gender": "female",
+        "announcement": "Welcome to the Future Food Innovation Expo visitor hotline. General exhibition halls featuring plant-based snacks and fermentation displays require no special sign-up. However, guests wishing to sample cultivated meat dishes inside the Cellular Kitchen Pavilion must be at least eighteen years old and complete a brief digital allergen and tasting acknowledgment form on the expo app before lining up. All cultivated poultry bites are prepared in a strictly nut-free kitchen, though soy and wheat are used in the seasoning glaze. Once you submit the form, your app will display a blue wristband voucher to redeem at the pavilion entrance.",
+        "announcement_ja": "未来食品イノベーション博覧会の来場者ホットラインへようこそ。植物由来スナックや発酵展示を扱う一般展示ホールは特別な事前登録不要です。ただしセルラー・キッチン・パビリオン内で培養肉料理の試食を希望される方は18歳以上であることが条件となり、列に並ぶ前に博覧会アプリで簡潔なデジタル・アレルギー確認および試食同意フォームを完了していただく必要があります。培養チキン料理はすべて厳格なナッツ不使用キッチンで調理されますが、調味グレーズに大豆と小麦を使用しています。フォーム提出後、パビリオン入口で引き換える青色リストバンド引換券がアプリに表示されます。",
+        "choices": [
+          "You cannot try the cultivated chicken because peanuts are used in the seasoning glaze.",
+          "No advance form is needed because the Cellular Kitchen is part of the general hall.",
+          "The chicken is nut-free, and you must submit the app tasting form beforehand for a wristband voucher.",
+          "Visitors with any food allergies must obtain a paper doctor's note at the pavilion entrance."
+        ],
+        "choices_ja": [
+          "調味グレーズにピーナッツが使われているため培養チキンを試食できない。",
+          "セルラー・キッチンは一般ホールの一部なので事前フォームは不要である。",
+          "チキンはナッツ不使用であり、事前にアプリで試食同意フォームを提出してリストバンド引換券を得る必要がある。",
+          "食物アレルギーのある来場者はパビリオン入口で医師の診断書を提出しなければならない。"
+        ],
+        "answer": 3,
+        "explanation": "培養チキンは厳格なナッツ不使用キッチン（strictly nut-free kitchen）で調理されるのでピーナッツアレルギーでも安心。並ぶ前にアプリでデジタル確認・同意フォームを提出し青色リストバンド引換券を表示させる必要がある。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "acknowledgment",
+            "ja": "承諾、確認書",
+            "pos": "名詞"
+          },
+          {
+            "en": "redeem",
+            "ja": "引き換える",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a university student watching tonight's live-streamed public lecture on Climate Displacement and International Law from home. You have a question for the guest speaker about Pacific island visas and want it considered during the Q&A period.",
+        "situation_ja": "あなたは大学生で、今夜ライブ配信される『気候変動による移住と国際法』の公開講義を自宅から視聴しています。太平洋島嶼国のビザについて招待講師へ質問があり、質疑応答の時間に取り上げてもらいたいと考えています。",
+        "question": "How should online viewers submit questions for tonight's Q&A session?",
+        "question_ja": "オンライン視聴者は今夜の質疑応答向けにどのように質問を提出すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Good evening, and welcome to the Global Policy Institute's live-streamed lecture. While in-person attendees in the auditorium may step up to the aisle microphones during the seven forty-five Q&A period, online viewers will not have live audio access turned on. Please do not type questions into the public video chat box, as that feed is unmonitored during the talk. Instead, submit your question—limited to forty words—through the moderated 'Ask the Panel' link posted right below the video screen no later than seven thirty. Moderators will group overlapping topics so the speaker can address as many themes as possible.",
+        "announcement_ja": "こんばんは、グローバル政策研究所のライブ配信講義へようこそ。講堂内の来場者は午後7時45分からの質疑応答で通路マイクへお進みいただけますが、オンライン視聴者の音声マイク機能はオンになりません。公開ビデオチャット欄は講演中監視していないため、そこには質問を書き込まないでください。代わりに、遅くとも午後7時30分までに動画画面のすぐ下に掲載されている司会管理の『パネリストへ質問』リンクから40語以内で質問を送信してください。司会者が重複する話題をまとめ、講師ができるだけ多くのテーマに答えられるようにします。",
+        "choices": [
+          "Type your question into the public video chat box at 7:45 p.m.",
+          "Unmute your computer microphone when the Q&A session begins.",
+          "Email a detailed two-hundred-word essay to the Global Policy Institute.",
+          "Send a question of 40 words or fewer via the 'Ask the Panel' link by 7:30 p.m."
+        ],
+        "choices_ja": [
+          "午後7時45分に公開ビデオチャット欄へ質問を入力する。",
+          "質疑応答が始まったらパソコンのマイクのミュートを解除する。",
+          "グローバル政策研究所へ200語の詳細なエッセイをメール送信する。",
+          "午後7時30分までに『パネリストへ質問』リンクから40語以内で質問を送る。"
+        ],
+        "answer": 4,
+        "explanation": "公開チャット欄は監視されず音声もオンにならない。動画画面下の『Ask the Panel』リンクから午後7時30分までに40語以内で送信するよう指示されている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "moderated",
+            "ja": "司会・管理者によって管理された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "unmonitored",
+            "ja": "監視されていない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "Your grandmother lives in a rural village and wants to book a ride on the county's free senior medical shuttle for her Wednesday 11:00 a.m. eye-clinic appointment. She does not own a smartphone, so you are calling the transit office on Tuesday at 1:30 p.m. to arrange the trip for her.",
+        "situation_ja": "あなたの祖母は農村に住んでおり、水曜午前11時の眼科予約のために郡の無料高齢者医療シャトルを予約したいと考えています。祖母はスマホを持っていないため、あなたは火曜日の午後1時30分に交通局へ電話して手配しようとしています。",
+        "question": "What does the recorded announcement indicate about booking for tomorrow?",
+        "question_ja": "自動音声案内は明日の予約について何を伝えていますか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling Green Valley County Senior Medical Transit. Our free door-to-door shuttle operates Monday through Friday for residents aged sixty-five and older traveling to licensed clinics. Smartphone app users may book next-day rides up until six p.m. the evening before. For phone reservations made by seniors or family members, operators answer calls weekdays from eight a.m. to three p.m., and next-day medical trips must be requested before two p.m. the prior business day. Please stay on the line for the next available dispatcher, and have your clinic's street address and appointment time ready.",
+        "announcement_ja": "グリーンバレー郡・高齢者医療シャトルへお電話ありがとうございます。無料の戸口送迎シャトルは65歳以上の住民の公認診療所通院向けに月曜から金曜まで運行しています。スマホアプリ利用者は前夜午後6時まで翌日便を予約できます。高齢者ご本人またはご家族による電話予約の場合、オペレーターは平日の午前8時から午後3時まで対応しており、翌日の通院便は前営業日の午後2時までに申し込む必要があります。このまま切らずに次の配車担当までお待ちいただき、診療所の住所と予約時刻をお手元にご用意ください。",
+        "choices": [
+          "You can still book by staying on the line right now since it is before the 2:00 p.m. phone cutoff.",
+          "You missed the deadline because phone reservations for Wednesday closed at 1:00 p.m.",
+          "Family members cannot book rides by phone and must download the smartphone app instead.",
+          "You should hang up and call back after 3:00 p.m. once the clinic confirms the street address."
+        ],
+        "choices_ja": [
+          "電話予約の締切である午後2時前なので、このまま待てば今すぐ予約できる。",
+          "水曜便の電話予約は午後1時で締め切られたため期限を過ぎてしまった。",
+          "家族は電話予約できず、代わりにスマホアプリをダウンロードしなければならない。",
+          "診療所が住所を確認する午後3時以降に一度切ってかけ直すべきだ。"
+        ],
+        "answer": 1,
+        "explanation": "現在火曜午後1時30分。翌日の通院便の電話予約締切は前営業日の午後2時（before two p.m.）で、家族による電話予約も可能なため、このまま電話を待てば予約できる。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "door-to-door",
+            "ja": "戸口から戸口への（個別送迎の）",
+            "pos": "形容詞"
+          },
+          {
+            "en": "dispatcher",
+            "ja": "配車担当者",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ]
+  }
+}

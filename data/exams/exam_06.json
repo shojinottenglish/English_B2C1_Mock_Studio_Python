@@ -1,0 +1,2351 @@
+{
+  "exam_id": "exam_06",
+  "exam_number": 6,
+  "title": "第6回 大学中級レベル英語 模擬試験",
+  "theme_tag": "循環型ファッション・高齢化とロボティクス・絶滅危惧種の再導入・SNSとフェイクニュース対策",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Urban planners have planted thousands of shade trees along busy avenues to (   ) the health risks associated with extreme summer heat waves.",
+        "choices": [
+          "speculate",
+          "fabricate",
+          "instigate",
+          "mitigate"
+        ],
+        "answer": 4,
+        "translation": "都市計画家たちは、夏の猛暑に伴う健康リスクを軽減するため、交通量の多い大通り沿いに何千本もの日陰をつくる木を植えた。",
+        "explanation": "mitigate は「（被害・リスク・苦痛などを）軽減する、和らげる」という意味で、猛暑による健康リスクを下げる文脈に最適。fabricate（捏造する）、instigate（扇動する）、speculate（推測する・投機する）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "mitigate",
+            "ja": "軽減する、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "heat wave",
+            "ja": "熱波、猛暑",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Before approving the merger, financial regulators decided to (   ) the two corporations' accounting records for any hidden liabilities.",
+        "choices": [
+          "reimburse",
+          "improvise",
+          "patronize",
+          "scrutinize"
+        ],
+        "answer": 4,
+        "translation": "合併を承認する前に、金融規制当局は隠れた負債がないか両社の会計記録を精査することを決定した。",
+        "explanation": "scrutinize は「〜を綿密に調べる、精査する」。規制当局が会計記録を確認する場面にぴったりである。reimburse（払い戻す）、patronize（ひいきにする・見下した態度をとる）、improvise（即興で行う）は不適。",
+        "key_vocab": [
+          {
+            "en": "scrutinize",
+            "ja": "精査する、綿密に調べる",
+            "pos": "動詞"
+          },
+          {
+            "en": "liability",
+            "ja": "負債、法的責任",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "Independent archaeological digs in northern Peru have recently produced artifacts that (   ) the historian's controversial theory about ancient coastal trade.",
+        "choices": [
+          "abdicate",
+          "evacuate",
+          "corroborate",
+          "alienate"
+        ],
+        "answer": 3,
+        "translation": "ペルー北部での独立した考古学的発掘調査により、古代の沿岸交易に関するその歴史家の物議を醸す学説を裏付ける遺物が最近見つかった。",
+        "explanation": "corroborate は「（証言・学説などを新たな証拠で）裏付ける、確証する」。発掘遺物が学説を補強する文脈に一致する。abdicate（退位する・放棄する）、evacuate（避難させる）、alienate（疎外する）は不適。",
+        "key_vocab": [
+          {
+            "en": "corroborate",
+            "ja": "裏付ける、確証する",
+            "pos": "動詞"
+          },
+          {
+            "en": "artifact",
+            "ja": "遺物、人工物",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "The new regional bus route was introduced specifically to (   ) traffic congestion along the narrow mountain highway during weekday mornings.",
+        "choices": [
+          "aggravate",
+          "fluctuate",
+          "relegate",
+          "alleviate"
+        ],
+        "answer": 4,
+        "translation": "新しい地域バス路線は、平日の朝に狭い山岳道路で発生する交通渋滞を緩和するために特別に導入された。",
+        "explanation": "alleviate は「（苦痛・問題・渋滞などを）和らげる、緩和する」。aggravate（悪化させる）は逆の意味になり、fluctuate（変動する）、relegate（格下げする・追いやる）も文脈に合わない。",
+        "key_vocab": [
+          {
+            "en": "alleviate",
+            "ja": "和らげる、緩和する",
+            "pos": "動詞"
+          },
+          {
+            "en": "congestion",
+            "ja": "渋滞、混雑",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Without routine maintenance, the steel suspension bridge will rapidly (   ) due to constant exposure to salty ocean winds.",
+        "choices": [
+          "culminate",
+          "originate",
+          "assimilate",
+          "deteriorate"
+        ],
+        "answer": 4,
+        "translation": "定期的な保守を行わなければ、その鋼鉄製の吊り橋は塩分を含んだ海風にさらされ続けることで急速に劣化するだろう。",
+        "explanation": "deteriorate は「劣化する、悪化する」。塩害によって橋の状態が損なわれる文脈に最適。culminate（頂点に達する）、assimilate（同化する・吸収する）、originate（由来する）は不適。",
+        "key_vocab": [
+          {
+            "en": "deteriorate",
+            "ja": "劣化する、悪化する",
+            "pos": "動詞"
+          },
+          {
+            "en": "exposure",
+            "ja": "さらされること、露出",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "The auditor noticed a striking (   ) between the number of items shipped from the warehouse and the total recorded on the customs invoice.",
+        "choices": [
+          "discrepancy",
+          "redundancy",
+          "proficiency",
+          "courtesy"
+        ],
+        "answer": 1,
+        "translation": "監査人は、倉庫から出荷された品数と税関の送り状に記録された合計数との間に著しい食い違いがあることに気づいた。",
+        "explanation": "discrepancy は「食い違い、不一致、相違」で、between A and B とよく結びつく。redundancy（冗長性・人員削減）、proficiency（熟達）、courtesy（礼儀正しさ）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "discrepancy",
+            "ja": "食い違い、不一致",
+            "pos": "名詞"
+          },
+          {
+            "en": "invoice",
+            "ja": "送り状、請求書",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Following three consecutive years of record profits, the software firm fell into a state of (   ) and failed to notice emerging competitors.",
+        "choices": [
+          "turbulence",
+          "eloquence",
+          "complacency",
+          "adversity"
+        ],
+        "answer": 3,
+        "translation": "3年連続で過去最高益を記録した後、そのソフトウェア会社は自己満足に陥り、台頭しつつある競合他社に気づき損ねた。",
+        "explanation": "complacency は「自己満足、慢心、油断」。好業績に安心して競合を見落とす文脈に合致する。turbulence（動揺・乱気流）、eloquence（雄弁さ）、adversity（逆境）は不適。",
+        "key_vocab": [
+          {
+            "en": "complacency",
+            "ja": "自己満足、油断",
+            "pos": "名詞"
+          },
+          {
+            "en": "consecutive",
+            "ja": "連続した",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "Community gardens and neighborhood volunteer networks played a crucial role in strengthening the town's (   ) after the devastating flood.",
+        "choices": [
+          "negligence",
+          "resilience",
+          "arrogance",
+          "lenience"
+        ],
+        "answer": 2,
+        "translation": "壊滅的な洪水の後、地域の菜園や近隣住民のボランティアネットワークが町の回復力を強化するうえで重要な役割を果たした。",
+        "explanation": "resilience は「回復力、強靭さ、立ち直る力」。災害からの復旧力を高める文脈に最適。negligence（過失・怠慢）、arrogance（傲慢さ）、lenience（寛大さ）は不適。",
+        "key_vocab": [
+          {
+            "en": "resilience",
+            "ja": "回復力、強靭さ",
+            "pos": "名詞"
+          },
+          {
+            "en": "devastating",
+            "ja": "壊滅的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Public health officials expressed concern over the rapid (   ) of unverified medical advice on short-video platforms.",
+        "choices": [
+          "abolition",
+          "recession",
+          "excavation",
+          "proliferation"
+        ],
+        "answer": 4,
+        "translation": "公衆衛生当局は、ショート動画プラットフォーム上で未検証の医療アドバイスが急速に拡散・増加していることに懸念を表明した。",
+        "explanation": "proliferation は「急増、拡散、蔓延」。未検証の情報が急速に広がる様子を表す。abolition（廃止）、recession（景気後退）、excavation（発掘）は文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "proliferation",
+            "ja": "急増、拡散",
+            "pos": "名詞"
+          },
+          {
+            "en": "unverified",
+            "ja": "未検証の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Legal scholars argue that the supreme court's landmark ruling will set an important (   ) for future environmental lawsuits nationwide.",
+        "choices": [
+          "precedent",
+          "remnant",
+          "subsidy",
+          "verdict"
+        ],
+        "answer": 1,
+        "translation": "法学者たちは、最高裁判所の画期的な判決が全国の今後の環境訴訟にとって重要な先例になるだろうと論じている。",
+        "explanation": "set a precedent for ... は「〜の先例をつくる」という法律・社会分野の定番表現。remnant（残存物）、subsidy（補助金）、verdict（評決・判断）は set a ... のコロケーションや文意に合わない。",
+        "key_vocab": [
+          {
+            "en": "precedent",
+            "ja": "先例、判例",
+            "pos": "名詞"
+          },
+          {
+            "en": "landmark",
+            "ja": "画期的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Because the small island's economy relies almost exclusively on seasonal tourism, its financial position remains (   ) whenever global travel slows down.",
+        "choices": [
+          "impartial",
+          "meticulous",
+          "precarious",
+          "unanimous"
+        ],
+        "answer": 3,
+        "translation": "その小さな島の経済は季節的な観光業にほぼ全面的に依存しているため、世界的な旅行需要が鈍化するたびに財政状況は不安定なままとなる。",
+        "explanation": "precarious は「不安定な、危うい」。単一産業への依存による財政の脆さを表すのに最適。impartial（公平な）、meticulous（細心の・几帳面な）、unanimous（満場一致の）は不適。",
+        "key_vocab": [
+          {
+            "en": "precarious",
+            "ja": "不安定な、危うい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "exclusively",
+            "ja": "もっぱら、排他的に",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Many residents feel (   ) about the proposed high-speed rail station, welcoming the improved access while worrying about rising housing rents.",
+        "choices": [
+          "ambivalent",
+          "indifferent",
+          "complacent",
+          "nostalgic"
+        ],
+        "answer": 1,
+        "translation": "多くの住民は提案されている高速鉄道駅に対して複雑な感情を抱いており、アクセス向上を歓迎する一方で家賃上昇を懸念している。",
+        "explanation": "ambivalent は「相反する感情を抱いた、複雑な気持ちの」。歓迎と懸念の両方を抱く文脈にぴったり。indifferent（無関心な）、complacent（自己満足した）、nostalgic（懐古的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "ambivalent",
+            "ja": "相反する感情を抱いた",
+            "pos": "形容詞"
+          },
+          {
+            "en": "proposed",
+            "ja": "提案されている",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Rather than pursuing an idealistic plan that lacked funding, the mayor adopted a (   ) approach focused on repairing existing clinics first.",
+        "choices": [
+          "whimsical",
+          "pragmatic",
+          "redundant",
+          "arbitrary"
+        ],
+        "answer": 2,
+        "translation": "資金の裏付けがない理想主義的な計画を追い求めるのではなく、市長は既存の診療所の修繕を優先する実用的な方針を採用した。",
+        "explanation": "pragmatic は「実用的な、現実的な」。idealistic（理想主義的な）と対比される語として最適。whimsical（気まぐれな）、redundant（冗長な）、arbitrary（恣意的な）は不適。",
+        "key_vocab": [
+          {
+            "en": "pragmatic",
+            "ja": "実用的な、現実的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "idealistic",
+            "ja": "理想主義的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "While updating the company website, a junior technician (   ) deleted an archive of customer newsletters that had not been backed up.",
+        "choices": [
+          "deliberately",
+          "cordially",
+          "reluctantly",
+          "inadvertently"
+        ],
+        "answer": 4,
+        "translation": "会社のウェブサイトを更新している最中、若手技術者がバックアップを取っていなかった顧客向けニュースレターのアーカイブをうっかり削除してしまった。",
+        "explanation": "inadvertently は「うっかり、不注意にも、意図せず」。バックアップなしのデータを誤って消してしまう文脈に最適。deliberately（意図的に）、cordially（心から・丁重に）、reluctantly（しぶしぶ）は不適。",
+        "key_vocab": [
+          {
+            "en": "inadvertently",
+            "ja": "うっかり、意図せず",
+            "pos": "副詞"
+          },
+          {
+            "en": "archive",
+            "ja": "保管記録、アーカイブ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "During the press briefing, the board chairperson (   ) denied rumors that the manufacturing plant would be relocated overseas.",
+        "choices": [
+          "vaguely",
+          "sporadically",
+          "unequivocally",
+          "marginally"
+        ],
+        "answer": 3,
+        "translation": "記者会見の場で、取締役会議長は製造工場が海外移転されるという噂を明確に否定した。",
+        "explanation": "unequivocally は「明確に、きっぱりと、曖昧さなく」。unequivocally deny（きっぱり否定する）は報道・ビジネス英語の定番表現。vaguely（漠然と）、sporadically（散発的に）、marginally（わずかに）は不適。",
+        "key_vocab": [
+          {
+            "en": "unequivocally",
+            "ja": "明確に、きっぱりと",
+            "pos": "副詞"
+          },
+          {
+            "en": "relocate",
+            "ja": "移転する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Under the new municipal waste ordinance, local supermarkets must gradually (   ) single-use plastic checkout bags over the next two years.",
+        "choices": [
+          "phase out",
+          "brush up",
+          "settle for",
+          "lash out"
+        ],
+        "answer": 1,
+        "translation": "新しい市の廃棄物条例のもと、地元のスーパーマーケットは今後2年間で使い捨てプラスチック製レジ袋を段階的に廃止しなければならない。",
+        "explanation": "phase out は「〜を段階的に廃止する」。gradually とともに環境規制の文脈で非常によく使われる。brush up（磨き直す）、settle for（〜で妥協する）、lash out（激しく非難する・暴れる）は不適。",
+        "key_vocab": [
+          {
+            "en": "phase out",
+            "ja": "〜を段階的に廃止する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "ordinance",
+            "ja": "条例、法令",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Economists believe that the recent decline in regional birth rates appears to (   ) a combination of high childcare expenses and unstable employment.",
+        "choices": [
+          "abide by",
+          "stem from",
+          "gloss over",
+          "yield to"
+        ],
+        "answer": 2,
+        "translation": "経済学者たちは、最近の地域の出生率低下は高い育児費用と不安定な雇用の組み合わせに起因していると考えている。",
+        "explanation": "stem from ... は「〜に起因する、〜から生じる」。原因を説明する学術・報道文の定番句動詞。abide by（〜に従う）、gloss over（〜を取り繕う・ごまかす）、yield to（〜に屈する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stem from",
+            "ja": "〜に起因する",
+            "pos": "句動詞"
+          },
+          {
+            "en": "unstable",
+            "ja": "不安定な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "After receiving hundreds of complaints from consumers, national regulators pledged to (   ) deceptive online advertising practices.",
+        "choices": [
+          "catch up on",
+          "make up for",
+          "fall back on",
+          "crack down on"
+        ],
+        "answer": 4,
+        "translation": "消費者から何百件もの苦情を受けた後、国の規制当局は誇大で欺瞞的なオンライン広告手法の取り締まりを強化すると誓約した。",
+        "explanation": "crack down on ... は「〜を厳しく取り締まる」。不正や違反行為に対する当局の措置を表す頻出表現。catch up on（遅れを取り戻す）、make up for（埋め合わせる）、fall back on（いざという時に〜に頼る）は不適。",
+        "key_vocab": [
+          {
+            "en": "crack down on",
+            "ja": "〜を厳しく取り締まる",
+            "pos": "句動詞"
+          },
+          {
+            "en": "deceptive",
+            "ja": "欺瞞的な、誤解を招く",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Closing the Loop in the Apparel Industry",
+        "paragraphs": [
+          "Over the past two decades, the global apparel sector has dramatically accelerated its production cycles, turning out tens of billions of inexpensive garments every year for an expanding consumer market. While fast fashion made trend-driven clothing widely accessible to shoppers on modest budgets, it also entrenched a linear industrial model in which natural and synthetic fabrics are manufactured, worn briefly, and quickly discarded. Today, an estimated ninety-two million tons of textile waste end up in landfills or municipal incinerators annually, releasing greenhouse gases and chemical leachates into surrounding soil. In response, designers, material scientists, and policymakers are championing circular fashion, an approach aimed at ( 19 ) rather than treating them as disposable commodities.",
+          "Transforming this ambitious vision into everyday reality, however, presents formidable technical and logistical hurdles across the entire supply chain. Most contemporary clothing is woven or knitted from blended fibers—such as cotton combined with polyester, nylon, or elastane—to enhance stretch, wrinkle resistance, and everyday durability. Unfortunately, separating these tightly intertwined threads without degrading fiber strength remains extraordinarily difficult and prohibitively costly at an industrial scale. ( 20 ), a large share of collected garments is currently downcycled into low-grade acoustic insulation, mattress stuffing, or industrial cleaning rags instead of being spun back into high-quality yarn for fresh apparel.",
+          "Encouragingly, recent breakthroughs in chemical recycling, automated sorting, and garment engineering are beginning to alter these stubborn economics. Near-infrared optical scanners mounted over high-speed conveyor belts can now identify fabric compositions within fractions of a second, routing pure materials to specialized solvent baths that break polymers down to their original molecular building blocks. Combined with upcoming European regulations requiring major retail brands to finance the collection and processing of unsold and worn-out stock, these technological and policy innovations could ( 21 ) in how clothing is conceived, manufactured, and recovered from the very outset."
+        ],
+        "paragraph_translations": [
+          "過去20年間、世界のアパレル業界は生産サイクルを劇的に加速させ、拡大する消費者市場に向けて毎年何百億着もの安価な衣料品を生み出してきた。ファストファッションは限られた予算の買い物客にも流行を取り入れた服を広く手に入りやすくした一方、天然・合成生地を製造し、短期間着用してすぐ廃棄するという直線型の産業モデルを定着させた。今日、推計9,200万トンもの繊維廃棄物が毎年埋め立て地や自治体の焼却炉に送られ、温室効果ガスや化学浸出液を周囲の土壌に放出している。これを受け、デザイナーや材料科学者、政策立案者は、衣類を使い捨て商品として扱うのではなく、繊維の寿命を延ばして再利用することを目指す「循環型ファッション」を推進している。",
+          "しかし、この野心的な構想を日常の現実へと変えるには、サプライチェーン全体にわたる手強い技術的・物流上の障壁がある。現代の衣類の多くは伸縮性やしわ耐性、日常の耐久性を高めるため、綿にポリエステルやナイロン、ポリウレタンなどを混ぜた混紡繊維で織られたり編まれたりしている。残念ながら、このように固く絡み合った糸を繊維強度を損なわずに分離することは、産業規模では極めて難しく法外なコストがかかる。その結果、回収された衣類の大部分は現在、新しい服のための高品質な糸に紡ぎ直されるのではなく、低品質な防音断熱材やマットレスの詰め物、工業用雑巾へとダウンサイクルされている。",
+          "心強いことに、ケミカルリサイクルや自動選別、衣類設計における最近の技術革新が、こうした根強い経済構造を変え始めている。高速コンベヤーベルト上に設置された近赤外線光学スキャナーは現在、ほんの一瞬で生地の組成を識別でき、純粋な素材を専用の溶剤槽へ送ってポリマーを本来の分子レベルの基本単位へと分解する。売れ残りや着古した在庫の回収・処理費用を大手小売ブランドに負担させる欧州の新規制と相まって、こうした技術・政策上の革新は衣類が最初の段階からいかに構想・製造・回収されるかにおいて業界全体で構造的な転換を引き起こす可能性がある。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "extending the lifespan and reuse of textiles",
+              "accelerating seasonal turnover in retail stores",
+              "eliminating all synthetic materials from manufacturing",
+              "relocating garment factories closer to major ports"
+            ],
+            "choices_ja": [
+              "繊維の寿命と再利用を延ばすこと",
+              "小売店での季節ごとの回転を加速させること",
+              "製造からすべての合成素材を排除すること",
+              "縫製工場を主要港の近くへ移転すること"
+            ],
+            "answer": 1,
+            "explanation": "直前で「製造→短期間着用→廃棄」という直線型モデルと大量廃棄が問題視され、空所直後に rather than treating them as disposable commodities（使い捨て商品として扱うのではなく）と対比があるため、繊維の寿命を延ばし再利用する（選択肢1）が論理的に合致する。",
+            "key_vocab": [
+              {
+                "en": "linear model",
+                "ja": "直線型モデル（大量生産・消費・廃棄）",
+                "pos": "名詞"
+              },
+              {
+                "en": "disposable",
+                "ja": "使い捨ての",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "Even with lower labor expenses",
+              "As a direct consequence of this",
+              "In contrast to earlier projections",
+              "Despite growing consumer indifference"
+            ],
+            "choices_ja": [
+              "人件費がより低いにもかかわらず",
+              "この直接的な結果として",
+              "以前の予測とは対照的に",
+              "消費者の無関心が高まっているにもかかわらず"
+            ],
+            "answer": 2,
+            "explanation": "前文で「混紡繊維の分離は産業規模では困難かつ高コストである」と述べ、空所後で「回収衣類の大半が新しい糸ではなく断熱材や雑巾にダウンサイクルされている」という結果が示されている。因果関係をつなぐ選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "intertwined",
+                "ja": "絡み合った",
+                "pos": "形容詞"
+              },
+              {
+                "en": "downcycle",
+                "ja": "低品質な用途に再生利用する",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "discourage shoppers from purchasing secondhand items",
+              "raise the cost of natural cotton farming",
+              "trigger a structural shift across the industry",
+              "exempt smaller labels from environmental audits"
+            ],
+            "choices_ja": [
+              "消費者が中古品を購入するのを思いとどまらせる",
+              "天然綿花の栽培コストを引き上げる",
+              "業界全体で構造的な転換を引き起こす",
+              "小規模ブランドを環境監査の対象外にする"
+            ],
+            "answer": 3,
+            "explanation": "第3段落は Encouragingly（心強いことに）で始まり、光学スキャナーやケミカルリサイクルの進歩と欧州の新規制が組み合わさる前向きな展望を述べている。直後の in how clothing is designed from the very outset（服が最初からどう設計されるかにおいて）に自然につながる選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "composition",
+                "ja": "組成、構成",
+                "pos": "名詞"
+              },
+              {
+                "en": "from the very outset",
+                "ja": "最初から、当初より",
+                "pos": "熟語"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Care Robotics in Rapidly Aging Societies",
+        "paragraphs": [
+          "Across East Asia and Western Europe, rapid demographic shifts are reshaping the healthcare and long-term care landscape at an unprecedented pace. As life expectancy climbs and national birth rates remain persistently low, the ratio of working-age adults to elderly residents is shrinking steadily in both urban centers and rural provinces. Nursing homes, home-care agencies, and municipal clinics already report chronic staffing shortages, with frontline caregivers frequently experiencing severe physical exhaustion, musculoskeletal strain, and emotional burnout. Against this backdrop, robotics engineers and geriatric specialists have increasingly turned to assistive robotics as a practical means of ( 22 ) without compromising patient dignity or clinical safety.",
+          "Early prototypes of eldercare robots were frequently criticized by hospital administrators for being overly complex to maintain, prohibitively expensive for public budgets, or unsettling to older patients living with cognitive decline. Recent field deployments, however, favor specialized, ergonomic devices designed to complement rather than replace trained human staff. Powered lifting harnesses significantly reduce lower-back injuries during daily bed-to-wheelchair transfers, while sensor-equipped smart walkers continuously monitor subtle shifts in gait and balance that signal an elevated risk of falling. ( 23 ), therapeutic companion robots modeled after gentle animals have been shown in controlled clinical trials to calm agitation and lower anxiety levels among residents experiencing social isolation.",
+          "Nevertheless, integrating semi-autonomous machines into intimate caregiving spaces raises complex ethical and regulatory questions that societies cannot afford to overlook. Critics warn that cash-strapped municipal facilities might become overly dependent on automated video monitoring and robotic routines, gradually eroding meaningful face-to-face contact between seniors and caregivers. Policymakers and eldercare advocates therefore emphasize that robotic deployment must be guided by strict human-centered standards and transparent oversight. When well-designed technology reliably handles repetitive overnight monitoring and strenuous physical lifting, trained nurses and aides can ( 24 )—namely, offering empathy, attentive conversation, and dignified personal care."
+        ],
+        "paragraph_translations": [
+          "東アジアや西ヨーロッパ全域で、急速な人口動態の変化がかつてない速さで医療・長期介護の風景を塗り替えている。平均寿命が延び国の出生率が低迷し続ける中、都市部と地方の双方で高齢住民に対する生産年齢人口の比率は着実に縮小している。介護施設や訪問介護事業所、地域の診療所ではすでに慢性的な人手不足が報告されており、現場の介護職は深刻な身体的疲労や筋骨格系への負担、精神的な燃え尽き症候群をしばしば経験している。こうした背景のもと、ロボット技術者や老年医学の専門家は、患者の尊厳や臨床上の安全性を損なうことなく介護現場の負担を軽減する現実的な手段として支援ロボティクスに注目している。",
+          "初期の高齢者介護ロボットの試作機は、保守が複雑すぎる、公的予算には法外に高価である、認知機能低下のある高齢患者に不安を与えるなどとして病院管理者から批判されることが多かった。しかし最近の現場導入では、訓練を受けた人間スタッフを置き換えるのではなく補完するよう設計された人間工学に基づく特化型機器が好まれている。電動式移乗ハーネスは日々のベッドから車椅子への移動に伴う腰痛を大幅に減らし、センサー付きスマート歩行器は転倒リスクの上昇を示す歩容やバランスの微妙な変化を常時監視する。同様に、穏やかな動物を模したセラピー用コンパニオンロボットは、社会的孤立を経験している入居者の興奮を鎮め不安水準を下げる効果が対照臨床試験で示されている。",
+          "とはいえ、半自律型機械を親密な介護空間に組み込むことには、社会が見過ごせない複雑な倫理的・規制的課題が伴う。批判派は、資金難の自治体施設が自動映像監視やロボットによる定型作業に過度に依存し、高齢者と介護者の間の有意義な対面交流が徐々に失われる恐れがあると警告する。そのため政策立案者や高齢者福祉の擁護者は、ロボット導入は厳格な人間中心基準と透明な監視のもとで行われるべきだと強調している。適切に設計された技術が反復的な夜間見守りや負担の大きい力仕事を確実に担えば、訓練を受けた看護師や介護助手は人間にしかできないこと、すなわち共感や丁寧な会話、尊厳ある個別ケアの提供に時間を取り戻せるのである。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "easing the strain on overstretched care workers",
+              "eliminating the need for licensed medical personnel",
+              "postponing retirement ages across all public sectors",
+              "reducing hospital stays for younger surgical patients"
+            ],
+            "choices_ja": [
+              "手一杯の介護職にかかる負担を軽減すること",
+              "資格を持つ医療従事者の必要性をなくすこと",
+              "すべての公共部門で定年を引き上げること",
+              "若い外科患者の入院期間を短縮すること"
+            ],
+            "answer": 1,
+            "explanation": "直前で介護施設の慢性的な人手不足と介護職の身体的疲労・燃え尽きが述べられているため、支援ロボティクスの目的として「手一杯の介護職の負担軽減」（選択肢1）が最も適切。選択肢2は第2段落の「人間を補完する」という趣旨と矛盾する。",
+            "key_vocab": [
+              {
+                "en": "chronic",
+                "ja": "慢性的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "geriatric",
+                "ja": "老年医学の、高齢者向けの",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "On the other hand",
+              "In a similar vein",
+              "Despite these failures",
+              "For this financial reason"
+            ],
+            "choices_ja": [
+              "一方で",
+              "同様に、同じ流れで",
+              "こうした失敗にもかかわらず",
+              "この財政的理由により"
+            ],
+            "answer": 2,
+            "explanation": "空所の前に身体的支援ロボット（移乗ハーネスや歩行器）の好事例が挙げられ、空所の後で心理的支援ロボット（セラピー用コンパニオンロボット）の好事例が追加されている。並列・追加を表す In a similar vein（同様に）が正解。",
+            "key_vocab": [
+              {
+                "en": "gait",
+                "ja": "歩き方、歩容",
+                "pos": "名詞"
+              },
+              {
+                "en": "social isolation",
+                "ja": "社会的孤立",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "transfer administrative duties to family volunteers",
+              "restrict patient access to automated sensors",
+              "lower the training requirements for new recruits",
+              "reclaim time for tasks requiring human judgment"
+            ],
+            "choices_ja": [
+              "事務作業を家族ボランティアに移管する",
+              "患者の自動センサーへのアクセスを制限する",
+              "新人職員の研修要件を引き下げる",
+              "人間の判断を要する業務のための時間を取り戻す"
+            ],
+            "answer": 4,
+            "explanation": "直後にダッシュで —namely, offering empathy, conversation, and dignified personal care（すなわち共感、会話、尊厳ある個別ケアの提供）と言い換えて具体化されているため、「人間的な判断・関わりを要する業務の時間を取り戻す」（選択肢4）が完璧につながる。",
+            "key_vocab": [
+              {
+                "en": "cash-strapped",
+                "ja": "資金難の",
+                "pos": "形容詞"
+              },
+              {
+                "en": "dignified",
+                "ja": "尊厳のある、品位ある",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "Bringing Back Lost Predators: Lessons from Rewilding",
+        "paragraphs": [
+          "For centuries, human expansion systematically drove apex predators such as wolves, lynxes, and sea otters from their historic habitats. Viewed primarily as threats to livestock or commercial fisheries, these animals were hunted to local extinction across large swaths of North America and Europe. Over the past thirty years, however, ecologists have increasingly recognized that removing top predators does far more than eliminate a single species; it can unravel entire ecosystems from the top down.",
+          "A widely studied illustration comes from Yellowstone National Park in the United States. After gray wolves were eradicated from the park in the 1920s, elk populations surged unchecked and heavily overgrazed young willow and aspen shoots along riverbanks. Without mature trees to anchor the soil, stream banks eroded and beaver colonies—which depended on willow branches for food and dam construction—virtually vanished. Following the carefully managed reintroduction of wolves in 1995, elk behavior shifted as herds avoided vulnerable valley bottoms. Over subsequent decades, streamside vegetation gradually recovered in several areas, providing renewed habitat for songbirds, insects, and returning beavers.",
+          "Yet conservation biologists caution against treating predator reintroduction as a simple ecological cure-all. Recent field research suggests that ecosystem recovery depends on multiple interacting variables, including climate shifts, human hunting outside park boundaries, and changes in water tables. In Yellowstone itself, scientists have found that certain overgrazed meadows have been slow to regenerate because decades of soil erosion fundamentally altered local hydrology. Restoring a lost species rarely rewinds an ecosystem to an identical past state.",
+          "Equally critical is securing the cooperation of rural communities living adjacent to release sites. In parts of Europe where wolves and Eurasian lynxes have been reintroduced, sheep farmers have voiced legitimate concerns about livestock losses and bureaucratic delays in compensation payments. Successful rewilding projects now invest heavily in non-lethal deterrents—such as guardian dogs, electric fencing, and rapid reimbursement funds—alongside ecological monitoring. Ultimately, conservationists emphasize that restoring endangered predators succeeds only when biological science is paired with sustained dialogue and practical support for local livelihoods."
+        ],
+        "paragraph_translations": [
+          "何世紀もの間、人間の進出はオオカミ、オオヤマネコ、ラッコなどの頂点捕食者を歴史的な生息地から組織的に追い出してきた。主に家畜や商業漁業への脅威とみなされたこれらの動物は、北米や欧州の広大な地域で局地的な絶滅に追い込まれた。しかし過去30年間、生態学者たちは頂点捕食者を取り除くことが単一の種を消すだけでなく、生態系全体を上から下へと崩壊させ得ることをますます認識するようになった。",
+          "広く研究されている例が米国のイエローストーン国立公園である。1920年代にハイイロオオカミが公園から根絶された後、エルク（アメリカアカシカ）の個体数が抑えられずに急増し、川岸のヤナギやアスペンの若木を過剰に食べ尽くした。土壌を固定する成木がなくなると川岸は侵食され、食料やダム建設にヤナギの枝を必要としていたビーバーの群れも事実上姿を消した。1995年に慎重に管理されたオオカミの再導入が行われると、エルクの群れは襲われやすい谷底を避けるようになり行動が変化した。その後の数十年間で、いくつかの地域では川辺の植生が徐々に回復し、鳴禽類や昆虫、戻ってきたビーバーに新たな生息地を提供した。",
+          "しかし保全生物学者は、捕食者の再導入を単純な生態学的万能薬とみなすことに対して警鐘を鳴らしている。最近の野外調査では、生態系の回復は気候変動、公園境界外での人間による狩猟、地下水位の変化など、複数の相互作用する要因に左右されることが示唆されている。イエローストーン自体でも、長年の土壌侵食が地域の水文環境を根本的に変えてしまったため、過放牧された一部の草原では再生が遅れていることが判明している。失われた種を戻しても、生態系が過去のまったく同じ状態に巻き戻ることはめったにない。",
+          "同様に不可欠なのが、放獣地に隣接して暮らす農村コミュニティの協力を得ることである。オオカミやユーラシアオオヤマネコが再導入された欧州の一部地域では、羊農家から家畜被害や補償金支払いの手続き遅延に対するもっともな懸念が寄せられている。成功している再野生化プロジェクトは現在、生態モニタリングと並行して、番犬、電気柵、迅速な補償基金といった非致死的抑止策に多額の投資を行っている。結局のところ、絶滅危惧種の捕食者の回復は、生物学の知見に地域住民との継続的な対話や生計への実践的支援を組み合わせて初めて成功すると保全専門家は強調している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What happened in Yellowstone National Park after gray wolves were eliminated in the 1920s?",
+            "question_ja": "1920年代にハイイロオオカミが駆除された後、イエローストーン国立公園では何が起きましたか。",
+            "choices": [
+              "Beaver populations multiplied and flooded the valley bottoms.",
+              "Elk overgrazed streamside plants, contributing to riverbank erosion.",
+              "Local ranchers moved their livestock inside the park boundaries.",
+              "Aspen and willow trees crowded out native meadow grasses."
+            ],
+            "choices_ja": [
+              "ビーバーの個体数が急増し、谷底が浸水した。",
+              "エルクが川辺の植物を食べ尽くし、川岸の侵食につながった。",
+              "地元の牧場主が公園の境界内に家畜を移動させた。",
+              "アスペンとヤナギの木が在来の草原の草を駆逐した。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'elk populations surged unchecked and heavily overgrazed young willow and aspen shoots along riverbanks. Without mature trees to anchor the soil, stream banks eroded'",
+            "explanation": "第2段落より、オオカミ駆除後にエルクが急増して川岸のヤナギやアスペンの若木を過剰に食べ（overgrazed）、土壌を支える木が失われて川岸が侵食された（stream banks eroded）と述べられている。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "eradicate",
+                "ja": "根絶する",
+                "pos": "動詞"
+              },
+              {
+                "en": "overgraze",
+                "ja": "過剰に草木を食べ尽くす",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "Why do conservation biologists warn against seeing predator reintroduction as a simple solution?",
+            "question_ja": "保全生物学者が捕食者の再導入を単純な解決策とみなすことに警鐘を鳴らすのはなぜですか。",
+            "choices": [
+              "Reintroduced predators rarely survive more than five years in the wild.",
+              "Other factors like climate and altered soil conditions also shape recovery.",
+              "Visitors tend to avoid national parks once apex predators return.",
+              "Reintroducing predators usually causes elk populations to disappear completely."
+            ],
+            "choices_ja": [
+              "再導入された捕食者が野生で5年以上生き延びることはめったにないから。",
+              "気候や変化した土壌条件など他の要因も回復を左右するから。",
+              "頂点捕食者が戻ると観光客は国立公園を避ける傾向があるから。",
+              "捕食者の再導入は通常、エルクの個体数を完全に消滅させるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 3: 'ecosystem recovery depends on multiple interacting variables, including climate shifts, human hunting outside park boundaries, and changes in water tables... decades of soil erosion fundamentally altered local hydrology.'",
+            "explanation": "第3段落では、生態系の回復は気候変動や地下水位、長年の土壌侵食による水文環境の変化など複数の要因に左右され、過去の同じ状態へ単純に巻き戻るわけではないと説明している。選択肢2が一致。",
+            "key_vocab": [
+              {
+                "en": "cure-all",
+                "ja": "万能薬",
+                "pos": "名詞"
+              },
+              {
+                "en": "hydrology",
+                "ja": "水文学、水文環境",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "According to the final paragraph, what is essential for rewilding projects to succeed?",
+            "question_ja": "最終段落によると、再野生化プロジェクトが成功するために不可欠なことは何ですか。",
+            "choices": [
+              "Relocating all livestock farms far away from protected forests",
+              "Replacing field monitoring with satellite tracking software",
+              "Combining scientific efforts with communication and support for local residents",
+              "Paying farmers only after predators have been permanently fenced in"
+            ],
+            "choices_ja": [
+              "すべての畜産農場を保護林から遠く離れた場所へ移転すること",
+              "野外調査を衛星追跡ソフトウェアに置き換えること",
+              "科学的取り組みに地域住民との対話と支援を組み合わせること",
+              "捕食者を完全に柵で囲い込んだ後でのみ農家に補償金を支払うこと"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'restoring endangered predators succeeds only when biological science is paired with sustained dialogue and practical support for local livelihoods.'",
+            "explanation": "最終段落の結びで、絶滅危惧捕食者の回復は「生物学の知見（biological science）」に「継続的な対話（sustained dialogue）」と「地域の生計への実践的支援（practical support for local livelihoods）」を組み合わせて初めて成功すると明記されている。",
+            "key_vocab": [
+              {
+                "en": "deterrent",
+                "ja": "抑止策、妨げるもの",
+                "pos": "名詞"
+              },
+              {
+                "en": "livelihood",
+                "ja": "生計、暮らし",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Navigating the Battle Against Online Misinformation",
+        "paragraphs": [
+          "Social media platforms have transformed how citizens encounter and share breaking news, enabling real-time reporting from remote disaster zones and granting independent journalists immediate access to global audiences. Yet the very features that make these networks engaging—one-click sharing, engagement-driven algorithmic feeds, and emotionally charged visuals—also allow false or manipulated claims to propagate with remarkable velocity. A landmark study by researchers at a leading technology institute analyzed over one hundred thousand contested stories and found that fabricated political claims traveled significantly farther and faster than verified reports. Crucially, human behavior—not automated bots alone—drove this imbalance, because novelty and moral outrage prompt ordinary users to reshare headlines before checking primary sources.",
+          "In response to mounting public pressure, major technology corporations initially relied on third-party fact-checking organizations to attach warning labels to disputed posts and demote their visibility in news feeds. While independent evaluations indicate that clear warning tags can modestly decrease resharing among undecided readers, post-publication fact-checking faces inherent structural bottlenecks. Verifying a nuanced claim—especially one involving doctored charts or translated foreign documents—takes hours or days of careful investigation, during which a viral rumor may already reach millions of screens. Furthermore, scholars point out that top-down labels occasionally backfire among highly partisan audiences, who interpret platform interventions as evidence of ideological bias.",
+          "Seeking scalable alternatives, several platforms have experimented with crowdsourced context systems, in which volunteer contributors draft concise explanatory notes beneath misleading posts. To prevent partisan groups from hijacking the voting process, these bridging algorithms require broad consensus across contributors who have historically disagreed on previous topics before any note becomes publicly visible. Early peer-reviewed analyses suggest that community notes can improve reader accuracy and boost credibility across ideological divides. Nevertheless, their coverage remains uneven: breaking events, localized niche rumors, and non-English content often receive verified notes far too late to curb their spread.",
+          "Meanwhile, cognitive psychologists advocate a proactive strategy known as 'prebunking,' derived from inoculation theory. Just as vaccines expose the immune system to a weakened pathogen to build lasting resistance, prebunking introduces users to common manipulation tactics—such as artificial urgency, cherry-picked statistics, emotional scapegoating, or impersonated experts—through brief interactive games or short video clips before they encounter actual falsehoods. Laboratory and field experiments across multiple countries demonstrate that viewers trained to recognize these persuasive techniques become measurably better at spotting deceptive posts, regardless of the specific topic or political stance involved.",
+          "Ultimately, researchers agree that no single intervention will eliminate online misinformation altogether. Automated detection tools still struggle with cultural satire, regional slang, and rapidly advancing synthetic media, while heavy-handed censorship risks chilling legitimate public debate. Instead, specialists call for a layered defense combining transparent platform design—such as gentle friction prompts encouraging users to read linked articles before resharing—with cross-partisan community context, sustained media literacy education in schools, and clear disclosure rules for covertly funded disinformation campaigns."
+        ],
+        "paragraph_translations": [
+          "ソーシャルメディア・プラットフォームは市民が速報ニュースに接し共有する方法を変革し、遠隔の被災地からのリアルタイム報道を可能にし、独立系ジャーナリストに世界の読者層への即時アクセスをもたらした。しかし、これらのネットワークを魅力的にしているまさにその機能――ワンクリック共有、エンゲージメント重視のアルゴリズムフィード、感情を揺さぶる視覚表現――が、虚偽や改ざんされた主張を驚異的な速度で伝播させる要因ともなっている。有力工科大学の研究者による画期的な研究では、議論を呼んだ10万件超の記事を分析し、捏造された政治的主張は検証済み報道よりもはるかに遠く速く広がることが判明した。決定的な点として、自動ボットだけでなく人間の行動こそがこの不均衡の主因であり、目新しさや道徳的憤りが一般利用者に一次情報源確認前の見出し再共有を促している。",
+          "高まる世論の圧力を受け、大手テクノロジー企業は当初、第三者ファクトチェック機関に依存し、異議のある投稿に警告ラベルを付けてニュースフィード上の表示順位を引き下げようとした。独立した評価では、分かりやすい警告タグが態度の定まっていない読者の間での再共有をある程度減らせることは示されているものの、公開後ファクトチェックには本質的な構造上のボトルネックがある。改ざんされたグラフや外国語文書の翻訳を含む複雑な主張の検証には数時間から数日の綿密な調査が必要であり、その間に拡散力のある噂はすでに何百万もの画面に届いてしまう。さらに学者は、強い党派性を持つ視聴者の間ではトップダウンのラベルが逆効果になることもあり、プラットフォームによる介入をイデオロギー的偏向の証拠と解釈するケースがあると指摘している。",
+          "拡張可能な代替策を模索し、複数のプラットフォームはクラウドソーシング型の文脈補足システムを試験導入している。これはボランティア投稿者が誤解を招く投稿の下に簡潔な解説ノートを執筆する仕組みである。党派グループによる投票乗っ取りを防ぐため、こうした橋渡しアルゴリズムでは、過去の話題で意見が対立してきた投稿者同士の間で幅広い合意が形成されて初めてノートが一般公開される。初期の査読付き分析では、コミュニティノートが読者の判断精度を高め、イデオロギーの壁を越えた信頼性を向上させ得ることが示唆されている。それでもカバー範囲には偏りがあり、速報事案や局地的なニッチな噂、非英語圏のコンテンツには拡散を抑えるには遅すぎる段階でしか検証済みノートが付かないことが多い。",
+          "一方、認知心理学者たちは、接種理論に由来する「プレバンキング（事前免疫化）」という予防的戦略を提唱している。ワクチンが弱毒化した病原体に免疫系をさらして持続的な抵抗力を築くのと同様に、プレバンキングは利用者が実際の虚偽情報に遭遇する前に、短い参加型ゲームや動画を通じて、人工的な緊急性・都合の良い統計のつまみ食い・感情的なスケープゴート化・専門家のなりすましといった典型的な操作手法を学ばせる。複数国での実験室および実地試験では、こうした説得技法を見抜く訓練を受けた視聴者は、特定の話題や政治的立場にかかわらず、欺瞞的な投稿を見分ける能力が目に見えて向上することが実証されている。",
+          "結局のところ、研究者の間では、単一の対策だけでオンライン上の誤情報を完全に根絶することはできないという見解が一致している。自動検知ツールは依然として文化的風刺や地域スラング、急速に進歩する合成メディアへの対応に苦戦しており、一方で強硬な検閲は正当な公的議論を萎縮させる危険をはらむ。その代わり専門家たちは、再共有前にリンク先記事を読むよう優しく促す「摩擦プロンプト」のような透明なプラットフォーム設計に、超党派のコミュニティ補足、学校での継続的なメディアリテラシー教育、そして密かに資金提供された偽情報工作に対する明確な開示ルールを組み合わせた多層防御を求めている。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "According to the technology institute study mentioned in Paragraph 1, why do fabricated political stories spread faster than verified news?",
+            "question_ja": "第1段落で言及された工科大学の研究によると、捏造された政治記事が検証済みニュースより速く広がる主な理由は何ですか。",
+            "choices": [
+              "Users are driven by surprise and anger to share them without checking.",
+              "Independent journalists rarely publish updates during major crises.",
+              "Social media algorithms automatically block verified news outlets.",
+              "Verified reports are usually too long to appear on mobile screens."
+            ],
+            "choices_ja": [
+              "利用者が驚きや怒りに駆られて確認せずに共有してしまうから。",
+              "独立系ジャーナリストが重大な危機の際にほとんど更新しないから。",
+              "SNSのアルゴリズムが検証済み報道機関を自動的に遮断するから。",
+              "検証済み報道は通常モバイル画面に表示するには長すぎるから。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 1: 'fabricated political stories traveled significantly farther and faster than verified reports, largely because novelty and outrage prompt users to share before verifying sources.'",
+            "explanation": "第1段落の最終文で、目新しさ（novelty）と憤り（outrage）が情報源を確かめる前の共有を促すことが主因であると述べられている。選択肢1が正確に言い換えている。",
+            "key_vocab": [
+              {
+                "en": "fabricated",
+                "ja": "捏造された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "outrage",
+                "ja": "激しい怒り、憤慨",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What is one limitation of crowdsourced context systems noted in Paragraph 3?",
+            "question_ja": "第3段落で指摘されているクラウドソーシング型文脈補足システムの限界の1つは何ですか。",
+            "choices": [
+              "They require paid professional editors to approve every single post.",
+              "They are frequently manipulated by automated advertising bots.",
+              "They often fail to attach timely notes to less mainstream or non-English rumors.",
+              "They decrease trust among readers with differing political opinions."
+            ],
+            "choices_ja": [
+              "すべての投稿を承認するために有給の専門編集者が必要である。",
+              "自動広告ボットによって頻繁に操作されている。",
+              "主流でない噂や非英語のコンテンツにタイムリーなノートを付けられないことが多い。",
+              "異なる政治的見解を持つ読者の間の信頼を低下させる。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'their coverage remains uneven: niche rumors and non-English content often receive notes far too late to halt their spread.'",
+            "explanation": "第3段落末尾に、ニッチな噂（niche rumors）や非英語コンテンツ（non-English content）では拡散を止めるには遅すぎる段階でしかノートが付かないことが多いと記されている。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "consensus",
+                "ja": "合意、総意",
+                "pos": "名詞"
+              },
+              {
+                "en": "niche",
+                "ja": "ニッチな、一部層向けの",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "How does 'prebunking' help social media users resist misinformation?",
+            "question_ja": "「プレバンキング」はSNS利用者が誤情報に抵抗するのをどのように助けますか。",
+            "choices": [
+              "By automatically deleting posts from unverified accounts before they load",
+              "By teaching people to recognize typical manipulative tactics in advance",
+              "By requiring users to pass a history quiz before sharing political links",
+              "By replacing emotional photographs with plain text summaries"
+            ],
+            "choices_ja": [
+              "読み込まれる前に未確認アカウントからの投稿を自動削除することによって",
+              "典型的な操作手法を見分ける方法を事前に人々へ教えることによって",
+              "政治リンクを共有する前に歴史クイズへの合格を求めることによって",
+              "感情的な写真を単純なテキスト要約に置き換えることによって"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'prebunking introduces users to common manipulation tactics... before they encounter real falsehoods... viewers trained to recognize these persuasive techniques become measurably better at spotting deceptive posts'",
+            "explanation": "第4段落より、プレバンキングは実際の虚偽情報に出会う前に典型的な操作手法（false urgency, cherry-picked statistics など）を学ばせることで見抜く力を高める手法である。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "inoculation",
+                "ja": "予防接種、免疫付与",
+                "pos": "名詞"
+              },
+              {
+                "en": "cherry-picked",
+                "ja": "都合よくつまみ食いされた",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "What overall conclusion do experts reach in the final paragraph?",
+            "question_ja": "最終段落で専門家たちはどのような全体的結論に達していますか。",
+            "choices": [
+              "Strict government censorship is the fastest way to protect online debate.",
+              "Automated software alone will soon distinguish satire from synthetic media.",
+              "Eliminating misinformation requires banning all paid political advertisements.",
+              "Combining multiple design, community, educational, and policy measures is necessary."
+            ],
+            "choices_ja": [
+              "厳格な政府検閲がオンライン議論を守る最速の方法である。",
+              "自動ソフトウェアだけで間もなく風刺と合成メディアを区別できるようになる。",
+              "誤情報の根絶にはすべての有料政治広告の禁止が必要である。",
+              "設計・コミュニティ・教育・政策にわたる複数の対策を組み合わせることが必要である。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'researchers call for a layered defense combining transparent platform design... with cross-partisan community context, sustained media literacy education in schools, and clear accountability rules'",
+            "explanation": "最終段落は単一対策では不十分であり、透明なプラットフォーム設計・超党派の補足・学校でのメディアリテラシー教育・説明責任ルールを組み合わせた多層的防御（layered defense）が必要だと結論づけている。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "heavy-handed",
+                "ja": "強硬な、高圧的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "accountability",
+                "ja": "説明責任",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "In an effort to curb textile pollution, a growing number of major clothing retailers have introduced in-store garment take-back programs across urban shopping centers. Through these highly publicized initiatives, shoppers are invited to drop off unwanted shirts, trousers, and winter coats at collection bins in exchange for store discount vouchers. Companies frequently promote such schemes as a central cornerstone of their long-term environmental sustainability commitments.",
+        "Supporters point to several notable advantages of these retail collection programs. First, placing clearly marked drop-off points in convenient commercial districts encourages busy consumers who might otherwise throw worn items directly into household trash to participate in recycling. Second, wearable garments collected through these channels can be professionally sorted and resold in secondhand markets, extending product life cycles while generating modest funds for charitable partner organizations.",
+        "Nevertheless, environmental researchers have identified serious shortcomings in how many take-back schemes currently operate. Independent tracking investigations reveal that only a tiny fraction of donated garments is actually recycled into new clothing, whereas large volumes are exported to developing nations whose local waste management systems are already overwhelmed. Critics also warn that issuing discount coupons encourages shoppers to purchase even more new garments, inadvertently fueling overconsumption rather than reducing overall waste."
+      ],
+      "source_translations": [
+        "繊維汚染を抑える取り組みとして、ますます多くの大手衣料品小売業者が都市部の商業施設で店頭での衣類回収プログラムを導入している。こうした大々的に宣伝される取り組みでは、買い物客は店舗の割引券と引き換えに不要なシャツやズボン、冬用コートを回収ボックスに預けるよう促される。企業はこうした制度を長期的な環境持続可能性への取り組みの中核として頻繁に宣伝している。",
+        "支持者はこれらの店頭回収プログラムのいくつかの顕著な利点を挙げている。第一に、利便性の高い商業地区に分かりやすい回収拠点を設けることで、本来なら着古した服をそのまま家庭ごみとして捨ててしまう忙しい消費者にもリサイクルへの参加を促せる。第二に、この経路で集められた着用可能な衣類は専門的に選別されて中古市場で再販でき、製品寿命を延ばしつつ提携する慈善団体への一定の資金を生み出せる。",
+        "それでもなお、環境研究者たちは現在運営されている多くの回収制度に深刻な欠陥があることを指摘している。独立した追跡調査によれば、寄付された衣類のうち実際に新しい服へとリサイクルされるのはごくわずかに過ぎず、大量の衣類がすでに地域の廃棄物処理体制が手一杯となっている発展途上国へ輸出されている。また批判派は、割引クーポンの発行が買い物客にさらなる新品購入を促し、廃棄物全体を減らすどころか意図せず過剰消費を助長していると警告している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：繊維汚染対策として、多くの大手アパレル小売業者が割引券と引き換えに不要衣類を集める店頭回収制度を導入している。",
+          "keywords": [
+            "clothing retailers",
+            "take-back",
+            "textile waste",
+            "vouchers"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、手軽な回収拠点による消費者のリサイクル参加促進と、中古再販を通じた製品寿命の延長・慈善団体支援がある。",
+          "keywords": [
+            "convenient",
+            "participate",
+            "secondhand",
+            "charity"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、新衣料への再生は極めて少なく多くが途上国へ輸出されて負担となる点と、割引券が新品の過剰購入を招く恐れがある点。",
+          "keywords": [
+            "rarely recycled",
+            "exported",
+            "developing nations",
+            "overconsumption"
+          ]
+        }
+      ],
+      "model_answer": "Many apparel chains now run retail collection schemes offering coupons for discarded clothing to curb fashion waste. These programs make recycling accessible for ordinary buyers and allow usable garments to be resold while supporting charities. However, investigations show that few items become new textiles, with most shipped overseas to burden poorer countries. Moreover, store discounts may actually stimulate extra shopping and worsen waste.",
+      "model_answer_ja": "多くのアパレルチェーンがファッション廃棄物を抑えるため、不要衣類と引き換えにクーポンを提供する店頭回収制度を運営している。これらの仕組みは一般購入者にとってリサイクルを身近にし、着用可能な服の再販や慈善支援を可能にする。しかし調査では、新しい繊維に再生される割合はごくわずかで、大半が海外へ送られ貧しい国の負担となっている。さらに店舗割引は追加購入を刺激し、廃棄物を悪化させかねない。",
+      "explanation": "【要約のポイント】第1段落の主題（apparel chains / retail collection schemes / coupons）を1文で簡潔に提示し、第2段落の2つの利点（アクセスの良さ＋再販と慈善支援）を第2文に集約している。第3段落は However で転換し、「再生率の低さと途上国への輸出負担」「割引券による過剰消費の助長」の2点を本文の言い換え（clothing retailers → apparel chains、overwhelmed → burden、fueling overconsumption → stimulate extra shopping）で正確にまとめている（63語）。",
+      "useful_expressions": [
+        {
+          "en": "curb ... waste / pollution",
+          "ja": "〜の廃棄物／汚染を抑える"
+        },
+        {
+          "en": "make ... accessible for ordinary buyers",
+          "ja": "一般購入者にとって〜を身近にする"
+        },
+        {
+          "en": "However, investigations show that ...",
+          "ja": "しかし調査によれば〜であることが示されている"
+        },
+        {
+          "en": "stimulate extra shopping and worsen ...",
+          "ja": "追加の買い物を刺激し〜を悪化させる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Agree or disagree: Social media companies should be legally required to verify the accuracy of news content shared on their platforms.",
+      "topic_ja": "賛成か反対か：ソーシャルメディア企業は、自社プラットフォーム上で共有されるニュース内容の正確性を検証することを法的に義務付けられるべきである。",
+      "points": [
+        "Freedom of expression",
+        "Public trust",
+        "Operational costs",
+        "Technological feasibility"
+      ],
+      "model_answer_agree": "I agree that social media companies should be legally required to verify news content on their platforms. Two key considerations support this view: public trust and technological feasibility.\n\nFirst, mandatory verification would strengthen public trust in democratic discourse. When unverified rumors about elections or public health go viral, citizens struggle to distinguish reliable facts from deliberate falsehoods. Requiring platforms to screen news claims would protect vulnerable audiences and restore confidence in shared information.\n\nSecond, technological feasibility has improved significantly in recent years. Advances in automated detection tools, combined with independent human fact-checkers, enable large platforms to flag suspicious articles quickly without blocking ordinary personal posts.\n\nIn conclusion, enforcing legal accuracy checks is both socially vital and practically achievable, making it a necessary measure to safeguard reliable public communication.",
+      "model_answer_agree_ja": "私は、ソーシャルメディア企業は自社プラットフォーム上のニュース内容の正確性を検証することを法的に義務付けられるべきだという意見に賛成である。この立場を支える2つの重要な観点は、社会的信頼と技術的実現可能性である。\n\n第一に、検証の義務化は民主的な議論に対する社会的信頼を強化する。選挙や公衆衛生に関する未確認の噂が拡散すると、市民は信頼できる事実と意図的な虚偽を見分けるのに苦労する。プラットフォームにニュース主張の確認を義務付ければ、影響を受けやすい利用者を守り、共有情報への信頼を回復できる。\n\n第二に、技術的実現可能性は近年大きく向上している。自動検知ツールの進歩と独立した人間のファクトチェッカーを組み合わせれば、大手プラットフォームは一般の個人投稿を妨げることなく疑わしい記事に迅速に警告を付けられる。\n\n結論として、法的な正確性確認の導入は社会的に不可欠かつ実践的にも達成可能であり、信頼できる公的コミュニケーションを守る必要な措置である。",
+      "model_answer_disagree": "I disagree with legally requiring social media companies to verify every news item shared on their platforms. This stance is justified by concerns regarding freedom of expression and operational costs.\n\nFirst, legal verification mandates could seriously threaten freedom of expression. Determining what counts as accurate reporting is often complex during unfolding events. Facing heavy legal penalties, companies might censor legitimate investigative journalism or dissenting political opinions simply to avoid liability.\n\nSecond, the operational costs of continuous fact-checking would be unsustainable for smaller platforms. While global technology giants might afford massive verification teams, emerging domestic services would struggle to survive, unfairly concentrating market power in a few corporations.\n\nIn conclusion, imposing strict legal verification duties risks chilling open debate and crushing smaller competitors; media literacy education and voluntary transparency standards offer far better solutions.",
+      "model_answer_disagree_ja": "私は、ソーシャルメディア企業にプラットフォーム上で共有されるすべてのニュースの検証を法的に義務付けることに反対である。この立場は、表現の自由と運営コストに関する懸念によって裏付けられる。\n\n第一に、法的な検証義務は表現の自由を深刻に脅かし得る。進行中の出来事について何が正確な報道かを判断することはしばしば複雑である。重い法的罰則に直面すれば、企業は責任を回避するためだけに正当な調査報道や批判的な政治意見まで検閲してしまうかもしれない。\n\n第二に、継続的なファクトチェックの運営コストは小規模プラットフォームにとって維持不可能である。世界的な巨大IT企業は大規模な検証チームを雇えても、新興の国内サービスは存続に苦しみ、市場支配力が一部企業へ不当に集中してしまう。\n\n結論として、厳格な法的検証義務の強制は自由な議論を萎縮させ小規模競合を潰す恐れがあり、メディアリテラシー教育と自主的な透明性基準の方がはるかに優れた解決策である。",
+      "explanation": "【構成のコツ】4つのPOINTSから最も論じやすい2つを序論で明示し、本論2段落で1つずつ具体例・論理展開を加えて結論でまとめる4段落構成（120〜150語）が王道。賛成例では Public trust（選挙・医療の誤情報防止）と Technological feasibility（AI検知＋人間の併用）を使用（128語）。反対例では Freedom of expression（法的リスク回避による過剰検閲）と Operational costs（中小サービスの淘汰と寡占化）を使用（133語）。",
+      "useful_expressions": [
+        {
+          "en": "Two key considerations support this view: A and B.",
+          "ja": "2つの重要な観点がこの見解を支えている：AとBである。"
+        },
+        {
+          "en": "strengthen public trust in ...",
+          "ja": "〜に対する社会的信頼を強化する"
+        },
+        {
+          "en": "Facing heavy legal penalties, companies might ...",
+          "ja": "重い法的罰則に直面し、企業は〜するかもしれない"
+        },
+        {
+          "en": "offer far better solutions",
+          "ja": "はるかに優れた解決策を提供する"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Daniel, did the printing vendor confirm whether our conference brochures will arrive before Thursday morning?",
+            "ja": "ダニエル、印刷業者はカンファレンス用のパンフレットが木曜の朝までに届くか確認してくれた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "They just emailed. One of their binding machines broke down overnight, so delivery is pushed back to Friday afternoon.",
+            "ja": "ちょうどメールが来たよ。製本機の1台が昨夜故障して、納品が金曜の午後にずれ込むそうだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Friday afternoon? Our keynote session starts at nine on Friday! We can't greet guests with nothing in their hands.",
+            "ja": "金曜の午後？基調講演は金曜の朝9時開始なのよ！来場者に何も渡さずにお迎えするわけにはいかないわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I know. I've already uploaded a mobile-friendly schedule PDF, and we can print QR code signs at the office to place at registration.",
+            "ja": "わかってる。もうスマホ対応のスケジュールPDFをアップロードしたし、オフィスでQRコードの案内板を印刷して受付に置けるよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's a smart backup plan. Let's still have them deliver the printed copies for the closing reception, though.",
+            "ja": "賢い代替案ね。でも閉会レセプション用に印刷版も届けてもらうよう手配しておきましょう。"
+          }
+        ],
+        "question": "How will the speakers deal with the brochure delay for Friday morning?",
+        "question_ja": "話し手たちは金曜朝のパンフレット遅延にどう対処しますか。",
+        "choices": [
+          "By moving the keynote session to Friday afternoon",
+          "By hiring a faster local printing shop overnight",
+          "By setting up QR codes linking to a digital schedule",
+          "By photocopying the entire brochure at the office"
+        ],
+        "choices_ja": [
+          "基調講演を金曜午後に移動することによって",
+          "一晩で仕上がる別の地元印刷所を雇うことによって",
+          "デジタル版スケジュールにつながるQRコードを設置することによって",
+          "パンフレット全体をオフィスでコピーすることによって"
+        ],
+        "answer": 3,
+        "explanation": "男性が「スマホ対応のスケジュールPDFをアップロードし、受付に置くQRコード案内板をオフィスで印刷できる」と提案し、女性がそれに同意しているため、選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "push back",
+            "ja": "〜を延期する、後ろ倒しにする",
+            "pos": "句動詞"
+          },
+          {
+            "en": "backup plan",
+            "ja": "代替案、予備計画",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Excuse me, Professor Miller. I submitted my draft proposal for the urban sociology seminar yesterday, and I was hoping to get your initial impressions.",
+            "ja": "失礼します、ミラー教授。昨日、都市社会学ゼミの計画書草稿を提出したのですが、最初の所感を伺いたくて。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, I read it this morning, Ken. Your research question about neighborhood libraries is compelling, and your literature review is thorough.",
+            "ja": "ええ、今朝読みましたよ、ケン。地域図書館に関する研究課題は魅力的で、先行研究の整理も丁寧でした。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a relief. Was there anything I should revise before the final submission next month?",
+            "ja": "安心しました。来月の最終提出前に修正すべき点はありましたか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Well, you're proposing to interview sixty residents across three districts in just four weeks. That seems overly ambitious for a single semester.",
+            "ja": "そうですね、わずか4週間で3地区60人の住民にインタビューする計画になっていますが、1学期の研究としては野心的すぎますね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I see. So focusing on one district with twenty in-depth interviews would make the project more manageable.",
+            "ja": "なるほど。1地区に絞って20件の深いインタビューにすれば、実現しやすくなりますね。"
+          }
+        ],
+        "question": "What criticism does the professor have regarding Ken's proposal?",
+        "question_ja": "教授はケンの研究計画書についてどのような指摘をしていますか。",
+        "choices": [
+          "His research question is too similar to last year's papers.",
+          "The planned number of interviews is unrealistic for the timeframe.",
+          "He forgot to include an adequate literature review.",
+          "The three districts he selected do not have public libraries."
+        ],
+        "choices_ja": [
+          "研究課題が昨年の論文と似すぎていること。",
+          "計画されているインタビュー件数が期間に対して非現実的であること。",
+          "十分な先行研究の整理を入れ忘れていること。",
+          "彼が選んだ3つの地区に公共図書館がないこと。"
+        ],
+        "answer": 2,
+        "explanation": "教授は「4週間で60人にインタビューするのは1学期の研究としては野心的すぎる（overly ambitious）」と指摘しているため、選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "compelling",
+            "ja": "説得力のある、魅力的な",
+            "pos": "形容詞"
+          },
+          {
+            "en": "literature review",
+            "ja": "先行研究の調査・整理",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "I'm thinking about switching our office coffee supplier to that cooperative roaster downtown. Their beans are certified fair trade.",
+            "ja": "オフィスのコーヒー仕入れ先をダウンタウンの協同組合ロースターに切り替えようかと思っているの。そこの豆はフェアトレード認証なのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I tasted their dark roast at a cafe last week and loved it. How much more expensive would it be per month?",
+            "ja": "先週カフェでそこの深煎りを飲んで気に入ったよ。月額でどれくらい高くなるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "About twelve percent more per bag, which initially made me hesitate given our tight pantry budget.",
+            "ja": "1袋あたり約12％高くなるから、備品予算が厳しいことを考えると最初は迷ったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "True, but right now we throw away almost a quarter of every pot we brew because we buy ground coffee in oversized packs that go stale.",
+            "ja": "確かにね。でも今は大きすぎる袋で挽き豆を買って鮮度が落ちるから、淹れたポットの4分の1近くを捨ててるんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Good point. Ordering smaller whole-bean bags from them might actually keep our total spending roughly the same.",
+            "ja": "いい指摘ね。そこから小さめの豆の袋で注文すれば、実は総支出はほぼ同じに抑えられるかもしれないわ。"
+          }
+        ],
+        "question": "Why does the woman think switching suppliers might not raise total costs?",
+        "question_ja": "女性が仕入れ先を変更しても総費用が上がらないかもしれないと考えるのはなぜですか。",
+        "choices": [
+          "The new supplier offers a twelve percent corporate discount.",
+          "Employees agreed to pay for their own coffee each week.",
+          "Buying smaller bags could cut down on wasted stale coffee.",
+          "The cooperative roaster provides free espresso machines."
+        ],
+        "choices_ja": [
+          "新しい業者が12％の法人割引を提供しているから。",
+          "社員が毎週自分のコーヒー代を払うことに同意したから。",
+          "小さめの袋で買えば鮮度が落ちて捨てるコーヒーを減らせるから。",
+          "協同組合ロースターが無料のエスプレッソマシンを提供してくれるから。"
+        ],
+        "answer": 3,
+        "explanation": "現在大きな袋で買って古くなり約4分の1を捨てているという男性の指摘を受け、女性が「小さめの豆の袋で注文すれば総支出はほぼ同じに抑えられるかも」と納得している。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "go stale",
+            "ja": "鮮度が落ちる、古くなる",
+            "pos": "熟語"
+          },
+          {
+            "en": "pantry budget",
+            "ja": "オフィス給湯・飲料備品予算",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Welcome to Riverside Bike Workshop. How can I help you today?",
+            "ja": "リバーサイド自転車工房へようこそ。本日はどのようなご用件でしょうか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Hi, my rear brake cable snapped during my commute this morning. I'm hoping to get it repaired before I ride home at six.",
+            "ja": "こんにちは、今朝の通勤中に後ろのブレーキケーブルが切れてしまったんです。6時に帰宅する前に修理してもらいたいのですが。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me check our repair queue. We're booked solid on full tune-ups until tomorrow, so I wouldn't normally be able to take another walk-in.",
+            "ja": "修理の順番を確認しますね。明日までフル点検の予約がいっぱいなので、通常なら飛び込みは受けられないのですが。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, that's unfortunate. I really shouldn't ride in traffic with only the front brake.",
+            "ja": "ああ、困ったわ。前ブレーキだけで車道を走るのは本当に危険ですものね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Definitely not. Since a single cable replacement only takes fifteen minutes, I'll squeeze it in during my lunch break. Just come back after two.",
+            "ja": "もちろんです。ケーブル1本の交換なら15分で終わるので、昼休みにねじ込んでおきますよ。2時以降に戻ってきてください。"
+          }
+        ],
+        "question": "What does the man agree to do for the woman?",
+        "question_ja": "男性は女性のために何をしてあげることに同意しましたか。",
+        "choices": [
+          "Replace her broken brake cable during his lunch break",
+          "Perform a complete bicycle tune-up before six o'clock",
+          "Lend her a rental bicycle until tomorrow afternoon",
+          "Sell her a replacement cable so she can fix it herself"
+        ],
+        "choices_ja": [
+          "昼休みの間に切れたブレーキケーブルを交換すること",
+          "6時前に自転車の完全な点検整備を行うこと",
+          "明日の午後までレンタル自転車を貸し出すこと",
+          "自分で直せるよう交換用ケーブルを売ること"
+        ],
+        "answer": 1,
+        "explanation": "フル点検は明日まで予約で埋まっているが、ケーブル1本の交換なら15分で済むため「昼休みにねじ込んで直す（squeeze it in during my lunch break）」と男性が約束している。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "booked solid",
+            "ja": "予約でびっしり埋まっている",
+            "pos": "熟語"
+          },
+          {
+            "en": "squeeze in",
+            "ja": "（予定の合間に）ねじ込む",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Did you hear that the town council approved the proposal to close Oak Street to cars on Sundays?",
+            "ja": "町議会が日曜日にオーク通りを車両通行止めにする案を承認したって聞いた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yes, I was surprised it passed so easily. Last month, several shopkeepers were fiercely opposed to it.",
+            "ja": "うん、あんなにすんなり通って驚いたよ。先月は店主たちが何人も猛反対していたのに。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They changed their minds after the chamber of commerce presented data from a neighboring town. Foot traffic actually rose thirty percent on car-free days.",
+            "ja": "商工会議所が隣町のデータを提示してから考えが変わったのよ。歩行者天国の日は実際に人通りが30％も増えたんだって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Makes sense. Still, I hope they add extra benches and clear parking signs on the side streets so older visitors aren't inconvenienced.",
+            "ja": "納得だね。それでも高齢の来場者が不便しないように、ベンチを増やしたり脇道にわかりやすい駐車場案内を出したりしてほしいな。"
+          }
+        ],
+        "question": "Why did the shopkeepers stop opposing the Sunday street closure?",
+        "question_ja": "店主たちが日曜日の歩行者天国への反対をやめたのはなぜですか。",
+        "choices": [
+          "The council promised to lower their monthly business taxes.",
+          "Evidence from a nearby town showed higher pedestrian turnout.",
+          "Parking garages on Oak Street were expanded last month.",
+          "Most local shops decided to close on Sundays anyway."
+        ],
+        "choices_ja": [
+          "町議会が毎月の事業税を引き下げると約束したから。",
+          "近隣の町の証拠で歩行者の来訪増加が示されたから。",
+          "先月オーク通りの立体駐車場が拡張されたから。",
+          "地元の店のほとんどがいずれにせよ日曜休業を決めたから。"
+        ],
+        "answer": 2,
+        "explanation": "女性が「商工会議所が隣町のデータを提示し、歩行者天国の日に人通り（foot traffic）が30％増えたとわかって考えを変えた」と説明している。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "chamber of commerce",
+            "ja": "商工会議所",
+            "pos": "名詞"
+          },
+          {
+            "en": "foot traffic",
+            "ja": "歩行者の通行量、来客数",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Hannah, have you decided whether to accept the transfer to our Singapore branch?",
+            "ja": "ハンナ、シンガポール支社への異動を受けるかどうかもう決めた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm still weighing the pros and cons. Professionally, leading the Southeast Asia launch would be an incredible step forward.",
+            "ja": "まだ長所と短所を比較検討しているところよ。仕事面では東南アジア展開を率いるのは素晴らしい飛躍になるわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Then what's holding you back? Is it the relocation package?",
+            "ja": "じゃあ何がネックなの？転居支援の条件かな？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not at all—the company's housing allowance is generous. My hesitation is that my husband is halfway through a two-year architectural licensing program here.",
+            "ja": "全然違うの、会社の住宅手当は手厚いのよ。迷っているのは、夫がここで2年間の建築士資格取得プログラムのちょうど半分を終えたところだからなの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Ah, that's tough. Could you negotiate a six-month remote transition before moving full-time?",
+            "ja": "ああ、それは悩ましいね。完全移住の前に6か月間のリモート移行期間を交渉できないかな？"
+          }
+        ],
+        "question": "Why is Hannah hesitant to take the job in Singapore?",
+        "question_ja": "ハンナがシンガポールでの仕事を引き受けるのをためらっているのはなぜですか。",
+        "choices": [
+          "The company's housing allowance is lower than expected.",
+          "She doubts the Southeast Asia launch will succeed.",
+          "She prefers working remotely from her current city permanently.",
+          "Her husband is in the middle of a local licensing program."
+        ],
+        "choices_ja": [
+          "会社の住宅手当が予想より低いから。",
+          "東南アジア展開が成功するか疑問に思っているから。",
+          "現在の都市から恒久的にリモート勤務したいから。",
+          "夫が地元での資格取得プログラムの途中だから。"
+        ],
+        "answer": 4,
+        "explanation": "ハンナは住宅手当は手厚い（generous）としつつ、「夫がここで2年間の建築士資格プログラムの途中（halfway through）」であることを迷いの理由に挙げている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "weigh the pros and cons",
+            "ja": "長所と短所を比較検討する",
+            "pos": "熟語"
+          },
+          {
+            "en": "allowance",
+            "ja": "手当、支給金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Are we still on track to launch the mobile banking update at the end of the quarter?",
+            "ja": "モバイルバンキングのアップデートは四半期末のリリース予定どおり進んでいる？"
+          },
+          {
+            "speaker": "Man",
+            "text": "All the new budgeting features passed user testing, so our design team is ready to go.",
+            "ja": "新しい家計管理機能はすべてユーザーテストを通過したから、デザインチームは準備万端だよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—you sound like there's a catch.",
+            "ja": "待って、何か問題がありそうな口ぶりね。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Our security engineers flagged a minor encryption glitch on older smartphone operating systems. Fixing and re-auditing it will take ten days.",
+            "ja": "セキュリティ技術者が古いスマホOS上での軽微な暗号化の不具合を見つけたんだ。修正と再監査に10日かかるよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then we delay the release by two weeks. Customers will forgive a late feature, never a security flaw.",
+            "ja": "それならリリースを2週間延期しましょう。顧客は機能の遅れは許しても、セキュリティ欠陥は決して許さないわ。"
+          }
+        ],
+        "question": "What decision does the woman make?",
+        "question_ja": "女性はどのような決定を下しますか。",
+        "choices": [
+          "To postpone the app update until the security issue is resolved",
+          "To release the update now without the new budgeting features",
+          "To stop supporting older smartphone models immediately",
+          "To ask the design team to conduct another round of user testing"
+        ],
+        "choices_ja": [
+          "セキュリティ問題が解決するまでアプリの更新を延期すること",
+          "新しい家計管理機能なしで今すぐ更新を公開すること",
+          "古いスマホ機種のサポートを直ちに終了すること",
+          "デザインチームにもう一度ユーザーテストを実施させること"
+        ],
+        "answer": 1,
+        "explanation": "暗号化の不具合の修正と再監査に10日かかると聞き、女性は「リリースを2週間延期する（delay the release by two weeks）」と決断している。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "catch",
+            "ja": "隠れた問題、落とし穴",
+            "pos": "名詞"
+          },
+          {
+            "en": "encryption",
+            "ja": "暗号化",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Have you visited the newly renovated maritime museum down at the harbor yet?",
+            "ja": "港の近くで改装されたばかりの海洋博物館にはもう行った？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I went last Saturday with my nephew. The restored wooden sailing ship in the main atrium is breathtaking.",
+            "ja": "先週の土曜に甥っ子と行ったわ。メインのアトリウムにある復元された木造帆船は息をのむほどだったわよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "I heard they replaced most of the traditional display plaques with interactive touchscreens.",
+            "ja": "従来の解説パネルのほとんどを双方向タッチスクリーンに置き換えたって聞いたけど。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They did, and my nephew was glued to them. Personally, though, I missed having quieter reading panels—several screens had long lines of kids waiting to tap them.",
+            "ja": "そうなの、甥っ子は夢中になっていたわ。でも個人的には落ち着いた解説パネルが恋しかったわね。いくつかの画面にはタップを待つ子どもたちの長い列ができていたから。"
+          }
+        ],
+        "question": "What did the woman dislike about the renovated museum?",
+        "question_ja": "女性は改装された博物館のどんな点を不満に思いましたか。",
+        "choices": [
+          "The restored sailing ship was closed for maintenance.",
+          "Waiting lines formed at the interactive touchscreens.",
+          "Her nephew found the maritime exhibits boring.",
+          "The ticket price increased significantly after renovation."
+        ],
+        "choices_ja": [
+          "復元された帆船がメンテナンスのため閉鎖されていたこと。",
+          "双方向タッチスクリーンに待ち行列ができていたこと。",
+          "甥っ子が海洋展示を退屈だと感じたこと。",
+          "改装後に入館料が大幅に値上がりしたこと。"
+        ],
+        "answer": 2,
+        "explanation": "女性は甥がタッチスクリーンに夢中だったと述べつつ、個人的には静かな解説パネルが恋しく、「複数の画面に子どもたちの長い列ができていた（long lines of kids waiting to tap them）」と不満を述べている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "plaque",
+            "ja": "解説板、記念プレート",
+            "pos": "名詞"
+          },
+          {
+            "en": "be glued to",
+            "ja": "〜に釘付けになる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Mark, the electric bill for our community theater jumped nearly forty percent last winter. Do we know why?",
+            "ja": "マーク、私たちの地域劇場の電気代がこの冬40％近く跳ね上がったのよ。原因はわかっている？"
+          },
+          {
+            "speaker": "Man",
+            "text": "At first I blamed our stage spotlights, since we ran two extra evening shows in December.",
+            "ja": "最初は12月に夜の公演を2回追加したから、舞台のスポットライトのせいだと思っていたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Wait—didn't we switch all the stage lights to LEDs two years ago?",
+            "ja": "待って、2年前に舞台照明を全部LEDに変えなかったっけ？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Right, that's why I called an inspector yesterday. It turns out the heating system's thermostat in the rehearsal wing was malfunctioning and running all night.",
+            "ja": "そう、だから昨日点検業者を呼んだんだ。そしたらリハーサル棟の暖房サーモスタットが故障して、一晩中稼働していたことがわかったんだよ。"
+          }
+        ],
+        "question": "What actually caused the theater's high electricity bill?",
+        "question_ja": "劇場の電気代が高くなった本当の原因は何でしたか。",
+        "choices": [
+          "The installation of outdated stage spotlights",
+          "Two additional evening performances in December",
+          "A defective thermostat keeping the heat on overnight",
+          "A forty percent hike in local utility rates"
+        ],
+        "choices_ja": [
+          "旧式の舞台スポットライトを設置したこと",
+          "12月に夜の公演を2回追加したこと",
+          "故障したサーモスタットで一晩中暖房が動き続けていたこと",
+          "地域の電気料金が40％引き上げられたこと"
+        ],
+        "answer": 3,
+        "explanation": "最初は舞台照明のせいかと思ったが、点検の結果「リハーサル棟の暖房サーモスタットが故障して一晩中稼働していた（malfunctioning and running all night）」と判明した。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "malfunction",
+            "ja": "故障する、誤作動する",
+            "pos": "動詞"
+          },
+          {
+            "en": "thermostat",
+            "ja": "サーモスタット、温度調節器",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Good afternoon. I'm calling about the apartment listed on Maple Avenue. Is the two-bedroom unit on the third floor still available?",
+            "ja": "こんにちは。メープル通りの掲載物件についてお電話しています。3階の2ベッドルームはまだ空いていますか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Let me check. Actually, an applicant signed the lease for the third-floor unit this morning. However, an identical layout on the fifth floor opens up on the first of next month.",
+            "ja": "確認しますね。実は3階の部屋は今朝申込者が契約を済ませました。ただ、5階にある同じ間取りの部屋が来月1日から空きますよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That could work. Does the building have an elevator, and is the rent the same?",
+            "ja": "それでもよさそうですね。建物にエレベーターはありますか？家賃も同じでしょうか。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, there's an elevator, and because the fifth floor has a wider balcony facing the park, it's seventy-five dollars more per month.",
+            "ja": "はい、エレベーターはあります。5階は公園に面した広めのバルコニーがあるため、家賃は月額75ドル高くなります。"
+          }
+        ],
+        "question": "What does the woman say about the fifth-floor apartment?",
+        "question_ja": "女性は5階の部屋について何と言っていますか。",
+        "choices": [
+          "It has already been rented by another applicant.",
+          "It is slightly smaller than the third-floor unit.",
+          "It costs more monthly due to a larger park-facing balcony.",
+          "It cannot be reached by the building's elevator."
+        ],
+        "choices_ja": [
+          "すでに別の申込者に借りられてしまっている。",
+          "3階の部屋よりもやや狭い。",
+          "公園に面した広いバルコニーがあるため月額家賃が高い。",
+          "建物のエレベーターで行くことができない。"
+        ],
+        "answer": 3,
+        "explanation": "女性は5階の部屋について「公園に面した広いバルコニーがあるため月75ドル高い（seventy-five dollars more per month）」と述べている。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "lease",
+            "ja": "賃貸借契約",
+            "pos": "名詞"
+          },
+          {
+            "en": "identical",
+            "ja": "まったく同じ",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, I just reviewed the survey results from our employee wellness workshop. Participation dropped by half compared to last spring.",
+            "ja": "サム、社員向けウェルネス研修のアンケート結果を見たんだけど、参加率が去年の春の半分に落ちているわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Really? People seemed enthusiastic about the stress-management speaker we hired.",
+            "ja": "本当かい？招いたストレス管理の講師についてはみんな意欲的だったように見えたけど。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Oh, the attendees rated the speaker 4.8 out of 5. The complaints came from people who couldn't attend because it was scheduled at 5:30 p.m. on a Friday.",
+            "ja": "ええ、参加者の講師評価は5点満点中4.8よ。不満は、金曜の午後5時半に組まれていて参加できなかった人たちから来ていたの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That explains everything. Next time, let's host it during a Wednesday lunch hour and provide boxed sandwiches.",
+            "ja": "それですべて納得だ。次回は水曜の昼休みに開催して、サンドイッチ弁当を用意しよう。"
+          }
+        ],
+        "question": "Why did fewer employees attend the wellness workshop?",
+        "question_ja": "ウェルネス研修に参加した社員が少なかったのはなぜですか。",
+        "choices": [
+          "The guest speaker received poor evaluations last spring.",
+          "The event was scheduled at an inconvenient time on Friday.",
+          "Employees had to pay for their own lunches at the workshop.",
+          "The stress-management topic had already been covered online."
+        ],
+        "choices_ja": [
+          "招待講師が昨春に低い評価を受けたから。",
+          "イベントが金曜日の都合の悪い時間帯に組まれていたから。",
+          "研修で社員が自分で昼食代を払わなければならなかったから。",
+          "ストレス管理の話題がすでにオンラインで扱われていたから。"
+        ],
+        "answer": 2,
+        "explanation": "講師の評価は高かったが「金曜午後5時半に設定されていて参加できなかった（scheduled at 5:30 p.m. on a Friday）」ことが参加率低下の理由だと女性が述べている。選択肢2が正解。",
+        "key_vocab": [
+          {
+            "en": "attendee",
+            "ja": "出席者、参加者",
+            "pos": "名詞"
+          },
+          {
+            "en": "enthusiastic",
+            "ja": "熱心な、意欲的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Clara, I heard your botanical club finally received approval to restore the neglected pond behind the science building.",
+            "ja": "クララ、君の植物クラブがついに科学棟裏の放置されていた池を修復する許可をもらったんだってね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! The facilities office approved our design last week, and the student council even granted us five hundred dollars for native aquatic plants.",
+            "ja": "そうなの！施設管理課が先週私たちの設計を承認してくれて、学生会からも在来水生植物用に500ドルの助成金が出たの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Awesome. Are you starting the cleanup this weekend?",
+            "ja": "すごいね。今週末から清掃を始めるの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "We wanted to, but the university grounds crew has to drain the stagnant water and repair a cracked concrete liner first. They won't finish until next Thursday.",
+            "ja": "そうしたかったんだけど、大学の施設作業班がまず澱んだ水を抜いて、ひび割れたコンクリート張りを修理しないといけないの。来週の木曜まで終わらないんだって。"
+          }
+        ],
+        "question": "Why can't Clara's club begin cleaning the pond this weekend?",
+        "question_ja": "クララのクラブが今週末に池の清掃を始められないのはなぜですか。",
+        "choices": [
+          "The student council has not yet released the grant money.",
+          "Native aquatic plants are out of stock until next month.",
+          "The facilities office requested changes to their pond design.",
+          "University maintenance staff must first drain and patch the pond."
+        ],
+        "choices_ja": [
+          "学生会がまだ助成金を支給していないから。",
+          "在来水生植物が来月まで在庫切れだから。",
+          "施設管理課が池の設計変更を求めたから。",
+          "大学の管理スタッフが先に池の水を抜いて補修する必要があるから。"
+        ],
+        "answer": 4,
+        "explanation": "大学の作業班（grounds crew）が先に水を抜き（drain）、ひび割れたコンクリートを補修（repair a cracked concrete liner）する作業が来週木曜までかかるため、今週末は始められない。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "stagnant",
+            "ja": "澱んだ、停滞した",
+            "pos": "形容詞"
+          },
+          {
+            "en": "aquatic",
+            "ja": "水生の、水中の",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Acoustic Monitoring of Endangered Wildlife",
+        "speaker_gender": "female",
+        "passage": "Tracking elusive endangered animals in dense tropical forests has long posed a major challenge for conservationists. Traditional field surveys require teams of biologists to hike through rugged terrain for weeks, often disturbing the very wildlife they wish to observe. Today, however, ecologists are deploying networks of weatherproof solar-powered microphones attached high in the forest canopy. These bioacoustic sensors record ambient soundscapes continuously, capturing bird songs, amphibian calls, and even the distant rumble of illegal chainsaws. Artificial intelligence software then scans thousands of hours of audio to identify specific species with remarkable accuracy. Because the sensors operate passively for months at a time, researchers can map seasonal population shifts across vast protected areas at a fraction of conventional survey costs.",
+        "passage_ja": "うっそうとした熱帯雨林で姿を見せにくい絶滅危惧動物を追跡することは、長年保全専門家にとって大きな課題であった。従来の現地調査では生物学者チームが険しい地形を何週間も歩き回る必要があり、観察したい野生動物そのものを脅かしてしまうことも多かった。しかし現在、生態学者は森林の樹冠高くに取り付けた耐候性ソーラー給電マイクのネットワークを展開している。これらの生物音響センサーは周囲の音環境を連続録音し、鳥のさえずりや両生類の鳴き声、さらには違法伐採のチェーンソーの遠音まで捉える。その後AIソフトが何千時間もの音声を解析し、驚くべき精度で特定の種を識別する。センサーは一度に何カ月も受動的に稼働するため、研究者は従来の調査費用のほんの一部で広大な保護区にわたる季節的な個体数変動を地図化できる。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What is one drawback of traditional wildlife surveys mentioned by the speaker?",
+            "question_ja": "話し手が挙げている従来の野生動物調査の欠点の1つは何ですか。",
+            "choices": [
+              "They can only be conducted during the dry season.",
+              "Human field teams may disturb the animals being studied.",
+              "They fail to distinguish between bird songs and insect noises.",
+              "Solar batteries frequently fail in dense tropical forests."
+            ],
+            "choices_ja": [
+              "乾季にしか実施できないこと。",
+              "人間の調査隊が調査対象の動物を脅かしてしまう恐れがあること。",
+              "鳥のさえずりと虫の音を区別できないこと。",
+              "うっそうとした熱帯林では太陽電池が頻繁に故障すること。"
+            ],
+            "answer": 2,
+            "explanation": "本文に often disturbing the very wildlife they wish to observe（観察したい野生動物そのものを脅かしてしまうことが多い）とある。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "canopy",
+                "ja": "樹冠、林冠",
+                "pos": "名詞"
+              },
+              {
+                "en": "ambient",
+                "ja": "周囲の、環境の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "Besides tracking animal species, what else can bioacoustic sensors detect?",
+            "question_ja": "動物種の追跡以外に、生物音響センサーは何を検知できますか。",
+            "choices": [
+              "Changes in soil moisture beneath the forest floor",
+              "The exact age of individual tropical trees",
+              "The sound of unauthorized logging equipment",
+              "Underground water currents during heavy storms"
+            ],
+            "choices_ja": [
+              "林床の下の土壌水分の変化",
+              "個々の熱帯樹木の正確な樹齢",
+              "無許可の伐採機材の音",
+              "激しい嵐の間の地下水流"
+            ],
+            "answer": 3,
+            "explanation": "capturing bird songs, amphibian calls, and even the distant rumble of illegal chainsaws（違法なチェーンソーの遠音まで捉える）が unauthorized logging equipment に対応する。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "passively",
+                "ja": "受動的に",
+                "pos": "副詞"
+              },
+              {
+                "en": "at a fraction of",
+                "ja": "〜のほんの一部で",
+                "pos": "熟語"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "The History of Industrial Dyeing and Natural Pigments",
+        "speaker_gender": "male",
+        "passage": "Before the mid-nineteenth century, coloring textiles was an expensive craft reliant on natural extracts from indigo leaves, madder roots, and crushed insects. Deep purple fabrics were so costly to produce that only royalty could afford them. That changed abruptly in 1856, when an eighteen-year-old British chemist named William Perkin accidentally synthesized the first artificial purple dye while attempting to manufacture a malaria treatment from coal tar. Realizing the commercial potential of his vibrant compound—later called mauveine—Perkin opened a factory and sparked the global synthetic dye industry. Although chemical dyes made colorful garments affordable for the masses, many modern petroleum-based colorants pollute waterways during rinsing. Consequently, biotechnology startups are now engineering harmless microbes to brew biodegradable pigments, reviving nature's palette on an industrial scale.",
+        "passage_ja": "19世紀半ば以前、繊維の染色は藍の葉、アカネの根、すりつぶした昆虫などの天然抽出物に頼る高価な工芸であった。深い紫色の布は製造費が非常に高く、王族しか手に入れられなかった。その状況は1856年、18歳の英国人化学者ウィリアム・パーキンがコールタールからマラリア治療薬を作ろうとして偶然最初の人工紫色染料を合成したことで一変した。後にモーベインと呼ばれる鮮やかな化合物の商業的可能性に気づいたパーキンは工場を開き、世界の合成染料産業に火をつけた。化学染料は色鮮やかな衣類を大衆の手の届くものにしたが、現代の石油系着色料の多くはすすぎ工程で河川を汚染する。その結果、バイオテクノロジー系スタートアップは現在、無害な微生物を改変して生分解性顔料を培養し、自然の色合いを産業規模で復活させている。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "How did William Perkin discover the first synthetic purple dye?",
+            "question_ja": "ウィリアム・パーキンはどのようにして最初の合成紫色染料を発見しましたか。",
+            "choices": [
+              "By extracting pigment from a rare species of tropical insect",
+              "By accident while trying to create a medicine for malaria",
+              "By combining indigo leaves with crushed madder roots",
+              "By purifying wastewater from a British textile factory"
+            ],
+            "choices_ja": [
+              "希少な熱帯昆虫から顔料を抽出することによって",
+              "マラリアの薬を作ろうとして偶然に",
+              "藍の葉とすりつぶしたアカネの根を組み合わせることによって",
+              "英国の繊維工場の排水を浄化することによって"
+            ],
+            "answer": 2,
+            "explanation": "accidentally synthesized the first artificial purple dye while attempting to manufacture a malaria treatment（マラリア治療薬を製造しようとして偶然最初の人工紫染料を合成した）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "synthesize",
+                "ja": "合成する",
+                "pos": "動詞"
+              },
+              {
+                "en": "biodegradable",
+                "ja": "生分解性の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "Why are some modern startups turning to engineered microbes for textile coloring?",
+            "question_ja": "現代のスタートアップの一部が繊維の着色に改変微生物を利用しているのはなぜですか。",
+            "choices": [
+              "To produce eco-friendly dyes without polluting waterways",
+              "To replace cotton fibers with synthetic coal-tar fabrics",
+              "To lower the temperature needed for washing wool garments",
+              "To revive royal laws restricting the sale of purple cloth"
+            ],
+            "choices_ja": [
+              "河川を汚染せずに環境に優しい染料を生産するため",
+              "綿繊維をコールタール由来の合成生地に置き換えるため",
+              "ウール衣料の洗濯に必要な水温を下げるため",
+              "紫色の布の販売を制限する王室法を復活させるため"
+            ],
+            "answer": 1,
+            "explanation": "石油系着色料がすすぎ工程で水路を汚染する問題を受け、無害な微生物で生分解性顔料（biodegradable pigments）を生産していると述べられている。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "colorant",
+                "ja": "着色料",
+                "pos": "名詞"
+              },
+              {
+                "en": "palette",
+                "ja": "色彩の幅、パレット",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "Exoskeleton Suits in Industrial and Medical Settings",
+        "speaker_gender": "female",
+        "passage": "Wearable robotic frames known as exoskeletons were once confined to science fiction, yet lightweight versions are increasingly appearing in both factories and rehabilitation clinics. Broadly speaking, exoskeletons fall into two categories: passive and active. Passive frames contain no motors or batteries; instead, they use calibrated springs and elastic bands to redistribute weight away from a worker's lower back or shoulders during repetitive overhead assembly. Active models, by contrast, incorporate compact electric actuators and motion sensors that supply extra torque whenever the wearer initiates a step. In physical therapy hospitals, these powered suits help stroke survivors practice symmetrical walking patterns far earlier in recovery than manual assistance alone permits, accelerating neural retraining while easing the physical toll on therapists.",
+        "passage_ja": "外骨格（エクソスケルトン）と呼ばれる装着型ロボットフレームはかつてSFの世界に限られていたが、軽量版が工場とリハビリ診療所の両方でますます登場している。大まかに言うと外骨格はパッシブ型とアクティブ型の2種類に分かれる。パッシブ型はモーターもバッテリーも持たず、代わりに精密調整されたバネや弾性バンドを用いて、反復的な頭上組み立て作業中に作業員の腰や肩から負荷を分散させる。対照的にアクティブ型は小型電動アクチュエータと動作センサーを組み込み、装着者が一歩を踏み出すたびに補助トルクを供給する。理学療法病院では、こうした動力スーツによって脳卒中患者が人手だけの介助よりはるかに早い回復段階で左右対称の歩行パターンを練習でき、神経の再訓練を促しつつ療法士の身体的負担も和らげている。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How do passive exoskeletons assist workers without using batteries?",
+            "question_ja": "パッシブ型外骨格はバッテリーを使わずにどのように作業員を支援しますか。",
+            "choices": [
+              "By lifting heavy crates remotely via magnetic cables",
+              "By heating shoulder muscles to prevent winter stiffness",
+              "By alerting supervisors whenever workers take too few breaks",
+              "By using springs and elastic bands to shift weight off joints"
+            ],
+            "choices_ja": [
+              "磁気ケーブルで重い木箱を遠隔持ち上げすることによって",
+              "冬のこわばりを防ぐため肩の筋肉を温めることによって",
+              "作業員の休憩が少なすぎるときに監督者へ警告することによって",
+              "バネと弾性バンドを使って関節から負荷を分散させることによって"
+            ],
+            "answer": 4,
+            "explanation": "they use calibrated springs and elastic bands to redistribute weight away from a worker's lower back or shoulders（調整されたバネや弾性バンドで腰や肩から負荷を分散させる）が根拠。選択肢4が正解。",
+            "key_vocab": [
+              {
+                "en": "redistribute",
+                "ja": "再分配する、分散させる",
+                "pos": "動詞"
+              },
+              {
+                "en": "symmetrical",
+                "ja": "左右対称の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "What benefit do powered exoskeletons offer to stroke patients in rehabilitation clinics?",
+            "question_ja": "動力付き外骨格はリハビリ診療所の脳卒中患者にどのような利点をもたらしますか。",
+            "choices": [
+              "They allow patients to practice balanced walking earlier in recovery.",
+              "They eliminate the need for any physical therapists at the clinic.",
+              "They permanently replace wheelchairs outside the hospital.",
+              "They monitor blood pressure during overnight sleep studies."
+            ],
+            "choices_ja": [
+              "回復のより早い段階でバランスの取れた歩行練習ができるようにする。",
+              "診療所から理学療法士を不要にする。",
+              "病院外で車椅子を恒久的に置き換える。",
+              "夜間の睡眠検査中に血圧を監視する。"
+            ],
+            "answer": 1,
+            "explanation": "help stroke survivors practice symmetrical walking patterns far earlier in recovery（回復のはるかに早い段階で左右対称の歩行パターンを練習するのを助ける）が選択肢1に一致。",
+            "key_vocab": [
+              {
+                "en": "actuator",
+                "ja": "駆動装置、アクチュエータ",
+                "pos": "名詞"
+              },
+              {
+                "en": "toll",
+                "ja": "負担、代償",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Why Newsrooms Are Adopting Pre-Publication Transparency",
+        "speaker_gender": "male",
+        "passage": "Public skepticism toward mainstream journalism has grown sharply over the past decade, driven in part by rapid online rumors and blurred boundaries between opinion commentary and factual reporting. To rebuild reader confidence, several news organizations are experimenting with radical transparency practices. Rather than simply publishing a finished article, reporters now attach expandable sidebars explaining how key sources were vetted, why anonymous officials were granted confidentiality, and which documents were reviewed. Some investigative desks even publish corrections logs prominently on their homepage instead of burying edits at the bottom of archived pages. Early audience surveys show that readers who inspect these 'behind-the-story' notes rate articles as significantly more trustworthy, even when the reporting challenges their existing political assumptions.",
+        "passage_ja": "主流ジャーナリズムに対する世間の懐疑心は過去10年間で急激に高まっており、その一因はオンライン上の急速な噂や、意見論評と事実報道の境界が曖昧になったことにある。読者の信頼を取り戻すため、複数の報道機関が徹底的な透明性向上の取り組みを試験導入している。完成した記事をただ公開するのではなく、記者は現在、主要な情報源をどう裏取りしたか、匿名の関係者に秘匿を認めた理由、どの文書を精査したかを説明する展開式サイドバーを添付している。一部の調査報道班は、訂正履歴を過去記事の末尾に埋もれさせるのではなく、トップページの目立つ場所に公開している。初期の読者調査では、こうした「記事の舞台裏」ノートを確認した読者は、たとえ報道が自身の既存の政治的前提に挑む内容であっても、記事の信頼性をはるかに高く評価することが示されている。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "What information do reporters include in the new expandable sidebars?",
+            "question_ja": "記者たちは新しい展開式サイドバーにどのような情報を含めていますか。",
+            "choices": [
+              "Personal biographies of subscribers who commented on the article",
+              "Links to competing newspapers covering the same political event",
+              "Advertising rates paid by sponsors of the investigative desk",
+              "Details on how sources were checked and which records were examined"
+            ],
+            "choices_ja": [
+              "記事にコメントした購読者の経歴",
+              "同じ政治ニュースを扱う競合新聞社へのリンク",
+              "調査報道班のスポンサーが支払った広告料金",
+              "情報源をどう確認し、どの記録を精査したかの詳細"
+            ],
+            "answer": 4,
+            "explanation": "explaining how key sources were vetted, why anonymous officials were granted confidentiality, and which documents were reviewed（主要情報源の検証方法、匿名許可の理由、精査した文書）が選択肢4に一致。",
+            "key_vocab": [
+              {
+                "en": "vet",
+                "ja": "（情報・人物を）入念に精査する",
+                "pos": "動詞"
+              },
+              {
+                "en": "confidentiality",
+                "ja": "機密保持、匿名性の保証",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "What did early audience surveys reveal about readers who view these transparency notes?",
+            "question_ja": "初期の読者調査では、透明性ノートを見た読者について何が明らかになりましたか。",
+            "choices": [
+              "They spent less time reading the main body of the article.",
+              "They found the extra technical details confusing and unnecessary.",
+              "They trusted the reporting more even when it challenged their views.",
+              "They canceled their subscriptions whenever a correction was posted."
+            ],
+            "choices_ja": [
+              "記事本文を読む時間が短くなった。",
+              "追加の専門的詳細を紛らわしく不要だと感じた。",
+              "自分の見解に反する内容でも報道をより信頼するようになった。",
+              "訂正が掲載されるたびに定期購読を解約した。"
+            ],
+            "answer": 3,
+            "explanation": "rate articles as significantly more trustworthy, even when the reporting challenges their existing political assumptions（自身の政治的前提に挑む内容であってもはるかに信頼できると評価する）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "skepticism",
+                "ja": "懐疑心",
+                "pos": "名詞"
+              },
+              {
+                "en": "prominently",
+                "ja": "目立つように",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "Seed Vaults and the Preservation of Crop Diversity",
+        "speaker_gender": "female",
+        "passage": "Modern industrial agriculture relies heavily on a remarkably narrow set of high-yield crop varieties. Although uniform crops simplify mechanized harvesting, they leave global food supplies vulnerable to novel plant diseases and shifting rainfall patterns. To safeguard agricultural resilience, nations maintain over seventeen hundred regional seed banks, backed up by the Svalbard Global Seed Vault carved deep into an Arctic permafrost mountain in Norway. Even if electricity fails, the surrounding frozen rock keeps duplicate seed packets naturally chilled for decades. Importantly, depositing nations retain full legal ownership of their samples; the vault acts like a safety deposit box that only the original depositor can unlock. In 2015, researchers from the Middle East made the first historic withdrawal after armed conflict damaged their regional archive, successfully regrowing drought-tolerant wheat and barley lines.",
+        "passage_ja": "現代の産業農業は驚くほど限られた種類の高収量作物に大きく依存している。均一な作物は機械化された収穫を簡素化する一方、世界の食料供給を新たな植物病害や降雨パターンの変化に対して脆弱にしてしまう。農業の強靭さを守るため、世界各国は1,700以上の地域種子銀行を維持しており、ノルウェー北極圏の永久凍土の山奥に掘られたスヴァールバル世界種子貯蔵庫がそれをバックアップしている。仮に停電しても周囲の凍った岩盤が複製種子パックを何十年も自然に低温保存する。重要な点として、寄託国は標本の完全な法的所有権を保持しており、貯蔵庫は元の寄託者しか開けられない貸金庫のように機能する。2015年、武力紛争で地域の貯蔵施設が損壊した後、中東の研究者たちが歴史上初の引き出しを行い、干ばつに強い小麦や大麦の系統の再生に成功した。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why is the Svalbard Global Seed Vault built inside an Arctic mountain?",
+            "question_ja": "スヴァールバル世界種子貯蔵庫が北極圏の山の中に造られているのはなぜですか。",
+            "choices": [
+              "So that frozen rock keeps seeds cold even during power outages",
+              "Because Arctic soil allows rare wheat lines to grow faster",
+              "To make the facility easier for international tourists to visit",
+              "Because international law bans seed banks near farmland"
+            ],
+            "choices_ja": [
+              "停電時でも凍った岩盤が種子を低温に保てるようにするため",
+              "北極圏の土壌だと希少な小麦系統がより速く育つから",
+              "海外観光客が施設を訪れやすくするため",
+              "国際法が農地付近での種子銀行設置を禁じているから"
+            ],
+            "answer": 1,
+            "explanation": "Even if electricity fails, the surrounding frozen rock keeps duplicate seed packets naturally chilled for decades.（停電しても周囲の凍った岩盤が種子を自然に低温保存する）が根拠。選択肢1が正解。",
+            "key_vocab": [
+              {
+                "en": "permafrost",
+                "ja": "永久凍土",
+                "pos": "名詞"
+              },
+              {
+                "en": "drought-tolerant",
+                "ja": "干ばつに強い",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What happened in 2015 regarding the Svalbard vault?",
+            "question_ja": "2015年にスヴァールバル貯蔵庫に関して何が起きましたか。",
+            "choices": [
+              "Norway transferred legal ownership of all stored seeds to the United Nations.",
+              "A regional bank withdrew duplicate seeds to restore war-damaged collections.",
+              "Permafrost melting forced scientists to relocate half of the archive.",
+              "Over seventeen hundred new seed banks were constructed in Northern Europe."
+            ],
+            "choices_ja": [
+              "ノルウェーが保管種子の法的所有権をすべて国連へ移管した。",
+              "地域の銀行が紛争で損壊したコレクションを復旧するため複製種子を引き出した。",
+              "永久凍土の融解により科学者がアーカイブの半分を移転せざるを得なくなった。",
+              "北ヨーロッパに1,700以上の新しい種子銀行が建設された。"
+            ],
+            "answer": 2,
+            "explanation": "In 2015, researchers from the Middle East made the first historic withdrawal after armed conflict damaged their regional archive（武力紛争で地域施設が損壊した後、中東の研究者が初の引き出しを行い作物を再生した）が根拠。選択肢2が正解。",
+            "key_vocab": [
+              {
+                "en": "withdrawal",
+                "ja": "引き出し、撤回",
+                "pos": "名詞"
+              },
+              {
+                "en": "depositor",
+                "ja": "寄託者、預金者",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Urban Beaver Dams and Natural Flood Control",
+        "speaker_gender": "male",
+        "passage": "For generations, landowners viewed beavers primarily as nuisances that felled ornamental trees and flooded rural roads. Yet hydrologists studying extreme rainfall events have come to regard these rodents as remarkably effective ecological engineers. By constructing permeable dams out of branches and mud across upland streams, beavers slow down rushing rainwater and create networks of shallow ponds. During heavy storms, these wetlands act like giant sponges, absorbing peak surges and reducing downstream flooding in nearby towns. Furthermore, water stored behind beaver dams filters slowly through soil layers, replenishing groundwater reserves and sustaining stream flow during summer droughts. Rather than trapping the animals, several British and American municipalities now install simple 'beaver deceiver' drainage pipes through dams to cap pond depth safely while retaining the flood-buffering benefits.",
+        "passage_ja": "何世代もの間、地主たちはビーバーを主に観賞用の木を切り倒し田舎道を冠水させる厄介者とみなしてきた。しかし極端な豪雨を研究する水文学者たちは、このげっ歯類を驚くほど有能な生態系エンジニアと捉えるようになった。上流の渓流に枝と泥で透水性のあるダムを築くことで、ビーバーは勢いよく流れる雨水を遅らせ、浅い池のネットワークを作り出す。激しい嵐の際、これらの湿地は巨大なスポンジのように機能してピーク時の増水を吸収し、下流の近隣の町での洪水を軽減する。さらにダムの背後に蓄えられた水は土壌層をゆっくり浸透して地下水を涵養し、夏の干ばつ期にも河川の水流を維持する。現在、英米の複数の自治体はビーバーを捕獲する代わりに、ダムに簡易な「ビーバー欺き」排水管を設置し、洪水緩和の恩恵を保ちながら池の水深を安全に上限管理している。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "How do beaver dams help protect downstream towns during severe storms?",
+            "question_ja": "ビーバーのダムは激しい嵐の際に下流の町を守るのにどう役立ちますか。",
+            "choices": [
+              "By redirecting floodwater into underground municipal sewers",
+              "By blocking rainwater completely until it evaporates",
+              "By slowing water flow and absorbing surges in shallow wetlands",
+              "By strengthening concrete riverbanks with fallen tree trunks"
+            ],
+            "choices_ja": [
+              "洪水を自治体の地下下水道へ迂回させることによって",
+              "雨水が蒸発するまで完全にせき止めることによって",
+              "水流を遅らせ、浅い湿地で増水を吸収することによって",
+              "倒木でコンクリートの堤防を補強することによって"
+            ],
+            "answer": 3,
+            "explanation": "slow down rushing rainwater and create networks of shallow ponds. During heavy storms, these wetlands act like giant sponges, absorbing peak surges（水流を遅らせて浅い湿地を作り、増水を吸収する）が根拠。選択肢3が正解。",
+            "key_vocab": [
+              {
+                "en": "permeable",
+                "ja": "透水性の、透過性のある",
+                "pos": "形容詞"
+              },
+              {
+                "en": "replenish",
+                "ja": "補充する、再び満たす",
+                "pos": "動詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What is the purpose of the drainage pipes some municipalities install in beaver dams?",
+            "question_ja": "一部の自治体がビーバーのダムに設置する排水管の目的は何ですか。",
+            "choices": [
+              "To encourage beavers to migrate away from upland streams",
+              "To pump filtered drinking water directly to local farms",
+              "To wash away mud and collapse the dams before winter freezes",
+              "To prevent pond levels from rising too high while keeping flood protection"
+            ],
+            "choices_ja": [
+              "ビーバーを上流の渓流から移動させるため",
+              "ろ過された飲料水を地元の農場へ直接送水するため",
+              "冬の凍結前に泥を洗い流してダムを崩すため",
+              "洪水防止効果を維持しつつ池の水位が上がりすぎないようにするため"
+            ],
+            "answer": 4,
+            "explanation": "to cap pond depth safely while retaining the flood-buffering benefits（洪水緩和の恩恵を保ちながら池の水深を安全に上限管理するため）が選択肢4に正確に一致。",
+            "key_vocab": [
+              {
+                "en": "cap",
+                "ja": "〜に上限を設ける",
+                "pos": "動詞"
+              },
+              {
+                "en": "nuisance",
+                "ja": "厄介者、迷惑な存在",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You have several lightly worn winter coats that you want to donate to your city's Circular Textile Exchange Center this Saturday morning. You also hope to receive repair vouchers, but you do not own a car and will be arriving by subway.",
+        "situation_ja": "あなたはあまり着ていない冬用コート数着を、今週土曜日の朝に市の循環型衣類交換センターへ寄付したいと考えています。修繕クーポンも受け取りたいのですが、車を持っておらず地下鉄で向かう予定です。",
+        "question": "What should you do when you visit the center on Saturday?",
+        "question_ja": "土曜日にセンターを訪れた際、あなたは何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Metro Circular Textile Exchange Center. This Saturday, our West Parking Lot drop-off lane is reserved exclusively for drive-through bulk donations of five bags or more. Walk-in visitors arriving by public transit should enter through the East Courtyard doors starting at nine thirty. Please note that while unwashed items can be placed in the outdoor recycling bins at any hour, garments intended for our repair-voucher exchange must be freshly laundered and inspected at the indoor intake desk before noon. Voucher recipients also need to present a photo ID showing a local city address.",
+        "announcement_ja": "メトロ循環型衣類交換センターにお電話ありがとうございます。今週土曜日、西駐車場の降車レーンは5袋以上の大量寄付用のドライブスルー専用となります。公共交通機関でお越しの徒歩来館者は、午前9時30分から東中庭の扉よりお入りください。未洗濯の品は屋外のリサイクルボックスへ24時間投函できますが、修繕クーポン交換の対象となる衣類は洗濯済みの状態で、正午までに屋内の受付デスクで検品を受ける必要があります。クーポンの受け取りには市内の住所が記載された顔写真付き身分証明書の提示も必要です。",
+        "choices": [
+          "Drop the coats in the outdoor bins at the West Parking Lot before 9:30 a.m.",
+          "Bring freshly washed coats and a photo ID to the indoor desk via the East Courtyard before noon.",
+          "Wait in the West Parking Lot drive-through lane with at least five bags of clothing.",
+          "Visit the East Courtyard after noon because indoor intake inspections start in the afternoon."
+        ],
+        "choices_ja": [
+          "午前9時30分前に西駐車場の屋外ボックスへコートを投函する。",
+          "洗濯済みのコートと顔写真付き身分証を持ち、正午までに東中庭から屋内デスクへ行く。",
+          "衣類を少なくとも5袋持って西駐車場のドライブスルーレーンで待つ。",
+          "屋内検品は午後開始のため、正午以降に東中庭を訪れる。"
+        ],
+        "answer": 2,
+        "explanation": "公共交通機関利用者は9:30以降に東中庭（East Courtyard）から入場し、修繕クーポンをもらうには洗濯済みの衣類を正午までに屋内受付デスクで検品してもらい、地元住所入りの顔写真付き身分証を提示する必要がある。選択肢2がすべての条件に合致。",
+        "key_vocab": [
+          {
+            "en": "bulk donation",
+            "ja": "大量寄付",
+            "pos": "名詞"
+          },
+          {
+            "en": "freshly laundered",
+            "ja": "洗濯したての、洗濯済みの",
+            "pos": "形容詞句"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a university student volunteering to help test a new assistive walking robot at a local senior care facility next Tuesday. You have already completed the online privacy module, and you want to arrive on time for the orientation.",
+        "situation_ja": "あなたは来週火曜日に地元の高齢者介護施設で新型の歩行支援ロボットの実証試験を手伝う大学生ボランティアです。オンラインの個人情報保護研修はすでに修了しており、オリエンテーションに間に合うよう到着したいと考えています。",
+        "question": "Where and when should you report next Tuesday?",
+        "question_ja": "来週火曜日、あなたはいつどこへ集合すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Hello, volunteers! This is Dr. Sato from the Maplewood Assistive Robotics Trial. Next Tuesday's schedule has been slightly adjusted. First-time volunteers who have not yet finished the online privacy module must meet in Conference Room B at eight thirty a.m. to complete it on-site. Everyone who has already submitted their privacy certificate can skip that session and check in directly at the Rehabilitation Gym at nine fifteen for the hands-on orientation. Please remember to wear closed-toe sneakers rather than sandals, and bring your student ID so the front desk can issue a temporary visitor badge.",
+        "announcement_ja": "ボランティアの皆さんこんにちは。メープルウッド支援ロボティクス実証試験の佐藤です。来週火曜日の予定が少し変更になりました。オンラインの個人情報保護研修をまだ終えていない初回ボランティアの方は、午前8時30分に第B会議室に集合し現地で修了していただきます。すでに修了証を提出済みの方はその回を省略し、午前9時15分に直接リハビリテーション体育館へ集合して実地オリエンテーションの受付を済ませてください。サンダルではなくつま先の閉じたスニーカーを着用し、受付で仮の来館証を発行できるよう学生証を持参してください。",
+        "choices": [
+          "The Rehabilitation Gym at 9:15 a.m.",
+          "The Rehabilitation Gym at 8:30 a.m.",
+          "Conference Room B at 8:30 a.m.",
+          "The front desk of Conference Room B at 9:15 a.m."
+        ],
+        "choices_ja": [
+          "午前9時15分にリハビリテーション体育館",
+          "午前8時30分にリハビリテーション体育館",
+          "午前8時30分に第B会議室",
+          "午前9時15分に第B会議室の受付"
+        ],
+        "answer": 1,
+        "explanation": "状況文より「オンラインの個人情報保護研修はすでに修了済み（already completed the online privacy module）」。案内では修了済み者は8:30の会議室Bを省略し、午前9時15分に直接リハビリテーション体育館（Rehabilitation Gym at nine fifteen）へ集合するよう指示されている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "hands-on",
+            "ja": "実地の、体験型の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "closed-toe",
+            "ja": "つま先が覆われた",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You are attending an international journalism symposium on combating online misinformation. You want to attend the afternoon workshop on prebunking games, and you have a standard general-admission pass rather than a press pass.",
+        "situation_ja": "あなたはオンライン誤情報対策に関する国際ジャーナリズム・シンポジウムに参加しています。午後のプレバンキング・ゲームに関するワークショップに参加したいのですが、あなたが持っているのは報道関係者パスではなく一般参加パスです。",
+        "question": "What should you do to join the prebunking workshop?",
+        "question_ja": "プレバンキングのワークショップに参加するには何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "May I have your attention, symposium attendees? Due to overwhelming demand, the two o'clock workshop on prebunking games has been moved from Seminar Room Four to the Grand Ballroom on the third floor. Press pass holders may enter through the North Balcony doors at one forty-five for reserved front seating. General-admission pass holders should pick up a free numbered seating ticket at the Information Kiosk in the main lobby between noon and one thirty, as seats are allocated strictly on a first-come, first-served basis. Laptops are optional, since tablets will be provided at every table.",
+        "announcement_ja": "シンポジウム参加者の皆様にご案内いたします。大変多くの参加希望をいただいたため、午後2時からのプレバンキング・ゲームに関するワークショップは第4セミナー室から3階のグランドボールルームへ変更となりました。報道関係者パスをお持ちの方は午後1時45分に北バルコニー扉から指定の前方席へご入場いただけます。一般参加パスをお持ちの方は、先着順での着席割り当てとなりますので、正午から午後1時30分の間にメインロビーの案内キオスクで無料の整理券をお受け取りください。各テーブルにタブレットが用意されるためノートパソコンの持参は任意です。",
+        "choices": [
+          "Go directly to Seminar Room Four at 1:45 p.m. with your laptop.",
+          "Enter the North Balcony doors of the Grand Ballroom at 1:45 p.m.",
+          "Collect a free seating ticket in the main lobby between 12:00 and 1:30 p.m.",
+          "Upgrade your general pass to a press pass at the Information Kiosk after 2:00 p.m."
+        ],
+        "choices_ja": [
+          "ノートパソコンを持って午後1時45分に直接第4セミナー室へ行く。",
+          "午後1時45分にグランドボールルームの北バルコニー扉から入場する。",
+          "正午から午後1時30分の間にメインロビーで無料の整理券を受け取る。",
+          "午後2時以降に案内キオスクで一般パスを報道関係者パスへ変更する。"
+        ],
+        "answer": 3,
+        "explanation": "一般参加パス（general-admission pass）保有者は、正午から午後1時30分の間にメインロビーの案内キオスクで無料の番号付き整理券を受け取る必要がある。選択肢3が正解。",
+        "key_vocab": [
+          {
+            "en": "overwhelming demand",
+            "ja": "圧倒的な需要・応募",
+            "pos": "名詞"
+          },
+          {
+            "en": "first-come, first-served",
+            "ja": "先着順の",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are planning a weekend hike in a national wildlife reserve where gray wolves have recently been reintroduced. You want to hike the Ridge Loop Trail with your pet dog on Sunday morning.",
+        "situation_ja": "あなたは最近ハイイロオオカミが再導入された国立野生生物保護区で週末のハイキングを計画しています。日曜日の朝に飼い犬を連れてリッジ・ループ・トレイルを歩きたいと考えています。",
+        "question": "What does the ranger's announcement tell you about your plan?",
+        "question_ja": "レンジャーのアナウンスはあなたの計画について何を伝えていますか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to Pinecrest Wildlife Reserve's weekend trail update. Spring wolf denning season has begun, so seasonal protection rules are now in effect through June thirtieth. The Ridge Loop Trail remains open to foot hikers between seven a.m. and five p.m., provided visitors stay strictly on marked paths. However, to prevent territorial encounters with wolf packs, all domestic pets—even on leashes—are temporarily prohibited on the Ridge Loop and Valley Creek trails. Visitors bringing dogs are welcome to use the Lakeside Meadow Path near the visitor center, where water stations and shaded picnic benches are available.",
+        "announcement_ja": "パインクレスト野生生物保護区の週末トレイル情報へようこそ。春のオオカミの子育て期が始まったため、6月30日まで季節限定の保護規則が適用されています。リッジ・ループ・トレイルは標識のある歩道から外れない限り、午前7時から午後5時まで徒歩ハイカーに開放されています。しかし、オオカミの群れとの縄張り争いを防ぐため、リードを付けていてもすべての飼いペットはリッジ・ループおよびバレー・クリークの両トレイルで一時的に立ち入り禁止となっています。犬連れの方はビジターセンター近くのレイクサイド・メドウ・パスをご利用いただけます。そちらには給水所や日陰のピクニックベンチもございます。",
+        "choices": [
+          "You may walk the Ridge Loop Trail with your dog as long as it stays on a leash.",
+          "The Ridge Loop Trail is completely closed to all visitors until June 30.",
+          "Dogs are allowed on the Ridge Loop Trail only before 7:00 a.m.",
+          "You must use the Lakeside Meadow Path instead if you bring your dog."
+        ],
+        "choices_ja": [
+          "リードを付けていれば犬と一緒にリッジ・ループ・トレイルを歩ける。",
+          "リッジ・ループ・トレイルは6月30日まで全来園者に対して完全閉鎖されている。",
+          "犬は午前7時前であればリッジ・ループ・トレイルへの立ち入りが許可されている。",
+          "犬を連れて行く場合は代わりにレイクサイド・メドウ・パスを使わなければならない。"
+        ],
+        "answer": 4,
+        "explanation": "リッジ・ループ・トレイルはリード付きでもペット一時禁止（temporarily prohibited）で、犬連れはレイクサイド・メドウ・パス（Lakeside Meadow Path）を利用するよう案内されている。選択肢4が正解。",
+        "key_vocab": [
+          {
+            "en": "territorial",
+            "ja": "縄張り意識の、領土の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "domestic pet",
+            "ja": "飼いペット",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You ordered a refurbished laptop from an eco-electronics online store, and the package arrived today with a cracked charging adapter. You want a free replacement adapter sent as quickly as possible without returning the laptop itself.",
+        "situation_ja": "あなたは環境配慮型家電オンラインショップで再生ノートパソコンを注文しましたが、今日届いた荷物の充電アダプターにひびが入っていました。パソコン本体は返品せず、できるだけ早く無料の交換用アダプターを送ってもらいたいと考えています。",
+        "question": "What should you do next according to the recorded message?",
+        "question_ja": "自動音声メッセージによると、あなたは次に何をすべきですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for contacting GreenLoop Electronics Customer Care. If you are returning an entire device for a refund, please press one to generate a prepaid shipping label. For damaged accessories such as cables, keyboards, or power adapters, you do not need to mail back the computer or the broken part. Instead, log in to your account portal on our website, upload a clear photograph of the damaged accessory alongside your order number, and select 'Express Accessory Replacement.' Requests submitted before four p.m. on weekdays ship the same evening at no extra charge. To speak with a technical specialist about software issues, stay on the line.",
+        "announcement_ja": "グリーンループ・エレクトロニクスお客様窓口にお電話いただきありがとうございます。返金のために機器全体を返品される場合は、1番を押して着払い伝票を作成してください。ケーブル、キーボード、電源アダプターなどの破損付属品については、パソコン本体や壊れた部品を返送する必要はございません。代わりに当サイトのアカウント画面にログインし、注文番号と一緒に破損した付属品の鮮明な写真をアップロードして「付属品エクスプレス交換」を選択してください。平日午後4時までに申請されたご依頼は追加料金なしで当日夜に発送されます。ソフトウェアの問題について技術担当者と話す場合はこのままお待ちください。",
+        "choices": [
+          "Upload a photo of the broken adapter and your order number on the account portal.",
+          "Stay on the line to request an adapter replacement from a technical specialist.",
+          "Press one to print a prepaid shipping label and mail back the cracked adapter.",
+          "Send the entire refurbished laptop back before 4:00 p.m. for a same-day exchange."
+        ],
+        "choices_ja": [
+          "アカウント画面に壊れたアダプターの写真と注文番号をアップロードする。",
+          "そのまま電話を切らずに技術担当者へアダプター交換を依頼する。",
+          "1番を押して着払い伝票を印刷し、ひび割れたアダプターを返送する。",
+          "当日交換のため午後4時前に再生ノートパソコン本体ごと返送する。"
+        ],
+        "answer": 1,
+        "explanation": "電源アダプターなどの破損付属品（damaged accessories）は返送不要で、ウェブサイトのアカウント画面から注文番号と破損部品の写真をアップロードし「Express Accessory Replacement」を選ぶよう案内されている。選択肢1が正解。",
+        "key_vocab": [
+          {
+            "en": "refurbished",
+            "ja": "整備済みの、再生された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "prepaid",
+            "ja": "料金前払いの、着払いの",
+            "pos": "形容詞"
+          }
+        ]
+      }
+    ]
+  }
+}

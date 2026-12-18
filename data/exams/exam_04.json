@@ -1,0 +1,2345 @@
+{
+  "exam_id": "exam_04",
+  "exam_number": 4,
+  "title": "第4回 大学中級レベル英語 模擬試験",
+  "theme_tag": "行動経済学とナッジ・自動運転と法整備・伝統工芸のデジタル化・睡眠と記憶定着",
+  "difficulty": "標準",
+  "estimated_time": {
+    "written_minutes": 90,
+    "listening_minutes": 29
+  },
+  "reading": {
+    "part1": [
+      {
+        "number": 1,
+        "category": "vocab_verb",
+        "prompt": "Municipal transport regulators published independent crash-avoidance test data to (   ) public confidence in driverless neighborhood shuttle buses.",
+        "choices": [
+          "bolster",
+          "confiscate",
+          "dwindle",
+          "reprimand"
+        ],
+        "answer": 1,
+        "translation": "自治体の交通規制当局は、自動運転の地域シャトルバスに対する市民の信頼を強化するため、独立した衝突回避試験データを公表した。",
+        "explanation": "bolster は「（信頼・士気・経済などを）強化する、下支えする」。bolster public confidence（市民の信頼を高める）は報道・政策文の定番コロケーション。confiscate（没収する）、dwindle（減少する）、reprimand（叱責する）は不適。",
+        "key_vocab": [
+          {
+            "en": "bolster",
+            "ja": "強化する、下支えする",
+            "pos": "動詞"
+          },
+          {
+            "en": "crash-avoidance",
+            "ja": "衝突回避の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "category": "vocab_verb",
+        "prompt": "Sleep researchers confirmed that checking bright smartphone screens immediately before bedtime can (   ) the brain's natural release of melatonin.",
+        "choices": [
+          "commend",
+          "reimburse",
+          "rectify",
+          "impede"
+        ],
+        "answer": 4,
+        "translation": "睡眠研究者たちは、就寝直前に明るいスマートフォン画面を見ることは脳の自然なメラトニン分泌を妨げる可能性があることを確認した。",
+        "explanation": "impede は「（進行・分泌・成長などを）妨げる、阻害する」。強い光が睡眠ホルモン分泌を邪魔する文脈に最適。commend（称賛する）、rectify（是正する）、reimburse（払い戻す）は不適。",
+        "key_vocab": [
+          {
+            "en": "impede",
+            "ja": "妨げる、阻害する",
+            "pos": "動詞"
+          },
+          {
+            "en": "melatonin",
+            "ja": "メラトニン（睡眠ホルモン）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "category": "vocab_verb",
+        "prompt": "During slow-wave deep sleep, neural circuits replay daytime experiences repeatedly to (   ) fragile short-term impressions into durable long-term memories.",
+        "choices": [
+          "repudiate",
+          "fragment",
+          "consolidate",
+          "interrogate"
+        ],
+        "answer": 3,
+        "translation": "徐波深睡眠の間、神経回路は日中の経験を繰り返し再生し、壊れやすい短期的な印象を強固な長期記憶へと定着（統合）させる。",
+        "explanation": "consolidate は「（記憶・知識・地位・組織などを）強固にする、定着させる、統合する」。memory consolidation（記憶定着）は神経科学の重要用語。repudiate（拒絶する）、fragment（粉砕する）、interrogate（尋問する）は不適。",
+        "key_vocab": [
+          {
+            "en": "consolidate",
+            "ja": "定着させる、強固にする、統合する",
+            "pos": "動詞"
+          },
+          {
+            "en": "slow-wave sleep",
+            "ja": "徐波睡眠（深いノンレム睡眠）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "category": "vocab_verb",
+        "prompt": "The updated national road-traffic statute will (   ) that every autonomous commercial vehicle carry an encrypted event-data recorder.",
+        "choices": [
+          "fluctuate",
+          "speculate",
+          "alienate",
+          "stipulate"
+        ],
+        "answer": 4,
+        "translation": "改正された国の道路交通法は、すべての自動運転商業車両に暗号化されたイベントデータレコーダーの搭載を規定（義務づけ）する予定だ。",
+        "explanation": "stipulate は「（法律・契約・規則が条件を）明記する、規定する」。法律が搭載義務を定める文脈に完璧に一致する。fluctuate（変動する）、speculate（推測する）、alienate（疎外する）は不適。",
+        "key_vocab": [
+          {
+            "en": "stipulate",
+            "ja": "規定する、明記する",
+            "pos": "動詞"
+          },
+          {
+            "en": "encrypted",
+            "ja": "暗号化された",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "vocab_verb",
+        "prompt": "Subtle changes in how utility bills compare a household's electricity use with neighborhood averages consistently (   ) voluntary energy-saving habits.",
+        "choices": [
+          "prosecute",
+          "dismantle",
+          "forfeit",
+          "elicit"
+        ],
+        "answer": 4,
+        "translation": "公共料金請求書において世帯の電力使用量を近隣平均とどう比較提示するかをわずかに変えるだけで、自発的な節電習慣が一貫して引き出される。",
+        "explanation": "elicit は「（反応・回答・行動・感情などを）引き出す」。ナッジ施策が望ましい行動を引き出す文脈に最適。dismantle（解体する）、forfeit（喪失する）、prosecute（起訴する）は不適。",
+        "key_vocab": [
+          {
+            "en": "elicit",
+            "ja": "引き出す、誘発する",
+            "pos": "動詞"
+          },
+          {
+            "en": "voluntary",
+            "ja": "自発的な、任意の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "vocab_noun",
+        "prompt": "Insurance actuaries are drafting new policies to clarify whether civil (   ) rests with the carmaker or the passenger if self-driving software misreads a traffic sign.",
+        "choices": [
+          "serenity",
+          "eloquence",
+          "gratitude",
+          "liability"
+        ],
+        "answer": 4,
+        "translation": "保険数理士たちは、自動運転ソフトが交通標識を誤認した場合に民事上の法的責任が自動車メーカーと乗客のどちらにあるのかを明確にする新約款を起草している。",
+        "explanation": "liability は「法的責任、賠償責任、負債」。civil liability（民事責任）は自動運転法整備の中核用語。serenity（静穏）、gratitude（感謝）、eloquence（雄弁）は不適。",
+        "key_vocab": [
+          {
+            "en": "liability",
+            "ja": "法的責任、賠償責任",
+            "pos": "名詞"
+          },
+          {
+            "en": "actuary",
+            "ja": "保険数理士、アクチュアリー",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "vocab_noun",
+        "prompt": "Behavioral economists explain that many workers delay joining retirement savings plans not out of careful calculation, but because of everyday mental (   ).",
+        "choices": [
+          "solidarity",
+          "prosperity",
+          "inertia",
+          "authenticity"
+        ],
+        "answer": 3,
+        "translation": "行動経済学者たちは、多くの労働者が退職貯蓄制度への加入を先延ばしにするのは慎重な計算のせいではなく、日常的な心理的惰性（現状維持の慣性）のためだと説明している。",
+        "explanation": "inertia は「惰性、現状維持の傾向、慣性」。行動経済学でデフォルト設定が強力に働く理由として頻出する名詞。solidarity（連帯）、prosperity（繁栄）、authenticity（真正性）は不適。",
+        "key_vocab": [
+          {
+            "en": "inertia",
+            "ja": "惰性、慣性、無気力",
+            "pos": "名詞"
+          },
+          {
+            "en": "calculation",
+            "ja": "計算、打算",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "vocab_noun",
+        "prompt": "To certify autonomous highway pilots, safety agencies set a strict (   ) requiring software to outperform experienced human drivers in adverse weather.",
+        "choices": [
+          "metaphor",
+          "handicap",
+          "nostalgia",
+          "benchmark"
+        ],
+        "answer": 4,
+        "translation": "高速道路向け自動運転システムを認証するため、安全当局は悪天候下で熟練人間の運転手を上回る性能を要求する厳格な評価基準を設定した。",
+        "explanation": "benchmark は「評価基準、指標、ベンチマーク」。認証のための厳格な性能基準を表すのに最適。metaphor（比喩）、handicap（不利）、nostalgia（郷愁）は不適。",
+        "key_vocab": [
+          {
+            "en": "benchmark",
+            "ja": "評価基準、ベンチマーク",
+            "pos": "名詞"
+          },
+          {
+            "en": "adverse",
+            "ja": "悪条件の、不利な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "vocab_noun",
+        "prompt": "Combining century-old kimono weaving techniques with 3D motion-capture archiving has established a new (   ) for preserving intangible craft heritage.",
+        "choices": [
+          "paradigm",
+          "dividend",
+          "symptom",
+          "verdict"
+        ],
+        "answer": 1,
+        "translation": "1世紀にわたる着物織りの技法と3Dモーションキャプチャによる記録保存を組み合わせたことは、無形工芸遺産を守る新たな枠組み（パラダイム）を確立した。",
+        "explanation": "paradigm は「理論的枠組み、規範、パラダイム」。新旧融合による保存の新しいモデルを示す学術語。dividend（配当）、symptom（症状）、verdict（評決）は不適。",
+        "key_vocab": [
+          {
+            "en": "paradigm",
+            "ja": "枠組み、パラダイム、模範",
+            "pos": "名詞"
+          },
+          {
+            "en": "intangible",
+            "ja": "無形の、形のない",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "vocab_noun",
+        "prompt": "Traffic engineers found that painting three-dimensional optical illusions before school crosswalks acts as an effective visual (   ) against speeding.",
+        "choices": [
+          "catalyst",
+          "deterrent",
+          "compliment",
+          "monopoly"
+        ],
+        "answer": 2,
+        "translation": "交通技術者たちは、学校前の横断歩道の手前に立体的な目の錯覚ペイントを描くことが、スピード違反に対する効果的な視覚的抑止力として機能することを発見した。",
+        "explanation": "deterrent は「抑止力、妨げるもの」。act as a deterrent against ...（〜に対する抑止力として働く）は定番表現。catalyst（触媒・促進剤）は逆方向、compliment（賛辞）、monopoly（独占）は不適。",
+        "key_vocab": [
+          {
+            "en": "deterrent",
+            "ja": "抑止力、思いとどまらせるもの",
+            "pos": "名詞"
+          },
+          {
+            "en": "optical illusion",
+            "ja": "目の錯覚、錯視",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "vocab_adj_adv",
+        "prompt": "Neuroscientists emphasize that chronically sleep-deprived medical interns are far more (   ) to attention lapses and diagnostic errors during night shifts.",
+        "choices": [
+          "oblivious",
+          "courteous",
+          "susceptible",
+          "lavish"
+        ],
+        "answer": 3,
+        "translation": "神経科学者たちは、慢性的に睡眠不足の研修医は夜勤中に注意力の途切れや診断ミスに陥りやすいことを強調している。",
+        "explanation": "be susceptible to ... は「〜の影響を受けやすい、〜に陥りやすい」。睡眠不足でエラーを起こしやすい文脈にぴったり。oblivious（気づいていない）、courteous（礼儀正しい）、lavish（豪華な）は不適。",
+        "key_vocab": [
+          {
+            "en": "susceptible",
+            "ja": "影響を受けやすい、陥りやすい",
+            "pos": "形容詞"
+          },
+          {
+            "en": "sleep-deprived",
+            "ja": "睡眠不足の",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "vocab_adj_adv",
+        "prompt": "Because only three master bell-founders remain in the prefecture, cultural historians say it is (   ) to record their casting techniques this year.",
+        "choices": [
+          "trivial",
+          "redundant",
+          "whimsical",
+          "imperative"
+        ],
+        "answer": 4,
+        "translation": "その県には熟練の梵鐘鋳造職人が3人しか残っていないため、文化史家たちは今年中に彼らの鋳造技法を記録することが極めて重要（喫緊）であると述べている。",
+        "explanation": "imperative は「極めて重要な、必須の、緊急を要する」。It is imperative to do ... はフォーマルな英語の頻出構文。trivial（些細な）、redundant（冗長な）、whimsical（気まぐれな）は不適。",
+        "key_vocab": [
+          {
+            "en": "imperative",
+            "ja": "極めて重要な、喫緊の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "casting",
+            "ja": "鋳造",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "vocab_adj_adv",
+        "prompt": "Students who study steadily across two weeks retain vocabulary far better than peers whose review sessions are brief and (   ).",
+        "choices": [
+          "sporadic",
+          "unanimous",
+          "lucrative",
+          "plausible"
+        ],
+        "answer": 1,
+        "translation": "2週間にわたって着実に勉強する学生は、復習が短時間で散発的（不規則）な仲間よりもはるかに良く語彙を保持する。",
+        "explanation": "sporadic は「散発的な、不規則に時折起きる」。steadily（着実に）と対比される文脈に最適。unanimous（満場一致の）、lucrative（儲かる）、plausible（もっともらしい）は不適。",
+        "key_vocab": [
+          {
+            "en": "sporadic",
+            "ja": "散発的な、時折の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "retain",
+            "ja": "（記憶・知識などを）保持する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "vocab_adj_adv",
+        "prompt": "Behavioral scientists caution that nudges are not (   ) ethical; the same choice architecture that promotes healthy lunches can also push impulse spending.",
+        "choices": [
+          "fondly",
+          "inherently",
+          "abruptly",
+          "leniently"
+        ],
+        "answer": 2,
+        "translation": "行動科学者たちは、ナッジは本質的に倫理的なわけではないと警告している。健康的な昼食を促す同じ選択アーキテクチャが衝動買いを煽ることもできるからだ。",
+        "explanation": "inherently は「本質的に、本来備わって」。道具自体は善でも悪でもなく本質的に倫理的とは限らないという学術的論点に最適。fondly（愛情を込めて）、abruptly（突然に）、leniently（寛大に）は不適。",
+        "key_vocab": [
+          {
+            "en": "inherently",
+            "ja": "本質的に、生来",
+            "pos": "副詞"
+          },
+          {
+            "en": "choice architecture",
+            "ja": "選択アーキテクチャ（選択肢の設計）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "vocab_adj_adv",
+        "prompt": "Under the new comparative-fault traffic framework, financial damages are divided (   ) among parties according to each side's share of responsibility.",
+        "choices": [
+          "vaguely",
+          "recklessly",
+          "proportionally",
+          "ironically"
+        ],
+        "answer": 3,
+        "translation": "新しい過失相殺型の交通法枠組みのもとでは、損害賠償額は各当事者の責任割合に応じて比例的に配分される。",
+        "explanation": "proportionally は「比例して、割合に応じて」。according to each side's share of responsibility（各当事者の責任割合に応じて）と完璧に一致する。vaguely（漠然と）、recklessly（無謀に）、ironically（皮肉にも）は不適。",
+        "key_vocab": [
+          {
+            "en": "proportionally",
+            "ja": "比例的に、割合に応じて",
+            "pos": "副詞"
+          },
+          {
+            "en": "damages",
+            "ja": "損害賠償金",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "idiom",
+        "prompt": "Every autonomous taxi fleet licensed in the municipality must (   ) strict cybersecurity protocols and report software incidents within twenty-four hours.",
+        "choices": [
+          "gloss over",
+          "fall back on",
+          "break away from",
+          "adhere to"
+        ],
+        "answer": 4,
+        "translation": "その自治体で営業許可を受けたすべての自動運転タクシー事業者は、厳格なサイバーセキュリティ手順を遵守し、24時間以内にソフトウェア異常を報告しなければならない。",
+        "explanation": "adhere to ... は「（規則・指針・手順など）を厳格に守る、遵守する」。adhere to strict protocols はビジネス・法律の定番表現。gloss over（ごまかす）、fall back on（〜に頼る）、break away from（離脱する）は不適。",
+        "key_vocab": [
+          {
+            "en": "adhere to",
+            "ja": "〜を遵守する、忠実に守る",
+            "pos": "句動詞"
+          },
+          {
+            "en": "fleet",
+            "ja": "保有車両群、運行車両団",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "idiom",
+        "prompt": "Under the company's automatic pension policy, new hires are enrolled by default, though anyone may freely (   ) the program with a single click.",
+        "choices": [
+          "opt out of",
+          "capitalize on",
+          "put up with",
+          "catch up with"
+        ],
+        "answer": 1,
+        "translation": "その企業の自動加入年金制度では新入社員は初期設定で登録されるが、誰でもワンクリックで自由に制度から離脱（不参加選択）できる。",
+        "explanation": "opt out of ... は「〜から脱退する、不参加を選ぶ」。enrolled by default（初期設定で登録）と対になる行動経済学・政策の必須熟語。capitalize on（〜を活用する）、put up with（我慢する）、catch up with（追いつく）は不適。",
+        "key_vocab": [
+          {
+            "en": "opt out of",
+            "ja": "〜から脱退する、不参加を選ぶ",
+            "pos": "熟語"
+          },
+          {
+            "en": "by default",
+            "ja": "初期設定で、自動的に",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "idiom",
+        "prompt": "Curators noted that the commercial survival of rural lacquerware workshops may ultimately (   ) connecting master artisans directly with international collectors online.",
+        "choices": [
+          "ward off",
+          "hinge on",
+          "brush up on",
+          "give in to"
+        ],
+        "answer": 2,
+        "translation": "学芸員たちは、地方の漆器工房が商業的に生き残れるかどうかは、最終的には熟練職人と海外の収集家をオンラインで直接結びつけられるかにかかっていると指摘した。",
+        "explanation": "hinge on ... は「〜次第である、〜にかかっている」。工房存続の成否を左右する鍵を示す文脈に最適。ward off（かわす・防ぐ）、brush up on（磨き直す）、give in to（屈する）は不適。",
+        "key_vocab": [
+          {
+            "en": "hinge on",
+            "ja": "〜次第である、〜にかかっている",
+            "pos": "句動詞"
+          },
+          {
+            "en": "lacquerware",
+            "ja": "漆器",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "2A",
+        "title": "Behavioral Economics and the Power of Gentle Nudges",
+        "paragraphs": [
+          "Traditional economic theory long assumed that human beings behave as thoroughly rational decision-makers who weigh every cost, probability, and long-term benefit before acting. Whenever citizens failed to save for retirement, missed medical checkups, or wasted household electricity, policymakers traditionally responded either with strict legal mandates or with lengthy informational brochures. Beginning in the late twentieth century, however, behavioral economists demonstrated that real people rely heavily on mental shortcuts, emotional habits, and the exact way choices are presented on a page or screen. Out of this research emerged 'nudge theory'—the practice of redesigning everyday environments to steer people toward better choices while ( 19 ).",
+          "Over the past fifteen years, national and municipal governments around the world have established specialized behavioral-insights teams to test low-cost nudges through rigorous field trials. Some of the most striking successes involved remarkably simple adjustments. Rearranging school cafeterias so fresh fruit sits at eye level before sugary snacks increased healthy selections without banning desserts. Similarly, replacing standard overdue tax letters with concise reminders noting that 'nine out of ten residents in your town pay on time' lifted on-time payments substantially by tapping into ( 20 ).",
+          "Yet recent meta-analyses have tempered early enthusiasm by showing that nudges are neither magic wands nor universally benign. While changing default settings—such as automatic retirement enrollment—can yield large, lasting shifts, small wording tweaks often produce modest effects that fade once novelty wears off. Critics also warn against 'sludge' and 'dark patterns': commercial websites using identical psychological insights to bury subscription cancel buttons or pre-check expensive add-ons. Responsible governance therefore requires transparent oversight of public nudges alongside stronger regulation of ( 21 )."
+        ],
+        "paragraph_translations": [
+          "伝統的な経済理論は長らく、人間は行動する前にあらゆる費用・確率・長期的利益を比較衡量する徹底的に合理的な意思決定者として振る舞うと想定してきた。市民が老後資金を貯めなかったり、健康診断を受け忘れたり、家庭の電力を浪費したりすると、政策立案者は従来、厳格な法的義務か長々とした啓発パンフレットかのいずれかで対応してきた。しかし20世紀後半以降、行動経済学者たちは、現実の人間が思考の近道や感情的習慣、そして紙面や画面上での選択肢の提示のされ方に大きく左右されることを実証した。この研究から生まれたのが「ナッジ理論」――選択の自由を完全に保ったまま人々をより良い選択へそっと導くよう日常環境を再設計する手法――である。",
+          "過去15年間で、世界各国の政府や自治体は、厳密な現地実証実験を通じて低コストのナッジを検証する専門の行動インサイト・チームを設立してきた。最も印象的な成功例のいくつかは驚くほど単純な工夫によるものだった。学校の食堂で甘いスナックより手前の目の高さに新鮮な果物を並べ替えるだけで、デザートを禁止することなく健康的な選択が増えた。同様に、従来の納税督促状を「あなたの町の住民の10人中9人は期限内に納付しています」という簡潔な通知に差し替えたところ、社会的規範に従おうとする人間の強い傾向に働きかけることで期限内納付が大幅に向上した。",
+          "もっとも、近年のメタ分析は、ナッジが魔法の杖でも無条件に無害なわけでもないことを示し、初期の熱狂に冷静な視点をもたらしている。自動退職金加入のような初期設定変更は大きく持続的な変化を生む一方、文言の小さな工夫は目新しさが薄れると効果が弱まることが多い。批判派は「スラッジ」や「ダークパターン」――定期購読の解約ボタンを隠したり高額オプションに事前チェックを入れたりするため同じ心理学的知見を使う商業サイト――にも警鐘を鳴らしている。したがって責任ある統治には、公的ナッジの透明な監督と並行して、消費者を欺く商業的な選択操作に対するより強力な規制が求められる。"
+        ],
+        "questions": [
+          {
+            "number": 19,
+            "choices": [
+              "preserving individuals' complete freedom to choose otherwise",
+              "imposing heavy financial fines on non-compliant households",
+              "eliminating all consumer goods from public supermarkets",
+              "requiring citizens to pass economics exams before voting"
+            ],
+            "choices_ja": [
+              "個人が別の選択をする完全な自由を保ちながら",
+              "従わない世帯に重い罰金を科しながら",
+              "公共スーパーからあらゆる消費財を排除しながら",
+              "市民に投票前の経済学試験合格を義務づけながら"
+            ],
+            "answer": 1,
+            "explanation": "ナッジ（nudge）の核心的定義は、禁止や罰金を用いず「別の選択をする自由を完全に保ちつつ（preserving freedom to choose otherwise）」望ましい行動へ誘導することである（1）。第2段落の without banning desserts とも呼応する。",
+            "key_vocab": [
+              {
+                "en": "mental shortcut",
+                "ja": "思考の近道、ヒューリスティック",
+                "pos": "名詞"
+              },
+              {
+                "en": "mandate",
+                "ja": "法的命令、義務づけ",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "choices": [
+              "taxpayers' fear of sudden municipal electricity blackouts",
+              "people's natural inclination to follow local social norms",
+              "consumers' desire for larger discounts on cafeteria fruit",
+              "accountants' preference for lengthy printed brochures"
+            ],
+            "choices_ja": [
+              "自治体の突発的停電に対する納税者の恐怖",
+              "地域の社会的規範に従おうとする人々の自然な傾向",
+              "食堂の果物に対する大幅割引への消費者欲求",
+              "長文の印刷パンフレットを好む会計士の志向"
+            ],
+            "answer": 2,
+            "explanation": "「町の10人中9人が期限内に払っている（nine out of ten residents pay on time）」と伝える手法は、周囲の多数派の行動・社会規範（social norms）に従う人間の心理を活用したものである（2）。",
+            "key_vocab": [
+              {
+                "en": "tap into",
+                "ja": "〜を活用する、〜に働きかける",
+                "pos": "句動詞"
+              },
+              {
+                "en": "overdue",
+                "ja": "期限を過ぎた、延滞の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 21,
+            "choices": [
+              "voluntary retirement funds offered by public universities",
+              "traditional school nutrition posters displayed in hallways",
+              "deceptive commercial choice designs that manipulate buyers",
+              "statistical field trials conducted by municipal health teams"
+            ],
+            "choices_ja": [
+              "公立大学が提供する任意の退職年金基金",
+              "廊下に掲示される従来の学校栄養ポスター",
+              "購入者を操る欺瞞的な商業的選択設計",
+              "自治体保健チームが実施する統計的現地実験"
+            ],
+            "answer": 3,
+            "explanation": "直前の文で商業サイトによる「スラッジ」「ダークパターン」（解約隠しや高額オプション事前チェック）への懸念が述べられているため、「購入者を操る欺瞞的な商業的選択設計」（3）の規制強化が論理的に続く。",
+            "key_vocab": [
+              {
+                "en": "temper",
+                "ja": "和らげる、冷静にさせる",
+                "pos": "動詞"
+              },
+              {
+                "en": "benign",
+                "ja": "無害な、善意の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "2B",
+        "title": "Preserving Master Craftsmanship Through Digital Archives",
+        "paragraphs": [
+          "Across rural regions of Japan, Italy, and Peru, centuries-old artisanal traditions—from hand-forged cutlery and natural-indigo dyeing to intricate wooden joinery—face an acute demographic crisis. Because mastering such disciplines often demands a decade of quiet apprenticeship with modest starting pay, fewer young people are entering family workshops, leaving many rare techniques carried by only a handful of aging artisans. Historically, museums attempted to safeguard heritage crafts by photographing finished vases or textiles and collecting written interviews. Yet curators soon recognized that static museum displays capture the final object while missing ( 22 ).",
+          "To bridge that gap, cultural heritage institutes and robotics labs have teamed up to record intangible 'tacit knowledge' using high-speed digital sensing. During studio sessions, master potters, lacquer painters, and weavers wear lightweight optical motion-capture markers and pressure-sensitive fingertip gloves while working normally. Synchronized cameras record brush angles, wrist torque, and kiln-tending rhythms at hundreds of frames per second, translating fluid human intuition into searchable three-dimensional datasets. Apprentices can later put on mixed-reality headsets that overlay a master artisan's exact hand trajectory onto their own workbench, allowing trainees to ( 23 ).",
+          "Digital preservation is also opening fresh economic lifelines for small workshops far from major tourist corridors. By scanning authentic motifs and historical pattern books into verified digital provenance registries, craft cooperatives can combat cheap mass-produced imitations while licensing authorized designs to global architects and interior studios. Still, veteran artisans emphasize that sensors and virtual headsets can never fully substitute for human mentorship: clay moisture changes with every rainy morning, and wood grain varies from tree to tree. Used wisely, digital tools function best not as replacements for living hands, but as bridges that help a new generation ( 24 )."
+        ],
+        "paragraph_translations": [
+          "日本、イタリア、ペルーの地方各地では、手打ち刃物や天然藍染めから精巧な木組み細工に至るまで、何世紀も続く職人技の伝統が深刻な担い手不足の危機に直面している。こうした技の習得には初任給の低い静かな修業が10年近く必要なことが多いため、家業の工房に入る若者が減り、多くの希少技法がごく少数の高齢職人のみに委ねられている。歴史的に博物館は、完成した花瓶や織物を写真撮影し書面インタビューを集めることで伝統工芸を守ろうとしてきた。しかし学芸員たちはほどなく、静的な博物館展示は完成品こそ捉えるものの、「熟練職人の手の動き・力加減・繊細な制作過程」を取りこぼしていることに気づいた。",
+          "その溝を埋めるため、文化遺産研究所とロボット工学研究室が連携し、高速デジタルセンシングを用いて無形の「暗黙知」を記録し始めている。工房での計測では、熟練の陶芸家・漆塗り職人・織り手が、軽量な光学式モーションキャプチャ用マーカーと感圧式指先手袋を装着して普段通りに作業する。同期カメラが筆の角度や手首の回転力、窯焚きのリズムを毎秒数百フレームで記録し、滑らかな人間の直感を検索可能な3次元データセットへ変換する。見習いたちは後から複合現実ヘッドセットを装着して熟練職人の正確な手の軌道を自分の作業台へ重ね合わせ、リアルタイムの視覚的手本を頼りに複雑な所作を繰り返し練習できる。",
+          "デジタル保存はまた、主要観光ルートから遠く離れた小規模工房に新たな経済的生命線を開いている。真正な文様や歴史的図案帳を検証済みのデジタル来歴登録簿へスキャンすることで、工芸協同組合は安価な大量生産模倣品に対抗しつつ、世界中の建築家や内装スタジオへ正規デザインのライセンス供与を行える。もっとも熟練職人たちは、センサーや仮想ヘッドセットが人間の師弟関係に完全に取って代わることは決してないと強調する。粘土の湿度は雨の朝ごとに変わり、木目は一本ごとに異なるからだ。賢明に使われれば、デジタルツールは生きた手の代替ではなく、次世代が古代の工芸を学び直し現代市場へ適応させる架け橋として最もよく機能する。"
+        ],
+        "questions": [
+          {
+            "number": 22,
+            "choices": [
+              "the subtle hand movements and physical process behind creation",
+              "the exact retail prices charged in eighteenth-century markets",
+              "the chemical formulas used in modern industrial plastics",
+              "the legal copyright rules governing international museum cafes"
+            ],
+            "choices_ja": [
+              "制作の背後にある繊細な手の動きと身体的プロセス",
+              "18世紀の市場で請求された正確な小売価格",
+              "現代の工業用プラスチックに使われる化学式",
+              "国際的なミュージアムカフェを規定する著作権法規"
+            ],
+            "answer": 1,
+            "explanation": "第1段落は静的な展示が完成品（final object）しか残せない限界を述べ、第2段落でモーションキャプチャや感圧手袋により筆の角度や手首の力を記録する話へ続く。よって（1）が完璧につながる。",
+            "key_vocab": [
+              {
+                "en": "tacit knowledge",
+                "ja": "暗黙知",
+                "pos": "名詞"
+              },
+              {
+                "en": "apprenticeship",
+                "ja": "見習い期間、徒弟修業",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 23,
+            "choices": [
+              "manufacture wooden furniture automatically without touching tools",
+              "practice complex motions repeatedly with real-time visual guidance",
+              "replace kiln-fired ceramics with lightweight plastic replicas",
+              "avoid visiting rural workshops during humid rainy seasons"
+            ],
+            "choices_ja": [
+              "道具に触れずに木製家具を自動製造すること",
+              "リアルタイムの視覚的手本を得て複雑な所作を繰り返し練習すること",
+              "窯焼き陶器を軽量プラスチック複製品に置き換えること",
+              "湿気の多い梅雨時に地方の工房を訪れるのを避けること"
+            ],
+            "answer": 2,
+            "explanation": "複合現実ヘッドセットで熟練職人の正確な手の軌道（exact hand trajectory）を自分の作業台に重ねることで、見習いがリアルタイムの視覚ガイドを見ながら複雑な動きを練習できる（2）。",
+            "key_vocab": [
+              {
+                "en": "overlay",
+                "ja": "重ね合わせる、重畳表示する",
+                "pos": "動詞"
+              },
+              {
+                "en": "torque",
+                "ja": "回転力、トルク",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "choices": [
+              "abandon handmade wooden joinery for faster factory assembly",
+              "keep historical pattern books hidden from foreign architects",
+              "restrict traditional craft sales strictly to local museum shops",
+              "master ancestral skills and sustain them in contemporary markets"
+            ],
+            "choices_ja": [
+              "より速い工場組立のために手作業の木組みを放棄すること",
+              "歴史的な図案帳を海外の建築家から隠しておくこと",
+              "伝統工芸の販売を地元ミュージアムショップのみに制限すること",
+              "先祖伝来の技を習得し現代市場で存続させること"
+            ],
+            "answer": 4,
+            "explanation": "第2段落の技能習得支援と第3段落の現代市場での経済的自立（海外建築家へのライセンス等）の双方を統合して結ぶ（4）が最も自然。",
+            "key_vocab": [
+              {
+                "en": "provenance",
+                "ja": "来歴、出所証明",
+                "pos": "名詞"
+              },
+              {
+                "en": "lifeline",
+                "ja": "生命線、命綱",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "label": "3A",
+        "format": "article",
+        "title": "The Night Shift of the Brain: How Sleep Consolidates Memory",
+        "paragraphs": [
+          "For generations, ambitious university students and hard-driving professionals treated sleep as unproductive downtime—an inconvenient biological pause that could safely be trimmed to squeeze in extra hours of late-night studying or spreadsheet revisions. Over the past three decades, however, cognitive neuroscience has overturned that assumption completely. Far from switching off when our eyelids close, the sleeping brain launches a highly orchestrated biochemical maintenance program essential for transforming fragile daytime experiences into lasting knowledge, motor skills, and emotional equilibrium.",
+          "Human sleep unfolds in repeating ninety-minute cycles alternating primarily between non-rapid eye movement (non-REM) sleep and rapid eye movement (REM) sleep, with each stage performing distinct cognitive work. During early-night deep non-REM sleep—characterized by slow, synchronized electrical waves sweeping across the cortex—the brain conducts what researchers call 'systems consolidation.' Newly learned facts, vocabulary terms, and episodic memories initially stored in the hippocampus, a temporary short-term buffer, are replayed rapidly like compressed video clips and gradually transferred into the neocortex for durable long-term storage. Simultaneously, synapses carrying irrelevant daily clutter are pruned back so vital circuits remain sharp.",
+          "Later in the night, REM sleep—the phase most closely tied to vivid dreaming—takes a larger share of each ninety-minute cycle. While deep non-REM sleep stabilizes raw facts, neuroscientists find that REM sleep acts more like an integrative workshop, weaving newly consolidated memories together with older personal knowledge to uncover hidden patterns and creative solutions. In classic laboratory experiments, volunteers trained on complex mathematical puzzles or musical sequences performed dramatically better after a full night's rest than peers tested after an equivalent period of daytime wakefulness, often reporting sudden 'aha' insights the next morning.",
+          "Crucially, these two stages depend on one another in sequence: cutting sleep short from eight hours to five disproportionately robs the brain of its late-morning REM cycles, whereas irregular bedtimes disrupt early-night deep non-REM waves. Moreover, attempting to 'catch up' on weekends fails to recover missed learning from earlier in the week, because freshly encoded memories begin fading within twenty-four hours if not stabilized the very night they are acquired. Educational psychologists therefore argue that protecting consistent nightly rest is not a reward after studying—it is an integral half of the learning process itself."
+        ],
+        "paragraph_translations": [
+          "何世代にもわたり、意欲的な大学生や猛烈に働く専門職は睡眠を非生産的な休止時間――深夜の勉強や表計算の修正時間をひねり出すために安全に削れる厄介な生物学的停止時間――として扱ってきた。しかし過去30年間で、認知神経科学はその前提を完全に覆した。まぶたを閉じても電源が切れるどころか、眠る脳は壊れやすい日中の経験を永続的な知識や運動技能、感情的均衡へと変換するために不可欠な、高度に統制された生化学的メンテナンスプログラムを始動させるのである。",
+          "人間の睡眠は主にノンレム睡眠とレム睡眠が交互に訪れる90分周期の繰り返しで進み、各段階が異なる認知作業を担う。大脳皮質をゆっくりと同期した電気波が駆け巡る夜前半の深いノンレム睡眠では、研究者が「システム固定化」と呼ぶ処理が行われる。一時的な短期バッファである海馬に当初保存された新しい事実・語彙・エピソード記憶が、圧縮動画のように高速再生され、長期保存のため大脳新皮質へと徐々に転送されるのだ。同時に、無関係な日常の雑多情報を担うシナプスは刈り込まれ、重要な回路が鮮明に保たれる。",
+          "夜の後半になると、鮮明な夢と最も強く結びつくレム睡眠が各90分周期のより大きな割合を占める。深いノンレム睡眠が個別の事実を安定化させるのに対し、神経科学者たちはレム睡眠が統合ワークショップのように働き、新たに定着した記憶を古い個人的知識と織り合わせて隠れたパターンや創造的解決策を見出すことを明らかにしている。古典的な実験室研究では、複雑な数学パズルや音楽フレーズを練習した被験者は、同じ時間だけ日中起きていた仲間よりも一晩ぐっすり眠った後のほうが劇的に高い成績を示し、翌朝に突然のひらめきを報告することが多かった。",
+          "決定的に重要なことに、これら2段階は順序立って互いに依存している。睡眠を8時間から5時間へ削ると朝方のレム睡眠周期が不均衡に奪われ、不規則な就寝時刻は夜前半の深いノンレム波を乱す。さらに、週末の「寝だめ」では週前半の学習定着の取りこぼしを取り戻せない。新しく符号化された記憶は、獲得したまさにその夜に安定化されなければ24時間以内に薄れ始めるからだ。したがって教育心理学者たちは、毎晩の一貫した休息を守ることは勉強後のご褒美ではなく、学習プロセスそのものの不可欠な半分なのだと主張している。"
+        ],
+        "questions": [
+          {
+            "number": 25,
+            "question": "What happens during 'systems consolidation' in early-night deep non-REM sleep?",
+            "question_ja": "夜前半の深いノンレム睡眠中に行われる「システム固定化」では何が起きますか。",
+            "choices": [
+              "Vivid dreams merge older childhood memories with creative puzzles.",
+              "Recent memories are replayed and moved from temporary hippocampal storage to the neocortex.",
+              "The brain shuts down all electrical wave activity across the cortex.",
+              "Important vocabulary circuits are pruned away to clear room for music."
+            ],
+            "choices_ja": [
+              "鮮明な夢が幼少期の記憶と創造的パズルを融合させる。",
+              "新しい記憶が再生され、海馬の一時保管から大脳新皮質へ転送される。",
+              "脳が大脳皮質全体の電気波活動をすべて停止させる。",
+              "音楽の余地を作るため重要な語彙回路が刈り込まれる。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'Newly learned facts, vocabulary terms, and episodic memories initially stored in the hippocampus, a temporary short-term buffer, are replayed rapidly like compressed video clips and gradually transferred into the neocortex for durable long-term storage.'",
+            "explanation": "第2段落より、深いノンレム睡眠では海馬に一時保管された新記憶が高速再生され、長期保存のため大脳新皮質へ転送される（2）。",
+            "key_vocab": [
+              {
+                "en": "orchestrated",
+                "ja": "巧みに統制・編成された",
+                "pos": "形容詞"
+              },
+              {
+                "en": "prune back",
+                "ja": "刈り込む、不要部分を削る",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 26,
+            "question": "How does REM sleep's cognitive role differ from that of deep non-REM sleep?",
+            "question_ja": "レム睡眠の認知的役割は深いノンレム睡眠とどのように異なりますか。",
+            "choices": [
+              "REM sleep dominates the first hour after falling asleep.",
+              "REM sleep eliminates irrelevant daily clutter from short-term memory.",
+              "REM sleep connects new memories with prior knowledge to foster insights.",
+              "REM sleep primarily lowers physical heart rate without affecting learning."
+            ],
+            "choices_ja": [
+              "レム睡眠は入眠後の最初の1時間を支配する。",
+              "レム睡眠は短期記憶から無関係な日常の雑多情報を排除する。",
+              "レム睡眠は新しい記憶を既存知識と結びつけ、洞察・創造性を促す。",
+              "レム睡眠は学習に影響せず主に心拍数を下げる。"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 3: 'While deep non-REM sleep stabilizes raw facts, neuroscientists find that REM sleep acts more like an integrative workshop, weaving newly consolidated memories together with older personal knowledge to uncover hidden patterns and creative solutions.'",
+            "explanation": "第3段落より、深いノンレム睡眠が事実を安定化する一方、レム睡眠は新記憶と既存知識を結びつけて隠れたパターンや創造的解決（洞察）を生み出す（3）。",
+            "key_vocab": [
+              {
+                "en": "integrative",
+                "ja": "統合的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "wakefulness",
+                "ja": "覚醒状態",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 27,
+            "question": "Why can weekend catch-up sleep not fully compensate for late-night studying on weekdays?",
+            "question_ja": "週末の寝だめが平日の徹夜・夜更かし勉強を完全に補えないのはなぜですか。",
+            "choices": [
+              "Sleeping longer on weekends prevents the brain from entering REM sleep.",
+              "Newly encoded memories fade within a day unless stabilized that same night.",
+              "Weekend naps permanently damage electrical connections in the hippocampus.",
+              "University students forget mathematical formulas only during daytime hours."
+            ],
+            "choices_ja": [
+              "週末に長く眠ると脳がレム睡眠に入れなくなるから。",
+              "新しく符号化された記憶は当日夜に安定化されなければ1日以内に薄れ始めるから。",
+              "週末の昼寝が海馬の電気的結合を永久に傷つけるから。",
+              "大学生は日中の時間帯にだけ数学公式を忘れるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 4: 'attempting to \"catch up\" on weekends fails to recover missed learning from earlier in the week, because freshly encoded memories begin fading within twenty-four hours if not stabilized the very night they are acquired.'",
+            "explanation": "最終段落より、新しく取り込んだ記憶は獲得したまさにその夜に定着されなければ24時間以内に薄れ始めるため、週末に寝だめしても週前半の学習は取り戻せない（2）。",
+            "key_vocab": [
+              {
+                "en": "disproportionately",
+                "ja": "不均衡に、不相応に",
+                "pos": "副詞"
+              },
+              {
+                "en": "integral",
+                "ja": "不可欠な、必須構成要素の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3B",
+        "format": "article",
+        "title": "Who Is Behind the Wheel? Rebuilding Law for Autonomous Vehicles",
+        "paragraphs": [
+          "For more than a century, road traffic law rested on an unmistakable cornerstone: a licensed human driver sits behind a steering wheel, monitors the road continuously, and bears legal responsibility if negligence causes a collision. The arrival of commercial 'Level 4' autonomous robotaxis—vehicles operating without a human safety driver inside designated urban zones in San Francisco, Wuhan, and parts of Tokyo—is rapidly unsettling that legal foundation. When a computer vision stack, radar array, and neural planner control braking and steering simultaneously, lawmakers, insurers, and courts face a fundamental question: who is legally at fault when software makes a tragic mistake?",
+          "Early legal confusion surfaced acutely in the gray zone of 'partial automation'—Level 2 and Level 3 driver-assistance features sold in millions of private cars today. These systems can hold lanes and adjust highway speeds smoothly for miles, yet still instruct human owners to remain alert and resume control within seconds if road markings vanish or an emergency vehicle blocks a lane. Behavioral traffic studies show that humans are notoriously poor passive monitors; after twenty minutes of smooth automated cruising, drivers' attention drifts to phones or scenery, slowing emergency reaction times dramatically. Several high-profile lawsuits have consequently hinged on whether manufacturers oversold system capabilities through marketing names that lulled drivers into overconfidence.",
+          "With fully driverless Level 4 commercial fleets, assigning fault shifts decisively away from passengers—who may not even have access to a steering wheel or brake pedal—toward automakers, software developers, and fleet operators. Under traditional product-liability law, proving that a physical brake cable snapped due to a factory defect is relatively straightforward. Proving why a deep-learning perception system failed to recognize an unusually loaded bicycle trailer at dusk, however, is far trickier. Legal scholars warn that forcing injured pedestrians to litigate complex algorithmic flaws against multinational technology firms could stretch compensation claims out for years.",
+          "To break that deadlock, countries including the United Kingdom, Germany, and Japan have pioneered statutory reforms centered on an 'automated driving entity'—a single legally accountable organization certified before driverless cars ever touch public asphalt. Under the United Kingdom's Automated Vehicles Act, for example, whenever a vehicle operates in certified self-driving mode, the human occupant enjoys immunity from ordinary driving offenses, while the authorized software entity and its mandatory insurer assume strict no-fault compensation duties for injured victims first, resolving internal disputes with sensor suppliers behind the scenes afterward.",
+          "Yet liability represents only half of the regulatory puzzle. City police departments and firefighters still need standardized protocols for interacting with motionless driverless cars blocking emergency corridors, and privacy regulators are debating strict limits on the terabytes of high-definition street video continuously captured by rooftop cameras. Meanwhile, transit advocates stress that autonomous regulation must go beyond accident law to address urban congestion, noting that fleets of empty robotaxis cruising for fares could worsen traffic unless cities pair licensing with zero-emission and shared-ride standards. Building trustworthy driverless streets therefore demands updating not just vehicle algorithms, but the entire legal and civic contract governing public roads."
+        ],
+        "paragraph_translations": [
+          "1世紀以上にわたり、道路交通法は揺るぎない礎石の上に成り立っていた。免許を持つ人間の運転手がハンドルの後ろに座り、道路を継続的に監視し、過失で衝突を起こせば法的責任を負うという原則である。サンフランシスコ、武漢、東京の一部などの指定都市区域で人間の安全監視員なしに運行する商業用「レベル4」自動運転ロボタクシーの登場は、その法的基盤を急速に揺さぶっている。コンピュータビジョン、レーダー網、神経プランナーが同時にブレーキと操舵を制御するとき、立法者・保険会社・裁判所は根本的な問いに直面する。ソフトウェアが痛ましい誤りを犯したとき、法的に誰の過失なのか。",
+          "初期の法的混乱は、今日何百万台もの自家用車に搭載されているレベル2・レベル3の運転支援機能という「部分自動化」のグレーゾーンで鋭く表面化した。これらのシステムは何マイルも滑らかに車線を維持し高速道路の速度を調整できる一方、白線が消えたり緊急車両が車線を塞いだりすれば数秒以内に制御を引き継ぐよう人間の所有者に指示している。交通行動研究によれば、人間は受動的な監視役として極めて不向きであり、20分間順調な自動巡航が続くと運転手の注意はスマホや景色へ逸れ、緊急反応時間が劇的に遅くなる。そのため、複数の注目を集めた訴訟では、メーカーが運転手を過信させるようなマーケティング名称でシステム能力を過大宣伝したかどうかが争点となってきた。",
+          "完全無人のレベル4商業車両群では、ハンドルやブレーキペダルにアクセスすらできない乗客から、自動車メーカー・ソフト開発者・運行事業者へと過失の所在が決定的に移る。従来の製造物責任法では、物理的なブレーキケーブルが工場欠陥で切れたことを立証するのは比較的容易だ。しかし、深層学習の認識システムが夕暮れ時に特殊な荷物を積んだ自転車トレーラーをなぜ認識できなかったかを証明するのははるかに難しい。法学者たちは、負傷した歩行者が多国籍テック企業を相手に複雑なアルゴリズム欠陥を法廷で争わねばならなくなれば、賠償請求が何年も長引きかねないと警告している。",
+          "この行き詰まりを打開するため、イギリス、ドイツ、日本などの国々は、無人車が公道に出る前に認証を受ける単一の法的責任組織である「自動運転事業体（エンティティ）」を中心とした法改正を先導してきた。例えばイギリスの自動運転車法のもとでは、車両が認証済み自動運転モードで走行している間、乗車中の人間は通常の運転違反責任を免除される一方、認定されたソフトウェア事業体と加入義務のある保険会社がまず負傷被害者に対し厳格な無過失賠償責任を負い、センサー供給元との内部的な責任分担は後から裏側で解決する仕組みとなっている。",
+          "もっとも、責任配分は規制パズルの半分にすぎない。市の警察や消防は緊急通路を塞いで停止した無人車に対処するための標準手順を依然必要としており、プライバシー規制当局は屋根上カメラが連続撮影するテラバイト級の高精細街頭映像に対する厳格な制限を議論している。一方、公共交通の擁護派は、自動運転規制は事故法を超えて都市渋滞にも対処すべきだと強調し、自治体が認可条件にゼロエミッションや相乗り基準を組み合わせなければ、客を探して空車で巡回するロボタクシー群が交通渋滞を悪化させかねないと指摘する。したがって信頼できる自動運転の街路を築くには、車両アルゴリズムだけでなく、公道を律する法的・市民的契約全体の刷新が求められる。"
+        ],
+        "questions": [
+          {
+            "number": 28,
+            "question": "Why have partial-automation features (Levels 2 and 3) led to notable legal disputes?",
+            "question_ja": "部分自動化機能（レベル2およびレベル3）が注目すべき法的紛争を引き起こしてきたのはなぜですか。",
+            "choices": [
+              "Vehicles in those levels operate completely without steering wheels or brake pedals.",
+              "Humans struggle to stay alert during passive monitoring, and marketing may foster overconfidence.",
+              "Municipal police departments have banned all driver-assistance software on highways.",
+              "Insurers refuse to cover collisions caused by physical brake cable defects."
+            ],
+            "choices_ja": [
+              "それらのレベルの車両にはハンドルやブレーキペダルが一切付いていないから。",
+              "人間は受動的監視で集中を保ちにくく、宣伝表現が過信を生みかねないから。",
+              "市の警察が高速道路でのあらゆる運転支援ソフトを禁止したから。",
+              "保険会社が物理的なブレーキケーブル欠陥による衝突の補償を拒んでいるから。"
+            ],
+            "answer": 2,
+            "evidence": "Paragraph 2: 'humans are notoriously poor passive monitors... Several high-profile lawsuits have consequently hinged on whether manufacturers oversold system capabilities through marketing names that lulled drivers into overconfidence.'",
+            "explanation": "第2段落より、人間は受動的な監視役が苦手で注意が逸れやすいうえ、メーカーのマーケティング名称が運転手を過信させたかどうかが訴訟の焦点となってきた（2）。",
+            "key_vocab": [
+              {
+                "en": "lull into",
+                "ja": "安心させて〜（油断・過信）に陥らせる",
+                "pos": "句動詞"
+              },
+              {
+                "en": "passive monitor",
+                "ja": "受動的な監視者",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 29,
+            "question": "What difficulty arises when applying traditional product-liability law to Level 4 autonomous crashes?",
+            "question_ja": "レベル4自動運転車の事故に従来の製造物責任法を適用しようとすると、どのような困難が生じますか。",
+            "choices": [
+              "Proving subtle algorithmic perception flaws in court can delay victim compensation for years.",
+              "Passengers are always held criminally liable for software navigation errors.",
+              "Software developers are legally barred from purchasing commercial insurance.",
+              "Bicycle trailers are prohibited in designated robotaxi operating zones."
+            ],
+            "choices_ja": [
+              "微細なアルゴリズム認識欠陥の法廷立証により被害者賠償が何年も遅れかねないこと。",
+              "ソフトの航法エラーについても乗客が常に刑事責任を問われること。",
+              "ソフト開発者が商業保険に加入することが法的に禁じられていること。",
+              "指定ロボタクシー運行区域では自転車トレーラーが禁止されていること。"
+            ],
+            "answer": 1,
+            "evidence": "Paragraph 3: 'Proving why a deep-learning perception system failed... is far trickier. Legal scholars warn that forcing injured pedestrians to litigate complex algorithmic flaws against multinational technology firms could stretch compensation claims out for years.'",
+            "explanation": "第3段落より、深層学習システムの認識失敗を被害者が多国籍テック企業相手に立証しようとすると賠償請求が何年も長引く恐れがある（1）。",
+            "key_vocab": [
+              {
+                "en": "litigate",
+                "ja": "訴訟で争う",
+                "pos": "動詞"
+              },
+              {
+                "en": "product-liability law",
+                "ja": "製造物責任法",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 30,
+            "question": "How does the United Kingdom's Automated Vehicles Act protect injured victims and passengers?",
+            "question_ja": "イギリスの自動運転車法は、負傷した被害者と乗客をどのように保護していますか。",
+            "choices": [
+              "By requiring injured pedestrians to negotiate directly with radar sensor suppliers",
+              "By banning driverless cars from operating during dusk or heavy rain",
+              "By shielding passengers in certified mode and making the authorized entity compensate victims first",
+              "By replacing mandatory private insurance with voluntary passenger donations"
+            ],
+            "choices_ja": [
+              "負傷歩行者にレーダーセンサー供給元と直接交渉するよう義務づけることで",
+              "夕暮れ時や大雨の際の無人車運行を禁止することで",
+              "認証モード中の乗客を免責し、認定事業体と保険会社がまず被害者へ補償する仕組みで",
+              "義務的民間保険を乗客の任意寄付へ置き換えることで"
+            ],
+            "answer": 3,
+            "evidence": "Paragraph 4: 'the human occupant enjoys immunity from ordinary driving offenses, while the authorized software entity and its mandatory insurer assume strict no-fault compensation duties for injured victims first'",
+            "explanation": "第4段落より、認証済み自動運転モード中の乗客は通常の運転違反責任を免除され、認定ソフトウェア事業体と義務保険がまず被害者に無過失賠償を行い、部品供給元との紛争は後から内部解決する（3）。",
+            "key_vocab": [
+              {
+                "en": "immunity",
+                "ja": "免責、免除",
+                "pos": "名詞"
+              },
+              {
+                "en": "statutory",
+                "ja": "制定法の、法定の",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 31,
+            "question": "Which non-liability concern is highlighted in the final paragraph?",
+            "question_ja": "最終段落で強調されている、事故責任以外の懸念はどれですか。",
+            "choices": [
+              "Rooftop cameras cannot record high-definition video at night.",
+              "Firefighters refuse to use zero-emission autonomous fire engines.",
+              "Automakers have stopped installing radar arrays on commercial taxis.",
+              "Empty cruising robotaxis, camera privacy, and emergency-response procedures need clear rules."
+            ],
+            "choices_ja": [
+              "屋根上カメラが夜間に高精細映像を録画できないこと。",
+              "消防士がゼロエミッション自動運転消防車の使用を拒んでいること。",
+              "自動車メーカーが商業タクシーへのレーダー搭載を中止したこと。",
+              "空車巡回による渋滞、カメラ映像のプライバシー、緊急時対応手順に明確な規則が必要なこと。"
+            ],
+            "answer": 4,
+            "evidence": "Paragraph 5: 'City police departments and firefighters still need standardized protocols... privacy regulators are debating strict limits on the terabytes of high-definition street video... fleets of empty robotaxis cruising for fares could worsen traffic'",
+            "explanation": "最終段落では責任問題以外に、警察・消防の緊急対応手順、屋根上カメラ映像のプライバシー規制、空車巡回による渋滞悪化への対策が挙げられている（4）。",
+            "key_vocab": [
+              {
+                "en": "emergency corridor",
+                "ja": "緊急車両通行路",
+                "pos": "名詞"
+              },
+              {
+                "en": "civic contract",
+                "ja": "市民的契約、社会的合意",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "summary": {
+      "label": "大問4：英文要約",
+      "instruction_en": "Read the article below and summarize it in your own words as far as possible in English. Suggested length: 60–70 words.",
+      "instruction_ja": "次の英文を読み、その内容をできる限り自分の言葉を使って英語で要約しなさい。語数の目安は60〜70語です。",
+      "word_limit": {
+        "min": 60,
+        "max": 70
+      },
+      "source_paragraphs": [
+        "Guided by findings from behavioral economics, many governments and large employers have replaced voluntary retirement-plan signup forms with automatic enrollment. Under this opt-out design, newly hired staff are automatically placed into a workplace pension fund from their first paycheck, although they remain completely free to cancel or adjust their contribution rate at any time.",
+        "Policy evaluations across Britain, New Zealand, and the United States demonstrate that automatic enrollment dramatically expands long-term savings participation, particularly among younger and lower-wage employees who previously postponed filling out complex financial paperwork. Because human inertia keeps most workers inside the default plan once enrolled, millions of households accumulate meaningful retirement cushions alongside employer matching contributions without requiring costly government tax incentives or mandatory wage deductions.",
+        "However, economists point out notable shortcomings that limit the policy's overall impact. Many firms set initial default contribution rates conservatively low—often around three percent of salary—causing passive savers to assume that this minimal rate will be sufficient for old age, when financial planners warn it falls far short. Moreover, automatic workplace plans frequently exclude gig workers, part-time contractors, and self-employed individuals, leaving significant gaps in national retirement security."
+      ],
+      "source_translations": [
+        "行動経済学の知見に基づき、多くの政府や大企業が任意の退職貯蓄加入申込書を自動加入制度へ置き換えている。このオプトアウト設計のもとでは、新入社員は最初の給与から職場の年金基金に自動登録されるが、いつでも自由に解約したり拠出率を変更したりできる。",
+        "イギリス、ニュージーランド、米国での政策評価によると、自動加入は長期貯蓄への参加率を劇的に高めており、特にこれまで複雑な金融書類の記入を先延ばしにしてきた若年層や低賃金労働者で顕著である。人間の惰性により一度加入すると大半の労働者が初期設定のまま留まるため、高額な政府の税優遇や強制天引きなしに、何百万世帯もの人々が企業のマッチング拠出と合わせて有意義な老後資金を築ける。",
+        "しかし経済学者たちは、この政策の全体効果を制約する顕著な欠点も指摘している。多くの企業が初期のデフォルト拠出率を控えめに低く――しばしば給与の3％程度――設定するため、受動的な貯蓄者がその最低水準で老後に十分だと思い込んでしまうが、ファイナンシャルプランナーは遠く及ばないと警告している。さらに、職場の自動加入制度はギグワーカーやパート契約者、自営業者を除外することが多く、国の老後保障に大きな空白を残している。"
+      ],
+      "key_points": [
+        {
+          "paragraph": 1,
+          "point_ja": "第1段落：行動経済学に基づき、いつでも解約可能な初期設定の職場年金自動加入（オプトアウト）が広がっている。",
+          "keywords": [
+            "automatic",
+            "retirement",
+            "default",
+            "opt-out",
+            "employees"
+          ],
+          "keywords_en": [
+            "automatic",
+            "retirement",
+            "default",
+            "opt-out",
+            "employees"
+          ]
+        },
+        {
+          "paragraph": 2,
+          "point_ja": "第2段落：利点として、惰性を活かして若年層・低賃金層を含む参加率を大きく伸ばし、強制や巨額税優遇なしに老後資金形成を促せる。",
+          "keywords": [
+            "participation",
+            "younger",
+            "savings",
+            "inertia",
+            "contributions"
+          ],
+          "keywords_en": [
+            "participation",
+            "younger",
+            "savings",
+            "inertia",
+            "contributions"
+          ]
+        },
+        {
+          "paragraph": 3,
+          "point_ja": "第3段落：課題として、初期拠出率の低さによる貯蓄不足への誤解と、ギグワーカーや自営業者など非正規層が対象外になりやすい点がある。",
+          "keywords": [
+            "low",
+            "insufficient",
+            "rates",
+            "self-employed",
+            "gaps"
+          ],
+          "keywords_en": [
+            "low",
+            "insufficient",
+            "rates",
+            "self-employed",
+            "gaps"
+          ]
+        }
+      ],
+      "model_answer": "Many employers now enroll new staff automatically into pension schemes while permitting easy withdrawal. By harnessing natural inertia, this opt-out approach sharply boosts savings rates among younger and modest-income workers without strict legal compulsion. Nevertheless, modest default percentages often mislead passive participants into saving too little for old age. Furthermore, freelance, part-time, and self-employed laborers are routinely left uncovered, creating major holes in national retirement protection.",
+      "model_answer_ja": "現在多くの雇用主が、容易な脱退を認めつつ新入社員を年金制度へ自動登録している。自然な惰性を活用することで、このオプトアウト方式は厳しい法的強制なしに若年層や低中所得労働者の貯蓄参加率を急上昇させる。もっとも、控えめな初期拠出率は受動的な参加者に老後資金が足りていると誤解させがちだ。さらに、フリーランス・パート・自営業者は対象外になりやすく、国の老後保障に大きな穴を生んでいる。",
+      "explanation": "【要約のポイント（65語）】①第1段落（automatic enrollment / opt-out / free to cancel → enroll new staff automatically while permitting easy withdrawal）を1文で提示。②第2段落の利点（惰性活用・若年層や低賃金層の参加増・法的強制なし）を1文に凝縮。③第3段落の2大課題（低い初期拠出率による過小貯蓄の誤解、非正規・自営業者の排除による保障の穴）を Nevertheless / Furthermore で整理。5語以上の連続コピーはゼロ。",
+      "useful_expressions": [
+        {
+          "en": "Many employers now enroll ... automatically while permitting ...",
+          "ja": "現在多くの雇用主が〜を認めつつ…を自動登録している"
+        },
+        {
+          "en": "By harnessing natural inertia, this approach sharply boosts ...",
+          "ja": "自然な惰性を活用することで、この手法は〜を急上昇させる"
+        },
+        {
+          "en": "Nevertheless, modest default percentages often mislead ... into ...",
+          "ja": "もっとも、控えめな初期設定割合はしばしば〜に…と誤解させる"
+        },
+        {
+          "en": "are routinely left uncovered, creating major holes in ...",
+          "ja": "日常的に対象外のまま残され、〜に大きな穴を生んでいる"
+        }
+      ]
+    },
+    "essay": {
+      "label": "大問5：意見論述（エッセイ）",
+      "instruction_en": "Write an essay on the given TOPIC. Use TWO of the POINTS below to support your answer. Structure: introduction, main body, and conclusion. Suggested length: 120–150 words.",
+      "instruction_ja": "与えられたTOPICについてエッセイを書きなさい。以下のPOINTSのうち2つを使って理由を述べ、序論・本論・結論の構成でまとめなさい。語数の目安は120〜150語です。",
+      "word_limit": {
+        "min": 120,
+        "max": 150
+      },
+      "topic": "Should autonomous passenger vehicles be allowed to operate on public city streets without a human backup driver?",
+      "topic_ja": "自動運転乗用車は、人間の予備運転手なしで都市の公道を運行することを許可されるべきか。",
+      "points": [
+        "Public safety",
+        "Legal accountability",
+        "Urban mobility",
+        "Technological readiness"
+      ],
+      "model_answer_agree": "I believe autonomous passenger vehicles should be permitted to operate on public city streets without a human backup driver, provided they pass rigorous government safety certification.\n\nFirst, regarding public safety, human error—including speeding, fatigue, and distracted texting—causes the overwhelming majority of fatal urban crashes. Certified autonomous sensors monitor traffic in all directions simultaneously without tiring, offering the potential to dramatically reduce preventable street injuries.\n\nSecond, driverless fleets can substantially improve urban mobility. Elderly citizens, visually impaired commuters, and residents living in transit-underserved suburbs often struggle to reach hospitals or jobs. Affordable on-demand autonomous shuttles can bridge last-mile gaps around the clock.\n\nIn conclusion, with strict oversight and transparent safety audits, allowing driverless vehicles on city streets can save lives and expand accessible transportation for all residents.",
+      "model_answer_agree_ja": "私は、厳格な政府の安全認証を通過することを条件に、自動運転乗用車が人間の予備運転手なしで都市の公道を運行することを許可すべきだと考える。\n\n第一に、公衆安全の観点では、速度超過や疲労、ながらスマホといった人的ミスが都市の死亡事故の圧倒的多数を引き起こしている。認証済み自動運転センサーは疲れることなく全方向の交通を同時に監視でき、防げるはずの路上負傷を劇的に減らす可能性を秘めている。\n\n第二に、無人車両群は都市の移動性を大幅に改善できる。高齢者や視覚障害のある通勤者、公共交通の乏しい郊外住民は病院や職場への移動に苦労することが多い。手頃なオンデマンド自動運転シャトルは24時間体制でラストワンマイルの空白を埋められる。\n\n結論として、厳格な監督と透明な安全監査のもとで無人車の公道運行を認めることは、人命を救い全住民にとって利用しやすい交通を広げられる。",
+      "model_answer_disagree": "I do not think autonomous passenger vehicles should be allowed on busy city streets without a human backup driver at this stage. Premature deployment risks endangering pedestrians and undermining public trust.\n\nFirst, in terms of technological readiness, complex urban intersections still challenge current perception algorithms. Sudden construction detours, hand gestures from police officers, and unpredictable cyclists in heavy rain continue to cause driverless taxis to stall abruptly or misjudge right-of-way.\n\nSecond, legal accountability remains dangerously unclear in many jurisdictions. When an uncrewed vehicle injures a bystander or blocks an ambulance, determining responsibility among software engineers, fleet operators, and hardware suppliers can trap victims in lengthy court battles.\n\nTherefore, cities should require trained human safety operators inside vehicles until both autonomous software and comprehensive liability laws are fully proven.",
+      "model_answer_disagree_ja": "私は、現段階で人間の予備運転手なしに自動運転乗用車が混雑した都市の公道を運行することを認めるべきではないと考える。時期尚早な配備は歩行者を危険にさらし市民の信頼を損なう恐れがある。\n\n第一に、技術的成熟度の観点では、複雑な都市交差点は依然として現在の認識アルゴリズムにとって難題である。突発的な工事迂回、警察官の手信号、大雨の中の予測不能な自転車利用者は、今なお無人タクシーの急停止や優先権誤認を引き起こしている。\n\n第二に、法的説明責任が多くの法域で危険なほど曖昧なままである。無人車が通行人を負傷させたり救急車を塞いだりした際、ソフト技術者・運行事業者・機器供給元の間の責任特定によって被害者が長期の法廷闘争に巻き込まれかねない。\n\nしたがって都市は、自動運転ソフトと包括的責任法の双方が十分に実証されるまで、訓練を受けた人間の安全監視員の同乗を義務づけるべきである。",
+      "explanation": "【大学中級レベル（120〜150語）の構成ガイド】賛成例では「Public safety（人的ミスによる事故削減）」と「Urban mobility（高齢者・障害者・郊外住民の移動改善）」を論じ、認証・監査を前提にまとめている。反対例では「Technological readiness（工事迂回・手信号・悪天候時の限界）」と「Legal accountability（被害者が長期訴訟に巻き込まれる責任の曖昧さ）」を論じている。4段落構成・語数範囲（120–150語）を厳守している。",
+      "useful_expressions": [
+        {
+          "en": "provided they pass rigorous government safety certification",
+          "ja": "厳格な政府の安全認証を通過することを条件に"
+        },
+        {
+          "en": "can bridge last-mile gaps around the clock",
+          "ja": "24時間体制でラストワンマイルの空白を埋められる"
+        },
+        {
+          "en": "in terms of technological readiness, ... still challenge ...",
+          "ja": "技術的成熟度の点では、〜が依然として…にとって難題である"
+        },
+        {
+          "en": "can trap victims in lengthy court battles",
+          "ja": "被害者を長期の法廷闘争に巻き込みかねない"
+        }
+      ]
+    }
+  },
+  "listening": {
+    "part1": [
+      {
+        "number": 1,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Professor Grant, did the university cafeteria's nudge experiment actually increase vegetable sales this month?",
+            "ja": "グラント教授、今月の大学食堂のナッジ実験で実際に野菜の売上は増えましたか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "It did—moving the salad bar right beside the tray pickup spot boosted side-salad orders by twenty-two percent.",
+            "ja": "増えたよ。サラダバーをトレイ受け取り場所のすぐ横へ移したことで、サイドサラダの注文が22％伸びたんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's huge! Did students complain about feeling manipulated?",
+            "ja": "すごいですね！学生から操作されている感じがすると不満は出ませんでしたか？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Not at all, because we kept all the fries and pastries in the exact same room—plus we posted a small sign explaining the health department's campus study openly.",
+            "ja": "まったくないよ。フライドポテトもペストリーも同じ食堂に残したままだし、保健学科の学内調査であることを隠さず小さな案内板で説明したからね。"
+          }
+        ],
+        "question": "Why did students not complain about the cafeteria experiment?",
+        "question_ja": "学生たちが食堂の実験に不満を持たなかったのはなぜですか。",
+        "choices": [
+          "The cafeteria lowered the price of all side salads by twenty-two percent.",
+          "Popular items remained available and the study was disclosed openly.",
+          "Students were not told that the salad bar had been moved.",
+          "Only nutrition majors were allowed to eat in the cafeteria this month."
+        ],
+        "choices_ja": [
+          "食堂がすべてのサイドサラダを22％値下げしたから。",
+          "人気メニューも残したままで、調査であることも率直に公開していたから。",
+          "サラダバーが移動されたことを学生に知らせなかったから。",
+          "今月は栄養学専攻の学生しか食堂を利用できなかったから。"
+        ],
+        "answer": 2,
+        "explanation": "ポテトやペストリーも同じ部屋に残し、さらに学内調査であることを小さな案内板で率直に公開した（posted a small sign explaining ... openly）ため不満が出なかった（2）。",
+        "key_vocab": [
+          {
+            "en": "manipulated",
+            "ja": "巧みに操作された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "disclose",
+            "ja": "開示する、公表する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Aiko, how did your grandmother's bamboo-basket workshop like the 3D scanning team from the art university?",
+            "ja": "アイコ、君のおばあさんの竹細工工房、美大の3Dスキャンチームはどうだった？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "At first she was skeptical about wearing those tiny finger sensors while splitting bamboo strips.",
+            "ja": "最初は竹ひごを割る間にあんな小さな指センサーを着けることに懐疑的だったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Did the wires get in the way of her knife work?",
+            "ja": "コードが小刀の作業の邪魔になったのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Not once—they used wireless fingertip patches, and when she saw the slow-motion 3D replay showing her exact blade angle for her new apprentice, she asked them to come back next week to film the rim-binding step too.",
+            "ja": "一度もなかったわ。無線式の指先パッチを使っていて、新しい見習いのために自分の正確な刃の角度が映るスローモーション3D再生を見たら、来週も縁巻きの工程を撮りに来てほしいって頼んだのよ。"
+          }
+        ],
+        "question": "How did the woman's grandmother feel after seeing the 3D replay?",
+        "question_ja": "3D再生映像を見た後、女性の祖母はどのように感じましたか。",
+        "choices": [
+          "Enthusiastic enough to invite the team back to record another technique",
+          "Frustrated because wireless patches interfered with splitting bamboo",
+          "Worried that her apprentice would leave the family workshop",
+          "Relieved that the university finished all filming in a single afternoon"
+        ],
+        "choices_ja": [
+          "別の工程も記録しに再び来てほしいと招くほど乗り気になった",
+          "無線パッチが竹割りの邪魔になって苛立った",
+          "見習いが家業の工房を辞めてしまうのではないかと心配した",
+          "大学が1日の午後ですべての撮影を終えたことに安堵した"
+        ],
+        "answer": 1,
+        "explanation": "当初は懐疑的だったが、刃の角度が鮮明に見える3Dスロー再生を見て、来週も縁巻き工程を撮影しに来てほしいと自分から依頼した（1）。",
+        "key_vocab": [
+          {
+            "en": "skeptical",
+            "ja": "懐疑的な、半信半疑の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "get in the way of",
+            "ja": "〜の邪魔になる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Daniel, I thought you were pulling an all-nighter to memorize all sixty pharmacology terms before tomorrow's quiz.",
+            "ja": "ダニエル、明日の小テスト前に薬理学用語60個を全部暗記するため徹夜するんじゃなかったの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "I used to do that every semester, and I'd always blank out halfway through the exam.",
+            "ja": "毎学期そうしてたんだけど、いつも試験の途中で頭が真っ白になってたんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So what changed your mind?",
+            "ja": "じゃあ何が考えを変えたの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Dr. Kim showed our seminar sleep-lab data proving that sleeping seven hours after reviewing flashcards beats staying up until four a.m.—so I'm shutting my laptop at ten-thirty sharp and doing one quick review after breakfast.",
+            "ja": "キム先生がゼミで睡眠研究室のデータを見せてくれてね、単語カード復習後に7時間眠るほうが朝4時まで起きているよりずっと成績がいいんだって。だから10時半きっかりにパソコンを閉じて、朝食後にさっと1回復習するつもりだよ。"
+          }
+        ],
+        "question": "What does the man plan to do tonight?",
+        "question_ja": "男性は今夜何をする予定ですか。",
+        "choices": [
+          "Stay awake until four a.m. making pharmacology flashcards.",
+          "Ask Dr. Kim to postpone tomorrow's pharmacology quiz.",
+          "Stop studying at ten-thirty to get a full night's sleep.",
+          "Skip breakfast tomorrow to visit the university sleep lab."
+        ],
+        "choices_ja": [
+          "午前4時まで起きて薬理学の単語カードを作る。",
+          "キム先生に明日の薬理学小テストの延期を頼む。",
+          "十分な睡眠をとるため10時半に勉強を切り上げる。",
+          "明日朝食を抜いて大学の睡眠研究室を訪ねる。"
+        ],
+        "answer": 3,
+        "explanation": "睡眠データの話を聞いて、今夜は10時半きっかりにパソコンを閉じてしっかり眠る（shutting my laptop at ten-thirty sharp）予定である（3）。",
+        "key_vocab": [
+          {
+            "en": "pull an all-nighter",
+            "ja": "徹夜する",
+            "pos": "熟語"
+          },
+          {
+            "en": "blank out",
+            "ja": "頭が真っ白になる、ド忘れする",
+            "pos": "句動詞"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you ride the city's driverless trial shuttle from the station to the science park this morning?",
+            "ja": "今朝、駅からサイエンスパークまでの市の自動運転実証シャトルに乗った？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, and it handled crosswalks and cyclists far more smoothly than I expected—almost eerie how gently it braked.",
+            "ja": "ええ、横断歩道も自転車も予想よりずっと滑らかに対処していて、ブレーキの優しさが不気味なくらいだったわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Sounds promising. Any glitches along the route?",
+            "ja": "有望そうだね。途中で不具合はあったかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Only once, when a delivery van double-parked right beside a construction cone. The shuttle stopped safely and waited about ninety seconds until a remote control-center operator verified the lane was clear and nudged it around.",
+            "ja": "1回だけ、配達バンが工事用コーンのすぐ横に二重駐車していたときね。シャトルは安全に停止して90秒ほど待ち、遠隔管制センターのオペレーターが車線の安全を確認して迂回指示を出したわ。"
+          }
+        ],
+        "question": "How was the traffic obstacle resolved during the woman's shuttle ride?",
+        "question_ja": "女性がシャトルに乗っていた際の交通障害はどのように解決されましたか。",
+        "choices": [
+          "Passengers got off and walked the rest of the way to the science park.",
+          "A human safety driver sitting inside took over the steering wheel.",
+          "The delivery van driver moved the construction cones off the road.",
+          "A remote operator checked the lane and guided the shuttle around the van."
+        ],
+        "choices_ja": [
+          "乗客が降りてサイエンスパークまで残りを歩いた。",
+          "車内に乗っていた人間の安全運転手がハンドルを握った。",
+          "配達バンの運転手が工事用コーンを道路からどけた。",
+          "遠隔オペレーターが車線を確認しシャトルにバンを迂回させた。"
+        ],
+        "answer": 4,
+        "explanation": "遠隔管制センターのオペレーター（remote control-center operator）が車線の安全を確認し、バンの周囲を迂回させた（4）。",
+        "key_vocab": [
+          {
+            "en": "double-park",
+            "ja": "二重駐車する",
+            "pos": "動詞"
+          },
+          {
+            "en": "eerie",
+            "ja": "不思議な、不気味なほど滑らかな",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Marcus, I'm revising our city water-utility bill layout to encourage households to conserve water during the dry season.",
+            "ja": "マーカス、乾季に各家庭の節水を促すため、市の水道料金請求書のレイアウトを改訂しているの。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Are you planning to put a red warning banner about drought fines at the top?",
+            "ja": "上部に干ばつ罰則についての赤い警告バナーを載せるつもりかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Actually, our behavioral advisor suggested showing a simple bar chart comparing each home's monthly usage against the most efficient twenty percent of similar-sized homes on their block.",
+            "ja": "実は行動経済学の顧問から、同じ区画の同規模世帯のうち最も節水上手な上位20％と毎月の使用量を比較するシンプルな棒グラフを載せる提案を受けたのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Smart—just make sure you add a smiley icon or positive note for homes already below average, otherwise efficient households sometimes start using more water once they see they're beating the neighborhood average!",
+            "ja": "賢いね。ただ、すでに平均以下の家庭には笑顔マークか肯定的なコメントを添えておいて。そうしないと節水できている家庭は近隣平均より低いと知って逆に水を使い始めることがあるからね！"
+          }
+        ],
+        "question": "Why does the man recommend adding positive feedback for low-usage households?",
+        "question_ja": "男性が使用量の少ない世帯にも肯定的なフィードバックを添えるよう勧めるのはなぜですか。",
+        "choices": [
+          "To prevent efficient households from relaxing and increasing their water use",
+          "To qualify the utility company for a national drought grant",
+          "To replace the bar chart with a simpler warning banner",
+          "To encourage residents to switch to paperless online billing"
+        ],
+        "choices_ja": [
+          "節水できている家庭が油断して水使用量を増やしてしまうのを防ぐため",
+          "水道局が国の干ばつ助成金の対象となるようにするため",
+          "棒グラフをより簡潔な警告バナーへ置き換えるため",
+          "住民にペーパーレスのオンライン請求へ切り替えるよう促すため"
+        ],
+        "answer": 1,
+        "explanation": "平均以下と知った節水世帯が逆に水を使い始める（ブーメラン効果）のを防ぐため、肯定的な印やコメントを添えるよう助言している（1）。",
+        "key_vocab": [
+          {
+            "en": "conserve",
+            "ja": "節約する、保全する",
+            "pos": "動詞"
+          },
+          {
+            "en": "layout",
+            "ja": "紙面構成、レイアウト",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Elena, have you tried taking a twenty-minute afternoon nap in the office quiet room since HR installed those reclining pods?",
+            "ja": "エレナ、人事部がリクライニングポッドを設置してから、オフィスの静養室で20分の昼寝を試してみた？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I tried it once last Tuesday, except I accidentally slept for fifty minutes and woke up feeling ten times groggier than before.",
+            "ja": "先週火曜日に1回試したんだけど、うっかり50分眠ってしまって、起きる前より10倍も頭がぼんやりしちゃったのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Aha—that's classic sleep inertia! If you cross the thirty-minute mark, your brain drops into deep slow-wave sleep.",
+            "ja": "ああ、それは典型的な睡眠慣性だね！30分を超えると脳が深い徐波睡眠に入ってしまうんだ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "No wonder! Next time I'll set the pod's gentle vibration timer for twenty minutes flat.",
+            "ja": "どうりで！次はポッドの穏やかな振動タイマーを20分ぴったりに設定してみるわ。"
+          }
+        ],
+        "question": "Why did the woman feel groggy after her nap last Tuesday?",
+        "question_ja": "先週火曜日の昼寝の後、女性がひどくぼんやりしたのはなぜですか。",
+        "choices": [
+          "The office quiet room was too noisy to fall asleep.",
+          "She slept long enough to enter deep slow-wave sleep.",
+          "The reclining pod's vibration alarm failed to work.",
+          "She drank coffee right before lying down."
+        ],
+        "choices_ja": [
+          "オフィスの静養室がうるさすぎて眠れなかったから。",
+          "深い徐波睡眠に入るほど長く眠ってしまったから。",
+          "リクライニングポッドの振動アラームが故障したから。",
+          "横になる直前にコーヒーを飲んだから。"
+        ],
+        "answer": 2,
+        "explanation": "50分寝てしまい、30分を超えて深い徐波睡眠（deep slow-wave sleep）に入ったため睡眠慣性でひどくぼんやりした（2）。",
+        "key_vocab": [
+          {
+            "en": "groggy",
+            "ja": "頭がぼんやりした、ふらふらの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "sleep inertia",
+            "ja": "睡眠慣性（寝起きのだるさ）",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Kenji, how is your law firm preparing for the national autonomous-driving liability statute taking effect in October?",
+            "ja": "健二、10月施行の国の自動運転責任法に向けて、あなたの法律事務所はどう準備しているの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "We're completely rewriting our fleet-insurance templates. Previously, every commercial policy evaluated individual drivers' past ticket histories.",
+            "ja": "法人車両保険のひな形を全面書き換えしているよ。以前はすべての商業保険が個々の運転手の過去の違反歴を査定していたからね。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "So what replaces a human driving record when there's no driver in the seat?",
+            "ja": "運転席に人がいない場合、人間の運転記録の代わりに何を査定するの？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Software release audits, sensor-calibration logs, and how fast a company patches known bugs—basically we're hiring automotive cybersecurity engineers to sit right alongside our insurance attorneys.",
+            "ja": "ソフト更新の監査記録、センサー較正ログ、既知バグの修正速度さ。要するに保険弁護士のすぐ隣に座ってもらう自動車サイバーセキュリティ技術者を採用しているところなんだ。"
+          }
+        ],
+        "question": "What new step is the man's law firm taking to adapt to the upcoming law?",
+        "question_ja": "新法に対応するため、男性の法律事務所はどのような新たな措置をとっていますか。",
+        "choices": [
+          "Stopping legal services for commercial fleet insurers",
+          "Reviewing individual passengers' past traffic tickets",
+          "Recruiting cybersecurity engineers to work with insurance lawyers",
+          "Lobbying lawmakers to postpone the October enforcement date"
+        ],
+        "choices_ja": [
+          "商業車両保険会社向けの法務サービスを終了すること",
+          "個々の乗客の過去の交通違反切符を審査すること",
+          "保険弁護士と協働するサイバーセキュリティ技術者を採用すること",
+          "10月の施行日を延期するよう議員に働きかけること"
+        ],
+        "answer": 3,
+        "explanation": "人間の違反歴の代わりにソフト監査や較正ログを評価するため、保険弁護士と並んで働く自動車サイバーセキュリティ技術者を採用している（3）。",
+        "key_vocab": [
+          {
+            "en": "take effect",
+            "ja": "施行される、効力を発する",
+            "pos": "熟語"
+          },
+          {
+            "en": "patch",
+            "ja": "（ソフトのバグを）修正する",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Did you check out the Craft Guild's new online storefront for traditional indigo textiles?",
+            "ja": "伝統藍染織物向けの工芸組合の新しいオンライン直販サイト、見たかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes! The high-resolution zoom feature lets you inspect every hand-dyed thread, and orders from Europe tripled in the first month.",
+            "ja": "ええ！高解像度ズーム機能で手染めの糸一本一本まで見られるし、初月で欧州からの注文が3倍になったんですって。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's fantastic for the weavers. Are they able to keep up with demand?",
+            "ja": "織り手にとって素晴らしいね。需要に生産が追いついているのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Barely—each scarf takes ten days of fermentation and dyeing, so the guild switched from instant-buy stock to seasonal pre-orders so artisans aren't pressured into cutting corners.",
+            "ja": "ぎりぎりよ。スカーフ1枚に発酵と染めで10日かかるから、職人が手抜きを強いられないよう、組合は即納在庫方式から季節ごとの予約注文制に切り替えたのよ。"
+          }
+        ],
+        "question": "Why did the Craft Guild switch to seasonal pre-orders?",
+        "question_ja": "工芸組合が季節ごとの予約注文制に切り替えたのはなぜですか。",
+        "choices": [
+          "European customers complained about the website's zoom feature.",
+          "Orders dropped sharply after the first month online.",
+          "Natural indigo dye is legally sold only during winter months.",
+          "Slow handmade production risked quality shortcuts under sudden demand."
+        ],
+        "choices_ja": [
+          "欧州の顧客がサイトのズーム機能に不満を述べたから。",
+          "オンライン開設の初月以降、注文が急減したから。",
+          "天然藍染料は冬期のみ販売が法的に認められているから。",
+          "時間のかかる手作業生産が急増需要のもとで手抜き品質につながる恐れがあったから。"
+        ],
+        "answer": 4,
+        "explanation": "1枚に10日かかる手作業で需要が3倍になったため、職人が手抜き（cutting corners）を強いられないよう季節予約制に切り替えた（4）。",
+        "key_vocab": [
+          {
+            "en": "cut corners",
+            "ja": "手抜きをする、品質を落とす",
+            "pos": "熟語"
+          },
+          {
+            "en": "fermentation",
+            "ja": "発酵",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Sam, I'm trying to cancel my online magazine subscription, and this website is driving me crazy!",
+            "ja": "サム、オンライン雑誌の定期購読を解約しようとしているんだけど、このサイト本当にイライラするわ！"
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me guess—it took two clicks to sign up, and now you're clicking through six guilt-tripping confirmation screens?",
+            "ja": "当ててみようか。登録は2クリックだったのに、今は罪悪感を煽る6段階の確認画面をクリックさせられているんだろう？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Worse! The final step says I have to call a phone line that's only open weekday mornings between nine and eleven.",
+            "ja": "もっとひどいわ！最終段階で平日の午前9時から11時しか開いていない電話窓口へかけろって出るのよ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "That's textbook 'sludge'—actually, our national consumer protection agency just passed a click-to-cancel rule last month, so you can file a quick complaint on their portal if the site refuses online cancellation.",
+            "ja": "まさに教科書通りの「スラッジ」だね。実は国の消費者保護庁が先月ワンクリック解約規則を可決したから、サイトがオンライン解約を拒むなら庁のポータルからすぐ苦情申し立てできるよ。"
+          }
+        ],
+        "question": "What frustrates the woman about canceling her subscription?",
+        "question_ja": "定期購読の解約について女性が苛立っている点は何ですか。",
+        "choices": [
+          "The site forces her to phone during narrow weekday morning hours.",
+          "She forgot the password needed to log into her online magazine.",
+          "The magazine charged her twice during the initial two-click signup.",
+          "The consumer protection portal is closed on weekday mornings."
+        ],
+        "choices_ja": [
+          "平日の午前中の限られた時間帯に電話をかけるよう強要されること。",
+          "オンライン雑誌へログインするためのパスワードを忘れたこと。",
+          "最初の2クリック登録時に二重課金されたこと。",
+          "消費者保護ポータルが平日午前に閉鎖されていること。"
+        ],
+        "answer": 1,
+        "explanation": "最終段階で平日午前9〜11時しか開いていない電話窓口へかけなければならない点（have to call a phone line that's only open weekday mornings between nine and eleven）に苛立っている（1）。",
+        "key_vocab": [
+          {
+            "en": "textbook",
+            "ja": "典型的な、教科書通りの",
+            "pos": "形容詞"
+          },
+          {
+            "en": "file a complaint",
+            "ja": "苦情を申し立てる",
+            "pos": "熟語"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Dr. Morales, our hospital is considering moving shift handovers for surgical nurses from six a.m. to seven-thirty a.m. based on your circadian-rhythm study.",
+            "ja": "モラレス先生、当院では先生の概日リズム研究に基づき、外科看護師のシフト引き継ぎを午前6時から午前7時半へ移すことを検討しています。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "That ninety-minute shift can make a measurable difference—early-morning commutes before dawn cut right through the final REM cycle for day-shift nurses.",
+            "ja": "その90分の移動は測定可能な違いを生みますよ。夜明け前の早朝通勤は、日勤看護師の最後のレム睡眠周期をちょうど断ち切ってしまいますから。"
+          },
+          {
+            "speaker": "Man",
+            "text": "One concern from night-shift nurses, though, is getting stuck in heavier commuter traffic on their drive home at seven-thirty.",
+            "ja": "ただ夜勤看護師からは、7時半の帰宅運転でより激しい通勤渋滞に巻き込まれるという懸念が出ています。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Valid worry. When St. Jude Hospital made that change, they paired it with free express-rail passes and quiet nap rooms for night staff before driving, and turnover fell by fifteen percent.",
+            "ja": "もっともな懸念ですね。セントジュード病院がその変更をした際は、夜勤スタッフ向けに無料の特急鉄道定期と運転前の静養仮眠室をセットで導入し、離職率が15％下がりましたよ。"
+          }
+        ],
+        "question": "What concern did night-shift nurses raise about the later handover time?",
+        "question_ja": "引き継ぎ時刻を遅らせることについて、夜勤看護師はどのような懸念を示しましたか。",
+        "choices": [
+          "They would lose ninety minutes of final REM sleep every morning.",
+          "They would face heavier rush-hour traffic while driving home.",
+          "Surgical schedules would overlap with hospital cafeteria hours.",
+          "Express-rail passes would not cover their weekend commutes."
+        ],
+        "choices_ja": [
+          "毎朝90分間の最終レム睡眠を失うこと。",
+          "車で帰宅する際に激しい通勤ラッシュ渋滞に巻き込まれること。",
+          "手術日程が病院食堂の営業時間と重なること。",
+          "特急鉄道定期が週末の通勤をカバーしないこと。"
+        ],
+        "answer": 2,
+        "explanation": "夜勤看護師の懸念は、7時半の帰宅運転で激しい通勤渋滞に巻き込まれること（getting stuck in heavier commuter traffic on their drive home at seven-thirty）（2）。",
+        "key_vocab": [
+          {
+            "en": "handover",
+            "ja": "業務引き継ぎ",
+            "pos": "名詞"
+          },
+          {
+            "en": "turnover",
+            "ja": "離職率",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "dialogue": [
+          {
+            "speaker": "Woman",
+            "text": "Have you noticed our new hybrid sedan's lane-keeping alert beeps nonstop along Oak Ridge Road?",
+            "ja": "うちの新しいハイブリッドセダンの車線維持警告がオークリッジ通り沿いで鳴りっぱなしになるのに気づいた？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Yeah, the faded white paint near the bridge confuses the forward camera, so it thinks we're drifting onto the shoulder.",
+            "ja": "うん、橋の近くの色褪せた白線が前方カメラを混乱させて、路肩にはみ出していると誤認するんだよ。"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Should we take it back to the dealership to recalibrate the windshield sensor?",
+            "ja": "フロントガラスのセンサーを再較正してもらいにディーラーへ持って行くべきかしら？"
+          },
+          {
+            "speaker": "Man",
+            "text": "Wait until next month—the highway department is repaving and repainting Oak Ridge Road next week, and the sensor works flawlessly on every freshly marked expressway.",
+            "ja": "来月まで待とうよ。道路局が来週オークリッジ通りを再舗装して白線を引き直すし、新しく線が引かれた高速道路ではセンサーは完璧に動いているからね。"
+          }
+        ],
+        "question": "Why does the man advise waiting before visiting the dealership?",
+        "question_ja": "男性がディーラーへ行くのを待つよう勧めるのはなぜですか。",
+        "choices": [
+          "The dealership is fully booked with software updates until next month.",
+          "The windshield sensor is broken and cannot be recalibrated.",
+          "The problem is caused by faded road paint that is about to be repainted.",
+          "Lane-keeping alerts are automatically disabled on expressways."
+        ],
+        "choices_ja": [
+          "ディーラーが来月までソフト更新の予約で満杯だから。",
+          "フロントガラスのセンサーが故障し再較正できないから。",
+          "原因は間もなく引き直される色褪せた道路白線にあるから。",
+          "高速道路では車線維持警告が自動無効化されるから。"
+        ],
+        "answer": 3,
+        "explanation": "センサー自体は他の道路で完璧に動いており、原因は来週再塗装される予定の色褪せた白線（faded white paint）だから（3）。",
+        "key_vocab": [
+          {
+            "en": "recalibrate",
+            "ja": "再較正する、再調整する",
+            "pos": "動詞"
+          },
+          {
+            "en": "flawlessly",
+            "ja": "完璧に、欠点なく",
+            "pos": "副詞"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "dialogue": [
+          {
+            "speaker": "Man",
+            "text": "Yumi, did the Kyoto Woodcraft Museum finish digitizing its nineteenth-century joinery blueprint collection?",
+            "ja": "ユミ、京都木工博物館の19世紀木組み設計図コレクションのデジタル化は終わったの？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "All twelve hundred fragile scrolls were scanned last month, and researchers worldwide can now rotate interactive 3D models of every interlocking joint online.",
+            "ja": "壊れやすい1,200本の巻物は先月すべてスキャンが終わって、今や世界中の研究者がすべての嵌合継ぎ手の対話型3Dモデルをオンラインで回転させて見られるわ。"
+          },
+          {
+            "speaker": "Man",
+            "text": "Incredible! Can local carpentry students download the 3D files to test them on CNC wood-milling machines?",
+            "ja": "すごいね！地元の木工学生がその3DファイルをダウンロードしてCNC木材加工機で試せるのかい？"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, for non-commercial study and apprenticeship training they're completely free; only commercial furniture factories have to pay a licensing fee that goes straight back into funding rural forestry scholarships.",
+            "ja": "ええ、非営利の研究や徒弟訓練目的なら完全無料よ。商業家具工場だけがライセンス料を支払う仕組みで、その収益は地方林業の奨学金に直接還元されるの。"
+          }
+        ],
+        "question": "Under what condition are the museum's 3D joinery files free to download?",
+        "question_ja": "博物館の3D木組みファイルを無料でダウンロードできる条件は何ですか。",
+        "choices": [
+          "When downloaded by commercial furniture factories inside Kyoto",
+          "When users donate nineteenth-century blueprints to the museum",
+          "When accessed strictly inside the museum's physical reading room",
+          "When used for non-commercial educational study or craft training"
+        ],
+        "choices_ja": [
+          "京都府内の商業家具工場がダウンロードする場合",
+          "利用者が19世紀の設計図を博物館へ寄贈する場合",
+          "博物館内の閲覧室からのみアクセスする場合",
+          "非営利の学術研究や職人訓練に用いる場合"
+        ],
+        "answer": 4,
+        "explanation": "非営利の研究および徒弟訓練（non-commercial study and apprenticeship training）であれば完全無料（4）。商業家具工場のみライセンス料が必要。",
+        "key_vocab": [
+          {
+            "en": "interlocking",
+            "ja": "かみ合う、嵌合式の",
+            "pos": "形容詞"
+          },
+          {
+            "en": "scroll",
+            "ja": "巻物",
+            "pos": "名詞"
+          }
+        ]
+      }
+    ],
+    "part2": [
+      {
+        "label": "A",
+        "title": "Opt-Out Defaults and Organ Donation Rates",
+        "speaker_gender": "female",
+        "passage": "Few examples in behavioral economics illustrate the power of default choices more vividly than national organ-donation registries. In a classic cross-European comparison, researchers noticed an astonishing gap between culturally similar neighboring nations: in Germany, fewer than fifteen percent of adults registered as organ donors, whereas in neighboring Austria, consent rates exceeded ninety-nine percent. Surveys showed citizens in both countries held nearly identical positive views toward helping patients in need. The decisive difference lay simply in one checkbox on government forms. Germany used an 'opt-in' default requiring people to actively fill out paperwork to become donors, while Austria used an 'opt-out' default presuming consent unless residents explicitly declined. Follow-up studies, however, emphasize that changing the law alone is rarely enough; countries that achieved the highest actual transplant rates paired opt-out laws with trained hospital coordinators who support grieving families compassionately.",
+        "passage_ja": "行動経済学において、初期設定（デフォルト）の選択が持つ力を国の臓器提供登録制度ほど鮮やかに示す例は少ない。古典的な欧州横断比較において、研究者たちは文化的に類似した隣国同士の驚くべき格差に気づいた。ドイツでは臓器提供登録をしている成人が15％未満だったのに対し、隣のオーストリアでは同意率が99％を超えていたのである。調査では両国の市民は困っている患者を助けることに対しほぼ同じ肯定的な意見を持っていた。決定的な違いは政府書類のたった1つのチェック欄にあった。ドイツは提供者になるため能動的に書類記入を要する「オプトイン」方式を採用し、オーストリアは住民が明示的に拒否しない限り同意とみなす「オプトアウト」方式を採用していたのだ。ただし追跡研究は、法改正だけでは不十分なことが多く、実際の移植件数が最も高い国はオプトアウト法と、悲嘆に暮れる家族を思いやりをもって支える専門病院コーディネーターの配置を組み合わせていると強調している。",
+        "questions": [
+          {
+            "number": 13,
+            "question": "What primarily explained the huge difference in donor registration rates between Germany and Austria?",
+            "question_ja": "ドイツとオーストリアの臓器提供登録率の巨大な差を主に説明した要因は何ですか。",
+            "choices": [
+              "Whether government forms used an opt-in or opt-out default option",
+              "Stronger cultural opposition to medical transplants among German citizens",
+              "A shortage of transplant surgeons in German public hospitals",
+              "Financial cash bonuses paid to registered donors in Austria"
+            ],
+            "choices_ja": [
+              "政府書類がオプトイン方式かオプトアウト方式のどちらを採用していたか",
+              "ドイツ市民の間での医療移植に対する強い文化的反対",
+              "ドイツの公立病院における移植外科医の不足",
+              "オーストリアで登録提供者に支払われる現金報奨金"
+            ],
+            "answer": 1,
+            "explanation": "両国市民の意識はほぼ同じだったが、ドイツがオプトイン、オーストリアがオプトアウトという書類のデフォルト設定の差が決定打だった（1）。",
+            "key_vocab": [
+              {
+                "en": "presume",
+                "ja": "推定する、みなす",
+                "pos": "動詞"
+              },
+              {
+                "en": "compassionately",
+                "ja": "思いやりをもって",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 14,
+            "question": "According to follow-up studies, what else is crucial for maximizing actual transplant rates?",
+            "question_ja": "追跡研究によると、実際の移植件数を最大化するために他に何が極めて重要ですか。",
+            "choices": [
+              "Removing all paperwork from public hospitals entirely",
+              "Imposing legal penalties on residents who decline to register",
+              "Pairing opt-out legislation with trained coordinators who support families",
+              "Limiting organ registries strictly to adults under thirty"
+            ],
+            "choices_ja": [
+              "公立病院からすべての書類手続きを完全に撤廃すること",
+              "登録を拒否する住民に法的罰則を科すこと",
+              "オプトアウト法と家族を支える訓練済みコーディネーターを組み合わせること",
+              "臓器登録を30歳未満の成人のみに厳格に制限すること"
+            ],
+            "answer": 3,
+            "explanation": "法改正だけでは不十分で、悲嘆に暮れる家族を支える専門病院コーディネーターの配置を組み合わせることが重要である（3）。",
+            "key_vocab": [
+              {
+                "en": "decisive",
+                "ja": "決定的な",
+                "pos": "形容詞"
+              },
+              {
+                "en": "grieving",
+                "ja": "悲嘆に暮れる",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "title": "Autonomous Mobility in Aging Rural Towns",
+        "speaker_gender": "male",
+        "passage": "While headlines about self-driving cars usually focus on flashy robotaxis navigating bustling megacities, transportation planners in Japan and northern Europe see an arguably more urgent role in shrinking rural towns. In mountain villages where over forty percent of residents are older than seventy, declining ridership has forced private bus companies to cancel routes, while an acute shortage of licensed commercial drivers makes restoring service nearly impossible. Left without transit, elderly residents face a painful dilemma between continuing to drive despite declining eyesight or becoming isolated at home. Several rural municipalities have consequently launched slow-speed autonomous electric shuttles traveling along dedicated, low-traffic loops connecting clinics, grocery cooperatives, and post offices at twenty kilometers per hour. Because predictable village roads contain far fewer chaotic lane changes than metropolitan expressways, engineers find rural shuttles both easier to certify safely and immediately life-changing for older riders.",
+        "passage_ja": "自動運転車に関する見出しは通常、賑やかな大都市を走る華やかなロボタクシーに焦点を当てるが、日本や北欧の交通計画家は、人口減少が進む地方の町により切実な役割を見出している。住民の4割以上が70歳を超える山間部の村では、利用者減少により民間バス会社が路線廃止を余儀なくされ、免許を持つ商業運転手の深刻な不足によって運行再開もほぼ不可能になっている。交通手段を失った高齢住民は、視力低下にもかかわらず運転を続けるか、自宅で孤立するかの苦しいジレンマに直面している。そのため複数の地方自治体は、診療所・生協・郵便局を結ぶ交通量の少ない専用周回ルートを時速20キロで走る低速自動運転電動シャトルを導入した。予測しやすい村の道路は都市の高速道路より無秩序な車線変更がはるかに少ないため、技術者たちは地方シャトルのほうが安全認証を得やすく、高齢利用者の暮らしを即座に変えると評価している。",
+        "questions": [
+          {
+            "number": 15,
+            "question": "Why are slow-speed autonomous shuttles often easier to certify in rural villages than in megacities?",
+            "question_ja": "低速の自動運転シャトルが大都市より地方の村で安全認証を得やすいことが多いのはなぜですか。",
+            "choices": [
+              "Rural villages already have abundant licensed bus drivers to supervise them.",
+              "Low-traffic village loops involve fewer unpredictable lane changes than city highways.",
+              "Rural roads are exempt from all national vehicle safety inspections.",
+              "Electric batteries last twice as long on steep mountain highways."
+            ],
+            "choices_ja": [
+              "地方の村には監督できる免許持ちバス運転手が豊富にいるから。",
+              "交通量の少ない村の周回ルートは都市高速より予測不能な車線変更が少ないから。",
+              "地方道路は国のあらゆる車両安全検査が免除されているから。",
+              "急勾配の山岳高速道路では電動バッテリーが2倍長持ちするから。"
+            ],
+            "answer": 2,
+            "explanation": "予測しやすい村の道路は都市高速道路より無秩序な車線変更がはるかに少ない（contain far fewer chaotic lane changes）ため安全認証しやすい（2）。",
+            "key_vocab": [
+              {
+                "en": "ridership",
+                "ja": "利用者数、乗客数",
+                "pos": "名詞"
+              },
+              {
+                "en": "chaotic",
+                "ja": "無秩序な、混沌とした",
+                "pos": "形容詞"
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "question": "What dilemma do older residents in shrinking rural towns commonly face?",
+            "question_ja": "人口減少が進む地方の町の高齢住民が一般に直面しているジレンマは何ですか。",
+            "choices": [
+              "Choosing between expensive luxury robotaxis and high-speed rail",
+              "Deciding whether to move to northern Europe or stay in mountain villages",
+              "Having to learn complex smartphone coding to ride village shuttles",
+              "Balancing the risk of driving with declining vision against home isolation"
+            ],
+            "choices_ja": [
+              "高額な高級ロボタクシーと高速鉄道のどちらかを選ぶこと",
+              "北欧へ移住するか山間部の村に残るかを決めること",
+              "村のシャトルに乗るため複雑なスマホプログラミングを学ぶこと",
+              "視力低下の中で運転を続けるリスクと自宅での孤立の板挟みになること"
+            ],
+            "answer": 4,
+            "explanation": "交通手段を失った高齢者は、視力低下にもかかわらず運転を続けるか自宅で孤立するかの苦しいジレンマ（painful dilemma）に直面している（4）。",
+            "key_vocab": [
+              {
+                "en": "acute shortage",
+                "ja": "深刻な不足",
+                "pos": "名詞"
+              },
+              {
+                "en": "dedicated loop",
+                "ja": "専用の周回ルート",
+                "pos": "名詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "title": "How Sleep Clears Metabolic Waste from the Brain",
+        "speaker_gender": "female",
+        "passage": "Beyond reorganizing daily memories, deep sleep performs an extraordinary physical housekeeping duty that neuroscientists only uncovered in the early 2010s. Every waking hour, billions of active brain cells consume glucose and release microscopic metabolic byproducts, including sticky protein fragments linked to age-related neurodegenerative diseases. Unlike other organs in the body, the brain lacks conventional lymphatic drainage vessels. Instead, researchers discovered a specialized plumbing network called the glymphatic system—a hydraulic rinse cycle that switches into high gear almost exclusively during deep slow-wave sleep. As we drift into deep slumber, glial cells shrink slightly, widening tiny channels between neurons by up to sixty percent so cerebrospinal fluid can pulse rapidly through brain tissue and flush accumulated toxins away. Chronic sleep deprivation keeps those channels narrowed night after night, helping explain why persistent poor sleep raises long-term cognitive health risks.",
+        "passage_ja": "日々の記憶を再編成するだけでなく、深い睡眠は2010年代初頭にようやく神経科学者が発見した驚くべき物理的清掃業務をも担っている。起きている毎時間、何十億もの活動する脳細胞はブドウ糖を消費し、加齢に伴う神経変性疾患に関連する粘着性のタンパク質断片を含む微小な代謝老廃物を放出する。体内の他の臓器とは異なり、脳には従来のリンパ排出管が存在しない。その代わり研究者たちは「グリンパティック系」と呼ばれる特殊な配管網――ほぼ深い徐波睡眠中にのみ本格稼働する水圧洗浄サイクル――を発見した。私たちが深い眠りに落ちると、グリア細胞がわずかに収縮して神経細胞間の微小な通路が最大60％広がり、脳脊髄液が脳組織内を勢いよく脈打って蓄積した老廃物を洗い流すのである。慢性的な睡眠不足は毎晩その通路を狭いままにしてしまい、持続的な睡眠不良が長期的な認知健康リスクを高める理由の一端を説明している。",
+        "questions": [
+          {
+            "number": 17,
+            "question": "How does the glymphatic system flush waste out of brain tissue during deep sleep?",
+            "question_ja": "深い睡眠中、グリンパティック系はどのようにして脳組織から老廃物を洗い流しますか。",
+            "choices": [
+              "Glial cells shrink slightly to widen channels so fluid can wash away toxins.",
+              "Conventional lymphatic vessels open up inside the skull only at midnight.",
+              "Brain cells stop consuming glucose completely during daytime hours.",
+              "Neurons expand by sixty percent to push protein fragments into the bloodstream."
+            ],
+            "choices_ja": [
+              "グリア細胞がわずかに収縮して通路を広げ、脳脊髄液が老廃物を洗い流す。",
+              "従来のリンパ管が深夜にのみ頭蓋骨内で開く。",
+              "日中の時間帯に脳細胞がブドウ糖の消費を完全に止める。",
+              "神経細胞が60％膨張してタンパク質断片を血流へ押し出す。"
+            ],
+            "answer": 1,
+            "explanation": "深い眠りに入るとグリア細胞がわずかに収縮して神経細胞間の通路が最大60％広がり、脳脊髄液が老廃物を洗い流す（1）。",
+            "key_vocab": [
+              {
+                "en": "byproduct",
+                "ja": "副産物、老廃物",
+                "pos": "名詞"
+              },
+              {
+                "en": "flush away",
+                "ja": "洗い流す",
+                "pos": "句動詞"
+              }
+            ]
+          },
+          {
+            "number": 18,
+            "question": "When does this brain-cleansing cycle operate most actively?",
+            "question_ja": "この脳の洗浄サイクルが最も活発に稼働するのはいつですか。",
+            "choices": [
+              "Immediately after intense physical exercise in the morning",
+              "During brief afternoon caffeine breaks at work",
+              "Almost exclusively during deep slow-wave sleep",
+              "Continuously at identical speeds throughout day and night"
+            ],
+            "choices_ja": [
+              "朝の激しい運動の直後",
+              "職場の短い午後のカフェイン休憩中",
+              "ほぼ深い徐波睡眠中のみ",
+              "昼夜を通じて常に同じ速度で連続的に"
+            ],
+            "answer": 3,
+            "explanation": "本文に switches into high gear almost exclusively during deep slow-wave sleep（ほぼ深い徐波睡眠中にのみ本格稼働する）とある（3）。",
+            "key_vocab": [
+              {
+                "en": "slumber",
+                "ja": "眠り、睡眠",
+                "pos": "名詞"
+              },
+              {
+                "en": "neurodegenerative",
+                "ja": "神経変性の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "title": "Digital Looms and Endangered Weaving Patterns",
+        "speaker_gender": "male",
+        "passage": "In remote mountain towns of Okinawa and northern Thailand, master hand-weavers produce intricate geometric textiles whose motifs encode local botanical names, family lineages, and seasonal prayers. Historically, these complex thread-counting formulas lived exclusively inside an elderly weaver's memory or on brittle paper graph sheets vulnerable to humidity and typhoons. To prevent irreversible cultural loss, textile historians recently launched open-source pattern-encoding software tailored specifically for handloom artisans. Rather than replacing manual wooden looms with industrial factories, the software records each warp-and-weft sequence digitally, displays interactive color previews on inexpensive tablets, and prints durable waterproof weaving charts for apprentices. Better yet, young designers can experiment with fresh natural-dye color palettes digitally before spending weeks dyeing silk skeins—dramatically reducing costly trial-and-error waste while honoring centuries-old structural grammar.",
+        "passage_ja": "沖縄やタイ北部の山間の町では、熟練の手織り職人たちが地域の植物名や家系、季節の祈りを織り込んだ精巧な幾何学模様の織物を生み出している。歴史的に、これら複雑な糸数計算の法則は高齢の織り手の記憶の中か、湿気や台風に弱い脆い方眼紙の上にしか存在しなかった。不可逆的な文化喪失を防ぐため、染織史家たちは最近、手織り職人専用に設計されたオープンソースの図案符号化ソフトを立ち上げた。手動の木製織機を工業工場に置き換えるのではなく、このソフトは経糸と緯糸の配列をデジタル記録し、安価なタブレット上に対話型の配色プレビューを表示し、見習い向けに丈夫な耐水織り図を印刷する。さらに良いことに、若手デザイナーは絹のかせ糸を何週間もかけて染める前にデジタル上で新しい天然染料の配色を試せるため、何世紀もの構造文法を尊重しつつ高価な試行錯誤の無駄を劇的に減らせる。",
+        "questions": [
+          {
+            "number": 19,
+            "question": "Why were traditional geometric weaving patterns historically at risk of disappearing?",
+            "question_ja": "伝統的な幾何学織り模様が歴史的に消失の危機にあったのはなぜですか。",
+            "choices": [
+              "Industrial factories legally claimed copyright over family lineages.",
+              "Pattern formulas existed only in elders' memories or fragile paper sheets.",
+              "Young apprentices refused to use wooden handlooms.",
+              "Natural plant dyes disappeared from northern Thailand and Okinawa."
+            ],
+            "choices_ja": [
+              "工業工場が家系図案の著作権を法的に主張したから。",
+              "図案の法則が高齢者の記憶か脆い紙の上にしか存在しなかったから。",
+              "若い見習いが木製手織り機の使用を拒んだから。",
+              "天然植物染料がタイ北部や沖縄から消滅したから。"
+            ],
+            "answer": 2,
+            "explanation": "糸数の法則が高齢職人の記憶か、湿気や台風に弱い脆い方眼紙（brittle paper graph sheets）の上にしか存在しなかったため（2）。",
+            "key_vocab": [
+              {
+                "en": "brittle",
+                "ja": "脆い、壊れやすい",
+                "pos": "形容詞"
+              },
+              {
+                "en": "lineage",
+                "ja": "家系、血統",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "question": "How does the new software help young weavers save time and materials?",
+            "question_ja": "新しいソフトウェアは、若い織り手が時間と材料を節約するのにどのように役立っていますか。",
+            "choices": [
+              "By automatically weaving finished silk scarves inside a factory",
+              "By replacing natural plant dyes with cheaper synthetic paint",
+              "By letting them preview color palettes digitally before dyeing real silk",
+              "By eliminating the need to count warp and weft threads manually"
+            ],
+            "choices_ja": [
+              "工場内で完成した絹スカーフを自動織りすることで",
+              "天然植物染料を安価な合成塗料に置き換えることで",
+              "実際に絹を染める前にデジタル上で配色を試せるようにすることで",
+              "経糸と緯糸を手で数える必要をなくすことで"
+            ],
+            "answer": 3,
+            "explanation": "実際に絹糸を何週間もかけて染める前にデジタル上で配色プレビューを試せるため、高価な試行錯誤の無駄を大幅に減らせる（3）。",
+            "key_vocab": [
+              {
+                "en": "palette",
+                "ja": "配色、色調の組み合わせ",
+                "pos": "名詞"
+              },
+              {
+                "en": "trial-and-error",
+                "ja": "試行錯誤の",
+                "pos": "形容詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "title": "The Framing Effect in Everyday Decision-Making",
+        "speaker_gender": "female",
+        "passage": "Suppose a regional hospital tells patients that a new surgical procedure carries a ninety-percent survival rate, while a second clinic describes the exact same statistic as a ten-percent mortality rate. Mathematically, the two statements convey identical odds. Yet decades of experiments pioneered by psychologists Amos Tversky and Daniel Kahneman proved that human preferences swing sharply depending on which angle is highlighted—a cognitive bias known as the framing effect. People generally react far more strongly to the prospect of a potential loss than to an equivalent gain, a pattern called loss aversion. Consequently, labeling ground beef 'ninety percent lean' consistently outsells packages marked 'ten percent fat,' and public-health campaigns warning of 'years of life lost' from skipping screenings often motivate different audiences than messages praising 'years gained.' Recognizing how framing shapes intuition helps citizens evaluate news headlines, financial contracts, and medical options far more objectively.",
+        "passage_ja": "ある地域病院が患者に新しい手術の生存率は90％だと伝え、別の診療所がまったく同じ統計を死亡率10％と説明したとしよう。数学的には2つの表現は同一の確率を伝えている。しかし心理学者エイモス・トベルスキーとダニエル・カーネマンが先鞭をつけた何十年もの実験により、どの側面が強調されるかによって人間の選好が大きく揺れ動くことが証明された――「フレーミング効果」として知られる認知バイアスである。人は一般に、同等の利得よりも潜在的な損失の見込みにはるかに強く反応し、この傾向は損失回避と呼ばれる。その結果、「赤身90％」と表示されたひき肉は「脂肪10％」と記された商品を一貫して上回る売上を示し、検診を受けないことで「失われる寿命」を警告する公衆衛生キャンペーンは「延びる寿命」を称賛するメッセージとは異なる層を動かすことが多い。枠づけが直感をどう左右するかを知ることは、市民がニュース見出しや金融契約、医療選択肢をはるかに客観的に評価する助けとなる。",
+        "questions": [
+          {
+            "number": 21,
+            "question": "Why does 'ninety percent lean' beef consistently outsell 'ten percent fat' beef despite being identical?",
+            "question_ja": "中身は同じなのに「赤身90％」の牛肉が「脂肪10％」を一貫して上回る売上を示すのはなぜですか。",
+            "choices": [
+              "Shoppers struggle to calculate basic percentages inside grocery stores.",
+              "Positive framing avoids triggering negative loss-related reactions.",
+              "Packages labeled 'ten percent fat' are usually priced ten percent higher.",
+              "Public-health agencies require lean meat to be placed at eye level."
+            ],
+            "choices_ja": [
+              "買い物客は店内で基本的な百分率を計算するのに苦労するから。",
+              "肯定的な枠づけが否定的な損失連想反応を引き起こさないから。",
+              "「脂肪10％」表示の商品のほうが通常10％高く値づけされているから。",
+              "公衆衛生当局が赤身肉を目の高さに置くよう義務づけているから。"
+            ],
+            "answer": 2,
+            "explanation": "同じ数値でも強調する枠組み（フレーミング効果）と損失回避により、否定的な「脂肪10％」より肯定的な「赤身90％」が強く選ばれる（2）。",
+            "key_vocab": [
+              {
+                "en": "loss aversion",
+                "ja": "損失回避",
+                "pos": "名詞"
+              },
+              {
+                "en": "cognitive bias",
+                "ja": "認知バイアス",
+                "pos": "名詞"
+              }
+            ]
+          },
+          {
+            "number": 22,
+            "question": "What practical benefit of understanding the framing effect is mentioned at the end?",
+            "question_ja": "最後で言及されている、フレーミング効果を理解することの実用的な利点は何ですか。",
+            "choices": [
+              "It guarantees higher investment profits in stock markets.",
+              "It allows doctors to eliminate surgical risks completely.",
+              "It helps people assess news, contracts, and medical choices more objectively.",
+              "It prevents supermarkets from displaying percentage labels on food."
+            ],
+            "choices_ja": [
+              "株式市場でのより高い投資利益を保証する。",
+              "医師が手術リスクを完全に排除できるようにする。",
+              "人々がニュース・契約・医療選択肢をより客観的に評価する助けとなる。",
+              "スーパーが食品に割合表示をするのを防ぐ。"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、ニュース見出し、金融契約、医療選択肢をはるかに客観的に評価する助けとなる（evaluate news headlines, financial contracts, and medical options far more objectively）とある（3）。",
+            "key_vocab": [
+              {
+                "en": "mortality rate",
+                "ja": "死亡率",
+                "pos": "名詞"
+              },
+              {
+                "en": "objectively",
+                "ja": "客観的に",
+                "pos": "副詞"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "title": "Why Teenage Sleep Clocks Shift Later",
+        "speaker_gender": "male",
+        "passage": "Parents and teachers often scold high school students for staying awake past midnight and struggling to drag themselves out of bed at six-thirty a.m., blaming sheer laziness or smartphone habits. While evening screen glow certainly worsens the problem, chronobiologists have demonstrated that puberty triggers a genuine biological delay in the human circadian clock. Around age fourteen, the adolescent brain begins releasing sleep-inducing melatonin roughly two hours later at night than it did during childhood, making it physiologically difficult for most teenagers to fall asleep before eleven p.m. When high schools open their doors at seven-thirty a.m., teenagers are forced to take calculus exams at what their internal biology still treats as the middle of the night. In school districts across Seattle and Minnesota that delayed high-school start times by just fifty-five minutes, researchers recorded an extra thirty-four minutes of nightly sleep, improved attendance, higher grades, and a marked drop in teen morning traffic accidents.",
+        "passage_ja": "保護者や教員は、深夜を過ぎても起きていて朝6時半にベッドから這い出すのに苦労する高校生を、単なる怠慢やスマホ習慣のせいにして叱ることが多い。夜間の画面の光が確かに問題を悪化させるものの、時間生物学者たちは思春期が人間の概日時計に本物の生物学的な後退を引き起こすことを実証している。14歳ごろになると、思春期の脳は幼少期より約2時間遅く睡眠誘発ホルモンであるメラトニンを分泌し始め、ほとんどの10代にとって午後11時前に眠りにつくことが生理学的に難しくなる。高校が午前7時半に始業すると、10代は体内時計がまだ真夜中とみなしている時間帯に微積分の試験を受けさせられることになる。高校の始業時刻をわずか55分遅らせたシアトルやミネソタの学区では、1晩あたり34分の睡眠増加、出席率向上、成績上昇、そして朝の10代による交通事故の顕著な減少が記録された。",
+        "questions": [
+          {
+            "number": 23,
+            "question": "According to chronobiologists, why do most teenagers find it hard to fall asleep before 11 p.m.?",
+            "question_ja": "時間生物学者によると、ほとんどの10代が午後11時前に眠りにつきにくいのはなぜですか。",
+            "choices": [
+              "Puberty naturally delays evening melatonin release by roughly two hours.",
+              "High school calculus homework requires staying awake past midnight.",
+              "Teenagers no longer produce melatonin after turning fourteen.",
+              "Morning traffic noise prevents adolescents from resting properly."
+            ],
+            "choices_ja": [
+              "思春期により夜のメラトニン分泌が自然に約2時間遅れるから。",
+              "高校の微積分の宿題が深夜過ぎまで起きていることを要するから。",
+              "10代は14歳を過ぎるとメラトニンを分泌しなくなるから。",
+              "朝の交通騒音が思春期の適切な休息を妨げるから。"
+            ],
+            "answer": 1,
+            "explanation": "思春期になると脳のメラトニン分泌が幼少期より約2時間遅れ、生理学的に午後11時前に寝つきにくくなる（1）。",
+            "key_vocab": [
+              {
+                "en": "puberty",
+                "ja": "思春期",
+                "pos": "名詞"
+              },
+              {
+                "en": "physiologically",
+                "ja": "生理学的に",
+                "pos": "副詞"
+              }
+            ]
+          },
+          {
+            "number": 24,
+            "question": "What happened in school districts that pushed high-school start times back by 55 minutes?",
+            "question_ja": "高校の始業時刻を55分遅らせた学区では何が起きましたか。",
+            "choices": [
+              "Students simply stayed up an extra hour later watching screens.",
+              "Attendance declined because afternoon sports ended too late.",
+              "Nightly sleep increased, grades rose, and morning teen crashes dropped.",
+              "Teachers canceled morning calculus exams across the district."
+            ],
+            "choices_ja": [
+              "生徒たちは単純にさらに1時間遅くまで画面を見て起きていた。",
+              "午後の部活が遅くなりすぎて出席率が低下した。",
+              "夜間の睡眠が増え、成績が上がり、朝の10代の交通事故が減った。",
+              "教員が学区全体で午前の微積分試験を中止した。"
+            ],
+            "answer": 3,
+            "explanation": "最終文に、1晩34分の睡眠増、出席率と成績の向上、朝の10代の交通事故の顕著な減少が記録されたとある（3）。",
+            "key_vocab": [
+              {
+                "en": "marked drop",
+                "ja": "顕著な減少",
+                "pos": "名詞"
+              },
+              {
+                "en": "scold",
+                "ja": "叱る、とがめる",
+                "pos": "動詞"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "number": 25,
+        "situation": "You are a university student interested in joining a paid two-night Sleep and Memory Consolidation study at the Cognitive Neuroscience Lab. You regularly drink one cup of green tea at breakfast, and you are free next weekend.",
+        "situation_ja": "あなたは大学生で、認知神経科学研究室が行う謝礼付きの2泊「睡眠と記憶定着」研究への参加に興味があります。普段朝食時に緑茶を1杯飲んでおり、来週末は予定が空いています。",
+        "question": "What must you do before checking into the lab next Friday evening?",
+        "question_ja": "来週金曜日の夕方に研究室へチェックインする前に何をしなければなりませんか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the University Sleep and Memory Lab recruitment line. We are currently enrolling healthy undergraduates aged eighteen to twenty-five for next weekend's two-night study, which pays one hundred forty dollars upon completion. Please review our preparation rules carefully before confirming your slot. Habitual coffee or tea drinkers are welcome to apply—you do not need to quit caffeine completely for the week—however, all participants must avoid caffeine after noon on Friday and wear our wrist sleep-tracker starting Tuesday morning so we can confirm a regular three-day sleep baseline. Please stop by Building C, Room 210 by Monday afternoon to pick up your wrist tracker.",
+        "announcement_ja": "大学睡眠・記憶研究室の被験者募集回線にお電話いただきありがとうございます。現在、来週末の2泊研究（完了時謝礼140ドル）に参加する18〜25歳の健康な学部生を募集しています。予約確定前に準備規則をよくご確認ください。日常的にコーヒーやお茶を飲む方もご応募いただけます――1週間完全にカフェインを断つ必要はありません――ただし全参加者は金曜正午以降のカフェイン摂取を避け、3日間の規則的な睡眠基準を確認するため火曜日の朝から当研究室の手首型睡眠計を装着しなければなりません。月曜午後までにC棟210号室へ立ち寄り、手首型計測器をお受け取りください。",
+        "choices": [
+          "Stop drinking green tea completely for seven days starting Monday.",
+          "Pick up a wrist sleep-tracker by Monday and wear it from Tuesday morning.",
+          "Withdraw your application because habitual tea drinkers are ineligible.",
+          "Arrive at Building C on Friday morning for a caffeine blood test."
+        ],
+        "choices_ja": [
+          "月曜日から7日間、緑茶を完全に飲むのをやめる。",
+          "月曜までに手首型睡眠計を受け取り、火曜朝から装着する。",
+          "日常的にお茶を飲む人は対象外なので応募を取り下げる。",
+          "カフェイン血液検査のため金曜朝にC棟へ到着する。"
+        ],
+        "answer": 2,
+        "explanation": "普段お茶を飲んでも応募可能で1週間の完全断絶も不要だが、月曜午後までにC棟210号室で手首型睡眠計を受け取り火曜朝から装着する必要がある（2）。",
+        "key_vocab": [
+          {
+            "en": "baseline",
+            "ja": "基準値、ベースライン",
+            "pos": "名詞"
+          },
+          {
+            "en": "habitual",
+            "ja": "習慣的な、常習的な",
+            "pos": "形容詞"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "situation": "You are a ceramic artist who wants to reserve a session at the Regional Craft Innovation Center to create a 3D digital scan of your traditional hand-thrown teapot. You are already a registered member of the local Craft Guild.",
+        "situation_ja": "あなたは陶芸家で、伝統的なろくろ挽きの急須を3Dデジタルスキャンするため地域工芸イノベーションセンターの枠を予約したいと考えています。すでに地元の工芸組合の登録会員です。",
+        "question": "How much will your 3D scanning session cost, and what should you bring?",
+        "question_ja": "3Dスキャン予約の料金はいくらで、何を持参すべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Welcome to the Regional Craft Innovation Center booking desk. Our high-resolution 3D object-scanning studio is open Tuesday through Saturday for artisans documenting fragile heritage works. Non-member commercial designers pay ninety dollars per two-hour session, while registered local Craft Guild members receive two free sessions every calendar year—just show your guild membership card at reception. Please note one technical preparation tip: glossy glazed pottery reflects laser beams and distorts depth readings, so bring a matte, unglazed test piece if possible, or arrive fifteen minutes early so our technician can apply a harmless washable chalk spray before scanning.",
+        "announcement_ja": "地域工芸イノベーションセンター予約受付へようこそ。高精細3D物体スキャンスタジオは、壊れやすい伝統作品を記録する職人向けに火曜から土曜まで開室しています。非会員の商業デザイナーは2時間枠90ドルですが、地元工芸組合の登録会員は毎年2回まで無料で利用できますので受付で組合員証をご提示ください。技術的な準備の注意点として、光沢のある施釉陶器はレーザー光を反射して深度測定を歪めるため、可能であれば無釉のつや消し試作品をご持参いただくか、スキャン前に技師が無害で洗い流せるチョークスプレーを塗布できるよう15分前にお越しください。",
+        "choices": [
+          "Ninety dollars, and bring your own washable chalk spray.",
+          "Free with your guild card, and bring an unglazed piece or arrive 15 minutes early.",
+          "Forty-five dollars, and bring only glossy glazed finished teapots.",
+          "Free on Mondays only, and bring a commercial designer license."
+        ],
+        "choices_ja": [
+          "90ドルで、自分の洗い流せるチョークスプレーを持参する。",
+          "組合員証提示で無料、無釉の試作品を持参するか15分前に到着する。",
+          "45ドルで、光沢のある施釉済みの完成急須のみを持参する。",
+          "月曜日のみ無料で、商業デザイナー免許を持参する。"
+        ],
+        "answer": 2,
+        "explanation": "組合登録会員は年2回無料（組合員証提示）。光沢陶器は反射するため無釉試作品を持参するか、チョークスプレー塗布のため15分前に到着する（2）。",
+        "key_vocab": [
+          {
+            "en": "glazed",
+            "ja": "釉薬をかけた、施釉された",
+            "pos": "形容詞"
+          },
+          {
+            "en": "distort",
+            "ja": "歪める、狂わせる",
+            "pos": "動詞"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "situation": "You live in the Westside district and want to try the city's new driverless evening shuttle from Central Hospital back to your apartment tonight. You use a folding wheelchair and do not have a smartphone.",
+        "situation_ja": "あなたはウエストサイド地区に住んでおり、今夜中央病院から自宅アパートへ市の新しい夜間自動運転シャトルを試してみたいと考えています。折りたたみ式車椅子を使用しており、スマートフォンを持っていません。",
+        "question": "How can you book tonight's autonomous shuttle ride?",
+        "question_ja": "今夜の自動運転シャトルを予約するにはどうすればよいですか。",
+        "speaker_gender": "female",
+        "announcement": "Hello, you have reached the Westside Autonomous Shuttle Service. Our zero-emission electric shuttles operate nightly between six and eleven p.m. along the Central Hospital and Westside residential loop. Every vehicle is equipped with an automatic low-floor boarding ramp for wheelchairs and strollers, so no special vehicle request is needed. Most passengers book rides through the MetroRide smartphone app; however, residents without smartphones may book by pressing the green voice-call button on the touch kiosk outside the hospital's East Pharmacy Exit, or by dialing our live dispatch desk thirty minutes before departure. Rides are completely free during our six-month civic pilot.",
+        "announcement_ja": "こんにちは、ウエストサイド自動運転シャトルサービスです。当市のゼロエミッション電動シャトルは、毎晩午後6時から11時まで中央病院とウエストサイド住宅周回ルートを運行しています。全車両に車椅子・ベビーカー用の自動低床乗降スロープが装備されているため、特別車両の指定は不要です。多くの乗客はメトロライド・スマホアプリで予約されますが、スマホをお持ちでない住民の方は、病院東側薬局出口の外にあるタッチ端末の緑色の音声通話ボタンを押すか、出発30分前に有人配車デスクへお電話いただくことで予約できます。6か月間の市民実証期間中は乗車完全無料です。",
+        "choices": [
+          "Request a special wheelchair van twenty-four hours in advance.",
+          "Borrow a smartphone app token from the hospital billing counter.",
+          "Wait at the Westside stop without booking since evening shuttles run on fixed timetables.",
+          "Use the green voice-call button at the East Pharmacy kiosk or call dispatch 30 minutes ahead."
+        ],
+        "choices_ja": [
+          "24時間前に専用の車椅子対応バンを要請する。",
+          "病院の会計窓口でスマホアプリ用端末を借りる。",
+          "夜間シャトルは定時運行なので予約なしでウエストサイド停留所で待つ。",
+          "東側薬局出口端末の緑色の音声通話ボタンを押すか30分前に配車デスクへ電話する。"
+        ],
+        "answer": 4,
+        "explanation": "全車スロープ付きで特別手配不要。スマホがない場合は東側薬局出口の端末の緑色音声通話ボタンを押すか、出発30分前に有人配車デスクへ電話して予約できる（4）。",
+        "key_vocab": [
+          {
+            "en": "dispatch desk",
+            "ja": "配車デスク、運行指令受付",
+            "pos": "名詞"
+          },
+          {
+            "en": "low-floor ramp",
+            "ja": "低床乗降スロープ",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "situation": "You are a graduate student planning to attend Professor Hayashi's guest lecture on 'Ethics of Choice Architecture' this Thursday afternoon. You also want to join the small post-lecture roundtable dinner with the speaker.",
+        "situation_ja": "あなたは大学院生で、今週木曜午後に予定されている林教授の特別講義「選択アーキテクチャの倫理」に出席する予定です。また、講義後に講師と囲む少人数の懇談夕食会にも参加したいと考えています。",
+        "question": "What should you do today to secure your spot at both events?",
+        "question_ja": "両方のイベントの席を確保するため、今日何をすべきですか。",
+        "speaker_gender": "male",
+        "announcement": "Attention Economics and Public Policy students: please note an important venue update for Professor Hayashi's Thursday guest lecture at three p.m. Because over two hundred people signed up, the lecture has been relocated from Seminar Room 4B to the Main Humanities Auditorium—no new registration is required for the talk itself. However, seating for the six p.m. faculty-student roundtable dinner is strictly limited to eighteen graduate students. If you wish to attend the dinner, email the department secretary with your dietary preferences by five p.m. today; confirmed names will be posted tomorrow morning.",
+        "announcement_ja": "経済学・公共政策学の学生の皆さんへ、木曜午後3時からの林教授特別講義の重要な会場変更のお知らせです。200名以上の申し込みがあったため、講義はセミナー室4Bから人文学部メイン講堂へ移動しました。講義自体については再登録の必要はありません。ただし、午後6時からの教員・学生懇談夕食会は大学院生18名限定となっております。夕食会への参加を希望する方は、本日午後5時までに食事制限・希望を添えて学科事務室へメールしてください。確定者リストは明朝掲示されます。",
+        "choices": [
+          "Email the department secretary by 5 p.m. today for the dinner, and go to the Main Humanities Auditorium Thursday.",
+          "Re-register online for the lecture in Seminar Room 4B before five p.m. today.",
+          "Wait until tomorrow morning to sign up for the roundtable dinner in person.",
+          "Arrive early at Seminar Room 4B since only eighteen seats are available for the lecture."
+        ],
+        "choices_ja": [
+          "夕食会のため本日午後5時までに学科事務室へメールし、木曜は人文学部メイン講堂へ行く。",
+          "本日午後5時までにセミナー室4Bの講義へオンライン再登録する。",
+          "明朝まで待って直接懇談夕食会に申し込む。",
+          "講義は18席限定なのでセミナー室4Bへ早めに到着する。"
+        ],
+        "answer": 1,
+        "explanation": "講義はメイン講堂へ移動（再登録不要）。夕食会は院生18名限定のため、本日午後5時までに食事希望を添えて学科事務室へメールする必要がある（1）。",
+        "key_vocab": [
+          {
+            "en": "relocate",
+            "ja": "場所を移す、移転する",
+            "pos": "動詞"
+          },
+          {
+            "en": "dietary preference",
+            "ja": "食事上の希望・制限",
+            "pos": "名詞"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "situation": "You run a family-owned lacquerware studio and want to apply for the Prefecture's Craft Digital Export Grant to translate your product catalog and hire a photographer. Your studio has already been operating for twelve years, and you do not have an English website yet.",
+        "situation_ja": "あなたは家族経営の漆器工房を営んでおり、製品カタログの翻訳と写真家雇用に向けて県の工芸デジタル輸出助成金に応募したいと考えています。工房はすでに12年間営業しており、まだ英語ウェブサイトは持っていません。",
+        "question": "Which workshop must you attend before your grant application can be approved?",
+        "question_ja": "助成金申請が承認される前に参加しなければならない講習会はどれですか。",
+        "speaker_gender": "female",
+        "announcement": "Thank you for calling the Prefecture Craft Export Support Office. Our Digital Export Grant reimburses up to seventy percent of professional photography, multilingual translation, and e-commerce setup expenses for traditional workshops operating for at least five years. Before submitting your online application, please check our mandatory orientation rule. Studios that already manage an active foreign-language web store may skip the orientation and upload their export plan directly. However, first-time exporters without an English website must attend our ninety-minute 'Cross-Border Shipping and Customs Basics' webinar—offered live every Wednesday evening—before their grant file can move to final approval.",
+        "announcement_ja": "県工芸輸出支援室にお電話いただきありがとうございます。当県のデジタル輸出助成金は、5年以上営業している伝統工房を対象に、プロ撮影・多言語翻訳・EC構築費用の最大70％を補助します。オンライン申請前に必須オリエンテーション規定をご確認ください。すでに稼働中の外国語ウェブストアを運営している工房はオリエンテーションを省略し輸出計画書を直接提出できます。ただし、英語ウェブサイトを持たない初回輸出事業者は、毎週水曜夜にライブ開催される90分の「越境配送と通関の基礎」ウェビナーを受講しなければ、申請書類が最終承認へ進めません。",
+        "choices": [
+          "A five-year business accounting seminar",
+          "A studio photography lighting course on Saturdays",
+          "The Wednesday evening 'Cross-Border Shipping and Customs Basics' webinar",
+          "No workshop is required because your studio is over five years old"
+        ],
+        "choices_ja": [
+          "5年営業事業者向けの会計セミナー",
+          "土曜開催のスタジオ写真照明コース",
+          "水曜夜の「越境配送と通関の基礎」ウェビナー",
+          "工房が5年以上営業しているため講習会は不要"
+        ],
+        "answer": 3,
+        "explanation": "英語サイトを持たない初回輸出事業者は、毎週水曜夜の「越境配送と通関の基礎（Cross-Border Shipping and Customs Basics）」ウェビナー受講が最終承認前に必須（3）。",
+        "key_vocab": [
+          {
+            "en": "customs",
+            "ja": "通関、税関手続き",
+            "pos": "名詞"
+          },
+          {
+            "en": "reimburse",
+            "ja": "費用を払い戻す、補助する",
+            "pos": "動詞"
+          }
+        ]
+      }
+    ]
+  }
+}
